@@ -140,22 +140,46 @@ FINI : 70-l-eucharistie
 FINI : 71-la-penitence
 FINI : 72-l-onction-des-malades
 FINI : 73-l-ordre
-FINI : 78-la-fin-de-l-homme
 FINI : 74-le-mariage
 FINI : 75-la-mort-et-le-jugement-particulier
-posé : 76-le-ciel-le-purgatoire-et-l-enfer
-posé : 101-la-mission
-posé : 93-la-famille-le-travail-l-economie-et-les-ideologies
-posé : 82-les-vertus-cardinales-et-leurs-annexes
-posé : 79-l-acte-moral
-posé : 83-le-peche
-posé : 82-les-vertus-theologales
-posé : 92-les-grands-textes-de-la-doctrine-sociale
-posé : 97-le-moyen-age
-posé : 103-l-oecumenisme
-posé : 81-la-conscience
-posé : 91-les-principes-de-la-doctrine-sociale
-posé : 97-de-saint-ignace-au-xxe-siecle
 NOTE 79 : les deux corrections du cours 79/6 (réponse du 10 déc. 2018 sur l'hystérectomie) à relire à la source avant pose définitive
 NOTE : formes différentes de la phrase d'Augustin « notre cœur est sans repos » dans 08, 09, 26, 40, 78 (à unifier)
 NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : regarder la case « péché véniel » du diagramme en capture ; Macaire de Corinthe « moine »/archevêque (97)
+NOTE 77 : titre « homme de l'iniquité » aussi dans parcours/la-foi-catholique.html l. 10121 ; abrégé 25 : « Antéchrist » → « Antichrist »
+NOTE 94 : majuscules « Apôtres » à reporter aussi dans contenu/audios/94-la-priere.json (522.14 et 718.72)
+NOTE 98 : ne pas suivre le point 1 de erreurs-98-le-droit (modification du Code bien à l'étude)
+FINI : 97-le-moyen-age
+FINI : 97-de-saint-ignace-au-xxe-siecle
+FINI : 101-la-mission
+FINI : 103-l-oecumenisme
+À DÉCIDER : cours 99/7 leçon 9, phrase « Si un enfant révèle une violence… » (relecture-99, partie 3) ; note « Un chemin d'espérance » (Nostra aetate, 16 sept. 2026) absente des cours 104 ; rapport du 30 sept. 2026 sur le Code
+FINI : 77-la-fin-des-temps
+FINI : 80-la-loi
+FINI : 94-la-priere
+FINI : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
+FINI : 78-la-fin-de-l-homme
+posé : 105-ce-qu-est-la-controverse
+posé : 105-face-aux-orthodoxes
+posé : 105-face-a-l-islam
+posé : 105-face-a-l-hindouisme
+FINI : 76-le-ciel-le-purgatoire-et-l-enfer
+FINI : 79-l-acte-moral
+FINI : 81-la-conscience
+FINI : 82-les-vertus-cardinales-et-leurs-annexes
+FINI : 82-les-vertus-theologales
+FINI : 91-les-principes-de-la-doctrine-sociale
+FINI : 92-les-grands-textes-de-la-doctrine-sociale
+FINI : 93-la-famille-le-travail-l-economie-et-les-ideologies
+FINI : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
+FINI : 83-le-peche
+posé : 105-face-aux-protestants
+FINI : 93-la-communaute-politique-la-culture-et-la-paix
+FINI : 95-l-ascese-et-le-combat-spirituel
+FINI : 96-les-etapes-de-la-vie-spirituelle
+FINI : 97-le-desert-l-orient-et-saint-benoit
+FINI : 99-la-catechese
+FINI : 100-la-theologie-pastorale
+FINI : 102-l-apologetique
+FINI : 104-le-dialogue-interreligieux
+FINI : 104-les-temoins-de-jehovah
+FINI : 104-l-hindouisme-reunionnais

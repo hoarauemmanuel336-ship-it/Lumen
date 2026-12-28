@@ -1,0 +1,119 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, corrigé (l. 284)",
+  "avant": "Rien, dans ce portrait, n'indique une maladie. Elle peut rester en paix devant Dieu, fidèle à son temps de prière, sans forcer, et en parler à un guide qui le confirmera.",
+  "apres": "Rien, dans ce portrait, ne signale une maladie ; mais on peut perdre le goût de tout à cause d'une dépression, même quand on tient encore ses journées. Elle peut rester en paix devant Dieu, fidèle à son temps de prière, sans forcer, et en parler à un guide, qui l'aidera à y voir clair. Dans le doute, elle voit aussi un médecin.",
+  "raison": "Julie n'a plus de goût à rien, ce qui est l'un des deux signes principaux de la dépression selon la leçon elle-même. Écarter la maladie sans réserve, et annoncer d'avance que le guide confirmera la nuit, rassure à tort un lecteur malade.",
+  "source": "Cours 4, leçon 16 (04.txt), encadré « Ces critères orientent » : « Une dépression légère peut laisser une vie apparemment normale », et la règle de ne pas se diagnostiquer seul.",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Nuit ou dépression » (l. 262)",
+  "avant": "Aucun de ces points ne tranche à lui seul, et les deux peuvent exister ensemble : un croyant peut être malade et traverser en même temps une nuit.",
+  "apres": "Aucun de ces points ne tranche à lui seul : la nuit de l'esprit peut écraser l'âme, et une dépression légère laisser une vie en apparence normale. Les deux peuvent aussi exister ensemble : un croyant peut être malade et traverser en même temps une nuit.",
+  "raison": "Nuance du cours perdue. Sans elle, le tableau semble écarter la maladie dès que la personne travaille et dort, et il s'accorde mal avec la nuit de l'esprit, où l'âme se croit rejetée.",
+  "source": "Cours 4, leçon 16, encadré « Ces critères orientent ; ils ne fonctionnent pas comme une machine ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des nuits, sens, part de Dieu (l. 236)",
+  "avant": "Il retire les douceurs de la prière, comme une mère sèvre son enfant pour qu'il grandisse.",
+  "apres": "Comme une mère qui sèvre son enfant pour qu'il grandisse, il retire les douceurs de la prière. Il commence en secret à donner à l'âme la contemplation infuse.",
+  "raison": "Point central qui manque : dans la nuit passive des sens, Dieu fait passer de la méditation à la contemplation. Sans lui, la sécheresse paraît un simple retrait, et le premier exercice du bilan demande une chose que la leçon n'a pas dite.",
+  "source": "Cours 4, leçon 5, définition et « À retenir » (Nuit obscure I, 9).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel (l. 268)",
+  "avant": "<li>La nuit des sens retire les douceurs de la prière ; la nuit de l'esprit, plus rare, atteint les racines de l'amour de soi.</li>",
+  "apres": "<li>La nuit des sens retire les douceurs de la prière et ouvre à la contemplation infuse ; la nuit de l'esprit, plus rare, atteint les racines de l'amour de soi.</li>",
+  "raison": "Même point que ci-dessus.",
+  "source": "Cours 4, leçon 5.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie « Des paroles au regard » (l. 168)",
+  "avant": "l'âme y parvient par sa fidélité, aidée de la grâce ordinaire. Au-delà commence",
+  "apres": "l'âme y parvient par sa fidélité, aidée de la grâce ordinaire. L'expression est discutée : d'autres n'y voient qu'une prière de passage, qui dispose au degré suivant. Au-delà commence",
+  "raison": "Degré de certitude perdu : la notion est débattue entre théologiens, et le Catéchisme n'emploie pas l'expression. L'essentiel et les mots clés la donnent ensuite comme reçue de tous.",
+  "source": "Cours 3, leçon 5, partie « Une notion débattue, une réalité reconnue » (03.txt, l. 521).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré « À retenir » (l. 181)",
+  "avant": "L'âme s'y prépare, Dieu la donne. Tous sont appelés à la sainteté et à l'union avec le Christ ; la place de la contemplation infuse sur ce chemin reste discutée.",
+  "apres": "Quand elle est infuse, l'âme peut seulement s'y préparer, et Dieu la donne. Tous sont appelés à la sainteté et à l'union avec le Christ ; la place de la contemplation infuse sur ce chemin reste discutée.",
+  "raison": "Contradiction avec le texte, qui vient de dire que l'âme parvient à la contemplation acquise par sa fidélité, aidée de la grâce.",
+  "source": "Cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Un amour qui a des âges » (l. 89)",
+  "avant": "que l'on appelle le Pseudo-Denys : purifier, illuminer, unir. De là viennent les noms des trois voies.",
+  "apres": "que l'on appelle le Pseudo-Denys : purifier, illuminer, parfaire, en vue de l'union avec Dieu. Le Moyen Âge l'applique à l'âme, et de là viennent les noms des trois voies.",
+  "raison": "La triade du Pseudo-Denys est purifier, illuminer, parfaire ; l'union en est le but. Il parlait de l'action de Dieu par la hiérarchie sacrée, et ce sont saint Bonaventure et Hugues de Balma qui en ont tiré les trois voies de l'âme.",
+  "source": "Cours 2, leçon 1 (02.txt, l. 56, 66 et 77).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Les passages » (l. 102)",
+  "avant": "<p>Saint Pierre en est le modèle. Il a tout quitté",
+  "apres": "<p>Elle marque le premier de ces deux passages, et saint Pierre en est le modèle. Il a tout quitté",
+  "raison": "Le texte ne dit pas à quel passage correspond la seconde conversion ; seul le mot clé le dit.",
+  "source": "Cours 2, leçon 8, « À retenir ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2, corrigé (l. 433)",
+  "avant": "Un seul signe grave contraire suffit à écarter l'origine divine du phénomène tel qu'il se présente ; les signes favorables, eux, doivent s'additionner.",
+  "apres": "Un seul signe grave contraire suffit à écarter l'origine divine du phénomène tel qu'il se présente, même si une vraie grâce a pu s'y mêler d'ajouts humains ; les signes favorables, eux, doivent s'additionner.",
+  "raison": "Condition perdue : selon les Normes de 2024, une erreur dans un message ne fait pas toujours rejeter tout le phénomène, car elle peut venir d'un ajout humain. Sans cela, « tel qu'il se présente » reste obscur pour un novice.",
+  "source": "Cours 6, leçons 12, 13 et 16 (06.txt, l. 1647) ; Normes de 2024, art. 14 et 15.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, repère 2024 (l. 403)",
+  "avant": "L'évêque propose une conclusion, que Rome approuve.",
+  "apres": "L'évêque propose une conclusion, que Rome doit approuver.",
+  "raison": "Le Dicastère approuve ou non ; la phrase actuelle laisse croire à un accord automatique. L'abrégé sur la Révélation dit déjà « Rome doit l'approuver ».",
+  "source": "Normes de 2024, art. 20 ; 01-la-revelation, l. 492.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, corrigé (l. 281)",
+  "avant": "Le feu ne fait pas de mal à la bûche : il en chasse l'humidité pour la rendre semblable à lui.",
+  "apres": "Le feu fait fumer et noircir la bûche parce qu'elle est humide : il en chasse l'humidité pour la rendre semblable à lui.",
+  "raison": "Dire que le feu ne fait pas de mal à une bûche fait sourire et manque l'image : la peine vient de l'humidité, c'est-à-dire de ce qui, dans l'âme, s'oppose à l'amour.",
+  "source": "Cours 4, leçon 14 ; l'abrégé lui-même, l. 240.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "notice du poème « Par une nuit obscure »",
+  "avant": "Saint Jean de la Croix a écrit ce poème de huit strophes peu après s’être évadé, en août 1578, de la prison de Tolède.",
+  "apres": "Selon la plupart des historiens, saint Jean de la Croix a écrit ce poème de huit strophes peu après s’être évadé, en août 1578, de la prison de Tolède.",
+  "raison": "Le cours donne cette date comme l'avis de la plupart des historiens ; le diagramme la donne comme certaine.",
+  "source": "Cours 4, leçon 1 (04.txt, l. 21, 94 et 128).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "notice du mot « mystique »",
+  "avant": "à laquelle Dieu appelle tous les baptisés. Ainsi comprise",
+  "apres": "à laquelle Dieu nous appelle tous. Ainsi comprise",
+  "raison": "La phrase est attribuée au Catéchisme, qui dit « Dieu nous appelle tous », sans restreindre aux baptisés. Le cours dit déjà « nous appelle tous ».",
+  "source": "CEC 2014, cité au cours 3, leçon 9 (03.txt, l. 925).",
+  "gravite": "léger"
+ }
+]

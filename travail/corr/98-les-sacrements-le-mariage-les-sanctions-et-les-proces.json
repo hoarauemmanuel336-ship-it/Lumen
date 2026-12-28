@@ -1,0 +1,236 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 1",
+  "avant": "tant qu'elle vit maritalement dans cette union ; le pape François a demandé en 2016 un discernement attentif des situations particulières. Elle peut en parler avec un prêtre.",
+  "apres": "tant qu'elle vit maritalement dans cette union. Le pape François a demandé en 2016 un discernement avec un prêtre : la continence est proposée d'abord et, dans certains cas complexes où la responsabilité est diminuée, l'accès aux sacrements peut s'ouvrir.",
+  "raison": "La phrase s'arrête avant la réponse du pape. Les abrégés 70 et 74 la donnent : le lecteur ne doit pas trouver deux exposés différents.",
+  "source": "Amoris laetitia 300-305 et note 351 ; réponse aux évêques de la région de Buenos Aires (2016) ; abrégés 70 (leçon 4, corrigé 3) et 74 (leçon 5)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3",
+  "avant": "en dispensant de la forme. Il deviendra un vrai mariage. S'ils sont tous deux baptisés, il sera sacramentel et, la vie conjugale l'ayant consommé, aucune puissance humaine ne pourra le dissoudre.",
+  "apres": "en dispensant de la forme, et de la disparité de culte si Jean n'est pas baptisé. Il deviendra un vrai mariage. S'ils sont tous deux baptisés, il sera sacramentel et, une fois consommé, aucune puissance humaine ne pourra le dissoudre. Si Jean ne l'est pas, le pape pourrait le dissoudre pour le bien de la foi, à des conditions strictes.",
+  "raison": "L'énoncé ne dit pas si Jean est baptisé, et le corrigé ne répond que pour un des deux cas. De plus, la consommation ne compte qu'une fois le mariage valide : la vie commune menée avant la régularisation ne suffit pas à l'affirmer.",
+  "source": "Canons 1061 §1, 1086, 1141 et 1161 ; cours 10, leçons 15 et 19",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie 2, question de vérification",
+  "avant": "L'Église reconnaît l'eucharistie des orthodoxes, qui ont gardé le sacrement de l'ordre. Elle tient que",
+  "apres": "L'Église reconnaît l'eucharistie des orthodoxes, qui ont gardé le sacrement de l'ordre. Beaucoup d'Églises orthodoxes n'y admettent pourtant pas les catholiques, qui respectent leur règle. L'Église tient que",
+  "raison": "Sans cela, le voyageur croit qu'il peut s'avancer partout. Les abrégés 70 et 103 le disent tous deux, et le cours aussi.",
+  "source": "Directoire œcuménique (1993), n. 124 ; cours 9, leçon 4 (98/09.txt, ligne 360 environ) ; abrégés 70 (leçon 5) et 103",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 1, le secret",
+  "avant": "il peut différer l'absolution si le repentir manque, sans jamais exiger qu'il se dénonce pour être absous.",
+  "apres": "il ne peut pas l'absoudre si le repentir ou la volonté de réparer manque, mais il n'exige jamais qu'il se dénonce pour être absous.",
+  "raison": "« Il peut différer » laisse croire qu'une absolution sans repentir serait possible. L'abrégé 71 dit qu'il ne peut pas absoudre celui qui veut continuer.",
+  "source": "Canons 980 et 987 ; note de la Pénitencerie apostolique du 29 juin 2019 ; abrégé 71 (leçon 4)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 2",
+  "avant": "dès qu'il s'est repenti et a réparé, ou a sérieusement promis de le faire, on ne peut pas la maintenir (canon 1358).",
+  "apres": "dès qu'il s'est repenti et a réparé, ou a sérieusement promis de le faire, la levée lui est due, même si l'évêque peut attendre que le dommage soit réparé (canons 1358 et 1361).",
+  "raison": "La réforme de 2021 a ajouté cette réserve au canon 1358. Elle compte pour les victimes : une simple promesse ne force pas la levée immédiate.",
+  "source": "Canons 1347 §2, 1358 §1 et 1361 §4 (vatican.va) ; cours 12, 98/12.txt, lignes 464 et 1291",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Comment on en sort »",
+  "avant": "Pour les autres peines automatiques qui n'ont pas été rendues publiques, tout confesseur",
+  "apres": "Pour les autres peines automatiques que l'autorité n'a pas déclarées, tout confesseur",
+  "raison": "Le canon parle d'une peine non déclarée par l'autorité. Un délit connu de tous peut très bien n'avoir pas été déclaré.",
+  "source": "Canon 1357 §1 (vatican.va) ; cours 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 3",
+  "avant": "Huit délits entraînent ainsi l'excommunication.",
+  "apres": "Dans le Code, huit délits entraînent ainsi l'excommunication.",
+  "raison": "Le compte ne vaut que pour le Code : d'autres lois, comme celle du conclave, en ajoutent.",
+  "source": "Canons 1364, 1370, 1379 §3, 1382, 1384, 1386 §1, 1387, 1397 §2 ; Universi Dominici gregis 58, 80 et 81",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 3, liste",
+  "avant": "consacrer un évêque sans mandat du pape, tenter d'ordonner une femme.",
+  "apres": "consacrer un évêque sans mandat du pape ou recevoir cette consécration, tenter d'ordonner une femme.",
+  "raison": "Le canon frappe aussi celui qui est consacré. L'exemple qui suit (quatre consacrés excommuniés) ne se comprend pas sans cela.",
+  "source": "Canon 1387 (vatican.va) ; cours 13, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 4, privilège paulin",
+  "avant": "et que l'autre refuse de vivre avec lui, ou de vivre en paix sans offenser Dieu. Saint Paul",
+  "apres": "et que l'autre refuse de vivre avec lui, ou de vivre en paix sans offenser Dieu, sans que le baptisé lui en ait donné un juste motif depuis son baptême. Saint Paul",
+  "raison": "Condition du canon perdue en abrégeant.",
+  "source": "Canon 1143 §2 (vatican.va)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie 1, la communion",
+  "avant": "qu'une décision publique a frappé d'excommunication ou d'interdit, ni",
+  "apres": "qu'une décision publique a frappé d'excommunication ou d'interdit, deux peines qui privent des sacrements, ni",
+  "raison": "L'interdit n'est expliqué qu'à la leçon 5.",
+  "source": "Canons 915, 1331 et 1332",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie 3, funérailles",
+  "avant": "sans être dispersées ni partagées.",
+  "apres": "sans être dispersées ni partagées entre les proches.",
+  "raison": "Depuis décembre 2023, une petite partie des cendres peut, à certaines conditions, être gardée dans un lieu qui a compté pour le défunt. La règle qui demeure sans exception est celle du partage dans la famille.",
+  "source": "Ad resurgendum cum Christo (2016), n. 6-7 ; note du Dicastère pour la doctrine de la foi, décembre 2023 ; cours 9, leçon 12, lignes 1303-1304",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 1, liste",
+  "avant": "le signalement va à Rome ou à l'archevêque de la province, qui enquête",
+  "apres": "le signalement va à Rome ou à l'archevêque de la province (un groupe de diocèses voisins), qui enquête",
+  "raison": "« Province » est un terme du droit, jamais expliqué.",
+  "source": "Canon 431 ; diagramme, « Le tribunal métropolitain »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie 3",
+  "avant": "Passé ces délais, son droit est perdu.",
+  "apres": "« Utiles » veut dire que le délai ne court pas contre celui qui ignore son droit ou ne peut pas agir. Une fois ces délais passés, le recours n'est plus possible.",
+  "raison": "« Jours utiles » revient trois fois sans être expliqué. Le lecteur croirait à des jours ouvrables.",
+  "source": "Canon 201 §2 ; cours 14, 98/14.txt, ligne 1459",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, énoncé",
+  "avant": "Le sens est plus beau. » Que répondez-vous à ce ministre ?",
+  "apres": "Le sens est plus beau. » Que répondez-vous à ce ministre ? Et faut-il baptiser « sous condition » ceux qui ont reçu ce baptême ?",
+  "raison": "L'objectif « ce que l'on fait dans le doute » n'était pas éprouvé par l'énoncé, alors que le corrigé en parle.",
+  "source": "Canon 845 §2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3",
+  "avant": "et sans condition, puisqu'il n'y a pas de doute.",
+  "apres": "et sans condition, puisqu'il n'y a pas de doute. La condition sert quand une enquête sérieuse laisse un doute fondé.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Canon 845 §2 ; note du 6 août 2020 de la Congrégation pour la doctrine de la foi",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, objectif 3",
+  "avant": "Appliquer les règles les plus utiles de la communion, de la confession, de l'onction et des funérailles.",
+  "apres": "Appliquer des règles de tous les jours, comme celles de l'onction des malades et des funérailles.",
+  "raison": "L'exercice nommé n'éprouve que l'onction. L'objectif se resserre et l'exercice gagne un second cas.",
+  "source": "CONSIGNE.md, « chaque objectif doit être vraiment éprouvé »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, énoncé",
+  "avant": "afin de ne pas l'effrayer. Que lui dites-vous ?",
+  "apres": "afin de ne pas l'effrayer. Une voisine pleure son neveu, qui s'est donné la mort, et croit que l'Église refusera ses obsèques. Que dites-vous à chacun ?",
+  "raison": "Même raison.",
+  "source": "Canon 1184 ; cours 9, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "<corrige><p>« L'onction n'est pas réservée à l'agonie. Ton père est en danger, il peut la recevoir maintenant, consciemment, et y trouver de la force. Si tu attends, tu risques de l'en priver. S'il va mieux puis que son état s'aggrave, on pourra la lui redonner. »</p></corrige>",
+  "apres": "<corrige><p>À l'ami : « L'onction n'est pas réservée à l'agonie. Ton père est en danger, il peut la recevoir maintenant, consciemment, et y trouver de la force. Si tu attends, tu risques de l'en priver. S'il va mieux puis que son état s'aggrave, on pourra la lui redonner. »</p><p>À la voisine : « Depuis 1983, le suicide n'est plus un motif de refus. Votre neveu peut avoir ses funérailles à l'église, et l'Église le confiera avec vous à la miséricorde de Dieu. »</p></corrige>",
+  "raison": "Même raison.",
+  "source": "Canon 1184 ; cours 9, leçon 12, lignes 1250 et 1306",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, autoévaluation",
+  "avant": "Je sais appliquer les règles les plus utiles de la vie sacramentelle.",
+  "apres": "Je sais appliquer des règles de tous les jours, comme celles de l'onction des malades et des funérailles.",
+  "raison": "Accord avec l'objectif corrigé.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, partie 3",
+  "avant": " Les fidèles sont ainsi sûrs de recevoir le sacrement de l'Église.",
+  "apres": "",
+  "raison": "Phrase de conclusion qui répète ce qui précède ; l'abrégé dépasse déjà les 9 000 mots.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Comment on en sort »",
+  "avant": " La réserve à Rome marque ainsi la gravité d'un délit sans fermer la porte du pardon.",
+  "apres": "",
+  "raison": "Phrase de conclusion qui répète ce qui précède ; l'abrégé dépasse déjà les 9 000 mots.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": " Tout se juge au jour du oui.</p></corrige>",
+  "apres": "</p></corrige>",
+  "raison": "Phrase de conclusion qui répète ce qui précède ; l'abrégé dépasse déjà les 9 000 mots.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:98",
+  "ou": "cours 9, leçon 4, L'essentiel",
+  "avant": "Un ministre catholique les donne aux autres chrétiens en danger de mort ou en grave nécessité, s’ils ne peuvent aller vers leur ministre, les demandent spontanément et manifestent la foi catholique sur ces sacrements (canon 844 §4).",
+  "apres": "Un ministre catholique les donne aux autres chrétiens en danger de mort, ou dans une autre grave nécessité jugée telle par l’évêque ou la conférence des évêques, s’ils ne peuvent aller vers leur ministre, les demandent spontanément, manifestent la foi catholique sur ces sacrements et sont bien disposés (canon 844 §4).",
+  "raison": "Erreur 1 du rédacteur, confirmée : le jugement de l'évêque et les bonnes dispositions manquent dans la phrase à apprendre.",
+  "source": "Canon 844 §4 (vatican.va) ; corps de la même leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:98",
+  "ou": "cours 9, leçon 4, À retenir",
+  "avant": "et aux autres chrétiens en danger de mort ou en grave nécessité, s’ils partagent la foi catholique sur ces sacrements (§4).",
+  "apres": "et aux autres chrétiens en danger de mort ou en grave nécessité, à des conditions plus strictes, dont la foi catholique sur ces sacrements (§4).",
+  "raison": "La phrase présentait la foi comme seule condition.",
+  "source": "Canon 844 §4 (vatican.va)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:98",
+  "ou": "cours 9, leçon 2, Écône 1988",
+  "avant": "a entraîné l’excommunication des évêques consécrateurs et des évêques consacrés.",
+  "apres": "a entraîné l’excommunication de Mgr Lefebvre et des évêques consacrés.",
+  "raison": "Le texte du pape du 2 juillet 1988 nomme Mgr Lefebvre et les quatre consacrés. L'excommunication de l'évêque assistant, Mgr de Castro Mayer, est dans le décret de la veille, au titre du schisme, comme le dit le cours 13.",
+  "source": "Ecclesia Dei, n. 3 (vatican.va) ; cours 13, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "droit des sacrements, les autres chrétiens (canon 844 §4)",
+  "avant": "une autre nécessité grave jugée par l’évêque, l’impossibilité d’aller vers leur propre ministre, une demande faite d’eux-mêmes, et la foi catholique sur ces sacrements",
+  "apres": "une autre nécessité grave jugée par l’évêque ou la conférence des évêques, l’impossibilité d’aller vers leur propre ministre, une demande faite d’eux-mêmes, de bonnes dispositions, et la foi catholique sur ces sacrements",
+  "raison": "La liste se donne pour complète et perd une condition.",
+  "source": "Canon 844 §4 (vatican.va)",
+  "gravite": "léger"
+ }
+]

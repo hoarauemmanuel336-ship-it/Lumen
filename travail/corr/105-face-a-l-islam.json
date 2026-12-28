@@ -1,0 +1,443 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "Mais les quatre versets viennent du même Évangile et des mêmes manuscrits.",
+  "apres": "Mais ces trois paroles viennent du même Évangile et des mêmes manuscrits.",
+  "raison": "L'exercice n'en cite que trois (« plus grand », « Je suis », Thomas). Le « quatre » vient du cours, qui ajoute Jean 17:3.",
+  "source": "Énoncé de l'exercice ; cours 10, leçon 3, 10.txt l. 319",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Où Jésus dit-il : Je suis Dieu ? »",
+  "avant": "{Jean 10:30|Le Père et moi, nous sommes un.} On ne peut pas garder",
+  "apres": "{Jean 10:30|Le Père et moi, nous sommes un.} Et deux versets après « seul vrai Dieu », Jésus parle à son Père de {Jean 17:5|la gloire que j’avais auprès de toi avant que le monde existe}. On ne peut pas garder",
+  "raison": "Jean 17:3 est l'objection la plus forte, à cause du mot « seul ». Elle est citée et reste sans réponse, alors que la réponse est dans la même prière.",
+  "source": "Cours 10, leçon 3, 10.txt l. 313 ; abrégé 35, leçon 4, l. 257",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Un fait public »",
+  "avant": "<li>L'historien juif Flavius Josèphe et le Romain Tacite la mentionnent.</li>",
+  "apres": "<li>Le Romain Tacite la mentionne, et l'historien juif Flavius Josèphe aussi, dans un passage que des copistes chrétiens ont retouché, mais dont la plupart des spécialistes gardent le fond.</li>",
+  "raison": "Un musulman instruit le dira aussitôt. Le lecteur doit le savoir avant lui, d'autant que la leçon 1 traite des ajouts de copistes.",
+  "source": "Cours 102, 102/04.txt l. 83 et 94",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Deux explications qui s'excluent »",
+  "avant": "D'autres, depuis le mouvement ahmadi, né en Inde à la fin du XIXe siècle, disent que Jésus a été mis en croix et y a survécu. Mais",
+  "apres": "D'autres disent que Jésus a été mis en croix et y a survécu. L'idée s'est répandue avec le mouvement ahmadi, né en Inde à la fin du XIXe siècle, que les autres musulmans tiennent pour étranger à l'islam ; des prédicateurs populaires l'ont reprise. Mais",
+  "raison": "Sans cette précision, on prête à l'islam courant la thèse d'un groupe qu'il rejette. Un sunnite ou un chiite ne s'y reconnaîtrait pas.",
+  "source": "Cours 12, leçon 12, 12.txt l. 1361 ; cours 10, leçon 4, 10.txt l. 432",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré « Attention »",
+  "avant": "Elle conduit à une question : pourquoi un livre venu six siècles plus tard aurait-il raison contre tous les témoins ?",
+  "apres": "Un musulman répondra que Dieu en sait plus que les témoins. Le débat porte alors sur l'autorité du Coran, venu six siècles plus tard.",
+  "raison": "La réponse musulmane la plus simple et la plus forte n'est dite nulle part, et la question, telle quelle, sonne comme une victoire.",
+  "source": "Cours 10, leçon 4, 10.txt l. 390 et 447",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Où l'on se sépare vraiment »",
+  "avant": "Pour l'islam, le péché est d'abord une désobéissance, que Dieu efface d'un mot.",
+  "apres": "Pour l'islam, le péché est d'abord une désobéissance, que Dieu pardonne à celui qui se repent.",
+  "raison": "« Efface d'un mot » tait le repentir, que l'islam exige : un musulman y lirait une caricature. L'abrégé l'avait dit lui-même plus haut (l. 193).",
+  "source": "Cours 10, leçon 9, 10.txt l. 995 (« à celui qui se repent ») ; Coran 2:37",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3",
+  "avant": "Le nouveau-né n'est coupable d'aucune faute : il naît",
+  "apres": "Le nouveau-né n'est coupable d'aucune faute personnelle : il naît",
+  "raison": "La condition du Catéchisme manque : « aucune faute » ferait croire que le péché originel n'est rien.",
+  "source": "Catéchisme, n. 404-405 ; définition de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3",
+  "avant": "une désobéissance que Dieu efface ; la foi",
+  "apres": "une désobéissance que Dieu pardonne à qui se repent ; la foi",
+  "raison": "Même correction que dans la leçon.",
+  "source": "Voir plus haut",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel",
+  "avant": "<li>Le Christ n'est pas un innocent puni par force : il donne sa vie librement et par amour.</li>",
+  "apres": "<li>Dieu n'a pas puni un innocent à la place des coupables : le Christ donne sa vie librement et par amour.</li>",
+  "raison": "« Puni par force » laisse entendre qu'il est puni, mais de bon gré. La leçon dit qu'il n'est pas puni du tout.",
+  "source": "Cours 10, leçon 9, « La rédemption n'est pas un châtiment transféré »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1",
+  "avant": "Elle ne dit pas que Dieu punit de force un innocent ; elle croit",
+  "apres": "Elle ne dit pas que Dieu punit un innocent à la place des coupables ; elle croit",
+  "raison": "Même raison.",
+  "source": "Voir plus haut",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "des historiens juifs et romains l'ont noté",
+  "apres": "un historien juif et un historien romain l'ont noté",
+  "raison": "L'abrégé en cite un de chaque.",
+  "source": "Leçon 3, « Un fait public »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Comment son texte a été fixé »",
+  "avant": "Dire que « pas une lettre n'a changé » est une affirmation de foi,",
+  "apres": "Les musulmans répondent que des centaines de récitants le savaient par cœur, et que les compagnons de Mahomet ont approuvé cette édition. L'argument compte. Mais dire que « pas une lettre n'a changé » reste une affirmation de foi,",
+  "raison": "La meilleure réponse musulmane, la mémoire des récitants et l'accord des compagnons, manque. C'est la première chose que dira votre ami.",
+  "source": "Cours 11, leçon 3, 11.txt l. 274-279",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère 632",
+  "avant": "D'après le recueil de Bukhârî, le premier calife,",
+  "apres": "D'après le recueil de hadiths de Bukhârî, le plus estimé des sunnites, le premier calife,",
+  "raison": "Bukhârî n'est présenté que dans les mots clés de la leçon 2.",
+  "source": "Cours 12, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Deux questions à poser »",
+  "avant": "Les musulmans y voient la patience de Dieu, qui éduque par étapes, et l'idée est belle. Mais une parole éternelle peut-elle porter des ordres provisoires ? Et le Coran se dit divin parce qu'on n'y trouve pas de contradictions (Coran 4:82) : comment le vérifier, si chaque contradiction devient une abrogation ?",
+  "apres": "Les musulmans y voient la patience de Dieu, qui éduque par étapes : il a voulu de toute éternité qu'une règle ne vaille qu'un temps. L'idée est belle, et elle se tient. Une question demeure. Le Coran se dit divin parce qu'on n'y trouve pas de contradictions (Coran 4:82) : comment le vérifier, si deux règles contraires peuvent toujours s'expliquer par une abrogation ?",
+  "raison": "La question des « ordres provisoires » a une réponse musulmane que le cours juge valable pour les règles. La poser sans la donner n'est pas loyal. Et l'abrogation porte sur des règles, non sur « chaque contradiction ».",
+  "source": "Cours 11, leçon 6, 11.txt l. 578 (« La réponse musulmane se tient pour les règles ») et l. 579",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les versets de combat »",
+  "avant": "On peut le demander à un ami sans hostilité : qui a autorité pour dire que les jihadistes lisent mal ?",
+  "apres": "Si votre ami veut en parler, la question peut se poser sans le mettre en cause : sur quelle autorité s'appuient les savants qui réfutent les jihadistes ?",
+  "raison": "Demander à un ami « qui a autorité pour dire que les jihadistes lisent mal ? » revient à lui demander des comptes, ce que l'encadré interdit deux paragraphes plus bas. La même question, posée du côté de ceux qui réfutent, ne blesse pas.",
+  "source": "Cours 11, leçon 13, 11.txt : la question « n'accuse pas son interlocuteur » et « rend hommage » aux signataires de 2014",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « D'où vient ce que l'on sait »",
+  "avant": "Elle n'en devient pas fausse. Mais il faut",
+  "apres": "Elle n'en devient pas fausse : elle reprend des récits plus anciens, et des savants musulmans ont trié les hadiths d'après la chaîne de ceux qui les ont transmis. Mais il faut",
+  "raison": "La réponse que tout musulman instruit fera (les chaînes de transmission) manque dans la leçon.",
+  "source": "Cours 12, leçon 1, 12.txt l. 58-59 et 77 ; leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte « Le prophète comme Moïse »",
+  "avant": "et Mahomet ressemble à Moïse : chef, législateur, père de famille.",
+  "apres": "et Mahomet ressemblerait à Moïse plus que Jésus : chef, législateur, père de famille.",
+  "raison": "C'est la comparaison avec Jésus qui fait la force de l'argument.",
+  "source": "Cours 10, leçon 6, « L'argument sous sa forme la plus forte »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte « Le prophète comme Moïse »",
+  "avant": "les miracles que des hadiths lui attribuent sont rapportés plus tard.</carte>",
+  "apres": "les miracles que des hadiths lui attribuent sont rapportés plus tard. Pour les Apôtres, ce prophète est Jésus (Actes 3:22-26).</carte>",
+  "raison": "La carte dit qui n'est pas ce prophète et oublie de dire qui il est : le point catholique essentiel manque.",
+  "source": "Actes 3:22-26 ; cours 10, leçon 6, « Comment Israël attendait ce prophète »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte « Le Paraclet »",
+  "avant": "Rien de cela ne convient à un homme venu six siècles plus tard.</carte>",
+  "apres": "Rien de cela ne convient à un homme venu six siècles plus tard, et les disciples ont reçu l'Esprit à la Pentecôte.</carte>",
+  "raison": "L'accomplissement de la promesse manque.",
+  "source": "Actes 2:33 ; cours 10, leçon 7, « La Pentecôte et les autres prétendants »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un modèle pour tous les temps ? »",
+  "avant": "Selon Ibn Ishâq, un chef arabe, à qui Mahomet avait confié la sentence, condamna les hommes à mort, les femmes et les enfants à la captivité ; il parle de six ou sept cents morts, neuf cents selon d'autres, et les historiens discutent ce nombre.",
+  "apres": "Selon Ibn Ishâq, Mahomet confia la sentence au chef d'une tribu arabe qui avait été l'alliée des Qurayza. Celui-ci condamna les hommes à mort, les femmes et les enfants à la captivité. Ibn Ishâq parle de six ou sept cents morts, jusqu'à neuf cents selon d'autres, et les historiens discutent ce nombre.",
+  "raison": "Que l'arbitre vienne des anciens alliés de la tribu est un des arguments principaux des musulmans : le taire fausse le récit.",
+  "source": "Cours 12, leçon 7, 12.txt l. 781 et 802",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un modèle pour tous les temps ? »",
+  "avant": "Les musulmans invoquent la trahison et les usages de l'époque.",
+  "apres": "Les musulmans invoquent la trahison, le choix de l'arbitre et les usages de l'époque. Aucune source extérieure à l'islam ne rapporte l'épisode.",
+  "raison": "Le degré de certitude manque dans la leçon, alors que le corrigé 1 le suppose connu (« sans témoin extérieur »).",
+  "source": "Cours 12, leçon 7, 12.txt l. 795",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un modèle pour tous les temps ? »",
+  "avant": "Ces chrétiens ont agi contre l'exemple du Christ, et on les juge d'après lui.",
+  "apres": "Ces chrétiens ont agi contre l'exemple du Christ, et on les juge d'après lui. On vous rappellera les guerres de Moïse et de Josué : l'Église les honore, sans faire de toute leur conduite une règle, car sa mesure est le Christ.",
+  "raison": "Équité avec la Bible : la question du modèle se retourne aussitôt sur Moïse, que les deux religions reçoivent comme prophète. La réponse du cours manque.",
+  "source": "Cours 12, leçon 7, « L'objection de l'Ancien Testament » (« elle ne propose pas Josué comme modèle »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La question décisive »",
+  "avant": " Mahomet lui-même, le Coran l'invite à demander pardon (Coran 47:19).</p>",
+  "apres": "</p>",
+  "raison": "Cette phrase rabaisse Mahomet sans donner la réponse musulmane (manquements légers, ou parole adressée à la communauté), juste après le conseil de garder pour la fin ce qui blesse. L'argument sur Jésus tient sans elle.",
+  "source": "Cours 12, leçon 10, « La sainteté » : la réponse par l'ʿisma",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La question décisive »",
+  "avant": "Le Coran dit que Dieu aime ceux qui font le bien (Coran 3:134). L'Évangile annonce un amour qui nous précède :",
+  "apres": "L'islam appelle Dieu « le Très-Aimant », et le Coran dit qu'il aime ceux qui font le bien (Coran 3:134). L'Évangile annonce un amour qui précède tout mérite :",
+  "raison": "Tel quel, le texte laisse croire que l'islam ignore l'amour de Dieu. Le cours prend soin de dire le contraire.",
+  "source": "Cours 12, leçon 12, 12.txt l. 1397",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Une personne d'abord »",
+  "avant": "parce qu'il tient à vous, dites-lui que vous lui souhaitez la même chose.",
+  "apres": "parce qu'il tient à vous, remerciez-le, et dites-lui que vous aimeriez de même qu'il connaisse le Christ.",
+  "raison": "« La même chose » se comprend à contresens : on souhaiterait à son ami d'être musulman.",
+  "source": "Cours 12, leçon 12, 12.txt, passage sur Karim",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "et dites-lui que vous lui souhaitez la même chose.",
+  "apres": "et dites-lui que vous aimeriez de même qu'il connaisse le Christ.",
+  "raison": "Même raison.",
+  "source": "Voir plus haut",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Abraham",
+  "avant": "D'après la Genèse, la plus ancienne source sur lui, l'Alliance passe par Isaac (Genèse 17:19).",
+  "apres": "D'après la Genèse, la plus ancienne source sur lui, Dieu bénit Ismaël, mais l'Alliance passe par Isaac (Genèse 17:19-21).",
+  "raison": "La bénédiction d'Ismaël est dans le même passage ; la taire serait injuste envers un musulman.",
+  "source": "Genèse 17:20 ; cours 10, leçon 12, 10.txt l. 1305",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Pourquoi un musulman le pense »",
+  "avant": "descendue mot pour mot sur Mahomet par l'ange Gabriel, entre 610 environ et 632.</definition>",
+  "apres": "descendue mot pour mot sur Mahomet, en arabe Muhammad, par l'ange Gabriel, entre 610 environ et 632.</definition>",
+  "raison": "Le lecteur doit connaître le nom que son ami emploie. Les abrégés 29 et 104 le donnent.",
+  "source": "Abrégés 29 (l. 301) et 104 (l. 171)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Le dilemme »",
+  "avant": "D'autres disent que le Coran est le juge des livres antérieurs ;",
+  "apres": "D'autres disent que le Coran est le juge des livres antérieurs (Coran 5:48) ;",
+  "raison": "La référence manque, alors que ce verset suit de près celui sur lequel repose le dilemme.",
+  "source": "Cours 11, leçon 9, « Le Coran prévaut sur eux »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un par ce qu'il est… »",
+  "avant": "le Fils est engendré, l'Esprit procède.",
+  "apres": "le Fils est engendré, l'Esprit procède de l'un et de l'autre.",
+  "raison": "Sans dire de qui il procède, la relation n'est pas dite, et c'est elle qui distingue l'Esprit.",
+  "source": "Catéchisme, n. 246 ; abrégé 35, l. 329",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Et Marie, et les saints ? »",
+  "avant": "Le musulman y voit du <i>shirk</i>, et rappelle",
+  "apres": "Beaucoup de musulmans y voient du <i>shirk</i>, et rappellent",
+  "raison": "La fin du paragraphe dit elle-même que les musulmans sont divisés là-dessus.",
+  "source": "Cours 10, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, autoévaluation",
+  "avant": "en quel sens Dieu est né et il est mort.",
+  "apres": "en quel sens on dit que Dieu est né et qu'il est mort.",
+  "raison": "Phrase bancale.",
+  "source": "Leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : introduction",
+  "avant": "La deuxième porte sur le Dieu unique et sur Jésus, son Fils. La troisième parle de la croix, de Paul et du salut. La quatrième lit le Coran : son texte, ses récits, ses versets de combat. La cinquième demande ce que l'on sait de Mahomet, si la Bible l'annonce et à quoi l'on reconnaît un prophète.",
+  "apres": "Les deux suivantes parlent du Dieu unique, de Jésus, de la croix et du salut. La quatrième lit le Coran. La cinquième demande ce que l'on sait de Mahomet, et si la Bible l'annonce.",
+  "raison": "Coupe : les titres et les descriptions des leçons disent déjà ce détail.",
+  "source": "CONSIGNE, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 3, objectif 2 (à poser avec les deux suivantes)",
+  "avant": "<li>Répondre à l'idée que Paul aurait inventé le christianisme.</li>\n",
+  "apres": "",
+  "raison": "Coupe : l'exercice sur Paul redit presque mot pour mot les deux paragraphes de la leçon, qui restent. Objectif, exercice et « Je sais » partent ensemble.",
+  "source": "CONSIGNE, « exercice qui double »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 3, exercice 2",
+  "avant": "<exercice nom=\"Remettre Paul à sa place\" niveau=\"2\">« Jésus était un prophète fidèle à la Loi, et Paul en a fait un Dieu. » Dites ce que l'objection a de vrai, puis deux faits qui la contredisent.\n<corrige><p>Paul n'a pas connu Jésus en Galilée, il s'est heurté à Pierre et n'a pas voulu imposer la circoncision aux païens. Mais les responsables de Jérusalem l'ont reconnu comme un des leurs, et ce qu'il transmet est plus ancien que lui : la mort du Christ pour nos péchés, la prière araméenne adressée au Seigneur Jésus. On peut ajouter que les Évangiles montrent la divinité de Jésus sans dépendre de ses lettres.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe liée à la précédente.",
+  "source": "Voir plus haut",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 3, autoévaluation",
+  "avant": "<je-sais exercices=\"2\">Je sais répondre à ceux qui disent que Paul a inventé le christianisme.</je-sais>\n<je-sais exercices=\"3\">Je sais dire ce que l'Église enseigne du péché originel et du rachat.</je-sais>",
+  "apres": "<je-sais exercices=\"2\">Je sais dire ce que l'Église enseigne du péché originel et du rachat.</je-sais>",
+  "raison": "Coupe liée aux deux précédentes : le troisième exercice devient le deuxième.",
+  "source": "Voir plus haut",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 3, fin de « Paul a tout inventé »",
+  "avant": " Et le Coran dit que Dieu a donné la victoire aux disciples de Jésus (Coran 61:14). La seule de leurs communautés qui ait grandi et duré est l'Église de Pierre et de Paul.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : argument secondaire, qu'un musulman conteste aussitôt (les vrais disciples seraient d'autres), et dont la réponse sur les Ébionites reste au cours.",
+  "source": "Cours 10, leçon 5, « Le paradoxe de la thèse »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 4, « sœur d'Aaron »",
+  "avant": "<p>On relève aussi que Marie, mère de Jésus, y est appelée « sœur d'Aaron » (Coran 19:28), comme Miriam, la sœur de Moïse. Selon un hadith, Mahomet répondit déjà à cette objection : on donnait aux enfants les noms des prophètes d'autrefois. C'est un indice, à présenter comme tel.</p>\n",
+  "apres": "",
+  "raison": "Coupe : « un indice » de quoi ? Le lecteur ne le sait pas. Isolé, l'argument est faible, et il manque l'équité du cours, qui rappelle que la Bible a aussi ses anachronismes et que les indices ne valent qu'ensemble.",
+  "source": "Cours 11, leçon 8, « Juger avec mesure »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 5, fin de « À quoi l'on reconnaît un prophète »",
+  "avant": " Le Fils est la Parole même de Dieu : après lui, il n'y a plus de révélation à attendre.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : redit la fin du paragraphe d'avant l'encadré (la Révélation est achevée dans le Christ).",
+  "source": "Même leçon, l. 348",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 5, L'essentiel",
+  "avant": "<li>Sur la vie de Mahomet, on nomme ses sources et l'on pose sans injure la question du modèle.</li>\n",
+  "apres": "",
+  "raison": "Coupe : conseil déjà donné par la leçon, et sixième point d'une liste longue.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 6, tableau, Abraham",
+  "avant": "<tr><td>Abraham</td><td>Ni juif ni chrétien, déjà « soumis » à Dieu, donc musulman (Coran 3:67)</td><td>Le croyant à qui Dieu a fait une promesse, accomplie dans le Christ</td></tr>\n",
+  "apres": "",
+  "raison": "Coupe : le paragraphe qui suit traite Abraham en entier. À poser avec la suivante, qui y garde la référence.",
+  "source": "Même leçon, l. 416",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Abraham (liée à la coupe du tableau)",
+  "avant": "L'islam se présente comme la religion d'Abraham retrouvée, puisqu'il a vécu avant la Torah et l'Évangile. Mais il a vécu",
+  "apres": "L'islam se présente comme la religion d'Abraham retrouvée : il n'était ni juif ni chrétien, dit le Coran (3:67), puisqu'il a vécu avant la Torah et l'Évangile. Mais il a vécu",
+  "raison": "Garde le verset du tableau coupé.",
+  "source": "Coran 3:65-67 ; cours 10, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 6, mots clés",
+  "avant": "<mot terme=\"Taqiyya\">Mot arabe, « précaution » : doctrine, surtout chiite, qui permet de cacher sa foi sous la menace. Elle n'autorise pas à mentir aux non-musulmans.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : l'encadré le dit en entier, et le mot n'est pas à retenir pour lui-même.",
+  "source": "Même leçon, l. 405",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 1, question sur Jérémie",
+  "avant": "<verifie>On vous oppose un prophète de la Bible elle-même : {Jérémie 8:8|Voici que la plume mensongère des scribes en a fait un mensonge.} Que répondez-vous ?<reponse>Jérémie reproche aux scribes de son temps de faire dire à la Loi le contraire de ce qu'elle dit. Le verset suivant l'explique : {Jérémie 8:9|Ils ont rejeté la parole du Seigneur}. Et des faussaires auraient commencé par effacer ce reproche.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : objection juste, mais seconde. Le tableau des manuscrits y répond déjà ; le détail reste au cours. (Si l'on garde la question, remplacer « Et des faussaires auraient » par « Un faussaire aurait d'ailleurs ».)",
+  "source": "Cours 10, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 4, objectif 2 (à poser avec les deux suivantes)",
+  "avant": "<li>Poser les questions que soulèvent l'abrogation et certains récits.</li>\n",
+  "apres": "",
+  "raison": "Coupe : l'exercice 2 redit la fin du paragraphe sur l'abrogation, qui reste. Objectif, exercice et « Je sais » partent ensemble.",
+  "source": "CONSIGNE, « exercice qui double »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 4, exercice 2",
+  "avant": "<exercice nom=\"Répondre au retour\" niveau=\"3\">« Vous aussi, vous avez abrogé la Loi de Moïse : vous mangez du porc et vous n'offrez plus de sacrifices. » Qu'accordez-vous, et en quoi l'accomplissement diffère-t-il de l'abrogation ?\n<corrige><p>On accorde que ces règles n'obligent plus les chrétiens, et que Dieu éduque par étapes. Mais le changement se fait d'une Alliance à l'autre, après des siècles, et les prophètes l'avaient annoncé. Les commandements moraux demeurent, et les sacrifices anciens laissent la place à celui qu'ils annonçaient. Le Coran, lui, est tenu pour une parole éternelle, où une règle en remplace une autre en une vingtaine d'années.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe liée à la précédente.",
+  "source": "Voir plus haut",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "coupe : leçon 4, autoévaluation",
+  "avant": "<je-sais exercices=\"2\">Je sais poser la question de l'abrogation et répondre quand on me la retourne.</je-sais>\n<je-sais exercices=\"3\">Je sais lire les versets",
+  "apres": "<je-sais exercices=\"2\">Je sais lire les versets",
+  "raison": "Coupe liée aux deux précédentes.",
+  "source": "Voir plus haut",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 10, leçon 2, « À retenir »",
+  "avant": "comme l’Alliance de trois.</p></retenir>",
+  "apres": "comme une alliance de trois.</p></retenir>",
+  "raison": "Union de trois êtres, non l'Alliance de Dieu. Erreur relevée par le rédacteur, confirmée.",
+  "source": "L'essentiel de la même leçon, l. 17961",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bloc des Banû Qurayza",
+  "avant": "Ibn Ishâq compte six cents à sept cents victimes, et les historiens discutent le nombre.",
+  "apres": "Ibn Ishâq compte six cents ou sept cents victimes, huit ou neuf cents selon certains, et les historiens discutent le nombre.",
+  "raison": "Nuance relevée par le rédacteur, confirmée.",
+  "source": "Cours 12, leçon 7, 12.txt l. 781",
+  "gravite": "léger"
+ }
+]
