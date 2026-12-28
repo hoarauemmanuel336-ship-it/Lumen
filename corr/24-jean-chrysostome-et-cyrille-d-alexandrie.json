@@ -1,0 +1,443 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'héritage de Théophile (l. 215)",
+  "avant": "et saisir leurs biens. Puis, selon Socrate, des Juifs tuent de nuit des chrétiens attirés dans un guet-apens. Le lendemain,",
+  "apres": "et saisir leurs biens. Un conflit oppose ensuite chrétiens et Juifs ; on le connaît presque uniquement par Socrate. Après de premiers heurts, Cyrille menace les chefs de la communauté juive, puis des Juifs tuent de nuit des chrétiens attirés dans un guet-apens. Le lendemain,",
+  "raison": "Le récit commençait par le crime des Juifs et taisait la menace de Cyrille qui le précède ; il ne disait pas non plus que l'on dépend ici d'un seul témoin.",
+  "source": "24/09.txt, l. 111 et 115",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'héritage de Théophile (l. 215)",
+  "avant": "et Cyrille veut l'honorer comme un martyr.</p>",
+  "apres": "et Cyrille veut l'honorer comme un martyr, avant de laisser l'affaire s'oublier.</p>",
+  "raison": "Socrate ajoute que Cyrille y renonça peu à peu : le dire est juste envers lui.",
+  "source": "24/09.txt, l. 117",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Ce que l'Église honore (l. 231)",
+  "avant": "le lutteur des débuts saura, vingt ans plus tard,",
+  "apres": "le lutteur des débuts saura, près de vingt ans plus tard,",
+  "raison": "De 415 à 433, il y a dix-huit ans.",
+  "source": "24/09.txt, leçons 2 et 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Des pages que l'Église rejette (l. 159)",
+  "avant": "comme si les sacrements ne leur suffisaient pas.</p>",
+  "apres": "comme si, leur reproche-t-il, les sacrements ne suffisaient pas.</p>",
+  "raison": "C'est la lecture que Jean fait de leur conduite, non un fait.",
+  "source": "24/08.txt, l. 897 et 937",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Des pages que l'Église rejette (l. 163)",
+  "avant": "Elles ont été recopiées pendant des siècles pour justifier le mépris des Juifs.",
+  "apres": "Pendant des siècles, on les a recopiées et citées, et des prédicateurs y ont trouvé de quoi justifier le mépris des Juifs.",
+  "raison": "Les copistes ne recopiaient pas ces homélies dans ce but : ce sont des prédicateurs et des polémistes qui en ont tiré cette justification.",
+  "source": "24/08.txt, leçon 10, « Une postérité douloureuse »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Avec l'Église (l. 166)",
+  "avant": "On ne doit pas les présenter comme rejetés ou maudits par Dieu. L'Église déplore toute haine et toute persécution dont ils ont été l'objet, à toute époque et par quiconque.</p>",
+  "apres": "On ne doit pas les présenter comme rejetés ou maudits par Dieu, comme si l'Écriture l'enseignait. L'Église déplore les haines, les persécutions et l'antisémitisme dont ils ont été l'objet, à toute époque et par quiconque. Le 12 mars 2000, Jean-Paul II a demandé pardon à Dieu, notamment pour les péchés commis contre le peuple d'Israël.</p>",
+  "raison": "Trois manques : la précision du concile sur l'Écriture, le mot « antisémitisme », que le concile emploie, et la demande de pardon de l'Église, que la consigne veut voir dite pour une page noire.",
+  "source": "Nostra aetate 4 ; 24/08.txt, l. 912 et suivantes ; 30/03.txt, l. 1194 ; présentation de la Journée du pardon, vatican.va",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Avec l'Église (l. 167)",
+  "avant": "Le concile s'appuie sur saint Paul, l'Apôtre que Jean aimait plus que tout autre. Paul écrit des Juifs qui n'ont pas reçu l'Évangile :",
+  "apres": "Le concile s'appuie sur saint Paul, que Jean admirait tant. Paul constate que beaucoup de Juifs s'opposent à l'Évangile, puis il ajoute :",
+  "raison": "La citation commence au milieu du verset, dont le début dit « selon l'Évangile, ils sont ennemis de Dieu ». Le lecteur qui touche la référence le verra : autant l'annoncer. « Plus que tout autre » n'est pas dans le cours.",
+  "source": "Romains 11:28 ; 24/08.txt, l. 720 et leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Éphèse, puis la paix (l. 295)",
+  "avant": "ouvre l'assemblée sans eux, malgré",
+  "apres": "ouvre l'assemblée sans eux et sans les envoyés de Rome, encore en route, malgré",
+  "raison": "L'absence des légats compte pour juger la manière, et le texte la laissait deviner.",
+  "source": "24/09.txt, leçon 6, « Le 22 juin 431 »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Éphèse, puis la paix (l. 295)",
+  "avant": "réunit quarante-trois évêques et dépose Cyrille. En juillet,",
+  "apres": "réunit quarante-trois évêques et dépose Cyrille. Il ne défend pas la doctrine de Nestorius, à qui il avait lui-même conseillé d'accepter le titre de Mère de Dieu ; il conteste la hâte de Cyrille et ses douze propositions. L'Église n'a pas reçu cette assemblée. En juillet,",
+  "raison": "Sans cela, Jean d'Antioche passe pour un nestorien, et la paix de 433 ne se comprend plus. Le sort du contre-concile manquait aussi.",
+  "source": "24/09.txt, leçon 5 (début et « La colère d'Antioche ») et leçon 6, « Le contre-concile »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Éphèse, puis la paix (l. 296)",
+  "avant": "Il fit aussi porter à la cour des présents considérables pour gagner des appuis.",
+  "apres": "En 432, il fit aussi porter à la cour des présents considérables pour gagner des appuis.",
+  "raison": "Les présents datent de l'année qui suit le concile ; placés ici sans date, ils semblaient avoir pesé sur son issue.",
+  "source": "24/09.txt, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Éphèse, puis la paix (l. 298)",
+  "avant": "<p>Nestorius, lui, est exilé en 435. Il écrit sa défense dans une oasis d'Égypte et meurt vers 450. Il voulait garder l'humanité du Christ et la grandeur de Dieu. L'Église a condamné une doctrine qui, pour les garder, divisait le Christ en deux.</p>",
+  "apres": "<p>Nestorius, lui, est exilé en 435. Dans une oasis d'Égypte, il écrit sa défense, où il se plaint d'avoir été mal compris, et meurt vers 450. Il voulait garder l'humanité du Christ et la grandeur de Dieu, et il se peut qu'il ait pensé plus juste qu'il ne parlait. L'Église a jugé la doctrine qu'il prêchait, qui divisait le Christ en deux. L'Église assyrienne de l'Orient, qui l'honore, a signé avec Rome en 1994 une déclaration où les deux Églises reconnaissent confesser la même foi au Christ, vrai Dieu et vrai homme.</p>",
+  "raison": "Justice envers Nestorius et envers les chrétiens qui l'honorent : les cours disent le débat sur l'homme, distinguent l'homme de la doctrine jugée et signalent la déclaration de 1994.",
+  "source": "22/05.txt, l. 834 ; 04/03.txt, l. 694 ; 24/09.txt, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Une lettre pour règle (l. 290)",
+  "avant": "le sujet, celui dont on répond à la question « qui ? ».</definition>",
+  "apres": "le sujet, celui que l'on nomme quand on demande « qui ? ».</definition>",
+  "raison": "Phrase incorrecte, dans la définition la plus difficile de la leçon.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1 (l. 316)",
+  "avant": "Dis donc Mère de Jésus, et n'en parlons plus. » Que répondez-vous à cet ami ?",
+  "apres": "Dis donc Mère de Jésus, et n'en parlons plus. » Nestorius parlait à peu près ainsi : que craignait-il ? Et que répondez-vous à cet ami ?",
+  "raison": "L'objectif demande d'exposer les raisons de Nestorius, et l'exercice ne les demandait pas.",
+  "source": "consigne, « chaque objectif doit être vraiment éprouvé »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1 (l. 317)",
+  "avant": "<corrige><p>« Tu as raison sur un point,",
+  "apres": "<corrige><p>Nestorius craignait qu'on fasse de Marie une déesse, et qu'en disant le Fils de Dieu né et souffrant on donne raison aux ariens, qui l'abaissaient. À l'ami : « Tu as raison sur un point,",
+  "raison": "Accord avec la question complétée.",
+  "source": "24/09.txt, leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Un seul à qui tout arrive (l. 347)",
+  "avant": "De même, la divinité habite l'humanité sans l'anéantir.",
+  "apres": "De même, le Fils de Dieu prend notre humanité sans l'anéantir.",
+  "raison": "L'exercice 2 de la leçon 5 vient de rejeter « Dieu est venu habiter dans un homme » : « habite » donne à un novice le langage même de l'erreur.",
+  "source": "24/09.txt, leçon 9, « Des images pour approcher le mystère »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Un seul à qui tout arrive (l. 349)",
+  "avant": "<attention><p>On attribue tout à la personne, et jamais les propriétés d'une nature à l'autre. « Le Fils de Dieu est mort selon la chair » est juste. « La divinité est morte » est faux.</p></attention>",
+  "apres": "<attention><p>On peut donc dire que Dieu est mort sur la croix, si l'on entend : le Fils de Dieu, qui est Dieu, est mort selon la chair, sa divinité restant vivante. Mais on attribue tout à la personne, et jamais les propriétés d'une nature à l'autre : « La divinité est morte » est faux.</p></attention>",
+  "raison": "La question qui ouvre la leçon ne recevait pas de réponse directe.",
+  "source": "24/09.txt, fin de la leçon 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Un mot, deux sens (l. 364)",
+  "avant": "<p>Une partie de l'Orient n'a pas reçu Chalcédoine, où elle craignait un retour à Nestorius. Ces Églises, copte, syriaque, arménienne et éthiopienne entre autres, gardent la formule au sens de Cyrille et rejettent Eutychès. Les dialogues du XXe siècle ont reconnu qu'elles confessent, sous d'autres mots, la même foi que Rome en Jésus-Christ, vrai Dieu et vrai homme.</p>",
+  "apres": "<p>Une partie de l'Orient n'a pas reçu Chalcédoine, où elle craignait un retour à Nestorius. On appelle ces Églises orthodoxes orientales : copte, syriaque, arménienne et éthiopienne, entre autres. Elles gardent la formule au sens de Cyrille et rejettent Eutychès. Les Églises orthodoxes de tradition byzantine, elles, ont reçu ce concile. Au XXe siècle, les dialogues de Rome avec les Églises orthodoxes orientales ont reconnu que des deux côtés on confesse, sous des mots différents, la même foi en Jésus-Christ, vrai Dieu et vrai homme.</p>",
+  "raison": "Le nom de ces Églises ne paraissait que dans les mots clés, et le lecteur les confondait avec les orthodoxes byzantins, nommés à la leçon 2.",
+  "source": "24/09.txt, leçon 10, « Les malentendus », et leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Justice rendue (l. 103)",
+  "avant": "Cyrille, devenu évêque d'Alexandrie, a longtemps résisté.",
+  "apres": "Cyrille, devenu évêque d'Alexandrie, a d'abord résisté.",
+  "raison": "Le cours dit qu'il s'y résolut « quelques années après son élection ».",
+  "source": "24/09.txt, l. 29",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Le synode du Chêne (l. 94)",
+  "avant": "En juin, il part pour l'exil, en secret, afin d'éviter un massacre.",
+  "apres": "En juin, l'empereur ordonne l'exil. Jean sort en secret de sa cathédrale pour éviter un massacre.",
+  "raison": "Il quitta la cathédrale en secret, puis partit sous la garde des soldats.",
+  "source": "24/08.txt, leçon 5, « La seconde crise »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Le carême de 387 (l. 32)",
+  "avant": "celui de remettre les péchés. Il dit aussi sa limite.",
+  "apres": "celui de remettre les péchés au nom de Dieu. Il dit aussi sa limite.",
+  "raison": "Condition de doctrine : le prêtre pardonne au nom de Dieu.",
+  "source": "24/08.txt, leçon 2, « À retenir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Je ne suis pas moine » (l. 37)",
+  "avant": " Il s'arrête aussi sur un seul mot : Jésus fait dire « notre Père », et non « mon Père ». Chacun apprend ainsi à prier pour tous, et le roi s'y trouve à égalité avec le pauvre.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : second exemple, hors du sujet de la partie.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés (l. 59)",
+  "avant": "<mot terme=\"Anoméens\">Ariens extrêmes, qui disaient le Fils dissemblable du Père et prétendaient connaître l'essence de Dieu.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : déjà défini dans le texte, et le mot ne revient plus.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Dans la capitale (l. 88)",
+  "avant": "Il dépose des clercs indignes, renvoie dans leurs monastères les moines qui vivent des largesses des riches, et reproche au luxe",
+  "apres": "Il dépose des clercs indignes et reproche au luxe",
+  "raison": "Coupe : troisième exemple de réforme.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, repères (l. 105)",
+  "avant": "<repere titre=\"1568\">Le pape Pie V le reconnaît parmi les quatre grands docteurs de l'Orient.</repere>\n",
+  "apres": "",
+  "raison": "Coupe : date secondaire ; l'introduction dit déjà qu'il est docteur.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Justice rendue (l. 108)",
+  "avant": " Elle s'adresse à un « Dieu ineffable, inconcevable, invisible, insaisissable ».</p>",
+  "apres": "</p>",
+  "raison": "Coupe : détail qui reste au cours.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés (l. 119)",
+  "avant": "<mot terme=\"Synode du Chêne\">Assemblée d'évêques réunie par Théophile d'Alexandrie en 403, près de Chalcédoine, qui déposa Jean Chrysostome.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le paragraphe et le premier essentiel.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, titre et description (l. 136)",
+  "avant": "desc=\"Le Christ dans le pauvre, la maison, et les homélies contre les judaïsants.\"",
+  "apres": "desc=\"Le Christ dans le pauvre, l'usage des biens, et les homélies contre les judaïsants.\"",
+  "raison": "Accord avec la coupe sur la maison.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Les biens et la maison (l. 156)",
+  "avant": "<p>Ce qui commence à l'autel arrive aussi jusqu'à la maison. Jean, ancien moine, défend la beauté du mariage. Il en donne la mesure avec saint Paul : {Éphésiens 5:25|Maris, aimez votre femme comme le Christ a aimé l’Église : il s’est livré lui-même pour elle}. « Une maison est une petite Église », dit-il, car on y prie, on y lit l'Écriture, on y apprend la charité. Le concile Vatican II a repris l'idée en appelant la famille « Église domestique » (<i>Lumen gentium</i> 11).</p>",
+  "apres": "<p>La famille y a sa part. « Une maison est une petite Église », dit Jean : on y prie, on y lit l'Écriture, on y apprend la charité. Le concile Vatican II a repris l'idée en appelant la famille « Église domestique » (<i>Lumen gentium</i> 11).</p>",
+  "raison": "Coupe : aucun objectif ni exercice ne porte sur le mariage ; l'idée que l'Église a reprise suffit.",
+  "source": "24/08.txt, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel (l. 176)",
+  "avant": "<li>La maison chrétienne est une petite Église, où l'on prie et où l'on apprend la charité.</li>\n",
+  "apres": "",
+  "raison": "Coupe : point secondaire, qu'aucun objectif n'éprouve.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Avec l'Église (l. 168)",
+  "avant": "La sainteté ne rend pas infaillible. Ailleurs, Jean prête à Marie une certaine vanité, alors que l'Église enseigne qu'elle a été préservée de tout péché. On reçoit",
+  "apres": "La sainteté ne rend pas infaillible. On reçoit",
+  "raison": "Coupe : second exemple, jeté sans explication, qui détourne du sujet.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Avec l'Église (l. 169)",
+  "avant": "<verifie>On appelle souvent ces textes homélies « contre les judaïsants ». Ce titre règle-t-il la question ?<reponse>Il dit mieux à qui Jean parle, des chrétiens. Mais les attaques les plus dures visent les Juifs eux-mêmes, et aucun titre ne doit le cacher.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : le texte a déjà dit que Jean s'adresse à des chrétiens et qu'il attaque aussi les Juifs eux-mêmes.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés (l. 183)",
+  "avant": "<mot terme=\"Invective\">Genre de discours antique qui accumule reproches et exagérations contre une personne ou un groupe.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : défini dans la leçon, presque mot pour mot.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés (l. 185)",
+  "avant": "<mot terme=\"Nostra aetate\">Déclaration du concile Vatican II (1965) sur les religions non chrétiennes, dont le numéro 4 traite du peuple juif.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : présenté dans le texte et dans l'essentiel.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Ce que l'Église honore (l. 229)",
+  "avant": " Saint Jacques écrit aussi : {Jacques 1:20|la colère de l’homme n’accomplit pas la justice de Dieu}.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : second verset qui redit le premier.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés (l. 244)",
+  "avant": "<mot terme=\"Canonisation\">Acte par lequel l'Église déclare qu'un homme est auprès de Dieu et propose ses vertus en exemple, sans déclarer bon chacun de ses actes.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : défini dans la leçon et repris dans l'essentiel.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Éphèse, puis la paix (l. 297)",
+  "avant": " Sa lettre s'ouvre sur un cri de psaume : {Psaume 96:11|Que les cieux se réjouissent, que la terre exulte !}</p>",
+  "apres": "</p>",
+  "raison": "Coupe : ornement ; le cours garde la lettre.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Éphèse, puis la paix (l. 299)",
+  "avant": "<verifie>Qui a cédé en 433 ?<reponse>Chacun a cédé sur les mots, et aucun sur la foi. Antioche confesse la Mère de Dieu et accepte la déposition de Nestorius. Cyrille accepte de parler de deux natures dès qu'il lit « un seul Christ ».</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : redit le paragraphe sur 433, avec une réponse un peu fausse : accepter la déposition de Nestorius n'est pas « céder sur les mots ».",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés (l. 311)",
+  "avant": "<mot terme=\"Nestorius\">Évêque de Constantinople à partir de 428, qui refusa le titre de Mère de Dieu ; déposé à Éphèse en 431, il mourut en exil vers 450.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : toute la leçon le présente.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés (l. 313)",
+  "avant": "<mot terme=\"Formule d'union\">Confession de foi venue d'Antioche et acceptée par Cyrille en 433 : un seul Christ, Dieu parfait et homme parfait, union de deux natures sans confusion, la Vierge Mère de Dieu.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : défini dans le texte et repris mot pour mot dans l'essentiel.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Une chair qui donne la vie (l. 368)",
+  "avant": "<p>Cyrille a aussi défendu la Trinité contre les derniers ariens, répondu aux attaques de l'empereur Julien, revenu au paganisme, et surtout commenté l'Écriture. Devant la parole",
+  "apres": "<p>Cyrille a surtout commenté l'Écriture. Devant la parole",
+  "raison": "Coupe : liste d'œuvres sans suite dans la leçon.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Une chair qui donne la vie (l. 370)",
+  "avant": "<p>Elle fait aussi de nous un seul corps, avec le Christ et entre nous. Saint Paul le disait déjà : {1 Corinthiens 10:17|Puisqu’il y a un seul pain, à plusieurs nous ne sommes qu’un seul corps, car tous nous avons part à ce pain unique.}</p>",
+  "apres": "<p>Reçue dans la communion, cette chair fait aussi de nous un seul corps, avec le Christ et entre nous.</p>",
+  "raison": "Coupe : le verset redit la phrase, et rien ne s'y appuie ensuite.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Le sceau des Pères (l. 373)",
+  "avant": " Elle ne canonise ni les violences de ses débuts, ni ses procédés à Éphèse.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : déjà dit aux leçons 4 et 5.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3 (l. 414 à 416)",
+  "avant": "<exercice nom=\"Recevoir un saint\" niveau=\"3\" lecons=\"3 4 6\">Un ami vous dit : « L'un a insulté les Juifs, l'autre les a chassés de sa ville. Pourquoi les écouter encore ? » Répondez-lui sans rien cacher.\n<corrige><p>Par exemple : « Ce que tu dis est vrai, et ce sont des fautes. L'Église enseigne aujourd'hui que les Juifs restent aimés de Dieu et rejette toute haine contre eux. En les appelant saints, elle ne dit pas que tout ce qu'ils ont fait était bon. Elle reçoit de Jean l'amour du Christ dans le pauvre, et de Cyrille la foi en un seul Christ, né de Marie. Le même Évangile qu'ils nous ont transmis permet de juger leurs fautes. »</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : double l'exercice 2 de la leçon 3 et l'exercice 2 de la leçon 4 ; un bilan de deux exercices suffit pour deux cours. S'il reste, « En les appelant saints » se lit des Juifs : écrire « En appelant saints Jean et Cyrille ».",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 8, leçon 5, « Deux ennemis »",
+  "avant": "L’Alliance de Théophile, qui veut se venger, et d’Eudoxie",
+  "apres": "L’alliance de Théophile, qui veut se venger, et d’Eudoxie",
+  "raison": "La majuscule est réservée à l'Alliance que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 8, leçon 5, L'essentiel",
+  "avant": "abattu par l’Alliance de Théophile d’Alexandrie",
+  "apres": "abattu par l’alliance de Théophile d’Alexandrie",
+  "raison": "Même raison.",
+  "source": "documentation/cours.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, frise des rencontres",
+  "avant": "<div class=\"kx-y\">v. 410</div>",
+  "apres": "<div class=\"kx-y\">années 410</div>",
+  "raison": "Cyrille n'est évêque qu'en octobre 412 : il n'a pu résister puis céder vers 410.",
+  "source": "24/09.txt, leçon 1 ; 24/08.txt, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, route de Jean",
+  "avant": "<div class=\"jv-y\">410 · 438</div>",
+  "apres": "<div class=\"jv-y\">années 410 · 438</div>",
+  "raison": "Même raison ; le titre de la case dit déjà « années 410 et 438 ».",
+  "source": "24/08.txt, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, lettres festales",
+  "avant": "qu’il appelle pour la première fois en public Marie Mère de Dieu, contre Nestorius.</p>",
+  "apres": "qu’il appelle Marie Mère de Dieu, sans nommer Nestorius.</p>",
+  "raison": "Le cours ne dit pas « pour la première fois » et précise que la lettre ne nomme personne.",
+  "source": "24/09.txt, leçon 3, « Cyrille entre dans la querelle »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "diagramme, Églises orthodoxes orientales",
+  "avant": "Le dialogue de notre temps a montré combien leur foi au Christ est proche de celle de l’Église catholique.</p>",
+  "apres": "Au XXe siècle, leurs dialogues avec l’Église catholique ont reconnu des deux côtés, sous des mots différents, la même foi au Christ.</p>",
+  "raison": "Le cours dit « la même foi », non une foi proche.",
+  "source": "24/09.txt, leçon 10, « Les malentendus »",
+  "gravite": "léger"
+ }
+]

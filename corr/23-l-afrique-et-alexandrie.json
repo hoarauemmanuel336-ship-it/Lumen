@@ -1,0 +1,236 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Deux hypothèses »",
+  "avant": "{Matthieu 25:46|ceux-ci au châtiment éternel, et les justes à la vie éternelle}.</p>",
+  "apres": "{Matthieu 25:46|ceux-ci au châtiment éternel, et les justes à la vie éternelle}. L'Église lit donc autrement la parole de Paul : Dieu sera tout en tous ceux qui l'auront accueilli.</p>",
+  "raison": "Le tableau pose la question à partir de 1 Corinthiens 15:28 et ne dit jamais comment l'Église lit ce verset. Le lecteur reste avec un verset qui paraît appuyer l'apocatastase.",
+  "source": "cours/23/18.txt, leçon 7, « Le jugement de l'Église »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Un Fils sans commencement »",
+  "avant": "{Jean 14:28|le Père est plus grand que moi}. La foi de l'Église n'avait pas encore ses mots précis.",
+  "apres": "{Jean 14:28|le Père est plus grand que moi}. La foi de l'Église n'avait pas encore ses mots précis. Les Pères expliqueront plus tard que Jésus parle là comme homme, ou qu'il nomme le Père comme son origine, sans être moins Dieu que lui.",
+  "raison": "Le verset est cité à l'appui d'une formule que l'Église a dépassée, sans la lecture catholique : le novice peut croire que Jésus se dit inférieur dans sa divinité.",
+  "source": "cours/23/18.txt, leçon 5, corrigé « Plus grand que moi »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "L'homme a voulu rester dans la foi de l'Église et a souffert pour elle. Il a proposé, sur des points qu'il croyait ouverts, des hypothèses que l'Église a jugées fausses.",
+  "apres": "L'homme a voulu rester dans la foi de l'Église et a souffert pour elle. Il a proposé, sur des points qu'il croyait ouverts, des hypothèses que l'Église a jugées fausses trois siècles plus tard. Il ne s'est donc pas obstiné contre elle, comme le fait un hérétique au sens strict.",
+  "raison": "La question est « Origène était-il un hérétique ? » et le corrigé n'y répond pas. L'abrégé a défini l'hérésie comme un refus obstiné (leçon 2) : la réponse des cours s'appuie sur ce mot.",
+  "source": "cours/23/18.txt, corrigés l. 554 et l. 1122 ; Catéchisme, n. 2089",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Hors de l'Église »",
+  "avant": "Il ne traite pas du sort des païens qui n'ont pas entendu l'Évangile.</p>",
+  "apres": "Il ne traite pas du sort des païens qui n'ont pas entendu l'Évangile, ni des chrétiens nés plus tard dans une communauté séparée.</p>",
+  "raison": "Une condition du cours est perdue : la rudesse de Cyprien vise ceux qui ont rompu eux-mêmes.",
+  "source": "cours/23/14.txt, l. 440 et l. 590",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "Elle n'exclut pas ceux qui l'ignorent sans faute et cherchent Dieu sincèrement.",
+  "apres": "Elle n'exclut pas ceux qui l'ignorent sans faute et cherchent Dieu sincèrement, ni ceux qui sont nés dans une communauté séparée sans avoir voulu la rupture.",
+  "raison": "Le collègue parle de « tous ceux qui ne sont pas catholiques » : le corrigé ne dit rien des protestants ni des orthodoxes, à qui l'on pense d'abord.",
+  "source": "cours/23/14.txt, l. 440, 590, 788 ; Catéchisme, n. 818 et 819",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, à retenir",
+  "avant": "<retenir>Hippolyte a rompu, puis il est revenu ;",
+  "apres": "<retenir>Hippolyte, très probablement, a rompu, puis il est revenu ;",
+  "raison": "Le degré de certitude se perd : le tableau de la même leçon range la communauté séparée dans le « très probable ».",
+  "source": "cours/23/19.txt, leçons 5 et 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, l'essentiel",
+  "avant": "Hippolyte défend la distinction du Père et du Fils, mais il se sépare du pape Calliste, qu'il juge trop indulgent.",
+  "apres": "Hippolyte défend la distinction du Père et du Fils ; très probablement, il se sépare du pape Calliste, qu'il juge trop indulgent.",
+  "raison": "Même perte du degré de certitude.",
+  "source": "cours/23/19.txt, leçons 5 et 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau des degrés",
+  "avant": "<td>Son titre de « premier antipape », l'auteur de la <i>Réfutation de toutes les hérésies</i>, qui raconte le conflit, et celui de la <i>Tradition apostolique</i>.</td>",
+  "apres": "<td>Son titre de « premier antipape » ; l'auteur exact de la <i>Réfutation de toutes les hérésies</i>, qui raconte le conflit et vient de lui ou de son entourage ; celui de la <i>Tradition apostolique</i>.</td>",
+  "raison": "L'encadré Attention dit le livre « très probablement » d'Hippolyte, le tableau dit son auteur « discuté » : on voyait mal comment le conflit, connu par ce seul livre, pouvait être très probable.",
+  "source": "cours/23/19.txt, l. 1201 et l. 1234",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « L'exil et le retour »",
+  "avant": "Au siècle suivant, le pape Damase rapporte ce qu'on disait encore : avant de mourir, Hippolyte avait renvoyé les siens à la foi catholique.",
+  "apres": "Au siècle suivant, le pape Damase rapporte ce qu'on disait encore, en rattachant par erreur Hippolyte au schisme de Novatien : avant de mourir, il avait renvoyé les siens à la foi catholique.",
+  "raison": "Ce témoignage tardif contient un anachronisme que le cours signale chaque fois ; sans lui, Damase paraît plus sûr qu'il n'est.",
+  "source": "cours/23/19.txt, leçon 6, l. 558 à 573",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « La querelle du baptême »",
+  "avant": "L'Église a donné raison à Rome. Saint Augustin en explique la raison :",
+  "apres": "L'Église a donné raison à Rome, dès le concile d'Arles, en 314. Saint Augustin explique pourquoi :",
+  "raison": "La leçon répète que l'Église n'avait « pas encore tranché » sans dire quand elle a commencé à le faire ; et « raison » revenait deux fois.",
+  "source": "cours/23/14.txt, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Cyprien, témoin de Pierre et martyr »",
+  "avant": "le juge lit la sentence de mort. Il répond : « Grâces à Dieu. »</p>",
+  "apres": "le juge lit la sentence de mort. Cyprien répond : « Grâces à Dieu », et il est décapité.</p>",
+  "raison": "« Il » désignait le juge, et la leçon ne disait pas que Cyprien meurt.",
+  "source": "cours/23/14.txt, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un évêque dans la tempête »",
+  "avant": "Il lit chaque jour Tertullien, qu'il appelle « le maître », sans jamais le nommer dans ses écrits.",
+  "apres": "Selon saint Jérôme, il lit chaque jour Tertullien, qu'il appelle « le maître » ; il ne le nomme jamais dans ses écrits.",
+  "raison": "C'est une anecdote de saint Jérôme, écrite un siècle et demi plus tard, dont le cours ne garantit pas chaque détail.",
+  "source": "cours/23/13.txt, leçon 12, l. 1085 à 1088 et l. 1129",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « L'avocat des chrétiens »",
+  "avant": "Contre ceux qui refusaient au Christ un vrai corps, il écrit que « la chair est le pivot du salut »",
+  "apres": "Contre ceux qui refusaient au Christ un vrai corps et au nôtre la résurrection, il écrit que « la chair est le pivot du salut »",
+  "raison": "La phrase vient de La Résurrection de la chair, qui défend notre corps, et non du traité sur la chair du Christ. La suite (« ce corps ressuscitera ») s'explique mieux.",
+  "source": "cours/23/13.txt, leçon 8, l. 710 à 731",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3",
+  "avant": "la liberté religieuse est fondée sur la dignité de la personne.",
+  "apres": "la liberté religieuse est fondée sur la dignité de la personne, qui doit chercher la vérité et y adhérer librement.",
+  "raison": "La condition posée par le cours est tombée : sans elle, la liberté religieuse peut se lire comme une indifférence à la vérité.",
+  "source": "cours/23/15.txt, l. 734 ; Dignitatis humanae, n. 1 et 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Deux hypothèses »",
+  "avant": "Deux de ses recherches ont été rejetées.",
+  "apres": "Deux surtout ont été rejetées.",
+  "raison": "La liste paraissait fermée. L'édit de 543 vise aussi, par exemple, la préexistence de l'âme du Christ et l'âme des astres.",
+  "source": "cours/23/18.txt, leçon 11, l. 947",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Condamné après sa mort »",
+  "avant": "plusieurs formules condamnées ne se retrouvent pas dans les écrits d'Origène.",
+  "apres": "plusieurs formules condamnées ne se retrouvent pas dans ce qui nous reste d'Origène.",
+  "raison": "Une grande part de son œuvre est perdue : le cours limite l'affirmation à ce qui reste.",
+  "source": "cours/23/18.txt, leçon 11, l. 948",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1",
+  "avant": "Origène a-t-il été martyr ? Et pourquoi a-t-il quitté Alexandrie pour Césarée ?\n<corrige><p>Il est confesseur : torturé sous Dèce en 250, il n'a pas renié, mais il est mort libre, vers 254. Son père, lui, est mort martyr. Il a quitté Alexandrie",
+  "apres": "Résumez la vie d'Origène dans ses deux villes. A-t-il été martyr ? Et pourquoi a-t-il quitté Alexandrie pour Césarée ?\n<corrige><p>À Alexandrie, ce fils de martyr dirige dès dix-huit ans l'école où l'on enseigne la foi. À Césarée, il enseigne, prêche et écrit plus de vingt ans. Il est confesseur, et non martyr : torturé sous Dèce en 250, il n'a pas renié, mais il est mort libre, vers 254. Il a quitté Alexandrie",
+  "raison": "L'objectif et le « Je sais… » demandent de raconter sa vie « dans ses grandes étapes » ; l'exercice n'en éprouvait que deux points.",
+  "source": "leçon 5 de l'abrégé ; cours/23/17.txt, leçons 1 à 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "introduction",
+  "avant": "Entre cette date et le concile de Nicée, en 325,",
+  "apres": "Entre cette date et le concile de Nicée, première assemblée des évêques de toute l'Église, en 325,",
+  "raison": "Le concile de Nicée sert de repère dans quatre leçons et n'est présenté nulle part.",
+  "source": "diagramme de la paire, notice « Le concile de Nicée »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Croire, connaître, aimer »",
+  "avant": "Il emprunte aux stoïciens un sage que rien n'émeut,",
+  "apres": "Il emprunte aux stoïciens, une école de philosophes, un sage que rien n'émeut,",
+  "raison": "Terme employé sans être présenté.",
+  "source": "cours/23/16.txt, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Condamné après sa mort »",
+  "avant": "<verifie>La sentence de l'évêque Démétrius, vers 231, est-elle déjà une condamnation de sa doctrine ?<reponse>Non. Elle punit une ordination irrégulière. Les condamnations doctrinales viennent bien après sa mort.</reponse></verifie>",
+  "apres": "",
+  "raison": "Suppression : la leçon 5 le dit déjà deux fois (repère de 231 et corrigé 1). Elle compense les additions.",
+  "source": "leçon 5 de l'abrégé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 13, leçon 6, à retenir",
+  "avant": "il contient deux opinions que l’Église n’a pas retenues : le refus du baptême des hérétiques et le délai conseillé pour les petits enfants.",
+  "apres": "il contient trois opinions que l’Église n’a pas retenues : le refus du baptême des hérétiques, le délai conseillé pour les petits enfants et l’interdiction faite aux femmes de baptiser, même en cas de nécessité.",
+  "raison": "La même leçon dit que l'Église n'a pas retenu non plus cette interdiction ; le diagramme compte trois avis.",
+  "source": "contenus/23.html, l. 15827",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 13, leçon 6, l'essentiel",
+  "avant": "Deux opinions de ce traité n’ont pas été retenues : la nullité du baptême des hérétiques et le délai du baptême des petits enfants.",
+  "apres": "Trois opinions de ce traité n’ont pas été retenues : la nullité du baptême des hérétiques, le délai du baptême des petits enfants et l’interdiction faite aux femmes de baptiser en cas de nécessité.",
+  "raison": "Même raison.",
+  "source": "contenus/23.html, l. 15827",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 13, leçon 6, corrigé « Ce qui est resté, ce qui est tombé »",
+  "avant": "le conseil de différer le baptême des petits enfants, que l’Église n’a pas suivi. Ce second conseil montre d’ailleurs que le baptême des enfants se pratiquait déjà.",
+  "apres": "le conseil de différer le baptême des petits enfants, que l’Église n’a pas suivi ; l’interdiction faite aux femmes de baptiser, même en cas de nécessité. Le conseil sur les petits enfants montre d’ailleurs que leur baptême se pratiquait déjà.",
+  "raison": "Même oubli, à un troisième endroit que le rédacteur n'avait pas relevé.",
+  "source": "contenus/23.html, l. 15827 et l. 15880",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 13, introduction",
+  "avant": "à Carthage, un avocat converti écrit en latin",
+  "apres": "à Carthage, un orateur converti, familier du droit, écrit en latin",
+  "raison": "La leçon 1 du même cours range le métier d'avocat parmi les hypothèses.",
+  "source": "cours/23/13.txt, leçon 1, Attention et corrigé l. 89",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 18, introduction",
+  "avant": "Origène, mort à Tyr vers 254 des suites des tortures subies pendant la persécution de Dèce, a été",
+  "apres": "Origène, mort à Tyr vers 254, après avoir été torturé pendant la persécution de Dèce, a été",
+  "raison": "La cause de sa mort est une supposition : « On pense souvent qu'il y mourut des suites de ses tortures » ; « il est peut-être mort des suites de ses tortures ».",
+  "source": "contenus/23.html, l. 21054 et l. 21092",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "présentation d'Origène",
+  "avant": "mort à Tyr vers 254 des suites des tortures subies pour sa foi, Origène est",
+  "apres": "mort à Tyr vers 254 après avoir été torturé pour sa foi, Origène est",
+  "raison": "Même raison.",
+  "source": "contenus/23.html, l. 21054 et l. 21092",
+  "gravite": "important"
+ }
+]

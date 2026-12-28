@@ -1,0 +1,354 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Marie et le feu », ligne 358",
+  "avant": "Il dit au Christ : « en ta Mère, il n'y a aucun péché »",
+  "apres": "Il dit au Christ : « il n'y a pas de tache en toi, Seigneur, ni de souillure en ta Mère »",
+  "raison": "La citation est inexacte : Éphrem parle de tache et de souillure. Le mot « péché » fait dire au vers plus qu'il ne dit, juste avant la phrase sur l'Immaculée Conception.",
+  "source": "Benoît XV, Principi Apostolorum Petro (1920), note 39, texte latin sur vatican.va : « macula » pour le Seigneur, « neque in Genitrice tua labes ulla inest » pour sa Mère ; la vie de saint Éphrem du site dit déjà « pas de tache en lui ni de souillure en elle »",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Offrir le Christ pour les morts », ligne 289",
+  "avant": "docteur de l'Église en 1883.",
+  "apres": "docteur de l'Église en 1882.",
+  "raison": "Les deux Cyrille sont docteurs par le même acte, daté du 28 juillet 1882.",
+  "source": "ASS 15 (1882), p. 54-56 : bref « Nullo unquam tempore » de Léon XIII, 28 juillet 1882 (relecture-22-la-patristique.md)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 4, corrigé, ligne 393",
+  "avant": "la mort du Christ ne peut être imputée à tous les Juifs, et l'on ne doit pas les présenter comme maudits.",
+  "apres": "la mort du Christ ne peut être imputée ni à tous les Juifs de ce temps, ni aux Juifs d'aujourd'hui, et l'on ne doit pas les présenter comme maudits.",
+  "raison": "« Pas à tous les Juifs » laisse croire qu'on peut l'imputer à une partie des Juifs d'aujourd'hui. Le concile l'exclut, et la leçon le dit bien.",
+  "source": "Nostra aetate 4 ; cours 7, leçon 12 (07.txt, l. 1031)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, encadré « Athanase contre le monde », ligne 111",
+  "avant": "et son peuple l'ont soutenu, et il défendait",
+  "apres": "et son peuple l'ont soutenu. Le pape Libère fut même exilé pour avoir refusé de le condamner, avant de céder sous la contrainte. Et Athanase défendait",
+  "raison": "« Rome l'a soutenu » sans plus cache la défaillance de Libère, que le cours dit au même endroit. Le lecteur qui la découvre ailleurs croirait qu'on la lui a cachée.",
+  "source": "Cours 1, leçon 4 (01.txt, l. 355) ; leçon 8 (l. 723)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Ce qu'enseigne Arius », ligne 34",
+  "avant": "c'est d'elle aussi qu'il parle.</p>",
+  "apres": "c'est d'elle aussi qu'il parle. Quant au Père « plus grand », la parole peut se dire du Christ comme homme, ou du Père comme origine du Fils : le Fils n'en est pas moins Dieu.</p>",
+  "raison": "Jean 14:28 est cité comme argument d'Arius et ne reçoit aucune réponse, alors que les deux autres arguments en ont une.",
+  "source": "Cours 1, leçon 2, corrigé (01.txt, l. 178)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Adorer sans scruter », ligne 352",
+  "avant": "ils sont « distincts sans être séparés ». Le soleil",
+  "apres": "ils sont « distincts sans être séparés ». C'est pour lui une image du Père, du Fils et de l'Esprit. Le soleil",
+  "raison": "L'image reste incomplète : le texte nomme trois choses et ne parle que du Fils. Éphrem y voit la Trinité.",
+  "source": "Hymnes sur la foi 40 ; cours 7, leçon 5 (07.txt, l. 415-418)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un évêque soupçonné », ligne 265",
+  "avant": "Il meurt en 387.",
+  "apres": "Il meurt en 387, ou en 386 selon certains historiens.",
+  "raison": "La date se discute, et le site donne 386 ailleurs (thème 22, vie du saint). Le cours signale les deux.",
+  "source": "Cours 6, leçon 3 (06.txt, l. 262) : 387 selon Jean-Paul II et Benoît XVI, 386 selon certains historiens",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, ouverture, ligne 339",
+  "avant": "sur les mêmes mètres",
+  "apres": "sur les mêmes rythmes",
+  "raison": "« Mètre » au sens de rythme du vers n'est pas expliqué ; un novice lit une longueur.",
+  "source": "Clarté pour le novice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, corrigé, ligne 384",
+  "avant": "il reprend leurs mètres",
+  "apres": "il reprend leurs rythmes",
+  "raison": "Même raison.",
+  "source": "Clarté pour le novice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section Cyrille, héritage, ligne 1130",
+  "avant": "L’Église l’a proclamé docteur en 1883",
+  "apres": "L’Église l’a proclamé docteur en 1882",
+  "raison": "L'acte est du 28 juillet 1882.",
+  "source": "ASS 15 (1882), p. 54-56 : bref « Nullo unquam tempore » de Léon XIII, 28 juillet 1882 (relecture-22-la-patristique.md)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section Cyrille, docteur, ligne 1142",
+  "avant": "proclamé docteur de l’Église par Léon XIII en 1883.",
+  "apres": "proclamé docteur de l’Église par Léon XIII en 1882.",
+  "raison": "L'acte est du 28 juillet 1882.",
+  "source": "ASS 15 (1882), p. 54-56 : bref « Nullo unquam tempore » de Léon XIII, 28 juillet 1882 (relecture-22-la-patristique.md)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section « Quatre vies dans le même siècle », ligne 384",
+  "avant": "et Constantinople, en 381, confirme sa foi.",
+  "apres": "et Constantinople, en 381, confirme la foi de Nicée.",
+  "raison": "Le dernier nom de personne est Arius : la phrase semble dire que le concile confirme la foi d'Arius. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 1, leçon 2, L'essentiel",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 8 (07.txt, l. 680)",
+  "avant": "que lui seul et sa mère sont beaux en tout, sans tache ni souillure, et il en retient ces mots : « en ta Mère, il n’y a aucun péché »",
+  "apres": "que lui seul et sa Mère sont beaux en tout : « il n’y a pas de tache en toi, Seigneur, ni de souillure en ta Mère »",
+  "raison": "La citation est inexacte : le mot « péché » n'est pas dans le texte que cite Benoît XV.",
+  "source": "Benoît XV, Principi Apostolorum Petro (1920), note 39, texte latin sur vatican.va : « macula » pour le Seigneur, « neque in Genitrice tua labes ulla inest » pour sa Mère ; la vie de saint Éphrem du site dit déjà « pas de tache en lui ni de souillure en elle »",
+  "gravite": "grave"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 8, attention (07.txt, l. 681)",
+  "avant": "Il dit que Marie est sans péché, mais il ne pose pas",
+  "apres": "Il dit que Marie est sans souillure, mais il ne pose pas",
+  "raison": "Même raison.",
+  "source": "Benoît XV, Principi Apostolorum Petro (1920), note 39, texte latin sur vatican.va : « macula » pour le Seigneur, « neque in Genitrice tua labes ulla inest » pour sa Mère ; la vie de saint Éphrem du site dit déjà « pas de tache en lui ni de souillure en elle »",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 8, exercice (07.txt, l. 713)",
+  "avant": "puisqu’il dit qu’il n’y a aucun péché en Marie.",
+  "apres": "puisqu’il dit qu’il n’y a aucune souillure en Marie.",
+  "raison": "Même raison.",
+  "source": "Benoît XV, Principi Apostolorum Petro (1920), note 39, texte latin sur vatican.va : « macula » pour le Seigneur, « neque in Genitrice tua labes ulla inest » pour sa Mère ; la vie de saint Éphrem du site dit déjà « pas de tache en lui ni de souillure en elle »",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 8, corrigé (07.txt, l. 714)",
+  "avant": "Benoît XV cite un hymne de Nisibe où il dit qu’en la Mère du Christ il n’y a aucun péché.",
+  "apres": "Benoît XV cite une hymne de Nisibe où il dit qu’en la Mère du Christ il n’y a aucune souillure.",
+  "raison": "Même raison ; « hymne » est féminin pour un chant d'Église.",
+  "source": "Benoît XV, Principi Apostolorum Petro (1920), note 39, texte latin sur vatican.va : « macula » pour le Seigneur, « neque in Genitrice tua labes ulla inest » pour sa Mère ; la vie de saint Éphrem du site dit déjà « pas de tache en lui ni de souillure en elle »",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, bilan (07.txt, l. 1093)",
+  "avant": "l’affirmation qu’il n’y a aucun péché dans la Mère du Christ",
+  "apres": "l’affirmation qu’il n’y a aucune souillure dans la Mère du Christ",
+  "raison": "Même raison.",
+  "source": "Benoît XV, Principi Apostolorum Petro (1920), note 39, texte latin sur vatican.va : « macula » pour le Seigneur, « neque in Genitrice tua labes ulla inest » pour sa Mère ; la vie de saint Éphrem du site dit déjà « pas de tache en lui ni de souillure en elle »",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:22",
+  "ou": "cours 1, tableau (22/01.txt, l. 793)",
+  "avant": "Cyrille de Jérusalem (mort en 386)",
+  "apres": "Cyrille de Jérusalem (mort en 387)",
+  "raison": "L'autre moitié du site (cours 24 et son diagramme) dit 387, date que retiennent Jean-Paul II (seizième centenaire fêté en 1987) et Benoît XVI. 386 reste défendu par des historiens : c'est un accord entre les cours, non une faute.",
+  "source": "Cours 24/06, leçon 3 (l. 262)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:22",
+  "ou": "cours 2, leçon 5, tableau (22/02.txt, l. 411)",
+  "avant": "<tr><td>Cyrille de Jérusalem</td><td>386</td>",
+  "apres": "<tr><td>Cyrille de Jérusalem</td><td>387</td>",
+  "raison": "L'autre moitié du site (cours 24 et son diagramme) dit 387, date que retiennent Jean-Paul II (seizième centenaire fêté en 1987) et Benoît XVI. 386 reste défendu par des historiens : c'est un accord entre les cours, non une faute. ATTENTION : corr/22-la-patristique.json change 1883 en 1882 dans la même ligne, et son « avant » contient 386. Poser d'abord celle du thème 22, puis celle-ci.",
+  "source": "Cours 24/06, leçon 3 (l. 262)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 9 (07.txt, l. 767)",
+  "avant": "d’après Palut, un ancien évêque",
+  "apres": "d’après Palout, un ancien évêque",
+  "raison": "Le même évêque s'écrit « Palout » à la leçon 3. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 7, leçon 3 (l. 218 et 265)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2",
+  "avant": "compose un hymne où la cité",
+  "apres": "compose une hymne où la cité",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2",
+  "avant": "Le premier hymne de la série, composé pendant",
+  "apres": "La première hymne de la série, composée pendant",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2",
+  "avant": "Dans le troisième hymne, Éphrem",
+  "apres": "Dans la troisième hymne, Éphrem",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 5",
+  "avant": "au début d’un hymne sur le soleil",
+  "apres": "au début d’une hymne sur le soleil",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 5",
+  "avant": "dans un autre hymne : « Comment l’esprit",
+  "apres": "dans une autre hymne : « Comment l’esprit",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 5",
+  "avant": "L’hymne suivant donne le modèle",
+  "apres": "L’hymne suivante donne le modèle",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 5",
+  "avant": "Dans un hymne suivant, la perle",
+  "apres": "Dans une hymne suivante, la perle",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 5",
+  "avant": "Le même hymne qui dit que nul ne connaît le soleil",
+  "apres": "La même hymne qui dit que nul ne connaît le soleil",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2",
+  "avant": "dans le même hymne, que le premier a",
+  "apres": "dans la même hymne, que le premier a",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2",
+  "avant": "Le même hymne s’achève sur un ave",
+  "apres": "La même hymne s’achève sur un ave",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 6",
+  "avant": "Le même hymne précise qu’il",
+  "apres": "La même hymne précise qu’il",
+  "raison": "« Hymne » est tantôt masculin, tantôt féminin dans le même cours ; pour un chant d'Église, l'usage est le féminin.",
+  "source": "Cours 7 lui-même : « la dixième hymne », « la vingt-deuxième hymne », « une hymne qui enseigne »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2",
+  "avant": "les « fils de l’alliance » et les « filles de l’alliance », en syriaque",
+  "apres": "les « fils de l’Alliance » et les « filles de l’Alliance », en syriaque",
+  "raison": "Une seule graphie : les définitions, les mots clés et les titres du cours 7 écrivent « l'Alliance », et le lexique veut la majuscule pour celle que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2, corrigé",
+  "avant": "des « fils de l’alliance », chrétiens consacrés",
+  "apres": "des « fils de l’Alliance », chrétiens consacrés",
+  "raison": "Une seule graphie : les définitions, les mots clés et les titres du cours 7 écrivent « l'Alliance », et le lexique veut la majuscule pour celle que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 4",
+  "avant": "ces chanteuses aux « filles de l’alliance »",
+  "apres": "ces chanteuses aux « filles de l’Alliance »",
+  "raison": "Une seule graphie : les définitions, les mots clés et les titres du cours 7 écrivent « l'Alliance », et le lexique veut la majuscule pour celle que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 4, à retenir",
+  "avant": "Les chœurs de filles de l’alliance donnent",
+  "apres": "Les chœurs de filles de l’Alliance donnent",
+  "raison": "Une seule graphie : les définitions, les mots clés et les titres du cours 7 écrivent « l'Alliance », et le lexique veut la majuscule pour celle que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 4, essentiel",
+  "avant": "les filles de l’alliance, que Jacques",
+  "apres": "les filles de l’Alliance, que Jacques",
+  "raison": "Une seule graphie : les définitions, les mots clés et les titres du cours 7 écrivent « l'Alliance », et le lexique veut la majuscule pour celle que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 4, corrigé",
+  "avant": "les identifie aux filles de l’alliance,",
+  "apres": "les identifie aux filles de l’Alliance,",
+  "raison": "Une seule graphie : les définitions, les mots clés et les titres du cours 7 écrivent « l'Alliance », et le lexique veut la majuscule pour celle que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section Éphrem, schéma et explication (ligne 1221)",
+  "avant": "parmi les « fils de l’alliance »",
+  "apres": "parmi les « fils de l’Alliance »",
+  "raison": "Une seule graphie : les définitions, les mots clés et les titres du cours 7 écrivent « l'Alliance », et le lexique veut la majuscule pour celle que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "diagramme",
+  "ou": "section Éphrem, ligne 1289",
+  "avant": "des chœurs de « filles de l’alliance »",
+  "apres": "des chœurs de « filles de l’Alliance »",
+  "raison": "Une seule graphie : les définitions, les mots clés et les titres du cours 7 écrivent « l'Alliance », et le lexique veut la majuscule pour celle que Dieu conclut.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ }
+]

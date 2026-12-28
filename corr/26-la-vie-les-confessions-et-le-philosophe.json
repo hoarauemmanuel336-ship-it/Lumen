@@ -1,0 +1,659 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "introduction, deuxième paragraphe",
+  "avant": "<p>La première leçon raconte sa jeunesse, entre sa mère Monique, une compagne et un livre de Cicéron. La deuxième suit son long détour chez les manichéens, jusqu'à l'évêque Ambroise. La troisième mène au jardin de Milan, au baptême et à la mort de Monique. La quatrième montre l'évêque d'Hippone au milieu de son peuple. La cinquième ouvre les <i>Confessions</i>, avec leurs pages sur la mémoire et le temps. La sixième demande d'où vient le mal, et ce que c'est que bien aimer. La septième dit comment l'esprit trouve la vérité, et ce qu'Augustin doit aux philosophes.</p>",
+  "apres": "<p>La première leçon suit sa jeunesse et ses erreurs, jusqu'à sa rencontre avec l'évêque Ambroise. La deuxième mène au jardin de Milan, au baptême et à la mort de sa mère, Monique. La troisième montre l'évêque d'Hippone au milieu de son peuple. La quatrième ouvre les <i>Confessions</i>, avec leurs pages sur la mémoire et le temps. La cinquième demande d'où vient le mal, et ce que c'est que bien aimer. La sixième dit comment l'esprit trouve la vérité, et ce qu'Augustin doit aux philosophes.</p>",
+  "raison": "FUSION : sept leçons deviennent six (les leçons 1 et 2 se fondent).",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, titre, objectifs",
+  "avant": "<lecon titre=\"Une jeunesse africaine\" desc=\"Une famille partagée, une compagne sans nom et un livre qui change les désirs.\">\n<objectifs>\n<li>Présenter les parents d'Augustin et dire pourquoi on a retardé son baptême.</li>\n<li>Parler avec justice de la femme avec qui il a vécu.</li>\n<li>Dire ce que la lecture de Cicéron change en lui, et ce qui manque à ce livre.</li>\n</objectifs>\n",
+  "apres": "<lecon titre=\"Une jeunesse africaine\" desc=\"Une famille partagée, une compagne sans nom, neuf ans chez les manichéens, puis la voix d'Ambroise.\">\n<objectifs>\n<li>Parler avec justice de la mère d'Augustin et de la femme avec qui il a vécu.</li>\n<li>Expliquer ce qui l'attire chez les manichéens, et comment il s'en détache.</li>\n<li>Dire ce que les sermons d'Ambroise lui font découvrir.</li>\n</objectifs>\n",
+  "raison": "FUSION : objectifs de la leçon réunie, trois au lieu de six.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, question d'ouverture",
+  "avant": "<p>Monique prie pour son fils avant même sa naissance. Il ne sera pourtant baptisé qu'à trente-deux ans, après avoir vécu près de quinze ans loin de ce qu'elle espérait. Le nom du Christ, dira-t-il, ne l'avait jamais quitté.</p>",
+  "apres": "<p>Monique fait marquer son fils du signe de la croix dès sa naissance. Il ne sera pourtant baptisé qu'à trente-deux ans, après de longues années loin de l'Église. Le nom du Christ, dira-t-il, ne l'avait jamais quitté.</p>",
+  "raison": "Aucune source ne dit que Monique priait pour lui avant sa naissance : Augustin écrit seulement qu'elle « a beaucoup espéré » en Dieu et qu'il fut marqué du signe de la croix.",
+  "source": "Confessions I, 11, 17 ; cours 1, leçon 1 (01.txt, l. 60 environ).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Patrice et Monique, dernier paragraphe",
+  "avant": "<p>On remet pourtant le baptême à plus tard. Beaucoup faisaient ainsi au IVe siècle : on craignait que l'enfant ne pèche en grandissant et ne souille la grâce reçue. Devenu évêque, Augustin juge ce calcul mauvais. Personne ne dit d'un malade : laissez-le se blesser encore, il n'est pas encore guéri.</p>",
+  "apres": "<p>On remet pourtant le baptême à plus tard, de peur qu'il ne pèche en grandissant et ne souille la grâce reçue. C'était un usage du temps ; devenu évêque, Augustin le jugera mauvais.</p>",
+  "raison": "Coupe : même contenu, resserré ; l'exercice qui portait dessus s'en va.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Celle dont il tait le nom, encadré Attention",
+  "avant": " On ne connaît pas son nom ; ceux que lui donnent romans et films sont inventés.</p></attention>",
+  "apres": "</p></attention>",
+  "raison": "Coupe : le titre et L'essentiel disent déjà qu'il tait son nom.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, titre de la troisième partie",
+  "avant": "<partie titre=\"Un livre qui change les désirs\">",
+  "apres": "<partie titre=\"Un livre, puis une secte\">",
+  "raison": "FUSION : la partie accueille aussi les manichéens.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "de la fin de la leçon 1 (À retenir, L'essentiel, mots clés, exercices, « Je sais… ») au début de la leçon 2",
+  "avant": "<retenir>Augustin a reçu de sa mère le nom du Christ, et d'un livre païen le désir de la sagesse. Il mettra douze ans à découvrir que les deux ne font qu'un.</retenir>\n</partie>\n<essentiel>\n<li>Augustin est né en 354 à Thagaste, en Afrique romaine, d'un père païen, Patrice, et d'une mère chrétienne, Monique.</li>\n<li>On a retardé son baptême par crainte des péchés de la jeunesse, un usage qu'il a désapprouvé plus tard.</li>\n<li>Il a vécu treize ou quatorze ans, fidèlement et sans mariage, avec une femme dont il ne dit pas le nom.</li>\n<li>Augustin range cette union parmi ses péchés, tout en disant la douleur de la séparation et le don que fut leur fils Adéodat.</li>\n<li>L'<i>Hortensius</i> de Cicéron lui a donné le désir de la sagesse, mais il y manquait le nom du Christ.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Monique\">Mère d'Augustin, chrétienne, morte à Ostie en 387. L'Église la fête le 27 août, veille de la fête de son fils.</mot>\n<mot terme=\"Catéchumène\">Celui qui est inscrit dans l'Église et se prépare au baptême, sans l'avoir encore reçu.</mot>\n<mot terme=\"Concubinat\">Dans le droit romain, vie commune stable sans mariage, que l'homme pouvait quitter pour se marier.</mot>\n<mot terme=\"Adéodat\">Fils d'Augustin et de sa compagne, né en 372, baptisé avec son père, mort vers 389-390. Son nom veut dire « donné par Dieu ».</mot>\n<mot terme=\"Hortensius\">Dialogue perdu de Cicéron, qui invitait à chercher la sagesse et qu'Augustin lut en 373.</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Juger un calcul\" niveau=\"1\">Pourquoi a-t-on retardé le baptême d'Augustin enfant ? Que répond-il plus tard à ceux qui raisonnent ainsi ?\n<corrige><p>On pensait qu'il pécherait en grandissant, et l'on ne voulait pas qu'il souille la grâce du baptême. Augustin répond par l'image du malade : on ne le laisse pas se blesser davantage sous prétexte qu'il n'est pas encore guéri. Mieux vaut recevoir la guérison tôt et vivre avec elle.</p></corrige>\n</exercice>\n<exercice nom=\"Rendre justice\" niveau=\"2\">Un ami te dit : « Augustin a jeté cette pauvre femme dehors, et sa mère était d'accord. Drôle de saints. » Que lui réponds-tu ?\n<corrige><p>Tu peux lui accorder que la séparation a été cruelle : Augustin l'écrit lui-même. Il n'était pas encore converti, et il attendait un mariage utile à sa carrière. Monique suivait les usages, où le concubinat cédait devant le mariage. Et Augustin ne se donne pas le beau rôle : il montre une femme qui se voue à Dieu, et lui-même qui retombe aussitôt. Une union où l'on ne s'était pas donné pour toujours a pu se défaire ; l'Église voit là ce qui lui manquait.</p></corrige>\n</exercice>\n<exercice nom=\"Voir le gain et le manque\" niveau=\"2\">Augustin lit l'<i>Hortensius</i>, s'enflamme pour la sagesse, puis ouvre la Bible et la referme. Expliquez ces deux mouvements.\n<corrige><p>Le livre tourne son désir : il voulait la gloire, il veut maintenant la sagesse elle-même. Comme le Christ n'y est pas nommé, il cherche dans l'Écriture. Mais il la juge en élève des rhéteurs, sur son style, et n'accepte pas d'entrer dans un livre humble. Le désir est droit, l'orgueil barre encore le chemin.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais présenter les parents d'Augustin et dire pourquoi on a retardé son baptême.</je-sais>\n<je-sais exercices=\"2\">Je sais parler avec justice de la compagne d'Augustin.</je-sais>\n<je-sais exercices=\"3\">Je sais dire ce que l'<i>Hortensius</i> change en Augustin et ce qui lui manque.</je-sais>\n</autoevaluation>\n</lecon>\n\n<lecon titre=\"Le long détour\" desc=\"Neuf ans chez les manichéens, la tentation de douter de tout, et la voix d'Ambroise.\">\n<objectifs>\n<li>Expliquer ce qui attire Augustin chez les manichéens.</li>\n<li>Raconter comment il s'en détache, puis est tenté de douter de tout.</li>\n<li>Dire ce que les sermons d'Ambroise lui font découvrir.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l1\">Leçon 1</a> : le désir de la sagesse, la déception devant la Bible.</li>\n</prerequis>\n<commencer question=\"Comment un esprit brillant peut-il croire des fables pendant neuf ans ?\">\n<p>Augustin entre chez les manichéens l'année même où il découvre l'amour de la sagesse. On lui promettait la vérité, et sans lui demander de croire.</p>\n</commencer>\n<partie titre=\"« Vérité, vérité »\">\n",
+  "apres": "<p>C'est alors qu'il rencontre des gens qui lui promettent la vérité, et sans lui demander de croire.</p>\n",
+  "raison": "FUSION : les leçons 1 et 2 n'en font plus qu'une. Ce qui vaut d'être gardé (l'exercice sur la compagne, l'Hortensius, les mots clés) passe à la fin de la leçon réunie. À poser avec toutes les corrections marquées FUSION, ou aucune.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2 (désormais 1), Augustin auditeur",
+  "avant": "<p>Augustin reste simple auditeur, au service des « élus », qui mènent une vie austère. Il peut ainsi garder sa compagne et son métier. Il entraîne des amis, dont Alypius, son ancien élève. De 373 à 382 environ, dit-il, ils furent « trompés et trompeurs ».</p>",
+  "apres": "<p>Augustin y reste neuf ans, simple fidèle : il peut ainsi garder sa compagne et son métier. Il entraîne des amis, dont Alypius, son ancien élève.</p>",
+  "raison": "Coupe : les « élus » et les « auditeurs » restent au cours ; la durée, que la question d'ouverture disait, revient ici.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2 (désormais 1), entre les manichéens et Fauste",
+  "avant": "</partie>\n<partie titre=\"Le fils de ces larmes\">\n<p>Monique pleure son fils plus que les mères ne pleurent leurs morts. Dans un songe, elle se voit debout sur une règle de bois, figure de la règle de la foi, et voit son fils debout à côté d'elle. Elle supplie un évêque de le convaincre. Il refuse : le jeune homme découvrira lui-même son erreur. Comme elle insiste, il lui dit : « Va-t'en ; aussi vrai que tu vis, il n'est pas possible que le fils de ces larmes périsse » (<i>Confessions</i> III, 12, 21).</p>\n</partie>\n<partie titre=\"Fauste, puis le doute\">",
+  "apres": "</partie>\n<partie titre=\"Des larmes et des doutes\">\n<p>Monique le pleure plus que les mères ne pleurent leurs morts. Elle supplie un évêque de le convaincre. Il refuse : le jeune homme découvrira lui-même son erreur. Comme elle insiste, il lui dit : « Va-t'en ; aussi vrai que tu vis, il n'est pas possible que le fils de ces larmes périsse » (<i>Confessions</i> III, 12, 21).</p>",
+  "raison": "Coupe : le songe de la règle de bois reste au cours ; cette partie et la suivante n'en font qu'une.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2 (désormais 1), départ pour Rome",
+  "avant": "<p>La même année, il part enseigner à Rome. Monique veut le retenir ; il lui ment et s'embarque pendant qu'elle prie. Il relira plus tard cette nuit : Dieu refusait à sa mère ce qu'elle demandait ce soir-là, pour lui donner ce qu'elle demandait toujours. À Rome, il se demande si les académiciens n'ont pas raison, ces philosophes pour qui l'on ne peut rien savoir avec certitude.</p>\n<p>À l'automne 384, il obtient la chaire de rhétorique de Milan, où réside l'empereur. Un jour qu'il prépare un éloge du souverain plein de mensonges, il croise un mendiant ivre qui plaisante. Pour quelques pièces, cet homme a trouvé la joie d'un jour. Lui, au sommet de sa carrière, est rongé d'angoisse.</p>",
+  "apres": "<p>La même année, il part enseigner à Rome. Monique veut le retenir ; il lui ment et s'embarque pendant qu'elle prie. À Rome, il se demande si les académiciens n'ont pas raison, ces philosophes pour qui l'on ne peut rien savoir avec certitude.</p>\n<p>À l'automne 384, il obtient la chaire de rhétorique de Milan, où réside l'empereur. Il est au sommet de sa carrière, et rongé d'angoisse.</p>",
+  "raison": "Coupe : deux anecdotes de moins (la nuit du départ, le mendiant).",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2 (désormais 1), exemple de l'image de Dieu",
+  "avant": "l'homme est à l'image de Dieu par son esprit. Pendant des années,",
+  "apres": "l'homme est à l'image de Dieu par son esprit, et non par la forme de son corps. Pendant des années,",
+  "raison": "Sans la seconde moitié, on croit que le corps n'a aucune part à cette dignité. L'Église enseigne que le corps, animé par l'âme spirituelle, y participe.",
+  "source": "Cours 1, leçon 7, mot clé « Image de Dieu » ; Catéchisme, n. 364.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2 (désormais 1), fin de la dernière partie",
+  "avant": "<p>Il voudrait encore être aussi sûr de la foi qu'il l'est que sept et trois font dix. Puis il remarque tout ce qu'il croit déjà sur parole : l'histoire, les villes qu'il n'a pas vues, et jusqu'à l'identité de ses parents. La confiance en des témoins fait partie d'une vie raisonnable. Il décide de rester catéchumène dans l'Église catholique, en attendant d'y voir clair.</p>\n<verifie>Augustin est-il converti quand il écoute Ambroise ?<reponse>Pas encore. La foi catholique, dit-il, ne lui paraît plus vaincue, sans lui paraître déjà victorieuse. Il lui reste à concevoir un Dieu qui ne soit pas un corps, et à comprendre d'où vient le mal.</reponse></verifie>",
+  "apres": "<p>Il remarque aussi tout ce qu'il croit déjà sur parole : l'histoire, les villes qu'il n'a pas vues, et jusqu'à l'identité de ses parents. La confiance en des témoins fait partie d'une vie raisonnable. Il décide de rester catéchumène dans l'Église catholique, en attendant d'y voir clair.</p>",
+  "raison": "Coupe : le « Vérifie » redit le paragraphe et annonce ce que la leçon suivante explique.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2 (désormais 1), de L'essentiel aux « Je sais… »",
+  "avant": "<essentiel>\n<li>Le manichéisme enseigne deux principes éternels, la Lumière et les Ténèbres, dont le mélange a produit le monde.</li>\n<li>Il attira Augustin parce qu'il nommait le Christ, promettait la vérité par la raison seule et mettait le mal sur le compte d'une nature étrangère.</li>\n<li>La rencontre de Fauste, en 383, brisa sa confiance dans la secte, et il fut tenté de douter de tout.</li>\n<li>Ambroise lui apprit à lire l'Ancien Testament selon l'esprit, sans nier la lettre.</li>\n<li>Augustin comprit que toute vie humaine repose sur la confiance accordée à des témoins.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Manichéisme\">Religion fondée au IIIe siècle par Mani, qui explique le monde par la lutte et le mélange de deux principes éternels, la Lumière et les Ténèbres.</mot>\n<mot terme=\"Académiciens\">Philosophes de la Nouvelle Académie, issue de l'école de Platon, pour qui l'homme ne peut rien savoir avec certitude.</mot>\n<mot terme=\"Ambroise\">Évêque de Milan de 374 à 397, dont les sermons ont ouvert à Augustin l'Ancien Testament et qui l'a baptisé.</mot>\n<mot terme=\"Sens spirituel\">Sens d'un texte de l'Écriture qui prolonge son sens premier et que le Christ et l'Esprit dévoilent.</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Comprendre une séduction\" niveau=\"1\">Quelle explication du mal les manichéens donnaient-ils, et pourquoi convenait-elle si bien à Augustin ?\n<corrige><p>Pour eux, le mal vient d'une nature mauvaise mêlée à l'homme : quand je pèche, c'est elle qui pèche en moi. Augustin pouvait ainsi garder sa vie telle qu'elle était sans se sentir coupable. Il reconnaîtra que son orgueil y trouvait son compte.</p></corrige>\n</exercice>\n<exercice nom=\"Suivre un détachement\" niveau=\"2\">Qu'est-ce qui fait perdre à Augustin sa confiance dans les manichéens ? Pourquoi ce détachement ne le ramène-t-il pas aussitôt à l'Église ?\n<corrige><p>Les calculs des astronomes contredisent les récits de Mani, et Fauste, qui devait tout expliquer, avoue son ignorance. Mais perdre une fausse certitude n'en donne pas une vraie. Trompé une fois, Augustin se méfie de tout, et il est tenté de penser, avec les académiciens, qu'aucune vérité n'est sûre.</p></corrige>\n</exercice>\n<exercice nom=\"Répondre à l'exigence\" niveau=\"2\">« Je ne croirai que ce que je peux vérifier moi-même. » Que répondriez-vous avec Augustin ?\n<corrige><p>Personne ne vit ainsi. Nous croyons sur parole nos médecins, les historiens, et ceux qui nous ont dit qui étaient nos parents. Reste à savoir à quels témoins se fier, et pour quelles raisons. Ambroise a aidé Augustin d'une autre manière encore, en lui montrant que l'Église ne disait pas ce qu'il lui reprochait : avant de rejeter une foi, il faut savoir ce qu'elle enseigne.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais expliquer ce qui attire Augustin chez les manichéens.</je-sais>\n<je-sais exercices=\"2\">Je sais raconter comment il s'en détache et tombe dans le doute.</je-sais>\n<je-sais exercices=\"3\">Je sais dire ce qu'il découvre en écoutant Ambroise.</je-sais>\n</autoevaluation>",
+  "apres": "<essentiel>\n<li>Augustin est né en 354 à Thagaste, en Afrique romaine, d'un père païen, Patrice, et d'une mère chrétienne, Monique.</li>\n<li>Il a vécu treize ou quatorze ans, fidèlement et sans mariage, avec une femme dont il ne dit pas le nom ; il range cette union parmi ses péchés, sans taire la douleur de la séparation.</li>\n<li>L'<i>Hortensius</i> de Cicéron lui a donné le désir de la sagesse, mais il y manquait le nom du Christ.</li>\n<li>Les manichéens l'attirèrent parce qu'ils nommaient le Christ, promettaient la vérité par la raison seule et mettaient le mal sur le compte d'une nature étrangère.</li>\n<li>La rencontre de Fauste, en 383, brisa sa confiance dans la secte, et il fut tenté de douter de tout.</li>\n<li>Ambroise lui apprit à lire l'Ancien Testament selon l'esprit, sans nier la lettre.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Catéchumène\">Celui qui est inscrit dans l'Église et se prépare au baptême, sans l'avoir encore reçu.</mot>\n<mot terme=\"Concubinat\">Dans le droit romain, vie commune stable sans mariage, que l'homme pouvait quitter pour se marier.</mot>\n<mot terme=\"Hortensius\">Dialogue perdu de Cicéron, qui invitait à chercher la sagesse et qu'Augustin lut en 373.</mot>\n<mot terme=\"Manichéisme\">Religion fondée au IIIe siècle par Mani, qui explique le monde par la lutte et le mélange de deux principes éternels, la Lumière et les Ténèbres.</mot>\n<mot terme=\"Académiciens\">Philosophes de la Nouvelle Académie, issue de l'école de Platon, pour qui l'homme ne peut rien savoir avec certitude.</mot>\n<mot terme=\"Ambroise\">Évêque de Milan de 374 à 397, dont les sermons ont ouvert à Augustin l'Ancien Testament et qui l'a baptisé.</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Rendre justice\" niveau=\"2\">Un ami te dit : « Augustin a jeté cette pauvre femme dehors, et sa mère était d'accord. Drôle de saints. » Que lui réponds-tu ?\n<corrige><p>Tu peux lui accorder qu'elle a été renvoyée pour un mariage utile à une carrière, et que ce fut une blessure : Augustin l'écrit lui-même. Il n'était pas encore converti. Monique suivait les usages, où le concubinat cédait devant le mariage, et elle espérait que ce mariage mènerait son fils au baptême. Augustin ne se donne pas le beau rôle : il montre une femme qui se voue à Dieu, et lui-même qui retombe aussitôt. Une union où l'on ne s'était pas donné pour toujours a pu se défaire ; l'Église voit là ce qui lui manquait.</p></corrige>\n</exercice>\n<exercice nom=\"Comprendre une séduction\" niveau=\"1\">Quelle explication du mal les manichéens donnaient-ils, et pourquoi convenait-elle si bien à Augustin ? Qu'est-ce qui l'a détaché d'eux ?\n<corrige><p>Pour eux, le mal vient d'une nature mauvaise mêlée à l'homme : quand je pèche, c'est elle qui pèche en moi. Augustin pouvait garder sa vie telle qu'elle était sans se sentir coupable. Puis les calculs des astronomes ont contredit les récits de Mani, et Fauste, qui devait tout expliquer, a avoué son ignorance. Trompé une fois, Augustin s'est méfié de tout, et il a failli conclure qu'aucune vérité n'est sûre.</p></corrige>\n</exercice>\n<exercice nom=\"Répondre à l'exigence\" niveau=\"2\">« L'Ancien Testament est plein d'absurdités, et moi, je ne crois que ce que je vérifie. » Que répondriez-vous avec ce qu'Augustin a compris à Milan ?\n<corrige><p>Il avait parlé de même. En écoutant Ambroise, il a découvert que l'Église ne lisait pas ces pages comme il le croyait : elles ont un sens plus profond, que le Christ éclaire et qui s'appuie sur la lettre. Avant de rejeter une foi, il faut savoir ce qu'elle enseigne. Quant à tout vérifier soi-même, personne ne vit ainsi. Nous croyons sur parole nos médecins, les historiens, et ceux qui nous ont dit qui étaient nos parents. Reste à savoir à quels témoins se fier, et pour quelles raisons.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais parler avec justice de la mère d'Augustin et de sa compagne.</je-sais>\n<je-sais exercices=\"2\">Je sais expliquer ce qui attire Augustin chez les manichéens, et comment il s'en détache.</je-sais>\n<je-sais exercices=\"3\">Je sais dire ce qu'il découvre en écoutant Ambroise.</je-sais>\n</autoevaluation>",
+  "raison": "FUSION : fin de la leçon réunie : trois exercices, un par objectif. Le corrigé disait la séparation « cruelle » quand l'encadré Attention écarte la cruauté de Monique ; et le troisième objectif (Ambroise) n'était presque pas éprouvé.",
+  "source": "Cours 1, leçons 3, 5 et 7.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), objectifs et prérequis",
+  "avant": "<li>Expliquer pourquoi, convaincu, il n'arrive pas à se décider.</li>\n<li>Raconter la scène du jardin en lui donnant son vrai sens.</li>\n<li>Dire ce que Monique demande avant de mourir, et pourquoi.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l1\">Leçon 1</a> : la compagne d'Augustin, l'espérance de Monique.</li>\n<li><a href=\"#l2\">Leçon 2</a> : ce qui retient encore Augustin après Ambroise.</li>\n</prerequis>\n",
+  "apres": "<li>Expliquer pourquoi, convaincu, il n'arrive pas à se décider, et ce qui le libère dans le jardin.</li>\n<li>Dire ce que Monique demande avant de mourir, et pourquoi.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l1\">Leçon 1</a> : les années manichéennes, les sermons d'Ambroise, l'espérance de Monique.</li>\n</prerequis>\n",
+  "raison": "FUSION : numéros des leçons, et trois objectifs au lieu de quatre.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), Simplicien",
+  "avant": "<p>Simplicien, un vieux prêtre, raconte à Augustin comment Marius Victorinus, professeur célèbre à Rome, a fini par proclamer sa foi en public, malgré sa peur de déplaire à des amis puissants. Augustin brûle de l'imiter, et ne bouge pas. Il ne lui suffit pas de devenir chrétien : il veut se donner tout entier à Dieu en renonçant au mariage, et ses habitudes le tiennent.</p>",
+  "apres": "<p>On raconte à Augustin comment Marius Victorinus, professeur célèbre à Rome, a fini par proclamer sa foi en public, malgré sa peur de déplaire à des amis puissants. Augustin brûle de l'imiter, et ne bouge pas. Le baptême ne lui demande pas de renoncer au mariage ; lui veut se donner tout entier à Dieu en y renonçant, et ses habitudes le tiennent.</p>",
+  "raison": "Tel quel, le novice peut croire qu'il fallait renoncer au mariage pour être chrétien.",
+  "source": "Cours 1, leçon 10, « Une conversion en deux temps » : « il ne se contente pas de devenir chrétien, il choisit la continence » ; Catéchisme, n. 1618-1620.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), Ponticianus",
+  "avant": "<p>Un autre visiteur, Ponticianus, lui parle d'Antoine, le moine d'Égypte, et de deux fonctionnaires qui ont tout quitté en lisant sa vie. Augustin se revoit adolescent, priant ainsi : « Donne-moi la chasteté et la continence, mais pas tout de suite. »</p>",
+  "apres": "<p>Un visiteur lui parle d'Antoine, le moine d'Égypte, et de deux fonctionnaires qui ont tout quitté en lisant sa vie. Augustin se revoit adolescent, priant ainsi : « Donne-moi la chasteté et la continence, mais pas tout de suite. »</p>",
+  "raison": "Coupe : un nom propre qui ne sert qu'une fois.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), conversion en deux temps",
+  "avant": "<p>Sa conversion s'est faite en deux temps. L'intelligence a trouvé la vérité ; la volonté s'y est attachée ensuite, et il attribue ce second pas à la grâce, le secours gratuit de Dieu : « tu m'avais converti à toi ».</p>",
+  "apres": "<p>Sa conversion s'est faite en deux temps. L'intelligence a trouvé la vérité, et déjà, dit-il, sous la conduite de Dieu ; la volonté s'y est attachée ensuite. C'est là surtout qu'il reconnaît la grâce, le secours gratuit de Dieu : « tu m'avais converti à toi ».</p>",
+  "raison": "Attribuer à la grâce le « second pas » seulement laisse croire que le premier vient de l'homme seul. Augustin dit le contraire dès la vision de Milan : « j'entrai […] sous ta conduite, et je le pus parce que tu t'es fait mon aide ».",
+  "source": "Confessions VII, 10, 16 ; cours 1, leçon 8 ; Catéchisme, n. 1998 et 2001.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), Cassiciacum",
+  "avant": "Il y écrit ses premiers livres et découvre les psaumes. Un verset le bouleverse : {Psaume 4:9|En paix, je me couche et aussitôt je m'endors : toi seul, Seigneur, tu me fais reposer en sécurité.} ",
+  "apres": "Il y écrit ses premiers livres. ",
+  "raison": "Coupe : verset de plus dans un paragraphe déjà chargé.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), Vérifie sur Milan et Ostie",
+  "avant": "<verifie>Qu'est-ce qui a changé entre la vision de Milan, après la lecture des platoniciens, et celle d'Ostie ?<reponse>Le mouvement est le même : des corps vers l'âme, puis au-dessus d'elle. Mais à Ostie Augustin est baptisé, il n'est plus seul, la conversation se nourrit de l'Écriture et tend vers la vie promise aux saints. L'expérience ne le laisse plus impuissant.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : comparaison pour lecteur avancé, elle reste au cours.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), mot clé Extase d'Ostie",
+  "avant": "\n<mot terme=\"Extase d'Ostie\">Moment de contemplation vécu par Augustin et Monique en 387, au cours d'une conversation sur la vie éternelle.</mot>",
+  "apres": "",
+  "raison": "Coupe : le mot « extase » ne paraît nulle part dans la leçon.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), exercices 2 et 3",
+  "avant": "<exercice nom=\"Nommer la chaîne\" niveau=\"2\">« Je sais que je devrais arrêter, mais c'est plus fort que moi. » Comment Augustin analyserait-il cette phrase ?\n<corrige><p>Il la prendrait au sérieux, car il l'a vécue. L'habitude finit par peser comme une nécessité. Il rappellerait pourtant qu'elle s'est faite de consentements répétés, et que celui qui parle ainsi veut déjà autre chose, sans le vouloir tout entier. Il n'inviterait pas à serrer les dents : la Continence lui a dit de cesser de s'appuyer sur lui-même et de se jeter en Dieu.</p></corrige>\n</exercice>\n<exercice nom=\"Éviter un contresens\" niveau=\"2\">Une personne ouvre sa Bible au hasard chaque matin pour savoir ce qui va lui arriver, « comme saint Augustin ». Que lui dites-vous ?\n<corrige><p>Augustin a désapprouvé cet usage. Dans le jardin, il ne cherchait pas à connaître l'avenir : il priait, au terme d'un long combat, et il a reçu dans une parole de l'Écriture un appel à changer de vie. L'imiter, c'est lire la Bible pour y entendre ce que Dieu demande et s'y conformer.</p></corrige>\n</exercice>\n",
+  "apres": "<exercice nom=\"Nommer la chaîne\" niveau=\"2\">« Je sais que je devrais arrêter, mais c'est plus fort que moi. » Comment Augustin analyserait-il cette phrase ? Qu'est-ce qui l'a libéré, lui ?\n<corrige><p>Il la prendrait au sérieux, car il l'a vécue : l'habitude finit par peser comme une nécessité. Il remarquerait que celui qui parle ainsi veut déjà autre chose, sans le vouloir encore tout entier. Il n'inviterait pas à serrer les dents : la Continence lui a dit de cesser de s'appuyer sur lui-même et de se jeter en Dieu. Dans le jardin, il a pleuré et prié, et il a reçu une parole de l'Écriture comme un appel et comme une force. Il n'était pas seul non plus : son ami Alypius était là.</p></corrige>\n</exercice>\n",
+  "raison": "Coupe : deux exercices en un ; l'encadré Attention traite déjà la Bible ouverte au hasard. Le corrigé insistait sur les « consentements répétés » : c'est dur, et incomplet, pour une personne dépendante, dont l'habitude peut diminuer la responsabilité.",
+  "source": "Cours 1, leçons 9 et 10 ; Catéchisme, n. 1735.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3 (désormais 2), « Je sais… »",
+  "avant": "<je-sais exercices=\"2\">Je sais expliquer pourquoi, convaincu, il n'arrivait pas à se décider.</je-sais>\n<je-sais exercices=\"3\">Je sais donner son vrai sens à la scène du jardin.</je-sais>\n<je-sais exercices=\"4\">Je sais dire ce que Monique demande avant de mourir, et pourquoi.</je-sais>",
+  "apres": "<je-sais exercices=\"2\">Je sais expliquer pourquoi, convaincu, il n'arrivait pas à se décider, et ce qui le libère dans le jardin.</je-sais>\n<je-sais exercices=\"3\">Je sais dire ce que Monique demande avant de mourir, et pourquoi.</je-sais>",
+  "raison": "FUSION : accord avec les objectifs.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), prérequis",
+  "avant": "<li><a href=\"#l3\">Leçon 3</a> : la conversion et le baptême d'Augustin.</li>",
+  "apres": "<li><a href=\"#l2\">Leçon 2</a> : la conversion et le baptême d'Augustin.</li>",
+  "raison": "FUSION : numéro de leçon.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), Saisi dans l'église, premier paragraphe",
+  "avant": "<p>À Thagaste, Augustin donne ses terres à l'Église et vit avec son fils et ses amis en « serviteurs de Dieu », des laïcs qui ont renoncé au mariage, à la carrière et à leurs biens. Il appelle ce temps le loisir chrétien, un temps libéré pour Dieu. Adéodat meurt pendant ces années, à dix-sept ou dix-huit ans.</p>",
+  "apres": "<p>À Thagaste, Augustin donne ses terres à l'Église et vit avec son fils et ses amis dans la prière et l'étude. Adéodat meurt pendant ces années, à dix-sept ou dix-huit ans.</p>",
+  "raison": "Coupe : le statut des serviteurs de Dieu reste au cours (son mot clé s'en va aussi).",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), ordination épiscopale",
+  "avant": "<p>Vers 395-396, Valère le fait ordonner évêque à ses côtés, de peur qu'une autre ville ne le lui prenne. Ni l'un ni l'autre ne savait que le concile de Nicée, en 325, défendait d'avoir deux évêques dans une même ville. Augustin reste seul évêque d'Hippone à la mort de Valère.</p>",
+  "apres": "<p>En 395 ou 396, Valère le fait ordonner évêque à ses côtés, de peur qu'une autre ville ne le lui prenne. Augustin reste seul évêque d'Hippone à la mort de Valère.</p>",
+  "raison": "Coupe : le canon de Nicée est un détail ; et la date se dit « 395 ou 396 », comme dans les repères de la leçon 1.",
+  "source": "Cours 2, leçon 3.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), lettres et Révisions",
+  "avant": "\n<p>Près de trois cents de ses lettres nous restent, et il nourrit de son travail les conciles des évêques d'Afrique. À la fin de sa vie, il reprend un à un ses quatre-vingt-treize ouvrages dans les <i>Révisions</i>, pour en corriger les erreurs : il se range parmi ceux qui progressent en écrivant.</p>",
+  "apres": "",
+  "raison": "Coupe : sujet entier retiré : aucun objectif ni exercice ne le reprend, et l'autre abrégé sur Augustin parle des Révisions.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), Jovinien",
+  "avant": "Un ancien moine, Jovinien, soutenait que la virginité consacrée n'a pas plus de prix que le mariage. Saint Jérôme lui avait répondu avec tant de violence qu'il semblait mépriser le mariage. Vers 401, Augustin défend l'un et l'autre dans deux livres. ",
+  "apres": "Vers 401, on se demandait à Rome s'il fallait rabaisser le mariage pour louer la virginité consacrée. Augustin défend l'un et l'autre. ",
+  "raison": "Coupe : la querelle de Jovinien et de Jérôme reste au cours.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), l'union des époux",
+  "avant": "Vatican II enseigne que les actes de l'union intime et chaste des époux sont « honnêtes et dignes » (<i>Gaudium et spes</i> 49), et qu'ils expriment et font grandir leur amour.",
+  "apres": "Vatican II enseigne que les actes de l'union intime et chaste des époux sont « honnêtes et dignes » (<i>Gaudium et spes</i> 49), et qu'ils expriment et font grandir leur amour. L'Église demande seulement de ne pas fermer volontairement cette union au don de la vie.",
+  "raison": "Dire que l'Église écarte le jugement d'Augustin sans cette condition laisse croire que l'union et la fécondité peuvent être séparées à volonté.",
+  "source": "Catéchisme, n. 2362, 2366 et 2370 ; Gaudium et spes 49-51 ; Humanae vitae 11-12.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), L'essentiel",
+  "avant": "<li>L'Église n'a pas repris le jugement sévère d'Augustin sur l'union des époux qui ne vise pas à donner la vie.</li>",
+  "apres": "<li>L'Église n'a pas repris l'idée d'Augustin que l'union des époux est une faute légère quand elle ne cherche pas un enfant.</li>",
+  "raison": "« Qui ne vise pas à donner la vie » se lit trop bien « qui refuse de la donner ».",
+  "source": "Cours 2, leçon 11 ; Catéchisme, n. 2366.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), la fuite du pasteur",
+  "avant": "Il répond qu'un pasteur le peut quand son peuple ne reste pas sans secours, par exemple si d'autres prêtres demeurent ou si les gens se sont mis à l'abri. S'il le prive des sacrements, il devient le mercenaire de l'Évangile : ",
+  "apres": "Il répond qu'un pasteur le peut si son peuple ne reste pas sans secours : par exemple quand c'est lui seul que l'on poursuit, quand d'autres prêtres demeurent ou quand les gens se sont mis à l'abri. Celui qui prive les siens des sacrements devient le mercenaire de l'Évangile : ",
+  "raison": "Il manquait le premier cas de la lettre à Honorat, celui que le Christ lui-même permet : fuir quand on est personnellement poursuivi.",
+  "source": "Lettre 228 ; cours 2, leçon 9 (02.txt, l. 737).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), mort d'Augustin",
+  "avant": "Il meurt le 28 août. Son ami Possidius, qui était là et qui racontera sa vie, note qu'il ne fit pas de testament : il n'avait rien, et demandait seulement qu'on garde les livres de l'Église.</p>\n<verifie>Augustin doute-t-il de la miséricorde, pour mourir ainsi en pénitent ?<reponse>Non. Il pense que même un bon chrétien, même un prêtre, ne doit pas quitter la vie sans se reconnaître pécheur. Il avoue sa misère devant celui dont il sait qu'il pardonne.</reponse></verifie>\n",
+  "apres": "Même un bon chrétien, disait-il, ne doit pas quitter la vie sans se reconnaître pécheur devant celui qui pardonne. Il meurt le 28 août. Son ami Possidius, qui était là et qui racontera sa vie, note qu'il ne fit pas de testament : il n'avait rien, et demandait seulement qu'on garde les livres de l'Église.</p>\n",
+  "raison": "Coupe : le « Vérifie » tient en une phrase.",
+  "source": "Cours 2, leçon 9.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), mots clés",
+  "avant": "<mot terme=\"Serviteurs de Dieu\">Laïcs de l'Afrique chrétienne qui renonçaient au mariage, à la carrière et à leurs biens pour prier et étudier l'Écriture.</mot>\n<mot terme=\"Révisions\">Livre de 426-427 où Augustin reprend tous ses ouvrages dans l'ordre pour les corriger et les préciser.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : les deux termes ne paraissent plus dans la leçon.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4 (désormais 3), exercice 2, corrigé",
+  "avant": "<p>Le premier peut partir, puisque le peuple garde quelqu'un pour le servir. Le second doit rester :",
+  "apres": "<p>Le premier peut partir, puisque le peuple garde quelqu'un pour le servir. Le second doit rester tant que son peuple reste :",
+  "raison": "Condition perdue : l'obligation cesse si le peuple s'est mis à l'abri.",
+  "source": "Lettre 228 ; cours 2, leçon 9, À retenir.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5 (désormais 4), objectifs et prérequis",
+  "avant": "<li>Expliquer les trois sens du mot « confession ».</li>\n<li>Montrer que les treize livres forment un seul ouvrage.</li>\n<li>Dire comment Augustin cherche Dieu dans sa mémoire.</li>\n<li>Expliquer ce qu'est le temps pour Augustin.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l1\">Leçons 1</a> à <a href=\"#l3\">3</a> : la vie d'Augustin jusqu'en 387.</li>\n</prerequis>\n",
+  "apres": "<li>Expliquer les trois sens du mot « confession », et ce qui unit les treize livres.</li>\n<li>Dire comment Augustin cherche Dieu dans sa mémoire.</li>\n<li>Expliquer ce qu'est le temps pour Augustin.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l1\">Leçons 1</a> et <a href=\"#l2\">2</a> : la vie d'Augustin jusqu'en 387.</li>\n</prerequis>\n",
+  "raison": "FUSION : numéros des leçons, trois objectifs au lieu de quatre.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5 (désormais 4), exemple du visiteur",
+  "avant": "<exemple><p>Un visiteur entre dans une église où un homme prie à voix haute. Cette prière ne lui est pas adressée. À l'écouter, il apprend pourtant qui est ce Dieu, et peut finir par prier avec lui. Le lecteur des <i>Confessions</i> est à cette place.</p></exemple>\n",
+  "apres": "",
+  "raison": "Coupe : la question d'ouverture dit déjà que le livre est une prière.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5 (désormais 4), les sens de l'Écriture",
+  "avant": "<p>En méditant ces versets, il admet qu'un même passage puisse porter plusieurs sens vrais. Il y met des conditions : chaque sens doit être conforme à la foi et servir l'amour de Dieu et du prochain, et l'on cherche d'abord ce que l'auteur a voulu dire.</p>\n",
+  "apres": "",
+  "raison": "Coupe : sujet entier retiré ; il n'est repris ni par un objectif ni par un exercice, et l'Écriture a sa leçon dans l'autre abrégé sur Augustin.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5 (désormais 4), avant la création",
+  "avant": "Des adversaires demandaient : que faisait Dieu avant de créer le monde ? Une plaisanterie circulait : il préparait l'enfer pour les curieux. Augustin refuse de s'en tirer ainsi. Il répond que le temps est lui-même une créature, qui commence avec le monde. ",
+  "apres": "Des adversaires demandaient : que faisait Dieu avant de créer le monde ? Augustin répond que le temps est lui-même une créature, qui commence avec le monde. ",
+  "raison": "Coupe : la plaisanterie qu'il refuse n'apprend rien.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5 (désormais 4), exercices 1 et 2",
+  "avant": "<exercice nom=\"Rendre au mot ses sens\" niveau=\"1\">Un libraire range les <i>Confessions</i> au rayon des aveux et des scandales. Expliquez-lui son erreur.\n<corrige><p>Le français a surtout gardé un sens, l'aveu. Dans le latin d'Augustin, confesser veut dire aussi louer Dieu et déclarer sa foi. Il avoue ses fautes pour louer celui qui l'en a tiré, et passe bien plus de pages à louer Dieu qu'à les détailler. Le livre est une prière, et le lecteur est invité à la partager.</p></corrige>\n</exercice>\n<exercice nom=\"Défendre l'unité\" niveau=\"2\">« Je saute les trois derniers livres, ils n'ont rien à voir avec sa vie. » Que perd-on en faisant cela ?\n<corrige><p>On perd la réponse à la première page. Le livre s'ouvre sur un cœur sans repos et s'achève sur la paix du septième jour, qui n'a pas de soir. On perd aussi le sens de l'histoire : Dieu a fait pour un homme ce qu'il fait pour toute la création, la tourner vers lui et lui donner forme et lumière. Augustin présentait lui-même les treize livres comme une seule louange.</p></corrige>\n</exercice>\n",
+  "apres": "<exercice nom=\"Rendre au mot ses sens\" niveau=\"1\">Un libraire range les <i>Confessions</i> au rayon des aveux et des scandales, et s'étonne qu'elles finissent par un commentaire de la Genèse. Que lui expliquez-vous ?\n<corrige><p>Le français a surtout gardé un sens du mot, l'aveu. Dans le latin d'Augustin, confesser veut dire aussi louer Dieu et déclarer sa foi. Il avoue ses fautes pour louer celui qui l'en a tiré. La fin du livre répond à sa première page : le cœur sans repos trouve son image dans la paix du septième jour, qui n'a pas de soir. Dieu a fait pour un homme ce qu'il fait pour toute la création, la tourner vers lui et lui donner forme et lumière.</p></corrige>\n</exercice>\n",
+  "raison": "Coupe : deux exercices en un.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5 (désormais 4), « Je sais… »",
+  "avant": "<je-sais exercices=\"1\">Je sais expliquer les trois sens du mot « confession ».</je-sais>\n<je-sais exercices=\"2\">Je sais montrer que les treize livres forment un seul ouvrage.</je-sais>\n<je-sais exercices=\"3\">Je sais dire comment Augustin cherche Dieu dans sa mémoire.</je-sais>\n<je-sais exercices=\"4\">Je sais expliquer ce qu'est le temps pour Augustin.</je-sais>",
+  "apres": "<je-sais exercices=\"1\">Je sais expliquer les trois sens du mot « confession », et ce qui unit les treize livres.</je-sais>\n<je-sais exercices=\"2\">Je sais dire comment Augustin cherche Dieu dans sa mémoire.</je-sais>\n<je-sais exercices=\"3\">Je sais expliquer ce qu'est le temps pour Augustin.</je-sais>",
+  "raison": "FUSION : accord avec les objectifs.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5 (désormais 4), Vérifie",
+  "avant": "<verifie>Si Dieu est éternel, a-t-il attendu longtemps avant de créer ?<reponse>Non, car attendre suppose du temps, et le temps n'existe qu'avec les créatures. La volonté de Dieu est éternelle ; c'est le monde qui a commencé, et le temps avec lui.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : redit le premier paragraphe de la partie.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5 (désormais 4), mot clé Vie heureuse",
+  "avant": "<mot terme=\"Vie heureuse\">Le bonheur que tous désirent ; pour Augustin, la joie qui vient de la vérité, c'est-à-dire de Dieu.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : l'expression ne paraît pas dans la leçon.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), prérequis",
+  "avant": "<li><a href=\"#l2\">Leçon 2</a> : l'explication manichéenne du mal.</li>\n<li><a href=\"#l3\">Leçon 3</a> : Dieu connu comme esprit, la volonté divisée.</li>",
+  "apres": "<li><a href=\"#l1\">Leçon 1</a> : l'explication manichéenne du mal.</li>\n<li><a href=\"#l2\">Leçon 2</a> : Dieu connu comme esprit, la volonté divisée.</li>",
+  "raison": "FUSION : numéros des leçons.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), encadré Attention sur la privation",
+  "avant": "<attention><p>Dire que le mal est un manque ne veut pas dire qu'il ne fait pas souffrir. Un trou dans une coque n'est pas une chose, et il coule le navire.</p></attention>",
+  "apres": "<attention><p>Dire que le mal est un manque ne veut pas dire qu'il est imaginaire. Un trou dans une coque n'est pas une chose, et il coule le navire. Le malade souffre vraiment, et lui-même n'est pas un moindre bien : le manque blesse une personne qui garde toute sa dignité. Pourquoi tel innocent est-il frappé ? Augustin ne prétend pas l'expliquer. Mais ce qui manque peut être rendu, dès cette vie ou à la résurrection.</p></attention>",
+  "raison": "L'encadré tenait en une image : c'est court pour qui souffre. Il manquait la réalité de la douleur, la dignité de la personne malade ou aveugle, l'aveu qu'on n'explique pas tout, et l'espérance.",
+  "source": "Cours 3, leçon 6, Attention ; cours 5, leçon sur la nature du bien (05.txt, l. 938-942) ; Catéchisme, n. 309 et 1042-1044.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), les poires, deuxième paragraphe",
+  "avant": "<p>Il y voit une imitation de Dieu à l'envers. Faire impunément ce qui est défendu, c'est jouer à être tout-puissant. Il remarque aussi que, seul, il ne l'aurait pas fait : devant les autres, « l'on a honte de ne pas être sans honte ».</p>",
+  "apres": "<p>Il y voit une imitation de Dieu à l'envers : faire impunément ce qui est défendu, c'est jouer à être tout-puissant. Et seul, remarque-t-il, il ne l'aurait pas fait.</p>",
+  "raison": "Coupe : une citation de moins.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), le mal que nous faisons",
+  "avant": "<p>Le mal que nous faisons vient donc de la volonté. Elle se détourne",
+  "apres": "<p>La maladie ou le deuil sont un mal que l'on subit, et ils n'accusent pas celui qui souffre. Le mal que nous faisons, lui, vient de la volonté. Elle se détourne",
+  "raison": "La leçon passait de la cécité au péché sans distinguer le mal subi et le mal commis : un malade pouvait se croire coupable. C'est la première distinction du Libre Arbitre.",
+  "source": "Le Libre Arbitre I, 1, 1 ; cours 4, leçon 8 ; Jean 9:3.",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), mot clé Prescience",
+  "avant": "<mot terme=\"Prescience\">Connaissance que Dieu a de toute chose, y compris de nos actes libres à venir, sans les contraindre.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le sujet s'en va (correction suivante).",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), la prescience",
+  "avant": "\n<p>Dieu sait pourtant d'avance ce que je ferai. Suis-je encore libre ? Augustin compare avec la mémoire : me souvenir de ce que vous avez fait hier ne vous y a pas forcé. De même, Dieu connaît nos actes libres sans les contraindre.</p>",
+  "apres": "",
+  "raison": "Coupe : sujet entier retiré : ni objectif ni exercice ne le reprend, et l'argument demande plus de trois lignes pour convaincre.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), L'essentiel, prescience",
+  "avant": "<li>Dieu connaît d'avance nos actes libres sans les contraindre.</li>\n",
+  "apres": "",
+  "raison": "Coupe : accord avec la coupe précédente.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), l'image des mains",
+  "avant": "<p>On peut frapper avec ses mains, et personne ne souhaite naître sans mains. La liberté leur ressemble. On peut en mal user, mais",
+  "apres": "<p>On peut frapper avec ses mains, et elles restent un grand bienfait. La liberté leur ressemble : on peut en mal user, mais",
+  "raison": "« Personne ne souhaite naître sans mains » peut blesser une personne née ainsi, ou ses parents.",
+  "source": "Cours 4, leçon 8, dernier paragraphe.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), mot clé Privation",
+  "avant": "comme la cécité chez l'homme.</mot>",
+  "apres": "comme la santé chez le malade.</mot>",
+  "raison": "Même souci : l'exemple de la cécité suffit une fois. Et la phrase disait que la privation est la cécité, quand le bien absent est la vue.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6 (désormais 5), exercice 1",
+  "avant": "<exercice nom=\"Voir le manque\" niveau=\"1\">En quoi la surdité est-elle un mal chez un homme, et pas chez une pierre ? Que répond-on à celui qui dit : « Alors, le mal n'est rien » ?\n<corrige><p>L'homme est fait pour entendre ; la surdité lui ôte un bien qu'il devrait avoir. Rien ne manque à la pierre. Le mal est donc un manque, et un manque peut faire très mal, comme un trou dans une coque. Augustin nie seulement que le mal soit une substance, à côté des œuvres de Dieu.</p></corrige>\n</exercice>\n",
+  "apres": "<exercice nom=\"Voir le manque\" niveau=\"1\">« Si le mal est un manque, il n'est rien, et ma souffrance est imaginaire. » Que répond-on, en prenant l'exemple d'une maladie ?\n<corrige><p>La maladie n'est pas une chose posée à côté du corps : elle est la perte de la santé, que ce corps devrait avoir. Cette perte est réelle, et elle fait souffrir. Augustin nie seulement que le mal soit une substance, une puissance qui existerait par elle-même en face de Dieu. C'est aussi une raison d'espérer : ce qui manque peut être rendu.</p></corrige>\n</exercice>\n",
+  "raison": "« En quoi la surdité est-elle un mal chez un homme, et pas chez une pierre ? » peut blesser une personne sourde, et compare un homme à un caillou. La maladie, dont le corps du texte part, éprouve le même objectif.",
+  "source": "Cours 5 (05.txt, l. 890 et 976).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7 (désormais 6), objectifs et prérequis",
+  "avant": "<li>Montrer comment Augustin répond à celui qui doute de tout.</li>\n<li>Expliquer l'illumination, et ce qu'elle ne veut pas dire.</li>\n<li>Dire comment la foi et l'intelligence s'aident.</li>\n<li>Dire ce qu'Augustin reçoit des platoniciens et ce qu'il refuse.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l2\">Leçon 2</a> : les académiciens et la tentation du doute.</li>\n<li><a href=\"#l3\">Leçon 3</a> : les livres des platoniciens et le Verbe fait chair.</li>\n</prerequis>\n",
+  "apres": "<li>Montrer comment Augustin répond à celui qui doute de tout, et ce qu'est l'illumination.</li>\n<li>Dire comment la foi et l'intelligence s'aident.</li>\n<li>Dire ce qu'Augustin reçoit des platoniciens et ce qu'il refuse.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l1\">Leçon 1</a> : les académiciens et la tentation du doute.</li>\n<li><a href=\"#l2\">Leçon 2</a> : les livres des platoniciens et le Verbe fait chair.</li>\n</prerequis>\n",
+  "raison": "FUSION : numéros des leçons, trois objectifs au lieu de quatre.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7 (désormais 6), Descartes",
+  "avant": "<p>Douze siècles après, Descartes dira : « Je pense, donc je suis. » Il en fera le fondement sur lequel rebâtir toute la science. Pour Augustin, cette certitude est une étape. Elle brise le doute, montre que l'esprit n'est pas un corps, et conduit plus haut.</p>",
+  "apres": "<p>Douze siècles après, Descartes dira : « Je pense, donc je suis », et il en fera le fondement de toute la science. Pour Augustin, cette certitude est une étape : elle brise le doute, et conduit plus haut.</p>",
+  "raison": "Coupe : resserré ; « montre que l'esprit n'est pas un corps » demandait une explication que l'abrégé ne donne pas.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7 (désormais 6), le maître intérieur",
+  "avant": " Il en tire aussi une idée de l'école. Un professeur peut répéter vingt fois sa démonstration ; l'élève n'apprend que lorsqu'il dit : « Je vois ». Le seul maître qui enseigne au-dedans est le Christ. Le professeur avertit et guide ; saint Thomas d'Aquin précisera qu'il enseigne vraiment, en dépendance de ce maître-là.",
+  "apres": "",
+  "raison": "Coupe : sujet entier retiré (le maître intérieur) : ni objectif ni exercice ne le reprend.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7 (désormais 6), mot clé Maître intérieur",
+  "avant": "<mot terme=\"Maître intérieur\">Le Christ, Vérité qui enseigne au-dedans de l'esprit, quand les maîtres humains avertissent et guident.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : accord avec la coupe précédente.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7 (désormais 6), l'ontologisme",
+  "avant": "<attention><p>L'homme ne voit pas Dieu lui-même en pensant. Au XIXe siècle, des philosophes ont soutenu que notre esprit connaît Dieu directement, par nature. L'Église a jugé en 1861 que cette doctrine, l'ontologisme, ne pouvait s'enseigner sans danger. ",
+  "apres": "<attention><p>L'homme ne voit pas Dieu lui-même en pensant. Au XIXe siècle, des philosophes catholiques qui se réclamaient d'Augustin ont soutenu que notre esprit connaît Dieu directement, par nature. En 1861, le Saint-Office, chargé à Rome de veiller sur la foi, a jugé que sept de leurs propositions ne pouvaient s'enseigner sans danger. ",
+  "raison": "Degré d'autorité : c'est un décret du Saint-Office sur sept propositions, non un jugement solennel de l'Église. Et il manquait le lien avec Augustin, sans lequel on ne voit pas pourquoi en parler.",
+  "source": "Cours 4, leçon 9, « L'ontologisme, lecture écartée ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7 (désormais 6), Isaïe",
+  "avant": " Augustin s'appuyait sur un verset d'Isaïe qu'il lisait dans une Bible latine faite sur le grec : « Si vous ne croyez pas, vous ne comprendrez pas. » L'hébreu dit autre chose : {Isaïe 7:9|Si vous ne tenez pas ferme dans la foi, vous ne tiendrez pas !} Augustin connaissait les deux lectures et les gardait : la foi fait tenir, et elle fait comprendre.",
+  "apres": "",
+  "raison": "Coupe : la traduction latine d'Isaïe 7:9 est un détail d'érudition, qui reste au cours.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7 (désormais 6), exercices 1 et 2",
+  "avant": "<exercice nom=\"Retourner le doute\" niveau=\"1\">« On ne peut être sûr de rien. » Donnez deux réponses d'Augustin.\n<corrige><p>Certaines vérités ne dépendent pas de nos impressions : trois fois trois font neuf, que je veille ou que je dorme. Et celui qui doute existe : s'il se trompe, il est, car ce qui n'est pas ne peut se tromper. On peut ajouter que la phrase se détruit elle-même, puisqu'elle se présente comme une chose sûre.</p></corrige>\n</exercice>\n<exercice nom=\"Préciser la lumière\" niveau=\"2\">Un élève conclut : « Pour Augustin, quand je comprends un théorème, je vois Dieu. » Corrigez-le.\n<corrige><p>Il voit une vérité, dans une lumière qui vient de Dieu. On voit une fleur grâce au soleil sans regarder le soleil. L'Église a écarté l'idée que notre esprit connaîtrait Dieu directement par nature. La vision face à face est promise pour la vie éternelle. Le théorème peut toutefois le mettre en route : cette vérité qui ne change pas ne vient pas d'un esprit qui change.</p></corrige>\n</exercice>\n",
+  "apres": "<exercice nom=\"Répondre à deux élèves\" niveau=\"2\">L'un dit : « On ne peut être sûr de rien. » L'autre : « Quand je comprends un théorème, je vois Dieu. » Que répondrait Augustin à chacun ?\n<corrige><p>Au premier : trois fois trois font neuf, que je veille ou que je dorme. Et celui qui doute existe : s'il se trompe, il est, car ce qui n'est pas ne peut se tromper. Au second : tu vois une vérité, dans une lumière qui vient de Dieu, comme on voit une fleur grâce au soleil sans regarder le soleil. La vision face à face est promise pour la vie éternelle. Le théorème peut toutefois te mettre en route : cette vérité qui ne change pas ne vient pas d'un esprit qui change.</p></corrige>\n</exercice>\n",
+  "raison": "Coupe : deux exercices en un.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7 (désormais 6), « Je sais… »",
+  "avant": "<je-sais exercices=\"1\">Je sais montrer comment Augustin répond à celui qui doute de tout.</je-sais>\n<je-sais exercices=\"2\">Je sais expliquer l'illumination et ce qu'elle ne veut pas dire.</je-sais>\n<je-sais exercices=\"3\">Je sais dire comment la foi et l'intelligence s'aident.</je-sais>\n<je-sais exercices=\"4\">Je sais dire ce qu'Augustin reçoit des platoniciens et ce qu'il refuse.</je-sais>",
+  "apres": "<je-sais exercices=\"1\">Je sais montrer comment Augustin répond à celui qui doute de tout, et ce qu'est l'illumination.</je-sais>\n<je-sais exercices=\"2\">Je sais dire comment la foi et l'intelligence s'aident.</je-sais>\n<je-sais exercices=\"3\">Je sais dire ce qu'Augustin reçoit des platoniciens et ce qu'il refuse.</je-sais>",
+  "raison": "FUSION : accord avec les objectifs.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 1",
+  "avant": "niveau=\"1\" lecons=\"1 3 5\"",
+  "apres": "niveau=\"1\" lecons=\"1 2 4\"",
+  "raison": "FUSION : numéros des leçons.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2",
+  "avant": "<exercice nom=\"Relier la question et la vie\" niveau=\"2\" lecons=\"2 3 6\">Pourquoi Augustin ne pouvait-il pas se convertir tant qu'il gardait l'explication manichéenne du mal ?\n<corrige><p>Si une nature étrangère pèche en moi, je n'ai rien à me faire pardonner, et rien à changer. Quand il comprend que le mal est un manque et que le péché vient de la volonté, il reconnaît que la chaîne qui le tient est la sienne. Il découvre aussi qu'il ne peut pas la rompre seul. Il devient alors capable de demander la grâce.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : deux exercices de bilan suffisent ; celui-ci redit la leçon 1 (exercice 2) et la leçon 2 (exercice 2).",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3",
+  "avant": "niveau=\"3\" lecons=\"1 3 4 5\"",
+  "apres": "niveau=\"3\" lecons=\"1 2 3 4\"",
+  "raison": "FUSION : numéros des leçons.",
+  "source": "Repères de longueur de CONSIGNE.md.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 703",
+  "avant": "argument de son ami Nébride suffit à les réfuter",
+  "apres": "argument de son ami Nébridius suffit à les réfuter",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5400",
+  "avant": "l’avait apprise de son ami Nébride, à Carthage déjà, et",
+  "apres": "l’avait apprise de son ami Nébridius, à Carthage déjà, et",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5400",
+  "avant": "<i>Confessions</i>. Nébride posait aux manichéens",
+  "apres": "<i>Confessions</i>. Nébridius posait aux manichéens",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5414",
+  "avant": "Dieu.</li>\n<li>L’argument de Nébride ruine le système : si",
+  "apres": "Dieu.</li>\n<li>L’argument de Nébridius ruine le système : si",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5422",
+  "avant": "<mot terme=\"Argument de Nébride\">objection qu’Augustin tient de son ami Nébride : si les Ténèbres pouvaient",
+  "apres": "<mot terme=\"Argument de Nébridius\">objection qu’Augustin tient de son ami Nébridius : si les Ténèbres pouvaient",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5434",
+  "avant": "nom=\"L’alternative de Nébride\" niveau=\"2\">Exposez l’argument de Nébride sous forme d’alternative,",
+  "apres": "nom=\"L’alternative de Nébridius\" niveau=\"2\">Exposez l’argument de Nébridius sous forme d’alternative,",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5441",
+  "avant": "vulnérable : l’argument de Nébride montre que ce Dieu-là",
+  "apres": "vulnérable : l’argument de Nébridius montre que ce Dieu-là",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5908",
+  "avant": "<prerequis>\n<li>L’argument de Nébride contre le dualisme (",
+  "apres": "<prerequis>\n<li>L’argument de Nébridius contre le dualisme (",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5926",
+  "avant": "C’est l’argument de Nébride, posé cette fois en",
+  "apres": "C’est l’argument de Nébridius, posé cette fois en",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 5987",
+  "avant": "C’est l’argument de Nébride, l’ami d’Augustin, qui",
+  "apres": "C’est l’argument de Nébridius, l’ami d’Augustin, qui",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "contenus/26.html, ligne 6578",
+  "avant": "c’est l’argument de Nébride (<a href=\"#m2\">leçon",
+  "apres": "c’est l’argument de Nébridius (<a href=\"#m2\">leçon",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, dans le diagramme et dans l'autre abrégé sur Augustin.",
+  "source": "Cours 2, leçon 1 ; cours 3, leçons 5 et 6.",
+  "gravite": "léger"
+ }
+]

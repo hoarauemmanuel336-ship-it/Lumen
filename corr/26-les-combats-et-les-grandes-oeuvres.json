@@ -1,0 +1,498 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "introduction, deuxième paragraphe (l. 5)",
+  "avant": "Les deux suivantes portent sur la grâce : ce qu'il a répondu à Pélage, puis ce que l'Église a gardé de sa doctrine et ce qu'elle n'a pas suivi. La cinquième ouvre <i>La Trinité</i>, la sixième <i>La Cité de Dieu</i>.",
+  "apres": "La troisième porte sur la grâce : ce qu'il a répondu à Pélage, ce que l'Église a gardé de sa doctrine et ce qu'elle n'a pas suivi. La quatrième ouvre <i>La Trinité</i>, la cinquième <i>La Cité de Dieu</i>.",
+  "raison": "Accord avec la réunion des leçons 3 et 4 (six leçons au lieu de sept).",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, partie « La question d'un ami » (l. 28)",
+  "avant": "<p>En août 392, Augustin, jeune prêtre à Hippone, pose ce dilemme en public au prêtre manichéen Fortunat. Le débat dure deux jours, et des sténographes notent chaque mot. Fortunat finit par s'en remettre à ses supérieurs, puis quitte la ville.</p>\n",
+  "apres": "",
+  "raison": "Coupe : le débat contre Fortunat est un détail d'histoire ; le dilemme vient d'être posé et l'exercice 1 le reprend.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés (l. 53)",
+  "avant": "<mot terme=\"Dualisme\">Doctrine qui explique le monde par deux principes opposés, l'un bon et l'autre mauvais.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le mot est défini dans le corps avec « Manichéisme ».",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, partie « Un seul Dieu, deux Testaments » (l. 41)",
+  "avant": "<verifie>Pourquoi un sacrement est-il impossible aux yeux d'un manichéen ?<reponse>Parce que l'eau, le pain et l'huile sont de la matière, et que la matière vient pour lui des Ténèbres. L'Église s'en sert parce qu'elle vient de Dieu, et que le Fils de Dieu a pris un vrai corps.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : la question sort du sujet de la partie ; une phrase, posée à sa place ci-dessous, suffit.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, partie « Le manque d'un bien », dernier paragraphe (l. 36)",
+  "avant": "L'Église tient pour vérités de foi que Dieu seul crée tout, que toute créature est bonne et que Dieu n'est pas l'auteur du péché.",
+  "apres": "L'Église tient pour vérités de foi que Dieu seul crée tout, que toute créature est bonne et que Dieu n'est pas l'auteur du péché. De là viennent la dignité du corps et du mariage, et des sacrements faits d'eau, de pain et d'huile.",
+  "raison": "Garde l'essentiel de l'encadré supprimé.",
+  "source": "cours 5, leçon 12 (05.txt, l. 1107-1113)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « La contrainte », deuxième paragraphe (l. 107)",
+  "avant": "Il a toujours refusé la mort et la torture, n'a jamais demandé qu'on baptise de force des païens ou des Juifs, et a toujours tenu que l'homme « ne peut croire que s'il le veut ».",
+  "apres": "Il a toujours refusé la mort et la torture, tout en admettant les coups de verges, une punition courante de son temps. Il n'a jamais demandé qu'on baptise de force des païens ou des Juifs, même s'il approuvait l'interdiction des sacrifices païens. Et il a toujours tenu que l'homme « ne peut croire que s'il le veut ».",
+  "raison": "Deux faits adoucis. Augustin loue Marcellin d'avoir obtenu les aveux par les verges et non par le chevalet ou le feu ; et il approuvait les lois contre les sacrifices païens, nuance que le cours donne dans la même phrase.",
+  "source": "Augustin, Lettre 133, 2 ; Lettre 93, 10 ; cours 6, leçon 11 (06.txt, l. 956)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, corrigé (l. 133)",
+  "avant": "Le premier oublie ses refus : ni mort, ni torture, ni conversion forcée.",
+  "apres": "Le premier oublie ses refus : ni la mort, ni la torture, ni le baptême forcé.",
+  "raison": "« Ni conversion forcée » contredit la leçon : il a approuvé des lois qui poussaient les donatistes à revenir. Ce qu'il n'a jamais demandé, c'est qu'on baptise de force.",
+  "source": "cours 6, leçon 11 (06.txt, l. 956 et 1002)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « La contrainte », premier paragraphe (l. 106)",
+  "avant": "Des communautés entières reviennent à l'unité, et certains convertis disent avoir été retenus par l'habitude ou par la peur.",
+  "apres": "Par crainte des lois, des communautés entières reviennent à l'unité, et certains convertis disent ensuite que seules l'habitude ou la peur de leurs proches les retenaient.",
+  "raison": "Sans la crainte des lois, on croit à des retours spontanés ; et « la peur » se lisait à contresens, comme la peur des lois.",
+  "source": "cours 6, leçon 11 (06.txt, partie « 405-408 : le tournant »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « La contrainte » (l. 109)",
+  "avant": "<verifie>Que garde l'Église d'Augustin sur ce point ?<reponse>Que la foi ne se force pas, que la mort et la torture sont à refuser, et qu'on corrige quelqu'un pour son bien. Elle n'accepte plus que l'État contraigne des baptisés séparés à revenir.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : l'encadré répète le paragraphe qui le précède et le corrigé de l'exercice 3.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, titre et objectifs (réunion des leçons 3 et 4) (l. 143)",
+  "avant": "desc=\"Contre Pélage : la nature blessée et la grâce qui rend libre.\">\n<objectifs>\n<li>Exposer la doctrine de Pélage et dire ce qui la rendait séduisante.</li>\n<li>Expliquer pourquoi Augustin parle d'une nature blessée.</li>\n<li>Montrer comment la grâce agit sans supprimer la liberté.</li>\n</objectifs>",
+  "apres": "desc=\"Contre Pélage : la nature blessée, la grâce qui rend libre, et ce que l'Église n'a pas suivi.\">\n<objectifs>\n<li>Exposer la doctrine de Pélage et ce qu'Augustin lui répond.</li>\n<li>Distinguer la foi de l'Église des opinions d'Augustin sur la prédestination et sur les enfants morts sans baptême.</li>\n<li>Dire en quoi Luther et Jansénius s'écartent d'Augustin.</li>\n</objectifs>",
+  "raison": "Sept leçons quand le repère est de six au plus. Les leçons 3 et 4 forment un seul sujet, la grâce, et se répètent dans leurs résumés.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie « Un maître exigeant », repères (l. 160)",
+  "avant": "<repere titre=\"411\">Un concile réuni à Carthage condamne Célestius, disciple de Pélage.</repere>\n<repere titre=\"415\">En Palestine, un synode acquitte Pélage, qui condamne les thèses qu'on lui prête et dit reconnaître la grâce. On a acquitté un homme, conclut Augustin, et condamné sa doctrine.</repere>\n",
+  "apres": "",
+  "raison": "Coupe : 411 et 415 sont des étapes qui restent au cours ; l'encadré Attention dit déjà pourquoi la doctrine de Pélage trompait.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie « Un maître exigeant », dernier paragraphe (l. 165)",
+  "avant": "<p>On prête à Augustin la formule « Rome a parlé, la cause est finie ». Il a dit seulement, en 417, après les deux conciles et la réponse du pape : « La cause est finie ; puisse l'erreur finir un jour ! »</p>\n",
+  "apres": "",
+  "raison": "Coupe : détail d'érudition, qui reste au cours 7.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie « Une nature blessée » (l. 170)",
+  "avant": "Le Christ est leur Sauveur aussi. Seule la Vierge Marie, par une grâce spéciale de Dieu, a été préservée de tout péché.",
+  "apres": "Le Christ est leur Sauveur aussi. Il l'est même de la Vierge Marie, seule parmi nous à avoir été préservée, par sa grâce, du péché originel et de toute faute.",
+  "raison": "« Seule » semblait exclure le Christ, et la phrase laissait croire que Marie n'a pas eu besoin d'être sauvée, alors que l'Église tient qu'elle l'a été par les mérites de son Fils.",
+  "source": "Catéchisme, n. 411, 491-493 ; Pie IX, Ineffabilis Deus (1854) ; cours 7, leçon 5 (07.txt, l. 464)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie « Dieu commence, Dieu achève », tableau (l. 175)",
+  "avant": "<table>\n<tr><th>La grâce</th><th>Ce que Dieu fait</th><th>Ce que l'homme fait</th></tr>\n<tr><td>Prévenante, « qui vient avant »</td><td>Il éveille en nous la volonté du bien, avant toute décision de notre part.</td><td>Il se met à vouloir.</td></tr>\n<tr><td>Coopérante, « qui agit avec »</td><td>Il agit avec notre volonté, pour la conduire jusqu'à l'acte.</td><td>Il agit, d'une volonté vraiment sienne.</td></tr>\n</table>",
+  "apres": "<p>On appelle grâce prévenante, « qui vient avant », celle qui éveille en nous la volonté du bien avant toute décision de notre part. La grâce coopérante agit ensuite avec cette volonté, vraiment nôtre, et la conduit jusqu'à l'acte.</p>",
+  "raison": "Coupe : deux phrases disent ce que disait le tableau, dont une case (« Il se met à vouloir ») n'apprenait rien.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, même partie, moines d'Afrique (l. 180)",
+  "avant": "À quoi bon alors l'effort, demandaient des moines d'Afrique, et pourquoi reprendre un frère qui fait mal ? Augustin",
+  "apres": "À quoi bon alors l'effort, demandaient des moines d'Afrique ? Augustin",
+  "raison": "Coupe : la correction fraternelle est une seconde question, qui reste au cours.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, même paragraphe (l. 180)",
+  "avant": "et il lui donne d'agir. Le reproche d'un frère peut être justement le moyen dont il se sert.",
+  "apres": "et il lui donne d'agir.",
+  "raison": "Coupe : même raison.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, de l'encadré « Pourquoi Pélage se trompait-il » au début de la leçon 4 (l. 183)",
+  "avant": "<verifie>Pourquoi Pélage se trompait-il sur la prière d'Augustin ?<reponse>Elle garde le commandement entier : « commande ce que tu veux ». Celui qui la dit veut obéir. Il sait seulement d'où lui viendra la force, et il la demande.</reponse></verifie>\n<retenir>Tout bien qui mène au salut commence par la grâce. Elle guérit la volonté et la rend libre, si bien que l'acte est à la fois un don de Dieu et vraiment le nôtre.</retenir>\n</partie>\n<essentiel>\n<li>Pour Pélage, l'homme peut vivre sans péché par ses propres forces, et la grâce l'aide sans lui être nécessaire.</li>\n<li>Augustin enseigne que la nature créée bonne est blessée par le péché originel, transmis par la naissance et non par l'imitation.</li>\n<li>La loi montre le bien, et l'Esprit Saint donne de l'accomplir en répandant l'amour de Dieu dans les cœurs.</li>\n<li>La grâce prévenante commence en nous le bien ; la grâce coopérante l'achève avec nous.</li>\n<li>La grâce ne détruit pas la liberté, elle la guérit.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Pélagianisme\">Doctrine selon laquelle l'homme peut faire le bien et éviter le péché par ses propres forces.</mot>\n<mot terme=\"Péché originel\">Péché d'Adam, transmis à tous par la naissance ; chez nous, un état reçu et non une faute commise.</mot>\n<mot terme=\"Grâce prévenante\">Grâce par laquelle Dieu commence en nous le bien, avant toute décision de notre part ; du latin <i>praevenire</i>, « venir avant ».</mot>\n<mot terme=\"Grâce coopérante\">Grâce par laquelle Dieu agit avec notre volonté pour conduire le bien jusqu'à l'acte.</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Être juste avec Pélage\" niveau=\"1\">Qu'est-ce que Pélage voulait défendre ? Que mettait-il sous le mot « grâce », et que refusait-il ?\n<corrige><p>Il voulait des chrétiens exigeants, qui ne se cachent pas derrière leur faiblesse, et il défendait la justice de Dieu. Il appelait grâce la nature, la loi, l'exemple du Christ et le pardon du passé. Il refusait une grâce intérieure nécessaire à chaque acte bon qui mène au salut. L'homme devait alors tout seul vouloir et accomplir le bien.</p></corrige>\n</exercice>\n<exercice nom=\"Relire saint Paul\" niveau=\"2\">« Adam nous a seulement donné le mauvais exemple. » Quelle conséquence cette phrase a-t-elle sur le Christ, et quelle pratique de l'Église la contredit ?\n<corrige><p>Paul met Adam et le Christ en parallèle. Si l'un ne nous touche que par son exemple, l'autre aussi : le Christ serait un modèle à imiter, et non un Sauveur. L'Église baptise pourtant les tout-petits pour la rémission des péchés. Ils n'ont imité personne. Ils ont besoin d'être guéris d'une blessure reçue.</p></corrige>\n</exercice>\n<exercice nom=\"Tenir les deux bouts\" niveau=\"3\">Quelqu'un qui cherche à quitter une mauvaise habitude dit : « J'attends que Dieu m'en donne la grâce. » Un autre lui dit : « Tout dépend de ta volonté. » Que leur répondrait Augustin ?\n<corrige><p>Au premier, que son désir de changer est déjà un don de Dieu, et qu'une grâce reçue se met en œuvre : qu'il fasse ce qu'il peut et demande ce qu'il ne peut pas. Au second, que la volonté est blessée et qu'il décourage son ami en le laissant seul avec elle. L'ami peut prier, faire un premier pas et se faire aider ; Dieu agit aussi par là.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais exposer la doctrine de Pélage et ce qui la rendait séduisante.</je-sais>\n<je-sais exercices=\"2\">Je sais expliquer pourquoi Augustin parle d'une nature blessée.</je-sais>\n<je-sais exercices=\"3\">Je sais montrer comment la grâce agit sans supprimer la liberté.</je-sais>\n</autoevaluation>\n</lecon>\n\n<lecon titre=\"Ce que l'Église a reçu, ce qu'elle a laissé\" desc=\"La prédestination, le désir, les enfants morts sans baptême, Luther et Jansénius.\">\n<objectifs>\n<li>Exposer ce qu'Augustin dit de la prédestination, et là où l'Église ne le suit pas.</li>\n<li>Distinguer la foi de l'Église des opinions d'Augustin sur le désir et sur les enfants morts sans baptême.</li>\n<li>Dire en quoi Luther et Jansénius s'écartent d'Augustin.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l3\">Leçon 3</a> : le péché originel et la grâce prévenante.</li>\n</prerequis>\n<commencer question=\"Un docteur de l'Église peut-il se tromper ?\">\n<p>L'Église appelle Augustin le « docteur de la grâce ». Des conciles ont repris ses phrases mot pour mot. Pourtant, dès le Ve siècle, un recueil composé à Rome dit des questions les plus difficiles qu'il n'ose pas les mépriser, mais qu'il ne juge pas nécessaire de les affirmer. Cette leçon fait le tri.</p>\n</commencer>\n",
+  "apres": "</partie>\n",
+  "raison": "Réunion des leçons 3 et 4 : les résumés, exercices et ouverture intermédiaires disparaissent ; ce qui compte est repris dans la fin commune de la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Pourquoi lui et pas moi ? », premier paragraphe (l. 230)",
+  "avant": "Deux hommes entendent le même sermon : l'un se convertit, l'autre non. Si la foi est un don,",
+  "apres": "L'Église appelle Augustin le « docteur de la grâce », et des conciles ont repris ses phrases mot pour mot. Elle n'a pourtant pas suivi tout ce qu'il a écrit. Deux hommes entendent le même sermon : l'un se convertit, l'autre non. Si la foi est un don,",
+  "raison": "Transition, après la réunion des deux leçons ; elle garde l'idée de l'ouverture supprimée.",
+  "source": "cours 7, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Pourquoi lui et pas moi ? », encadré (l. 233)",
+  "avant": "Au IXe siècle, le moine Gottschalk, puis Calvin au XVIe, ont soutenu que Dieu destine les uns au salut et les autres, de la même manière, à l'enfer. L'Église a rejeté cette « double prédestination ».",
+  "apres": "D'autres après lui, dont Calvin au XVIe siècle, ont soutenu que Dieu destine les uns au salut et les autres, de la même manière, à l'enfer. L'Église a rejeté cette « double prédestination ».",
+  "raison": "Coupe : un nom suffit.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Tous les hommes », premier paragraphe (l. 236)",
+  "avant": "que le Christ est mort pour tous, et que personne n'est prédestiné à l'enfer (<i>Catéchisme de l'Église catholique</i>, n. 1037).</p>",
+  "apres": "que le Christ est mort pour tous, et que personne n'est prédestiné à l'enfer : on ne s'y perd qu'en se détournant volontairement de Dieu, jusqu'à la fin (<i>Catéchisme de l'Église catholique</i>, n. 605 et 1037). Comment Dieu choisit et donne ses grâces sans forcer personne, elle le laisse à la recherche des théologiens.</p>",
+  "raison": "Deux manques. Le n. 1037 ne porte pas la mort du Christ pour tous, qui est au n. 605. Et le lecteur croyait rejetée l'idée d'un choix gratuit de Dieu, sans mérite prévu : l'Église a écarté la lecture restrictive de Paul, elle laisse cette question aux écoles.",
+  "source": "Catéchisme, n. 605 et 1037 ; cours 7, leçon 11 (07.txt, l. 1050) et leçon 12 (l. 1164)",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Tous les hommes », deuxième paragraphe (l. 237)",
+  "avant": "En 529, le concile d'Orange, dans le sud de la Gaule, trace la limite. Il reçoit d'Augustin",
+  "apres": "Dès le Ve siècle, un recueil composé à Rome dit des questions les plus difficiles qu'il n'ose pas les mépriser, mais qu'il ne juge pas nécessaire de les affirmer. En 529, le concile d'Orange, dans le sud de la Gaule, reçoit d'Augustin",
+  "raison": "Reprise de l'ouverture supprimée de la leçon 4 : le tri de l'Église commence tôt.",
+  "source": "cours 7, leçon 12 (Indiculus)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Tous les hommes », fin (l. 238)",
+  "avant": "et ne jamais prêcher la prédestination de façon à désespérer quelqu'un.</p>\n",
+  "apres": "et ne jamais prêcher la prédestination de façon à désespérer quelqu'un.</p>\n<verifie>Une personne vous confie : « Et si je n'étais pas prédestinée ? » Que lui dites-vous ?<reponse>Que Dieu veut son salut et ne destine personne à l'enfer. Nul ne connaît la fin de sa route, mais chacun peut prier, aimer et demander la fidélité. Craindre de perdre Dieu montre déjà qu'on le désire.</reponse></verifie>\n",
+  "raison": "Garde en trois phrases l'exercice « Répondre à une angoisse », supprimé avec la réunion des leçons.",
+  "source": "cours 7, leçons 10 et 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Le désir, le mariage, les enfants », premier paragraphe (l. 240)",
+  "avant": "<partie titre=\"Le désir, le mariage, les enfants\">\n<p>À partir de 418, un évêque d'Italie, Julien d'Éclane, reprend la cause de Pélage. Il accuse Augustin d'être resté manichéen : un mal transmis par la naissance serait une nature mauvaise. Augustin répond que toute nature est bonne, et que le péché originel en est la blessure.</p>",
+  "apres": "<partie titre=\"Le désir, et les enfants morts sans baptême\">",
+  "raison": "Coupe : la controverse avec Julien d'Éclane reste au cours ; la leçon 1 et la partie « Une nature blessée » disent déjà que la nature est bonne et blessée.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, même partie, du mariage aux limbes (l. 243)",
+  "avant": "<p>Pour Augustin, le mariage est bon, et il en nomme les biens : les enfants, la fidélité, le lien sacré des époux. Son jugement sur le désir reste pourtant sévère, et sur plusieurs points l'Église a précisé ou n'a pas repris ce qu'il disait.</p>\n<table>\n<tr><th>Ce que dit Augustin</th><th>Ce qu'enseigne l'Église</th></tr>\n<tr><td>Il appelle parfois « péché » la concupiscence du baptisé, en précisant que c'est une façon de parler.</td><td>Le concile de Trente précise qu'elle n'est pas vraiment et proprement un péché chez le baptisé : elle vient du péché et y incline.</td></tr>\n<tr><td>Il lie étroitement la transmission du péché originel au désordre du désir charnel.</td><td>Ce péché se transmet avec la nature humaine ; la manière reste un mystère (<i>Catéchisme</i>, n. 404).</td></tr>\n<tr><td>L'union des époux recherchée pour le seul plaisir comporte une faute légère.</td><td>Les époux ne font rien de mal en recherchant, dans une juste modération, le plaisir que le Créateur leur a destiné (n. 2362).</td></tr>\n<tr><td>Les enfants morts sans baptême sont condamnés, à la peine la plus douce de toutes.</td><td>L'Église n'a jamais défini cela. Elle confie ces enfants à la miséricorde de Dieu et peut espérer pour eux un chemin de salut (n. 1261).</td></tr>\n</table>\n<p>Au Moyen Âge, des théologiens ont pensé que ces enfants vivaient sans souffrance, mais sans voir Dieu, dans ce qu'on a appelé les limbes. Cette hypothèse n'a jamais été définie. En 2007, une commission de théologiens a exposé, avec l'accord du pape Benoît XVI, des raisons d'espérer leur salut. L'Église célèbre leurs funérailles, et des parents en deuil peuvent s'appuyer sur cette espérance. Elle n'en baptise pas moins les tout-petits, pour qu'ils reçoivent dès maintenant la vie du Christ.</p>",
+  "apres": "<p>Pour Augustin, le mariage est bon, et il en nomme les biens : les enfants, la fidélité, le lien sacré des époux. Il juge pourtant sévèrement le désir, même entre époux, et le lie de près à la transmission du péché originel. L'Église enseigne que le plaisir des époux est voulu par le Créateur, dans une juste modération (<i>Catéchisme</i>, n. 2362), et que la manière dont ce péché se transmet reste un mystère (n. 404).</p>\n<p>Il croyait enfin que les enfants morts sans baptême sont condamnés, à la peine la plus douce de toutes. L'Église n'a jamais défini cela. Au Moyen Âge, des théologiens ont pensé que ces enfants vivaient sans souffrance, mais sans voir Dieu, dans ce qu'on a appelé les limbes ; cette opinion n'a pas été définie non plus. L'Église confie ces enfants à la miséricorde de Dieu, et peut espérer qu'il y a pour eux un chemin de salut (n. 1261). En 2007, une commission de théologiens a exposé, avec l'accord du pape Benoît XVI, de sérieuses raisons de l'espérer, sans en faire une certitude. L'Église célèbre leurs funérailles, et des parents en deuil peuvent s'appuyer sur cette espérance. Elle demande pourtant de ne pas tarder à baptiser les tout-petits.</p>",
+  "raison": "Trois raisons. Le document de 2007 parle de raisons d'espérer et non d'une connaissance certaine : la nuance manquait. Le Catéchisme dit l'appel à baptiser « d'autant plus pressant », ce que « dès maintenant » affaiblissait. La ligne du tableau sur « le seul plaisir » opposait mal Augustin et le n. 2362, puisque l'Église tient aussi pour désordonné le plaisir isolé de ses fins (n. 2351, rappelé par le cours). Le tableau de quatre lignes devient un paragraphe.",
+  "source": "Catéchisme, n. 404, 1250, 1261, 2351, 2362 ; Commission théologique internationale, L'espérance du salut pour les enfants qui meurent sans baptême (2007), conclusion ; cours 5, leçon 12 (05.txt, l. 1134) ; cours 7, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Deux lecteurs », Luther (l. 254)",
+  "avant": "Mais pour Luther, Dieu déclare juste le croyant en lui comptant la justice du Christ, qui lui reste extérieure. Pour Augustin, Dieu le rend juste, en répandant en lui la charité, et ce qui compte est",
+  "apres": "Mais pour Luther, Dieu déclare juste le croyant en lui comptant la justice du Christ, qui lui reste extérieure ; la charité vient ensuite, comme un fruit. Pour Augustin, Dieu le rend juste en répandant en lui la charité, et ce qui compte est",
+  "raison": "Un luthérien ne se reconnaîtrait pas sans cette précision : Luther ne nie pas que la vie du croyant change, il refuse que ce changement fasse partie de sa justification.",
+  "source": "cours 11, leçon 9, corrigé (11.txt, l. 833) ; Déclaration commune de 1999, 4.2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, même paragraphe (l. 254)",
+  "avant": "Trente a répondu aux réformateurs avec des phrases d'Augustin. ",
+  "apres": "",
+  "raison": "Coupe : détail.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « Deux lecteurs », Jansénius (l. 255)",
+  "avant": "En 1640 paraît l'<i>Augustinus</i> de l'évêque Jansénius, mort deux ans plus tôt. L'homme y suit toujours l'attrait le plus fort, celui de la grâce ou celui du péché, sans pouvoir y résister, et le Christ n'est mort que pour les prédestinés.",
+  "apres": "En 1640 paraît l'<i>Augustinus</i> de l'évêque Jansénius. Selon lui, l'homme déchu suit toujours l'attrait le plus fort, celui de la grâce ou celui du péché, sans pouvoir y résister, et le Christ n'est mort que pour les prédestinés.",
+  "raison": "La thèse porte sur l'homme déchu, et la phrase doit montrer que c'est Jansénius qui parle.",
+  "source": "cours 11, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, de l'encadré « Comment Augustin aurait-il voulu être lu » à l'autoévaluation (l. 256)",
+  "avant": "<verifie>Comment Augustin aurait-il voulu être lu ?<reponse>Comme un témoin soumis au jugement de l'Église. À la fin de sa vie, il a relu toute son œuvre dans ses <i>Révisions</i>, pour corriger ce qu'il y trouvait d'inexact.</reponse></verifie>\n<retenir>L'Église a reçu d'Augustin la nécessité et la gratuité de la grâce. Elle enseigne que Dieu veut le salut de tous et ne prédestine personne à l'enfer.</retenir>\n</partie>\n<essentiel>\n<li>Pour Augustin, Dieu choisit les élus sans aucun mérite prévu, et laisse les autres dans la masse de perdition.</li>\n<li>L'Église enseigne que Dieu veut le salut de tous les hommes et ne prédestine personne à l'enfer.</li>\n<li>La concupiscence vient du péché et y incline, sans être un péché chez le baptisé qui n'y consent pas.</li>\n<li>L'Église confie à la miséricorde de Dieu les enfants morts sans baptême, et peut espérer leur salut.</li>\n<li>L'autorité d'un docteur de l'Église est très grande, mais ses opinions ne sont pas toutes la foi de l'Église.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Prédestination\">Dessein éternel par lequel Dieu prépare les dons de grâce qui conduiront les élus au salut.</mot>\n<mot terme=\"Concupiscence\">Désir qui échappe à la maîtrise de la raison ; suite du péché, elle y incline sans être une faute chez le baptisé qui n'y consent pas.</mot>\n<mot terme=\"Limbes\">Dans la théologie médiévale, état des enfants morts sans baptême, privés de la vision de Dieu sans autre peine ; opinion jamais définie par l'Église.</mot>\n<mot terme=\"Jansénisme\">Doctrine tirée de l'<i>Augustinus</i> de Jansénius, selon laquelle l'homme déchu ne peut résister à la grâce ni, sans elle, au péché ; elle a été condamnée en 1653.</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Répondre à une angoisse\" niveau=\"2\">Une personne qui a lu Augustin vous confie : « Et si je n'étais pas prédestinée ? » Que lui dites-vous ?\n<corrige><p>Que l'Église n'enseigne pas que Dieu en laisserait certains de côté : il veut le salut de tous, et ne destine personne à l'enfer. Il faudrait se détourner volontairement de lui, et s'y tenir jusqu'à la fin. Augustin lui-même refusait qu'on prêche la prédestination pour désespérer quelqu'un. Personne ne connaît la fin de sa route ; chacun peut prier, aimer et demander la fidélité. Craindre de perdre Dieu montre déjà qu'on le désire.</p></corrige>\n</exercice>\n<exercice nom=\"Trier\" niveau=\"2\">Foi de l'Église ou opinion d'Augustin ? Tous les hommes naissent blessés par le péché d'Adam. Les enfants morts sans baptême sont condamnés à une peine très douce. Le désir désordonné est la voie par laquelle le péché originel se transmet.\n<corrige><p>La première phrase est de foi : Carthage, Orange et Trente l'ont enseignée. La deuxième est une opinion que l'Église n'a pas faite sienne ; elle confie ces enfants à la miséricorde de Dieu. La troisième est aussi une opinion : l'Église dit que ce péché se transmet, et laisse la manière au mystère. Un docteur peut transmettre la foi commune avec force, et y mêler ses propres vues.</p></corrige>\n</exercice>\n<exercice nom=\"Comparer\" niveau=\"3\">Luther et Jansénius se réclament tous deux d'Augustin. Que garde chacun de lui, et que perd-il ?\n<corrige><p>Luther garde la gratuité du salut. Il perd la transformation intérieure, puisque la justice reste pour lui extérieure au croyant, et la coopération de l'homme. Jansénius garde la force de la grâce. Il perd la liberté, puisque la volonté suit l'attrait le plus fort sans pouvoir résister, et il limite aux prédestinés la mort du Christ. Augustin tenait la grâce et la liberté ensemble, dans l'Église.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais exposer ce qu'Augustin dit de la prédestination, et là où l'Église ne le suit pas.</je-sais>\n<je-sais exercices=\"2\">Je sais distinguer la foi de l'Église des opinions d'Augustin sur le désir et les enfants morts sans baptême.</je-sais>\n<je-sais exercices=\"3\">Je sais dire en quoi Luther et Jansénius s'écartent d'Augustin.</je-sais>\n</autoevaluation>",
+  "apres": "<retenir>Tout bien qui mène au salut commence par la grâce, qui guérit la volonté et la rend libre. Dieu veut le salut de tous les hommes et ne prédestine personne à l'enfer.</retenir>\n</partie>\n<essentiel>\n<li>Pour Pélage, l'homme peut vivre sans péché par ses propres forces, et la grâce l'aide sans lui être nécessaire.</li>\n<li>Augustin enseigne que la nature créée bonne est blessée par le péché originel, transmis par la naissance et non par l'imitation.</li>\n<li>La grâce commence en nous le bien et l'achève avec nous ; elle ne détruit pas la liberté, elle la guérit.</li>\n<li>L'Église enseigne que Dieu veut le salut de tous les hommes, que le Christ est mort pour tous et que personne n'est prédestiné à l'enfer.</li>\n<li>Elle confie à la miséricorde de Dieu les enfants morts sans baptême, et peut espérer leur salut.</li>\n<li>L'autorité d'un docteur de l'Église est très grande, mais ses opinions ne sont pas toutes la foi de l'Église.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Pélagianisme\">Doctrine selon laquelle l'homme peut faire le bien et éviter le péché par ses propres forces.</mot>\n<mot terme=\"Péché originel\">Péché d'Adam, transmis à tous par la naissance ; chez nous, un état reçu et non une faute commise.</mot>\n<mot terme=\"Grâce prévenante\">Grâce par laquelle Dieu commence en nous le bien, avant toute décision de notre part ; du latin <i>praevenire</i>, « venir avant ».</mot>\n<mot terme=\"Prédestination\">Dessein éternel par lequel Dieu prépare les dons de grâce qui conduiront les élus au salut.</mot>\n<mot terme=\"Concupiscence\">Désir qui échappe à la maîtrise de la raison ; suite du péché, elle y incline sans être une faute chez le baptisé qui n'y consent pas.</mot>\n<mot terme=\"Jansénisme\">Doctrine tirée de l'<i>Augustinus</i> de Jansénius, selon laquelle l'homme déchu ne peut résister à la grâce ni, sans elle, au péché ; elle a été condamnée en 1653.</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Répondre à Pélage\" niveau=\"2\">« Adam nous a seulement donné le mauvais exemple. Dieu nous a créés libres et nous a dit ce qui est bien : le reste dépend de notre volonté. » Que défend-on de juste en parlant ainsi ? Que répond Augustin ?\n<corrige><p>On défend la justice de Dieu et l'effort de l'homme, et Pélage avait raison d'y tenir. Mais si Adam ne nous touche que par son exemple, le Christ aussi : il serait un modèle, et non un Sauveur. Or l'Église baptise pour la rémission des péchés des tout-petits qui n'ont imité personne. La volonté est blessée : la loi lui montre le bien, la grâce lui donne de le vouloir et de le faire. Personne n'est dispensé pour autant d'agir. On fait ce qu'on peut, et on demande ce qu'on ne peut pas.</p></corrige>\n</exercice>\n<exercice nom=\"Trier\" niveau=\"2\">Foi de l'Église ou opinion d'Augustin ? Le premier désir de croire est déjà un don de Dieu. Dieu ne veut sauver que les prédestinés. Les enfants morts sans baptême sont condamnés à une peine très douce.\n<corrige><p>La première phrase est de foi : le concile d'Orange l'a enseignée, et l'Église l'a gardée. La deuxième est une lecture que l'Église n'a pas suivie ; elle enseigne que Dieu veut le salut de tous et que le Christ est mort pour tous. La troisième est aussi une opinion : l'Église confie ces enfants à la miséricorde de Dieu, avec espérance. Un docteur peut transmettre la foi commune avec force, et y mêler ses propres vues.</p></corrige>\n</exercice>\n<exercice nom=\"Comparer\" niveau=\"3\">Luther et Jansénius se réclament tous deux d'Augustin. Que garde chacun de lui, et de quoi s'écarte-t-il ?\n<corrige><p>Luther garde la gratuité du salut. Il s'écarte d'Augustin quand il laisse la justice extérieure au croyant : pour Augustin, être justifié, c'est être rendu juste au-dedans, et la volonté guérie coopère. Jansénius garde la force de la grâce. Il perd la liberté, puisque la volonté suit l'attrait le plus fort sans pouvoir résister, et il limite aux prédestinés la mort du Christ. Augustin tenait ensemble la grâce et la liberté.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais exposer la doctrine de Pélage et ce qu'Augustin lui répond.</je-sais>\n<je-sais exercices=\"2\">Je sais distinguer la foi de l'Église des opinions d'Augustin sur la prédestination et les enfants morts sans baptême.</je-sais>\n<je-sais exercices=\"3\">Je sais dire en quoi Luther et Jansénius s'écartent d'Augustin.</je-sais>\n</autoevaluation>",
+  "raison": "Fin commune des leçons 3 et 4. L'exercice « Trier » éprouve maintenant la prédestination, qu'il laissait de côté. Le corrigé sur Luther ne dit plus qu'il « perd la transformation intérieure », ce qu'il n'a pas enseigné. Celui sur Jansénius ne prête plus à Augustin une clarté constante sur la mort du Christ pour tous.",
+  "source": "cours 7, leçons 1 à 12 ; cours 11, leçons 9 et 10 ; Orange, canon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « Égal et serviteur », dernier paragraphe (l. 305)",
+  "avant": "<p>Le Père a « envoyé » le Fils : l'envoyé est-il inférieur ? L'envoi dit une origine, répond Augustin. Le Fils vient éternellement du Père ; être envoyé, c'est être connu dans le monde comme venant de lui.</p>\n",
+  "apres": "",
+  "raison": "Coupe : la question des envois est un sujet entier, qui reste au cours 8 ; aucun exercice ne le demande.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « Trois quoi ? », Filioque (l. 315)",
+  "avant": "des Églises latines ajoutent au Credo le mot <i>Filioque</i>, « et du Fils ».",
+  "apres": "des Églises latines ajoutent au Credo le mot latin <i>Filioque</i>, « et du Fils ».",
+  "raison": "Langue nommée, comme le veut la consigne.",
+  "source": "CONSIGNE.md, Les règles",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « Un reflet dans l'esprit » (l. 327)",
+  "avant": "<verifie>Peut-on dire que le Père est la mémoire de Dieu, le Fils son intelligence et l'Esprit sa volonté ?<reponse>Non. On ferait de Dieu une seule personne avec trois facultés. Chaque Personne est Dieu tout entier, et connaît et aime d'une unique connaissance et d'un unique amour.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : l'exercice 3 pose la même question et y répond.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « Un reflet dans l'esprit », limite de l'image (l. 324)",
+  "avant": "alors que Dieu est trois Personnes, dont chacune connaît et aime.",
+  "apres": "alors que Dieu est trois Personnes, dont chacune connaît et aime, d'une unique connaissance et d'un unique amour.",
+  "raison": "Garde la précision de l'encadré supprimé : sans elle, on pourrait imaginer trois consciences.",
+  "source": "cours 8, leçon 12, encadré",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, corrigé (l. 348)",
+  "avant": "le Fils est Fils parce qu'il vient du Père. »",
+  "apres": "le Fils est Fils parce qu'il naît du Père. »",
+  "raison": "« Vient du Père » vaut aussi pour l'Esprit, et l'enfant demande justement pourquoi l'Esprit n'est pas un second fils. Le mot propre au Fils est la naissance.",
+  "source": "Symbole de Nicée-Constantinople ; cours 8, leçons 8 et 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « Un reflet dans l'esprit », légende (l. 326)",
+  "avant": "<exemple><p>Les peintres montrent Augustin sur une plage, devant un enfant qui veut verser la mer dans un trou de sable. L'enfant lui dit qu'il y parviendra plus vite que lui ne fera entrer la Trinité dans son intelligence. Cette légende du Moyen Âge n'est pas un souvenir de sa vie, mais Augustin a dit lui-même : « Si tu Le comprenais, ce ne serait pas Dieu. »</p></exemple>",
+  "apres": "<p>Augustin le savait : « Si tu Le comprenais, ce ne serait pas Dieu. »</p>",
+  "raison": "Coupe : la légende de l'enfant à la plage reste au cours ; la phrase authentique dit la même chose.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie « Une frontière qui passe dans les cœurs », Moyen Âge (l. 394)",
+  "avant": "Le Moyen Âge a parfois lu le livre autrement : le pouvoir des rois n'aurait de valeur que soumis à l'Église. Augustin ne l'a pas enseigné, même si son appel aux lois impériales contre les donatistes a pu y conduire. L'Église enseigne",
+  "apres": "Au Moyen Âge, on en a parfois conclu que le pouvoir des rois devait être soumis à l'Église, ce qu'Augustin n'enseigne pas. L'Église enseigne",
+  "raison": "Coupe : une phrase suffit.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, partie « La paix, la guerre, l'esclavage », guerre (l. 399)",
+  "avant": "Augustin voulait limiter la guerre. Sa doctrine a souvent servi à la justifier, et les papes récents appellent à dépasser l'idée de guerre juste, en gardant le droit de se défendre.",
+  "apres": "Augustin voulait limiter la guerre, et sa doctrine a souvent servi à la justifier. L'Église n'admet aujourd'hui que la légitime défense par les armes, à des conditions très strictes (<i>Catéchisme</i>, n. 2309), et les papes récents appellent à dépasser l'idée même de guerre juste.",
+  "raison": "Il manquait l'enseignement du Catéchisme, qui garde des conditions strictes ; on pouvait croire que seule demeure l'appréciation des derniers papes.",
+  "source": "Catéchisme, n. 2309 ; cours 86, leçon sur la guerre, et abrégé 86, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, même partie, esclavage (l. 400)",
+  "avant": "<p>Sur l'esclavage, il voit juste et s'arrête en chemin. Dieu n'a pas voulu qu'un homme domine un autre homme ; l'esclavage vient du péché, et non de la création. Augustin demande aux maîtres de veiller sur tous les leurs comme sur leurs enfants, sans appeler à l'abolir. L'Église l'a reconnu depuis comme contraire à la dignité humaine, et le condamne.</p>",
+  "apres": "<p>Sur l'esclavage, il pose un principe juste et s'arrête en chemin. Dieu n'a pas voulu qu'un homme domine un autre homme ; l'esclavage vient du péché, et non de la création. Mais Augustin y voit une peine du péché que la société garde. Il demande aux esclaves de servir fidèlement, aux maîtres de veiller sur eux comme sur leurs enfants, et n'appelle pas à l'abolir. Les chrétiens ont mis des siècles à aller plus loin. L'Église condamne aujourd'hui tout esclavage, comme contraire à la dignité humaine, et Léon XIV a demandé pardon de ce long retard en 2026.</p>",
+  "raison": "La page est adoucie : le cours dit qu'Augustin tient l'esclavage pour une peine du péché et demande aux esclaves de servir. « L'Église l'a reconnu depuis » taisait des siècles de retard, que l'abrégé 89 dit clairement.",
+  "source": "cours 9, leçon 9 (09.txt, l. 796 et 844) ; abrégé 89, leçon sur la justice, et cours 89 (Magnifica humanitas 176)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, même partie (l. 402)",
+  "avant": "<verifie>Un pays gagne une guerre et proclame : « Dieu est avec nous. » Que répond Augustin ?<reponse>Que Dieu donne les royaumes aux bons et aux méchants, pour des raisons le plus souvent cachées. Une victoire montre qui est le plus fort. Elle ne dit pas qui a raison.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : le paragraphe sur l'histoire dit déjà qu'on ne lit pas la faveur de Dieu dans une victoire.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, même partie, dernière citation (l. 401)",
+  "avant": "<p>Le livre s'achève sur la paix du ciel : « Là, nous nous reposerons et nous verrons ; nous verrons et nous aimerons ; nous aimerons et nous louerons. »</p>\n",
+  "apres": "",
+  "raison": "Coupe : belle citation, que rien ne demande dans la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, partie « Une seule âme et un seul cœur », Léon XIV (l. 467)",
+  "avant": " Sa devise, « en Celui qui est Un, nous sommes un », est tirée d'Augustin.",
+  "apres": "",
+  "raison": "Coupe : détail.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, objectifs (l. 441)",
+  "avant": "<li>Présenter la Règle et ceux qui en vivent.</li>\n",
+  "apres": "",
+  "raison": "Coupe : trois objectifs, trois exercices.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, partie « Le but de toute l'Écriture », Genèse (l. 453)",
+  "avant": "<p>Il faut aussi être prudent. Dans son grand commentaire de la Genèse, Augustin note que les jours de la création ne peuvent être des jours ordinaires, puisque le soleil n'est fait qu'au quatrième. Il propose que Dieu ait tout créé ensemble, une part des êtres étant en germe comme l'arbre dans la graine. Il donne cette idée comme une opinion, et l'Église ne l'a pas tranchée. Ce que la science démontre vraiment, dit-il, ne contredit pas l'Écriture bien comprise, car Dieu est l'auteur de l'une et de l'autre vérité.</p>",
+  "apres": "<p>Il faut aussi être prudent. Augustin note que les jours de la création ne peuvent être des jours ordinaires, puisque le soleil n'est fait qu'au quatrième. Il propose que Dieu ait tout créé ensemble, mais il donne cette idée comme une opinion, et l'Église ne l'a pas tranchée. Ce que la science démontre vraiment, dit-il, ne contredit pas l'Écriture bien comprise, car toute vérité vient du même Dieu.</p>",
+  "raison": "Coupe : le principe reste, le détail des germes va au cours.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, partie « Une seule âme et un seul cœur », penseurs (l. 468)",
+  "avant": "<p>Les penseurs aussi ont vécu de lui. Saint Anselme, au XIe siècle, a repris son « crois pour comprendre » et parlé d'une « foi qui cherche l'intelligence ». Augustin est, de loin, le Père de l'Église que saint Thomas d'Aquin cite le plus dans sa <i>Somme de théologie</i>. Et l'on retient de lui, dans l'Église et au-dehors,",
+  "apres": "<p>Les penseurs aussi ont vécu de lui. Il est, de loin, le Père de l'Église que saint Thomas d'Aquin cite le plus dans sa <i>Somme de théologie</i>. Et l'on retient d'Augustin, dans l'Église et au-dehors,",
+  "raison": "Coupe : un exemple suffit.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, même partie (l. 469)",
+  "avant": "<verifie>Partager selon les besoins, est-ce donner la même part à tous ?<reponse>Non. Le frère malade ou plus faible reçoit davantage. La Règle cherche l'unité des cœurs, et non l'égalité des portions.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : la phrase « chacun reçoit selon ses besoins » suffit.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 4 (l. 494)",
+  "avant": "<exercice nom=\"Suivre un héritage\" niveau=\"1\">« Augustin a fondé l'ordre du pape Léon XIV. » Corrigez cette phrase, et dites ce que cet ordre a pourtant reçu de lui.\n<corrige><p>Les papes ont formé l'ordre de Saint-Augustin au XIIIe siècle, huit cents ans après Augustin, avec des ermites d'Italie. Il a reçu de lui la Règle : la mise en commun des biens, le partage selon les besoins, un supérieur qui sert, et l'unité des cœurs tournés vers Dieu. Les dominicains et les prémontrés, entre autres, vivent du même texte.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : quatre exercices quand le repère est de trois ; le corrigé répète la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, autoévaluation (l. 502)",
+  "avant": "<je-sais exercices=\"4\">Je sais présenter la Règle et ceux qui en vivent.</je-sais>\n",
+  "apres": "",
+  "raison": "Accord avec la coupe de l'exercice 4.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 1 (l. 507)",
+  "avant": "contre Pélage, il dit que la volonté ne peut rien sans la grâce.",
+  "apres": "contre Pélage, il dit que la volonté ne peut rien pour le salut sans la grâce.",
+  "raison": "Condition perdue. L'homme blessé reste capable de vraies bonnes actions ; ce qu'il ne peut pas sans la grâce, c'est le bien qui mène au salut. L'Église a condamné l'idée contraire chez Baius.",
+  "source": "Carthage 418 et Orange, canon 7 ; Pie V contre Baius (1567) ; leçon 3 de l'abrégé, « le bien qui mène au salut »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2 (l. 510)",
+  "avant": "<exercice nom=\"Trouver le fil\" niveau=\"2\" lecons=\"2 3 5 7\">Saint Paul écrit que l'amour de Dieu a été répandu dans nos cœurs par l'Esprit Saint. Montrez que ce verset éclaire au moins trois leçons du cours.\n<corrige><p>Contre Pélage, il dit ce qu'est la grâce : un amour donné au-dedans, qui fait accomplir le bien. Contre les donatistes, il dit le fruit du baptême, qui ne va pas avec la rupture de l'unité. Dans <i>La Trinité</i>, il montre l'Esprit comme amour et comme don. Et cet amour est la racine d'« Aime, et fais ce que tu veux », comme le but de toute l'Écriture.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : deux exercices de bilan suffisent, et celui-ci fait redire les leçons.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3, leçons (l. 513)",
+  "avant": "<exercice nom=\"Lire un maître\" niveau=\"3\" lecons=\"2 4 6\">",
+  "apres": "<exercice nom=\"Lire un maître\" niveau=\"3\" lecons=\"2 3 5\">",
+  "raison": "Numéros accordés à la réunion des leçons 3 et 4.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "cours 7, leçon 12, « La volonté de Dieu de sauver tous les hommes » (07.txt, l. 1156)",
+  "avant": "Elle enseigne aussi que le Christ est mort pour tous, ce qu’Augustin lui-même a toujours tenu. Le concile de Quierzy, en 853, l’a affirmé contre le moine Gottschalk",
+  "apres": "Elle enseigne aussi que le Christ est mort pour tous. Augustin l’écrit avec saint Paul (<i>La Cité de Dieu</i> XX, 6), mais il dit ailleurs qu’aucun de ceux pour qui le Christ est mort ne se perd (<i>Lettre</i> 169, 4) : sur ce point, ses formules ne s’accordent pas toujours. Le concile de Quierzy, en 853, a affirmé que le Christ a souffert pour tous, contre le moine Gottschalk",
+  "raison": "« A toujours tenu » est inexact. La Lettre 169 dit que pas un ne périt de ceux pour qui le Christ est mort, et le Traité 48, 4 sur Jean dit des prédestinés à la perte qu'ils n'ont pas été acquis au prix de son sang.",
+  "source": "Augustin, Lettre 169, 4 ; Traités sur l'Évangile de Jean 48, 4 ; La Cité de Dieu XX, 6 (traductions anglaises lues en ligne)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "cours 6, leçon 11, « Les limites qu’il a toujours posées » (06.txt, l. 959)",
+  "avant": "Il a fermement refusé deux choses : la mort et la torture. Quand des donatistes",
+  "apres": "Il a fermement refusé deux choses : la mort et la torture. Il admettait en revanche les coups de verges, dont usaient alors les maîtres d’école et les parents (<i>Lettre</i> 133, 2). Quand des donatistes",
+  "raison": "Sans ce fait, le lecteur se trompe sur ce qu'Augustin appelait douceur : dans la même lettre où il demande la clémence, il loue Marcellin d'avoir obtenu les aveux par les verges.",
+  "source": "Augustin, Lettre 133, 2 (New Advent)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "cours 5, leçon 12, « Un seul principe, créateur de tout » (05.txt, l. 1104)",
+  "avant": "« Par eux-mêmes » : leur malice vient de leur volonté.",
+  "apres": "« D’eux-mêmes » : leur malice vient de leur volonté.",
+  "raison": "Le commentaire reprend des mots qui ne sont pas dans la citation, une ligne plus haut. Relevé par le rédacteur, confirmé.",
+  "source": "cours 5, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "cours 1 et 5, partout où le nom paraît",
+  "avant": "Nébride",
+  "apres": "Nébridius",
+  "raison": "Le même ami s'appelle Nébridius dans les cours 2 et 3, le diagramme et l'abrégé. Relevé par le rédacteur, confirmé : treize emplois, aucun dans une citation.",
+  "source": "cours 2 et 3 ; diagramme",
+  "gravite": "léger",
+  "n": 13
+ },
+ {
+  "cible": "cours:26",
+  "ou": "cours 11, leçon 9, corrigé (11.txt, l. 827)",
+  "avant": "la justice du Christ comptée au croyant sans le transformer,",
+  "apres": "la justice du Christ comptée au croyant et qui lui reste extérieure,",
+  "raison": "Luther ne dit pas que le croyant n'est pas transformé : il dit que cette transformation ne fait pas sa justice. La leçon le formule bien ailleurs (l. 790 et 833).",
+  "source": "cours 11, leçon 9 ; Déclaration commune de 1999, 4.2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "héritage, explication « Luther »",
+  "avant": "une justice du Christ comptée au croyant sans le changer au-dedans.",
+  "apres": "une justice du Christ comptée au croyant et qui lui reste extérieure.",
+  "raison": "Même raison que pour le cours 11.",
+  "source": "cours 11, leçon 9 (11.txt, l. 790)",
+  "gravite": "léger"
+ }
+]

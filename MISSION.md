@@ -11,6 +11,7 @@ Ne lance aucun autre agent, ne pousse rien, n'utilise pas de navigateur, ne touc
 Tu relis sur le fond un abrégé que tu n'as pas écrit. Lis EN ENTIER `/home/claude/abreges/RELECTURE.md`, puis `/home/claude/abreges/CONSIGNE.md`, et suis la consigne de relecture à la lettre. L'abrégé est `/home/claude/abreges/NOM.source.html`, sa matière celle décrite ci-dessus, les erreurs relevées par le rédacteur `erreurs-NOM.md`. Tu écris seulement `relecture-NOM.md` et `corr/NOM.json`. Mêmes interdits.
 
 # Mission du dernier passage (humaniser)
+Quand plusieurs NOM te sont donnés, fais-les l'un après l'autre, entièrement, sans raccourcir l'attention du dernier.
 L'abrégé NOM est écrit, relu sur le fond et corrigé. Tu lui donnes sa forme finale, en travaillant directement dans `/home/claude/abreges/NOM.source.html`.
 1. Lis EN ENTIER la skill humaniser (`SKILL.md` du dossier donné par `echo /root/.claude/skills/synced/*/humaniser`) et les règles de `/home/claude/abreges/CONSIGNE.md` ; relis un modèle pour la voix : `/home/claude/abreges/86-le-cinquieme-commandement.source.html`.
 2. Lis l'abrégé du début à la fin, exercices, corrigés, essentiels, mots clés et bilan compris. Applique humaniser en mode fichier à toute la prose : balises, attributs de structure, versets `{Référence|texte}`, numéros d'exercices et citations restent tels quels.

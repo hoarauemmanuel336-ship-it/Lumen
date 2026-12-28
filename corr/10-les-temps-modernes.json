@@ -1,0 +1,605 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "introduction (lot A : leçons 6 et 7 fondues)",
+  "avant": "La cinquième traverse le XIXe siècle, de Hegel à Newman. La sixième raconte le retour à saint Thomas d'Aquin, et la septième la redécouverte de la personne humaine, jusqu'à Edith Stein et saint Jean-Paul II.</p>",
+  "apres": "La cinquième traverse le XIXe siècle, de Hegel à Newman. La sixième raconte le retour à saint Thomas d'Aquin et la redécouverte de la personne humaine, jusqu'à Edith Stein et saint Jean-Paul II.</p>",
+  "raison": "L'annonce suit les six leçons.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Une seconde floraison",
+  "avant": "Le jésuite Suárez publie en 1597 le premier traité complet de métaphysique, l'étude de ce qui est en tant qu'il est.",
+  "apres": "En 1597, le jésuite Suárez publie la première métaphysique complète qui ne soit pas un commentaire d'Aristote. La métaphysique étudie ce qui est, en tant qu'il est.",
+  "raison": "Sans la précision, on croirait que personne n'avait écrit de métaphysique complète avant lui.",
+  "source": "Cours 10, leçon 8, L'essentiel (« séparé des commentaires d'Aristote »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés",
+  "avant": "<mot terme=\"Seconde scolastique\">Renouveau de la scolastique aux XVIe et XVIIe siècles, surtout en Espagne, au Portugal et en Italie.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le premier point de L'essentiel.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Une seconde floraison",
+  "avant": " Grotius, juriste protestant, cite Vitoria quand il traite du droit entre les nations.",
+  "apres": "",
+  "raison": "Coupe : troisième exemple, quand deux suffisent.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": " Kant critiquera plus tard une métaphysique dont le plan vient de Suárez.",
+  "apres": "",
+  "raison": "Coupe : redit la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, descriptif (lot C : Leibniz retiré)",
+  "avant": "desc=\"Descartes, ses héritiers, et la réponse de Pascal.\"",
+  "apres": "desc=\"Descartes, Spinoza, et la réponse de Pascal.\"",
+  "raison": "Leibniz est retiré.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, La fenêtre et le jardin",
+  "avant": "Il défend ainsi l'âme spirituelle, mais il manque l'unité de la personne.",
+  "apres": "Il défend ainsi l'âme spirituelle. Il sait bien qu'elle est étroitement unie au corps, mais il n'arrive pas à dire comment les deux font un seul être.",
+  "raison": "Justice envers Descartes : il refuse lui-même l'image du pilote en son navire et dit l'âme conjointe très étroitement au corps.",
+  "source": "Cours 11, leçon 6 (11.txt, l. 548 et 553).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, La fenêtre et le jardin",
+  "avant": " Enfin, la nature devient chez lui une machine sans but, et les opinions reçues sont toutes mises de côté.",
+  "apres": "",
+  "raison": "Coupe : deux reproches de plus, jetés en une phrase et jamais repris.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, La fenêtre et le jardin",
+  "avant": "C'était une mesure de prudence. Les historiens y voient surtout la question de l'eucharistie : si un corps n'est que de l'étendue, comment dire que la substance du pain change et que ses apparences demeurent ?",
+  "apres": "C'était une mesure de prudence, et le décret n'en donne pas les raisons. L'une d'elles touche l'eucharistie : si un corps n'est que de l'étendue, comment dire que la substance du pain change et que ses apparences demeurent ?",
+  "raison": "« Les historiens y voient surtout » ne se trouve pas dans le cours, qui dit « l'un des motifs » et précise que le décret ne dit pas ce qu'il faudrait corriger.",
+  "source": "Cours 11, leçon 7 (11.txt, l. 622 et 669).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Deux héritiers (lot C : Leibniz retiré)",
+  "avant": "<partie titre=\"Deux héritiers\">\n<table>\n<tr><th>Le philosophe</th><th>Son raisonnement</th><th>La réponse</th></tr>\n<tr><td>Spinoza</td><td>Si Dieu est infini, rien ne peut exister hors de lui. Tout est donc une manière d'être de Dieu, « c'est-à-dire la nature », et tout est nécessaire.</td><td>La créature n'ajoute rien à Dieu et ne le limite pas : elle a un être reçu, alors que Dieu est par lui-même.</td></tr>\n<tr><td>Leibniz</td><td>Rien n'est sans raison. Un Dieu sage et bon a donc choisi le meilleur des mondes possibles.</td><td>Dieu pourrait toujours faire un monde meilleur. Il a créé celui-ci librement, par bonté.</td></tr>\n</table>",
+  "apres": "<partie titre=\"Spinoza : Dieu, c'est-à-dire la nature\">\n<p>Baruch Spinoza (1632-1677) a lu Descartes, et il en tire une vision de tout ce qui est. Si Dieu est infini, dit-il, rien ne peut exister hors de lui. Tout est donc une manière d'être de Dieu, « c'est-à-dire la nature », et tout est nécessaire. La philosophie de l'être répond que la créature n'ajoute rien à Dieu et ne le limite pas : elle a un être reçu, alors que Dieu est par lui-même.</p>",
+  "raison": "Coupe d'un sujet entier : Leibniz et le meilleur des mondes, qu'aucun objectif ni exercice n'éprouve. Spinoza seul se lit mieux en deux phrases que dans un tableau.",
+  "source": "CONSIGNE.md, « Repères de longueur » ; cours 11, leçon 9 (l. 860).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Spinoza",
+  "avant": "<p>Spinoza a cherché le bonheur en Dieu avec une rare honnêteté. Mais son Dieu",
+  "apres": "<p>Spinoza a cherché la vérité et le bonheur avec une rare honnêteté, et il a vu que l'homme n'est heureux qu'en Dieu. Mais son Dieu",
+  "raison": "Justice envers Spinoza : le cours reconnaît ce qu'il a vu de vrai.",
+  "source": "Cours 11, leçon 9 (11.txt, l. 868).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel, dernier point",
+  "avant": "Pour Pascal, le Dieu des philosophes est le vrai Dieu, mais le Dieu qui sauve se fait connaître au cœur, dans le Christ.",
+  "apres": "Le Dieu que la raison atteint et le Dieu d'Abraham sont le même Dieu ; Pascal rappelle que celui qui sauve se fait connaître au cœur, dans le Christ.",
+  "raison": "Pascal écrit « non des philosophes et des savants » : lui faire dire que le Dieu des philosophes est le vrai Dieu est l'interprétation du cours, non sa parole.",
+  "source": "Cours 11, leçon 11 (11.txt, l. 1064 et 1068).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "et d'avoir fait de l'âme et du corps deux êtres.",
+  "apres": "et d'avoir fait de l'âme et du corps deux choses complètes, sans pouvoir dire comment elles font un seul homme.",
+  "raison": "Même précision que dans la leçon.",
+  "source": "Cours 11, leçon 6 (l. 548 et 549).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Vérifiez (cercle cartésien)",
+  "avant": "<verifie>Descartes prouve Dieu par ses idées claires, et garantit ses idées claires par Dieu. Que lui a-t-on objecté ?<reponse>Qu'il tourne en rond. C'est le « cercle cartésien », relevé dès 1641 par le théologien Arnauld. Descartes répond que Dieu garantit seulement le souvenir des démonstrations passées, et non ce que je vois avec évidence en ce moment.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe : objection de spécialistes, exposée au diagramme.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés",
+  "avant": "<mot terme=\"Doute méthodique\">Doute volontaire et provisoire par lequel Descartes écarte tout ce qui n'est pas absolument certain, afin de trouver une vérité sûre.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit l'encadré de la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, définition du cœur",
+  "avant": "Il ne s'agit donc pas d'abord d'émotion.",
+  "apres": "Quand Pascal parle de « Dieu sensible au cœur », il ne s'agit donc pas d'abord d'émotion.",
+  "raison": "L'objectif et le « Je sais… » reprennent une expression de Pascal que la leçon ne citait nulle part.",
+  "source": "Cours 11, leçon 11 (11.txt, « Les raisons du cœur », fragment 424).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Pascal",
+  "avant": "<p>Ses <i>Pensées</i>, restées inachevées, partent de l'homme. Il est misérable et s'étourdit pour ne pas penser à sa mort. Il est grand aussi, « roseau pensant », le plus faible de la nature, mais qui sait qu'il meurt.",
+  "apres": "<p>Ses <i>Pensées</i>, restées inachevées, partent de l'homme, misérable et grand à la fois : un « roseau pensant », le plus faible de la nature, mais qui sait qu'il meurt.",
+  "raison": "Resserré.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés",
+  "avant": "<mot terme=\"Motifs de crédibilité\">Signes extérieurs, surtout les miracles et les prophéties, et aussi l'Église, qui permettent à la raison de reconnaître que Dieu a parlé.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : l'expression n'est employée nulle part dans la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Tout vient des sens ?",
+  "avant": "<p>Trois auteurs de langue anglaise en tirent les conséquences.</p>\n<reperes>\n<repere titre=\"John Locke, 1690\">L'esprit est d'abord une feuille blanche. Mais Locke ajoute qu'il ne connaît directement que ses idées. La substance, ce que la chose est, devient un « je ne sais quoi » caché sous ses qualités.</repere>\n<repere titre=\"George Berkeley, 1710\">Si nous ne connaissons que nos idées, une matière hors de l'esprit ne se conçoit même pas : être, c'est être perçu. Cet évêque anglican espérait ainsi abattre le matérialisme, qui n'admet que la matière.</repere>\n<repere titre=\"David Hume, 1739-1748\">Nous voyons des faits se suivre, jamais un lien nécessaire. À force de voir la fumée après le feu, l'esprit prend l'habitude de l'attendre : voilà toute l'idée de cause. Et quand je me cherche moi-même, je trouve une chaleur, une douleur, un plaisir, jamais un « moi ».</repere>\n</reperes>",
+  "apres": "<p>Hume (1711-1776) en tire la conséquence. Nous voyons des faits se suivre, jamais un lien nécessaire. À force de voir la fumée après le feu, l'esprit prend l'habitude de l'attendre : voilà, pour lui, toute l'idée de cause.</p>",
+  "raison": "Coupe de trois sujets : Locke et la substance, Berkeley et la matière, Hume et le moi. Aucun objectif ni exercice ne les éprouve, et la leçon ne se sert que de la cause.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Ce que l'intelligence voit",
+  "avant": "<p>Le moi non plus n'est pas une impression parmi d'autres. Hume écrit : « je tombe toujours sur quelque perception ». Celui qui tombe sur ces perceptions, les compare et s'en souvient est le moi qu'il cherchait.</p>\n",
+  "apres": "",
+  "raison": "Va avec la coupe précédente.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Le Dieu horloger, réponse aux déistes",
+  "avant": "n'est pas enfermé dans ce qu'elles peuvent faire.</p>",
+  "apres": "n'est pas enfermé dans ce qu'elles peuvent faire. À Rousseau, on répond que nous recevons presque tout notre savoir d'autres hommes : croire un témoin digne de foi, après l'avoir examiné, est un acte de la raison.</p>",
+  "raison": "L'objection de Rousseau restait sans réponse visible ; la phrase vient de l'encadré retiré plus bas.",
+  "source": "Cours 12, leçon 10 (12.txt, l. 1014) et leçon 11 (l. 1113).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré sur les Lumières",
+  "avant": "<attention><p>Aux Lumières, le mouvement d'idées du XVIIIe siècle, Kant donne pour devise : « Ose savoir ! » L'Église accepte que chacun pense par soi-même, et que les sciences aient leurs propres méthodes. Elle refuse une raison qui ne dépendrait ni du vrai ni de Dieu. Croire un témoin digne de foi, après l'avoir examiné, est un acte de la raison.</p></attention>\n",
+  "apres": "",
+  "raison": "Coupe d'un sujet entier : les Lumières, sans objectif ni exercice ; Kant y paraissait avant d'être présenté. L'idée utile (le témoin) passe dans la réponse à Rousseau.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1 (lot C)",
+  "avant": " Leibniz complétait ainsi la phrase : « excepté l'intelligence elle-même ».",
+  "apres": "",
+  "raison": "Leibniz n'est plus présenté dans l'abrégé.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Dieu a-t-il parlé ?",
+  "avant": "<p>Saint Paul dit pourquoi la raison ne suffit pas : {1 Corinthiens 2:9|ce que le cœur de l’homme n’a pas imaginé, voilà ce que Dieu a préparé pour ceux qui l’aiment}.</p>\n",
+  "apres": "",
+  "raison": "Coupe : redit la carte « Nécessaire ».",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés",
+  "avant": "<mot terme=\"Modernisme\">Courant du début du XXe siècle, condamné en 1907, qui faisait naître la religion d'une expérience intérieure et des dogmes de simples symboles changeants.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le paragraphe de la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Retrouver Dieu par le devoir",
+  "avant": "<p>Or le juste est parfois malheureux et le tricheur comblé. Le devoir serait absurde si les choses en restaient là. Il faut donc admettre, dit Kant, que nous sommes libres, que l'âme est immortelle et qu'il y a un Dieu pour accorder un jour le bonheur à la vertu. Il appelle ces trois affirmations des postulats : on ne les démontre pas, on les admet pour que la morale ait un sens.</p>",
+  "apres": "<p>Le devoir oblige donc sans promettre de récompense, et il suppose que nous sommes libres. Pourtant le juste est parfois malheureux et le tricheur comblé, et la raison ne peut admettre, dit Kant, que les choses en restent là. Il faut que l'âme soit immortelle, et qu'il y ait un Dieu pour accorder un jour le bonheur à la vertu. Liberté, immortalité, Dieu : il appelle ces trois affirmations des postulats. On ne les démontre pas, on les admet pour que la morale ait un sens.</p>",
+  "raison": "Le texte faisait dépendre le devoir de la récompense, et la liberté du bonheur du juste. Chez Kant, le devoir oblige par lui-même et la liberté en est la condition ; seuls l'immortalité et Dieu viennent du bien complet, la vertu unie au bonheur.",
+  "source": "Cours 13, leçon 8 (13.txt, l. 717, 719, 722 et 733).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "parce que le devoir serait absurde sans un Dieu.",
+  "apres": "pour que la vertu puisse un jour être heureuse.",
+  "raison": "Même raison : pour Kant, le devoir oblige même celui qui ne croit pas en Dieu.",
+  "source": "Cours 13, leçon 8 (l. 717 à 722).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Reçu et refusé",
+  "avant": "<p>Une première objection vient de sa propre pensée. Kant dit que la chose en soi existe et agit sur nos sens. Il en parle donc comme d'une cause, alors qu'il réserve cette notion aux phénomènes.</p>\n<p>La réponse principale est celle du réalisme.",
+  "apres": "<p>La réponse à Kant est celle du réalisme.",
+  "raison": "Coupe : l'objection interne de la chose en soi, débat de spécialistes ; la réponse du réalisme suffit.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Reçu et refusé",
+  "avant": " Au XIXe siècle, le pasteur Schleiermacher la fonde sur un sentiment de dépendance absolue. Au début du XXe, dans l'Église, les modernistes font des dogmes les symboles changeants d'une expérience intérieure. Saint Pie X",
+  "apres": " Au début du XXe siècle, dans l'Église, ceux qu'on appelle les modernistes la font naître d'une expérience intérieure, dont les dogmes ne seraient que des symboles changeants. Saint Pie X",
+  "raison": "Coupe : Schleiermacher, nommé une seule fois.",
+  "source": "CONSIGNE.md, « Repères de longueur » ; cours 13, leçon 11 (l. 1063).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3",
+  "avant": " On peut donc lire Kant en catholique, sans pouvoir le suivre en tout.",
+  "apres": "",
+  "raison": "Coupe : redit la réponse.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, descriptif (lot B : Kierkegaard et Blondel retirés)",
+  "avant": "desc=\"Hegel, Feuerbach, Marx, Nietzsche, Darwin, et trois penseurs qui montrent comment l'on croit.\"",
+  "apres": "desc=\"Hegel, Feuerbach, Marx, Nietzsche, Darwin, et Newman, qui montre comment l'on croit.\"",
+  "raison": "Suit le lot B.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, objectifs (lot B)",
+  "avant": "<li>Expliquer comment Hegel absorbe la foi dans son système, et ce que l'Église lui répond.</li>\n<li>Répondre à Feuerbach, à Marx et à Nietzsche après avoir entendu leurs raisons.</li>\n<li>Distinguer la théorie de l'évolution de la philosophie qu'on en tire.</li>\n<li>Montrer ce que Kierkegaard, Newman et Blondel disent du chemin vers la foi.</li>",
+  "apres": "<li>Dire ce que Hegel, Feuerbach, Marx et Nietzsche font de la foi, et leur répondre après avoir entendu leurs raisons.</li>\n<li>Distinguer la théorie de l'évolution de la philosophie qu'on en tire.</li>\n<li>Expliquer avec Newman comment l'on peut être certain sans démonstration.</li>",
+  "raison": "La leçon avait quatre objectifs et quatre exercices ; la consigne en demande trois au plus.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Hegel",
+  "avant": "<p>La religion est une de ces étapes. Pour Hegel, le christianisme dit vrai, mais",
+  "apres": "<p>La religion est une de ces étapes. Hegel se disait luthérien et pensait livrer enfin la vérité du christianisme. Pour lui, la foi dit vrai, mais",
+  "raison": "Justice envers Hegel : il ne se présente pas en ennemi de la foi.",
+  "source": "Cours 14, leçon 1 (14.txt, l. 32).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Darwin",
+  "avant": "survivent et se reproduisent davantage, et les petites différences s'accumulent.",
+  "apres": "survivent et se reproduisent davantage, si bien que leurs différences favorables se transmettent et s'accumulent.",
+  "raison": "Sans la transmission, la sélection naturelle n'explique rien.",
+  "source": "Diagramme, « Darwin » (« les variations favorables se transmettent et s'accumulent »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Comment l'on croit (lot B)",
+  "avant": "<partie titre=\"Comment l'on croit\">\n<p>Trois croyants du même siècle regardent, eux, comment un homme en vient à croire.</p>\n<p>Le Danois Søren Kierkegaard (1813-1855), luthérien, vit dans un pays où tout le monde se dit chrétien. Il demande comment on le devient. Aucun système ne décidera pour moi : croire engage toute la vie, et l'on y entre par un saut. L'Église retient cet appel à une décision personnelle. Elle corrige l'image du saut dans l'absurde : la foi dépasse la raison sans la contredire. Même Abraham, prêt à offrir son fils Isaac, avait une raison, dit l'épître aux Hébreux : {Hébreux 11:19|Il estimait que Dieu a le pouvoir de ressusciter même les morts}.</p>\n<p>Saint John Henry Newman (1801-1890), venu de l'anglicanisme, proclamé docteur de l'Église en 2025, part d'une remarque. Vous êtes certain que la Grande-Bretagne est une île, sans l'avoir jamais démontré. Cartes, récits, traversées : mille indices indépendants convergent, et il serait absurde de douter. La foi des simples a de même de vraies raisons, qu'ils ne savent pas toujours mettre en forme. Cette foi repose sur l'autorité de Dieu qui révèle ; les raisons montrent qu'il est sensé de le croire.</p>\n<p>Le philosophe français Maurice Blondel (1861-1949) regarde ce que l'homme veut. Il obtient un métier, une famille, une cause à servir, et découvre chaque fois qu'il voulait davantage. Il doit alors choisir : vouloir se suffire, ou accepter d'être achevé par Dieu. La philosophie montre ce besoin, sans pouvoir le combler. Et ce besoin n'est pas un droit : la grâce reste un don gratuit.</p>",
+  "apres": "<partie titre=\"Newman, ou comment l'on croit\">\n<p>Saint John Henry Newman (1801-1890), venu de l'anglicanisme et proclamé docteur de l'Église en 2025, se demande comment l'on arrive à la certitude. Vous êtes certain que la Grande-Bretagne est une île, sans l'avoir jamais démontré. Cartes, récits, traversées : de nombreux indices indépendants convergent, et il serait absurde de douter.</p>\n<p>La foi des simples a de même de vraies raisons, qu'ils ne savent pas toujours mettre en forme. Ces raisons montrent qu'il est sensé de croire. La foi elle-même repose sur l'autorité de Dieu qui se révèle, et elle est un don.</p>",
+  "raison": "Coupe de deux sujets entiers, Kierkegaard et Blondel, qui restent au cours et au diagramme. La coupe enlève aussi « L'Église retient… Elle corrige » à propos de Kierkegaard : c'est un jugement de penseurs catholiques, non un acte du Magistère. Si Kierkegaard est gardé, écrire « Un catholique retient cet appel… Il corrige ».",
+  "source": "CONSIGNE.md, « Repères de longueur » ; cours 14, leçon 5 (l. 484 à 491) et leçon 10 (l. 1029).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés (lot B)",
+  "avant": "<mot terme=\"Saut (chez Kierkegaard)\">Passage, par une décision de toute la personne, d'une manière de vivre à une autre, et en particulier entrée dans la foi.</mot>\n",
+  "apres": "",
+  "raison": "Suit le lot B.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercices 1 et 2 (lot B)",
+  "avant": "<exercice nom=\"Déceler le glissement\" niveau=\"2\">Un lecteur de Hegel dit : « Je crois à tout le Credo, je le comprends seulement mieux que les croyants. » Que change-t-il en réalité ?\n<corrige><p>Il fait de la foi un savoir provisoire, que le philosophe remplace. Or le croyant adhère à ce que Dieu révèle parce que Dieu le dit, et les mystères dépassent toujours la raison. Le contenu change aussi : la création, par exemple, n'est plus un acte libre. L'Église enseigne au contraire un Dieu distinct du monde, qui n'en a pas besoin.</p></corrige>\n</exercice>\n<exercice nom=\"Accorder, puis répondre\" niveau=\"2\">Choisissez Feuerbach, Marx ou Nietzsche. Dites d'abord ce qu'il a vu de juste, puis ce qui manque à son accusation.\n<corrige><p>Pour Marx, on accorde que la religion a pu servir à faire accepter l'injustice. On répond que les prophètes et l'Évangile la condamnent, et que l'homme ne se réduit pas à ses rapports sociaux. Pour Feuerbach : l'homme se fait des idoles, mais désirer Dieu ne prouve pas qu'il n'existe pas. Pour Nietzsche : la rancune existe, mais la charité donne par surabondance.</p></corrige>\n</exercice>",
+  "apres": "<exercice nom=\"Accorder, puis répondre\" niveau=\"2\">Choisissez deux de ces quatre penseurs : Hegel, Feuerbach, Marx, Nietzsche. Dites pour chacun ce qu'il a vu de juste, puis ce qu'on lui répond.\n<corrige><p>Pour Hegel : Dieu se révèle bien dans une histoire. Mais les mystères dépassent toujours la raison, et Dieu, distinct du monde, crée librement. Pour Feuerbach : l'homme se fait des idoles, mais désirer Dieu ne prouve pas qu'il n'existe pas. Pour Marx : la religion a pu servir à faire accepter l'injustice, mais les prophètes et l'Évangile la condamnent, et l'homme ne se réduit pas à ses rapports sociaux. Pour Nietzsche : la rancune existe, mais la charité donne par surabondance.</p></corrige>\n</exercice>",
+  "raison": "Deux exercices réunis en un, qui éprouve l'objectif réuni.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 4 (lot B)",
+  "avant": "Une amie voudrait croire, mais dit : « Je n'ai pas de preuve décisive, et je ne veux pas sauter dans le vide. » Que lui diraient Kierkegaard, Newman et Blondel ?\n<corrige><p>Kierkegaard lui dirait que personne ne choisira à sa place. Newman, qu'elle n'a pas à sauter dans le vide : elle est certaine de bien des choses sans démonstration, parce que de nombreux indices convergent, et elle peut regarder ceux de la foi ensemble. Blondel l'inviterait à examiner ce qu'elle cherche à travers tout ce qu'elle veut. Reste que la foi est un don de Dieu, et qu'on peut le lui demander.</p></corrige>",
+  "apres": "Une amie voudrait croire, mais dit : « Je n'ai pas de preuve décisive, et je ne veux pas sauter dans le vide. » Que lui répondriez-vous avec Newman ?\n<corrige><p>« Tu es déjà certaine de bien des choses sans démonstration, parce que beaucoup d'indices indépendants vont dans le même sens. Regarde ensemble ceux de la foi, au lieu d'attendre une preuve unique. Ils montrent qu'il est raisonnable de croire. Le pas lui-même est libre, et la foi est un don de Dieu : tu peux le lui demander. »</p></corrige>",
+  "raison": "Suit le lot B.",
+  "source": "CONSIGNE.md, « Repères de longueur » ; cours 14, leçon 10.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, autoévaluation (lot B)",
+  "avant": "<je-sais exercices=\"1\">Je sais expliquer comment Hegel absorbe la foi, et ce que l'Église lui répond.</je-sais>\n<je-sais exercices=\"2\">Je sais répondre à Feuerbach, à Marx et à Nietzsche après avoir entendu leurs raisons.</je-sais>\n<je-sais exercices=\"3\">Je sais distinguer la théorie de l'évolution de la philosophie qu'on en tire.</je-sais>\n<je-sais exercices=\"4\">Je sais dire ce que Kierkegaard, Newman et Blondel montrent du chemin vers la foi.</je-sais>",
+  "apres": "<je-sais exercices=\"1\">Je sais dire ce que Hegel, Feuerbach, Marx et Nietzsche font de la foi, et leur répondre.</je-sais>\n<je-sais exercices=\"2\">Je sais distinguer la théorie de l'évolution de la philosophie qu'on en tire.</je-sais>\n<je-sais exercices=\"3\">Je sais expliquer avec Newman comment l'on peut être certain sans démonstration.</je-sais>",
+  "raison": "Suit le lot B.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "<mot terme=\"Projection\">Selon Feuerbach, mécanisme par lequel l'homme attribue à un être imaginaire, Dieu, ses propres perfections portées à l'infini.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : le mot n'est employé nulle part dans la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "<mot terme=\"Dialectique (chez Hegel)\">Mouvement par lequel l'Esprit avance de contradiction en contradiction, chaque étape étant à la fois supprimée, gardée et élevée.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Hegel",
+  "avant": "que Dieu se révèle dans une histoire, et qu'une vérité se comprend mieux dans l'ensemble.",
+  "apres": "que Dieu se révèle dans une histoire.",
+  "raison": "Resserré.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), titre, objectifs, prérequis",
+  "avant": "<lecon titre=\"Le retour à saint Thomas\" desc=\"L'encyclique Aeterni Patris, l'autorité d'un maître et les écoles qui s'en réclament.\">\n<objectifs>\n<li>Expliquer pourquoi Léon XIII choisit saint Thomas, et ce qu'il demande.</li>\n<li>Dire quelle autorité l'Église donne à sa philosophie.</li>\n<li>Reconnaître plusieurs manières de lire saint Thomas au XXe siècle.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l2\">Leçon 2</a> : le réalisme, ou philosophie de l'être.</li>\n<li><a href=\"#l4\">Leçon 4</a> : Kant et le modernisme.</li>\n</prerequis>",
+  "apres": "<lecon titre=\"Saint Thomas et la personne\" desc=\"Le retour à saint Thomas, Edith Stein, le personnalisme et Karol Wojtyła.\">\n<objectifs>\n<li>Dire pourquoi Léon XIII choisit saint Thomas, et quelle autorité l'Église donne à sa philosophie.</li>\n<li>Montrer comment Edith Stein monte de sa propre existence jusqu'à Dieu.</li>\n<li>Exposer la norme personnaliste de Karol Wojtyła et ce que l'Église a reçu de cette pensée.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l2\">Leçon 2</a> : le réalisme, ou philosophie de l'être.</li>\n<li><a href=\"#l4\">Leçon 4</a> : Kant, le modernisme, et la personne qu'on ne traite pas simplement comme un moyen.</li>\n</prerequis>",
+  "raison": "La paire avait sept leçons ; la consigne en demande cinq d'ordinaire, six au plus. ",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), Un remède aux maux du siècle",
+  "avant": "<p>Les catholiques du début du XIXe siècle manquaient d'une philosophie solide. Les uns se méfiaient de la raison et attendaient tout de la tradition. Les autres lui demandaient trop et voulaient démontrer les dogmes. En Italie et en Allemagne, quelques maîtres reviennent alors à saint Thomas, qui donne à la raison sa vraie place.</p>",
+  "apres": "<p>Au début du XIXe siècle, bien des catholiques manquaient d'une philosophie solide. Les uns attendaient tout de la tradition, les autres voulaient démontrer les dogmes. En Italie et en Allemagne, quelques maîtres reviennent alors à saint Thomas, qui donne à la raison sa vraie place.</p>",
+  "raison": "Resserré.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), L'Église et le personnalisme",
+  "avant": "Et la liberté est liée à la vérité.</p>",
+  "apres": "Et la liberté est faite pour la vérité et pour le bien : respecter une personne n'est pas approuver tous ses choix.</p>",
+  "raison": "Accueille l'idée de l'encadré sur Mounier, qui disait deux choses sans lien.",
+  "source": "Cours 16, leçon 6 (16.txt, l. 623).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), Ni un atome, ni un rouage",
+  "avant": " dans les années 1930, entre la crise économique et la montée des totalitarismes.",
+  "apres": " dans les années 1930, devant la montée des totalitarismes.",
+  "raison": "Resserré.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), corrigé 3",
+  "avant": " Le même texte concerne aussi le patron, puisque l'homme ne se trouve qu'en se donnant.",
+  "apres": "",
+  "raison": "Coupe : la question n'en demande pas tant.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), repère 1965 et 1983",
+  "avant": "Le concile Vatican II, puis le Code de droit canonique, recueil des lois de l'Église, le gardent comme maître en théologie.",
+  "apres": "Le concile Vatican II, puis le recueil des lois de l'Église, le gardent comme maître en théologie.",
+  "raison": "Resserré.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), L'Église et le personnalisme, début",
+  "avant": "L'Église n'a pas fait du personnalisme une philosophie officielle. Elle en a reçu une langue, et lui demande deux choses.",
+  "apres": "L'Église n'a pas fait du personnalisme une philosophie officielle, et elle lui demande deux choses.",
+  "raison": "Ce qu'elle en a reçu se dit maintenant à propos de Mounier.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), repère 1923",
+  "avant": "<repere titre=\"1923\">Pie XI lance « Allez à Thomas », et demande que personne n'exige des autres plus que l'Église n'exige de tous.</repere>\n",
+  "apres": "",
+  "raison": "Coupe : la liberté des écoles est dite dans le paragraphe qui suit.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), repère 1998",
+  "avant": "<repere titre=\"1998\">Dans l'encyclique <i>Fides et ratio</i>, « la foi et la raison », saint Jean-Paul II voit en lui un modèle, et rappelle que l'Église ne canonise aucune philosophie particulière.</repere>\n",
+  "apres": "",
+  "raison": "Fides et ratio est présentée à la fin de la leçon, où passe la précision sur l'autorité.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), Vérifiez et Une famille qui discute",
+  "avant": "<verifie>Un professeur préfère Suárez à saint Thomas sur une question débattue. S'écarte-t-il de la foi ?<reponse>Non. Il s'en écarterait en niant, par exemple, que l'âme est spirituelle, qu'il soit d'ailleurs thomiste ou non.</reponse></verifie>\n</partie>\n<partie titre=\"Une famille qui discute\">\n<p>Le néothomisme n'a jamais été une école unique. Voici quatre de ses manières.</p>\n<cartes>\n<carte titre=\"Garrigou-Lagrange\" tag=\"La tradition de l'école\">Dominicain, il enseigne cinquante ans à Rome. Il défend contre les modernistes le sens stable des dogmes, et tient que tous les baptisés sont appelés à la prière la plus profonde.</carte>\n<carte titre=\"Jacques Maritain\" tag=\"La culture\">Converti avec sa femme Raïssa, il met saint Thomas en dialogue avec les sciences, l'art et la politique. Il défend un humanisme ouvert à Dieu.</carte>\n<carte titre=\"Étienne Gilson\" tag=\"Les textes\">Historien, il montre combien les modernes vivent de la pensée du Moyen Âge. Il remet au centre l'acte d'être : ce par quoi chaque chose existe, reçu de Dieu, qui est l'Être même.</carte>\n<carte titre=\"Joseph Maréchal\" tag=\"La réponse à Kant\">Il part du sujet, comme Kant, pour montrer que toute connaissance tend vers l'être sans limite. Gilson objecte qu'on ne rejoint pas les choses en partant de la pensée. L'Église n'a pas tranché.</carte>\n</cartes>",
+  "apres": "",
+  "raison": "Coupe d'un sujet entier : les quatre manières de lire saint Thomas (Garrigou-Lagrange, Maritain, Gilson et Maréchal), qui reste au cours ; la question sur Suárez double l'exercice « Classer ». La balise de fin de partie est comprise dans la coupe, si bien que l'encadré « À retenir » clôt la partie précédente.",
+  "source": "CONSIGNE.md, « Repères de longueur » ; cours 15, leçons 6, 7, 8 et 11.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), fin de la leçon 6, ouverture de la leçon 7, phénoménologie, début d'Edith Stein",
+  "avant": "<essentiel>\n<li>Le néothomisme est le renouveau de la pensée de saint Thomas, mise en dialogue avec les questions modernes.</li>\n<li>Dans <i>Aeterni Patris</i> (1879), Léon XIII demande de restaurer la sagesse de saint Thomas en accroissant l'ancien par le nouveau.</li>\n<li>La philosophie prépare le chemin de la foi, aide la théologie à s'ordonner et répond aux objections.</li>\n<li>Les vingt-quatre thèses de 1914 sont des repères sûrs, et ne sont pas des dogmes.</li>\n<li>L'Église tient saint Thomas pour un maître et un modèle, et ne canonise aucune philosophie particulière.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Néothomisme\">Renouveau de la pensée de saint Thomas aux XIXe et XXe siècles, qui le prend pour maître et le met en dialogue avec les questions modernes.</mot>\n<mot terme=\"Aeterni Patris\">« Du Père éternel », encyclique de Léon XIII (1879) sur la restauration de la philosophie chrétienne selon la pensée de saint Thomas.</mot>\n<mot terme=\"Vingt-quatre thèses\">Propositions approuvées à Rome en 1914 comme résumé de la philosophie de saint Thomas, et proposées comme des normes directives sûres.</mot>\n<mot terme=\"Acte d'être\">Ce par quoi une chose existe. La créature le reçoit de Dieu, qui est l'Être même.</mot>\n<mot terme=\"Fides et ratio\">« La foi et la raison », encyclique de saint Jean-Paul II (1998), qui les compare à deux ailes pour monter vers la vérité.</mot>\n</mots-cles>\n<exercices>\n<exercice nom=\"Comprendre une décision\" niveau=\"1\">« Le pape voulait faire revenir les catholiques au Moyen Âge. » Est-ce ce que demande <i>Aeterni Patris</i> ?\n<corrige><p>Non. Léon XIII cherche un remède aux erreurs de son temps. Il choisit saint Thomas parce qu'il a recueilli l'héritage des Pères et accordé la raison et la foi. Il demande d'ajouter le nouveau à l'ancien et d'écarter ce qui ne tient plus, comme la vieille physique.</p></corrige>\n</exercice>\n<exercice nom=\"Classer\" niveau=\"2\">Dites ce qui oblige la foi et ce qui se discute : l'âme est immortelle ; Dieu meut la volonté par une prémotion physique ; la raison peut connaître Dieu à partir du monde.\n<corrige><p>La première et la troisième obligent la foi, parce que des conciles les ont définies. La deuxième est une thèse de l'école de saint Thomas, que les disciples de Molina refusent. Les trois figurent parmi les vingt-quatre thèses, sous une forme ou une autre : y figurer ne suffit donc pas pour qu'une phrase soit un dogme.</p></corrige>\n</exercice>\n<exercice nom=\"Reconnaître une manière\" niveau=\"2\">Trois professeurs enseignent saint Thomas. Le premier part du sujet qui connaît, comme Kant. Le deuxième remet au centre l'acte d'être, d'après les textes. Le troisième part d'une question sur la démocratie. À qui les rattacher, et que reproche-t-on au premier ?\n<corrige><p>Le premier suit Maréchal, à qui Gilson reproche de ne plus pouvoir rejoindre les choses, puisqu'il part de la pensée. L'Église n'a pas tranché ce débat. Le deuxième suit Gilson lui-même. Le troisième suit Maritain, qui portait saint Thomas dans la culture et la politique.</p></corrige>\n</exercice>\n</exercices>\n<autoevaluation>\n<je-sais exercices=\"1\">Je sais expliquer pourquoi Léon XIII choisit saint Thomas et ce qu'il demande.</je-sais>\n<je-sais exercices=\"2\">Je sais dire quelle autorité l'Église donne à la philosophie de saint Thomas.</je-sais>\n<je-sais exercices=\"3\">Je sais reconnaître plusieurs manières de lire saint Thomas au XXe siècle.</je-sais>\n</autoevaluation>\n</lecon>\n\n<lecon titre=\"La personne\" desc=\"La phénoménologie, Edith Stein, le personnalisme et Karol Wojtyła.\">\n<objectifs>\n<li>Expliquer ce qu'est la phénoménologie, ce que la foi en reçoit et ce qui lui manque.</li>\n<li>Montrer comment Edith Stein monte de sa propre existence jusqu'à Dieu.</li>\n<li>Exposer la norme personnaliste de Karol Wojtyła et ce que l'Église a reçu de cette pensée.</li>\n</objectifs>\n<prerequis>\n<li><a href=\"#l4\">Leçon 4</a> : le savoir borné aux phénomènes, et la personne qu'on ne traite pas simplement comme un moyen.</li>\n<li><a href=\"#l6\">Leçon 6</a> : la philosophie de l'être retrouvée.</li>\n</prerequis>\n<commencer question=\"Peut-on se servir de quelqu'un qui est d'accord ?\">\n<p>Deux adultes consentants se donnent rendez-vous, chacun pour son plaisir. Personne n'est trompé ni forcé. Où serait le mal ? En 1960, un jeune évêque polonais, Karol Wojtyła, consacre un livre à cette question. Pour y répondre, il faut savoir ce qu'est une personne.</p>\n</commencer>\n<partie titre=\"Revenir aux choses mêmes\">\n<p>Une mère attend son fils à la gare. Il n'est pas encore là, et toute sa pensée est auprès de lui. Le philosophe allemand Edmund Husserl (1859-1938) part de cette évidence : la conscience est toujours conscience de quelque chose. Elle n'est donc pas une boîte fermée d'où il faudrait sortir. Husserl demande de revenir « aux choses mêmes » : regarder ce qui se donne, et le décrire avant toute théorie.</p>\n<definition terme=\"Phénoménologie\">du grec <i>phainomenon</i>, « ce qui apparaît » : la méthode fondée par Husserl vers 1900, qui décrit les choses telles qu'elles se donnent à la conscience.</definition>\n<p>À partir de 1913, Husserl en fait un idéalisme : le monde n'aurait de sens que pour la conscience qui le vise. Plusieurs de ses élèves refusent ce tournant. Pour eux, ce qui se donne, c'est le réel. En laissant parler les phénomènes sans préjugé, certains en viennent à prendre au sérieux la prière et la paix des croyants, et arrivent à la foi.</p>\n<p>La pensée catholique reçoit cette méthode comme un art de décrire l'amour, le respect, la honte ou l'espérance. Il lui manque de dire pourquoi les choses existent, et cela revient à la philosophie de l'être.</p>\n</partie>\n<partie titre=\"Edith Stein, tenue par un autre\">\n<p>Edith Stein (1891-1942) naît dans une famille juive et devient l'élève de Husserl. Sa thèse porte sur l'empathie, l'acte par lequel la vie intérieure d'un autre nous est donnée comme la sienne. Je vois la douleur de mon ami sans l'éprouver à sa place, et je le reconnais ainsi comme une personne autre que moi. En 1921, la vie de sainte Thérèse d'Avila la décide à demander le baptême. En 1933, elle entre au Carmel.</p>",
+  "apres": "<partie titre=\"Edith Stein, tenue par un autre\">\n<p>Une mère attend son fils à la gare, et toute sa pensée est auprès de lui. Le philosophe allemand Edmund Husserl (1859-1938) part de cette évidence : la conscience est toujours conscience de quelque chose. Il demande de revenir « aux choses mêmes » : décrire ce qui se donne, avant toute théorie.</p>\n<definition terme=\"Phénoménologie\">du grec <i>phainomenon</i>, « ce qui apparaît » : la méthode fondée par Husserl vers 1900, qui décrit les choses telles qu'elles se donnent à la conscience.</definition>\n<p>Cette méthode apprend à bien décrire l'amour, le respect ou la honte. Elle ne dit pas pourquoi les choses existent, ce qui revient à la philosophie de l'être. À partir de 1913, Husserl la tourne en idéalisme. Plusieurs de ses élèves refusent de le suivre, et certains arrivent à la foi.</p>\n<p>Parmi ses élèves, Edith Stein (1891-1942), née dans une famille juive. En 1921, la vie de sainte Thérèse d'Avila la décide à demander le baptême. En 1933, elle entre au Carmel.</p>",
+  "raison": "La paire avait sept leçons ; la consigne en demande cinq d'ordinaire, six au plus. Coupes : la phénoménologie passe de trois paragraphes à deux, l'empathie s'en va avec l'exercice et le mot clé qui l'accompagnaient.",
+  "source": "CONSIGNE.md, « Repères de longueur » ; cours 16, leçons 1, 4 et 5.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), Edith Stein, sa mort",
+  "avant": "Edith Stein est emmenée avec sa sœur Rosa et meurt à Auschwitz, selon toute vraisemblance le 9 août. Elle avait offert sa vie, notamment pour son peuple. L'Église l'a reconnue martyre, puis canonisée en 1998 sous son nom de carmélite, sainte Thérèse-Bénédicte de la Croix. Elle est copatronne de l'Europe. Saint Jean-Paul II a demandé qu'en se souvenant d'elle on se souvienne aussi de la Shoah.</p>",
+  "apres": "Edith Stein est emmenée avec sa sœur Rosa et tuée à Auschwitz, selon toute vraisemblance le 9 août, comme Juive, avec des millions d'autres. Elle avait offert sa vie, notamment pour son peuple. L'Église l'honore comme martyre, parce que son arrestation répondait à la parole des évêques et qu'elle a uni sa mort à la Croix. En la canonisant en 1998, saint Jean-Paul II a demandé qu'en se souvenant d'elle on se souvienne aussi de la Shoah.</p>",
+  "raison": "Il manquait qu'elle a été tuée comme juive, et pourquoi l'Église parle pourtant de martyre : l'omission peut blesser. Le nom de carmélite et le titre de copatronne sont coupés pour la longueur.",
+  "source": "Cours 16, leçon 5 (16.txt, l. 493 et 505).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), le personnalisme, Mounier",
+  "avant": "car on devient soi-même en se donnant. Jésus avait posé la règle à propos du sabbat : {Marc 2:27|Le sabbat a été fait pour l’homme, et non l’homme pour le sabbat.} Les institutions aussi sont faites pour la personne.</p>\n<attention><p>Un beau mot ne suffit pas. Mounier a décrit la personne avec chaleur sans dire assez ce qu'elle est, et il s'est montré, après la guerre, trop indulgent envers le communisme. On invoque aussi la « personne » pour approuver n'importe quel choix, alors que sa liberté est faite pour la vérité et pour le bien.</p></attention>",
+  "apres": "car on devient soi-même en se donnant. Le concile Vatican II, en mettant la personne au cœur de son enseignement, parlera une langue que ce courant avait préparée.</p>\n<attention><p>Mounier a décrit la personne avec chaleur sans dire assez ce qu'elle est. Après la guerre, il a espéré trouver dans le communisme un allié pour les ouvriers, au point d'en minimiser le caractère totalitaire et athée.</p></attention>",
+  "raison": "Justice envers Mounier : ce que la pensée catholique lui doit, et sa raison (la justice pour les ouvriers), n'étaient pas dits. Le verset sur le sabbat est coupé pour la longueur.",
+  "source": "Cours 16, leçon 6 (16.txt, l. 591, 619, 621 et 622).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), Karol Wojtyła, ouverture",
+  "avant": "<p>Professeur dans la Pologne communiste, le futur Jean-Paul II tient ensemble deux sources : saint Thomas dit ce qu'est l'homme, la phénoménologie décrit comment il le vit. Dans <i>Personne et acte</i> (1969), il part d'une expérience simple. Quand je rougis, quelque chose arrive en moi. Quand je pardonne, c'est moi qui agis, et je deviens quelqu'un qui pardonne. La personne se possède elle-même et se détermine par ses actes libres. Elle existe avant eux, et c'est par eux que nous la connaissons.</p>",
+  "apres": "<p>Deux adultes consentants se donnent rendez-vous, chacun pour son plaisir. Personne n'est trompé ni forcé. Où serait le mal ? En 1960, un jeune évêque polonais, Karol Wojtyła, le futur Jean-Paul II, consacre un livre à cette question. Il tient ensemble deux sources : saint Thomas dit ce qu'est l'homme, la phénoménologie décrit comment il le vit. Quand je pardonne, c'est moi qui agis, et je deviens quelqu'un qui pardonne : la personne se possède elle-même et se détermine par ses actes libres.</p>",
+  "raison": "La question qui ouvrait la leçon 7 passe ici, où elle trouve sa réponse. Personne et acte n'est plus nommé.",
+  "source": "CONSIGNE.md, « Repères de longueur » ; cours 16, leçons 8 et 9.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), Karol Wojtyła",
+  "avant": "Les deux adultes du début peuvent être d'accord et se servir pourtant l'un de l'autre.",
+  "apres": "Les deux adultes peuvent être d'accord et se servir pourtant l'un de l'autre.",
+  "raison": "Ils ne sont plus au début de la leçon.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), Fides et ratio",
+  "avant": "<p>Devenu pape, Wojtyła revient sur cette longue histoire dans l'encyclique <i>Fides et ratio</i> (1998). La foi et la raison, écrit-il, sont comme deux ailes qui élèvent l'esprit humain vers la vérité. Séparées, elles s'affaiblissent toutes deux : la raison n'ose plus chercher le vrai, et la foi risque de se réduire à un sentiment ou à une superstition.</p>",
+  "apres": "<p>Devenu pape, Wojtyła revient sur cette longue histoire dans l'encyclique <i>Fides et ratio</i> (1998). La foi et la raison, écrit-il, sont comme deux ailes qui élèvent l'esprit humain vers la vérité. Séparées, elles s'affaiblissent : la raison n'ose plus chercher le vrai, et la foi risque de se réduire à un sentiment ou à une superstition. L'encyclique donne saint Thomas pour modèle, et rappelle que l'Église ne canonise aucune philosophie particulière.</p>",
+  "raison": "Reprend la précision du repère 1998 retiré.",
+  "source": "Cours 15, leçon 12 (15.txt, l. 1038).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), L'essentiel et mots clés",
+  "avant": "<essentiel>\n<li>La phénoménologie décrit les choses telles qu'elles se donnent à la conscience, qui est toujours conscience de quelque chose.</li>\n<li>Edith Stein part de l'existence fragile, reçue à chaque instant, et monte jusqu'à Dieu, qui est l'être même.</li>\n<li>Le personnalisme met la personne au centre, contre l'individualisme et contre le collectivisme.</li>\n<li>La norme personnaliste dit que la personne ne peut jamais être utilisée, et que la seule attitude juste envers elle est l'amour.</li>\n<li>L'homme ne se trouve pleinement que par le don de lui-même, et son mystère ne s'éclaire vraiment que dans le Christ.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Phénoménologie\">Méthode fondée par Husserl, qui décrit les choses telles qu'elles se donnent à la conscience.</mot>\n<mot terme=\"Empathie\">Chez Edith Stein, acte par lequel la vie intérieure d'un autre nous est donnée comme la sienne, sans que nous l'éprouvions à sa place.</mot>\n<mot terme=\"Personnalisme\">Courant qui met la personne au centre de la pensée et de la société, contre l'individualisme et le collectivisme.</mot>\n<mot terme=\"Norme personnaliste\">Chez Karol Wojtyła, règle selon laquelle la personne ne peut jamais être utilisée, et n'est traitée justement que par l'amour.</mot>",
+  "apres": "<essentiel>\n<li>Dans <i>Aeterni Patris</i> (1879), Léon XIII demande de restaurer la sagesse de saint Thomas en accroissant l'ancien par le nouveau.</li>\n<li>L'Église tient saint Thomas pour un maître et un modèle, et ne canonise aucune philosophie particulière ; les vingt-quatre thèses de 1914 sont des repères sûrs, et non des dogmes.</li>\n<li>Edith Stein part de l'existence fragile, reçue à chaque instant, et monte jusqu'à Dieu, qui est l'être même.</li>\n<li>Le personnalisme met la personne au centre, contre l'individualisme et contre le collectivisme.</li>\n<li>La personne ne peut jamais être utilisée, et la seule attitude juste envers elle est l'amour ; elle ne se trouve pleinement que par le don d'elle-même.</li>\n</essentiel>\n<mots-cles>\n<mot terme=\"Néothomisme\">Renouveau de la pensée de saint Thomas aux XIXe et XXe siècles, qui le prend pour maître et le met en dialogue avec les questions modernes.</mot>\n<mot terme=\"Vingt-quatre thèses\">Propositions approuvées à Rome en 1914 comme résumé de la philosophie de saint Thomas, et proposées comme des normes directives sûres.</mot>\n<mot terme=\"Phénoménologie\">Méthode fondée par Husserl, qui décrit les choses telles qu'elles se donnent à la conscience.</mot>\n<mot terme=\"Personnalisme\">Courant qui met la personne au centre de la pensée et de la société, contre l'individualisme et le collectivisme.</mot>\n<mot terme=\"Norme personnaliste\">Chez Karol Wojtyła, règle selon laquelle la personne ne peut jamais être utilisée, et n'est traitée justement que par l'amour.</mot>",
+  "raison": "Un seul Essentiel et une seule liste de mots clés pour la leçon fondue.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), exercice 1",
+  "avant": "<exercice nom=\"Situer une méthode\" niveau=\"2\">Un étudiant décrit avec soin l'expérience du pardon, puis conclut : « Voilà, tout est dit. » Qu'a-t-il gagné, et que lui reste-t-il à chercher ?\n<corrige><p>Il a gagné une description fidèle, faite avant toute théorie : c'est le mérite de la phénoménologie. Il lui reste à dire ce qu'est l'être capable de pardonner, et d'où vient qu'il existe. Ces questions relèvent de la philosophie de l'être.</p></corrige>\n</exercice>",
+  "apres": "<exercice nom=\"Classer\" niveau=\"2\">Pourquoi Léon XIII a-t-il choisi saint Thomas ? Dites ensuite ce qui oblige la foi et ce qui se discute : l'âme est immortelle ; Dieu meut la volonté par une prémotion physique ; la raison peut connaître Dieu à partir du monde.\n<corrige><p>Léon XIII cherche un remède aux erreurs de son temps, et saint Thomas a recueilli l'héritage des Pères en accordant la raison et la foi. La première phrase et la troisième obligent la foi, parce que des conciles les ont définies. La deuxième est une thèse de l'école de saint Thomas, que les disciples de Molina refusent. Les thomistes la lisent pourtant dans la dernière des vingt-quatre thèses : figurer dans la liste ne suffit pas pour qu'une phrase soit un dogme.</p></corrige>\n</exercice>",
+  "raison": "Reprend l'exercice « Classer » de la leçon 6 et y joint la première moitié de l'objectif. Précision : la thèse 24 parle d'une motion reçue de la cause première ; y voir la prémotion physique est la lecture des thomistes.",
+  "source": "Cours 10, leçon 6 (l. 552) ; cours 15, leçon 5 (l. 414).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçons 6 et 7 fondues (lot A), autoévaluation",
+  "avant": "<je-sais exercices=\"1\">Je sais expliquer ce qu'est la phénoménologie, ce que la foi en reçoit et ce qui lui manque.</je-sais>",
+  "apres": "<je-sais exercices=\"1\">Je sais dire pourquoi Léon XIII choisit saint Thomas, et quelle autorité l'Église donne à sa philosophie.</je-sais>",
+  "raison": "Suit les objectifs.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 1 (lot A)",
+  "avant": "lecons=\"2 3 4 7\"",
+  "apres": "lecons=\"2 3 4 6\"",
+  "raison": "La leçon 7 devient la leçon 6.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3",
+  "avant": "<exercice nom=\"Recevoir et refuser\" niveau=\"3\" lecons=\"3 4 5 7\">« L'Église a peur de la philosophie moderne. » Répondez avec trois exemples où elle a reçu quelque chose et refusé autre chose.\n<corrige><p>Elle reconnaît chez Kant le sérieux du devoir et le respect de la personne, que Wojtyła reprend et mène plus loin, et refuse une raison qui ne saurait rien de Dieu. Elle laisse la science étudier l'évolution, et refuse qu'on en tire que tout est matière. Elle a reçu de la phénoménologie l'art de décrire l'expérience, et lui demande de s'ouvrir à l'être. On peut ajouter les reproches de Voltaire et de Marx, qui l'ont renvoyée à des fautes réelles. Enfin, dans <i>Fides et ratio</i>, c'est l'Église qui demande à la raison plus d'audace.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : il reprend l'exercice « Trier » et l'exercice sur Darwin. S'il est gardé, ses leçons deviennent « 3 4 5 6 ».",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2 (lot A)",
+  "avant": "On peut rejoindre l'être en partant du sujet, comme Maréchal.",
+  "apres": "L'intelligence saisit l'être avant de se connaître elle-même.",
+  "raison": "Maréchal n'est plus présenté.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2 (lot A)",
+  "avant": "La méthode de Maréchal est discutée, notamment par Gilson.",
+  "apres": "Que l'intelligence saisisse d'abord l'être est une thèse de l'école de saint Thomas, que l'Église recommande sans en faire un dogme.",
+  "raison": "Suit l'énoncé.",
+  "source": "Cours 11, leçon 6 (11.txt, l. 564).",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Descartes, étape 1, Douter de tout",
+  "avant": "pourrait nous tromper jusque sur deux et deux font quatre",
+  "apres": "pourrait nous tromper jusque sur deux et trois font cinq",
+  "raison": "L'exemple de Descartes, dans la première Méditation, est deux et trois.",
+  "source": "Cours 11, leçon 3 (11.txt, l. 243).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Le personnalisme (frise d'ouverture)",
+  "avant": "Edith Stein, Emmanuel Mounier et Karol Wojtyła, le futur Jean-Paul II, unissent la description de l’expérience et la philosophie de l’être.",
+  "apres": "Emmanuel Mounier en donne le programme ; Edith Stein et Karol Wojtyła, le futur Jean-Paul II, unissent la description de l’expérience et la philosophie de l’être.",
+  "raison": "Le cours reproche justement à Mounier de manquer d'une philosophie de l'être ; l'union des deux sources est le fait de Stein et de Wojtyła.",
+  "source": "Cours 16, leçon 6 (16.txt, l. 621 et 631) ; diagramme, « les deux sources unies ».",
+  "gravite": "léger"
+ }
+]
