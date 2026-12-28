@@ -3,12 +3,13 @@ il range dans le coffre ce que le site y lit à chaque visite, compressé
 (gzip, type application/gzip, comme les cours) :
 · site/audios/<nom>.json → audios/<nom>.json, le texte de chaque audio
   (un texte que le site n'a plus s'efface du coffre) ;
+· site/parcours/essais/ → essais/ : les essais d'Étude, une page par bloc ;
 · site/nouveautes.html → pages/nouveautes.html ;
 · site/vies/ → vies/ : la liste des saints, une vie par fichier et leur plan
   pour les moteurs (une vie que le site n'a plus s'efface du coffre ; les
   images, elles, entrent par le robot d'envoi, dans vies/images/) ;
 · site/donnees-etude.json → etude/donnees.json, en dernier, pour qu'Étude
-  ne voie un audio nouveau qu'une fois son texte rangé.
+  ne voie un audio ou un essai nouveau qu'une fois sa page rangée.
 fichiers.js les sert à leur adresse habituelle."""
 import gzip, os, sys, tempfile
 sys.path.insert(0, os.path.dirname(__file__))
@@ -56,6 +57,10 @@ def main():
         if cle.split('/', 1)[1] not in textes:
             efface(cle)
             print(f'{cle} retiré')
+    # avant les données d'Étude, qui portent l'empreinte de chaque page
+    if os.path.isdir('site/parcours/essais'):
+        for f in sorted(os.listdir('site/parcours/essais')):
+            range_gz(f'site/parcours/essais/{f}', f'essais/{f}')
     range_vies()
     if os.path.exists('site/nouveautes.html'):
         range_gz('site/nouveautes.html', 'pages/nouveautes.html')
