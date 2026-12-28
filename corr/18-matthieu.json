@@ -1,0 +1,655 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le mariage et une clause discutée »",
+  "avant": "<p>Seul Matthieu a cette clause, deux fois. Elle traduit le grec <i>porneia</i>, et on l'a comprise de deux manières.</p>",
+  "apres": "<p>Seul Matthieu a cette clause, ici et dans le Sermon sur la montagne. Marc, Luc et saint Paul rapportent le même enseignement sans aucune exception. « Union illégitime » traduit le grec <i>porneia</i>, que les catholiques ont compris surtout de deux manières.</p>",
+  "raison": "« On l'a comprise de deux manières » présente comme complètes les deux lectures catholiques, alors que les orthodoxes et beaucoup de protestants lisent la clause autrement. « Deux fois » ne dit pas où est la première (Matthieu 5:32). L'argument décisif du cours 88, l'accord de Marc, Luc et Paul, manquait. Le reste de la partie s'accorde avec le cours 88 et avec l'abrégé 88.",
+  "source": "cours/88/08.txt, l. 113-123 ; cours/18/03.txt, l. 985 ; Matthieu 5:32 et 19:9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Tu es Pierre »",
+  "avant": "<p>Simon reçoit un nom nouveau, donc une mission.",
+  "apres": "<p>Les « portes du séjour des morts » sont la puissance de la mort : elle ne détruira pas l'Église. Simon reçoit un nom nouveau, donc une mission.",
+  "raison": "L'expression citée n'est expliquée nulle part. Or l'encadré sur les successeurs de Pierre s'appuie sur elle (« une Église faite pour durer »).",
+  "source": "cours/18/03.txt, leçon 14, « Le roc » et mot clé « Séjour des morts »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré sur le pardon",
+  "avant": "ni à renoncer à la justice. Le pardon peut demander du temps.</p></attention>",
+  "apres": "ni à renoncer à la justice. Le pardon peut demander du temps. Celui qui a subi une violence n'est pas tenu d'aller trouver seul son agresseur : il peut se mettre à l'abri et demander justice.</p></attention>",
+  "raison": "Après « lui parler seul à seul », une victime pourrait se croire obligée d'affronter son agresseur. La phrase prolonge la nuance du cours, « ni renoncer à la justice » ; le cours 3 ne traite pas ce cas lui-même.",
+  "source": "cours/18/03.txt, leçon 15, encadré sur le pardon ; abrégé 88, encadré « L'indissolubilité n'oblige personne à vivre sous la violence »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, encadré sur l'ivraie",
+  "avant": "L'ivraie est une mauvaise herbe qui ressemble au blé. Le maître interdit",
+  "apres": "L'ivraie est une mauvaise herbe qui ressemble au blé. Le champ est le monde, dit Jésus, et les Pères y ont vu aussi l'Église. Le maître interdit",
+  "raison": "Nuance du cours perdue. Sans elle, l'exercice 3 applique la parabole aux scandales de l'Église sans dire d'où vient cette lecture.",
+  "source": "Matthieu 13:38 ; cours/18/03.txt, leçon 13, encadré sur l'ivraie",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé de « Lire une parabole »",
+  "avant": "<p>La parabole l'avertit que bons et mauvais seront mêlés jusqu'à la fin. Le mal vient de l'ennemi, et Dieu le jugera. Il ne faut pas en tirer qu'on doit se taire ou laisser faire : protéger les victimes et sanctionner les coupables reste un devoir.",
+  "apres": "<p>Elle a raison d'être blessée : ces actes sont graves, et Jésus est très sévère pour ceux qui font tomber un petit. La parabole l'avertit que bons et mauvais seront mêlés jusqu'à la fin. Le mal commis dans l'Église trahit l'Évangile, il n'en vient pas. Il ne faut pas en tirer qu'on doit se taire ou laisser faire : écouter et protéger les victimes, sanctionner les coupables reste un devoir.",
+  "raison": "« Le mal vient de l'ennemi, et Dieu le jugera », dit à propos de scandales, semble décharger les coupables, et le corrigé ne répondait pas à « peut-on encore y croire ». La gravité de la faute contre les petits (18:6) est dans le cours.",
+  "source": "Matthieu 18:6 ; cours/18/03.txt, leçon 15, « Ne pas faire tomber les petits », et leçon 13, encadré",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Allez donc »",
+  "avant": "« Toutes les nations » comprend Israël et s'élargit à tous les peuples, selon la promesse faite à Abraham.",
+  "apres": "« Toutes les nations », pour la plupart des commentateurs, comprend Israël et s'élargit à tous les peuples, selon la promesse faite à Abraham.",
+  "raison": "Degré de certitude perdu : le cours dit que certains y lisent les seuls païens et que la plupart comprennent « tous les peuples », Israël compris.",
+  "source": "cours/18/03.txt, leçon 28, « De toutes les nations faites des disciples »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, tableau, ligne de la tradition",
+  "avant": "Papias rapporte que Matthieu a réuni « en langue hébraïque » les paroles de Jésus.",
+  "apres": "Papias rapporte que Matthieu a réuni « en langue hébraïque les paroles », c'est-à-dire un recueil de paroles de Jésus ou un évangile entier.",
+  "raison": "Papias écrit « les paroles » (<i>logia</i>), sans « de Jésus ». Le cours précise que le mot peut désigner un évangile complet : l'abrégé tranchait.",
+  "source": "cours/18/03.txt, leçon 1, « Le témoignage de Papias »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, les mages",
+  "avant": "Matthieu ne dit ni leur nombre ni qu'ils étaient rois : la tradition l'a ajouté, à partir des trois présents, d'un psaume et d'Isaïe. Les scribes de Jérusalem savent où doit naître le Messie, et ne se déplacent pas. Des païens sont les premiers à l'adorer.",
+  "apres": "Matthieu ne dit ni leur nombre ni qu'ils étaient rois : la tradition l'a ajouté, à partir des trois présents, d'un psaume et d'Isaïe. Dans ce livre, des païens sont les premiers à adorer le Messie.",
+  "raison": "« Les premiers » vaut chez Matthieu ; chez Luc, les bergers viennent d'abord. Le cours précise « dans l'évangile le plus juif des quatre ». Au passage, coupe de la phrase sur les scribes, qui ne sert à aucun objectif.",
+  "source": "cours/18/plan-18-matthieu.txt, leçon 6, question ; Luc 2:16-20",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel",
+  "avant": "<li>Les mages, des païens, sont les premiers à adorer Jésus.</li>",
+  "apres": "<li>Chez Matthieu, des païens, les mages, sont les premiers à adorer Jésus.</li>",
+  "raison": "Même raison qu'à la correction précédente.",
+  "source": "cours/18/plan-18-matthieu.txt, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un règne qui vient »",
+  "avant": "Matthieu préfère « royaume des Cieux », parce que les Juifs pieux évitaient de prononcer le nom de Dieu.",
+  "apres": "Matthieu préfère « royaume des Cieux », sans doute parce que les Juifs pieux évitaient de prononcer le nom de Dieu.",
+  "raison": "C'est l'explication habituelle, et le diagramme la donne comme telle (« On l'explique d'ordinaire ainsi »).",
+  "source": "diagrammes/18-matthieu.txt, « Cieux pour ne pas dire Dieu »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, l'entrée à Jérusalem",
+  "avant": "La foule l'acclame comme fils de David.",
+  "apres": "La foule l'acclame comme le « Fils de David ».",
+  "raison": "Titre repris de l'acclamation : la Chérubin y met la majuscule.",
+  "source": "Matthieu 21:9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Allez donc »",
+  "avant": "<p>Les Onze retrouvent Jésus",
+  "apres": "<p>Les Onze, c'est-à-dire les Apôtres sans Judas, qui l'a livré, retrouvent Jésus",
+  "raison": "L'abrégé ne dit nulle part qui est Judas ni pourquoi les Douze sont devenus onze.",
+  "source": "Matthieu 26:14-16 et 28:16",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, mots clés",
+  "avant": "<mot terme=\"Nostra aetate\">« À notre époque », déclaration du concile Vatican II, en 1965, sur les relations de l'Église avec les autres religions. Son numéro 4 porte sur le peuple juif.</mot>",
+  "apres": "<mot terme=\"Nostra aetate\">Déclaration du concile Vatican II, en 1965, sur les relations de l'Église avec les religions non chrétiennes. Son numéro 4 porte sur le peuple juif.</mot>",
+  "raison": "Date et sens du titre vérifiés et justes (28 octobre 1965 ; « À notre époque » sont ses premiers mots). Le titre exact dit « les religions non chrétiennes », et la traduction du titre n'aide pas le lecteur.",
+  "source": "cours/12/09.txt, l. 967-969 ; texte de la déclaration, relationsjudaisme.catholique.fr",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, objectifs (va avec les deux suivantes)",
+  "avant": "<li>Reconnaître le plan du livre et ce qu'il révèle de son but.</li>\n",
+  "apres": "",
+  "raison": "Coupe : troisième objectif, dont l'exercice ne fait que redire le paragraphe. Le plan reste enseigné dans la leçon.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice « Lire le plan »",
+  "avant": "<exercice nom=\"Lire le plan\" niveau=\"2\">À quoi reconnaît-on la fin de chaque discours ? Que dit ce plan du but de Matthieu ?\n<corrige><p>La même formule revient cinq fois : Jésus a « achevé » son discours, et le récit reprend. En rassemblant ainsi l'enseignement, Matthieu le rend facile à retenir et à transmettre.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : exercice qui redit le paragraphe (va avec l'objectif et le « Je sais… » retirés).",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, autoévaluation",
+  "avant": "<je-sais exercices=\"3\">Je sais reconnaître le plan du livre et dire ce qu'il révèle de son but.</je-sais>\n",
+  "apres": "",
+  "raison": "Coupe : va avec l'objectif et l'exercice retirés.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, question de vérification",
+  "avant": "<verifie>Si un disciple a rédigé le texte grec, l'Église se trompe-t-elle ?<reponse>Non. Elle enseigne que le livre vient de la prédication des Apôtres. Elle n'a pas défini qui a tenu la plume ni en quelle langue.</reponse></verifie>\n",
+  "apres": "<p>L'Église n'a pas défini qui a tenu la plume ni en quelle langue.</p>\n",
+  "raison": "Coupe : la question redit le tableau et l'exercice 1 ; on garde la seule phrase neuve.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Pour qui, et quand »",
+  "avant": " On situe souvent leur communauté en Syrie, peut-être à Antioche, sans certitude.",
+  "apres": "",
+  "raison": "Coupe : hypothèse secondaire, non reprise ensuite.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Cinq discours »",
+  "avant": " L'Église ancienne s'en est servie pour instruire les nouveaux chrétiens, et au deuxième siècle elle le cite plus que tout autre Évangile.",
+  "apres": "",
+  "raison": "Coupe : histoire de la réception, qui reste au cours.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés",
+  "avant": "<mot terme=\"Papias\">Évêque d'Asie Mineure, vers 125-130, le plus ancien témoin qui relie Matthieu à un écrit sur Jésus.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit la phrase de la leçon.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": " À tout mettre au même niveau, on croirait la foi menacée par une hypothèse, ou l'on prendrait une hypothèse pour une vérité de foi.",
+  "apres": "",
+  "raison": "Coupe : commentaire dont la question n'a pas besoin.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Une liste de noms »",
+  "avant": " Quatorze est peut-être le chiffre du nom de David, car les lettres hébraïques servent aussi de nombres.",
+  "apres": "",
+  "raison": "Coupe : hypothèse d'érudition.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Joseph et l'Emmanuel »",
+  "avant": "Joseph décide de la renvoyer en secret. Le texte ne dit pas ce qu'il pensait : pour certains Pères, il la soupçonnait ; pour d'autres, il se jugeait indigne d'un mystère qui venait de Dieu. Un ange",
+  "apres": "Joseph, « homme juste », décide de la renvoyer en secret, sans que le texte dise ce qu'il pensait. Un ange",
+  "raison": "Coupe : les deux lectures des Pères restent au cours. « Homme juste » prépare la définition de la justice, leçon 3.",
+  "source": "Matthieu 1:19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, le massacre des enfants",
+  "avant": " L'historien juif Flavius Josèphe ne parle pas de ce massacre, mais son silence ne prouve rien, et le récit s'accorde avec ce qu'on sait d'Hérode.",
+  "apres": "",
+  "raison": "Coupe : débat d'historiens, qui reste au cours.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, quatrième carte",
+  "avant": "<carte titre=\"Des textes unis\">Pour les trente pièces d'argent données à Judas, il fond plusieurs passages, surtout de Zacharie, sous le nom de Jérémie. Les maîtres juifs de son temps citaient ainsi.</carte>\n",
+  "apres": "",
+  "raison": "Coupe : détail d'érudition, et Judas n'a pas été présenté. Trois manières suffisent, puisque le texte dit seulement « pas toujours de la même manière ».",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés, « Accomplir »",
+  "avant": " Matthieu l'emploie pour les prophètes, pour la Loi et pour la justice.</mot>",
+  "apres": "</mot>",
+  "raison": "Coupe : détail absent de la leçon.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau des six préceptes",
+  "avant": "Six fois, Jésus cite un précepte ancien, puis va à sa racine : « Eh bien, moi, je vous dis ».</p>",
+  "apres": "Six fois, Jésus cite un précepte ancien, puis va à sa racine : « Eh bien, moi, je vous dis ». Voici quatre exemples ; la parole sur le mariage vient ensuite.</p>",
+  "raison": "Coupe : deux lignes du tableau partent (corrections suivantes) : la liste entière n'est pas nécessaire.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, ligne du divorce",
+  "avant": "<tr><td>Remettre un acte de divorce</td><td>Ne pas séparer ce que Dieu a uni.</td></tr>\n",
+  "apres": "",
+  "raison": "Coupe : la partie suivante est consacrée au mariage.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, ligne des serments",
+  "avant": "<tr><td>Tenir ses serments</td><td>Être assez vrai pour qu'un oui suffise.</td></tr>\n",
+  "apres": "",
+  "raison": "Coupe : quatre exemples suffisent.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Un chemin praticable »",
+  "avant": " Livré à ses seules forces, l'homme n'y arrive pas ; avec la grâce, des générations de saints l'ont vécu.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : redit la phrase précédente ; le corrigé 3 le dit encore.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel",
+  "avant": "<li>La justice, chez Matthieu, est l'accord de toute la vie avec la volonté du Père.</li>\n",
+  "apres": "",
+  "raison": "Coupe : déjà dans la définition et les mots clés ; ramène la liste à cinq points, comme ailleurs.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés",
+  "avant": "<mot terme=\"Scribes\">Savants de l'Écriture et de la Loi, qui l'enseignaient.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : dit en toutes lettres dans la leçon.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": " L'ancienne Loi n'est pas pour autant sans valeur : Jésus déclare qu'il ne vient pas l'abolir.",
+  "apres": "",
+  "raison": "Coupe : répond à une autre objection que celle de l'exercice.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, objectifs (va avec les deux suivantes)",
+  "avant": "<li>Montrer comment les miracles et l'envoi des Douze annoncent le Royaume.</li>\n",
+  "apres": "",
+  "raison": "Coupe : l'exercice redit le paragraphe. Miracles et envoi restent dans la leçon et dans L'essentiel.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice « Relier des actes au Royaume »",
+  "avant": "<exercice nom=\"Relier des actes au Royaume\" niveau=\"2\">Que montre la guérison du paralysé ? Et pourquoi les Douze reçoivent-ils le même pouvoir de guérir que Jésus ?\n<corrige><p>Jésus pardonne d'abord, puis guérit : l'acte visible atteste le pardon invisible. Dieu règne là où le mal, le péché et la maladie reculent. Les Douze annoncent le même Royaume et font les mêmes signes, car leur mission prolonge celle de Jésus. Ils commencent par Israël, à qui Dieu avait fait ses promesses.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe : va avec l'objectif retiré.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, autoévaluation",
+  "avant": "<je-sais exercices=\"2\">Je sais montrer comment les miracles et l'envoi des Douze annoncent le Royaume.</je-sais>\n<je-sais exercices=\"3\">Je sais lire les paraboles du chapitre 13.</je-sais>",
+  "apres": "<je-sais exercices=\"2\">Je sais lire les paraboles du chapitre 13.</je-sais>",
+  "raison": "Coupe : va avec l'exercice retiré ; le suivant prend son numéro.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Des actes et des envoyés »",
+  "avant": " Les envoyés partent pauvres : {Matthieu 10:8|Vous avez reçu gratuitement : donnez gratuitement.} Ils seront persécutés, et Jésus leur répète trois fois de ne pas craindre, car le Père veille sur eux.",
+  "apres": " Les envoyés partent pauvres et seront persécutés, mais Jésus leur répète de ne pas craindre, car le Père veille sur eux.",
+  "raison": "Coupe : second verset du même paragraphe.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel",
+  "avant": "<li>Le royaume des Cieux est le règne de Dieu, qui vient en Jésus.</li>\n<li>Il est déjà là dans les paroles et les actes de Jésus, et il sera achevé à la fin des temps.</li>",
+  "apres": "<li>Le royaume des Cieux est le règne de Dieu : il est déjà là en Jésus, et il sera achevé à la fin des temps.</li>",
+  "raison": "Coupe : deux points qui n'en font qu'un.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": " Il faut donc tenir les deux. L'erreur opposée serait d'en faire un projet politique, en oubliant qu'il vient de Dieu.",
+  "apres": "",
+  "raison": "Coupe : répond à une question qui n'est pas posée.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, les plus petits",
+  "avant": " Ces « frères » sont-ils les disciples du Christ, ou tout homme dans le besoin ? L'Église n'a pas tranché, mais elle a toujours lu ici l'appel à servir le Christ en tout homme qui souffre.",
+  "apres": " L'Église a toujours lu ici l'appel à servir le Christ en tout homme qui souffre.",
+  "raison": "Coupe : la discussion des exégètes reste au cours ; la phrase gardée est celle du cours.",
+  "source": "cours/18/03.txt, leçon 19, « Les plus petits de mes frères »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1",
+  "avant": " Quand un chrétien lit « hypocrites », c'est d'abord à lui-même qu'il doit penser.",
+  "apres": "",
+  "raison": "Coupe : la mise en garde des disciples est déjà dans le corrigé.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2",
+  "avant": " Celui qui a refusé de donner une date ne s'est pas trompé de date.",
+  "apres": "",
+  "raison": "Coupe : chute qui redit la phrase précédente.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": " Celui qui ignore le Christ sans faute de sa part peut être sauvé par lui, ce qui ne rend pas inutile de le connaître : le livre s'achève sur l'envoi des disciples vers toutes les nations.",
+  "apres": "",
+  "raison": "Coupe : redit l'encadré de la leçon, qui garde ses conditions (chercher Dieu, suivre sa conscience, l'aide de la grâce).",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « La mort et le matin de Pâques »",
+  "avant": "<p>Les chefs font garder le tombeau. À l'aube",
+  "apres": "<p>À l'aube",
+  "raison": "Coupe : va avec la coupe de la rumeur des gardes.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « La mort et le matin de Pâques »",
+  "avant": " On paie les gardes pour dire que les disciples ont volé le corps. Même cette rumeur reconnaît que le tombeau était vide.",
+  "apres": "",
+  "raison": "Coupe : épisode secondaire, qui reste au cours.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, la formule du baptême",
+  "avant": "<p>On a cru parfois cette formule ajoutée plus tard. Presque plus personne ne le soutient : tous les manuscrits qui contiennent ce passage la portent. Quand les Actes des Apôtres parlent de baptiser « au nom de Jésus Christ », la plupart des commentateurs y voient une manière de désigner le baptême chrétien, et non les mots prononcés.</p>\n<verifie>Quelle page du début la dernière phrase du livre rappelle-t-elle ?<reponse>L'annonce faite à Joseph. L'enfant s'appelait Emmanuel, « Dieu avec nous », et le Ressuscité dit : « je suis avec vous ».</reponse></verifie>\n",
+  "apres": "<p>La dernière phrase rejoint l'annonce faite à Joseph : l'enfant s'appelait Emmanuel, « Dieu avec nous », et le Ressuscité dit « je suis avec vous ».</p>\n",
+  "raison": "Coupe : débat de spécialistes sur le texte, et question que reprennent L'essentiel et le premier exercice du bilan.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, corrigé 1",
+  "avant": " Il éprouve pourtant l'angoisse : être libre ne veut pas dire ne rien sentir.",
+  "apres": "",
+  "raison": "Coupe : au-delà de la question.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, corrigé 3",
+  "avant": " Certains de ceux qu'il envoie doutent encore : la mission s'appuie sur sa présence, plus que sur leur perfection.",
+  "apres": "",
+  "raison": "Coupe : au-delà de la question.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2",
+  "avant": "<exercice nom=\"Un livre juif pour tous les peuples\" niveau=\"3\" lecons=\"1 4 6 7\">Matthieu écrit pour des chrétiens d'origine juive, contient des pages sévères sur les chefs de Jérusalem, et s'achève sur l'envoi vers toutes les nations. Est-il contre Israël ?\n<corrige><p>Non. Jésus est présenté comme fils d'Abraham et de David, et il envoie d'abord les Douze vers Israël. Ses reproches visent des guides hypocrites, à la manière des prophètes, et valent pour les pasteurs de l'Église. Les nations étaient dans la promesse faite à Abraham, et paraissent dès les mages. L'envoi final élargit cette promesse sans la retirer à Israël, car les dons de Dieu sont irrévocables. L'Église refuse donc toute lecture qui tournerait ce livre contre les Juifs.</p></corrige>",
+  "apres": "<exercice nom=\"Un livre juif pour tous les peuples\" niveau=\"2\" lecons=\"1 2 4 7\">Matthieu écrit pour des chrétiens d'origine juive et s'achève sur l'envoi vers toutes les nations. Comment passe-t-il de l'un à l'autre ?\n<corrige><p>Jésus est fils d'Abraham, à qui Dieu avait promis la bénédiction de tous les peuples. Les nations paraissent dès les mages. Jésus envoie d'abord les Douze vers Israël, puis, ressuscité, vers toutes les nations. Cet envoi élargit la promesse sans la retirer à Israël, car les dons de Dieu sont irrévocables.</p></corrige>",
+  "raison": "Coupe : l'exercice doublait ceux des leçons 6 et 7 sur la lecture antijuive ; il porte désormais sur ce qu'eux ne disent pas. Les deux autres restent.",
+  "source": "Romains 11:29 ; Genèse 12:3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3",
+  "avant": " Demandez pour cela la grâce, car c'est elle qui rend l'Évangile praticable.",
+  "apres": "",
+  "raison": "Coupe : redit la leçon 3 et son corrigé.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "introduction, deuxième paragraphe",
+  "avant": "La première leçon présente le livre, son auteur et son plan. La deuxième dit qui est l'enfant et comment les Écritures s'accomplissent en lui. La troisième lit le Sermon sur la montagne, la quatrième le royaume des Cieux et ses paraboles. La cinquième porte sur l'Église, sur Pierre et sur le pardon. La sixième suit Jésus à Jérusalem, face aux chefs qui le refusent, jusqu'au tableau du jugement. La septième va de la Croix à l'envoi vers toutes les nations.",
+  "apres": "Les deux premières leçons présentent le livre, puis l'enfant en qui les Écritures s'accomplissent. Les trois suivantes lisent le Sermon sur la montagne, les paraboles du Royaume et ce que Jésus dit de son Église. Les deux dernières le suivent à Jérusalem, de l'affrontement avec les chefs jusqu'à la Croix et à l'envoi vers toutes les nations.",
+  "raison": "Coupe : le sommaire détaille déjà les sept leçons.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Cinq discours »",
+  "avant": "<p>Cinq discours font penser aux cinq livres de Moïse. L'écho est probable, sans être la clé de tout le plan, car le sommet du livre est la Passion et la Résurrection.</p>\n",
+  "apres": "",
+  "raison": "Coupe : hypothèse sur le plan, qui reste au cours. La leçon 7 dit déjà que la Passion et la Résurrection sont le sommet.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Accomplir les Écritures »",
+  "avant": " Selon un mot de saint Augustin, le Nouveau Testament est caché dans l'Ancien, et l'Ancien est dévoilé dans le Nouveau.",
+  "apres": "",
+  "raison": "Coupe : redit la phrase précédente ; la citation appartient au thème 12.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Sous le regard du Père »",
+  "avant": "<p>Puis il délivre du souci : {Matthieu 6:33|Cherchez d’abord le règne de Dieu et sa justice, et tout cela vous sera donné en plus.}</p>\n",
+  "apres": "",
+  "raison": "Coupe : verset posé seul, sans explication ni reprise.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, question d'ouverture",
+  "avant": " Les chrétiens ne le comprennent pas tous de la même façon, et il faut le lire avec ce qui le précède et ce qui le suit.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : annonce de plan.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "<mot terme=\"Église\">En grec <i>ekklêsia</i>, « assemblée convoquée » : le peuple que le Christ rassemble et bâtit.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : même texte que la définition de la leçon.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La ruine du Temple et la fin du monde »",
+  "avant": " Quant au soleil obscurci et aux étoiles qui tombent, ce sont des images que la Bible emploie pour dire que Dieu intervient.",
+  "apres": "",
+  "raison": "Coupe : explique des images que l'abrégé n'a pas citées.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés",
+  "avant": "<mot terme=\"Malheur\">Cri de lamentation funèbre, en hébreu <i>hoy</i>, que les prophètes employaient pour annoncer le jugement à ceux qui se perdent.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : même texte que la définition de la leçon.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, mots clés",
+  "avant": "<mot terme=\"Formule trinitaire\">« Au nom du Père, et du Fils, et du Saint-Esprit » : la formule du baptême, qui nomme les trois personnes sous un seul nom.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : même texte que la définition de la leçon, et l'exercice 3 le reprend.",
+  "source": "Consigne, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le Temple purifié (l. 384)",
+  "avant": "est devenue un repaire de bandits",
+  "apres": "est devenue une caverne de brigands",
+  "raison": "Reste de l'ancienne traduction. Relevé par le rédacteur, confirmé.",
+  "source": "Matthieu 21:13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le semeur (l. 329)",
+  "avant": "sur la pierre, dans les ronces et dans la bonne terre",
+  "apres": "sur un sol pierreux, dans les épines et dans la bonne terre",
+  "raison": "Reste de l'ancienne traduction. Relevé par le rédacteur, confirmé.",
+  "source": "Matthieu 13:4-8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les aveugles et le muet (l. 293)",
+  "avant": "par le prince des démons",
+  "apres": "par le chef des démons",
+  "raison": "Reste de l'ancienne traduction. Relevé par le rédacteur, confirmé.",
+  "source": "Matthieu 9:34",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les aveugles et le muet (l. 293)",
+  "avant": "qui l’appellent « fils de David »",
+  "apres": "qui l’appellent « Fils de David »",
+  "raison": "Titre cité, avec la majuscule de la Chérubin. Confirmé.",
+  "source": "Matthieu 9:27",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "l'entrée à Jérusalem",
+  "avant": "« Hosanna au fils de David !",
+  "apres": "« Hosanna au Fils de David !",
+  "raison": "Même raison ; le titre de la carte a déjà la majuscule. Confirmé.",
+  "source": "Matthieu 21:9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les fils du livre, deux endroits",
+  "avant": "royaume des cieux",
+  "apres": "royaume des Cieux",
+  "raison": "Lexique de la Chérubin, et graphie du reste du diagramme. Confirmé.",
+  "source": "etude-accord-bibles.md, les règles du lexique ; Matthieu 4:17",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le royaume des Cieux, trois endroits",
+  "avant": "Royaume des cieux",
+  "apres": "Royaume des Cieux",
+  "raison": "Même raison. Confirmé.",
+  "source": "etude-accord-bibles.md, les règles du lexique ; Matthieu 4:17",
+  "gravite": "léger",
+  "n": 3
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la confession de Pierre, deux endroits",
+  "avant": "Césarée-de-Philippe",
+  "apres": "Césarée de Philippe",
+  "raison": "Nom propre de la Chérubin. Confirmé.",
+  "source": "Matthieu 16:13",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "diagramme",
+  "ou": "discours sur la fin, titre de la parabole, deux endroits",
+  "avant": "Les dix jeunes filles",
+  "apres": "Les dix vierges",
+  "raison": "La Chérubin écrit « dix vierges », et l'explication du diagramme aussi. Non relevé par le rédacteur.",
+  "source": "Matthieu 25:1",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le trésor et la confiance",
+  "avant": "les lys des champs",
+  "apres": "les lis des champs",
+  "raison": "Graphie de la Chérubin et du cours. Non relevé par le rédacteur.",
+  "source": "Matthieu 6:28",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 3, leçon 14, cinq endroits",
+  "avant": "Césarée-de-Philippe",
+  "apres": "Césarée de Philippe",
+  "raison": "Nom propre de la Chérubin ; le cours emploie les deux formes. Relevé par le rédacteur, confirmé.",
+  "source": "Matthieu 16:13",
+  "gravite": "léger",
+  "n": 5
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 3, leçon 16, titre de partie",
+  "avant": "Hosanna au fils de David",
+  "apres": "Hosanna au Fils de David",
+  "raison": "Titre cité, avec la majuscule de la Chérubin. Non relevé par le rédacteur.",
+  "source": "Matthieu 21:9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 3, leçon 10, « Les six antithèses »",
+  "avant": "La clause « sauf en cas d’union illégitime », propre à Matthieu, traduit le grec",
+  "apres": "La clause « sauf en cas d’union illégitime », propre à Matthieu, qui la redonne au chapitre 19 (Matthieu 19:9), traduit le grec",
+  "raison": "Manque signalé par le rédacteur, confirmé : 19:9 n'est cité nulle part dans le cours.",
+  "source": "Matthieu 19:9 ; cours/88/08.txt, l. 113",
+  "gravite": "léger"
+ }
+]

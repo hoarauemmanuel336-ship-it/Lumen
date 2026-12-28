@@ -36,3 +36,4 @@ FINI : 17-ezechiel
 FINI : 17-le-prophetisme
 FINI : 17-daniel
 FINI : 12-interpreter-l-ecriture
+posé : 17-isaie

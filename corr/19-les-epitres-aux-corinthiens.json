@@ -46,15 +46,6 @@
  },
  {
   "cible": "abrege",
-  "ou": "leçon 3, encadré sur l'esclavage (ligne 184)",
-  "avant": "Paul demande aussi que chacun demeure dans la condition où Dieu l'a appelé, même l'esclave. Il n'a pas combattu",
-  "apres": "Paul demande aussi que chacun demeure dans la condition où Dieu l'a appelé. Ce qu'il écrit alors à l'esclave est discuté : tirer parti de sa condition, selon les uns, ou saisir l'occasion d'être libre, selon les autres. Il n'a pas combattu",
-  "raison": "L'abrégé donne pour certaine une des deux lectures d'un verset que le cours dit l'un des plus discutés de la lettre. Sur l'esclavage, cette nuance change la portée du passage.",
-  "source": "1 Corinthiens 7:21 ; 04.txt l. 943-944",
-  "gravite": "important"
- },
- {
-  "cible": "abrege",
   "ou": "leçon 7, exercice 1 (lignes 482-483)",
   "avant": "<exercice nom=\"Comprendre une image\" niveau=\"1\">Que sont le trésor et les vases d'argile ? Que nous apprend cette image sur le ministre de la nouvelle Alliance ?\n<corrige><p>Le trésor est la lumière du Christ. Les vases sont les hommes fragiles qui la portent, les apôtres d'abord, et avec eux les croyants. On admirerait un vase d'or pour lui-même ; l'argile laisse voir que la puissance vient de Dieu. Paul comprend de même son ministère : il est au service de l'Esprit, qui écrit l'Alliance dans les cœurs, et rien n'y vient de lui.</p></corrige>",
   "apres": "<exercice nom=\"Comprendre deux images\" niveau=\"1\">Que veut dire « la lettre tue, mais l'Esprit donne la vie » ? Et que disent les vases d'argile du ministre de la nouvelle Alliance ?\n<corrige><p>La « lettre » est la Loi gravée sur la pierre. Elle est sainte, mais, seule, elle commande sans donner la force d'obéir. L'Esprit écrit l'Alliance dans les cœurs et donne ce qu'elle commande. Le ministre est au service de cet Esprit. Il porte la lumière du Christ comme un trésor dans un vase d'argile. On admirerait un vase d'or pour lui-même ; l'argile laisse voir que la puissance vient de Dieu.</p></corrige>",
@@ -239,6 +230,51 @@
   "avant": " L'argent est confié à plusieurs personnes, pour que tout soit clair. Et le don reste libre,",
   "apres": " Le don reste libre,",
   "raison": "Coupe : détail secondaire.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré sur l'esclavage (ligne 184)",
+  "avant": "<attention><p>Paul demande aussi que chacun demeure dans la condition où Dieu l'a appelé, même l'esclave. Il n'a pas combattu l'esclavage, que de petites communautés ne pouvaient renverser. Mais il affirme que l'esclave et l'homme libre appartiennent au même Seigneur, et ce principe finira par ruiner l'institution.</p></attention>\n",
+  "apres": "",
+  "raison": "Coupe : hors du sujet de la leçon, et traité dans l'abrégé des lettres de captivité, à propos de Philémon. De plus, l'encadré donne pour certaine une des deux lectures de 7:21 (« même l'esclave »), que le cours dit l'un des versets les plus discutés de la lettre : s'il était gardé, il faudrait le dire.",
+  "source": "1 Corinthiens 7:21 ; 04.txt l. 943-945",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1 (ligne 208)",
+  "avant": " Il ne méprise pas pour autant le don des autres.",
+  "apres": "",
+  "raison": "Coupe : redit la phrase d'avant.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mot clé Agapè (ligne 341)",
+  "avant": "<mot terme=\"Agapè\">Mot grec traduit par « charité » ou « amour » : l'amour qui se donne et qui vient de Dieu.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit mot pour mot la phrase du texte.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mot clé Prophétie (ligne 343)",
+  "avant": "<mot terme=\"Prophétie\">Chez Paul, parole inspirée que tous comprennent, qui édifie, encourage et réconforte l'assemblée.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit la phrase du texte.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, le trésor et le vase (ligne 449)",
+  "avant": " Paul est éprouvé de toutes parts sans être détruit, et il écrit : {2 Corinthiens 4:16|même si en nous l’homme extérieur s’en va vers sa ruine, l’homme intérieur est renouvelé de jour en jour}.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : second verset ; l'idée revient dans « Ma grâce te suffit », et aucun exercice ne s'en sert.",
   "source": "CONSIGNE.md",
   "gravite": "léger"
  },

@@ -1,0 +1,578 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Un don du Père et du Fils », attention",
+  "avant": "il est en même temps l'offrande du Fils, qui donne sa vie par amour (<i>Catéchisme</i>, n. 614).",
+  "apres": "il est en même temps l'offrande du Fils, qui donne librement sa vie à son Père, par amour, pour réparer notre désobéissance (<i>Catéchisme</i>, n. 614).",
+  "raison": "Le n. 614 dit que le Fils offre sa vie à son Père, librement, pour réparer notre désobéissance. L'abrégé ne disait nulle part, dans la leçon, à qui le sacrifice est offert : le lecteur pouvait croire qu'il n'est offert à personne.",
+  "source": "Catéchisme 614 ; cours 6, leçon 6, 06.txt l. 525",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Un don du Père et du Fils », dernier paragraphe",
+  "avant": "Le péché n'en est pas moins grave, et le Christ en porte vraiment le poids à notre place. Saint Thomas d'Aquin enseigne qu'en souffrant par amour et par obéissance, il a offert à Dieu plus que ne demandait la réparation de toutes les fautes des hommes.",
+  "apres": "Le péché n'en est pas moins grave, et le Christ en a vraiment porté le poids. On peut dire « à notre place », en ce sens : par son obéissance jusqu'à la mort, il a réparé pour nous ce que nous ne pouvions pas réparer (n. 615 et 616). Le Père ne l'a pas puni comme s'il avait péché lui-même.",
+  "raison": "La leçon s'ouvre sur « Le Père a-t-il puni son Fils à notre place ? », répond non, puis écrit que le Christ porte le péché « à notre place » sans dire en quel sens : un novice y lit une contradiction. Le n. 615 (la substitution du Serviteur, l'obéissance qui répare), que le cours cite, manquait. La phrase sur saint Thomas, qui dit la même réparation, laisse sa place.",
+  "source": "Catéchisme 615, 616 et 603 ; cours 6, leçon 6, 06.txt l. 524-525 ; accord avec 17-isaie, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Le Serviteur », la rançon",
+  "avant": "elle n'est payée ni au démon, ni à un Dieu qu'il faudrait apaiser.",
+  "apres": "elle n'est payée ni au démon, ni à un Dieu qu'il faudrait apaiser : c'est l'offrande d'amour que le Fils fait de lui-même à son Père.",
+  "raison": "La phrase dit seulement à qui la rançon n'est pas payée. Le cours finit par ce qu'elle est, et le mot clé « Rançon » le suppose.",
+  "source": "Cours 6, leçon 6, 06.txt l. 520 ; Catéchisme 614 ; Somme de théologie III, q. 48, a. 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Le Serviteur », 1er paragraphe",
+  "avant": "Ceux qui le regardaient le croyaient puni par Dieu. Ils comprennent leur erreur :",
+  "apres": "Ceux qui le regardaient le croyaient puni par Dieu pour ses propres fautes. Ils comprennent leur erreur :",
+  "raison": "L'erreur porte sur la cause de la souffrance. Sans cette précision, le verset 10 cité juste après (« il a plu au Seigneur de le broyer ») contredit la phrase. Même correction que dans 17-isaie.",
+  "source": "Isaïe 53:4-6 et 53:10 ; cours 6, 06.txt l. 502 ; corr/17-isaie.json",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Le Serviteur », Isaïe 53:10",
+  "avant": "il veut le salut de tous, et la souffrance que les hommes infligent au Serviteur y sert parce qu'il l'offre.",
+  "apres": "il veut le salut de tous, et la souffrance que les hommes infligent au Serviteur entre dans ce dessein, parce que le Serviteur l'offre.",
+  "raison": "« y sert parce qu'il l'offre » est obscur : « il » peut être Dieu. Le verset dit que cette mort entre dans le dessein de Dieu, comme l'écrivent le cours et l'abrégé Isaïe.",
+  "source": "Isaïe 53:10 ; cours 6, 06.txt l. 516",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Une fois pour toutes », la messe",
+  "avant": "La messe n'est donc pas un nouveau sacrifice ajouté au premier. Elle rend présent,",
+  "apres": "La messe est un vrai sacrifice, sans être un nouveau sacrifice ajouté au premier. Elle rend présent,",
+  "raison": "La leçon disait ce que la messe n'est pas, jamais qu'elle est un vrai sacrifice, ce qu'enseigne l'Église et ce que dit maintenant l'abrégé Hébreux. L'objection protestante vise ce point.",
+  "source": "Catéchisme 1366-1367 ; cours 6, leçon 7, 06.txt l. 605 ; 20-hebreux, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, L'essentiel, la messe",
+  "avant": "<li>La messe rend présent l'unique sacrifice de la croix, sans le répéter.</li>",
+  "apres": "<li>La messe est un vrai sacrifice, parce qu'elle rend présent l'unique sacrifice de la croix, sans le répéter.</li>",
+  "raison": "Même raison.",
+  "source": "Catéchisme 1366 ; 20-hebreux, leçon 6, L'essentiel",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Une fois pour toutes », après le tableau",
+  "avant": "<p>Elle est nette : {Hébreux 10:4|",
+  "apres": "<p>L'épître est nette : {Hébreux 10:4|",
+  "raison": "Après le tableau, « Elle » n'a plus de nom auquel se rapporter.",
+  "source": "lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le voile déchiré », attention sur Nostra aetate",
+  "avant": "L'Église la rejette : la Passion ne peut être imputée ni à tous les Juifs de ce temps-là, ni à ceux d'aujourd'hui (concile Vatican II, <i>Nostra aetate</i> 4).",
+  "apres": "L'Église la rejette : ce qui a été commis pendant la Passion ne peut être imputé ni à tous les Juifs de ce temps-là sans distinction, ni à ceux d'aujourd'hui, et les Juifs ne doivent pas être présentés comme rejetés ou maudits par Dieu (concile Vatican II, <i>Nostra aetate</i> 4).",
+  "raison": "Deux éléments du texte manquent : « indistinctement », et surtout la phrase qui répond mot pour mot à l'exercice 2 (« Dieu a donc rejeté les Juifs »).",
+  "source": "Nostra aetate 4 ; cours 4, leçon 12, 04.txt l. 1370 et 1408",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, corrigé",
+  "avant": "L'Église refuse d'y voir la condamnation d'un peuple : tous les pécheurs, donc nous aussi, sont les auteurs de la Passion, et les dons de Dieu à Israël sont irrévocables.",
+  "apres": "L'Église refuse que l'on présente les Juifs comme rejetés par Dieu : ses dons à Israël sont irrévocables. Les auteurs de la Passion, ce sont tous les pécheurs, donc nous aussi.",
+  "raison": "Le corrigé doit répondre au mot de la question, « rejeté ».",
+  "source": "Nostra aetate 4 ; Catéchisme 598 ; Romains 11:29",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel, 3e point",
+  "avant": "et l'Église rejette toute accusation contre le peuple juif en bloc.",
+  "apres": "et l'Église refuse qu'on accuse le peuple juif de la mort de Jésus.",
+  "raison": "« accusation en bloc » est obscur, et peut se comprendre comme une réserve.",
+  "source": "Nostra aetate 4 ; cours 4, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « La question de la date »",
+  "avant": "Selon Matthieu, Marc et Luc, la Cène est le repas de la Pâque. Selon Jean, Jésus meurt la veille de la fête, à l'heure où l'on immole les agneaux au Temple. Entre autres explications, certains pensent que Jean a déplacé l'heure de la mort pour en montrer le sens.",
+  "apres": "Selon Matthieu, Marc et Luc, la Cène est le repas de la Pâque, et Jésus meurt le lendemain, jour de la fête. Selon Jean, il meurt la veille de la fête, à l'heure où l'on immole les agneaux au Temple. Entre autres explications, certains pensent que Jean a déplacé le jour de la mort pour en montrer le sens.",
+  "raison": "La difficulté n'apparaissait pas : le jour de la mort selon les trois premiers Évangiles manquait, alors que l'exercice 1 porte dessus. Et l'écart est de jour, non d'heure.",
+  "source": "Cours 5, leçon 5, 05.txt l. 454, 457 et 498 ; diagramme (« au jour même de la fête »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La nuit de la Pâque », 1er paragraphe",
+  "avant": "Pharaon tient Israël en esclavage et a fait jeter ses garçons dans le Nil. Dieu lui fait dire :",
+  "apres": "L'Égypte tient Israël en esclavage, et un pharaon a fait jeter ses garçons dans le Nil. À son successeur, Dieu fait dire :",
+  "raison": "Le roi qui a donné cet ordre est mort avant le retour de Moïse. Le Pharaon des plaies en est un autre.",
+  "source": "Exode 1:22 ; 2:23 (« le roi d'Égypte mourut »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, attention après Lévitique 17:11",
+  "avant": "Ces rites n'effacent pas les fautes comme une machine. Ils valent d'abord",
+  "apres": "Ces rites n'effacent pas les fautes comme une machine : ils supposent que le coupable se repent. Ils valent d'abord",
+  "raison": "La raison manquait : dans le cours, le sacrifice suppose la conversion et ne la remplace pas.",
+  "source": "Cours 6, leçon 3, 06.txt l. 251 ; Lévitique 5:5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le Jour des Expiations », bouc émissaire",
+  "avant": "aujourd'hui, un groupe accuse un innocent pour se décharger. Ici, le peuple",
+  "apres": "elle désigne aujourd'hui un innocent qu'un groupe accuse pour se décharger. Dans le rite, le peuple",
+  "raison": "Phrase raccordée de travers : « elle a changé de sens : un groupe accuse ».",
+  "source": "lecture ; cours 6, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés, « Exil »",
+  "avant": "Déportation d'une grande partie du peuple à Babylone, à partir de 597.",
+  "apres": "Déportation d'une partie du peuple à Babylone, à partir de 597.",
+  "raison": "Le diagramme dit « une partie du peuple ». La Bible parle surtout de Jérusalem, de ses chefs et de ses artisans, et dit que des pauvres du pays sont restés.",
+  "source": "Diagramme, « De 587 à 538 » ; 2 Rois 24:14 et 25:12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un nouvel Exode »",
+  "avant": "Isaïe rappelle la mer ouverte, puis annonce :",
+  "apres": "Le livre d'Isaïe rappelle la mer ouverte, puis annonce :",
+  "raison": "Ces chapitres s'adressent aux exilés, et beaucoup de savants les attribuent à un prophète de l'exil. « Le livre d'Isaïe » ne tranche rien et garde le degré de certitude du cours.",
+  "source": "Cours 5, leçon 4, 05.txt l. 351",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1, corrigé",
+  "avant": "Il a raison sur le début : Dieu est présent en toute chose. Mais être présent et se laisser rencontrer sont deux choses. Dieu était déjà à Béthel quand Jacob s'y est couché ; ce lieu est devenu saint parce que Dieu s'y est fait connaître. Un lieu saint ne contient pas Dieu : c'est l'endroit où il donne rendez-vous.",
+  "apres": "Dieu est bien présent en toute chose. Mais être présent et se laisser rencontrer sont deux choses. Dieu était déjà à Béthel quand Jacob s'y est couché ; ce lieu est devenu saint parce que Dieu s'y est fait connaître. Un lieu saint est l'endroit où il donne rendez-vous.",
+  "raison": "Coupe. Resserré.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Le jardin et l'échelle »",
+  "avant": "Des exégètes relèvent d'autres traits communs entre le jardin et le sanctuaire. L'Église ne s'est pas prononcée sur ce rapprochement ; elle enseigne que l'homme",
+  "apres": "L'Église enseigne que l'homme",
+  "raison": "Coupe. Un rapprochement annoncé sans être montré, et la réserve qui n'existe que pour lui. L'enseignement de l'Église reste.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, corrigé",
+  "avant": "La tour est bâtie par des hommes qui veulent se faire un nom, et elle finit dans la dispersion. L'échelle est montrée par Dieu à un homme qui dort, avec une promesse. Après la faute, c'est Dieu qui ferme le chemin de l'arbre de la vie en y plaçant des chérubins ; il le fait garder, sans le détruire.",
+  "apres": "La tour est bâtie par des hommes qui veulent se faire un nom ; l'échelle est montrée par Dieu à un homme qui dort. En Éden, c'est Dieu aussi qui fait garder le chemin de l'arbre de la vie, sans le détruire.",
+  "raison": "Coupe. Même réponse, plus courte.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, corrigé",
+  "avant": " Le voile rappelle que le chemin fermé en Éden n'est pas encore rouvert.",
+  "apres": "",
+  "raison": "Coupe. Le premier exercice du bilan le reprend en entier.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, L'essentiel",
+  "avant": "<li>La gloire est Dieu lui-même quand il se manifeste ; la nuée la montre et la cache.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Déjà en définition et en mot clé.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, objectif 3",
+  "avant": "<li>Situer le second Temple et dire ce qui lui manque.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Avec l'exercice 3 et son « Je sais… », c'est un exercice de dates ; la partie, raccourcie, garde ce qui sert à la suite.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « La maison du Nom », 1er et 2e paragraphes",
+  "avant": "Vers l'an 1000 avant Jésus-Christ, le roi David veut bâtir une maison à Dieu, qui loge encore sous une tente. Dieu renverse la proposition : c'est lui qui donnera une maison à David, c'est-à-dire une dynastie, et son fils construira le Temple. Salomon le bâtit à Jérusalem, entre 966 et 959 environ. Il reprend en pierre le plan de la Tente, avec un Saint des saints en forme de cube, et fait sculpter sur les murs des chérubins, des palmiers et des fleurs, comme un souvenir du jardin d'Éden.</p>\n<p>Le jour où l'arche y entre, la nuée remplit la maison, comme elle avait rempli la Tente.",
+  "apres": "Vers l'an 1000 avant Jésus-Christ, le roi David veut bâtir une maison à Dieu, qui loge encore sous une tente. Dieu renverse la proposition : c'est lui qui donnera à David une maison, c'est-à-dire une dynastie, et son fils construira le Temple. Salomon le bâtit à Jérusalem, entre 966 et 959 environ, sur le plan de la Tente.</p>\n<p>Le jour où l'arche y entre, la nuée remplit la maison.",
+  "raison": "Coupe. Le décor et la forme de la salle restent au cours.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « C'est ici le Temple », 2e paragraphe",
+  "avant": "<p>Jérémie ne demande pas d'abandonner le culte. Il demande la justice envers l'immigré, l'orphelin et la veuve, et la fidélité au Seigneur. Il rappelle aussi que Dieu a déjà laissé détruire un sanctuaire, celui de Silo, où se trouvait l'arche au temps des Juges.</p>",
+  "apres": "<p>Jérémie ne demande pas d'abandonner le culte. Il demande la justice envers l'immigré, l'orphelin et la veuve, et la fidélité au Seigneur. Sans elles, Dieu peut laisser détruire son Temple, comme il l'a fait du sanctuaire de Silo, où se trouvait l'arche au temps des Juges.</p>",
+  "raison": "Coupe. Même fait, relié à l'objectif : pourquoi le Temple peut être abandonné.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « La gloire s'en va », 1er paragraphe",
+  "avant": "Dans une vision, il voit des idoles jusque dans le Temple, et des hommes qui tournent le dos au sanctuaire pour adorer le soleil. Alors la gloire de Dieu s'en va par étapes : du Saint des saints au seuil, du seuil à la porte de l'est, puis à la montagne en face de la ville.",
+  "apres": "Dans une vision, il voit des idoles jusque dans le Temple, puis la gloire de Dieu qui s'en va par étapes, du Saint des saints jusqu'à la montagne en face de la ville.",
+  "raison": "Coupe. Le détail des étapes reste au cours et au diagramme.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Un Temple dans l'attente » fondue dans la précédente",
+  "avant": "</partie>\n<partie titre=\"Un Temple dans l'attente\">\n<p>En 538, le roi perse Cyrus permet le retour. Le Temple est rebâti et achevé en 515, plus modeste que le premier. À partir de 20-19 avant Jésus-Christ, Hérode le Grand le reconstruit et double l'étendue de son esplanade. C'est le Temple que Jésus a connu : une grande cour ouverte à tous, puis une balustrade que les non-Juifs ne pouvaient franchir, sous peine de mort.</p>\n<p>Ce second Temple n'a ni l'arche ni la nuée de la gloire, et son Saint des saints est vide. Israël y prie dans l'attente, soutenu par la parole du prophète Malachie : {Malachie 3:1|soudain viendra dans son Temple le Seigneur que vous cherchez}.</p>\n<verifie>Quelle condition, posée dès le temps de Salomon, les prophètes rappellent-ils ?<reponse>La fidélité. Dieu avait averti Salomon que, si le peuple servait d'autres dieux, il rejetterait cette maison. Jérémie et Ézéchiel montrent que c'est ce qui arrive.</reponse></verifie>\n",
+  "apres": "<p>En 538, le roi perse Cyrus permet le retour, et un second Temple, plus modeste, est achevé en 515. Il n'a ni l'arche ni la nuée de la gloire. Israël y prie dans l'attente, soutenu par la parole du prophète Malachie : {Malachie 3:1|soudain viendra dans son Temple le Seigneur que vous cherchez}. C'est ce Temple, reconstruit en plus grand par Hérode le Grand à partir de 20-19 avant Jésus-Christ, que Jésus a connu.</p>\n",
+  "raison": "Coupe. Une partie entière tient en un paragraphe. L'esplanade et la balustrade ne servent à rien d'autre dans l'abrégé, et la vérification répétait la condition de fidélité, déjà dite trois fois dans la leçon.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel, 2e point",
+  "avant": "<li>Le Temple est une maison de prière et de pardon, ouverte même à l'étranger.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Point secondaire, dit dans la leçon.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2, corrigé",
+  "avant": " Ézéchiel ajoute l'avertissement le plus grave, celui d'un Temple que Dieu finit par quitter.",
+  "apres": " Ézéchiel avertit que Dieu finit par quitter un Temple où l'on vit ainsi.",
+  "raison": "Coupe. Plus court ; garde Ézéchiel, que l'objectif nomme.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3 en entier",
+  "avant": "<exercice nom=\"Situer\" niveau=\"1\">À quoi correspondent les années 587, 515 et 20-19 avant Jésus-Christ ? Que manque-t-il au second Temple, et qu'attend-on ?\n<corrige><p>En 587, les Babyloniens détruisent le Temple de Salomon. En 515, le second Temple est achevé. En 20-19, Hérode commence à le reconstruire en plus grand. Il lui manque l'arche, disparue en 587, et la nuée de la gloire. On attend que le Seigneur vienne lui-même dans son Temple, comme l'annonce Malachie.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe. Trois dates et une phrase déjà lues dans la partie. L'objectif et le « Je sais… » partent avec lui.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Je sais… » 3",
+  "avant": "<je-sais exercices=\"3\">Je sais situer le second Temple et dire ce qui lui manque.</je-sais>\n",
+  "apres": "",
+  "raison": "Coupe. Va avec l'exercice 3.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés",
+  "avant": "<mot terme=\"Second Temple\">Temple rebâti après l'exil, achevé en 515 avant Jésus-Christ, agrandi par Hérode et détruit par les Romains en 70 après Jésus-Christ.</mot>\n",
+  "apres": "",
+  "raison": "Coupe. Répète le dernier point de L'essentiel.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Des pierres vivantes », Marie",
+  "avant": "<p>Avant toute l'Église, Marie a porté en elle le Fils de Dieu. L'ange lui dit : {Luc 1:35|la puissance du Très-Haut te couvrira de son ombre}, et le verbe grec est celui de la nuée sur la Tente. Sa visite à Élisabeth ressemble au récit où David fait monter l'arche à Jérusalem. Saint Luc ne fait pas le rapprochement en toutes lettres, et les exégètes discutent de son intention. La tradition l'a fait, et l'Église appelle Marie l'Arche de l'Alliance (<i>Catéchisme de l'Église catholique</i>, n. 2676). Toute sa grandeur vient de celui qu'elle a porté, et reçu dans la foi.</p>",
+  "apres": "<p>Avant toute l'Église, Marie a porté en elle le Fils de Dieu. L'ange lui dit : {Luc 1:35|la puissance du Très-Haut te couvrira de son ombre}, et la Bible grecque emploie le même verbe pour la nuée sur la Tente. Les exégètes discutent de l'intention de saint Luc. La tradition, elle, a vu dans l'arche une figure de Marie, que l'Église appelle l'Arche de l'Alliance (<i>Catéchisme de l'Église catholique</i>, n. 2676). Toute sa grandeur vient de celui qu'elle a porté, et reçu dans la foi.</p>",
+  "raison": "Coupe. La ressemblance avec le transport de l'arche était annoncée sans être montrée. Au passage, « le verbe grec est celui de la nuée » devient exact : c'est le verbe de la Bible grecque (Exode 40:35). Les deux réserves nécessaires restent.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés",
+  "avant": "<mot terme=\"Pierres vivantes\">Image de saint Pierre pour les chrétiens, unis au Christ ressuscité et bâtis par Dieu en une maison spirituelle.</mot>\n",
+  "apres": "",
+  "raison": "Coupe. Déjà dans la leçon et dans L'essentiel.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un nouvel Exode »",
+  "avant": "L'Exode n'est pas un âge d'or perdu, c'est la promesse d'un salut plus grand.",
+  "apres": "Le passé devient la promesse d'un salut plus grand.",
+  "raison": "Coupe. Plus simple ; le corrigé 3 développe l'idée.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel, 2e et 3e points",
+  "avant": "<li>Le sang de l'agneau sur les portes est un signe donné à ceux qui croient à la parole de Dieu.</li>\n<li>Le passage de la mer achève la libération, et Israël y naît comme peuple de Dieu.</li>\n",
+  "apres": "<li>Au passage de la mer, la libération s'achève et Israël naît comme peuple de Dieu.</li>\n",
+  "raison": "Coupe. Six points pour une leçon : le signe du sang est expliqué dans la leçon et dans le corrigé 1.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés",
+  "avant": "<mot terme=\"Nouvel Exode\">Annonce des prophètes : Dieu fera de nouveau sortir son peuple de la servitude, d'une façon plus grande et plus intérieure. Le Christ l'accomplit.</mot>\n",
+  "apres": "",
+  "raison": "Coupe. Répète le dernier point de L'essentiel.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, vérification",
+  "avant": "<verifie>Pourquoi la mer, et non la nuit de la Pâque, achève-t-elle la libération ?<reponse>Parce que Pharaon pouvait encore rattraper le peuple. À la mer, l'oppresseur disparaît, et le peuple, qui doutait encore, croit.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe. Placée après le nouvel Exode, elle revient sur une partie déjà close, que L'essentiel reprend.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, corrigé",
+  "avant": "Dieu épargne les maisons marquées, et Pharaon laisse aller le peuple, puis le poursuit. Dieu ouvre la mer, Israël passe, et l'armée est engloutie. Israël servait Pharaon comme esclave ; il sort pour servir Dieu, c'est-à-dire lui rendre un culte. C'est le même verbe en hébreu, et le second service rend libre.",
+  "apres": "Dieu épargne ces maisons. Pharaon laisse aller le peuple, puis le poursuit ; la mer s'ouvre pour Israël et engloutit l'armée. Israël servait Pharaon comme esclave ; il sort pour servir Dieu, c'est-à-dire lui rendre un culte, et ce service le rend libre.",
+  "raison": "Coupe. Resserré.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, corrigé",
+  "avant": "L'écart est réel, et l'Église ne le cache pas. Il porte sur le jour de la fête cette année-là, et les historiens proposent plusieurs solutions, sans qu'aucune s'impose. Les Évangiles s'accordent sur le dernier repas, la mort un vendredi, la résurrection le dimanche et le cadre de la Pâque. Ils s'accordent aussi sur le sens : ce qu'Israël célébrait par un agneau, Jésus l'accomplit en se donnant lui-même.",
+  "apres": "L'écart est réel. Il porte sur le jour de la fête cette année-là, et aucune des solutions proposées ne s'impose. Les Évangiles s'accordent sur le dernier repas, la mort un vendredi, la résurrection le dimanche et le cadre de la Pâque. Ils s'accordent aussi sur le sens : ce qu'Israël célébrait par un agneau, Jésus l'accomplit en se donnant lui-même.",
+  "raison": "Coupe. Resserré.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Passer la mer », 1er paragraphe",
+  "avant": "<p>Saint Paul écrit cette phrase à des Corinthiens qui tolèrent un scandale. À la Pâque, on ôte le vieux levain de la maison. Puisque l'Agneau est immolé et que la fête a commencé, les chrétiens doivent ôter d'eux la malice et vivre {1 Corinthiens 5:8|avec les pains sans levain de la droiture et de la vérité}.</p>",
+  "apres": "<p>À la Pâque, on ôte de la maison le vieux levain. Puisque l'Agneau est immolé, dit saint Paul aux Corinthiens, la fête a commencé, et les chrétiens doivent vivre {1 Corinthiens 5:8|avec les pains sans levain de la droiture et de la vérité}.</p>",
+  "raison": "Coupe. Le scandale de Corinthe n'est pas expliqué ici : il distrait.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Passer la mer », 2e paragraphe",
+  "avant": "Il leur dit ailleurs que les Hébreux de l'Exode sont « nos pères » : {1 Corinthiens 10:2|tous ils furent baptisés en Moïse dans la nuée et dans la mer}. Par le baptême, des Grecs sont entrés dans l'histoire d'Israël. La mer engloutit l'oppresseur ; le baptême efface le péché et unit au Christ.",
+  "apres": "Il leur dit ailleurs que les Hébreux de l'Exode sont « nos pères » : {1 Corinthiens 10:2|tous ils furent baptisés en Moïse dans la nuée et dans la mer}. La mer engloutit l'oppresseur ; le baptême efface le péché et unit au Christ.",
+  "raison": "Coupe. Resserré ; la remarque sur les Grecs n'est pas reprise.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, vérification",
+  "avant": "<verifie>Le lion annoncé et l'agneau que voit Jean sont-ils deux personnages ?<reponse>C'est le même Christ. Le lion dit sa royauté, et l'agneau la manière dont il a vaincu : en donnant sa vie.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe. Question de détail sur l'Apocalypse, hors des trois objectifs ; la leçon vient de le dire.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les noces de l'Agneau »",
+  "avant": "<p>Dans l'Apocalypse, on annonce à Jean un lion vainqueur, et il voit {Apocalypse 5:6|un Agneau debout, comme immolé} : le Christ a été mis à mort, et il est vivant. Son sang rachète {Apocalypse 5:9|des hommes de toute tribu, langue, peuple et nation}. Au bord d'une mer de verre, les vainqueurs chantent {Apocalypse 15:3|le cantique de Moïse, le serviteur de Dieu, et le cantique de l’Agneau} : l'Exode et la Pâque du Christ sont une seule histoire.</p>\n<p>Elle avait commencé par un repas pris à la hâte. Elle s'achève par un festin :",
+  "apres": "<p>Dans l'Apocalypse, on annonce à Jean un lion vainqueur, et il voit {Apocalypse 5:6|un Agneau debout, comme immolé} : c'est le Christ, mis à mort et vivant. Les rachetés chantent à la fois {Apocalypse 15:3|le cantique de Moïse, le serviteur de Dieu, et le cantique de l’Agneau}. La Pâque avait commencé par un repas pris à la hâte. Elle s'achève par un festin :",
+  "raison": "Coupe. Quatre citations en deux paragraphes : une part, et l'idée tient en un seul. « c'est le Christ » remplace la vérification sur le lion et l'agneau.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel, 4e point",
+  "avant": "<li>Le mystère pascal est la Passion, la mort, la résurrection et l'ascension du Christ, par lesquelles il nous sauve.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Mot pour mot la définition et le mot clé.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel, 6e point",
+  "avant": "<li>La Pâque s'achève dans le festin des noces de l'Agneau, dont l'Eucharistie donne l'avant-goût.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Hors des trois objectifs ; dit dans la leçon.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, corrigé",
+  "avant": " La douceur de l'agneau n'est pas la première idée : il s'agit d'une victime offerte.",
+  "apres": "",
+  "raison": "Coupe. Répète la leçon et ne répond pas à la question.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3, corrigé",
+  "avant": " L'avertissement de Paul vise celui qui se croit arrivé.",
+  "apres": "",
+  "raison": "Coupe. La réponse est complète sans elle, et finit sur ce qui relève cet homme.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Un don », Melchisédek",
+  "avant": " Plus tard, Melchisédek, roi et prêtre, apporte à Abraham du pain et du vin, où les Pères de l'Église, les grands auteurs chrétiens des premiers siècles, ont vu une figure de l'Eucharistie.",
+  "apres": "",
+  "raison": "Coupe. Second exemple, qui ne sert à aucun objectif ni à aucun exercice.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La miséricorde »",
+  "avant": " Saint Augustin dira que le sacrifice visible est le signe sacré du sacrifice invisible.",
+  "apres": "",
+  "raison": "Coupe. La vérification qui suit dit la même chose en mots simples.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés",
+  "avant": "<mot terme=\"Holocauste\">Sacrifice entièrement brûlé pour Dieu, qui dit l'adoration et le don total.</mot>\n",
+  "apres": "",
+  "raison": "Coupe. Déjà expliqué dans la carte.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2, question",
+  "avant": " Ce rite ressemble-t-il au « bouc émissaire » d'aujourd'hui ?",
+  "apres": "",
+  "raison": "Coupe. La leçon vient de l'expliquer dans les mêmes mots.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2, corrigé",
+  "avant": " Le bouc émissaire moderne est un innocent qu'on accuse à tort. Dans le rite, le peuple se reconnaît coupable et demande pardon.",
+  "apres": " Le peuple se reconnaît coupable, et c'est Dieu qui pardonne.",
+  "raison": "Coupe. Suit la question raccourcie.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Offrir sa vie », 2e paragraphe",
+  "avant": "<p>Tous les baptisés forment ainsi un peuple de prêtres. L'Église l'appelle le sacerdoce commun, et le distingue de celui des évêques et des prêtres, reçu par le sacrement de l'ordre. Les deux participent à l'unique sacerdoce du Christ, et leur différence est de nature, non de degré seulement. Le prêtre agit au nom du Christ et rend présent son sacrifice ; les fidèles s'y unissent et y joignent leur vie. Cette offrande n'ajoute rien à la croix, elle y prend part.</p>",
+  "apres": "<p>Tous les baptisés forment ainsi un peuple de prêtres. L'Église l'appelle le sacerdoce commun, et le distingue de celui des évêques et des prêtres, reçu par le sacrement de l'ordre. Les deux participent à l'unique sacerdoce du Christ, et ils diffèrent par nature, non par degré seulement : le prêtre agit au nom du Christ et rend présent son sacrifice, les fidèles y joignent leur vie. Cette offrande n'ajoute rien à la croix, elle y prend part.</p>",
+  "raison": "Coupe. Resserré, sans rien perdre de la doctrine.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, vérification",
+  "avant": "<verifie>Pourquoi fallait-il recommencer chaque année les sacrifices anciens ?<reponse>Parce qu'ils n'enlevaient pas le péché à la racine. Le sang d'un animal ne peut pas changer le cœur d'un homme ; il annonçait celui qui le ferait.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe. Placée sous « Offrir sa vie », elle porte sur la partie d'avant, qui répond déjà avec le tableau et Hébreux 10:4.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, L'essentiel, 3e point",
+  "avant": "<li>À la Cène, Jésus unit dans la coupe l'Alliance, l'expiation et la communion.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Six points ; celui-ci ne répond à aucun objectif.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, mots clés",
+  "avant": "<mot terme=\"Sang de l'Alliance\">Sang des sacrifices par lequel Moïse scelle l'Alliance au Sinaï. Jésus reprend ces mots pour son propre sang, à la Cène.</mot>\n",
+  "apres": "",
+  "raison": "Coupe. Expliqué dans la partie qui porte ce titre.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 3, corrigé",
+  "avant": "À la messe, quand on présente le pain et le vin, elle peut remettre tout cela à Dieu. Son offrande n'ajoute rien à celle du Christ, elle s'y unit, et c'est par lui qu'elle est agréable à Dieu.",
+  "apres": "À la messe, quand on présente le pain et le vin, elle peut remettre tout cela à Dieu, uni à l'offrande du Christ.",
+  "raison": "Coupe. La leçon vient de dire que cette offrande n'ajoute rien à la croix.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exercice 1, corrigé",
+  "avant": "Le Père n'attendait pas d'être calmé pour aimer : c'est parce qu'il nous aimait déjà qu'il a donné son Fils. Le Fils n'a pas été contraint, il a donné sa vie librement. Ce sont des hommes qui l'ont tué. Lui a fait",
+  "apres": "C'est parce qu'il nous aimait déjà que le Père a donné son Fils, et le Fils a donné sa vie librement. Ce sont des hommes qui l'ont tué. Lui a fait",
+  "raison": "Coupe. Resserré.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé",
+  "avant": " Dans le Christ, les trois ne font qu'un.",
+  "apres": "",
+  "raison": "Coupe. Phrase de chute.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 3 en entier",
+  "avant": "<exercice nom=\"Tenir ensemble\" niveau=\"3\" lecons=\"2 4 6\">« Les rites ne servent à rien : ce qui compte, c'est d'être quelqu'un de bien. » Que garder et que corriger, avec Jérémie, Osée et la Pâque ?\n<corrige><p>Jérémie et Osée donnent raison à la moitié de la phrase : un culte qui couvre l'injustice offense Dieu, et la miséricorde passe avant les sacrifices. Mais aucun des deux ne demande de supprimer le culte. La Pâque montre ce qu'on y perdrait. Par le rite, l'enfant pose sa question, et l'œuvre de Dieu rejoint chaque génération. On y reçoit ce qu'on ne peut pas se donner : le salut, et la force d'aimer.</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe. Double l'exercice 2 de la leçon 2 (Jérémie) et l'exercice 3 de la leçon 6 (Osée) : même objection, même réponse.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, leçons éprouvées",
+  "avant": "<exercice nom=\"Retrouver les trois fils\" niveau=\"2\" lecons=\"3 5 7\">",
+  "apres": "<exercice nom=\"Retrouver les trois fils\" niveau=\"2\" lecons=\"3 4 5 7\">",
+  "raison": "Coupe. L'exercice s'appuie aussi sur le mémorial de la leçon 4, que le bilan n'éprouverait plus autrement.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "cours 5, leçon 1, « La sortie », la dixième plaie",
+  "avant": "Elle répond à l’ordre de Pharaon de noyer les garçons hébreux : le maître qui a voulu la mort des fils d’Israël perd son propre fils.",
+  "apres": "Elle répond à l’ordre, donné par un pharaon précédent, de noyer les garçons hébreux : le pouvoir qui a voulu la mort des fils d’Israël perd à son tour les siens.",
+  "raison": "Le roi qui a donné cet ordre est mort avant le retour de Moïse : la même leçon cite Exode 2:23 quelques paragraphes plus haut. Le Pharaon dont le fils meurt en est un autre.",
+  "source": "Exode 1:22 ; 2:23 ; 12:29",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:21",
+  "ou": "cours 5, leçon 1, corrigé sur la dixième plaie",
+  "avant": "Pharaon a ordonné de jeter dans le Nil les garçons hébreux (Exode 1:22) ; il retient le fils premier-né de Dieu,",
+  "apres": "Un pharaon a ordonné de jeter dans le Nil les garçons hébreux (Exode 1:22) ; son successeur retient le fils premier-né de Dieu,",
+  "raison": "Même raison.",
+  "source": "Exode 1:22 ; 2:23 ; 4:22-23",
+  "gravite": "léger"
+ }
+]
