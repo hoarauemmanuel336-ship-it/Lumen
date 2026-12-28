@@ -12,3 +12,12 @@ Laissé aux cours
 - « Théologie première », Hippone, anaphore d'Addai et Mari (12.6, 12.7, 12.10) : débats de spécialistes.
 - Prière Supplices, Trisagion, petite entrée (4.7, 4.9) ; symbolique des Vivants et des Anciens (4.4) ; Martyrologe, Cérémonial (14.9, 14.10) : détail.
 - Le Consilium, les instructions successives, les degrés d'abus de Redemptionis sacramentum (13.9, 13.10) : discipline détaillée.
+
+## Relecture
+Corrigé
+- Ignace d'Antioche : le « seule » de sa phrase était perdu (cours 2.11). On lisait qu'il tenait pour légitime la messe de l'évêque ; il n'en tient pas d'autre pour légitime.
+- L1 : l'office n'était défini nulle part ; il l'est, avec la part des baptisés (65/12, leçon sur ceux qui prient les Heures), que la condition « par ceux que l'Église en charge » semblait exclure. Vatican II présenté à sa première mention.
+- L2 : les deux tables de la messe (2.6) ; la Cène. L4 : les séraphins (4.1) ; « le ciel sans reste » était obscur. L5 : rites égaux « en droit et en dignité » (12.10).
+- L5 : l'histoire des livres en un paragraphe (14.2 à 14.5, 14.8), que le diagramme montre et que l'initiation sautait.
+Vérifié sans rien changer : corrections-par-cours/63 (alliance, femmes au tombeau, calice : absents d'ici) ; Traditionis custodes toujours en vigueur sous Léon XIV (33/09, 64/10) ; Bref examen critique et article 7 (33/09, 64/10).
+À trancher : rien.

@@ -20,3 +20,15 @@ L'initiation couvrait sept cours (5 à 11) en six leçons. Elle passe à neuf.
 - Jubé, pénitence publique, formes anciennes de la réserve, débats récents sur l'orientation : histoire détaillée.
 - Cluny, Suger et le Pseudo-Denys, Viollet-le-Duc, la querelle d'Assy, les canons : histoire de l'art et droit.
 - Formes du calice, pli du corporal, compte des coups d'encens, règles du pallium, concordat de Worms, noms byzantins : cas rares ou techniques.
+
+## Relecture
+Fautes de sens corrigées :
+- *Laetare* veut dire « réjouis-toi » : les deux noms de dimanche étaient traduits « réjouissez-vous » (cours 7, leçon 10).
+- Bilan, baptême dans la nuit de Pâques : l'onction de saint chrême d'une adulte y est celle de la confirmation, un second sacrement. L'ordre des signes et le corrigé sont refaits (cours 69/05).
+- *Lavabo* commence un verset du psaume, non le psaume (cours 10, leçon 7). Vatican II : « personne d'autre » dit maintenant d'autre que qui. Saint Bernard : son reproche visait surtout les moines (cours 9, leçon 4).
+Ajouts :
+- L'imposition des mains, et les mains étendues sur le pain et le vin (cours 5, leçon 8 ; cours 64/05) ; la participation active (cours 7, leçon 4) ; l'icône et l'iconostase, la première étant demandée au bilan sans avoir été expliquée (cours 9, leçon 3 ; cours 24/12) ; la création qui parle de son auteur, l'action de l'Esprit Saint dans les sacrements (cours 5, leçons 3 et 10).
+- Mots expliqués à leur premier emploi : le Verbe et l'Incarnation, l'hostie, la consécration, la Vigile pascale, la prière universelle, l'Apocalypse.
+- Exercices mis en accord avec leurs objectifs : les cierges (leçon 8), le sens de la chasuble et de la dalmatique (leçon 9), « on ne change pas les signes à son gré » (leçon 1). Un exercice de bilan nouveau, « Lire une église inconnue », couvre les leçons 5 à 7.
+Corrections des cours (63.txt) : aucune n'est revenue.
+À trancher : rien.
