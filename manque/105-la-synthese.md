@@ -41,3 +41,17 @@ Attention, pour qui relit : le plan `cours/105/plan-105-la-synthese.txt` est cel
 
 ## Relecture
 Relu à froid en entier après assemblage, puis assemblé de nouveau : 10 leçons, 94 versets justes. Corrigé à cette relecture : la raison de croire en l. 10 (elle semblait reposer sur les témoins, contre la l. 1), une formule ambiguë sur l'Ascension, la réponse à la question d'ouverture de la l. 3, quatre redites.
+
+## Relecture (second agent)
+Lue en entier, comparée aux cours 106/01 à 106/06, au plan 106 et au diagramme ; versets relus dans leur contexte. Aucune des erreurs de `corrections-par-cours/105.txt` ni de `106.txt` n'est revenue.
+Corrigé :
+- l. 9 : « il dispose d'une heure ou deux » était prêté au diacre Deogratias ; dans le cours, c'est la scène d'ouverture, non un fait de sa lettre.
+- l. 6 : les gnostiques (« un dieu inférieur, un autre dieu sauveur ») redits d'après le cours : puissance inférieure, distincte du Dieu suprême, et salut comme délivrance de l'esprit.
+- l. 10 : 1 Pierre 3:15 était donné pour la vie et la parole, alors qu'il ne parle que de la parole ; 3:16 ajouté. Julien nommé l'Apostat (un autre Julien ouvre la l. 1).
+- l. 8 : le mot des martyrs d'Abitène vient du récit de leur martyre ; « n. 88 » renvoyait sans le dire à Veritatis splendor.
+Ajouté :
+- l. 1 : opinion, savoir et foi ; la raison peut connaître que Dieu existe (Vatican I) ; ce qu'est un concile, ce qu'est le Catéchisme.
+- l. 2 : le Dieu unique, reçu d'Israël, contre les idoles, et l'égale dignité des hommes (cours 5.2 et diagramme), avec sa phrase d'essentiel ; l'exercice 2 éprouve aussi « Père » et « tout-puissant », l'exercice 4 demande ce que garde le nom de Marie.
+- l. 3 : jugement particulier, jugement dernier, fins dernières nommés. l. 4 : l'eucharistie expliquée à son premier emploi. l. 6 : la liturgie de même.
+- Les numéros isolés disent maintenant qu'ils viennent du Catéchisme ; leçons du bilan 3 complétées.
+À trancher : rien. La question du Fils fait homme sans le péché (l. 5) ne vient pas des cours 106, mais des cours 03/09 et 38/02, qui disent bien que le Magistère ne l'a pas tranchée.
