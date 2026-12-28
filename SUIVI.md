@@ -68,7 +68,6 @@ FINI : 24-jean-chrysostome-et-cyrille-d-alexandrie
 FINI : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
 FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
-posé : 29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054
 posé : 30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vienne
 posé : 30-le-renouveau-religieux
 posé : 30-la-crise
@@ -100,3 +99,4 @@ FINI : 27-l-empire-chretien-et-la-naissance-du-monachisme
 FINI : 28-de-nicee-i-a-chalcedoine
 FINI : 28-de-constantinople-ii-a-nicee-ii
 FINI : 29-la-conversion-des-peuples-et-l-islam
+FINI : 29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054
