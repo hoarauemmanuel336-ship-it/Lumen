@@ -1,0 +1,403 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des genres, récit des origines",
+  "avant": "<td>Il dit en un langage simple et imagé ce qui est au fondement de tout.</td><td>Chercher la vérité affirmée sous les images.</td>",
+  "apres": "<td>Il relève de l'histoire en un sens vrai, enseigne Pie XII en 1950, mais à sa manière : il dit en un langage simple et imagé ce qui est au fondement de tout.</td><td>Chercher la vérité affirmée sous les images. Ce ne sont ni des comptes rendus, ni des mythes.</td>",
+  "raison": "L'abrégé perd l'affirmation clé d'Humani generis : Genèse 1 à 11 appartient au genre historique en un sens vrai et ne se range pas parmi les mythes. Sans elle, le tableau, qui oppose « récit historique » et « récit des origines », laisse croire que rien n'est arrivé.",
+  "source": "09.txt, leçon 7 (Humani generis) ; 04.txt, leçon 3 ; Catéchisme 390",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel, 2e point",
+  "avant": "Les onze premiers chapitres de la Genèse disent en langage imagé les vérités sur lesquelles repose le salut.",
+  "apres": "Les onze premiers chapitres de la Genèse disent en langage imagé les faits et les vérités sur lesquels repose le salut.",
+  "raison": "Même raison : la création et la chute sont des faits, dits par images.",
+  "source": "09.txt, leçon 7 ; Catéchisme 390",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les pages violentes », psaume 137",
+  "avant": "C'est la plainte d'un peuple qui a tout perdu. Il crie sa colère devant Dieu et lui remet la justice. Dieu écoute cette douleur, et la Bible ne fait pas de ce cri un commandement.",
+  "apres": "C'est la plainte d'un peuple dont la ville a été détruite et les enfants massacrés. Il crie sa colère devant Dieu et lui remet la justice. Dieu accueille cette douleur sans approuver ce souhait, et la Bible n'en fait pas un commandement.",
+  "raison": "Le cours dit que Dieu accueille ces sentiments « sans les approuver tous » : cette nuance, la plus importante pour un lecteur choqué, manque. Et le motif du cri (« le mal que tu nous as fait », verset 8) aide à le comprendre.",
+  "source": "04.txt, leçon 5, « Attention » (ligne 480) et corrigé (ligne 514) ; Psaume 137:7-8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Ni reportage, ni pur symbole », À retenir",
+  "avant": "Le tombeau vide est un fait, parce que le texte en témoigne comme d'un fait. Dans les deux cas, c'est le genre du texte qui a décidé.",
+  "apres": "Le tombeau vide est affirmé comme un fait, parce que les Évangiles en portent témoignage. Dans les deux cas, on a demandé au texte ce qu'il affirme.",
+  "raison": "Le genre dit ce que le texte affirme, il ne fait pas qu'une chose soit arrivée. La phrase actuelle donne un raisonnement faux, facile à retourner, et contredit la définition de la leçon.",
+  "source": "04.txt, leçon 1, « Attention » : le genre ne dit pas si un texte est vrai, il dit comment ; 07.txt, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La figure garde sa valeur », Attention",
+  "avant": "Le Christ accomplit les figures ; il ne supprime ni la Pâque de l'Exode, ni la fidélité de Dieu.",
+  "apres": "Le Christ, Sauveur de tous, accomplit les figures et les promesses ; il ne supprime ni la Pâque de l'Exode, ni la fidélité de Dieu.",
+  "raison": "Le passage dit bien que l'ancienne Alliance n'est pas révoquée et que la lecture juive est possible. Il lui manque l'autre moitié du cours : la foi au Christ n'en devient pas une opinion parmi d'autres. Trois mots suffisent à écarter l'idée de deux chemins de salut parallèles.",
+  "source": "09.txt, leçon 11, « Attention » et corrigé « Une lecture possible » ; Actes 4:12 ; Catéchisme 846",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exemple des « frères » de Jésus",
+  "avant": "La langue permet de comprendre « proches parents ». Le contexte le confirme pour deux d'entre eux, car saint Matthieu nomme plus loin, près de la croix, une autre",
+  "apres": "La langue permet de comprendre « proches parents », car les Évangiles, écrits en grec, gardent cette façon de parler. Le contexte le confirme pour deux d'entre eux : parmi les femmes qui regardent la croix de loin, saint Matthieu nomme une autre",
+  "raison": "1) La carte ne parle que de l'hébreu, et les Évangiles sont en grec : c'est l'objection habituelle, et le cours y répond. 2) Ces femmes « regardent de loin » (Matthieu 27:55) : « près de la croix » est inexact et fait confondre avec Jean 19:25.",
+  "source": "01.txt, leçon 5, lignes 439 à 441 ; Matthieu 27:55-56",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Attention sur Jean 6",
+  "avant": "elles annoncent l'eucharistie.</p></attention>",
+  "apres": "elles annoncent l'eucharistie, où Jésus donne réellement son corps et son sang.</p></attention>",
+  "raison": "« Au sens propre » reste en suspens pour un novice, qui peut entendre une chair mangée comme une viande, ou une simple annonce symbolique. Le cours précise où et comment.",
+  "source": "01.txt, leçon 3, ligne 249 ; Catéchisme 1336 et 1374",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Loisy et Lagrange",
+  "avant": "emploie les mêmes outils. En 1890, il a ouvert à Jérusalem une école pour étudier la Bible sur sa terre, par les langues et l'archéologie, dans la foi.",
+  "apres": "emploie les mêmes outils, mais il reçoit l'Écriture comme la parole de Dieu et reconnaît l'Église pour juge. En 1890, il a ouvert à Jérusalem une école pour étudier la Bible sur sa terre, par les langues et l'archéologie.",
+  "raison": "Le titre annonce « deux esprits » et le texte ne dit pas en quoi ils s'opposent. C'est pourtant toute la leçon de cette histoire.",
+  "source": "05.txt, leçon 4, tableau Loisy et Lagrange (lignes 375 à 381)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, exemple sur Moïse et le Pentateuque",
+  "avant": "L'Église s'est-elle contredite ? La réponse de 1906 protégeait la foi dans une crise, et elle liait",
+  "apres": "L'Église s'est-elle contredite ? Non : la réponse de 1906 était une décision de prudence, et non une définition de foi. Elle protégeait les fidèles dans une crise, et elle liait",
+  "raison": "La question restait sans réponse nette, et le degré d'autorité manquait : une intervention prudentielle, obligatoire en conscience en son temps, sans définition.",
+  "source": "09.txt, leçon 4, « Attention », À retenir et lignes 359 et 385",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Des textes de poids différents », concile",
+  "avant": "a l'autorité la plus solennelle.</li>",
+  "apres": "a l'autorité la plus solennelle, surtout quand il définit une doctrine.</li>",
+  "raison": "Tout ce que dit un concile n'est pas défini : le cours distingue le concile qui définit.",
+  "source": "09.txt, leçon 1, ligne 28",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Des textes de poids différents », encyclique",
+  "avant": "est un enseignement du pape, que les fidèles reçoivent comme tel.",
+  "apres": "est un enseignement du pape. Même quand il ne définit rien, les fidèles lui donnent une adhésion religieuse de l'esprit.",
+  "raison": "« Reçoivent comme tel » n'apprend rien, alors que la leçon veut dire quelle adhésion chaque texte demande (le corrigé 3 parle de « l'adhésion demandée au fidèle »).",
+  "source": "09.txt, bilan, ligne 1291 (« demande une adhésion religieuse ») ; Lumen gentium 25 ; Catéchisme 892",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, « La Bible entre toutes les mains », Toulouse",
+  "avant": "défendit aux laïcs de posséder les livres de la Bible, sauf les psaumes et les livres de prière.",
+  "apres": "défendit aux laïcs de posséder les livres de la Bible, sauf les psaumes et les livres de prière, et ceux-ci jamais dans la langue du pays.",
+  "raison": "Condition du décret perdue en abrégeant. Le passage promet de dire les choses avec justesse : il ne doit pas adoucir la mesure.",
+  "source": "10.txt, leçon 11, partie III et repère 1229",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, À retenir final",
+  "avant": "L'Église a restreint, à certaines époques, la lecture de traductions qu'elle jugeait dangereuses.",
+  "apres": "L'Église a restreint, à certaines époques, la possession ou la lecture de la Bible par les fidèles, surtout dans la langue du pays.",
+  "raison": "Toulouse interdit de posséder les livres de la Bible eux-mêmes, et 1564 soumet toute Bible en langue courante à permission. La phrase actuelle minimise et contredit le paragraphe et le corrigé 3.",
+  "source": "10.txt, leçon 11 ; corrigé 3 de la même leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Isaïe 7:14",
+  "avant": "enfantera un fils}. Saint Matthieu voit",
+  "apres": "enfantera un fils}. Le mot hébreu désigne une jeune femme ; la traduction grecque faite par des Juifs avant Jésus-Christ dit « vierge ». Saint Matthieu voit",
+  "raison": "L'objection la plus courante sur ce verset (« l'hébreu dit jeune femme ») n'est pas nommée, et le lecteur croit que le texte d'Isaïe dit « vierge » sans plus. Le cours l'explique, et c'est ce qui rend utile la notion de sens plénier.",
+  "source": "01.txt, leçon 8, ligne 692",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel, 5e point",
+  "avant": "Le fondamentalisme refuse que Dieu ait parlé par de vrais auteurs humains.",
+  "apres": "Le fondamentalisme oublie que Dieu a parlé par de vrais auteurs humains, dans leur langue et leur temps.",
+  "raison": "Un fondamentaliste ne nie pas que des hommes aient écrit : il refuse de tenir compte de leurs limites, de leurs genres et de leur époque. La phrase actuelle lui prête une thèse qu'il n'a pas.",
+  "source": "06.txt, leçon 9, « Le refus de l'Incarnation »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés, Fondamentalisme",
+  "avant": "refuse d'y voir des genres et des auteurs humains.",
+  "apres": "refuse de tenir compte des genres et des limites des auteurs humains.",
+  "raison": "Même raison.",
+  "source": "06.txt, leçon 9 ; 01.txt, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La lecture fondamentaliste »",
+  "avant": "Elle oppose aussi la Bible aux sciences sans raison, coupe la lecture de l'Église, et donne",
+  "apres": "Elle oppose aussi sans raison la Bible aux sciences, se passe de la Tradition de l'Église, et donne",
+  "raison": "« Coupe la lecture de l'Église » se comprend de travers, et « sans raison » semble porter sur les sciences.",
+  "source": "06.txt, leçon 9, « Une lecture sans l'Église »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, « Les deux tables »",
+  "avant": "Voilà pourquoi l'on se lève pour l'Évangile.",
+  "apres": "On se lève pour l'Évangile, où l'on entend ses propres paroles.",
+  "raison": "Le Christ parle dans toutes les lectures, et l'on reste assis pour les premières : le « voilà pourquoi » ne tient pas.",
+  "source": "10.txt, leçon 3, corrigé (ligne 256) ; audio de la paire, ligne 95",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, corrigé 2, contemplation",
+  "avant": "Contemplation : rester quelques minutes en silence, comme Marie.",
+  "apres": "Contemplation : rester en silence, comme Marie, et laisser le Seigneur changer mon regard sur mes journées.",
+  "raison": "Le tableau de la leçon demande à ce degré « Quelle conversion nous demande-t-il ? » : le corrigé n'y répondait pas.",
+  "source": "10.txt, leçon 7, ligne 595 ; Verbum Domini 87",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Une seule lecture »",
+  "avant": "Benoît XVI l'a rappelé en 2010",
+  "apres": "Le pape Benoît XVI l'a rappelé en 2010",
+  "raison": "Premier emploi du nom.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, sens accommodatice",
+  "avant": "<p>Pie XII admet cet usage",
+  "apres": "<p>Le pape Pie XII admet cet usage",
+  "raison": "Premier emploi du nom.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Une seule lecture », Léon XIV",
+  "avant": "<p>Le pape Léon XIV l'a redit le 4 février 2026 : négliger le langage humain de la Bible, c'est risquer d'en trahir le sens ; n'y voir qu'un texte ancien, sans origine divine, c'est la réduire tout autant.</p>\n",
+  "apres": "",
+  "raison": "Coupe. Texte absent des cours et lu à travers un outil qui résume : la consigne l'exclut. Le paragraphe précédent dit déjà la même chose.",
+  "source": "CONSIGNE.md, dernière partie ; erreurs-12, « Complément possible »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Des choses qui signifient »",
+  "avant": "{1 Corinthiens 10:11|Tout cela leur arrivait en figure, et fut écrit pour nous avertir}. Les Pères l'ont reçue de lui.",
+  "apres": "{1 Corinthiens 10:11|Tout cela leur arrivait en figure, et fut écrit pour nous avertir}.",
+  "raison": "Coupe. « De lui » est obscur (Paul, Jésus ou le Nouveau Testament ?), et la première phrase du paragraphe suffit.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Le nombre de la Bête »",
+  "avant": "<h4>Le nombre de la Bête</h4>\n<p>L'Apocalypse donne à la Bête, le pouvoir qui se fait adorer, le nombre {Apocalypse 13:18|six cent soixante-six}. Chaque époque a voulu y mettre un nom. Pour beaucoup d'exégètes, les lettres de « César Néron », comptées en hébreu, donnent ce total, et les premiers lecteurs auraient reconnu l'empereur persécuteur. Le livre veut les aider à tenir bon. Quant à la fin du monde, Jésus a prévenu : {Matthieu 24:36|Quant à ce jour-là et à l’heure, personne ne les connaît}.</p>\n",
+  "apres": "",
+  "raison": "Coupe. Le tableau dit déjà comment lire l'apocalypse, et l'exercice 2 comme le bilan l'éprouvent. Le calcul du nombre est un détail d'érudition, qui a sa place dans l'abrégé du livre.",
+  "source": "CONSIGNE.md, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Les autres lectures »",
+  "avant": "qui le regardent d'un point de vue particulier. De chacune, il dit ce qu'elle apporte et où elle risque de s'égarer.",
+  "apres": "qui le regardent d'un point de vue particulier.",
+  "raison": "Coupe. Les titres du tableau le disent.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Le Moyen Âge et le retour aux Pères »",
+  "avant": "On les lit avec discernement. Quand ils s'accordent",
+  "apres": "On les lit avec discernement, car leurs connaissances ont été dépassées. Quand ils s'accordent",
+  "raison": "Va avec la coupe suivante : la raison vient à sa place.",
+  "source": "08.txt, leçon 15",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Le Moyen Âge et le retour aux Pères », fin",
+  "avant": "L'opinion d'un seul vaut ce que valent ses raisons. Leurs connaissances ont été dépassées. Ils restent des maîtres pour lire la Bible comme un seul livre, dans l'Église, et pour en vivre.</p>",
+  "apres": "L'opinion d'un seul vaut ce que valent ses raisons.</p>",
+  "raison": "Coupe. L'encadré À retenir de la leçon redit la même phrase presque mot pour mot.",
+  "source": "relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, « Les deux tables », lectures du dimanche",
+  "avant": " On entend ainsi chaque dimanche comment les deux Testaments s'éclairent.",
+  "apres": "",
+  "raison": "Coupe. « Chaque dimanche » contredit la phrase précédente, puisque la première lecture vient des Actes au temps pascal.",
+  "source": "10.txt, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, « Ce que l'Église enseigne depuis Trente »",
+  "avant": "<p>Une même ligne traverse ces textes. Il faut défendre la vérité de l'Écriture, encourager son étude, la mettre entre toutes les mains. L'accent change",
+  "apres": "<p>Tous défendent la vérité de l'Écriture et encouragent son étude. L'accent change",
+  "raison": "Coupe. Plus court, et plus juste : Trente et Vatican I n'ont pas mis la Bible « entre toutes les mains », et la leçon 8 rappelle la permission exigée en 1564.",
+  "source": "10.txt, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "07, leçon 8",
+  "avant": "cette Alliance écarte deux dérives",
+  "apres": "cette alliance écarte deux dérives",
+  "raison": "Il s'agit de l'union de la foi et de la raison.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "07, leçon 8",
+  "avant": "Cette Alliance porte un nom",
+  "apres": "Cette alliance porte un nom",
+  "raison": "Même raison.",
+  "source": "documentation/cours.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "05, leçon 10",
+  "avant": "cette Alliance a valu",
+  "apres": "cette alliance a valu",
+  "raison": "Lien de la critique des formes avec une philosophie.",
+  "source": "documentation/cours.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "06, leçon 5, Pour commencer",
+  "avant": "un ange qui l’arrête au dernier instant",
+  "apres": "l’Ange du Seigneur qui l’arrête au dernier instant",
+  "raison": "La Chérubin dit « l'Ange du Seigneur ».",
+  "source": "Genèse 22:11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "07, leçon 1 et suivantes, saint Jérôme",
+  "avant": "commentateur de la Bible, mort en 420.",
+  "apres": "commentateur de la Bible, mort en 419 ou 420.",
+  "raison": "Accord avec le cours 8 et le diagramme.",
+  "source": "08.txt, lignes 533 et 558 ; diagramme, ligne 234",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "09, leçon 4, corrigé « Fallait-il obéir en 1910 ? »",
+  "avant": "En 1910, Pie X avait déclaré que les réponses obligeaient en conscience, et elles répondaient",
+  "apres": "En 1910, les réponses obligeaient en conscience, comme Pie X l’avait déclaré en 1907, et elles répondaient",
+  "raison": "La phrase laisse croire que la déclaration date de 1910 : le motu proprio est du 18 novembre 1907.",
+  "source": "09.txt, ligne 382",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "figures, étiquette",
+  "avant": "L’arche d’alliance</span>",
+  "apres": "L’arche de l’Alliance</span>",
+  "raison": "Règle d'écriture ; le titre de la fiche l'écrit déjà ainsi.",
+  "source": "documentation/cours.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Origène",
+  "avant": "Le Moyen Âge en tirera quatre sens, en dédoublant le dernier.",
+  "apres": "La tradition en comptera quatre, en dédoublant le dernier : Jean Cassien les expose déjà au Ve siècle.",
+  "raison": "Le premier exposé net des quatre sens est de Cassien, avant le Moyen Âge.",
+  "source": "02.txt, leçon 2, « Attention », et leçon 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "introduction de la lecture spirituelle",
+  "avant": "Origène en donne la première théorie, le Moyen Âge l’ordonne en quatre sens,",
+  "apres": "Origène en donne la première théorie, la tradition l’ordonne en quatre sens,",
+  "raison": "Même raison.",
+  "source": "02.txt, leçons 2 et 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "concile de Trente",
+  "avant": "Il défend aussi d’interpréter l’Écriture contre le sens que tient l’Église et contre l’accord unanime des Pères",
+  "apres": "Il défend aussi, en matière de foi et de mœurs, d’interpréter l’Écriture contre le sens que tient l’Église et contre l’accord unanime des Pères",
+  "raison": "Le décret borne la règle à la foi et aux mœurs.",
+  "source": "09.txt, leçon 2 ; 07.txt, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "audio",
+  "ou": "ligne 65",
+  "avant": "l’arche d’alliance, ce coffre",
+  "apres": "l’arche de l’Alliance, ce coffre",
+  "raison": "Règle d'écriture.",
+  "source": "documentation/cours.md",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "ligne 5",
+  "avant": "l’ancienne alliance dessine",
+  "apres": "l’ancienne Alliance dessine",
+  "raison": "Majuscule.",
+  "source": "documentation/cours.md",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "ligne 67",
+  "avant": "L’alliance que Dieu a conclue",
+  "apres": "L’Alliance que Dieu a conclue",
+  "raison": "Majuscule.",
+  "source": "documentation/cours.md",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "ligne 35",
+  "avant": "Les apôtres l’ont d’abord prêché",
+  "apres": "Les Apôtres l’ont d’abord prêché",
+  "raison": "Majuscule.",
+  "source": "documentation/cours.md, ligne 44",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "ligne 71",
+  "avant": "puisque les apôtres l’ont reçue",
+  "apres": "puisque les Apôtres l’ont reçue",
+  "raison": "Majuscule.",
+  "source": "documentation/cours.md, ligne 44",
+  "gravite": "léger",
+  "voix": false
+ }
+]

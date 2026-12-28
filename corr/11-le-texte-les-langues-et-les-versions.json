@@ -1,0 +1,482 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Romains 3:28",
+  "avant": "{Jacques 2:24|Vous voyez que l'homme est justifié par les œuvres, et non par la foi seule.}",
+  "apres": "{Jacques 2:24|Vous voyez que l'homme est justifié par les œuvres, et non par la foi seule.} L'Église tient les deux ensemble : la justification est un don de la grâce, reçu dans la foi, et la foi vivante agit par la charité.",
+  "raison": "Sans la grâce, le lecteur peut croire que l'Église enseigne le salut par les œuvres.",
+  "source": "10.txt l. 439",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, la légende de la Septante",
+  "avant": "firent le travail en soixante-douze jours. De là vient, en arrondissant, le nom de Septante, « les Soixante-dix ».",
+  "apres": "traduisirent les cinq premiers en soixante-douze jours. De là vient, en arrondissant, le nom de Septante, « les Soixante-dix », étendu ensuite à toute la Bible grecque.",
+  "raison": "La légende ne parle que de la Loi.",
+  "source": "08.txt l. 56 et 63",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2",
+  "avant": "En Luc 10, Jésus envoie ses disciples de maison en maison.",
+  "apres": "En Luc 10, Jésus dit à ses disciples comment saluer une maison où ils entrent.",
+  "raison": "Le verset suivant dit le contraire : « Ne passez pas d'une maison à l'autre. »",
+  "source": "Luc 10:5-7, Chérubin",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1, fin",
+  "avant": "Depuis 1757, il suffit que la traduction soit approuvée par Rome ou munie de notes sûres, et Vatican II demande un large accès.",
+  "apres": "À partir de 1757, il a suffi que la traduction soit approuvée par Rome ou munie de notes sûres, et Vatican II demande un large accès.",
+  "raison": "Au présent, la phrase contredit le droit actuel donné dans la même leçon : approbation et explications, les deux ensemble.",
+  "source": "abrégé, « Ce que l'Église demande » ; 10.txt l. 745 (canon 825)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1, milieu",
+  "avant": "et l'Écriture était lue et prêchée à chaque messe.",
+  "apres": "et l'Écriture était lue à la messe et expliquée dans les sermons.",
+  "raison": "On ne prêchait pas à chaque messe ; aucun cours ne l'affirme.",
+  "source": "10.txt, leçon 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, question",
+  "avant": "Montrez comment une décision de traducteurs, à Alexandrie, a servi à dire la foi au Christ",
+  "apres": "Montrez comment l'habitude de dire « Seigneur » à la place du nom de Dieu, passée dans la Bible grecque, a servi à dire la foi au Christ",
+  "raison": "Des fragments juifs anciens gardent les lettres hébraïques ; les savants discutent de l'usage le plus ancien.",
+  "source": "09.txt l. 413",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé",
+  "avant": "La Bible grecque a mis à sa place <i>Kyrios</i>.",
+  "apres": "Dans la Bible grecque, on a lu <i>Kyrios</i> à sa place.",
+  "raison": "Même raison : ne pas donner l'hypothèse pour un fait.",
+  "source": "09.txt l. 413",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exemple de Marc 1:2",
+  "avant": "« Isaïe » est la leçon d'origine.",
+  "apres": "« Isaïe » est la leçon d'origine. Marc ne s'est pas trompé pour autant : il réunit deux prophètes sous le nom du plus grand, comme on le faisait couramment.",
+  "raison": "Le lecteur restait devant une erreur apparente de l'Évangile, que le cours explique.",
+  "source": "07.txt l. 645",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Quatre mots grecs",
+  "avant": "Le Nouveau Testament a pris des mots que tout le monde connaissait, et leur a donné un sens neuf.",
+  "apres": "Le Nouveau Testament a pris des mots qui existaient avant lui, et leur a donné un sens neuf.",
+  "raison": "Le nom agapè était rare en grec classique.",
+  "source": "09.txt l. 874 et 883",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel",
+  "avant": "sont des mots grecs ordinaires à qui la foi a donné un sens neuf.",
+  "apres": "viennent de mots grecs à qui la foi a donné un sens neuf.",
+  "raison": "Agapè était rare, et « Verbe » et « charité » sont des mots latins qui traduisent le grec.",
+  "source": "09.txt l. 874 et 883",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte « En gotique »",
+  "avant": "Au IVe siècle, l'évêque Wulfila invente un alphabet pour les Goths et traduit la Bible.",
+  "apres": "Au IVe siècle, l'évêque Wulfila invente un alphabet pour les Goths et traduit la Bible. Il était arien, il n'admettait pas que le Fils soit égal au Père, mais sa traduction n'en porte guère la marque.",
+  "raison": "Présenté sans un mot, il passe pour un évêque catholique.",
+  "source": "08.txt l. 819",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3",
+  "avant": "L'araméen aurait gardé l'Évangile en Palestine et chez ses voisins.",
+  "apres": "L'araméen se parlait en Palestine et vers l'Orient, mais on ne l'aurait pas compris à Corinthe ni à Rome.",
+  "raison": "La même leçon dit que l'araméen était la langue commune de l'Orient ancien.",
+  "source": "abrégé, leçons 1 et 5 ; 09.txt, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, berit",
+  "avant": "Un lien solennel, scellé par un serment et un rite. Dans la Bible, c'est Dieu qui en prend l'initiative.",
+  "apres": "Un lien solennel, scellé par un serment et un rite. Dans l'Alliance avec son peuple, c'est Dieu qui prend l'initiative.",
+  "raison": "Dans la Bible, des hommes font aussi alliance entre eux.",
+  "source": "Genèse 21:27 ; 1 Samuel 18:3 ; 09.txt l. 562-564",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 4",
+  "avant": "Tu aurais raison si le concile avait comparé la Vulgate à l'hébreu et au grec. Il l'a comparée aux autres Bibles latines de son temps, et il a choisi celle",
+  "apres": "Tu aurais raison si le concile avait préféré la Vulgate à l'hébreu et au grec. Il n'a regardé que les Bibles latines de son temps, et il a choisi celle",
+  "raison": "Comparer ne serait pas une faute ; c'est mettre au-dessus qui en serait une.",
+  "source": "08.txt, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, question",
+  "avant": "Dites ce qu'est la Septante, puis répondez",
+  "apres": "Dites ce qu'est la Septante et ce que les Apôtres y ont pris, puis répondez",
+  "raison": "L'objectif et le « Je sais » portent sur ce que les Apôtres lui doivent, que l'exercice ne demandait pas.",
+  "source": "abrégé, objectif 1 de la leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, corrigé",
+  "avant": "et celle que les Apôtres citent le plus souvent.",
+  "apres": "et celle que les Apôtres citent le plus souvent. Ils y ont pris des mots de leur foi, comme <i>Kyrios</i> et <i>christos</i>.",
+  "raison": "Répond à la question complétée.",
+  "source": "abrégé, leçon 5, « La Septante, Bible des Apôtres »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, repère 1409",
+  "avant": "un théologien condamné comme hérétique, qui répandaient",
+  "apres": "un théologien déclaré hérétique en 1415, qui répandaient",
+  "raison": "Sous la date de 1409, la condamnation paraît déjà prononcée.",
+  "source": "10.txt l. 301",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau des manuscrits",
+  "avant": "le P46, des lettres de Paul ;",
+  "apres": "le P46, des lettres de Paul, copié vers 200 ;",
+  "raison": "L'exercice 3 demande de situer le P46, dont la leçon ne donne pas la date.",
+  "source": "07.txt, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, le P75",
+  "avant": "Dans l'intervalle, les copistes l'avaient donc fidèlement transmis.",
+  "apres": "Si cette date est juste, les copistes l'avaient donc fidèlement transmis dans l'intervalle.",
+  "raison": "La conclusion dépend d'une date que certains spécialistes placent au IVe siècle.",
+  "source": "07.txt, leçon 4 ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, Nouveau Testament",
+  "avant": "Quelques décennies pour les premiers fragments, 250",
+  "apres": "Quelques décennies pour les premiers fragments, selon la date courante, 250",
+  "raison": "La date du P52 est discutée, la leçon 3 le dit.",
+  "source": "07.txt, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, le grec",
+  "avant": "On a longtemps jugé leur grec maladroit, ou au contraire céleste. Des papyrus retrouvés en Égypte, lettres de famille, contrats et reçus, ont montré que c'était la langue vivante de l'époque.",
+  "apres": "C'était la langue vivante de l'époque, celle des lettres de famille et des contrats.",
+  "raison": "Coupe. L'histoire du débat est un détail d'érudition.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": " On confond souvent le Verbe avec le verbe de la grammaire : ils ont la même origine latine, <i>verbum</i>, « parole », mais le Verbe de saint Jean est une Personne, le Fils.",
+  "apres": "",
+  "raison": "Coupe. La question ne le demande pas, et la carte « Logos » dit déjà que le Verbe est le Fils.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Des originaux perdus",
+  "avant": "<p>Le livre de Jérémie montre comment une parole survit à son support. Un roi brûle le rouleau du prophète, et Dieu commande aussitôt : {Jérémie 36:28|Prends un autre rouleau et écris-y toutes les paroles qui figuraient dans le premier}.</p>\n",
+  "apres": "",
+  "raison": "Coupe. Second exemple d'une idée déjà claire.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré Qumrân",
+  "avant": " Les Samaritains, de leur côté, ont gardé leur propre texte hébreu des cinq livres de Moïse, retouché par endroits en faveur du mont Garizim, leur lieu saint.",
+  "apres": "",
+  "raison": "Coupe. Témoin secondaire, jamais repris ensuite ; le diagramme le garde.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, dernier « Vérifiez »",
+  "avant": "<verifie>Pourquoi un fragment écrit des deux côtés vient-il presque sûrement d'un codex ?<reponse>Parce qu'un rouleau ne s'écrivait d'ordinaire que sur une face, alors qu'un codex s'écrit sur les deux. Le P52 est dans ce cas : dès le IIe siècle, si l'on suit la date courante, on lisait l'Évangile dans un livre semblable aux nôtres.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe. Déduction de spécialiste ; le tableau et l'exercice 2 couvrent déjà le rouleau et le codex.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des auteurs",
+  "avant": "<tr><td>Jules César : <i>La Guerre des Gaules</i></td><td>Quelques centaines</td><td>Environ 900 ans</td></tr>\n",
+  "apres": "",
+  "raison": "Coupe. Tacite et Platon suffisent à la comparaison.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Vérifiez » sur la Vulgate",
+  "avant": "<verifie>Un catholique peut-il traduire la Bible sur l'hébreu et le grec, puisque la Vulgate est authentique ?<reponse>Oui. Le concile a choisi un texte latin sûr pour l'usage public, et n'a pas mis cette traduction au-dessus des originaux. Pie XII rappelle que rien n'empêche de traduire directement sur eux.</reponse></verifie>\n",
+  "apres": "",
+  "raison": "Coupe. Redit l'encadré qui précède et double l'exercice 4.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, traductions catholiques",
+  "avant": "Lefèvre d'Étaples en français dès 1530, des exilés anglais à Douai et à Reims, puis Lemaistre de Sacy, dont la Bible, au XVIIe siècle, fut lue",
+  "apres": "Lefèvre d'Étaples en français dès 1530, puis Lemaistre de Sacy, dont la Bible, au XVIIe siècle, fut lue",
+  "raison": "Coupe. Deux exemples français suffisent.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 7, leçon 9, texte et L'essentiel",
+  "avant": "Aucun texte de l’Antiquité n’est attesté par autant de témoins, ni par des témoins aussi proches de sa composition.",
+  "apres": "Aucun texte de l’Antiquité n’est attesté par autant de témoins, et très peu le sont par des témoins aussi proches de leur composition.",
+  "raison": "Des fragments de Platon datent d'un siècle au plus après sa mort : « aucun » vaut pour le nombre, non pour la proximité.",
+  "source": "papyrus P. Petrie 2, 50 (Platon, Lachès), 300-250 av. J.-C., papyri-prod.lib.duke.edu/dclp/62650 ; diagramme",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 7, leçon 9, réponse à la question de départ",
+  "avant": "ne sont séparés de sa composition que de quelques décennies, quand des siècles séparent les auteurs classiques de leurs plus anciennes copies.",
+  "apres": "ne sont séparés de sa composition que de quelques décennies, et ses livres complets de deux cent cinquante à trois cents ans, quand il faut attendre sept siècles ou davantage pour les plus anciens manuscrits importants de Tacite, de César ou de Platon.",
+  "raison": "Des fragments de Platon datent d'un siècle au plus après sa mort : « aucun » vaut pour le nombre, non pour la proximité.",
+  "source": "papyrus P. Petrie 2, 50 (Platon, Lachès), 300-250 av. J.-C., papyri-prod.lib.duke.edu/dclp/62650 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 7, bilan, « Répondre à un sceptique »",
+  "avant": "n’est aussi bien attesté, ni par des témoins aussi proches de sa composition (",
+  "apres": "n’est aussi bien attesté, et très peu le sont par des témoins aussi proches de leur composition (",
+  "raison": "Des fragments de Platon datent d'un siècle au plus après sa mort : « aucun » vaut pour le nombre, non pour la proximité.",
+  "source": "papyrus P. Petrie 2, 50 (Platon, Lachès), 300-250 av. J.-C., papyri-prod.lib.duke.edu/dclp/62650 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 8, leçon 2, carte « Un autre texte hébreu »",
+  "avant": "est plus court d’environ un huitième et range",
+  "apres": "est plus court d’environ un septième et range",
+  "raison": "Le cours 7 dit un septième ; le compte fait par ordinateur (3 097 mots) le confirme, le huitième vient d'une estimation plus ancienne.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah », bskorea.or.kr",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 8, leçon 2, Isaïe 7:14",
+  "avant": "<i>'almah</i> ne désigne jamais une femme mariée.",
+  "apres": "<i>'almah</i> ne désigne nulle part clairement une femme mariée.",
+  "raison": "Proverbes 30:19 se discute, et Isaïe 7:14 est lui-même en débat ; formule plus prudente.",
+  "source": "Proverbes 30:19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 8, leçon 2, glossaire",
+  "avant": "et ne s’applique jamais, dans la Bible, à une femme mariée.</mot>",
+  "apres": "et ne s’applique nulle part clairement, dans la Bible, à une femme mariée.</mot>",
+  "raison": "Proverbes 30:19 se discute, et Isaïe 7:14 est lui-même en débat ; formule plus prudente.",
+  "source": "Proverbes 30:19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 8, leçon 2, corrigé « Défendre Matthieu »",
+  "avant": "et ne s’applique jamais, dans la Bible, à une femme mariée ;",
+  "apres": "et ne s’applique nulle part clairement, dans la Bible, à une femme mariée ;",
+  "raison": "Proverbes 30:19 se discute, et Isaïe 7:14 est lui-même en débat ; formule plus prudente.",
+  "source": "Proverbes 30:19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 2, les points-voyelles",
+  "avant": "Entre le VIIe et le Xe siècle, des savants juifs, les massorètes, ont ajouté au texte consonantique",
+  "apres": "À partir du VIIe siècle environ, des savants juifs, les massorètes, à l’œuvre du VIe au Xe siècle, ont ajouté au texte consonantique",
+  "raison": "Accorde les cours 7 et 9 : les massorètes commencent au VIe siècle, les signes de voyelles au VIIe environ.",
+  "source": "posenlibrary.com/node/12276 ; 07.txt l. 136",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, Kyrios (1)",
+  "avant": "et les traductions françaises catholiques écrivent « le Seigneur ».",
+  "apres": "et la plupart des traductions catholiques écrivent aujourd’hui « le Seigneur ».",
+  "raison": "La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».",
+  "source": "09.txt l. 383 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, Kyrios (2)",
+  "avant": "quelques traductions savantes écrivent « Yahvé ».",
+  "apres": "quelques traductions, dont la Bible de Jérusalem, écrivent « Yahvé ».",
+  "raison": "La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».",
+  "source": "09.txt l. 383 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, fin",
+  "avant": "<p>Les Bibles catholiques écrivent donc « le Seigneur »",
+  "apres": "<p>La plupart des Bibles catholiques écrivent donc « le Seigneur »",
+  "raison": "La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».",
+  "source": "09.txt l. 383 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, L'essentiel",
+  "avant": "la Vulgate par <i>Dominus</i>, les Bibles catholiques par « le Seigneur ».",
+  "apres": "la Vulgate par <i>Dominus</i>, la plupart des Bibles catholiques par « le Seigneur ».",
+  "raison": "La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».",
+  "source": "09.txt l. 383 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, exercice 1, question",
+  "avant": "comment les Bibles catholiques le rendent.",
+  "apres": "comment la plupart des Bibles catholiques le rendent.",
+  "raison": "La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».",
+  "source": "09.txt l. 383 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, exercice 1, corrigé",
+  "avant": "Les Bibles catholiques écrivent « le Seigneur », à la suite",
+  "apres": "La plupart des Bibles catholiques écrivent « le Seigneur », à la suite",
+  "raison": "La Bible de Jérusalem est catholique et écrit « Yahvé » ; la question d'ouverture dit « presque toutes ».",
+  "source": "09.txt l. 383 ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 9, la koinè",
+  "avant": "Écrire en araméen aurait enfermé l’Évangile dans la Palestine ; écrire en grec l’ouvrait à tout le monde méditerranéen.",
+  "apres": "L’araméen se comprenait en Palestine et vers l’Orient ; écrire en grec ouvrait l’Évangile à tout le monde méditerranéen.",
+  "raison": "L'araméen était la langue commune de l'Orient, et les Églises syriaques ont eu leur Bible.",
+  "source": "09.txt, leçon 8 ; 08.txt, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 9, corrigé 1",
+  "avant": "L’araméen aurait enfermé l’Évangile en Palestine.",
+  "apres": "L’araméen, parlé en Palestine et vers l’Orient, n’aurait pas été compris dans ces villes.",
+  "raison": "L'araméen était la langue commune de l'Orient, et les Églises syriaques ont eu leur Bible.",
+  "source": "09.txt, leçon 8 ; 08.txt, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 10, ouverture",
+  "avant": "Et ces mots grecs, eux, étaient des mots ordinaires, que tout le monde employait dans la rue, au marché ou à l’assemblée de la cité. Les auteurs du Nouveau Testament les ont pris tels quels, et ils les ont remplis d’un sens nouveau.",
+  "apres": "Et ces mots grecs, eux, existaient avant la foi chrétienne, et l’on en entendait plusieurs dans la rue, au marché ou à l’assemblée de la cité. Les auteurs du Nouveau Testament les ont repris, et ils les ont remplis d’un sens nouveau.",
+  "raison": "La même leçon dit que le nom agapè était rare en grec classique et que la Septante l'a rendu courant.",
+  "source": "09.txt l. 874 et 883",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 10, réponse à la question de départ",
+  "avant": "Mais ces mots grecs étaient des mots de tous les jours : la parole et la raison, l’amour, l’assemblée de la cité,",
+  "apres": "Mais ces mots grecs existaient avant la foi chrétienne : la parole et la raison, l’amour, un nom rare que la Septante avait rendu courant, l’assemblée de la cité,",
+  "raison": "La même leçon dit que le nom agapè était rare en grec classique et que la Septante l'a rendu courant.",
+  "source": "09.txt l. 874 et 883",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 10, leçon 3, L'essentiel",
+  "avant": "une traduction sûre et annotée remplace la permission personnelle.",
+  "apres": "une traduction approuvée ou annotée remplace la permission personnelle.",
+  "raison": "L'une des deux conditions suffisait.",
+  "source": "10.txt l. 216, 247 et 264 ; Grégoire XVI, Inter praecipuas (1844), n. 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 10, leçon 3, exercice « Interpréter »",
+  "avant": "Expliquez pourquoi le décret de 1757 exige des notes tirées des Pères, en vous appuyant",
+  "apres": "Expliquez pourquoi le décret de 1757 demande des notes tirées des Pères aux traductions que Rome n’a pas approuvées, en vous appuyant",
+  "raison": "L'une des deux conditions suffisait.",
+  "source": "10.txt l. 216, 247 et 264 ; Grégoire XVI, Inter praecipuas (1844), n. 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "leçons propres de la Septante",
+  "avant": "plus court d’un huitième environ dans la Septante",
+  "apres": "plus court d’un septième environ dans la Septante",
+  "raison": "Accord avec le cours 7 et le compte le plus récent.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah », bskorea.or.kr",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "1757",
+  "avant": "une traduction sûre et annotée remplace la permission personnelle.",
+  "apres": "une traduction approuvée ou annotée remplace la permission personnelle.",
+  "raison": "L'une des deux conditions suffisait.",
+  "source": "10.txt l. 216, 247 et 264 ; Grégoire XVI, Inter praecipuas (1844), n. 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« L'Église interdisait la Bible », introduction",
+  "avant": "puis des règles générales qui encadrent la lecture des traductions sans l’interdire, et qui s’assouplissent avec le temps.",
+  "apres": "puis des règles générales qui soumettent la lecture des traductions à une permission, longtemps presque impossible à obtenir dans certains pays, et qui s’assouplissent avec le temps.",
+  "raison": "Trop doux : après 1596 la règle devient, en pratique, « presque une interdiction ».",
+  "source": "10.txt, leçon 3, « Une application qui varie selon les pays »",
+  "gravite": "important"
+ },
+ {
+  "cible": "audio",
+  "ou": "les précautions de l'Église, 1757",
+  "avant": "quand les traductions approuvées et accompagnées de notes ont été ouvertes à tous les fidèles.",
+  "apres": "quand les traductions approuvées par Rome, ou accompagnées de notes sûres, ont été ouvertes à tous les fidèles.",
+  "raison": "L'une des deux conditions suffisait.",
+  "source": "10.txt l. 216, 247 et 264 ; Grégoire XVI, Inter praecipuas (1844), n. 4",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "le fragment de Manchester",
+  "avant": "Cet Évangile était donc lu en Égypte peu de temps après avoir été écrit,",
+  "apres": "Si l’on suit la date la plus courante, cet Évangile était donc lu en Égypte peu de temps après avoir été écrit,",
+  "raison": "La conclusion dépend d'une date que la phrase précédente dit discutée.",
+  "source": "07.txt, leçon 4 ; diagramme",
+  "gravite": "léger",
+  "voix": true
+ }
+]
