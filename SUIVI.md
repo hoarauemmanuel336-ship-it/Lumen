@@ -98,7 +98,6 @@ FINI : 39-les-anges-et-les-demons
 FINI : 40-l-homme-image-de-dieu
 FINI : 41-le-peche-originel
 FINI : 42-le-mystere-du-mal
-FINI : 43-jesus-dans-l-histoire-et-ses-titres
 FINI : 44-l-incarnation
 FINI : 45-le-dogme-christologique
 FINI : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
@@ -128,3 +127,4 @@ posé : 63-les-signes-de-la-celebration
 posé : 64-la-messe
 posé : 65-l-annee-liturgique
 FINI : 18-marc
+FINI : 43-jesus-dans-l-histoire-et-ses-titres
