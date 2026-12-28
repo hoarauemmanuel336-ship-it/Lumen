@@ -1,0 +1,20 @@
+{
+ "amender": [],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 3, partie 4",
+   "obstacle": "Le Timée n'est pas présenté : le lecteur ne sait pas de quoi il s'agit.",
+   "avant": "Dans le <i>Timée</i>, Platon répond par un récit",
+   "apres": "Dans le <i>Timée</i>, l'un de ses dialogues, Platon répond par un récit",
+   "source": "cours 10/02, introduction et leçon sur le démiurge"
+  },
+  {
+   "ou": "leçon 4, partie 3, tableau",
+   "obstacle": "« Quelque chose de l'intelligence… sans qu'on sache si cela appartient à chacun » : on ne voit pas ce qui reste incertain, ni que l'incertitude vient d'Aristote.",
+   "avant": "<td>Quelque chose de l'intelligence est immortel, sans qu'on sache si cela appartient à chacun.</td>",
+   "apres": "<td>Quelque chose de l'intelligence est immortel, mais Aristote ne dit pas clairement si c'est une part de l'âme de chacun ou une réalité unique, extérieure aux hommes.</td>",
+   "source": "cours 10/03, leçon 5 (l'encadré sur le chapitre 5)"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "amender": [
+  {
+   "i": 6,
+   "apres": "<p>Il va jusqu'à chercher pourquoi Dieu s'est fait homme. Pécher, dit-il, c'est refuser à Dieu l'honneur qui lui est dû, et il ne conviendrait pas à la justice de Dieu de faire comme si rien n'avait eu lieu. L'homme a péché : c'est donc à lui de réparer. Mais il ne le peut pas, pour deux raisons. Tout le bien qu'il pourrait offrir à Dieu, il le lui doit déjà. Et la gravité d'une offense se mesure à celui qu'elle offense : il faudrait donner plus que tout ce qui n'est pas Dieu. Dieu seul peut offrir une telle réparation, et ce n'est pas lui qui la doit.</p>\n<p>Il fallait donc quelqu'un qui soit homme, puisque c'est à l'homme de réparer, et qui soit Dieu, puisque Dieu seul le peut. Tel est le Christ, qui offre librement sa vie. Anselme appelle « nécessaires » les raisons de cette sorte, qui veulent montrer que la chose ne pouvait être autrement.</p>\n<attention><p>Une telle raison prouve-t-elle le mystère ? Saint Thomas fixera la limite près de deux siècles plus tard. La raison peut démontrer que Dieu existe. Elle ne démontre pas les mystères, comme la Trinité ou l'Incarnation : elle montre qu'ils ne se contredisent pas, et qu'il était sage que Dieu agisse ainsi. Les historiens discutent de la portée exacte qu'Anselme donnait à ses « raisons nécessaires », mais elles partent toujours de la foi et ne la remplacent pas.</p></attention>",
+   "raison": "L'argument restait à deviner : on ne voyait ni pourquoi l'homme ne peut pas réparer, ni pourquoi Dieu « ne le doit pas », ni ce que « nécessaires » veut dire. Maillons pris au cours 49/03, leçons 2 à 4, et 10/06, leçon 2."
+  },
+  {
+   "i": 12,
+   "apres": "et ils ont corrigé ou discuté certaines des thèses qu'ils y lisaient.</p>",
+   "raison": "« leurs thèses » renvoyait aux œuvres, non aux auteurs."
+  },
+  {
+   "i": 22,
+   "apres": "</p>\n<p>La question touche la foi, qui parle de natures réelles. Elle dit que les trois Personnes ont une seule nature divine, et que le Fils de Dieu a pris notre nature humaine, si bien qu'il est homme comme nous. Ockham le croit fermement. Mais, objectent les disciples de saint Thomas, si « nature humaine » n'est qu'un signe dans l'esprit, sa philosophie n'explique plus ce que le Christ a en commun avec nous.</p>",
+   "raison": "Le cours (10/09, leçon 2) donne ce jugement comme celui des thomistes."
+  },
+  {
+   "i": 23,
+   "apres": "Thomas part de là pour chercher la sagesse de ce choix : pourquoi Dieu a-t-il voulu cet ordre-ci ? Ockham en tire surtout que l'ordre aurait pu être autre.</p>\n<p>Ce que Dieu fait par une cause créée, dit-il, il pourrait le faire sans elle. Le feu chauffe l'eau, mais Dieu pourrait la chauffer sans lui. Ses critiques en montrent le prix. À ce compte, le feu chauffe parce que Dieu en a décidé ainsi, et non parce que telle est sa nature : ce que sont les choses n'explique plus guère ce qu'elles font.</p>\n<p>Ockham dit Dieu fidèle à l'ordre qu'il a choisi. Mais ce Dieu risque d'apparaître comme une volonté dont on connaît les ordres sans en voir les raisons.</p>",
+   "raison": "La conclusion était prêtée à Ockham ; dans le cours (10/09, leçon 4), elle fait partie du jugement porté sur lui."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 5, partie 2",
+   "obstacle": "L'argument de Bonaventure sur l'infinité des jours est maintenant exposé, et Thomas ne répondait qu'au premier : le lecteur croit le second sans réponse.",
+   "avant": "Un pied posé depuis toujours dans la poussière y aurait laissé une empreinte éternelle, qui dépendrait pourtant de lui. La raison démontre donc",
+   "apres": "Un pied posé depuis toujours dans la poussière y aurait laissé une empreinte éternelle, qui dépendrait pourtant de lui. Quant aux jours, si loin que l'on en prenne un dans le passé, il n'y en a qu'un nombre fini de lui à aujourd'hui : on n'a donc jamais une infinité à parcourir. La raison démontre",
+   "source": "cours 10/08, leçon 5"
+  }
+ ]
+}
