@@ -164,12 +164,13 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 /* ── LA PAGE DES VUES D'UN THÈME ──
    Dans l'onglet « Vues d'ensemble » du parcours, la caméra d'un thème
    ouvre cette page, comme le mortier des cours ouvre le choix des cours :
-   chaque vue du thème, avec son diagramme, sa vidéo et son audio (Emmanuel :
+   chaque vue du thème, avec son abrégé, son diagramme, sa vidéo et son
+   audio, deux par deux (Emmanuel :
    « une fois sur le thème on peut choisir diagramme ou vidéo ») ; ce qui
    n'est pas encore fait reste éteint, avec « à venir ». Chaque vue, seule sur sa ligne, a des
    angles droits, comme les cartes du choix des cours. Sa bannière est
-   celle du choix des cours, titre blanc compris. Les boutons « Diagramme »,
-   « Vidéo » et « Audio » sont blancs, non crème (Emmanuel : « ça doit être
+   celle du choix des cours, titre blanc compris. Les boutons « Abrégé »,
+   « Diagramme », « Vidéo » et « Audio » sont blancs, non crème (Emmanuel : « ça doit être
    blanc, pas couleur d'accent ») ; au survol, ils se remplissent de blanc. */
 .et-vpl{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .et-vp{display:flex;align-items:center;gap:18px;padding:18px 20px;background:#000;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04)}
@@ -179,7 +180,7 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-vp-n{font-family:var(--fs);font-size:19px;font-weight:700;line-height:1.35;letter-spacing:.03em}
 .et-vp-d{font-family:var(--fs);font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.55)}
 .et-vp.avenir .et-vp-n{color:rgba(255,255,255,.55)}
-.et-vp-bs{flex:none;display:flex;gap:8px}
+.et-vp-bs{flex:none;display:grid;grid-template-columns:auto auto;gap:8px}
 .et-vp-b{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;font-family:var(--fm);font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:#fff;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.6);transition:background .25s,color .25s;-webkit-tap-highlight-color:transparent}
 .et-vp-b svg{flex:none}
 .et-vp-b.off{color:rgba(255,255,255,.3);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.18);cursor:default}
@@ -321,6 +322,6 @@ html body .et-au-fen.on{display:flex}
   .et-vp-c{min-width:3em;font-size:12px}
   .et-vp-n{font-size:17px}
   .et-vp-d{font-size:14.5px}
-  .et-vp-bs{flex-wrap:wrap}
-  .et-vp-b{flex:1;justify-content:center;padding:12px}
+  .et-vp-bs{grid-template-columns:1fr 1fr}
+  .et-vp-b{justify-content:center;padding:12px 8px}
 }

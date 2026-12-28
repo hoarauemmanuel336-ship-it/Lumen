@@ -110,10 +110,10 @@ function ouvertSeul(req) {
 function tete(nom, dossier) {
   if (dossier === 'cours/') nom = themeDuMorceau(nom) || nom;
   const esc = t => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const cours = dossier === 'cours/', video = dossier === 'videos/';
+  const cours = dossier === 'cours/', video = dossier === 'videos/', abrege = dossier === 'abreges/';
   const fiche = cours ? REFERENCEMENT.cours[nom] : null;
-  const adresse = (cours ? '/parcours/cours/' : video ? '/parcours/videos/' : '/parcours/diagrammes/') + encodeURIComponent(nom);
-  const vers = (cours ? '/etude.html#c/' : video ? '/etude.html#vi/' : '/etude.html#d/') + encodeURIComponent(nom);
+  const adresse = (cours ? '/parcours/cours/' : abrege ? '/parcours/abreges/' : video ? '/parcours/videos/' : '/parcours/diagrammes/') + encodeURIComponent(nom);
+  const vers = (cours ? '/etude.html#c/' : abrege ? '/etude.html#ab/' : video ? '/etude.html#vi/' : '/etude.html#d/') + encodeURIComponent(nom);
   /* le lien vers le site se pose en bas à gauche ; sur une vidéo, en haut,
      pour laisser libre la barre de lecture du film, et il s'efface avec elle
      pendant la lecture, et en plein écran, pour ne pas couvrir l'image */
@@ -389,6 +389,11 @@ export default async (req, context) => {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/diagrammes/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'diagrammes/');
   }
+  /* les abrégés des vues d'ensemble d'Étude (abreges/ du coffre) */
+  if (url.pathname.startsWith('/parcours/abreges/')) {
+    try { cle = decodeURIComponent(url.pathname.slice('/parcours/abreges/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
+    return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'abreges/');
+  }
   /* les vidéos des vues d'ensemble d'Étude (videos/ du coffre) : la page
      du film, et sa voix à côté */
   if (url.pathname.startsWith('/parcours/videos/')) {
@@ -400,10 +405,10 @@ export default async (req, context) => {
   /* les anciens fichiers du coffre (pages, copies et médias des anciennes
      ressources et des anciens articles) sont à Emmanuel seul : la page les
      demande avec son jeton de connexion, que Google vérifie ; les cours,
-     les diagrammes et les vidéos, eux, sont ouverts à tous. */
+     les abrégés, les diagrammes et les vidéos, eux, sont ouverts à tous. */
   const u = await quiEst((req.headers.get('authorization') || '').replace(/^Bearer\s+/i, ''));
   if (!u || u.email !== PROPRIETAIRE || !u.verifie) return new Response('Accès réservé.', { status: 403, headers: { 'cache-control': 'no-store' } });
   return sert(req, cle);
 };
 
-export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/diagrammes/*', '/parcours/videos/*', '/donnees-etude.json', '/audios/*', '/nouveautes.html'] };
+export const config = { path: ['/fichiers/*', '/api/fichiers', '/parcours/cours/*', '/parcours/abreges/*', '/parcours/diagrammes/*', '/parcours/videos/*', '/donnees-etude.json', '/audios/*', '/nouveautes.html'] };

@@ -603,7 +603,8 @@
           "Synthèse"
          ]
         ]
-       }
+       },
+       "abrege": "15-la-conquete-et-les-juges.html"
       },
       {
        "titre": "La royauté",
@@ -2776,7 +2777,8 @@
        "titre": "Le Décalogue et les commandements envers Dieu",
        "diagramme": "84-le-decalogue-et-les-commandements-envers-dieu.html",
        "video": null,
-       "desc": "Le Décalogue et les trois commandements envers Dieu."
+       "desc": "Le Décalogue et les trois commandements envers Dieu.",
+       "abrege": "84-le-decalogue-et-les-commandements-envers-dieu.html"
       }
      ],
      "texte": "Les dix commandements résument la loi de Dieu. La vue fait voir le Décalogue dans son ensemble, puis les trois premiers commandements, envers Dieu."
@@ -2789,7 +2791,8 @@
        "titre": "Le quatrième commandement",
        "diagramme": "85-le-quatrieme-commandement.html",
        "video": null,
-       "desc": "La famille, les parents et la société."
+       "desc": "La famille, les parents et la société.",
+       "abrege": "85-le-quatrieme-commandement.html"
       }
      ],
      "texte": "« Honore ton père et ta mère. » On y voit ce que ce commandement demande dans la famille et la société."
@@ -2802,7 +2805,8 @@
        "titre": "Le cinquième commandement : la vie humaine",
        "diagramme": "86-le-cinquieme-commandement-la-vie-humaine.html",
        "video": null,
-       "desc": "La vie humaine, de sa conception à sa fin, et la paix."
+       "desc": "La vie humaine, de sa conception à sa fin, et la paix.",
+       "abrege": "86-le-cinquieme-commandement.html"
       }
      ],
      "texte": "« Tu ne tueras pas. » On y voit comment ce commandement protège la vie humaine, de sa conception à sa fin, et dans la paix entre les hommes."
@@ -2815,7 +2819,8 @@
        "titre": "La bioéthique",
        "diagramme": "87-la-bioethique.html",
        "video": null,
-       "desc": "L’embryon, la procréation, la génétique et le don d’organes."
+       "desc": "L’embryon, la procréation, la génétique et le don d’organes.",
+       "abrege": "87-la-bioethique.html"
       }
      ],
      "texte": "La médecine pose des questions nouvelles. On y voit les repères que l’Église donne, surtout au commencement de la vie : l’embryon, la procréation, la génétique, et aussi le don d’organes."
@@ -2828,7 +2833,8 @@
        "titre": "Les sixième et neuvième commandements",
        "diagramme": "88-les-sixieme-et-neuvieme-commandements.html",
        "video": null,
-       "desc": "La chasteté et la pureté du cœur."
+       "desc": "La chasteté et la pureté du cœur.",
+       "abrege": "88-les-sixieme-et-neuvieme-commandements.html"
       }
      ],
      "texte": "Ces deux commandements touchent la sexualité et la pureté du cœur. On y voit ce qu’ils demandent et ce qu’ils protègent."
@@ -2841,7 +2847,8 @@
        "titre": "Les septième et dixième commandements",
        "diagramme": "89-les-septieme-et-dixieme-commandements.html",
        "video": null,
-       "desc": "La justice, la propriété et le partage."
+       "desc": "La justice, la propriété et le partage.",
+       "abrege": "89-les-septieme-et-dixieme-commandements.html"
       }
      ],
      "texte": "Ces commandements touchent les biens et le désir d’avoir. La vue montre ce qu’ils demandent pour la justice et le partage."
@@ -2854,7 +2861,8 @@
        "titre": "Le huitième commandement",
        "diagramme": "90-le-huitieme-commandement.html",
        "video": null,
-       "desc": "La vérité et la parole."
+       "desc": "La vérité et la parole.",
+       "abrege": "90-le-huitieme-commandement.html"
       }
      ],
      "texte": "« Tu ne porteras pas de faux témoignage. » La vue fait voir ce que ce commandement demande pour la vérité et la parole."

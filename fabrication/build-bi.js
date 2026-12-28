@@ -1144,6 +1144,15 @@ function diagrammesDuParcours() {
     if (vus.has(p.diagramme)) throw new Error('diagrammes : fichier nommé deux fois, ' + p.diagramme);
     vus.add(p.diagramme);
   }
+  /* l'abrégé d'une paire (documentation/abreges.md), un cours court rangé
+     dans abreges/ du coffre */
+  const vuesAb = new Set();
+  for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
+    if (!p.abrege) continue;
+    if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(p.abrege)) throw new Error('abrégés : nom de fichier refusé, ' + p.abrege);
+    if (vuesAb.has(p.abrege)) throw new Error('abrégés : fichier nommé deux fois, ' + p.abrege);
+    vuesAb.add(p.abrege);
+  }
   const vuesV = new Set();
   for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
     if (!p.video) continue;

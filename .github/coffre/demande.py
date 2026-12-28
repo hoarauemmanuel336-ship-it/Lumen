@@ -10,6 +10,8 @@ recu/fiches.json qui dit lesquels ont été trouvés.
 · Diagrammes des vues d'ensemble (espèce « diagramme ») : « titres » nomme
   un fichier inscrit au catalogue parcours/diagrammes.json, pour corriger
   un diagramme en même temps que son cours (documentation/diagrammes-videos.md).
+· Abrégés des vues d'ensemble (espèce « abrege ») : de même, « titres »
+  nomme un abrégé inscrit au catalogue (documentation/abreges.md).
 · Vidéos des vues d'ensemble (espèce « video ») : de même, « titres » nomme
   une vidéo inscrite au catalogue, pour la corriger ; sa voix, quand elle
   est rangée à côté (même nom, .mp3), arrive avec elle.
@@ -44,7 +46,7 @@ if espece == 'cours':
     def cherche(tl):
         return [n for n in sommaire if n.casefold() == tl or n.casefold() == tl + '.html'] or \
                [n for n, s in sommaire.items() if any(tl in titre.casefold() for titre in s['cours'].values())]
-elif espece in ('diagramme', 'video'):
+elif espece in ('diagramme', 'abrege', 'video'):
     catalogue = json.load(open('parcours/diagrammes.json', encoding='utf-8'))
     paires = [pr for b in catalogue['blocs'] for t in b.get('themes', []) for pr in t.get('paires', [])]
     faits = {pr[espece] for pr in paires if pr.get(espece)}
@@ -52,7 +54,7 @@ elif espece in ('diagramme', 'video'):
     # nom en .mp3, pour qu'on puisse en remplacer un passage régénéré.
     audios = {pr['audio']['fichier'] for pr in paires
               if espece == 'video' and isinstance(pr.get('audio'), dict) and pr['audio'].get('fichier')}
-    dossier = 'diagrammes' if espece == 'diagramme' else 'videos'
+    dossier = {'diagramme': 'diagrammes', 'abrege': 'abreges', 'video': 'videos'}[espece]
 
     def cherche(tl):
         return [n for n in faits if n.casefold() == tl or n.casefold() == tl + '.html'] or \
@@ -87,7 +89,7 @@ elif espece == 'bilan':
             return []
         return [c.rsplit('/', 1)[1] for c in liste(f'meditations/bilans/{tl}-') if c.endswith('.json')]
 else:
-    sys.exit(f'Espèce inconnue : {espece} (« cours », « diagramme », « video », « meditation », « saint » ou « bilan »)')
+    sys.exit(f'Espèce inconnue : {espece} (« cours », « diagramme », « abrege », « video », « meditation », « saint » ou « bilan »)')
 
 os.makedirs('recu', exist_ok=True)
 voulus, introuvables = [], []
