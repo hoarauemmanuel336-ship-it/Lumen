@@ -1400,6 +1400,626 @@
   "n": 1
  },
  {
+  "paire": "100-la-theologie-pastorale",
+  "cible": "cours:100",
+  "ou": "cours 2, leçon 4, L'essentiel",
+  "avant": "quatre-vingt-dix-neuf justes qui croient n’avoir pas besoin de conversion.</li>",
+  "apres": "quatre-vingt-dix-neuf justes qui n’ont pas besoin de conversion : Jésus vise ceux qui se croient justes.</li>",
+  "raison": "L'interprétation est glissée dans le verset à apprendre par cœur (erreur relevée par le rédacteur, confirmée).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "100-la-theologie-pastorale",
+  "cible": "cours:100",
+  "ou": "cours 7, leçon 11, « Les signes de l'emprise »",
+  "avant": "Ces signes ne prouvent rien chacun séparément, mais leur réunion doit alerter, la personne accompagnée comme ceux qui l’entourent.",
+  "apres": "Ces signes, pris un à un, ne prouvent pas toujours une emprise, mais leur réunion doit alerter, la personne accompagnée comme ceux qui l’entourent. Le dernier, lui, suffit à lui seul pour partir et alerter.",
+  "raison": "La liste finit par « Il franchit les limites du corps : gestes, intimité, relation affective ». Lire que ce signe seul ne prouve rien peut retenir une victime de partir.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "100-la-theologie-pastorale",
+  "cible": "cours:100",
+  "ou": "cours 7, leçon 11, vérification",
+  "avant": "franchir les limites du corps. C’est leur réunion qui alerte.",
+  "apres": "franchir les limites du corps. C’est surtout leur réunion qui alerte, mais le dernier suffit à lui seul.",
+  "raison": "Même raison.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "100-la-theologie-pastorale",
+  "cible": "cours:100",
+  "ou": "cours 7, leçon 11, « Que faire ? »",
+  "avant": "à le signaler aux responsables de l’Église et, le cas échéant, à la justice.",
+  "apres": "à le signaler aux responsables de l’Église et, s’il y a délit ou crime, sans attendre à la police ou à la justice.",
+  "raison": "« Le cas échéant » laisse la justice en second pour un crime ; accord avec l'abrégé 57.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "101-la-mission",
+  "cible": "cours:101",
+  "ou": "cours 8, leçon 1, « L'Église qui a perdu son premier amour »",
+  "avant": "il peut être « ôté de sa place ».",
+  "apres": "le Seigneur avertit qu’il peut l’ôter de sa place.",
+  "raison": "Mots entre guillemets qui ne sont pas ceux de la Chérubin (« j'ôterai ton chandelier de sa place »). Même citation que celle relevée par le rédacteur, qui n'en signalait qu'un endroit sur trois.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "101-la-mission",
+  "cible": "cours:101",
+  "ou": "cours 8, leçon 1, vérification",
+  "avant": "Que signifie le chandelier « ôté de sa place » dans la lettre",
+  "apres": "Que signifie le chandelier ôté de sa place dans la lettre",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "101-la-mission",
+  "cible": "cours:101",
+  "ou": "cours 8, leçon 1, corrigé « Fatalisme ou espérance »",
+  "avant": "et l’Écriture elle-même avertit qu’une Église locale peut voir son chandelier « ôté de sa place » (Apocalypse 2:5).",
+  "apres": "et le Seigneur lui-même avertit une Église locale : « j’ôterai ton chandelier de sa place, si tu ne te convertis pas » (Apocalypse 2:5).",
+  "raison": "Même raison ; erreur relevée par le rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "101-la-mission",
+  "cible": "cours:101",
+  "ou": "cours 10, leçon 6 (Pierre Claver), fin de « Claver et l'esclavage »",
+  "avant": "parmi les pratiques infâmes qui déshonorent ceux qui s’y livrent (<i>Gaudium et spes</i> 27).</p>",
+  "apres": "parmi les pratiques infâmes qui déshonorent ceux qui s’y livrent (<i>Gaudium et spes</i> 27). En 2026, dans l’encyclique <i>Magnifica humanitas</i> (n. 176), Léon XIV a reconnu le long retard de l’Église, Saint-Siège compris, à condamner l’esclavage, et il en a demandé pardon au nom de l’Église.</p>",
+  "raison": "Le cours suit les étapes de la condamnation jusqu'au concile et s'arrête avant la demande de pardon de 2026 : l'abrégé et son cours doivent dire la même chose.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "102-l-apologetique",
+  "cible": "cours:102",
+  "ou": "cours 5, leçon 12",
+  "avant": "corrompue par l’Alliance avec le pouvoir",
+  "apres": "corrompue par l’alliance avec le pouvoir",
+  "raison": "Majuscule réservée à l'Alliance que Dieu conclut (relevé par le rédacteur, confirmé).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "102-l-apologetique",
+  "cible": "cours:102",
+  "ou": "cours 6, leçon 12, Ratzinger",
+  "avant": "Ratzinger reprend cette Alliance :",
+  "apres": "Ratzinger reprend cette alliance :",
+  "raison": "Même raison (relevé par le rédacteur, confirmé).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "102-l-apologetique",
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, Des témoins indépendants",
+  "avant": "Les divergences de détail sont donc, pour l’historien, un signe d’indépendance et de sincérité.",
+  "apres": "Matthieu et Luc ont probablement utilisé Marc, et les quatre récits ne sont donc pas indépendants en tout. Mais chacun a aussi ses sources propres, et aucun n’a cherché à effacer les différences. Les divergences de détail sont, pour l’historien, un signe de sincérité.",
+  "raison": "L'indépendance des quatre récits est affirmée sans réserve, contre ce que le site enseigne sur la question synoptique, que cette leçon nomme pourtant parmi ses prérequis.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "102-l-apologetique",
+  "cible": "cours:102",
+  "ou": "cours 5, leçon 8, à retenir et essentiel",
+  "avant": "et Léon XIV a demandé pardon en 2026 pour le retard de l’Église à le condamner.",
+  "apres": "et Léon XIV a demandé pardon en 2026, au nom de l’Église, après avoir rappelé que le Saint-Siège l’avait parfois légitimé et que l’Église avait tardé à le condamner.",
+  "raison": "Le résumé dit moins que le texte de la leçon et que l'encyclique.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "paire": "102-l-apologetique",
+  "cible": "diagramme",
+  "ou": "carte du tombeau vide",
+  "avant": "Le tombeau trouvé vide est un fait que l’historien retient.",
+  "apres": "Le tombeau trouvé vide est un fait que de nombreux historiens, croyants ou non, admettent.",
+  "raison": "Degré de certitude durci (relevé par le rédacteur, confirmé).",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "102-l-apologetique",
+  "cible": "diagramme",
+  "ou": "carte de l'annonce immédiate",
+  "avant": "on ne meurt pas pour un mensonge qu’on a soi-même fabriqué.",
+  "apres": "on ne voit guère un groupe entier accepter la mort pour un mensonge qu’il a lui-même fabriqué.",
+  "raison": "Le cours donne un argument de vraisemblance, non une règle absolue (relevé par le rédacteur, confirmé).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "102-l-apologetique",
+  "cible": "diagramme",
+  "ou": "carte des divergences entre les Évangiles",
+  "avant": "et elles sont la marque de témoins indépendants, car des témoins concertés diraient tous la même chose.",
+  "apres": "et elles parlent pour la sincérité des évangélistes : Matthieu et Luc ont probablement utilisé Marc, et ils n’ont pas cherché à tout accorder.",
+  "raison": "Même erreur que dans le cours 4, leçon 3.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "102-l-apologetique",
+  "cible": "diagramme",
+  "ou": "carte de l'esclavage",
+  "avant": "et Léon XIV a demandé pardon en 2026 pour le retard de l’Église à le condamner.",
+  "apres": "et Léon XIV a demandé pardon en 2026, au nom de l’Église, après avoir rappelé que le Saint-Siège l’avait parfois légitimé et que l’Église avait tardé à le condamner.",
+  "raison": "Même raison que dans le cours 5, leçon 8.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 11, « Une crise et une pause »",
+  "avant": "ses membres ont salué Léon XIV à l’audience générale.</p>",
+  "apres": "ses membres ont salué Léon XIV à l’audience générale. Le 22 mai 2026, après un entretien téléphonique entre Léon XIV et Tawadros II, le saint-synode copte a décidé de reprendre le dialogue théologique.</p>",
+  "raison": "Fait nouveau : la suspension a pris fin.",
+  "gravite": "grave",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 11, L'essentiel",
+  "avant": "l’Église copte a suspendu le dialogue théologique avec l’Église catholique.</li>",
+  "apres": "l’Église copte a suspendu le dialogue théologique avec l’Église catholique ; elle a décidé de le reprendre en mai 2026.</li>",
+  "raison": "Même raison.",
+  "gravite": "grave",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 11, L'essentiel",
+  "avant": "<li>Le dialogue se poursuit sous d’autres formes, avec une évaluation",
+  "apres": "<li>Pendant cette pause, le travail a continué sous d’autres formes, avec une évaluation",
+  "raison": "Accord avec la ligne précédente.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "diagramme",
+  "ou": "dialogues avec les Églises orientales anciennes, questions ouvertes",
+  "avant": "l’Église copte a suspendu le dialogue théologique. Le dialogue se poursuit sous d’autres formes.</p>",
+  "apres": "l’Église copte a suspendu le dialogue théologique ; elle a décidé de le reprendre en mai 2026.</p>",
+  "raison": "Même raison.",
+  "gravite": "grave",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "cours:103",
+  "ou": "cours 10, leçon 10, exemple du luthérien hospitalisé",
+  "avant": "Il croit que le Christ est réellement présent dans l’eucharistie et il y est bien disposé.",
+  "apres": "Il partage la foi catholique sur l’eucharistie, y compris sur le sacrifice et la nécessité du prêtre ordonné, et il y est bien disposé.",
+  "raison": "La seule foi en la présence réelle ne remplit pas la quatrième condition que le cours vient d'énoncer. Le cours 70 le précise.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 9, repère du 11 mai 2023",
+  "avant": "les vingt et un martyrs coptes tués en Libye en 2015 seront",
+  "apres": "les vingt et un martyrs tués en Libye en 2015, vingt coptes et un Ghanéen, seront",
+  "raison": "L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 9, L'essentiel",
+  "avant": "en 2023, vingt et un martyrs coptes ont été inscrits",
+  "apres": "en 2023, vingt et un martyrs de Libye, vingt coptes et un Ghanéen, ont été inscrits",
+  "raison": "L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "cours:103",
+  "ou": "cours 10, leçon 11",
+  "avant": "L’Église catholique a inscrit les vingt et un coptes dans son martyrologe",
+  "apres": "L’Église catholique a inscrit ces vingt et un hommes dans son martyrologe",
+  "raison": "L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "103-l-oecumenisme",
+  "cible": "cours:103",
+  "ou": "cours 10, leçon 11, L'essentiel",
+  "avant": "les vingt et un martyrs coptes de Libye comme signe",
+  "apres": "les vingt et un martyrs de Libye, vingt coptes et un Ghanéen, comme signe",
+  "raison": "L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "104-l-hindouisme-reunionnais",
+  "cible": "cours:104",
+  "ou": "cours 5, leçon 2, « La vie sur l'habitation »",
+  "avant": "Le contrat durait cinq ans. Il prévoyait",
+  "apres": "Le contrat durait d'ordinaire cinq ans, puis trois ans après les réformes de 1881. Il prévoyait",
+  "raison": "Cinq ans est la durée ordinaire après 1848, non la durée de toute la période.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "104-l-hindouisme-reunionnais",
+  "cible": "diagramme",
+  "ou": "« La vie sur l'habitation »",
+  "avant": "Le contrat durait cinq ans :",
+  "apres": "Le contrat durait d'ordinaire cinq ans :",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "104-l-hindouisme-reunionnais",
+  "cible": "diagramme",
+  "ou": "« Le baptême des engagés »",
+  "avant": "des jésuites parlant le tamoul y baptisent quelques milliers de personnes, puis la mission s’essouffle",
+  "apres": "des jésuites parlant le tamoul y baptisent surtout des malades et des mourants et touchent quelques milliers de personnes, puis la mission s’essouffle",
+  "raison": "Le cours compte par milliers les personnes touchées par la mission, non les baptêmes.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "104-l-hindouisme-reunionnais",
+  "cible": "diagramme",
+  "ou": "« Les gestes de culte », explication",
+  "avant": "prendre part au repas sacré qui suit un sacrifice ou consulter un possédé",
+  "apres": "manger le prasâda distribué au culte, prendre part au repas sacré qui suit un sacrifice ou consulter un possédé",
+  "raison": "Le diagramme explique le prasâda sans dire que le cours demande de s'en abstenir.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "104-le-dialogue-interreligieux",
+  "cible": "cours:104",
+  "ou": "cours 10, leçon 9 (10.txt, l. 878)",
+  "avant": "le moine Alcuin, son conseiller,",
+  "apres": "le diacre Alcuin, son conseiller,",
+  "raison": "Alcuin était diacre ; son état de moine n'est pas établi. Le cours 29 et l'abrégé 29 disent « diacre ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "104-le-dialogue-interreligieux",
+  "cible": "cours:104",
+  "ou": "cours 1, 10 (leçon 10) et bilans",
+  "avant": "Abou Dabi",
+  "apres": "Abou Dhabi",
+  "raison": "Le même fichier écrit 17 fois « Abou Dhabi » et 14 fois « Abou Dabi » ; le diagramme et presque tous les autres cours écrivent « Dhabi ».",
+  "gravite": "léger",
+  "n": 14
+ },
+ {
+  "paire": "104-les-temoins-de-jehovah",
+  "cible": "cours:104",
+  "ou": "cours 8, leçon 1, sous le régime nazi",
+  "avant": "Sur vingt-cinq à trente mille Témoins allemands en 1933, au moins trois mille sont envoyés en camp de concentration, où ils portent un triangle violet.",
+  "apres": "Ils sont vingt-cinq à trente mille en Allemagne en 1933. Au moins trois mille Témoins, allemands et d’autres pays, sont envoyés en camp de concentration, où ils portent un triangle violet.",
+  "raison": "Le chiffre de trois mille ne porte pas sur les seuls Allemands.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "104-les-temoins-de-jehovah",
+  "cible": "cours:104",
+  "ou": "cours 8, leçon 12, « Accueillir celui qui part »",
+  "avant": "si elle a déjà reçu le baptême catholique avant de devenir Témoin, elle n’est pas baptisée de nouveau, et l’Église l’accueille par la réconciliation.",
+  "apres": "si elle a déjà été validement baptisée, dans l’Église catholique ou dans une autre communauté chrétienne, avant de devenir Témoin, elle n’est pas baptisée de nouveau, et l’Église accueille par la réconciliation celle qui était catholique.",
+  "raison": "Erreur relevée par le rédacteur, confirmée : tout baptême valide est unique.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "104-les-temoins-de-jehovah",
+  "cible": "cours:104",
+  "ou": "cours 8, leçon 13, « Le salut, don de Dieu »",
+  "avant": "La seconde question de fond porte sur le salut. Un Témoin vit souvent dans l’inquiétude :",
+  "apres": "La seconde question de fond porte sur le salut. Un Témoin vous dira, lui aussi, que le salut est une faveur que personne ne mérite. Il vit pourtant souvent dans l’inquiétude :",
+  "raison": "Les Témoins enseignent eux aussi que le salut ne se mérite pas ; sans cela, ils ne s'y reconnaissent pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "104-les-temoins-de-jehovah",
+  "cible": "diagramme",
+  "ou": "diagramme, explication « qsalut »",
+  "avant": "<explication pour=\"qsalut\"><p>Un Témoin vit souvent dans l’inquiétude :",
+  "apres": "<explication pour=\"qsalut\"><p>Un Témoin vous dira, lui aussi, que le salut est une faveur que personne ne mérite. Il vit pourtant souvent dans l’inquiétude :",
+  "raison": "Les Témoins enseignent eux aussi que le salut ne se mérite pas ; sans cela, ils ne s'y reconnaissent pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "104-les-temoins-de-jehovah",
+  "cible": "cours:104",
+  "ou": "cours 8, leçon 12, « La discipline des assemblées »",
+  "avant": "Depuis 1981, il est évité de la même façon qu’un exclu. Le collègue du début est dans ce cas.",
+  "apres": "Depuis 1981, il est évité de la même façon qu’un exclu. Le collègue du début est dans ce cas. Celui qui cesse seulement de prêcher ou de venir n’est pas évité, d’après les publications des Témoins.",
+  "raison": "Précision que l'abrégé reprend : les membres devenus inactifs ne sont pas évités.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-ce-qu-est-la-controverse",
+  "cible": "cours:105",
+  "ou": "cours 1, leçon 11",
+  "avant": "<b>Psaumes 16:10</b>",
+  "apres": "<b>Psaume 16:10</b>",
+  "raison": "Un psaume cité se nomme au singulier.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-ce-qu-est-la-controverse",
+  "cible": "cours:105",
+  "ou": "cours 3, leçon 5",
+  "avant": "<b>Psaumes 2:8</b>",
+  "apres": "<b>Psaume 2:8</b>",
+  "raison": "Un psaume cité se nomme au singulier.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-ce-qu-est-la-controverse",
+  "cible": "cours:105",
+  "ou": "cours 2, leçon 6, Matthieu 15:3-6",
+  "avant": "Car Dieu a dit : “Honore ton père et ta mère”, et : “Celui qui maudit son père ou sa mère, qu’il soit mis à mort.” Mais vous",
+  "apres": "Car Dieu a dit : ‘Honore ton père et ta mère’, et : ‘Celui qui maudit son père ou sa mère, qu’il soit mis à mort.’ Mais vous",
+  "raison": "Les guillemets descendent d'un niveau à chaque citation intérieure ; ici le troisième niveau remonte.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-ce-qu-est-la-controverse",
+  "cible": "cours:105",
+  "ou": "cours 2, leçon 6, Matthieu 15:3-6",
+  "avant": "“Ce dont j’aurais pu t’aider est offrande à Dieu”",
+  "apres": "‘Ce dont j’aurais pu t’aider est offrande à Dieu’",
+  "raison": "Les guillemets descendent d'un niveau à chaque citation intérieure ; ici le troisième niveau remonte.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-ce-qu-est-la-controverse",
+  "cible": "cours:105",
+  "ou": "cours 3, leçon 13, Exode 4:1-5",
+  "avant": "et disent : « Le Seigneur ne t’est pas apparu », que leur dirai-je",
+  "apres": "et disent : ‘Le Seigneur ne t’est pas apparu’, que leur dirai-je",
+  "raison": "Les guillemets descendent d'un niveau à chaque citation intérieure ; ici le troisième niveau remonte.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-ce-qu-est-la-controverse",
+  "cible": "cours:105",
+  "ou": "cours 3, leçon 14, Matthieu 19:4-6",
+  "avant": "et qu’il dit : « À cause de cela, l’homme quittera son père et sa mère pour s’attacher à sa femme, et les deux ne feront plus qu’une seule chair » ? Ainsi",
+  "apres": "et qu’il dit : ‘À cause de cela, l’homme quittera son père et sa mère pour s’attacher à sa femme, et les deux ne feront plus qu’une seule chair’ ? Ainsi",
+  "raison": "Les guillemets descendent d'un niveau à chaque citation intérieure ; ici le troisième niveau remonte.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-hindouisme",
+  "cible": "cours:105",
+  "ou": "cours 16, leçon 8, tableau des objections",
+  "avant": "<td>C’est vrai, et c’était contraire à la doctrine même de l’Église</td>",
+  "apres": "<td>Beaucoup d’engagés et de leurs descendants ont été pressés, parfois contraints, et c’était contraire à la doctrine même de l’Église</td>",
+  "raison": "Aucune loi n'imposait le baptême, et bien des baptêmes ont été demandés librement ; le thème 104 dit que tenir tous ces baptêmes pour forcés serait faux. Erreur relevée par le rédacteur, confirmée.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-hindouisme",
+  "cible": "diagramme",
+  "ou": "carte des objections traitées en trois temps",
+  "avant": "« Votre Église a baptisé nos ancêtres de force » : c’est vrai, et contraire à sa doctrine, mais une vérité",
+  "apres": "« Votre Église a baptisé nos ancêtres de force » : beaucoup ont été pressés, parfois contraints, contre sa propre doctrine, mais une vérité",
+  "raison": "Aucune loi n'imposait le baptême, et bien des baptêmes ont été demandés librement ; le thème 104 dit que tenir tous ces baptêmes pour forcés serait faux. Erreur relevée par le rédacteur, confirmée.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-hindouisme",
+  "cible": "cours:105",
+  "ou": "cours 15, leçon 20, exemple",
+  "avant": "Le nom du temple dit à lui seul l’Alliance de Shiva et de Mourouga.",
+  "apres": "Le nom du temple dit à lui seul l’alliance de Shiva et de Mourouga.",
+  "raison": "La majuscule est réservée à l'Alliance que Dieu conclut. Erreur relevée par le rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-hindouisme",
+  "cible": "cours:105",
+  "ou": "cours 14, leçon 10, fin de leçon et corrigé",
+  "avant": "il n’en aurait reçu que des tendances.",
+  "apres": "il n’en aurait reçu qu’un soi sans souvenir et des tendances.",
+  "raison": "La même leçon dit que l'âtman passe aussi, accompagné du corps subtil.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "paire": "105-face-a-l-hindouisme",
+  "cible": "cours:105",
+  "ou": "cours 13, leçon 2",
+  "avant": "la seule venue qu’il annonce encore est son propre retour, à la fin.",
+  "apres": "le Christ qu’il annonce pour la fin des temps, c’est encore lui.",
+  "raison": "Jésus annonce aussi la venue de l'Esprit Saint.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-islam",
+  "cible": "cours:105",
+  "ou": "cours 10, leçon 2, « À retenir »",
+  "avant": "comme l’Alliance de trois.</p></retenir>",
+  "apres": "comme une alliance de trois.</p></retenir>",
+  "raison": "Union de trois êtres, non l'Alliance de Dieu. Erreur relevée par le rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-islam",
+  "cible": "diagramme",
+  "ou": "bloc des Banû Qurayza",
+  "avant": "Ibn Ishâq compte six cents à sept cents victimes, et les historiens discutent le nombre.",
+  "apres": "Ibn Ishâq compte six cents ou sept cents victimes, huit ou neuf cents selon certains, et les historiens discutent le nombre.",
+  "raison": "Nuance relevée par le rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-orthodoxes",
+  "cible": "cours:105",
+  "ou": "cours 4, leçon 1, « La position catholique »",
+  "avant": "Les évêques grecs présents ont signé ce décret ; Marc d’Éphèse a refusé",
+  "apres": "Presque tous les évêques grecs présents ont signé ce décret ; Marc d’Éphèse a refusé",
+  "raison": "La première moitié contredit la seconde (erreur 3 du rédacteur, confirmée).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-orthodoxes",
+  "cible": "diagramme",
+  "ou": "« La séparation n'a pas de date unique »",
+  "avant": "Au concile de Florence, en 1439, les évêques grecs présents signent l’union avec Rome ; l’Orient la rejette ensuite.",
+  "apres": "Au concile de Florence, en 1439, presque tous les évêques grecs présents signent l’union avec Rome ; Marc d’Éphèse refuse, et l’Orient la rejette ensuite.",
+  "raison": "Marc d'Éphèse était présent et n'a pas signé (erreur 1 du rédacteur, confirmée).",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-orthodoxes",
+  "cible": "diagramme",
+  "ou": "« Du Père et du Fils, un seul principe »",
+  "avant": "Photius n’avait pas envisagé ce troisième cas : un acte commun",
+  "apres": "Le dilemme de Photius excluait d’avance ce troisième cas : un acte commun",
+  "raison": "Même raison que dans l'abrégé, leçon 2 : Photius rejette par principe ce qui serait commun à deux personnes seulement.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-protestants",
+  "cible": "cours:105",
+  "ou": "cours 6, leçon 9, « Les fondements de la doctrine » (06.txt, l. 1041)",
+  "avant": "Celui qui a volé et se repent est pardonné ; il doit encore rendre ce qu’il a pris, et son cœur garde l’attache qui l’a poussé à voler. L’indulgence porte sur ce reste.",
+  "apres": "Celui qui a volé et se repent est pardonné ; son cœur garde l’attache qui l’a poussé à voler. L’indulgence porte sur ce reste. Elle ne dispense jamais de rendre ce qu’il a pris : c’est une dette de justice envers le prochain.",
+  "raison": "L'indulgence paraît dispenser de restituer.",
+  "gravite": "grave",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-protestants",
+  "cible": "cours:105",
+  "ou": "cours 9, leçon 9, encadré après l'enquête de Nolen",
+  "avant": "Dieu est libre d’exaucer la prière de qui il veut, et le catholique n’a pas à le nier. Elles montrent seulement qu’un témoignage sur une estrade ne suffit pas à établir un miracle",
+  "apres": "Dieu est libre d’exaucer la prière de qui il veut, et le catholique n’a pas à le nier. Elles montrent aussi qu’on n’arrête jamais un traitement sur la foi d’une annonce de guérison, sans l’avis de son médecin. Et elles montrent qu’un témoignage sur une estrade ne suffit pas à établir un miracle",
+  "raison": "Le conseil manque, alors que la leçon rapporte la mort d'une malade qui avait retiré son corset sur l'estrade.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-protestants",
+  "cible": "cours:105",
+  "ou": "cours 6, leçon 13, « Comment les saints nous entendent-ils ? »",
+  "avant": "(Apocalypse 5:8 ; 8:3-4). Comment exactement, l’Église ne l’a pas défini.",
+  "apres": "(Apocalypse 5:8 ; 8:3-4). Comment exactement, l’Église ne l’a pas défini. La Loi, elle, défend d’interroger les morts pour en tirer des révélations (Deutéronome 18:11), et l’Église le défend aussi. Celui qui invoque un saint ne cherche aucune révélation : il demande une prière.",
+  "raison": "L'objection tirée de Deutéronome 18:11 est annoncée dans la leçon (06.txt, l. 1502) et ne reçoit jamais de réponse.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-protestants",
+  "cible": "cours:105",
+  "ou": "cours 7, leçon 6 (07.txt, l. 529)",
+  "avant": "avec des évêques « capables d’enseigner » (1 Timothée 3:2)",
+  "apres": "avec un évêque « capable d’enseigner » (1 Timothée 3:2)",
+  "raison": "Les mots entre guillemets ne sont pas ceux du verset, qui est au singulier (relevé par le rédacteur, confirmé).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-protestants",
+  "cible": "cours:105",
+  "ou": "cours 7, leçon 8 (07.txt, l. 716)",
+  "avant": "(Psaumes 19:8)",
+  "apres": "(Psaume 19:8)",
+  "raison": "Un seul psaume se cite au singulier (relevé par le rédacteur, confirmé).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-protestants",
+  "cible": "cours:105",
+  "ou": "cours 8, leçon 4 (08.txt, l. 314)",
+  "avant": "il a commandé, et cela exista » (Psaumes 33:9)",
+  "apres": "il a commandé, et cela exista » (Psaume 33:9)",
+  "raison": "Même raison, confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-protestants",
+  "cible": "cours:105",
+  "ou": "cours 8, leçon 4, corrigé",
+  "avant": "comme à la création (Psaumes 33:9, Isaïe 55:11)",
+  "apres": "comme à la création (Psaume 33:9, Isaïe 55:11)",
+  "raison": "Même raison ; second endroit, que le rédacteur n'avait pas relevé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-protestants",
+  "cible": "cours:105",
+  "ou": "cours 7, leçon 1, tableau (07.txt, l. 51)",
+  "avant": "<td>Westminster 1.7 et 1.9</td><td>Rejetée</td>",
+  "apres": "<td>Westminster 1.7 et 1.9</td><td>Rejetée pour ce qui divise les chrétiens ; le cœur de la foi s’y lit clairement</td>",
+  "raison": "« Rejetée » sans plus contredit la leçon 8 du même cours et le diagramme (relevé par le rédacteur, confirmé).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-la-synthese",
+  "cible": "cours:106",
+  "ou": "cours 5, leçon 8, « Une Personne divine »",
+  "avant": "Le concile de Constantinople, en 381, a répondu en ajoutant ces mots : ",
+  "apres": "Le concile de Constantinople, en 381, a répondu par cet article, que la messe latine récite ainsi : ",
+  "raison": "Le concile n'a pas ajouté « et du Fils », que la citation contient ; le même paragraphe le dit deux phrases plus loin, et l'encadré aussi.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-la-synthese",
+  "cible": "cours:106",
+  "ou": "cours 5, leçon 8, « Une Personne divine »",
+  "avant": "La messe latine les récite ainsi ; le texte grec de 381 dit seulement que l’Esprit procède du Père.",
+  "apres": "Les mots « et du Fils » y sont venus plus tard : le texte grec de 381 dit seulement que l’Esprit procède du Père.",
+  "raison": "Suite de la correction précédente.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
   "paire": "11-l-inspiration-la-verite-et-le-canon",
   "cible": "cours:11",
   "ou": "cours 2, leçon 4, première partie",
@@ -10817,6 +11437,1466 @@
   "apres": "et Dieu seul sait pourquoi la santé ne lui a pas été rendue.",
   "raison": "Dite à des endeuillés, la phrase affirme une raison que personne ne connaît dans un cas particulier. Le principe (la santé est rendue quand elle sert au salut) reste enseigné dans la leçon.",
   "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "diagramme",
+  "ou": "histoire du célibat, « L'Évangile et saint Paul »",
+  "avant": "à cause du royaume des cieux. Qui peut comprendre",
+  "apres": "à cause du royaume des Cieux. Qui peut comprendre",
+  "raison": "Confirmée : graphie de la Chérubin et du site.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "diagramme",
+  "ou": "« Le choix des Douze »",
+  "avant": "en choisit douze, qu’il nomma apôtres",
+  "apres": "en choisit douze, qu’il nomma Apôtres",
+  "raison": "Confirmée : graphie de la Chérubin et du site.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "diagramme",
+  "ou": "santé du candidat",
+  "avant": "L’Ancienne Alliance exigeait des prêtres",
+  "apres": "L’ancienne Alliance exigeait des prêtres",
+  "raison": "Confirmée : « l'ancienne Alliance » sur le site.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "cours:73",
+  "ou": "cours 1, bilan, titre d'exercice",
+  "avant": "L’Ancienne Alliance en cinq phrases",
+  "apres": "L’ancienne Alliance en cinq phrases",
+  "raison": "Confirmée : « l'ancienne Alliance » sur le site.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "cours:73",
+  "ou": "cours 6, leçon 8, à retenir",
+  "avant": "L’Ancienne Alliance demandait aux prêtres",
+  "apres": "L’ancienne Alliance demandait aux prêtres",
+  "raison": "Confirmée : « l'ancienne Alliance » sur le site.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "cours:73",
+  "ou": "cours 6, leçon 8, L'essentiel",
+  "avant": "L’Ancienne Alliance exigeait des prêtres",
+  "apres": "L’ancienne Alliance exigeait des prêtres",
+  "raison": "Confirmée : « l'ancienne Alliance » sur le site.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "cours:73",
+  "ou": "cours 5, leçon 3",
+  "avant": "le Christ a donné aux apôtres des compagnons",
+  "apres": "le Christ a donné aux Apôtres des compagnons",
+  "raison": "Confirmée : il s'agit des Douze.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "cours:73",
+  "ou": "cours 5, leçon 3",
+  "avant": "l’Esprit même qui a fait des apôtres les fondateurs des Églises",
+  "apres": "l’Esprit même qui a fait des Apôtres les fondateurs des Églises",
+  "raison": "Confirmée : il s'agit des Douze.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "cours:73",
+  "ou": "cours 8, leçon 1, L'essentiel",
+  "avant": "douze hommes qu’il a nommés apôtres",
+  "apres": "douze hommes qu’il a nommés Apôtres",
+  "raison": "Confirmée : reprise de Luc 6:13.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "cours:73",
+  "ou": "cours 8, leçon 3, question d'ouverture",
+  "avant": "Pourquoi aucun concile ne s’est-il prononcé sur l’ordination des femmes avant le vingtième siècle ?",
+  "apres": "Pourquoi aucun concile œcuménique n’a-t-il défini que le sacerdoce est réservé aux hommes ?",
+  "raison": "Confirmée : la question laisse croire qu'un concile l'a fait au XXe siècle. La rédaction proposée évite aussi « jamais prononcé sur l'ordination des femmes », trop large.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "73-l-ordre",
+  "cible": "cours:73",
+  "ou": "cours 7, leçon 4, « La discipline des Églises orientales aujourd'hui »",
+  "avant": "en pleine communion avec le pape, suivent cette discipline : Église gréco-catholique ukrainienne",
+  "apres": "en pleine communion avec le pape, suivent presque toutes cette discipline : Église gréco-catholique ukrainienne",
+  "raison": "Les Églises syro-malabare et syro-malankare, en Inde, ont pour règle le célibat des prêtres.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "74-le-mariage",
+  "cible": "diagramme",
+  "ou": "repère « 1439, Florence », l. 1314",
+  "avant": "près d’un siècle avant la Réforme.",
+  "apres": "environ quatre-vingts ans avant la Réforme.",
+  "raison": "Erreur 3 du rédacteur, confirmée : de 1439 à 1517, soixante-dix-huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "74-le-mariage",
+  "cible": "cours:74",
+  "ou": "cours 5, leçon 11, « Les débats », l. 6426",
+  "avant": "Ils admettent ensuite que, dans des cas complexes où elle n’est pas possible et où un discernement a établi une responsabilité diminuée, l’exhortation ouvre la possibilité d’accéder aux sacrements de la réconciliation et de l’eucharistie.",
+  "apres": "Ils admettent ensuite que, dans des cas complexes où elle n’est pas possible, où la nullité du premier mariage n’a pu être obtenue et où un discernement a établi une responsabilité diminuée, l’exhortation ouvre la possibilité d’accéder aux sacrements de la réconciliation et de l’eucharistie. Ils écartent l’idée d’un accès sans restriction et demandent d’éviter le scandale et la confusion sur l’indissolubilité.",
+  "raison": "Le cours perd des conditions du texte des évêques, que les abrégés 70 et 88 donnent.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "74-le-mariage",
+  "cible": "cours:74",
+  "ou": "cours 5, leçon 2, exemple, l. 5396",
+  "avant": "Elle ne commet aucune faute : la séparation est permise, et parfois nécessaire. Elle reste pourtant",
+  "apres": "Elle ne commet aucune faute : la séparation est permise, et parfois nécessaire. Elle peut partir aussitôt, et demander l’aide d’un proche, d’un médecin, d’une association ou de la police. Elle reste pourtant",
+  "raison": "Suggestion du rédacteur, retenue : une lectrice concernée doit savoir qu'elle n'attend aucune permission et où s'adresser.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "76-le-ciel-le-purgatoire-et-l-enfer",
+  "cible": "diagramme",
+  "ou": "section « Le purgatoire », histoire, « À partir du XIIe siècle »",
+  "avant": "Les définitions portent sur deux points seulement :",
+  "apres": "Pour l'essentiel, les définitions portent sur deux points :",
+  "raison": "Les mêmes conciles définissent aussi que la purification se fait par des peines, et que les âmes purifiées entrent aussitôt au ciel. Erreur relevée par le rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "diagramme",
+  "ou": "figure du corps glorieux, quatrième rangée, ligne 1594",
+  "avant": "<span class=\"zt\">corps animal</span>",
+  "apres": "<span class=\"zt\">corps naturel</span>",
+  "raison": "La Chérubin dit « corps naturel », comme l'explication de la même figure et tout le cours 5. « Corps animal » est la formule latine.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "diagramme",
+  "ou": "« La fin du monde et la venue du Fils de l'homme », ligne 620",
+  "avant": "qui voyait venir sur les nuées «",
+  "apres": "qui voyait venir, avec les nuées, «",
+  "raison": "Daniel dit « avec les nuées du ciel ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "diagramme",
+  "ou": "« Maranatha », ligne 1169",
+  "avant": "<i>maran atha</i>, « le Seigneur vient »",
+  "apres": "<i>maran atha</i>, « Notre Seigneur vient »",
+  "raison": "Maran veut dire « notre Seigneur » ; le cours traduit ainsi.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "diagramme",
+  "ou": "citation de Matthieu 25:34, ligne 1733",
+  "avant": "depuis la fondation du monde. »”",
+  "apres": "depuis la fondation du monde.” »",
+  "raison": "Les deux guillemets fermants sont inversés : le guillemet intérieur se ferme le premier.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, « Le portrait de l'adversaire », ligne 784",
+  "avant": "La Chérubin traduit « l’homme de l’iniquité ». Le grec dit",
+  "apres": "La Chérubin traduit « l’homme de l’iniquité », et ce cours garde ce nom. Le grec dit",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, même paragraphe, ligne 784",
+  "avant": "disent « l’homme de l’impiété », nom que l’on emploie souvent aujourd’hui et que ce cours retient.",
+  "apres": "disent « l’homme de l’impiété », nom que l’on emploie souvent aujourd’hui.",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, définition, ligne 785",
+  "avant": "<definition terme=\"Homme de l’impiété\">figure annoncée en 2 Thessaloniciens 2:3-12, appelée aussi « homme de l’iniquité »",
+  "apres": "<definition terme=\"Homme de l’iniquité\">figure annoncée en 2 Thessaloniciens 2:3-12, appelée aussi « homme de l’impiété »",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, mots clés, ligne 834",
+  "avant": "<mot terme=\"Homme de l’impiété\">L’adversaire de 2 Thessaloniciens 2:3-12, appelé aussi homme de l’iniquité",
+  "apres": "<mot terme=\"Homme de l’iniquité\">L’adversaire de 2 Thessaloniciens 2:3-12, appelé aussi homme de l’impiété",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, exercice 1, ligne 841",
+  "avant": "ce que signifie « homme de l’iniquité » ou « homme de l’impiété ».",
+  "apres": "ce que signifie « homme de l’iniquité ».",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 6",
+  "avant": "saint Jean, l’« homme de l’impiété » chez saint",
+  "apres": "saint Jean, l’« homme de l’iniquité » chez saint",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 760",
+  "avant": "titre=\"L’« homme de l’impiété » et « ce qui",
+  "apres": "titre=\"L’« homme de l’iniquité » et « ce qui",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 763",
+  "avant": "<li>Décrire l’« homme de l’impiété » à partir de",
+  "apres": "<li>Décrire l’« homme de l’iniquité » à partir de",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 786",
+  "avant": "3:5</b>. L’homme de l’impiété accomplit jusqu’au",
+  "apres": "3:5</b>. L’homme de l’iniquité accomplit jusqu’au",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 788",
+  "avant": "majeurs de l’homme de l’impiété dans 2 Thessaloniciens",
+  "apres": "majeurs de l’homme de l’iniquité dans 2 Thessaloniciens",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 794",
+  "avant": "empêche pour un temps l’homme de l’impiété de se révéler ; son",
+  "apres": "empêche pour un temps l’homme de l’iniquité de se révéler ; son",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 818",
+  "avant": "armé contre l’homme de l’impiété.</p>",
+  "apres": "armé contre l’homme de l’iniquité.</p>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 822",
+  "avant": "contenu ; l’homme de l’impiété, qui se fera",
+  "apres": "contenu ; l’homme de l’iniquité, qui se fera",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 825",
+  "avant": "révélation de l’homme de l’impiété.</li>",
+  "apres": "révélation de l’homme de l’iniquité.</li>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 826",
+  "avant": "<li>L’homme de l’impiété rejette toute",
+  "apres": "<li>L’homme de l’iniquité rejette toute",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 835",
+  "avant": "empêche pour un temps l’homme de l’impiété de se révéler.</mot>",
+  "apres": "empêche pour un temps l’homme de l’iniquité de se révéler.</mot>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 845",
+  "avant": "révélation de l’homme de l’impiété : puisque ces",
+  "apres": "révélation de l’homme de l’iniquité : puisque ces",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 847",
+  "avant": "niveau=\"2\">Montrez que l’homme de l’impiété contrefait le",
+  "apres": "niveau=\"2\">Montrez que l’homme de l’iniquité contrefait le",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 848",
+  "avant": "place de ». L’homme de l’impiété est l’un et",
+  "apres": "place de ». L’homme de l’iniquité est l’un et",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 862",
+  "avant": "sais décrire l’homme de l’impiété et montrer en",
+  "apres": "sais décrire l’homme de l’iniquité et montrer en",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 876",
+  "avant": "href=\"#l8\">leçon 8</a> : l’homme de l’impiété et le <i>katechon</i>.</li>",
+  "apres": "href=\"#l8\">leçon 8</a> : l’homme de l’iniquité et le <i>katechon</i>.</li>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 890",
+  "avant": "rapprochant l’homme de l’impiété de Paul, la",
+  "apres": "rapprochant l’homme de l’iniquité de Paul, la",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 945",
+  "avant": "<mot terme=\"Homme de l’impiété\"></mot>",
+  "apres": "<mot terme=\"Homme de l’iniquité\"></mot>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 1510",
+  "avant": "saint Jean, l’homme de l’impiété de saint Paul,",
+  "apres": "saint Jean, l’homme de l’iniquité de saint Paul,",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "77-la-fin-des-temps",
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 1511",
+  "avant": "Chez Paul, l’homme de l’impiété se fait adorer",
+  "apres": "Chez Paul, l’homme de l’iniquité se fait adorer",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "78-la-fin-de-l-homme",
+  "cible": "diagramme",
+  "ou": "explication de la fin ultime (ligne 844)",
+  "avant": "sans un dernier but, rien ne serait voulu et aucune action ne commencerait.",
+  "apres": "sans un dernier but, rien ne serait voulu et aucune action ne s’achèverait.",
+  "raison": "Chez saint Thomas, sans fin dernière rien n'est désiré et aucune action ne parvient à son terme ; c'est sans première étape que rien ne commencerait. Le cours dit quatre fois « ne s'achèverait ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "78-la-fin-de-l-homme",
+  "cible": "diagramme",
+  "ou": "figure de Luc (ligne 1525)",
+  "avant": "prononcé sur un terrain plat après le choix des Douze (Luc 6:20-26).",
+  "apres": "prononcé sur un terrain plat après le choix des Douze (Luc 6:17-49).",
+  "raison": "La phrase décrit le discours entier et son lieu : le terrain plat est au verset 17, et le discours va jusqu'au verset 49. Les versets 20 à 26 ne donnent que les béatitudes et les malheurs.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "78-la-fin-de-l-homme",
+  "cible": "diagramme",
+  "ou": "« Les Béatitudes » (ligne 1707)",
+  "avant": "les ordonnent au Royaume des Cieux.",
+  "apres": "les ordonnent au royaume des Cieux.",
+  "raison": "Lexique de la Chérubin, suivi partout ailleurs dans le diagramme.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "79-l-acte-moral",
+  "cible": "cours:79",
+  "ou": "cours 6, leçon 10, « L'enseignement de l'Église »",
+  "avant": "c’est-à-dire à stériliser. Elle n’entre pas dans le double effet.</p>",
+  "apres": "c’est-à-dire à stériliser. Elle n’entre pas dans le double effet.</p>\n<p>En 2018, la Congrégation a complété cette réponse. Quand les médecins sont certains, autant que la médecine peut l’être, que l’utérus ne pourra plus jamais porter un enfant jusqu’à ce qu’il soit viable, il est permis de le retirer : la procréation n’étant plus possible, ce n’est pas une stérilisation. Un risque, même grave, ne suffit pas. Les époux restent libres de choisir une autre voie, comme de s’unir seulement dans les périodes infertiles.</p>",
+  "raison": "Sans ce complément, une lectrice dans ce cas croirait l'opération interdite.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "79-l-acte-moral",
+  "cible": "cours:79",
+  "ou": "cours 6, leçon 10, frise",
+  "avant": "<repere titre=\"1995\"><i>Evangelium vitae</i> 62 : l’avortement direct, voulu comme fin ou comme moyen, est toujours un désordre moral grave.</repere>",
+  "apres": "<repere titre=\"1995\"><i>Evangelium vitae</i> 62 : l’avortement direct, voulu comme fin ou comme moyen, est toujours un désordre moral grave.</repere>\n<repere titre=\"2018\">La Congrégation pour la doctrine de la foi admet l’ablation d’un utérus qui ne pourra plus jamais mener une grossesse jusqu’à la viabilité de l’enfant.</repere>",
+  "raison": "Accord avec le paragraphe ajouté.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 3, leçon 11",
+  "avant": "Le Christ a confié aux apôtres d’apprendre",
+  "apres": "Le Christ a confié aux Apôtres d’apprendre",
+  "raison": "Il s'agit des Douze (Matthieu 28:20). Erreur du rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 3, leçon 11 (« À retenir ») et corrigé du bilan",
+  "avant": "le Christ a confié aux apôtres d’enseigner",
+  "apres": "le Christ a confié aux Apôtres d’enseigner",
+  "raison": "La même.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 7, leçon 9, après le canon 1253",
+  "avant": "Chaque fidèle s’informe de ce qu’a décidé la conférence de son pays.</p>",
+  "apres": "Chaque fidèle s’informe de ce qu’a décidé la conférence de son pays. En France, les fidèles s’abstiennent de viande les vendredis de carême, s’ils le peuvent ; les autres vendredis, ils choisissent entre l’abstinence de viande, une autre privation, comme l’alcool ou le tabac, et un effort de prière et de partage.</p>",
+  "raison": "La règle de France manque, alors que le cours donne celle des fêtes d'obligation en France et que le cours 65 la donne.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 5, leçon 2",
+  "avant": "La théologie appelle « loi ancienne »",
+  "apres": "La théologie appelle « Loi ancienne »",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 5, leçon 2, « Attention »",
+  "avant": "Ne confondez pas « loi ancienne » et",
+  "apres": "Ne confondez pas « Loi ancienne » et",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 5, leçon 2, exercice",
+  "avant": "Un camarade dit : « La loi ancienne, comme",
+  "apres": "Un camarade dit : « La Loi ancienne, comme",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 1, objectif",
+  "avant": "Dire ce que désignent les expressions « loi nouvelle » et « loi évangélique »",
+  "apres": "Dire ce que désignent les expressions « Loi nouvelle » et « Loi évangélique »",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 1, autoévaluation",
+  "avant": "Je sais dire ce que désignent les expressions « loi nouvelle » et « loi évangélique »",
+  "apres": "Je sais dire ce que désignent les expressions « Loi nouvelle » et « Loi évangélique »",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 1",
+  "avant": "Le plus courant, « loi nouvelle »,",
+  "apres": "Le plus courant, « Loi nouvelle »,",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 1",
+  "avant": "Le deuxième nom, « loi évangélique »,",
+  "apres": "Le deuxième nom, « Loi évangélique »,",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 2, exercice",
+  "avant": "tous les hommes ont la loi nouvelle, puisque",
+  "apres": "tous les hommes ont la Loi nouvelle, puisque",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 3, corrigé",
+  "avant": "Si vous avez écrit « la loi nouvelle est l’Évangile »",
+  "apres": "Si vous avez écrit « la Loi nouvelle est l’Évangile »",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 9, exercice",
+  "avant": "Un ami demande : « Si la loi nouvelle est",
+  "apres": "Un ami demande : « Si la Loi nouvelle est",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "cours:80",
+  "ou": "cours 6, bilan",
+  "avant": "Un ami vous dit : « Si la loi nouvelle est une grâce",
+  "apres": "Un ami vous dit : « Si la Loi nouvelle est une grâce",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "80-la-loi",
+  "cible": "diagramme",
+  "ou": "témoins de l'objection, « Pierre et les Apôtres »",
+  "avant": "interdit aux apôtres d’enseigner au nom de Jésus",
+  "apres": "interdit aux Apôtres d’enseigner au nom de Jésus",
+  "raison": "Il s'agit des Douze. Erreur du rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 1, introduction",
+  "avant": "La deuxième montre que l’Ancien Testament, qui n’a pas de mot pour la conscience, en parle sans cesse sous le nom de cœur.",
+  "apres": "La deuxième montre que l’Ancien Testament, dont la langue hébraïque n’a pas de mot pour la conscience, en parle sans cesse sous le nom de cœur.",
+  "raison": "Le livre de la Sagesse, écrit en grec, a le mot « conscience » (Sagesse 17:11, cité à la leçon 1). C'est l'hébreu qui n'en a pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 1, leçon 2, description",
+  "avant": "Comment l’Ancien Testament, qui n’a pas de mot pour la conscience, en parle sans cesse sous le nom de cœur.",
+  "apres": "Comment l’Ancien Testament, dont la langue hébraïque n’a pas de mot pour la conscience, en parle sans cesse sous le nom de cœur.",
+  "raison": "Le livre de la Sagesse, écrit en grec, a le mot « conscience » (Sagesse 17:11, cité à la leçon 1). C'est l'hébreu qui n'en a pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 1, leçon 2, L'essentiel",
+  "avant": "L’Ancien Testament n’a pas de mot pour la conscience : il en parle sous le nom de cœur,",
+  "apres": "L’hébreu n’a pas de mot pour la conscience : l’Ancien Testament en parle sous le nom de cœur,",
+  "raison": "Le livre de la Sagesse, écrit en grec, a le mot « conscience » (Sagesse 17:11, cité à la leçon 1). C'est l'hébreu qui n'en a pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 6, conclusion",
+  "avant": "il choisit ce qui lui paraît le moins contraire à la loi de Dieu, et il ne pèche pas.</p>",
+  "apres": "il choisit ce qui lui paraît le moins contraire à la loi de Dieu, et, si son erreur ne vient pas de sa faute, il ne pèche pas.</p>",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable. Le corps de la leçon (« sans faute de sa part ») et le diagramme le disent.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 6, L'essentiel",
+  "avant": "il choisit le parti qui lui paraît le moins contraire à la loi de Dieu, et il ne pèche pas.</li>",
+  "apres": "il choisit le parti qui lui paraît le moins contraire à la loi de Dieu, et, si son erreur ne vient pas de sa faute, il ne pèche pas.</li>",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable. Le corps de la leçon (« sans faute de sa part ») et le diagramme le disent.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 6, Vérifiez",
+  "avant": "Pourquoi celui qui est perplexe et choisit le parti",
+  "apres": "Pourquoi celui qui est perplexe sans faute de sa part et choisit le parti",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable. Le corps de la leçon (« sans faute de sa part ») et le diagramme le disent.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 12",
+  "avant": "on choisit le parti qui paraît le moins contraire à la loi de Dieu, et l’on ne pèche pas, car",
+  "apres": "on choisit le parti qui paraît le moins contraire à la loi de Dieu, et, si l’on n’est pas responsable de son erreur, l’on ne pèche pas, car",
+  "raison": "Une erreur n'excuse que si l'on n'en est pas responsable. Le corps de la leçon (« sans faute de sa part ») et le diagramme le disent.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 11, définition",
+  "avant": "a perdu sa sensibilité au mal, au point de ne plus le reconnaître comme tel, ou de ne plus en éprouver aucun reproche ;",
+  "apres": "a presque perdu sa sensibilité au mal, au point de ne plus guère le reconnaître comme tel, ou de n’en éprouver presque aucun reproche ;",
+  "raison": "Le sens du péché n'est jamais complètement effacé : la conclusion de la même leçon le rappelle avec Jean-Paul II, et le Catéchisme dit « presque aveugle ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 11, L'essentiel",
+  "avant": "La conscience endurcie a perdu, à force de péchés délibérés et répétés, sa sensibilité au mal ;",
+  "apres": "La conscience endurcie a presque perdu, à force de péchés délibérés et répétés, sa sensibilité au mal ;",
+  "raison": "Le sens du péché n'est jamais complètement effacé : la conclusion de la même leçon le rappelle avec Jean-Paul II, et le Catéchisme dit « presque aveugle ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 11, mot clé",
+  "avant": "a perdu sa sensibilité au mal, au point de ne plus le reconnaître ou de ne plus en éprouver aucun reproche ;",
+  "apres": "a presque perdu sa sensibilité au mal, au point de ne plus guère le reconnaître ou de n’en éprouver presque aucun reproche ;",
+  "raison": "Le sens du péché n'est jamais complètement effacé : la conclusion de la même leçon le rappelle avec Jean-Paul II, et le Catéchisme dit « presque aveugle ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 2, première forme",
+  "avant": "et la science de leur temps ne leur permettait pas de soupçonner leurs mains.",
+  "apres": "et rien de ce qu’on leur avait appris ne leur faisait soupçonner leurs mains.",
+  "raison": "La leçon dit elle-même, au début, que des médecins isolés, en Écosse et en Amérique, avaient soupçonné les soignants.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 2, dernier Vérifiez",
+  "avant": "En 1845, rien ne permettait de soupçonner le danger.",
+  "apres": "En 1845, rien de ce qu’on enseignait à Vienne ne faisait soupçonner le danger.",
+  "raison": "La leçon dit elle-même, au début, que des médecins isolés, en Écosse et en Amérique, avaient soupçonné les soignants.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, objectif",
+  "avant": "Montrer pourquoi cette source d’erreur est la plus profonde, et comment elle rassemble les autres.",
+  "apres": "Montrer pourquoi on peut voir dans cette source d’erreur la plus profonde, et comment elle nourrit souvent les autres.",
+  "raison": "Le corps de la leçon dit « souvent » et « sauf chez celui qui ne pouvait pas savoir » ; le Catéchisme ne classe pas les six sources.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, Vérifiez",
+  "avant": "est la racine des autres sources d’erreur ?<reponse>Parce que chacune contient une part de refus du cœur :",
+  "apres": "est souvent la racine des autres sources d’erreur ?<reponse>Parce que chacune contient souvent une part de refus du cœur, sauf chez celui qui ne pouvait pas savoir :",
+  "raison": "Le corps de la leçon dit « souvent » et « sauf chez celui qui ne pouvait pas savoir » ; le Catéchisme ne classe pas les six sources.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, L'essentiel",
+  "avant": "Le manque de conversion et de charité est la racine des autres sources d’erreur,",
+  "apres": "Le manque de conversion et de charité est souvent la racine des autres sources d’erreur,",
+  "raison": "Le corps de la leçon dit « souvent » et « sauf chez celui qui ne pouvait pas savoir » ; le Catéchisme ne classe pas les six sources.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, Je sais",
+  "avant": "Je sais montrer pourquoi cette source d’erreur est la plus profonde et rassemble les autres.",
+  "apres": "Je sais montrer pourquoi on peut voir dans cette source d’erreur la plus profonde, et comment elle nourrit souvent les autres.",
+  "raison": "Le corps de la leçon dit « souvent » et « sauf chez celui qui ne pouvait pas savoir » ; le Catéchisme ne classe pas les six sources.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "81-la-conscience",
+  "cible": "diagramme",
+  "ou": "la conscience conséquente, Judas et Pierre",
+  "avant": "deux apôtres trahissent leur maître",
+  "apres": "deux Apôtres trahissent leur maître",
+  "raison": "Ce sont deux des Douze ; règle des mots écrits comme dans la Chérubin.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-cardinales-et-leurs-annexes",
+  "cible": "cours:82",
+  "ou": "cours 1, leçon 9, objectif",
+  "avant": "et par des actes plus fervents qu’elle.</li>",
+  "apres": "et par des actes aussi fervents qu’elle ou plus.</li>",
+  "raison": "Contradiction interne : la définition, la vérification et un corrigé disent « aussi fervents qu'elle ou plus ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-cardinales-et-leurs-annexes",
+  "cible": "cours:82",
+  "ou": "cours 1, leçon 9, dernière partie",
+  "avant": "Elle grandit ensuite par des actes plus fervents qu’elle, et elle diminue",
+  "apres": "Elle grandit ensuite par des actes aussi fervents qu’elle ou plus, et elle diminue",
+  "raison": "Contradiction interne : la définition, la vérification et un corrigé disent « aussi fervents qu'elle ou plus ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-cardinales-et-leurs-annexes",
+  "cible": "cours:82",
+  "ou": "cours 1, leçon 9, L'essentiel",
+  "avant": "par intensité, grâce à des actes plus fervents qu’elle.</li>",
+  "apres": "par intensité, grâce à des actes aussi fervents qu’elle ou plus.</li>",
+  "raison": "Contradiction interne : la définition, la vérification et un corrigé disent « aussi fervents qu'elle ou plus ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-cardinales-et-leurs-annexes",
+  "cible": "cours:82",
+  "ou": "cours 1, leçon 9, mot clé",
+  "avant": "grâce à des actes plus fervents qu’elle.</mot>",
+  "apres": "grâce à des actes aussi fervents qu’elle ou plus.</mot>",
+  "raison": "Contradiction interne : la définition, la vérification et un corrigé disent « aussi fervents qu'elle ou plus ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-cardinales-et-leurs-annexes",
+  "cible": "cours:82",
+  "ou": "cours 9, leçon 7, L'essentiel",
+  "avant": "Moïse, Élie et le Christ ont jeûné quarante jours ; les quarante jours",
+  "apres": "Moïse et le Christ ont jeûné quarante jours, et Élie a marché quarante jours vers l’Horeb avec la force d’un seul repas ; les quarante jours",
+  "raison": "Le corps de la leçon et le diagramme disent qu'Élie marche, fortifié par la nourriture de l'ange. La tradition y voit un jeûne, mais le texte ne le dit pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-cardinales-et-leurs-annexes",
+  "cible": "cours:82",
+  "ou": "cours 9, leçon 7, corrigé « Loi naturelle et loi de l'Église »",
+  "avant": "Moïse, Élie, le Christ ont jeûné ;",
+  "apres": "Moïse et le Christ ont jeûné ;",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-cardinales-et-leurs-annexes",
+  "cible": "cours:82",
+  "ou": "cours 9, leçon 10, « La pudicité, gardienne des abords »",
+  "avant": "L’Alliance avec les yeux est une décision",
+  "apres": "Cette alliance avec les yeux est une décision",
+  "raison": "La majuscule est réservée à l'Alliance de Dieu ; le verset cité juste avant écrit « alliance ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-theologales",
+  "cible": "cours:82",
+  "ou": "cours 15, leçon 7, L'essentiel",
+  "avant": "Le concile de Trente et Pie V, contre Baïus, ont condamné l’idée que toutes les œuvres des incroyants seraient des péchés.",
+  "apres": "Le concile de Trente a refusé de tenir pour péchés toutes les œuvres faites avant la justification, et Pie V a condamné, contre Baïus, l’idée que toutes les œuvres des incroyants seraient des péchés.",
+  "raison": "L'essentiel prête à Trente la thèse que vise Pie V ; le corps de la leçon les distingue bien.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-theologales",
+  "cible": "cours:82",
+  "ou": "cours 15, leçon 7, corrigé de la réponse à l'ami incroyant",
+  "avant": "le concile de Trente l’a rejetée en 1547, et Pie V a condamné en 1567 la thèse de Baïus selon laquelle les vertus des philosophes seraient des vices.",
+  "apres": "le concile de Trente a refusé en 1547 de tenir pour péchés toutes les œuvres faites avant la justification, et Pie V a condamné en 1567 la thèse de Baïus selon laquelle toutes les œuvres des infidèles seraient des péchés, et les vertus des philosophes des vices.",
+  "raison": "Même confusion.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-theologales",
+  "cible": "cours:82",
+  "ou": "cours 15, bilan, corrigé sur Socrate",
+  "avant": "(concile de Trente, et Pie V contre Baïus en 1567)",
+  "apres": "(Pie V contre Baïus en 1567, dans la ligne du concile de Trente)",
+  "raison": "Même confusion.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-theologales",
+  "cible": "cours:82",
+  "ou": "cours 11, leçon 10, L'essentiel",
+  "avant": "le Christ sur terre n’avait pas la foi, parce qu’il voyait Dieu.</li>",
+  "apres": "selon saint Thomas, le Christ sur terre n’avait pas la foi, parce qu’il voyait déjà Dieu.</li>",
+  "raison": "Degré d'autorité : la leçon dit que l'Église n'en a pas fait un dogme, L'essentiel l'affirme sans le dire.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "82-les-vertus-theologales",
+  "cible": "cours:82",
+  "ou": "cours 14, leçon 9, exercice « Définir », corrigé",
+  "avant": "le miséricordieux a le cœur malheureux de la misère d’un autre.</p></corrige>",
+  "apres": "le miséricordieux a le cœur malheureux de la misère d’un autre. Elle est la plus grande des vertus envers le prochain, parce qu’elle donne aux autres et supplée à ce qui leur manque, ce qui est le propre de Dieu : c’est par elle que l’homme lui ressemble dans ses œuvres. La charité, qui unit à Dieu, reste au-dessus d’elle.</p></corrige>",
+  "raison": "La troisième question de l'exercice (pourquoi la miséricorde est la plus grande des vertus envers le prochain) restait sans réponse.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "83-le-peche",
+  "cible": "diagramme",
+  "ou": "figure des trois conditions, case du péché véniel",
+  "avant": "<span class=\"rl\">une seule manque</span></div>\n<div class=\"n cc\" depli=\"veniel\" titre=\"Le péché véniel\" repere=\"une maladie de l’âme\"><div class=\"k\">une maladie de l’âme</div><div class=\"t\">péché véniel</div><div class=\"d\">il blesse la charité sans la détruire</div>",
+  "apres": "<span class=\"rl\">une seule manque</span></div>\n<div class=\"n cc\" depli=\"veniel\" titre=\"Le péché véniel\" repere=\"une maladie de l’âme\"><div class=\"k\">une maladie de l’âme</div><div class=\"t\">péché véniel</div><div class=\"d\">il blesse la charité sans la détruire ; ou aucune faute, si la connaissance ou la liberté manque tout à fait</div>",
+  "raison": "Erreur 2 du rédacteur, confirmée : la figure fait un péché véniel d'un acte subi ou involontaire, ce que ses deux explications démentent. Tenue de la case à regarder en capture.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "83-le-peche",
+  "cible": "diagramme",
+  "ou": "carte « La perte du sens du péché », explication",
+  "avant": "il tient à la conscience et au sens de Dieu, et s’efface avec lui.",
+  "apres": "il tient à la conscience et au sens de Dieu, et s’affaiblit avec lui, sans jamais disparaître tout à fait.",
+  "raison": "Erreur 1 du rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "83-le-peche",
+  "cible": "diagramme",
+  "ou": "carte « La perte du sens du péché », ligne de présentation",
+  "avant": "était peut-être d’avoir perdu le sens du péché.",
+  "apres": "était peut-être d’avoir commencé à perdre le sens du péché.",
+  "raison": "Pie XII dit que les hommes « ont commencé à perdre » ce sens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "83-le-peche",
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, Les causes dans la société",
+  "avant": "le sens de Dieu s’efface, et le sens du péché avec lui : le péché s’y réduit",
+  "apres": "le sens de Dieu s’efface, et le sens du péché avec lui, sans qu’ils disparaissent jamais tout à fait : le péché s’y réduit",
+  "raison": "Même nuance que dans le diagramme.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "83-le-peche",
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, À retenir",
+  "avant": "Pie XII voyait dans sa perte, en 1946, le plus grand péché du monde moderne, et",
+  "apres": "Pie XII voyait dans sa perte, en 1946, peut-être le plus grand péché du monde moderne, et",
+  "raison": "Le « peut-être » de Pie XII, gardé dans la leçon et dans la définition, manque ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "91-les-principes-de-la-doctrine-sociale",
+  "cible": "diagramme",
+  "ou": "explication « Loi naturelle »",
+  "avant": "Saint Paul la dit <i>« inscrite dans leur cœur »</i> <b>Romains 2:15</b>.",
+  "apres": "Saint Paul écrit des païens que <i>« l’œuvre voulue par la Loi est inscrite dans leur cœur »</i> <b>Romains 2:15</b>.",
+  "raison": "Ce qui est inscrit, dans la Chérubin, est « l’œuvre voulue par la Loi » ; et « leur » n'avait pas d'antécédent.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "91-les-principes-de-la-doctrine-sociale",
+  "cible": "cours:91",
+  "ou": "cours 6, leçon 8, L'essentiel",
+  "avant": "Saint Paul demande de porter les fardeaux les uns des autres, et que chacun porte sa propre charge :",
+  "apres": "Saint Paul demande de porter les fardeaux les uns des autres, et ajoute que chacun portera son propre fardeau :",
+  "raison": "Galates 6:5 est une affirmation au futur, non une demande.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "92-les-grands-textes-de-la-doctrine-sociale",
+  "cible": "cours:92",
+  "ou": "cours 3, leçon 9, « Vérifiez »",
+  "avant": "elle est lue dans toutes les églises catholiques le dimanche des Rameaux",
+  "apres": "elle est lue dans presque toutes les églises catholiques le dimanche des Rameaux",
+  "raison": "Erreur relevée par le rédacteur, confirmée : le cours du thème 33 qui étudie la diffusion dit « presque toutes ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "92-les-grands-textes-de-la-doctrine-sociale",
+  "cible": "cours:92",
+  "ou": "cours 3, leçon 9, description de la leçon",
+  "avant": "écrite en allemand et lue dans toutes les églises d’Allemagne, contre",
+  "apres": "écrite en allemand et lue dans presque toutes les églises catholiques d’Allemagne, contre",
+  "raison": "Même erreur ; de plus, les églises protestantes ne l'ont pas lue.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "92-les-grands-textes-de-la-doctrine-sociale",
+  "cible": "cours:33",
+  "ou": "cours 4, leçon 12, « Pour commencer »",
+  "avant": "en le faisant lire dans toutes les églises d’Allemagne ?",
+  "apres": "en le faisant lire dans presque toutes les églises catholiques d’Allemagne ?",
+  "raison": "La question contredit la leçon, qui dit « presque toutes les églises catholiques ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "92-les-grands-textes-de-la-doctrine-sociale",
+  "cible": "diagramme",
+  "ou": "Paul VI à l'ONU",
+  "avant": "a été repris par tous ses successeurs",
+  "apres": "a été repris par ses successeurs",
+  "raison": "Erreur relevée par le rédacteur, confirmée : le cours 6 ne dit pas « tous », et aucun cours ne cite de reprise par Jean-Paul Ier.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "93-la-communaute-politique-la-culture-et-la-paix",
+  "cible": "diagramme",
+  "ou": "explication « L'écologie humaine »",
+  "avant": "et voyait dans la famille la première structure de cette écologie. Benoît XVI ajoutait",
+  "apres": "et voyait dans la famille la première structure de cette écologie (<i>Centesimus annus</i> 39). Benoît XVI ajoutait",
+  "raison": "La phrase sur la famille est au n. 39 ; le diagramme ne donnait que le n. 38. Erreur relevée par le rédacteur, confirmée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "93-la-famille-le-travail-l-economie-et-les-ideologies",
+  "cible": "cours:93",
+  "ou": "cours 2, leçon 6, définition et mot clé « Salaire familial » (02.txt, l. 512 et 546)",
+  "avant": "le salaire qui permet à un travailleur de faire vivre dignement sa famille, assuré soit par le salaire lui-même, soit par des prestations sociales qui le complètent.",
+  "apres": "salaire unique donné à un travailleur chargé de famille, suffisant pour les besoins de toute la famille ; c’est l’une des deux voies par lesquelles <i>Laborem exercens</i> 19 propose de réaliser sa juste rémunération, l’autre étant des mesures sociales comme les allocations familiales.",
+  "raison": "Jean-Paul II distingue le salaire familial des mesures sociales ; les allocations n'en font pas partie. Le cours 1, leçon 7, et le diagramme le disent justement.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "paire": "93-la-famille-le-travail-l-economie-et-les-ideologies",
+  "cible": "cours:93",
+  "ou": "cours 2, leçon 6, phrase avant la définition (02.txt, l. 510)",
+  "avant": "Le premier critère conduit à l’idée de salaire familial : un salaire qui permette de fonder une famille et de l’entretenir dignement, soit par un revenu suffisant, soit par des mesures sociales comme les allocations familiales.",
+  "apres": "Le premier critère demande une rémunération qui permette de fonder une famille et de l’entretenir dignement, soit par un salaire familial, assez élevé à lui seul, soit par des mesures sociales comme les allocations familiales.",
+  "raison": "Même confusion, à accorder avec la définition corrigée.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "93-la-famille-le-travail-l-economie-et-les-ideologies",
+  "cible": "cours:93",
+  "ou": "cours 2, leçon 6, corrigé sur le salaire minimum (02.txt, l. 571)",
+  "avant": "ce qui correspond à l’idée qu’un salaire familial peut être assuré par des prestations.",
+  "apres": "ce qui correspond à la seconde voie que propose Jean-Paul II, celle des mesures sociales.",
+  "raison": "Même confusion, que le rédacteur n'avait pas relevée à cet endroit.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "93-la-famille-le-travail-l-economie-et-les-ideologies",
+  "cible": "cours:93",
+  "ou": "cours 4, leçon 9, L'essentiel (04.txt, l. 898)",
+  "avant": "Des témoins comme Lichtenberg, Maximilien Kolbe et Franz Jägerstätter ont refusé l’idole de la race au prix de leur vie ;",
+  "apres": "Des témoins comme Lichtenberg et Franz Jägerstätter ont résisté au prix de leur vie ; Maximilien Kolbe a donné la sienne à la place d’un condamné ;",
+  "raison": "Kolbe est mort en prenant la place d'un père de famille, comme le cours le raconte ; le diagramme fait la différence.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "94-la-priere",
+  "cible": "diagramme",
+  "ou": "texte sous « Le Notre Père s'ouvre par une adresse »",
+  "avant": "À la messe, on dit « pardonne-nous nos offenses » et « délivre-nous du Mal » : c’est la même prière.",
+  "apres": "À la messe, on dit « pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés » : c’est la même prière.",
+  "raison": "La phrase signale ce que la messe dit autrement que la Bible du site ; or la Chérubin, citée juste avant, dit déjà « délivre-nous du Mal ».",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "94-la-priere",
+  "cible": "cours:94",
+  "ou": "cours 6, leçon 19, texte et mots clés",
+  "avant": "Enseignement des douze apôtres",
+  "apres": "Enseignement des douze Apôtres",
+  "raison": "Même règle ; les cours 02, 03, 23 et 80 l'écrivent déjà ainsi.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "paire": "95-l-ascese-et-le-combat-spirituel",
+  "cible": "cours:95",
+  "ou": "cours 1, exercice « Discerner une pénitence », corrigé",
+  "avant": "Il est sage de l’encourager à en parler à un prêtre ou à un accompagnateur spirituel et, si les signes persistent, à consulter un médecin : une aide médicale ou psychologique peut être nécessaire, et elle ne s’oppose en rien à la vie spirituelle.",
+  "apres": "Il faut l’aider à voir un médecin sans tarder, car ces signes peuvent être ceux d’une maladie grave, qui se soigne ; un prêtre ou un accompagnateur spirituel peut la soutenir en même temps. Les soins ne s’opposent en rien à la vie spirituelle.",
+  "raison": "Le médecin vient ici en second, et « si les signes persistent ». Or l'énoncé décrit déjà un amaigrissement important, des repas sautés et la honte de manger : attendre est dangereux.",
+  "gravite": "grave",
+  "n": 1
+ },
+ {
+  "paire": "95-l-ascese-et-le-combat-spirituel",
+  "cible": "cours:95",
+  "ou": "cours 2, leçon 4, « Ce qui dispense »",
+  "avant": "en sont excusés selon les cas. Le curé peut en outre",
+  "apres": "en sont excusés selon les cas. Celui qui souffre ou a souffert d’un trouble de l’alimentation ne jeûne pas : il choisit une autre pénitence. Le curé peut en outre",
+  "raison": "Le cours sur le jeûne ne parle nulle part de ces troubles, que le jeûne peut réveiller.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "95-l-ascese-et-le-combat-spirituel",
+  "cible": "cours:95",
+  "ou": "cours 5, leçon 6, exercice, corrigé b",
+  "avant": "Marc doit voir un médecin sans tarder ;",
+  "apres": "Marc doit voir un médecin sans tarder et, puisqu’il pense à disparaître, en parler tout de suite à un proche ou à une ligne d’écoute (en France, le 3114, jour et nuit) ;",
+  "raison": "L'énoncé dit que Marc « pense souvent qu'il vaudrait mieux disparaître ».",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "95-l-ascese-et-le-combat-spirituel",
+  "cible": "diagramme",
+  "ou": "Les pratiques, le vendredi et le Carême aujourd'hui",
+  "avant": "de dix-huit à cinquante-neuf ans. Les évêques d’un pays peuvent remplacer",
+  "apres": "de dix-huit à cinquante-neuf ans. Ceux dont la santé en souffrirait n’y sont pas tenus : ils choisissent une autre pénitence. Les évêques d’un pays peuvent remplacer",
+  "raison": "Le jeûne est donné sans dire que la maladie en excuse.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "95-l-ascese-et-le-combat-spirituel",
+  "cible": "diagramme",
+  "ou": "Le discernement, la désolation",
+  "avant": "Elle ne se confond ni avec la tristesse naturelle, ni avec la dépression, ni avec",
+  "apres": "Elle ne se confond ni avec la tristesse naturelle, ni avec la dépression, qui est une maladie et demande un médecin, ni avec",
+  "raison": "La distinction est faite sans dire que faire.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "95-l-ascese-et-le-combat-spirituel",
+  "cible": "diagramme",
+  "ou": "L'armure de Dieu",
+  "avant": "Cette armure est celle que Dieu lui-même porte chez le prophète Isaïe ; la revêtir, c’est revêtir le Christ.",
+  "apres": "La cuirasse et le casque sont ceux que Dieu lui-même porte chez le prophète Isaïe ; revêtir cette armure, c’est revêtir le Christ.",
+  "raison": "Même erreur que dans l'abrégé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "95-l-ascese-et-le-combat-spirituel",
+  "cible": "diagramme",
+  "ou": "La prière brève",
+  "avant": "<b>Psaumes 70:2</b>",
+  "apres": "<b>Psaume 70:2</b>",
+  "raison": "Un psaume se cite au singulier.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "96-les-etapes-de-la-vie-spirituelle",
+  "cible": "diagramme",
+  "ou": "notice du poème « Par une nuit obscure »",
+  "avant": "Saint Jean de la Croix a écrit ce poème de huit strophes peu après s’être évadé, en août 1578, de la prison de Tolède.",
+  "apres": "Selon la plupart des historiens, saint Jean de la Croix a écrit ce poème de huit strophes peu après s’être évadé, en août 1578, de la prison de Tolède.",
+  "raison": "Le cours donne cette date comme l'avis de la plupart des historiens ; le diagramme la donne comme certaine.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "96-les-etapes-de-la-vie-spirituelle",
+  "cible": "diagramme",
+  "ou": "notice du mot « mystique »",
+  "avant": "à laquelle Dieu appelle tous les baptisés. Ainsi comprise",
+  "apres": "à laquelle Dieu nous appelle tous. Ainsi comprise",
+  "raison": "La phrase est attribuée au Catéchisme, qui dit « Dieu nous appelle tous », sans restreindre aux baptisés. Le cours dit déjà « nous appelle tous ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-de-saint-ignace-au-xxe-siecle",
+  "cible": "cours:97",
+  "ou": "cours 16, leçon 1, question d'ouverture",
+  "avant": "sans un disciple et sans avoir baptisé personne : sa vie est-elle un échec ?",
+  "apres": "sans un disciple et presque sans baptême : sa vie est-elle un échec ?",
+  "raison": "Faux, et contredit par la suite du cours (« presque aucun baptême »). Foucauld a donné deux baptêmes à Béni Abbès : le petit Marie-Joseph Abdjesu Carita, trois ans et demi, le 12 juillet 1902, et la vieille Marie, le 5 mai 1903.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "97-de-saint-ignace-au-xxe-siecle",
+  "cible": "cours:97",
+  "ou": "cours 10, leçon 2, « La nuit des scrupules »",
+  "avant": "sans jamais proposer à Ignace un péché.",
+  "apres": "sans commencer par lui proposer un péché.",
+  "raison": "Contredit par le paragraphe précédent : Ignace est tenté de se jeter par une ouverture et s'en garde en se rappelant que ce serait un péché.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "97-de-saint-ignace-au-xxe-siecle",
+  "cible": "cours:97",
+  "ou": "cours 16, exercices, « L'Église qui discerne »",
+  "avant": "Padre Pio a subi des restrictions de 1923 à 1933",
+  "apres": "Padre Pio a subi des restrictions de 1922 à 1934",
+  "raison": "La leçon 4 du même cours les fait commencer en 1922, culminer entre 1931 et 1934, et finir par un rétablissement en 1933 et 1934.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-de-saint-ignace-au-xxe-siecle",
+  "cible": "diagramme",
+  "ou": "fiche « Pierre de Bérulle »",
+  "avant": "il compare Jésus au soleil que Copernic venait de placer au centre du monde",
+  "apres": "il compare Jésus au soleil que Copernic avait placé au centre du monde",
+  "raison": "Le Discours est de 1623, le livre de Copernic de 1543.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-desert-l-orient-et-saint-benoit",
+  "cible": "diagramme",
+  "ou": "cartes « La prière continuelle » (l. 620), « Récits d'un pèlerin russe » (l. 932) et « La prière du cœur » (l. 1002)",
+  "avant": "« Priez sans cesse »",
+  "apres": "« Priez sans relâche »",
+  "raison": "Mot de l'ancienne traduction, donné entre guillemets comme parole de saint Paul ; le diagramme cite ailleurs le verset juste.",
+  "gravite": "léger",
+  "n": 3
+ },
+ {
+  "paire": "97-le-desert-l-orient-et-saint-benoit",
+  "cible": "diagramme",
+  "ou": "« Répondre par un verset » (l. 854)",
+  "avant": "sort de la bouche de Dieu. »”</i>",
+  "apres": "sort de la bouche de Dieu.” »</i>",
+  "raison": "Guillemets fermants inversés : l'intérieur (“ ”) se ferme avant l'extérieur (« »).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-desert-l-orient-et-saint-benoit",
+  "cible": "diagramme",
+  "ou": "« La Philocalie » (l. 926)",
+  "avant": "En 1782, deux moines grecs, Nicodème l’Hagiorite et Macaire de Corinthe, publient",
+  "apres": "En 1782, deux Grecs, le moine Nicodème l’Hagiorite et Macaire, ancien archevêque de Corinthe, publient",
+  "raison": "Macaire Notaras était archevêque (métropolite) de Corinthe. Laïc au moment de son élection, il fut ordonné, chassé par la guerre de 1768 et remplacé. Les notices ne rapportent pas de profession monastique ; seul Nicodème est moine de l'Athos.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-desert-l-orient-et-saint-benoit",
+  "cible": "cours:97",
+  "ou": "cours 2, leçon 16, ouverture (02.txt, l. 1780)",
+  "avant": "En 1782, deux moines grecs font imprimer",
+  "apres": "En 1782, un évêque et un moine grecs font imprimer",
+  "raison": "Macaire Notaras était archevêque (métropolite) de Corinthe. Laïc au moment de son élection, il fut ordonné, chassé par la guerre de 1768 et remplacé. Les notices ne rapportent pas de profession monastique ; seul Nicodème est moine de l'Athos.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-desert-l-orient-et-saint-benoit",
+  "cible": "cours:97",
+  "ou": "cours 2, leçon 16, « Un livre de 1782 » (02.txt, l. 1783)",
+  "avant": "est l’œuvre de deux moines grecs du XVIIIe siècle. Macaire Notaras, archevêque de Corinthe, avait quitté son siège et rassemblé,",
+  "apres": "est l’œuvre de deux Grecs du XVIIIe siècle. Macaire Notaras, archevêque de Corinthe, avait dû quitter son siège ; il rassembla,",
+  "raison": "Macaire Notaras était archevêque (métropolite) de Corinthe. Laïc au moment de son élection, il fut ordonné, chassé par la guerre de 1768 et remplacé. Les notices ne rapportent pas de profession monastique ; seul Nicodème est moine de l'Athos.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-desert-l-orient-et-saint-benoit",
+  "cible": "cours:97",
+  "ou": "cours 5, leçon 12 (05.txt, l. 1359)",
+  "avant": "Amma Syncléthique, une des mères du désert",
+  "apres": "Amma Synclétique, une des mères du désert",
+  "raison": "Nom mal écrit (grec Sunklètikè, sans h) ; le cours 1 et le diagramme écrivent Synclétique.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-desert-l-orient-et-saint-benoit",
+  "cible": "cours:97",
+  "ou": "cours 5, leçon 12 (05.txt, l. 1359), référence",
+  "avant": "laisse se refroidir sa foi (<i>Apophtegmes</i>, Syncléthique)",
+  "apres": "laisse se refroidir sa foi (<i>Apophtegmes</i>, Synclétique)",
+  "raison": "Nom mal écrit (grec Sunklètikè, sans h) ; le cours 1 et le diagramme écrivent Synclétique.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-desert-l-orient-et-saint-benoit",
+  "cible": "cours:97",
+  "ou": "cours 5, leçon 12, corrigé (05.txt, l. 1427)",
+  "avant": "les empêche d’éclore, dit Syncléthique.",
+  "apres": "les empêche d’éclore, dit Synclétique.",
+  "raison": "Nom mal écrit (grec Sunklètikè, sans h) ; le cours 1 et le diagramme écrivent Synclétique.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "cours:97",
+  "ou": "cours 6, leçon 14, À retenir",
+  "avant": "l’aqueduc par lequel la grâce du Christ, source de vie, descend jusqu’aux hommes, Dieu ayant voulu que nous ayons tout par Marie.",
+  "apres": "l’aqueduc par lequel le Christ, source de la grâce, est descendu jusqu’aux hommes, Dieu ayant voulu que nous ayons tout par Marie, qui l’a donné au monde et qui prie pour nous.",
+  "raison": "Erreur 1 du rédacteur, confirmée : la leçon dit elle-même que Marie n’est pas un canal par où la grâce devrait passer.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "cours:97",
+  "ou": "cours 6, leçon 14, L’essentiel",
+  "avant": "Marie l’aqueduc par lequel elle descend jusqu’aux hommes",
+  "apres": "Marie l’aqueduc par lequel cette source est descendue jusqu’aux hommes",
+  "raison": "Même raison.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "cours:97",
+  "ou": "cours 6, leçon 14, description de la leçon",
+  "avant": "l’aqueduc par lequel nous vient la grâce",
+  "apres": "l’aqueduc par lequel le Christ est venu jusqu’à nous",
+  "raison": "Même raison ; endroit non relevé par le rédacteur.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "cours:97",
+  "ou": "cours 7, leçon 1, Attention sur Thomas de Celano",
+  "avant": "au sens où l’on l’imagine parfois",
+  "apres": "au sens où on l’imagine parfois",
+  "raison": "Erreur 3 du rédacteur, confirmée (faute de langue).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "cours:97",
+  "ou": "cours 8, leçon 3, « Le cas de Marguerite Porete »",
+  "avant": "si unie à Dieu qu’elle n’aurait plus besoin des vertus, des sacrements ni de l’Église. Condamnée pour ces thèses, elle refuse de se rétracter et meurt sur le bûcher à Paris en 1310.</p>",
+  "apres": "si unie à Dieu qu’elle « prend congé des Vertus ». Ses juges ont compris qu’une telle âme n’aurait plus besoin des vertus, des sacrements ni de l’Église ; les historiens discutent encore de ce qu’elle voulait dire. Son livre condamné, elle continue de le diffuser, refuse de répondre à l’inquisiteur et meurt sur le bûcher à Paris en 1310. En l’an 2000, l’Église a demandé pardon pour la violence employée au service de la vérité.</p>",
+  "raison": "Le cours donne pour sûre une lecture que le cours 8 du thème 30 dit discutée, et parle de rétractation là où les actes disent un refus de répondre.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "cours:97",
+  "ou": "cours 8, leçon 3, exercice « Deux béguines », corrigé",
+  "avant": "<corrige><p>Marguerite Porete décrit une âme « anéantie », si unie",
+  "apres": "<corrige><p>Marguerite Porete, telle que ses juges l’ont comprise, décrit une âme « anéantie », si unie",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "diagramme",
+  "ou": "carte sur Marie",
+  "avant": "l’aqueduc par lequel la grâce descend de sa source, le Christ, jusqu’aux hommes ; cette médiation dépend tout entière de celle du Christ.",
+  "apres": "l’aqueduc par lequel le Christ, source de la grâce, est venu jusqu’aux hommes ; elle prie pour que nous recevions cette grâce, et son aide dépend tout entière de lui.",
+  "raison": "Erreur 1 du rédacteur, confirmée.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "diagramme",
+  "ou": "frise des mystiques, Gertrude",
+  "avant": ">1256-1302<",
+  "apres": ">1256-1301 ou 1302<",
+  "raison": "Erreur 2 du rédacteur, confirmée : le repère de la même ligne porte déjà « 1256-1301 ou 1302 ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "97-le-moyen-age",
+  "cible": "diagramme",
+  "ou": "figure de l’image et de la ressemblance, « Le péché »",
+  "avant": "Bernard le compare à un habit royal porté sous des haillons, toujours là, mais caché et sali.",
+  "apres": "On peut penser à un habit royal porté sous des haillons, toujours là, mais caché et sali.",
+  "raison": "L’image vient du cours, qui écrit « On peut se représenter » ; Bernard dit seulement que ces dons sont recouverts.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "98-les-sacrements-le-mariage-les-sanctions-et-les-proces",
+  "cible": "cours:98",
+  "ou": "cours 9, leçon 4, L'essentiel",
+  "avant": "Un ministre catholique les donne aux autres chrétiens en danger de mort ou en grave nécessité, s’ils ne peuvent aller vers leur ministre, les demandent spontanément et manifestent la foi catholique sur ces sacrements (canon 844 §4).",
+  "apres": "Un ministre catholique les donne aux autres chrétiens en danger de mort, ou dans une autre grave nécessité jugée telle par l’évêque ou la conférence des évêques, s’ils ne peuvent aller vers leur ministre, les demandent spontanément, manifestent la foi catholique sur ces sacrements et sont bien disposés (canon 844 §4).",
+  "raison": "Erreur 1 du rédacteur, confirmée : le jugement de l'évêque et les bonnes dispositions manquent dans la phrase à apprendre.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "98-les-sacrements-le-mariage-les-sanctions-et-les-proces",
+  "cible": "cours:98",
+  "ou": "cours 9, leçon 4, À retenir",
+  "avant": "et aux autres chrétiens en danger de mort ou en grave nécessité, s’ils partagent la foi catholique sur ces sacrements (§4).",
+  "apres": "et aux autres chrétiens en danger de mort ou en grave nécessité, à des conditions plus strictes, dont la foi catholique sur ces sacrements (§4).",
+  "raison": "La phrase présentait la foi comme seule condition.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "98-les-sacrements-le-mariage-les-sanctions-et-les-proces",
+  "cible": "cours:98",
+  "ou": "cours 9, leçon 2, Écône 1988",
+  "avant": "a entraîné l’excommunication des évêques consécrateurs et des évêques consacrés.",
+  "apres": "a entraîné l’excommunication de Mgr Lefebvre et des évêques consacrés.",
+  "raison": "Le texte du pape du 2 juillet 1988 nomme Mgr Lefebvre et les quatre consacrés. L'excommunication de l'évêque assistant, Mgr de Castro Mayer, est dans le décret de la veille, au titre du schisme, comme le dit le cours 13.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "98-les-sacrements-le-mariage-les-sanctions-et-les-proces",
+  "cible": "diagramme",
+  "ou": "droit des sacrements, les autres chrétiens (canon 844 §4)",
+  "avant": "une autre nécessité grave jugée par l’évêque, l’impossibilité d’aller vers leur propre ministre, une demande faite d’eux-mêmes, et la foi catholique sur ces sacrements",
+  "apres": "une autre nécessité grave jugée par l’évêque ou la conférence des évêques, l’impossibilité d’aller vers leur propre ministre, une demande faite d’eux-mêmes, de bonnes dispositions, et la foi catholique sur ces sacrements",
+  "raison": "La liste se donne pour complète et perd une condition.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "99-la-catechese",
+  "cible": "diagramme",
+  "ou": "diagramme, explication « directoire »",
+  "avant": "dans des directoires nationaux, confirmés par le Saint-Siège.",
+  "apres": "dans des directoires nationaux, approuvés par le Saint-Siège.",
+  "raison": "« Confirmation » est le mot du canon 775 §2 pour les catéchismes ; pour les directoires, le cours dit « approuvés ».",
+  "gravite": "léger",
   "n": 1
  }
 ]

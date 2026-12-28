@@ -183,3 +183,4 @@ FINI : 102-l-apologetique
 FINI : 104-le-dialogue-interreligieux
 FINI : 104-les-temoins-de-jehovah
 FINI : 104-l-hindouisme-reunionnais
+posé : 105-la-synthese
