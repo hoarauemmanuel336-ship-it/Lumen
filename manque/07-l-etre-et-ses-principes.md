@@ -27,3 +27,15 @@
 - Avicenne, Gilles de Rome, Suárez, Gilson ; Cajetan, attribution et proportionnalité : histoire de l'école thomiste.
 - Prémotion et science moyenne, causes de la justification selon Trente : la discussion est nommée, son détail reste au cours.
 - Déduction des transcendantaux, trilogie de Balthasar, logiques paraconsistantes, futurs contingents.
+
+## Relecture
+Corrigé :
+- L5, le petit frère mort : l'initiation le confiait « à la miséricorde de Dieu » sans distinguer. L'Église tient pour certain que l'enfant baptisé mort avant l'âge de raison est au ciel ; pour l'enfant mort sans baptême, elle espère (cours 76/01, 76/04, CEC 1261). Dit dans l'encadré et dans le corrigé.
+- L11, le prêtre indigne : la condition manquait (vouloir faire ce que fait l'Église ; 07/07, l. 12).
+- L1 : « la cause n'a pas besoin de ressembler à son effet » contredisait L14 (« un effet ressemble à sa cause ») et le cours ; devenu « d'être de la même sorte ».
+- L6, Zwingli : c'est le corps du Christ qui est absent, et non le Christ (07/04, l. 10). L10, le piège : la raison (l'autre reste libre) est rendue.
+- Bilan : « l'adage se lit dans un seul sens » contredisait « on peut remonter de l'action à la nature » ; le titre « la même forme » prêtait à confusion.
+- Exercices qui n'éprouvaient pas tout leur objectif : catégories et Dieu (L7), défense du principe (L12, exercice nouveau), loi naturelle (L12), l'animal (L15), Marie Mère de Dieu (L16).
+- Deux redites (l'œil et les couleurs, le maçon) et une phrase de l'introduction.
+Corrections du cours (07.txt) : aucune des deux erreurs n'est revenue. Citations et versets comparés au cours.
+Reste à trancher : rien.

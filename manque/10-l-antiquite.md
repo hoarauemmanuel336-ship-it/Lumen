@@ -43,3 +43,14 @@ Six leçons deviennent treize : les premiers philosophes en deux, Platon en troi
 Relue en entier après assemblage. Aucune des erreurs de `corrections-par-cours/10.txt` n'est reprise (Confessions VII, juste milieu entre deux vices, Clément).
 Corrigé : le train de la leçon 6 est donné comme une image d'aujourd'hui ; la réponse des stoïciens à l'objection du malade est rétablie (08/05) ; l'Un ne « choisit » pas, au lieu de « ne veut pas ».
 À trancher : le titre du cours dit « de Socrate à Plotin » alors que deux leçons précèdent Socrate ; gardé tel quel.
+
+## Relecture (second agent)
+Lu en entier, avec le diagramme et le plan ; faits, dates, citations et degrés d'autorité comparés aux cours 10/01 à 10/05, 08/05, 09/08, 42/02. Aucune erreur de `corrections-par-cours/10.txt` n'est revenue.
+Corrigé :
+- Leçon 9 : les commentaires « qui niaient la survie de chacun » étaient donnés comme motif des interdictions de 1210 et 1215 ; le cours parle d'une doctrine de l'âme obscure et de commentaires ajoutant leurs thèses, et du panthéisme condamné au même moment (10/03, leçon 12). « Averroès comprit que » laissait croire qu'il avait raison.
+- Leçon 10 : les stoïciens parlaient eux aussi de providence ; le texte réservait le mot à la foi (10/05, leçon 6). « C'était écrit » peut aussi se dire dans un sens juste (08/05).
+- Leçon 11 : la matière de Plotin n'est pas celle des physiciens, et pourquoi le monde reste beau à ses yeux (10/04, leçon 7).
+- Leçon 13 : à Colosses, des maîtres « troublaient » les chrétiens (10/05, leçon 1), et non « imposaient ».
+- Leçon 5, mot clé : la foi refuse la vie d'avant la naissance que suppose la réminiscence.
+Ajouté : l'agnosticisme de Protagoras (diagramme ; 10/01, leçon 9) ; l'exercice 1 de la leçon 3 vérifie aussi l'apport des sophistes.
+À trancher : le titre « de Socrate à Plotin », déjà signalé.

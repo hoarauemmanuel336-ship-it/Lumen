@@ -28,3 +28,5 @@
 - Le Christ se serait-il incarné sans le péché ? : question libre, qui relève du mystère du Christ.
 - Les étapes des congrégations romaines, Lonergan, Flint, Adams, Marín-Sola : débats de spécialistes ; la question reste ouverte, c'est dit.
 - La virgule de la bulle contre Baïus, les familles de propositions, l'état de nature pure, les convulsionnaires, les limbes, le gallicanisme : cas secondaires ou matière d'un autre thème.
+
+L'initiation passe de cinq à onze leçons.

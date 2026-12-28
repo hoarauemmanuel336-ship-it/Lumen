@@ -30,3 +30,11 @@ L'initiation tenait cinq cours en six leçons : des pans entiers du diagramme n'
 
 ## Relecture à froid
 Lue en entier, de l'introduction au bilan, puis les passages retouchés relus dans leur contexte. Ajouté à cette relecture : la préexistence des âmes chez Némésius (leçon 2), Héloïse (leçon 5), un exercice sur ce que Thomas change chez ses maîtres (leçon 9), la distinction formelle (leçon 12), l'objection du sacrifice d'Abraham (leçon 14). Citations entre guillemets comparées par script aux cours : mot pour mot, aux incises près. Aucune erreur nouvelle trouvée dans les cours.
+
+## Relecture (second agent)
+Lu en entier, avec le diagramme et le plan (cours 10/05 à 10/09) ; citations, dates et degrés d'autorité des points signalés et des principaux ajouts comparés aux cours par recherche. Aucune erreur de `corrections-par-cours/10.txt` n'est revenue. Aucune faute de sens grave.
+Corrigé ou complété :
+- Leçon 14 : Ockham va jusqu'à la haine de Dieu, que Scot exceptait (10/08, leçon 10 ; 10/09, leçon 5). Biel tient la grâce nécessaire au salut ; le concile d'Orange (529) avait déjà écarté le premier pas sans la grâce, et Trente n'avait pas encore parlé en 1517 (10/09, leçon 8). Scot n'a pas franchi le pas que vise Benoît XVI (10/08, leçon 10).
+- Leçon 13 : l'étoile qui n'existe pas : selon Ockham, on jugerait alors qu'elle n'existe pas (10/09, leçon 4).
+- Leçon 12 : d'autres textes de saint Thomas sur Marie parlent autrement (diagramme).
+À trancher : rien.

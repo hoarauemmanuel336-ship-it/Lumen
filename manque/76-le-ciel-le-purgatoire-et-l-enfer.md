@@ -38,3 +38,6 @@ Six leçons deviennent sept : les petits enfants morts sans baptême quittent la
 - L'origénisme après Origène, Gottschalk, Orange dans le détail, Adrienne von Speyr : histoire et débat de spécialistes.
 - Les censures théologiques, Fulgence, Grégoire de Rimini, Noris, le schéma préparatoire de 1962 : histoire détaillée des limbes.
 - Contrition et attrition, crainte servile et filiale : elles relèvent de la pénitence.
+
+## Question du lecteur que les cours ne traitent pas
+- « Comment les élus seraient-ils heureux si l'un des leurs est en enfer ? » Aucun des quatre cours n'y répond (01/12 parle seulement de nos épreuves d'ici-bas). Rien n'a été ajouté.

@@ -1,0 +1,1 @@
+- cours 52/05, leçon 4 (La délectation victorieuse), définition « Délectation victorieuse » : « qui désigne la joie et à l'attrait du bien » est une phrase mal accordée. Corrigé : « qui désigne la joie et l'attrait du bien ». Preuve : le texte de la définition lui-même (faute de langue, rien de doctrinal).

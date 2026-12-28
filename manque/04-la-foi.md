@@ -38,3 +38,15 @@ Relue à froid en entier après assemblage, puis corrigée :
 - L2, L5, L11, L12, bilan : un enchaînement, un numéro du Catéchisme, deux répétitions ou tournures, une leçon de plus à l'exercice de la lettre.
 Aucune erreur de fond trouvée dans les leçons de cours lues. Leçons lues en partie : 02, l. 2 et 5 ; 03, l. 1 ; 05, l. 3, 4 et 7 ; 06, l. 9.
 Reste à trancher : rien.
+
+## Relecture
+Initiation lue en entier, avec le diagramme et le plan des huit cours ; citations et faits des ajouts comparés aux cours 04/01 à 08. Aucune des erreurs de `corrections-par-cours/04.txt` n'est revenue (1992 : « la plupart des théologiens », juste).
+
+Corrigé ou ajouté :
+- L4, « La foi seule, ou les œuvres ? » : Luther semblait enseigner une foi sans œuvres. Ajouté ce qu'il disait (la foi ne peut s'empêcher de faire le bien), le point d'accord, et en quel sens la formule est vraie ou fausse (cours 53). Corrigé de l'exercice « Accorder deux apôtres » mis d'accord.
+- L2, « Personne ne peut être forcé » : la question d'ouverture (« pourquoi tout le monde ne l'a-t-il pas ? ») restait à moitié sans réponse. Ajouté : Dieu veut le salut de tous et ne laisse pas manquer du nécessaire (04/02, l. 4 et 5, saint Thomas) ; ne pas croire n'est pas toujours refuser.
+- L3, « Une mère » : la phrase de saint Cyprien (Catéchisme 181 ; 04/03, l. 5), que le lecteur entendra partout.
+- L13, 1633 : la condamnation à la prison, aussitôt changée en résidence surveillée, manquait (04/08, l. 7).
+- Exercices qui ne vérifiaient pas tout leur objectif : L3 (une troisième phrase, sur la foi une dans toutes les langues) ; L10 (le traditionalisme et le semi-rationalisme, « formes voisines ») ; L11 (la séparation de la foi et de la raison).
+
+Reste à trancher : rien.

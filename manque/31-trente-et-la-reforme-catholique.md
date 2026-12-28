@@ -28,3 +28,6 @@
 - Barnabites et somasques (11.5), nommés seulement ; Baïus, les travaux romains de Sixte Quint (11.10, 11.11).
 - Le débat sur la confessionnalisation (10.12, 11.1) : une phrase ; le pouvoir indirect chez Bellarmin (12.7) : débat de spécialistes.
 - La captivité de Vincent à Tunis (12.11) : récit discuté, sans portée pour l'ensemble.
+
+## Fait
+Les quinze leçons sont dans le texte, avec l'introduction et le bilan. Aucune erreur de fond relevée dans les cours.

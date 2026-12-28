@@ -24,3 +24,14 @@
 - Les conciles d'Éphèse et de Chalcédoine en détail, communication des idiomes nommée (4/6, 4/7) : christologie.
 - Le décret pour les jacobites hors du salut, la querelle des azymes, le serment antimoderniste (5/6 à 5/9) : cas particuliers.
 - Les choses et les signes, le détail du plan de la Somme et des quatorze articles (6/3, 6/6, 6/7) : histoire de la théologie.
+
+## Relecture
+Tout a été comparé aux cours 1 à 6 (leçons sources lues). Les trois erreurs de `corrections-par-cours/05.txt` ne sont pas revenues. Aucune faute de doctrine dans les leçons neuves.
+Corrigé ou ajouté :
+- Leçon 3 : « Seigneur » est le mot par lequel la Bible grecque désigne le Dieu d'Israël (et non un mot qu'elle lui réserve).
+- Leçon 8 : 1054 et la rupture entre l'Orient et l'Occident, absents jusque-là (cours 5, leçon 6 ; cours 3, leçon 9).
+- Leçon 9 : avoir la foi « entière » sans savoir expliquer chaque phrase (cours 4, leçon 8) ; un paragraphe mal coupé réparé.
+- Leçon 10 : le péché originel et la présence réelle expliqués ; l'infaillibilité dont on parle est celle du pape ; un exemple pour le troisième degré d'adhésion.
+- Leçon 11 : la phrase de saint Thomas sur la vieille femme rendue comme dans le cours.
+- Leçon 12 : pourquoi le dimanche ; la génuflexion à Noël et à l'Annonciation ; la raison du mot « trésor » n'est plus prêtée à saint Ambroise.
+À trancher : rien.

@@ -23,3 +23,15 @@ La paire couvre les cours 1 (la philosophie servante de la foi), 2 (la vérité)
 - Le réalisme critique de Louvain, le détail du débat Gilson-Maritain, l'augustinisme d'Avicenne, l'affaire Rosmini : débats de spécialistes.
 - Philon, Clément, Pierre Damien et Kant sur la « servante », le débat de 1931 sur la philosophie chrétienne, les étapes de la querelle averroïste : histoire détaillée.
 - Les quatre ordres de saint Thomas, les trois degrés d'abstraction dans leur vocabulaire technique : le lecteur a les trois regards.
+
+## Relecture
+Corrigé :
+- Leçon 2 et bilan : « Je suis la vérité » était donné entre guillemets comme une parole de Jésus ; le verset est cité exactement, ou l'idée dite sans guillemets.
+- Leçon 2 : l'objectif « comment le Christ est la vérité » n'avait pas d'exercice ; ajouté (« Un sage parmi d'autres ? »). Le mot « mesure », jamais expliqué, est remplacé.
+- Leçon 4, exercice 2 : la passion et son remède manquaient ; troisième cas ajouté.
+- Leçon 7 : la précision de Descartes sur les idées innées (un pouvoir de les former, 06/04, l. 9) est rendue, par justice.
+- Leçon 9 : Dignitatis humanae, « avec douceur » seul perdait la force (06/12, l. 10) ; l'homélie de 2005 dit « fondamentalisme », non « fanatique ».
+- Leçon 11 : « y compris en philosophie » n'est plus prêté à la définition de Latran V ; c'en est la conséquence (06/02, l. 7).
+- Leçon 1 : les noms vérité logique, ontologique, morale, que montre le diagramme. Leçon 6 : « verbe mental », et son lien avec l'idée. Leçon 5 : les mains de Jacob (Genèse 27:16, c'est Rébecca qui les couvre).
+Vérifié sans rien changer : corrections du thème 06 (vue, odorat, toucher, Kant, Apôtres) absentes ou déjà justes ; ontologisme de 1861, double vérité, Pacem in terris, Newman, Saint Jean XXIII en 1962, trois niveaux d'autorité, Chalcédoine.
+À trancher : le sous-titre garde « en abrégé », comme toutes les initiations.

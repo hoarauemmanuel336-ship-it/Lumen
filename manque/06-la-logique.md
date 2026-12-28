@@ -43,3 +43,14 @@
 - Les quatre sortes de touts, les définitions métaphysique et physique, la vertu par ses quatre causes.
 - Le cercle de Descartes, Mill et Moore, Copleston et Russell, le pari de Pascal, Jansénius : exemples de spécialiste.
 - Le débat sur la définition d'une conclusion théologique : une phrase suffit (l. 9).
+
+## Relecture
+Lue en entier avec le diagramme et le plan ; citations, dates et conditions comparées aux cours 06/05 à 06/11 ; aucune des erreurs de `corrections-par-cours/06.txt` n'est revenue.
+Corrigé :
+- l. 1 : Boèce voulait traduire tout Aristote et tout Platon ; il a traduit une grande partie des traités de logique, et non « une grande partie d'Aristote » ; une partie de ces traductions s'est perdue (ce qui explique les retrouvailles du XIIe siècle).
+- l. 7 : la réplique de la prêtresse (Aristote, Rhétorique) est rendue telle que le cours la cite.
+- l. 12 : le sens de la foi porte sur « la foi et les mœurs » et le Magistère le reconnaît (les deux conditions manquaient).
+- l. 5 et 6 : « sens composé, sens divisé » et « communication des idiomes » étaient des mots clés jamais nommés dans la leçon.
+Ajouté : les idées divines (l. 2), ce qui se définit par la négation, dont Dieu (l. 3), le carré suppose que ses termes existent (l. 4), Dieu voit tout comme présent (l. 5 : un corrigé de la l. 12 le demandait sans que ce soit enseigné), les signes qui rendent la Révélation croyable (l. 9).
+Exercices complétés pour éprouver vraiment l'objectif : l. 5 (contingent, « sauf »), l. 8 (l'expérience), l. 10 (la vertu, les trois sagesses), l. 11 (la phrase à deux sens), l. 12 (quand la personne compte). Renvois des « Je sais… » ajustés (l. 9 et 12).
+À trancher : rien.

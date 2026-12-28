@@ -1,6 +1,6 @@
 # Les Réformes protestantes : ce qui manquait (thème 31, cours 1 à 7, 78 leçons)
 
-L'initiation tenait en six leçons ; quatre d'entre elles tassaient chacune un ou deux cours entiers. Elle passe à treize.
+L'initiation tenait en six leçons ; quatre d'entre elles tassaient chacune un ou deux cours entiers. Elle passe à quatorze.
 
 ## À ajouter
 ### Leçon 1, les causes
@@ -39,5 +39,17 @@ L'initiation tenait en six leçons ; quatre d'entre elles tassaient chacune un o
 21. L'Empire, la France (Ligue, conversion d'Henri IV, édit), les Pays-Bas, la guerre de Trente Ans, la carte de 1648 : à peine nommés. Cours 7.1 à 7.11.
 ### Leçon 14, juger et se réconcilier
 22. Les trois exigences du jugement, « la religion rend violent », infaillibilité et actes politiques, l'œcuménisme. Cours 7.12.
+23. Les familles protestantes d'aujourd'hui (tableau), les évangéliques et les pentecôtistes, la communion qui n'est pas partagée : pris du thème 103, cours 7, 4, 1 et 9.
 ### Bilan et introduction
-23. Numéros des leçons, un tableau des familles protestantes, exercices qui croisent les nouvelles leçons.
+24. Numéros des leçons, introduction refaite, deux exercices de bilan qui croisent les nouvelles leçons.
+
+## Laissé aux cours
+- La devotio moderna, Wessel Gansfort, Flacius et les vaudois (1) : Hus et Savonarole suffisent à la question des précurseurs.
+- Le nominalisme et la via moderna en détail (1.8, 2.3) : seule l'opinion de Biel éclaire l'angoisse de Luther.
+- La théologie de la croix, le débat sur la date de l'expérience de la tour (2) : matière de spécialiste, la date est dite incertaine.
+- Les Articles de Smalkalde et les querelles entre luthériens jusqu'à la Formule de Concorde (2) : le Livre de Concorde est nommé.
+- Les disputes de Baden et de Berne, la Prophezei, la première guerre de Kappel, l'œuvre de Bullinger sur l'Alliance (3) : elles ne changent pas l'idée de la leçon.
+- Les foyers de l'anabaptisme un à un, les sept articles de Schleitheim en détail, Raków (4) : l'initiation garde ce qui les distingue des autres.
+- Les perrinistes, Bolsec, Bèze, supralapsaires et infralapsaires, la question 80 de Heidelberg (5) : précisions internes au calvinisme.
+- Les lois anglaises de 1529 à 1534 une à une, les Trente-Neuf Articles en détail, les martyrs un par un, le Quadrilatère de Lambeth, la théorie des branches, le cas Gordon (6) : More, Fisher et Campion portent le récit.
+- Les huit guerres de France une à une, la Ligue en détail, les Camisards, les phases de la guerre de Trente Ans, les clauses politiques de Westphalie (7) : la leçon garde les causes, les tournants et l'issue.

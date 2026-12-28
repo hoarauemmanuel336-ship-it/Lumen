@@ -29,3 +29,13 @@ La paire couvre les neuf cours du thème. Entre parenthèses, cours.leçon.
 - La querelle du désir naturel de voir Dieu ; Swinburne, James, Otto ; Joachim de Flore : cas particuliers.
 - Le jugement des papes sur le communisme (Divini Redemptoris) : il relève de la doctrine sociale ; la religion de l'Humanité de Comte, la névrose collective de Freud, l'éros et Deus caritas est.
 - Popper, Quine, Flew, Weber, Taylor, Evangelii nuntiandi : histoire des idées.
+
+## Relecture
+Lue en entier et comparée aux neuf cours, au diagramme, au plan et à `corrections-par-cours/09.txt` (aucune des erreurs corrigées n'est revenue). Les citations du corps du texte se retrouvent toutes dans les cours.
+Corrigé :
+- L6 : « deux de ses docteurs s'y opposent » disait le contraire de la suite (Bonaventure accueille l'argument) ; devenu « l'ont jugé différemment ».
+- L14 : il manquait que, pour Kant, la règle de la cause ne vaut pas au-delà de ce qui apparaît, et la réponse de saint Thomas sur ce point (cours 9.5 et 9.7) ; ajouté au texte et au corrigé.
+- L5 : l'exercice qui vérifie « ce que Newton et Darwin changent » ne parlait que de Darwin ; la sonde de Newton y entre.
+- Mots clés absents du texte de leur leçon, maintenant nommés là où l'idée paraît : principe d'économie, fait brut, ajustement fin, discernement, immuable, positivisme, contre-témoignage ; les positivistes logiques reçoivent leur nom.
+- L1 : « la vision le verra » récrit.
+À trancher : rien.

@@ -32,3 +32,15 @@ Six leçons au départ, seize maintenant, pour sept cours (10 à 16) de douze le
 ## Relecture
 Relu en entier à froid, puis corrigé : attributions ambiguës (« il », « elle »), « phénomène » présenté comme vrai et non comme la thèse de Kant, répétitions entre encadré et paragraphe, mots clés qui n'étaient pas expliqués dans le corps.
 Aucune erreur de fond trouvée dans les cours lus.
+
+## Relecture (second agent)
+Lue en entier et comparée aux cours 10 à 16, au diagramme, au plan et à `corrections-par-cours/10.txt` (aucune des erreurs corrigées n'est revenue).
+Corrigé :
+- L15 : « la personne se fait elle-même par ses actes » pouvait s'entendre comme chez Sartre ; Wojtyła dit que la personne existe avant d'agir (cours 16.9). Précisé, et L'essentiel accordé.
+- L9 : Kant ne condamne pas le plaisir pris à bien faire (cours 13.7) ; ajouté, par justice.
+- L1 : Ockham, qui retire à la raison ce que saint Thomas lui accordait, absent alors que le diagramme en fait le point de départ (cours 9) ; ajouté en trois phrases.
+- L3 : la clause de l'Index citée comme dans le cours, « jusqu'à ce qu'ils soient corrigés ».
+- L13 : l'exercice 2 reposait la question de l'exercice 1 ; il ne garde que le classement.
+- Mots clés maintenant nommés dans le texte : doute méthodique, scepticisme, principe de causalité.
+- Sous-titre : « à nos jours », puisque la leçon 16 va jusqu'à MacIntyre et Taylor.
+À trancher : rien.

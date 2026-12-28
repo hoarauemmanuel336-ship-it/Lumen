@@ -35,3 +35,12 @@ Bilan : deux exercices neufs, l'amie qui ouvre la Bible, une même règle pour T
 - Les classes d'Eusèbe en grec, Tatien, les novatiens, les montanistes, Denys d'Alexandrie.
 - La Genizah du Caire et Massada, les confessions protestantes article par article, la position anglicane.
 - Jubilés, 3 Esdras, Prière de Manassé, Actes de Paul et de Thomas, les « frères du Seigneur » : cas particuliers.
+
+## Relecture
+Corrigé :
+- L10, Isaïe 7:14 : l'initiation laissait croire que Matthieu s'appuie sur une traduction inexacte. Ajouté : le mot hébreu désigne aussi une jeune fille en âge de se marier, et la Bible ne l'applique nulle part clairement à une femme mariée (11/08 ; formule prudente de `corrections-par-cours/11.txt`).
+- L5, « vérité salutaire » : Paul VI a demandé de réexaminer la formule ; c'est la commission qui l'a remplacée (11/02, l. 2).
+- L9 : la Sagesse est née « sans doute » à Alexandrie (11/05).
+- Exercices qui n'éprouvaient pas tout leur objectif : pourquoi Hébreux et l'Apocalypse furent discutées (L11, avec le « Je sais… »), pourquoi la question se rouvre au XVIe siècle (L12).
+Corrections du cours (11.txt), ligne par ligne : aucune erreur n'est revenue (dates du Nouveau Testament, Vulgate « pour l'essentiel » de Jérôme, etc.). Rien d'important ne manque au regard du diagramme et du plan.
+Reste à trancher : rien.
