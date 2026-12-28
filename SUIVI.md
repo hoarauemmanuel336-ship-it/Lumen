@@ -4,7 +4,6 @@ Emmanuel (28 déc., 17:23) : « lance en 32, ne t'arrête que quand tu as fini t
 posé, reste humaniser : 13-des-patriarches…
 Les corrections de cible cours:, diagramme et audio se posent à la fin du bloc, dans contenus/ puis corr final.
 posé : 11-l-inspiration-la-verite-et-le-canon
-posé : 15-la-royaute
 posé : 11-le-texte-les-langues-et-les-versions
 posé : 12-interpreter-l-ecriture
 posé : 13-des-deux-royaumes-au-temps-de-jesus
@@ -31,3 +30,4 @@ posé : 18-luc
 posé : 19-romains-et-galates
 posé : 20-les-epitres-catholiques
 posé : 17-ceux-du-temps-babylonien
+FINI : 15-la-royaute
