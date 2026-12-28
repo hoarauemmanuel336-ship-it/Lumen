@@ -146,3 +146,4 @@ FINI : 75-la-mort-et-le-jugement-particulier
 posé : 76-le-ciel-le-purgatoire-et-l-enfer
 posé : 101-la-mission
 posé : 93-la-famille-le-travail-l-economie-et-les-ideologies
+posé : 82-les-vertus-cardinales-et-leurs-annexes
