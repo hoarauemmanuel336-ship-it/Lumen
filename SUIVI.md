@@ -202,3 +202,6 @@ Lettre de Léon XIV du 30 nov. 2026 sur Amoris laetitia (cours 74, 88, 100 ; ini
 À trancher à la fin (IA principale) : titres et sous-titres dépassés par le contenu (10-l-antiquite « de Socrate à Plotin », 10-les-temps-modernes « au personnalisme ») ; Isaïe 7:14 (la Chérubin écrit « la Vierge », 11/10 dit « jeune femme ») ; baptême des Témoins de Jéhovah (68) ; Marc 10:1-31 absent (18-marc).
 Vérifier au contrôle final (passage d'humaniser) : 73 (absolution d'un mourant, « pour le salut des mourants »), 58 (Feeney), 85 (« C'est tout ce que Monique avait demandé », leçon 3), 19-la-vie… (« l'explication la plus profonde », leçon 6), 33-de-leon-xiii (leçons 6 et 13).
 Vérifié à la source (vatican.va, 28 déc. au soir) : Dilexi te n. 115 et le discours du 9 janvier 2026 disent bien ce que portent 89 et 87.
+
+## Fin du 28 déc. (compte 2)
+Relecture des corrections des cours : `corr6/RELECTURE.md` ; corrections semblables posées dans une vingtaine d'autres cours (`corr6/corr7.py`, `corr6/journal.json`). « Jésus porte le nom divin révélé à Moïse » (cours 01, 11, 48, 84, 102) est laissé : c'est ce que dit le Catéchisme (211). « Naïn », « Mélanchthon » corrigés partout. Fichiers prêts à l'envoi : `/home/claude/corr6/poses/` (refaisables : versions en ligne + `corr.py`, `18.diff`, `corr7.py`, `RELECTURE.md`).
