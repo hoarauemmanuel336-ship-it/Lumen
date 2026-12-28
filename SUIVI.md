@@ -69,7 +69,6 @@ FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
 FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
 FINI : 26-les-combats-et-les-grandes-oeuvres
-posé : 33-vatican-ii-et-apres
 posé : 34-le-dieu-unique
 posé : 35-la-trinite-revelee
 posé : 36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs
@@ -102,3 +101,4 @@ FINI : 33-de-leon-xiii-a-pie-xii
 À DÉCIDER : sacres de 2026 (Fraternité Saint-Pie-X) : le décret du 2 juillet 2026 va plus loin que nos cours (33/09, 3/02) ; déclaration Gravis vulneris (1er déc. 2026). Adresses dans relecture-33-vatican-ii-et-apres.md.
 NOTE : oracle d'Isaïe « vers 734 » à accorder dans les cours 12 et 60 (« vers 735 »).
 FINI : 19-les-actes
+FINI : 33-vatican-ii-et-apres
