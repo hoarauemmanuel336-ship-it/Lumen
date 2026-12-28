@@ -111,3 +111,4 @@ FINI : 49-le-sacrifice-de-la-croix-et-le-salut
 FINI : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
 FINI : 50-la-resurrection-et-la-gloire
 posé : 51-l-esprit-dans-l-histoire-du-salut
+posé : 51-les-dons-les-fruits-et-les-charismes
