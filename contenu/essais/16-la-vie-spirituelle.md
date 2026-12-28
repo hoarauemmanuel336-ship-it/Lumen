@@ -580,7 +580,7 @@ Dieu se fait donc assez proche pour qu’on l’aime comme un ami, et il demeure
 
 ## I. Une union déjà commencée
 
-Nous imaginons volontiers cette union comme un sommet lointain. Jésus la promet à ses disciples dans des termes très simples : *« Si quelqu’un m’aime, il gardera ma parole ; mon Père l’aimera, nous viendrons vers lui et, chez lui, nous ferons notre demeure. »* **Jean 14:23**. Dieu vient habiter en celui qui l’aime. Cette présence est donnée au baptême, avec la grâce, et le péché grave la fait perdre ; le pardon la rend. Un enfant qu’on ramène des fonts baptismaux et la plus grande des mystiques portent en eux le même hôte.
+Nous imaginons volontiers cette union comme un sommet lointain. Jésus la promet à ses disciples dans des termes très simples : *« Si quelqu’un m’aime, il gardera ma parole ; mon Père l’aimera, nous viendrons vers lui et, chez lui, nous ferons notre demeure. »* **Jean 14:23**. Dieu vient habiter en celui qui l’aime. Cette présence est donnée au baptême, avec la grâce, et le péché mortel la fait perdre ; le pardon la rend. Un enfant qu’on ramène des fonts baptismaux et la plus grande des mystiques portent en eux le même hôte.
 
 L’apôtre Pierre va jusqu’à écrire que nous devenons *« participants de la nature divine »* **2 Pierre 1:4**. Participer, c’est recevoir d’un autre ce qu’il possède par lui-même. Une barre de fer plongée dans le feu devient brûlante et lumineuse. Elle éclaire, elle chauffe, elle fait ce que fait le feu, et elle reste du fer. Les Pères de l’Église aimaient cette image, parce qu’elle garde ensemble deux vérités : Dieu nous donne réellement part à sa vie, et nous ne devenons pas Dieu par nature.
 
