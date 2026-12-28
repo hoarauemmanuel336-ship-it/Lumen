@@ -18,3 +18,4 @@ NOTES à appliquer : Hébreux, mot clé « Révélation publique » → « Ce qu
 À DÉCIDER PAR EMMANUEL : phrase sur les normes de mai 2024 dans le cours 17/1 leçon 11 (relecture-17-le-prophetisme.md) ; Barac/Barak (Hébreux 11:32) dans la Bible.
 posé : 16-les-psaumes
 posé : 17-ezechiel
+posé : 18-jean
