@@ -15,3 +15,16 @@
 - Justin, les ébionites, le Latran de 649 : l'histoire de la confession, dont l'essentiel (Ignace, le Credo) est là.
 - La réalité des « frères de Jésus » : ces cours n'en parlent pas ; la question revient aux cours sur Marie.
 - Les dix biens de saint Thomas, la condamnation de 1329, Suárez, Grosseteste, Albert le Grand, Proverbes 8 : débats de spécialistes.
+
+## Relecture
+Corrigé, le sens d'abord :
+- Leçon 6, partie 4 et exercice 3 : saint Anselme semblait imposer une obligation à Dieu. Il précise lui-même que rien ne contraint Dieu du dehors (cours 44/02, leçon 9), et il ne décrit pas un Père qui réclame vengeance.
+- Leçon 7, partie 4 : « heureuse faute, qui a mérité… » : « mérité » expliqué par « valu » (cours 44/03, leçon 4).
+Ajouté :
+- Leçon 5 : le Christ unique médiateur, avec 1 Timothée 2:5 et son mot clé (02, leçon 2) ; « descendit du ciel » n'est pas un déplacement (02, leçon 1).
+- Leçon 6 : « la gloire de Dieu, c'est l'homme vivant » (02, leçon 7).
+- Leçon 3 : les « frères de Jésus » (l'explication vient du cours 50/04, leçon 10, puisque le thème 44 n'en parle pas) ; les avis sur l'enfant promis à Achaz, que le bilan supposait connus (04, leçon 4).
+- Leçon 2 : l'Angélus (01, leçons 1 et 10).
+Corrections du cours 44 vérifiées une à une (734, « plus d'un siècle », indépendance de Matthieu et de Luc, « la Parole était un dieu », la croix « surtout » pour les esclaves) : aucune erreur n'est revenue.
+Points signalés (article grec en Jean 1:1, œuvre commune de la Trinité, règle des deux formes) : conformes aux cours.
+Reste à trancher : rien.

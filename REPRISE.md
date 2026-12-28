@@ -21,7 +21,7 @@ Ce qu'Emmanuel a dit, et qui commande tout :
 3. **Relire** (`RELIRE.md`) : par un agent qui n'a pas écrit, avec la liste des erreurs déjà corrigées dans les cours. `complete` → `relire…` → `relu`.
 4. **Humaniser** (`HUMANISER.md`), en tout dernier. `relu` → `humaniser…` → `humanise`.
 5. **Contrôle de l'IA principale** : lire plusieurs initiations en entier, dans des blocs différents ; assembler les 173 ; essayer dans un navigateur, ordinateur et téléphone (aucun débordement, tableaux compris, celui de `80-la-loi` d'abord).
-6. **Les cours** : corriger ce que disent les `clair/*.erreurs.md` (cours et diagrammes), avec les outils `verifcorr.py`, `sources.py`, `assemblecours.py`, puis relire.
+6. **Les cours** : corriger ce que dit `documentation/cours-a-corriger.md` du dépôt Lumen (main), après y avoir reporté ce qui est nouveau dans les `clair/*.erreurs.md` (cours et diagrammes), avec les outils `verifcorr.py`, `sources.py`, `assemblecours.py`, puis relire.
 7. **Le site** : « Initiation » à la place d'« Abrégé » (bouton et page des vues dans `pages/etude.js`, page des nouveautés, `documentation/abreges.md`, `CLAUDE.md` ; les noms de fichiers et le dossier `/parcours/abreges/` ne changent pas). Captures ordinateur et téléphone à Emmanuel, exemples avant/après, et **son accord**.
 8. **L'envoi** : `documentation/abreges.md` (dépôt Lumen), « Envoyer au coffre ». Un seul fichier d'essai d'abord (`48-la-passion`, dont le nom existe en cours, diagramme et audio), le reprendre et comparer, puis les lots (`envoyer.py`), puis tout reprendre et comparer (`reprendre.py`), puis `main`, puis regarder le site.
 9. Ensuite seulement : la passe sur les textes récents de Rome absents des cours (accord donné sur le principe ; liste dans `SUIVI.md`).

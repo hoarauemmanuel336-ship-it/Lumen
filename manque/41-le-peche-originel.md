@@ -19,3 +19,16 @@
 - La forme et la matière du péché originel, la « loi du foyer », les deux appétits : vocabulaire de l'école.
 - La controverse de Luther et d'Érasme en détail ; la curiosité et la studiosité ; l'examen de conscience d'Augustin.
 - La Septante, la Vulgate et la Néo-Vulgate sur le pronom de Genèse 3:15 : l'initiation en dit l'essentiel.
+
+## Relecture
+Corrigé :
+- Leçon 2 : une balise fermait la partie « Quatre ruptures » trop tôt, et la quatrième rupture (la création) sortait hors de toute partie. L'assembleur ne le voit pas.
+- Leçon 4 : « Ce n'est pas une définition de foi » se rattachait à la transmission du péché originel ; c'est le refus du polygénisme qui n'est pas défini (erreur revenue de `corrections-par-cours/41.txt`).
+- « Créé dans l'amitié de Dieu » redevenu « établi » (leçon 1, quatre endroits, et bilan), d'après les corrections 40 et 41.
+- Leçon 5 : la citation de Cyprien remise dans les mots du cours ; « tout le contenu de la doctrine est là » ramené à « presque toute, en germe » ; le sort des enfants morts sans baptême, avec « non défini » et l'espérance ; Orange, quatorze évêques présidés par Césaire ; ce que disent les cinq canons de Trente ; Schoonenberg « identifie », et ne « confond » pas.
+- Leçon 6 : une phrase sur le XXe siècle était prêtée à Jean-Paul II ; elle est du cours.
+- Leçon 3 : la définition du péché originel nomme aussi le Christ, sans péché.
+- Ajouté, leçon 2 : la peine de la maternité et du travail, le nom d'Ève (cours 1, leçons 10 et 11) ; « tu es poussière », les Cendres et l'âme qui ne meurt pas (cours 1, leçon 11).
+- Exercices : le piège de l'arbre répond aussi sur la tentation permise ; Genèse 3:16 demande de nommer les quatre ruptures ; leçon 3 ajoutée à « Défendre l'homme ».
+
+À trancher : rien. Pas repris : la vie comme lutte (Vatican II), la semence et le « il » de Genèse 3:15 dans les langues anciennes.

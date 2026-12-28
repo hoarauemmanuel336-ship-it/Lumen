@@ -24,3 +24,11 @@ L'ancienne leçon 6 se partage donc en deux (9 : le secret et le procès ; 10 : 
 - Kähler, Lessing, Harnack, Sobrino et les tenants de chaque quête : histoire des idées ; critères secondaires (araméen, couleur locale).
 - Titres du Saint et du Juste, Prince de la vie, Lion de Juda, Témoin fidèle, Époux : dits d'une ligne ou laissés ; ils redisent ce que les autres montrent.
 - Débats sur Abba (Jeremias, Barr), sur les généalogies, sur la vision et la science du Christ : spécialistes.
+
+## Relecture
+- Corrections de `corrections-par-cours/43.txt` : passées une à une, aucune des anciennes erreurs n'est revenue.
+- Le sens et les degrés : la maison de Capharnaüm est vénérée avec certitude au IVe siècle (le texte disait « très tôt ») ; « plusieurs » apocryphes, et non « beaucoup », montrent un autre Christ ; Luc connaissait le recensement de Quirinius (Actes), ce qui pèse contre une confusion ; Tyrrell présenté comme le cours le fait, figure du modernisme ; la conception virginale rattachée au Credo ; l'autorité de 2006 nommée (Congrégation pour la doctrine de la foi).
+- 1 Corinthiens 15 : la leçon disait que la liste nomme Pierre et Jacques, mais Jacques n'était pas dans les versets cités ; il l'est maintenant.
+- Remis : le titre d'Époux, présent dans la version en ligne et perdu dans la refonte (leçon 8, avec objectif, essentiel, mot clé et exercice), dont la leçon 10 avait besoin ; le texte du Serviteur (Isaïe 53:5), que la leçon 7 nommait sans le citer.
+- L'exercice sur les titres réservés à Dieu offre aussi Emmanuel et Époux, que l'objectif annonce ; les quatre paroles à ranger de la leçon 7 portent leur référence.
+- À trancher : rien.

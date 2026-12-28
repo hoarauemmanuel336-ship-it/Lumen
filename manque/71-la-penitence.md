@@ -17,3 +17,12 @@ L'initiation couvrait huit cours en six leçons. Elle passe à huit.
 - Facultés, suppléance, liste des censures réservées, Pénitencerie, Misericordia Dei : droit.
 - Formules orientales en détail, matière et forme, mesure de la reviviscence des mérites : théologie fine.
 - Bulles, dates et normes des indulgences : histoire et droit détaillés.
+
+## Relecture (28 décembre 2026)
+Corrigé :
+- Leçon 2 : la pénitence antique n'est plus dite « une fois dans la vie » partout, mais « rarement et, dans certaines régions, une seule fois » (Catéchisme 1447, correction déjà faite aux thèmes 29 et 30) ; texte, tableau, essentiel, exercice. Celui qui craint le péché contre l'Esprit « n'est pas dans ce refus » (le cours ne permet pas de dire qu'il ne l'a « pas commis »).
+- Leçon 8 : l'indulgence ne dispense pas de rendre ni de réparer (correction du thème 105) ; le lien « parce que » était faux ; conditions complétées (intention, Notre Père et Je vous salue Marie, une confession pour plusieurs) (8.10, 8.11).
+- Leçon 7 : ce qu'est jeûner, et les âges (5.8) ; l'exercice 3 éprouve aussi la prière, la privation et l'aumône.
+- Leçon 6 : l'objection « on pèche, on se confesse, on recommence » et la présomption, absentes (7.3, 7.5).
+Vérifié : les trois corrections de `corrections-par-cours/71.txt` tiennent ; formule d'absolution, acte de contrition, définition de Trente et lecture d'Augustin sur Pierre conformes ; exercice de la vitre conforme à 5.1 à 5.3.
+À trancher : corriger ou non le cours 71/02 sur « une fois dans la vie » (`clair/71-la-penitence.erreurs.md`).
