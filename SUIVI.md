@@ -158,7 +158,6 @@ FINI : 80-la-loi
 FINI : 94-la-priere
 FINI : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
 FINI : 78-la-fin-de-l-homme
-posé : 105-face-aux-orthodoxes
 posé : 105-face-a-l-islam
 posé : 105-face-a-l-hindouisme
 FINI : 76-le-ciel-le-purgatoire-et-l-enfer
@@ -184,3 +183,4 @@ FINI : 104-les-temoins-de-jehovah
 FINI : 104-l-hindouisme-reunionnais
 posé : 105-la-synthese
 FINI : 105-ce-qu-est-la-controverse
+FINI : 105-face-aux-orthodoxes
