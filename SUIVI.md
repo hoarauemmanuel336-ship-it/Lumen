@@ -28,3 +28,4 @@ posé : 19-les-lettres-de-captivite
 NOTE fin de bloc : séjour de Paul à Éphèse, accorder les cours 19 (53-56 dans cours 2 et 3 ; 52-55 ailleurs)
 FINI : 15-apres-l-exil
 posé : 18-luc
+posé : 19-romains-et-galates
