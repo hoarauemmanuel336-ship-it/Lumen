@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<li>La société, comme chaque personne, a des devoirs envers Dieu, qui l'a fondée. Un État qui décide de ne reconnaître aucun culte y manque.</li>\n<li>Un traité ne se rompt pas par la volonté d'un seul. Or la France abolit le Concordat de sa seule autorité, sans même avoir annoncé au pape qu'elle y mettait fin.</li>",
+   "raison": "« Dénoncer » un traité est un terme technique, que le lecteur prend pour « accuser » (cours 33/02, leçon 7)."
+  },
+  {
+   "i": 9,
+   "apres": "<p>Le jésuite Henri de Lubac en est la grande figure. Son livre <i>Surnaturel</i> (1946) porte sur une question ancienne. L'homme est appelé à voir Dieu face à face, et la foi tient que cet appel est un don, que Dieu ne lui doit pas. Pour le montrer, beaucoup de théologiens supposaient que Dieu aurait pu créer un homme complet sans cet appel, capable de le connaître et de l'aimer à la mesure de ses seules forces. La grâce s'ajoute alors à la nature comme un second étage au premier.</p>\n<p>De Lubac répond que ni les Pères ni saint Thomas ne parlent ainsi. Pour eux, l'homme porte dans sa nature même le désir de voir Dieu, et rien d'autre ne peut le combler. À trop séparer les deux étages, ajoute-t-il, on a préparé sans le vouloir un monde qui croit se suffire sans Dieu.</p>\n<p>Ses adversaires s'inquiètent : si l'homme est fait par nature pour voir Dieu, Dieu semble obligé de lui donner la grâce, et elle n'est plus un don. À Rome,",
+   "raison": "Ce jugement est de Lubac, non du cours : il fallait le lui attribuer (cours 33/06, leçon 5)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

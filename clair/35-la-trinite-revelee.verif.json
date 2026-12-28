@@ -1,0 +1,11 @@
+{
+ "amender": [
+  {
+   "i": 5,
+   "apres": "parce que le mot grec, qui a l'article dans « auprès de Dieu » (mot à mot, « auprès du Dieu »), ne l'a plus dans « était Dieu ». Mais l'absence d'article ne veut pas dire « un dieu ». Quelques lignes plus loin, saint Jean écrit le mot sans article pour le Dieu unique : {Jean 1:6|Il y eut un homme envoyé par Dieu}. Personne ne traduit « envoyé par un dieu ».</p><p>L'article manque pour une bonne raison. Avec lui, « le Dieu » désigne ici le Père, et la phrase dirait que le Verbe est le Père. Sans lui, le mot dit ce qu'est le Verbe : il a la nature divine. Le grec, d'ailleurs, se passe ordinairement d'article quand l'attribut est placé avant le verbe, et c'est le cas ici : la phrase dit mot à mot « et Dieu était le Verbe ». Un second dieu, plus petit, contredirait enfin toute la Bible.</p></attention>",
+   "raison": "« Une phrase ainsi tournée » ne disait pas comment elle est tournée (cours 35/03, « theos ên ho logos » ; 35/04)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

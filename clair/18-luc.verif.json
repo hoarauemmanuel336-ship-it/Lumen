@@ -1,0 +1,46 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>La date est moins sûre. Dans cet évangile, Jésus annonce le siège de Jérusalem, que les Romains ont prise en l'an 70, et l'annonce est plus précise que chez Marc. La plupart des spécialistes en concluent que Luc connaissait l'événement, et qu'il a rendu la parole de Jésus plus claire à la lumière de ce qui était arrivé. Ils placent donc le livre vers 80-90.</p>\n<p>D'autres partent des Actes, que Luc a écrits après l'évangile. Leur récit s'arrête vers 62, quand Paul est prisonnier à Rome, et ne dit rien de sa mort, survenue ensuite sous l'empereur Néron. L'explication la plus simple, disent-ils, est qu'elle n'avait pas encore eu lieu. L'évangile serait donc plus ancien encore. L'Église laisse la question aux historiens.</p>",
+   "raison": "« d'après lui » était ambigu ; la comparaison avec Marc donne la raison ; le second argument retrouve son degré (« l'explication la plus simple »)."
+  },
+  {
+   "i": 3,
+   "apres": "<p>Le récit n'énonce pas l'Immaculée Conception en toutes lettres. L'Église l'a reconnue au long des siècles, et « comblée de grâce » en est le principal appui dans l'Écriture. L'ange dit ces mots à la place du prénom de Marie, comme un nom nouveau qui dit ce qu'elle est : celle que la grâce de Dieu remplit. Or, depuis la première faute, les hommes naissent privés de la sainteté que Dieu leur destinait : c'est ce que l'on appelle le péché originel. L'Église a compris que Marie, pleine de grâce, n'avait jamais connu cette privation : Dieu l'en a préservée dès le premier instant de sa conception (n. 490-492).</p>",
+   "raison": "« gardée du péché dès le commencement » était vague, et il manquait le maillon entre « grâce » et « péché originel » : la définition du péché originel, prise aux cours 01/02 et 02/05."
+  },
+  {
+   "i": 5,
+   "apres": "On appelait l'empereur « sauveur », et on le célébrait pour avoir apporté la paix au monde après un siècle de guerres civiles. Or l'ange annonce à des bergers un autre Sauveur : {Luc 2:11|aujourd’hui, dans la ville de David, vous est né un Sauveur, qui est le Christ, le Seigneur}. Il leur dit aussi à quel signe ils le reconnaîtront : un nouveau-né couché dans une mangeoire, où sa mère l'a mis faute de place. Le Sauveur que Dieu envoie vient dans la pauvreté.</p>",
+   "raison": "« ni palais ni armée » n'est pas dans le cours ; le signe est dit clairement, et la raison du titre d'Auguste est donnée."
+  },
+  {
+   "i": 8,
+   "apres": "<p>On l'admire, et l'on attend de lui qu'il fasse des prodiges pour son village. Il rappelle alors deux histoires de l'Écriture. Au temps du prophète Élie, il y avait beaucoup de veuves en Israël, et Dieu l'a envoyé secourir une étrangère, la veuve de Sarepta. Au temps du prophète Élisée, il y avait beaucoup de lépreux en Israël, et celui qui fut guéri était Naaman, un général syrien.</p>\n<p>Les auditeurs comprennent : la grâce de Dieu n'est pas réservée à leur village, ni même à leur peuple, et d'autres peuvent la recevoir avant eux. L'admiration tourne en fureur, et l'on veut le précipiter du haut de la colline.</p>",
+   "raison": "Ordre des mots ; Élisée présenté."
+  },
+  {
+   "i": 9,
+   "apres": "<p>On peut lire cette phrase de deux façons : la femme est pardonnée parce qu'elle aime, ou bien l'on voit, à l'amour qu'elle montre, qu'elle a été pardonnée. La parabole va dans le second sens. Le créancier remet d'abord la dette, gratuitement, et l'amour du débiteur vient ensuite, comme une réponse. La femme n'a donc pas gagné son pardon à force d'aimer : son amour en est le signe.</p>\n<p>La tradition catholique garde pourtant quelque chose de la première lecture. Le pardon est un don que personne ne mérite, mais il est reçu par un cœur qui se convertit. Or c'est l'amour qui conduit cette femme à regretter ses péchés. Son amour l'ouvre donc au pardon, et il est aussi sa réponse à ce pardon. Ses larmes disent les deux à la fois, son repentir et sa gratitude.",
+   "raison": "Les deux lectures n'étaient jamais énoncées, et « l'amour vient avant le pardon » semblait contredire le paragraphe précédent ; elles sont posées d'abord, puis tenues ensemble comme dans le cours."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 3",
+   "obstacle": "« Ces deux chapitres » : aucun chapitre n'a été nommé",
+   "avant": "<p>Ces deux chapitres ont donné à l'Église trois cantiques",
+   "apres": "<p>Les récits de l'enfance ont donné à l'Église trois cantiques",
+   "source": "reformulation, rien d'ajouté"
+  },
+  {
+   "ou": "leçon 3, corrigé « Remettre dans l'ordre »",
+   "obstacle": "« dans l'autre sens » ne dit pas lequel",
+   "avant": "La phrase se lit aussi dans l'autre sens : ce don entre dans un cœur qui croit et se repent par amour, et ses larmes le disent.</p>",
+   "apres": "La tradition catholique ajoute que ce don est reçu par un cœur qui croit et qui se convertit. L'amour de cette femme est donc aussi ce qui l'ouvre au pardon : c'est par amour qu'elle se repent, et ses larmes le disent.</p>",
+   "source": "cours 18/05, leçon 13, corrigé sur les deux lectures"
+  }
+ ]
+}

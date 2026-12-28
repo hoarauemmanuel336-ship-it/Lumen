@@ -1,0 +1,41 @@
+{
+ "amender": [
+  {
+   "i": 12,
+   "apres": "<p>Pour montrer que cette vie de fils est un don, Paul prend l'exemple des deux fils d'Abraham. Sara, l'épouse d'Abraham, était stérile. Elle lui donne sa servante Agar, pour avoir un enfant par elle, et Ismaël naît ainsi d'un calcul humain. Isaac naît ensuite de Sara, contre toute attente, parce que Dieu l'avait promis. Les croyants sont, comme Isaac, {Galates 4:28|enfants de la promesse} : ils doivent leur vie nouvelle à Dieu, et non à leurs efforts.</p>\n<p>Cette page n'oppose pas deux peuples. Elle oppose deux manières de se tenir devant Dieu : compter sur la Loi pour être juste, ou recevoir ce que Dieu promet.</p>",
+   "raison": "« le redit » ne renvoyait à rien, et « un calcul des hommes » ne disait pas de qui (cours 19/06, leçon 12, Genèse 16)"
+  },
+  {
+   "i": 15,
+   "apres": "<li>La grâce vient la première, et elle n'abolit pas la liberté. Nos choix se suivent dans le temps, mais tous les moments du temps sont présents à Dieu. En formant son dessein de toute éternité, il y inclut donc la réponse libre de chacun à sa grâce (n. 600).</li>",
+   "raison": "« comme nous » était équivoque ; on s'en tient à ce que disent le cours et le Catéchisme 600"
+  },
+  {
+   "i": 22,
+   "apres": "D'autres visent des thèses de la Réforme :</p>\n<ul>\n<li>une justification qui se réduirait à la justice du Christ attribuée à l'homme du dehors, sans la grâce et la charité que l'Esprit Saint répand dans son cœur ;</li>\n<li>une foi qui ne serait que la confiance d'être pardonné ;</li>\n<li>la « foi seule », si l'on entend par là que l'homme n'a aucune part libre à prendre quand la grâce l'appelle.</li>\n</ul>\n<p>Le concile ne condamne donc pas toute manière de dire « par la foi seule ».</p>",
+   "raison": "« sans que rien change dans son cœur » prêtait à la Réforme ce qu'elle nie (le tableau dit que le renouveau suit) ; formule du canon 11 rendue, et portée du canon 9 précisée d'après les cours 19/03, leçon 21, et 53/01"
+  },
+  {
+   "i": 25,
+   "apres": "<p>Le concile parle aussi de la certitude. Le chrétien peut-il être sûr d'être en état de grâce, c'est-à-dire de vivre dans l'amitié de Dieu ? Du côté de Dieu, rien n'est douteux : personne ne doit douter de sa miséricorde. Du côté de l'homme, il reste sa faiblesse. Personne ne peut donc savoir, avec la certitude de la foi, celle qui exclut toute erreur, qu'il est lui-même en état de grâce. Le chrétien vit dans une ferme espérance, et il veille.</p>",
+   "raison": "« de lui-même » était équivoque et « certitude de la foi » non expliquée (cours 19/03, leçon 21, chapitre 9 du décret)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 1",
+   "obstacle": "deux réponses à des objections non exposées (tout est-il péché chez l'incroyant ? et la Vierge Marie ?), posées sans lien",
+   "avant": "<p>Tout ce que fait un incroyant n'est pas pour autant un péché. Paul affirme que l'homme ne peut pas se rendre juste devant Dieu par ses propres forces. Si la Vierge Marie n'a jamais péché, c'est par la grâce du Christ, qui l'a sauvée en la préservant.</p>",
+   "apres": "<p>Dire que tous ont péché ne veut pas dire que toutes les actions d'un incroyant sont des péchés. Paul affirme que l'homme, quoi qu'il fasse de bien, ne peut pas se rendre juste devant Dieu par ses propres forces. La Vierge Marie, elle, n'a jamais péché, mais elle a eu besoin du Christ comme tous les hommes : sa grâce l'a sauvée en la préservant du péché, alors qu'elle nous en relève.</p>",
+   "source": "cours 19/03, leçon 8 (encadré sur l'Immaculée Conception : « préservée plutôt que relevée »)"
+  },
+  {
+   "ou": "leçon 6, partie 3",
+   "obstacle": "la liste numérotée venait après une définition, sans dire ce qu'elle décrit",
+   "avant": "<ol>\n<li>Dieu commence.",
+   "apres": "<p>Le décret décrit aussi le chemin d'un adulte, depuis l'appel de Dieu jusqu'à la croissance dans la justice.</p>\n<ol>\n<li>Dieu commence.",
+   "source": "cours 19/03, leçon 21 (chapitres 5 à 10 et 14 du décret)"
+  }
+ ]
+}

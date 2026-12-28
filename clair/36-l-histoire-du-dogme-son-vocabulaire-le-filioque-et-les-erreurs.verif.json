@@ -1,0 +1,43 @@
+{
+ "amender": [
+  {
+   "i": 6,
+   "apres": "Les trois ont une même nature, et chacun l'a à sa manière : le Père sans la recevoir, le Fils en la recevant du Père, l'Esprit en la recevant du Père et du Fils. Le mot « existence » dit à la fois ce que l'on est et de qui on le tient. Cette manière d'être Dieu, nul autre ne peut la partager.</td>",
+   "raison": "« Les trois » étaient annoncés et l'Esprit manquait (cours 36/02, leçon 13)."
+  },
+  {
+   "i": 9,
+   "apres": "<tr><td>Ce que le Père et le Fils ont en commun, c'est la nature divine. Si l'Esprit vient de ce qu'ils ont en commun, il vient de cette nature. Or il l'a lui aussi : il devrait donc se produire lui-même.</td><td>L'Esprit ne vient pas de la nature : elle n'engendre pas, et rien ne procède d'elle. C'est le Père qui engendre le Fils, et c'est du Père avec le Fils que procède l'Esprit. Son principe, ce sont donc deux Personnes.</td></tr>\n<tr><td>Les Latins appellent l'Esprit le lien d'amour du Père et du Fils. Il serait diminué, réduit à un lien.</td><td>Il est une Personne, égale au Père et au Fils, et reçoit la même adoration.</td></tr>",
+   "raison": "« Ou dont une autre procède » se lisait mal (cours 36/07, réponse à la troisième crainte ; Latran IV)."
+  },
+  {
+   "i": 10,
+   "apres": "Personne n'en conclut que le Fils serait un simple outil : il est Créateur avec le Père, de qui il tient cette puissance. De même, dire que l'Esprit procède « par le Fils » n'exclut pas le Fils de l'origine de l'Esprit. « Du Fils » regarde",
+   "raison": "« Son origine » pouvait renvoyer au Fils."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 3, partie 3",
+   "obstacle": "On ne voyait pas pourquoi un maître de logique parle de « trois choses ».",
+   "avant": "Roscelin, maître de logique, tient les trois Personnes pour « trois choses », et doit se rétracter au concile de Soissons, en 1092.",
+   "apres": "Roscelin, maître de logique, raisonne à peu près de même : pour lui, seuls les individus sont réels. Il tient donc les trois Personnes pour « trois choses », et doit se rétracter au concile de Soissons, en 1092.",
+   "source": "cours 36/08, leçon sur Roscelin (« est réel ce qui est individuel »)"
+  },
+  {
+   "ou": "leçon 3, partie 3",
+   "obstacle": "On ne voyait pas ce qui manque à l'unité d'un peuple, ni ce que le concile lui oppose.",
+   "avant": "En 1215, le quatrième concile du Latran condamne cette unité « collective » et ménage la personne de Joachim, qui avait soumis ses écrits à Rome.",
+   "apres": "Or un peuple rassemble des êtres distincts, qui ont chacun leur être propre : Dieu ne serait un que par l'accord des trois. En 1215, le quatrième concile du Latran condamne cette unité « collective ». Il enseigne qu'il y a une seule réalité divine, et que chacun des trois est cette réalité. Il ménage la personne de Joachim, qui avait soumis ses écrits à Rome.",
+   "source": "cours 36/08, leçon sur Joachim de Flore"
+  },
+  {
+   "ou": "leçon 3, partie 3",
+   "obstacle": "Si se distinguer suppose un manque, le lecteur se demande comment les trois se distinguent ; « leur origine » ne le disait pas assez.",
+   "avant": "Ce qui distingue les trois, c'est leur origine.</p>",
+   "apres": "Ce qui distingue les trois, c'est seulement leur origine : le Père a cette divinité sans la recevoir, le Fils la reçoit du Père, l'Esprit la reçoit du Père et du Fils, et aucun n'en a moins que les autres.</p>",
+   "source": "cours 36/08, leçon sur le trithéisme ; cours 36/02, leçon 13"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "Jean Calvin jugeait que prétendre achever le baptême, c'est laisser entendre qu'il serait incomplet, et donc lui faire injure. Beaucoup d'Églises protestantes ont aujourd'hui une confirmation où les jeunes professent leur foi et reçoivent une bénédiction, sans la tenir pour un sacrement.</p>\n<p>L'Église catholique répond que le baptême est complet comme baptême : il fait naître à la vie de Dieu et remet tous les péchés. La confirmation ne comble pas une lacune, elle fait grandir ce que le baptême a fait naître. On ne fait pas injure à une naissance en disant qu'elle appelle une croissance. Pour montrer que ce don vient du Christ, l'Église s'appuie sur la promesse de l'Esprit, sur les récits des Actes et sur le témoignage constant des Pères, les grands auteurs chrétiens des premiers siècles. Les Églises orthodoxes, séparées de Rome bien avant la Réforme, n'ont d'ailleurs jamais cessé de donner ce sacrement : il n'est donc pas une invention propre à Rome.</p>",
+   "raison": "« Elle » renvoyait à la confirmation ou à la naissance."
+  },
+  {
+   "i": 3,
+   "apres": "« Affermir » est ce que veut dire le mot confirmation, l'onction est ce que veut dire chrismation, et le sceau est la marque dont parle le rite. Un acompte est un premier versement : l'Esprit commence déjà en nous la vie éternelle.</p>",
+   "raison": "Le verbe grec de Paul n'a pas donné le mot latin : c'est le sens qui est commun (cours 69/01)."
+  },
+  {
+   "i": 4,
+   "apres": "Le baptisé croit déjà et peut déjà parler de sa foi. Le confirmé reçoit en plus le pouvoir de la professer publiquement, comme on remplit une charge (n. 1305) : le Christ l'a chargé d'être son témoin. Il n'entre pas pour autant dans le clergé. Il ressemble à un ambassadeur, qui garde son titre même quand il s'acquitte mal de sa tâche, et que l'on ne nomme pas une seconde fois quand il se reprend.</p>",
+   "raison": "Le Catéchisme dit « la puissance de confesser la foi publiquement » (cours 69/03, l. 576-577) ; la mission vient déjà du baptême, comme le dit la partie 2."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

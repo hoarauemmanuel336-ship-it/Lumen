@@ -1,0 +1,34 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "Une consigne pratique liée à son époque, comme une solution proposée au monde de 1965, n'appelle pas la même adhésion : elle dépend de circonstances qui changent. Il faut donc regarder, pour chaque phrase, ce qu'elle dit et comment elle le dit.</p>",
+   "raison": "« L'Église peut la revoir » était déduit, le cours ne le dit pas des consignes. Il dit qu'une consigne pastorale datée n'appelle pas la même adhésion (33/08, leçon 1) et que les solutions concrètes de Gaudium et spes dépendent de leur époque (33/08, leçon 5)."
+  },
+  {
+   "i": 5,
+   "apres": "<p>Pendant le concile, Paul VI avait réservé à son jugement la question de la contraception. La commission chargée de l'étudier pour lui propose, à une large majorité, de l'admettre dans le mariage, à certaines conditions. Son rapport n'est qu'un avis, mais la presse le publie en 1967, et beaucoup tiennent le changement pour acquis. Le 25 juillet 1968, l'encyclique <i>Humanae vitae</i> maintient l'enseignement de l'Église : chaque acte conjugal doit rester ouvert à la vie. Dieu y a lié l'union des époux et la procréation, et il n'appartient pas à l'homme de rompre ce lien.</p>\n<p>L'encyclique n'impose pas d'avoir le plus d'enfants possible. Pour des raisons sérieuses, les époux peuvent espacer les naissances en suivant les rythmes naturels. Ils s'abstiennent alors de s'unir pendant les périodes fécondes, sans rien faire pour rendre un acte infécond.</p>",
+   "raison": "« La question » n'avait pas été nommée ; la réserve « à certaines conditions » est dans le cours 33/09, leçon 5."
+  },
+  {
+   "i": 6,
+   "apres": "</p>\n<p>Rahner et Balthasar diffèrent par leur point de départ. Rahner part de l'homme : au fond de lui se tient une ouverture vers Dieu, et le Christ répond à cette attente. Celui qui ne connaît pas le Christ, mais qui aime et cherche la vérité, accueille donc peut-être sa grâce sans le savoir. Rahner ne tient pas pour autant la mission pour inutile : la foi déclarée, l'Église et les sacrements restent à ses yeux la forme pleine du salut. Balthasar part du Christ, en qui la gloire de Dieu se montre. Si l'on peut être chrétien sans le savoir, objecte-t-il, à quoi bon le martyre, où l'on donne sa vie pour sa foi ? Il craint que l'on perde de vue ce que le Christ apporte de neuf. L'Église a gardé ce que l'idée de Rahner contient de vrai, sans son vocabulaire, et l'œuvre de Balthasar a été largement reçue.</p>",
+   "raison": "Développé plutôt que supprimé, car la leçon 9 du cours 33/06 fait partie de la paire. Justice envers Rahner : la mission reste nécessaire ; ce que l'Église a reçu est dit avec la mesure du cours."
+  },
+  {
+   "i": 8,
+   "apres": "<p>Le concile contredit-il donc ces papes ? Le mot de liberté n'a pas le même sens dans les deux cas. Les papes du XIXe siècle rejetaient une liberté où la conscience n'aurait aucun devoir envers la vérité, et le concile rappelle ce devoir. La liberté qu'il affirme regarde les rapports des hommes entre eux : en matière religieuse, aucun pouvoir humain ne peut contraindre quelqu'un.</p>\n<p>Le principe demeure donc : la vérité existe,",
+   "raison": "La question à laquelle on répond n'était pas posée, et la fin répétait le paragraphe suivant ; elle laissait croire que les papes du XIXe siècle voulaient imposer la foi par la force (cours 33/08, leçon 10)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 3",
+   "obstacle": "On disait que le jugement sur l'État change, sans dire quel était l'ancien.",
+   "avant": "Ce qui change est un jugement sur l'État, qui n'a pas à contraindre les consciences, même au service du vrai.",
+   "apres": "Ce qui change est un jugement sur l'État. On tenait auparavant pour l'idéal un État catholique qui restreint les autres cultes ; le concile enseigne que l'État n'a pas à contraindre les consciences, même au service du vrai.",
+   "source": "cours 33/08, leçon 10 (« l'idéal d'un État confessionnel imposant des restrictions aux autres cultes »)"
+  }
+ ]
+}

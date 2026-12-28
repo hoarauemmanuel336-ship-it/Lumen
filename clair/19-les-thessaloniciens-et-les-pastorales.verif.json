@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "Une émeute éclate. On accuse les chrétiens de dire {Actes des Apôtres 17:7|qu’il y a un autre roi, Jésus}, donc de se révolter contre l'empereur. Paul annonce bien la royauté de Jésus, mais elle ne fait pas concurrence à celle de César. Dans une ville qui doit sa liberté à la faveur de Rome, un tel soupçon est très dangereux, et Paul doit partir.</p>",
+   "raison": "le cours 19/11 dit une ville libre, qui doit ses privilèges à Rome : c'est ce qui rend le soupçon grave"
+  },
+  {
+   "i": 10,
+   "apres": "<p>Jésus a critiqué la « tradition des hommes » : des usages qui finissent par recouvrir la parole de Dieu. La tradition des Apôtres, au contraire, transmet cette parole. L'Église en tire que l'Écriture et la Tradition forment un seul dépôt de la parole de Dieu (<i>Dei Verbum</i> 10), c'est-à-dire un seul bien qui lui est confié.</p>\n<p>Les protestants tiennent que l'Écriture est la seule règle infaillible de la foi : toute tradition se juge d'après elle. Or Paul met sur le même plan ce qu'il a écrit et ce qu'il a dit, et les Thessaloniciens doivent garder l'un et l'autre.</p>\n<p>On répond parfois que l'enseignement oral des Apôtres a été ensuite mis tout entier par écrit, et que l'Écriture suffit donc depuis leur mort. Mais aucun verset ne le dit, et ce qui « retient » l'impie est l'exemple d'un enseignement oral que l'écrit n'a pas gardé.</p>",
+   "raison": "la position protestante était durcie (ils ne rejettent pas toute tradition, cours 02/08, leçon 1) et la dernière phrase répondait à une objection non exposée (cours 02/08, leçon 5)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

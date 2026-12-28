@@ -1,0 +1,39 @@
+{
+ "amender": [
+  {
+   "i": 10,
+   "apres": "<p>On ne résiste donc jamais à la grâce quand elle l'emporte, et celui qui tombe ne l'avait pas reçue assez forte. Jansénius dit encore l'homme libre, mais en ce seul sens que rien ne le force du dehors : il ne peut pas agir autrement.</p>\n<p>Une autre conséquence touche au salut. Si l'homme ne peut ni refuser la grâce victorieuse ni faire le bien sans elle, son salut dépend du seul choix de Dieu, qui la donne à qui il veut. Ceux qui la reçoivent jusqu'au bout sont les élus. C'est pour eux seuls, selon Jansénius, que le Christ a voulu obtenir la grâce qui sauve : il n'est mort, au sens plein, que pour ceux que Dieu a choisis. Aux autres, il n'aurait mérité que des grâces passagères, qui ne conduisent pas au salut.</p>\n<definition terme=\"Grâce efficace\">grâce qui obtient infailliblement le bien auquel elle porte. La théologie catholique admet qu'elle existe, mais elle tient que la volonté y consent librement et garde le pouvoir de refuser. La manière dont cette efficacité s'accorde avec la liberté reste discutée entre théologiens. Jansénius, lui, en fait une force à laquelle la volonté ne peut pas résister.</definition>",
+   "raison": "« Au sens plein » restait inexpliqué (cours 32/03, leçon 2 : grâces passagères pour les autres). « Infailliblement » et « pouvoir de refuser » semblaient se contredire : le cours 52/05, leçon 1, dit que leur accord est laissé à la discussion."
+  },
+  {
+   "i": 11,
+   "apres": "{Philippiens 2:13|c’est Dieu qui opère en vous le vouloir et le faire, selon son dessein bienveillant}. Les jansénistes citaient volontiers ce verset. Il dit que la grâce précède et soutient toute bonne volonté ; il ne dit pas que l'homme soit incapable de la refuser.</p>\n<p>La seconde affirmation est que l'homme peut refuser cette grâce. La volonté que Dieu met en mouvement peut lui refuser son accord : le concile de Trente l'avait défini en 1547, près d'un siècle avant l'<i>Augustinus</i>. Et la grâce n'est pas réservée à quelques-uns, puisque Dieu {1 Timothée 2:4|veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité}. Quand j'agis bien, j'en remercie donc Dieu ; quand je pèche, je ne peux pas dire que sa grâce m'a manqué.</p>",
+   "raison": "Les « deux choses » annoncées n'étaient pas nommées toutes les deux."
+  },
+  {
+   "i": 16,
+   "apres": "<p>Une paix est conclue en 1669, sur un malentendu : Rome croit avoir obtenu une signature sans réserve, les jansénistes croient qu'on admet leur distinction du droit et du fait. Dix ans plus tard, la contrainte reprend. Des jansénistes s'en tiennent au « silence respectueux » : ne pas contredire le jugement de l'Église sur le fait, mais ne pas y adhérer au-dedans. Le pape Clément XI déclare en 1705 que ce silence ne suffit pas. En 1709",
+   "raison": "« Alors » plaçait après 1679 une position déjà tenue en 1665 par les quatre évêques (cours 32/03, leçon 8)."
+  },
+  {
+   "i": 22,
+   "apres": "<td>L'opinion commune des théologiens de l'époque était contraire à cet article. Pour eux, le pape n'a pas de pouvoir direct sur les États, mais il peut intervenir dans leurs affaires quand le salut des âmes l'exige, jusqu'à délier de leur obéissance les sujets d'un prince hérétique : c'est le pouvoir « indirect ». Cette opinion n'était pas une définition de foi. Le pape Pie IX a pourtant réprouvé, en 1864, l'idée que l'Église n'ait aucun pouvoir temporel, direct ou indirect. L'Église reconnaît aujourd'hui",
+   "raison": "On ne savait pas à quoi l'opinion était contraire, ni de quel temps ; définition ramenée à celle du cours 32/04, leçon 2 (intervenir, jusqu'à délier)."
+  },
+  {
+   "i": 24,
+   "apres": "<p>Au dix-huitième siècle, des idées proches gagnent les pays allemands et autrichiens. L'empereur Joseph II règne seul, de 1780 à 1790, sur l'Autriche, la Hongrie, la Bohême et d'autres pays. Ce souverain, catholique pratiquant",
+   "raison": "Raccord cassé : « est un catholique pratiquant et homme des Lumières, crée… »."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 6, exercice 2",
+   "obstacle": "« L'édit » n'a jamais été nommé.",
+   "avant": "le roi a besoin de la paix et renonce en 1693 à imposer l'édit.",
+   "apres": "le roi a besoin de la paix et renonce en 1693 à imposer l'enseignement des quatre articles.",
+   "source": "reformulation, d'accord avec la partie 2 réécrite"
+  }
+ ]
+}

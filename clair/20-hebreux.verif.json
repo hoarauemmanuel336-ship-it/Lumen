@@ -1,0 +1,39 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "Paul, lui, dit tenir le sien d'une révélation du Christ, et non d'autres hommes. La langue diffère aussi : l'auteur écrit le grec le plus soigné du Nouveau Testament, alors que le style de Paul est plus heurté. Ce n'est donc sans doute pas Paul qui tient la plume. L'auteur connaît à fond l'Ancien Testament. Il appelle aussi Timothée, le disciple de Paul, « notre frère », ce qui le rattache sans doute à l'entourage de l'Apôtre.</p>",
+   "raison": "le degré de certitude (« sans doute ») était perdu, et la connaissance de l'Ancien Testament ne prouve rien sur l'entourage"
+  },
+  {
+   "i": 14,
+   "apres": "Le Christ s'est offert une seule fois sur la croix, et l'Église le croit autant que les protestants. La messe n'offre donc pas un autre sacrifice : elle rend présent celui-là. Elle en est le mémorial, un mot de la Bible qu'il faut expliquer. Et elle en applique le fruit, notamment le pardon des péchés, aux hommes de chaque temps, qui n'étaient pas au pied de la croix. Parce qu'elle rend présent le sacrifice de la croix, elle est elle-même un vrai sacrifice (<i>Catéchisme</i>, n. 1366-1367).</p>",
+   "raison": "« ainsi » ne disait pas pourquoi la messe est un vrai sacrifice (Catéchisme 1366, cours 20/01, leçon 18)"
+  },
+  {
+   "i": 15,
+   "apres": "Mais comment un fait passé peut-il devenir présent ? Les événements de l'histoire ont lieu une fois et s'effacent. La croix est un événement de l'histoire, et elle est en même temps l'acte du Fils de Dieu, qui est éternel. Ce que le Christ a fait et souffert pour nous a donc part à l'éternité de Dieu. Son sacrifice ne reste pas enfermé dans le passé : il domine tous les temps et peut y être rendu présent (<i>Catéchisme</i>, n. 1085). Le Christ, toujours vivant, se tient avec son offrande devant le Père, et la messe nous y donne accès.</p>",
+   "raison": "« il » ne se rattachait à rien de sûr, « participe de » est savant, et « domine tous les temps », mot du Catéchisme, était affaibli"
+  },
+  {
+   "i": 16,
+   "apres": "Il n'a donc pas de successeur, puisqu'il ne meurt plus.</p>\n<p>Que sont alors les prêtres de l'Église ? Saint Thomas d'Aquin, que cite le <i>Catéchisme</i> (n. 1545), répond que le Christ est le seul vrai prêtre et que les autres ne sont que ses ministres, c'est-à-dire ses serviteurs. Ils ne prennent pas sa place : ils ont part à son sacerdoce, qui reste unique, et le rendent présent, comme la messe rend présent son sacrifice sans en ajouter un autre. À la Cène, enseigne le concile de Trente, le Christ a institué les Apôtres prêtres en leur disant de faire cela en mémoire de lui.</p>",
+   "raison": "« ministres » s'entend aujourd'hui autrement ; « il » pouvait renvoyer à saint Thomas"
+  },
+  {
+   "i": 17,
+   "apres": "<p>Le concile Vatican II enseigne qu'entre le sacerdoce commun et le sacerdoce ministériel la différence est essentielle, et non seulement de degré (<i>Lumen gentium</i> 10). Une différence de degré voudrait dire que le prêtre possède en plus grande quantité ce qu'ont tous les baptisés, comme s'il était plus chrétien ou plus saint qu'eux. Il a reçu autre chose, un service qui lui est propre : agir en la personne du Christ, pour que la grâce du baptême grandisse en tous. Il reste un pécheur, et l'efficacité des sacrements ne dépend pas de sa sainteté.</p>",
+   "raison": "le « service propre » n'était pas nommé"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 2",
+   "obstacle": "« donne aussitôt la raison de cet abaissement » venait après un paragraphe qui en donne déjà une",
+   "avant": "<p>L'épître donne aussitôt la raison de cet abaissement :",
+   "apres": "<p>L'épître donne aussitôt une autre raison de cet abaissement :",
+   "source": "cours 20/01, leçon 7 (les trois raisons de Hébreux 2:10-18)"
+  }
+ ]
+}

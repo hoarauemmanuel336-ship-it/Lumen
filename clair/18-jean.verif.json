@@ -1,0 +1,51 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "</p>\n<p>Un petit fragment de papyrus appuie la date de 90 à 100. Il porte quelques mots de cet évangile, il vient d'Égypte, et on le date d'ordinaire de la première moitié du deuxième siècle. Or c'est une copie. Le livre avait donc déjà eu le temps d'être écrit, recopié et porté loin d'Éphèse. La date du fragment se discute encore, et il ne dit rien de l'auteur.</p>",
+   "raison": "Les critiques du XIXe siècle, que rien d'autre n'évoque dans l'abrégé, encombraient ; l'argument va maintenant droit à la date du tableau, avec les limites que pose le cours."
+  },
+  {
+   "i": 3,
+   "apres": "<attention><p>Deux différences étonnent. La première est la scène où Jésus chasse les marchands du Temple : Jean la place au début du ministère, les autres à la fin. Ou bien Jésus a fait ce geste deux fois, ou bien il l'a fait une fois, et Jean l'a mis au début de son livre parce qu'il annonce la suite : Jésus y parle déjà de sa mort et de sa Résurrection.</p><p>La seconde est le jour de la mort. Les quatre évangiles s'accordent sur un vendredi, au temps de la Pâque. Chez les synoptiques, ce vendredi semble être le jour même de la fête, et chez Jean, la veille. Les historiens n'ont pas tranché quel jour la fête tombait cette année-là.</p></attention>",
+   "raison": "« en éclaire toute la suite » restait une formule ; le motif est nommé (Jean 2:19-22)."
+  },
+  {
+   "i": 4,
+   "apres": "<p>Au début du quatrième siècle, un prêtre d'Alexandrie, Arius, enseigna que le Verbe était la première et la plus haute des créatures, mais non Dieu comme le Père. D'autres ont cherché un appui dans la grammaire. Dans « le Verbe était Dieu », le mot grec <i>theos</i>, « Dieu », n'a pas d'article. Ils en concluent qu'il faut traduire « le Verbe était un dieu », c'est-à-dire un être divin inférieur au vrai Dieu.</p>\n<p>La grammaire grecque ne permet pas cette conclusion. « Dieu » est ici un attribut, le mot qui dit ce qu'est le Verbe, et il est placé, dans la phrase grecque, avant « était ». À cette place, un attribut se passe ordinairement d'article. L'absence d'article ne fait donc pas du Verbe un dieu parmi d'autres : la phrase dit qu'il est Dieu.</p>\n<p>Le livre entier confirme cette lecture. Tout a été fait par le Verbe : il n'est donc pas l'une des choses faites. Et l'évangile conduit jusqu'à l'apôtre Thomas, qui dit à Jésus : {Jean 20:28|Mon Seigneur et mon Dieu !}</p>\n<definition terme=\"Consubstantiel\">d'une seule et même substance, la substance étant ce qu'une chose est en elle-même. Le concile de Nicée, en 325, emploie ce mot contre Arius : ce qu'est le Père, le Fils l'est aussi, et il est un seul Dieu avec lui.</definition>",
+   "raison": "« avant le verbe » se confondait avec « le Verbe » ; « son absence » renvoyait mal."
+  },
+  {
+   "i": 7,
+   "apres": "<attention><p>Un signe appelle la foi sans la forcer. La foule nourrie par Jésus veut faire de lui un roi, parce qu'il lui a donné du pain. Elle a vu le miracle, mais elle s'arrête au pain reçu et ne se demande pas qui est celui qui le donne. L'officier dont le fils était malade croit au contraire sur une seule parole de Jésus, avant de savoir l'enfant guéri.</p></attention>",
+   "raison": "« un officier du roi », juste après « faire de lui un roi », égarait."
+  },
+  {
+   "i": 15,
+   "apres": "La dureté du ton a aussi son explication. Ces débats se tenaient entre Juifs. Et quand le livre fut écrit, la rupture était douloureuse entre la synagogue, l'assemblée où les Juifs prient, et les disciples de Jésus : l'évangile parle de Juifs exclus de la synagogue pour avoir reconnu Jésus comme le Christ.</p>",
+   "raison": "La réécriture avait perdu les deux parties de la rupture."
+  },
+  {
+   "i": 18,
+   "apres": "</p>\n<p>Jean note aussi l'heure. Pilate condamne Jésus vers midi, la veille de la Pâque, quand on commence à immoler les agneaux au Temple. Ces agneaux rappelaient la nuit de la sortie d'Égypte, où le sang d'un agneau, mis sur les portes, avait sauvé les familles d'Israël. Au début du livre, Jean-Baptiste avait dit de Jésus : {Jean 1:29|Voici l’Agneau de Dieu, celui qui enlève le péché du monde.} En notant cette heure, Jean montre que la parole s'accomplit : comme l'agneau de la Pâque, Jésus donne son sang pour sauver les siens.</p>",
+   "raison": "L'heure notée est celle de la condamnation, et elle ne « prouve » pas la parole : Jean la souligne pour son sens."
+  },
+  {
+   "i": 19,
+   "apres": "<p>Devant Pilate, il ne nie pas qu'il est roi : {Jean 18:36|Mon royaume n’est pas de ce monde.} Ce royaume ne vient pas des hommes et ne se défend pas par les armes. Jésus règne en rendant témoignage à la vérité, sur ceux qui écoutent sa voix.</p>\n<p>Qui juge qui, dans ce procès ? En apparence, Pilate juge Jésus. Mais il déclare trois fois ne trouver en lui aucun motif de condamnation, et il le livre quand même : il tourne le dos à la vérité. Les accusateurs demandent qu'on relâche, à la place de Jésus, Barabbas, un brigand. Chacun se juge ainsi lui-même, par le choix qu'il fait devant Jésus. Jésus l'avait annoncé quelques jours plus tôt, en parlant de sa mort : {Jean 12:31|C’est maintenant le jugement de ce monde}. Le monde croit le juger, et c'est le monde qui est jugé.</p>",
+   "raison": "« chacun se juge lui-même » arrivait sans le fait qui le montre : Pilate sait Jésus innocent et le livre. La question de la leçon est reprise et reçoit sa réponse."
+  },
+  {
+   "i": 21,
+   "apres": "<p>Au matin de Pâques, le disciple bien-aimé trouve le tombeau vide. Les linges qui enveloppaient le corps sont restés là, et celui de la tête est roulé à part. Des voleurs n'auraient pas pris le temps de défaire ces linges : ils auraient emporté le corps tel quel. Le disciple voit cela, et il croit que Jésus est ressuscité, avant même de l'avoir rencontré.</p>\n<p>",
+   "raison": "Le lien entre les linges et la foi est dit en entier ; le long paragraphe est coupé avant Marie Madeleine."
+  },
+  {
+   "i": 22,
+   "apres": "</p>\n<p>Le dernier soir, Pierre s'était dit prêt à donner sa vie pour Jésus. Cette fois, il ne se vante plus. Quand Jésus lui demande {Jean 21:16|m’aimes-tu ?}, il emploie en grec le verbe de l'amour qui se donne tout entier. Pierre répond par un verbe plus modeste : il a de l'amitié pour lui. La troisième fois, Jésus reprend le mot de Pierre : {Jean 21:17|as-tu de l’amitié pour moi ?} Pierre s'en remet alors à lui : {Jean 21:17|Seigneur, tu sais tout ; tu sais bien que j’ai de l’amitié pour toi.}</p>\n<p>Certains commentateurs pensent que Jean varie seulement ses mots. Beaucoup comprennent que Jésus descend jusqu'à l'amour dont Pierre, après sa chute, se sent capable.",
+   "raison": "Le dialogue est donné dans son ordre, avec les mots mêmes de Jésus et de Pierre ; les deux explications viennent ensuite."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

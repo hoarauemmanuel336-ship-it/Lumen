@@ -1,0 +1,34 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<carte titre=\"Les signes\">On oint l'enfant de saint chrême, une huile parfumée consacrée par l'évêque. Le vêtement blanc dit qu'il a revêtu le Christ. Son cierge est allumé au cierge pascal, signe du Christ ressuscité, dont l'enfant a reçu la lumière.</carte>",
+   "raison": "« Il a été illuminé par lui » : on ne savait pas si « il » était le cierge ou l'enfant."
+  },
+  {
+   "i": 9,
+   "apres": "<p>Ambroise a donc pu dire de Valentinien : « celui que j'allais régénérer, je l'ai perdu ; mais lui n'a pas perdu la grâce qu'il a demandée ». « Régénérer », faire renaître, veut dire ici baptiser. Ambroise n'a pas pu donner le sacrement. Mais l'empereur, dit-il, a reçu la grâce du baptême, parce qu'il l'avait désirée et demandée.</p>",
+   "raison": "C'est ce qu'affirme Ambroise dans son discours (cours 68/06, l. 495-498) ; l'abrégé le donnait en son nom propre."
+  },
+  {
+   "i": 11,
+   "apres": "<p>On a beaucoup parlé des limbes. Des théologiens cherchaient à accorder deux choses. Sans la grâce, nul ne voit Dieu, et tout enfant naît privé de la grâce. Mais le tout-petit n'a commis aucune faute personnelle, et ne peut pas être puni comme un pécheur. Ils ont donc proposé un état intermédiaire.</p>",
+   "raison": "« Cet enfant » n'avait pas d'antécédent ; « personnelle » est dans le cours (68/08, l. 393) et accorde la phrase avec le péché originel."
+  },
+  {
+   "i": 12,
+   "apres": "et l'Église ne l'a jamais définie.</definition>\n<p>Cette hypothèse suppose que l'enfant est mort sans avoir reçu la grâce. Or cela n'est pas certain : Dieu, qui n'est pas lié à ses sacrements, a pu la lui donner par un chemin que l'Église ne connaît pas. C'est ce que l'Église permet d'espérer, et elle confie l'enfant à la miséricorde de Dieu.</p>\n<attention>",
+   "raison": "Degré de certitude du Catéchisme, n. 1261 : l'Église confie l'enfant à Dieu et « permet d'espérer » (cours 68/08, l. 424 et 463)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 2",
+   "obstacle": "« Il compare » : le dernier nom est « le ministre », et non Augustin.",
+   "avant": "Il compare le baptême à la marque du soldat",
+   "apres": "Augustin compare le baptême à la marque du soldat",
+   "source": "reformulation, rien d'ajouté"
+  }
+ ]
+}

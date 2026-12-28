@@ -1,0 +1,29 @@
+{
+ "amender": [
+  {
+   "i": 11,
+   "apres": "Le sacerdoce de l'évêque et du prêtre et celui des fidèles diffèrent par essence, et non seulement par degré : le prêtre n'est pas un baptisé qui aurait reçu davantage, il a reçu un autre pouvoir, comme celui de consacrer l'eucharistie au nom du Christ. Ce pouvoir est au service des fidèles.</carte>",
+   "raison": "« Leur » englobait le diacre, nommé juste avant (cours 67/07, l. 753-754 et 920)."
+  },
+  {
+   "i": 14,
+   "apres": "<td>Il faut distinguer la communion et ce qu'elle donne. Ce qu'elle donne, l'union au Christ et à son Corps, l'Église, est nécessaire à tous. Mais on peut l'avoir avant de communier, car le baptême est tourné vers l'eucharistie et en contient déjà le désir : le bébé baptisé n'est donc privé de rien de ce qui est nécessaire au salut. Communier est commandé, au moins une fois par an, au fidèle qui en a l'âge.</td>",
+   "raison": "« Son Corps » désigne ici l'Église (cours 67/08, l. 229 et 446) ; « privé de rien » disait trop, puisque la communion lui reste à recevoir."
+  }
+ ],
+ "retirer": [
+  {
+   "i": 5,
+   "raison": "Remplacée par l'ajout ci-dessous : l'appui que les luthériens auraient espéré contre le pape n'est pas dans le cours, et la date de 1576 est celle de la réponse."
+  }
+ ],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 2",
+   "obstacle": "« Un témoignage de poids » : la raison de ce poids n'est pas dite ; et 1576 est la date de la réponse, non de la demande.",
+   "avant": "En 1576, des luthériens demandent l'avis du patriarche de Constantinople, séparé de Rome depuis des siècles. Il leur répond que l'Église a reçu des Pères sept mystères.",
+   "apres": "Des luthériens avaient envoyé leur confession de foi au patriarche de Constantinople, séparé de Rome depuis des siècles, et lui avaient demandé son avis. Il leur répond en 1576 que l'Église a reçu des Pères sept mystères, et non deux. Il n'avait aucun intérêt à donner raison à Rome : s'il défend les mêmes sept sacrements, c'est que son Église les tient elle aussi.",
+   "source": "cours 67/03, l. 499-501"
+  }
+ ]
+}
