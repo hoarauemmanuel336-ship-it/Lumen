@@ -1,0 +1,110 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Un bonheur que l'on reçoit » (ligne 127)",
+  "avant": "Mais celles qui conduisent à lui naissent elles-mêmes de la grâce. Dieu nous donne d'agir, et saint Augustin dit qu'en couronnant nos mérites, il couronne ses propres dons.",
+  "apres": "Celles qui conduisent à lui naissent de la grâce, et Dieu a librement promis de les récompenser par la vie éternelle : c'est ce que l'Église appelle leur mérite. Ce mérite est encore un don. Saint Augustin dit qu'en couronnant nos mérites, Dieu couronne ses propres dons.",
+  "raison": "Le texte parle de « nos mérites » sans avoir dit ce qu'est un mérite ni que l'Église l'enseigne. Le lecteur peut croire que les œuvres ne comptent que comme une condition, sans vraie récompense, ce que Trente exclut et que l'abrégé 53 explique.",
+  "source": "Cours 2, leçon 9 (02.txt, ligne 900) ; Trente, session VI, chapitre 16 et canon 32 ; Catéchisme, n. 2006-2009 ; abrégé 53, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2 (ligne 160)",
+  "avant": "Et les œuvres qui conduisent à Dieu, on ne les fait pas sans sa grâce : en les récompensant, il couronne ses propres dons.",
+  "apres": "Dieu récompense pourtant les œuvres faites dans sa grâce, parce qu'il l'a librement promis. Il couronne alors ses propres dons.",
+  "raison": "Même point : le corrigé doit dire sur quoi repose la récompense (une promesse libre, et non une dette).",
+  "source": "Cours 2, leçon 9 ; abrégé 53, leçon 5 (lignes 320 à 325)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, fin de « La croix de chaque jour » (ligne 371)",
+  "avant": "Il est ressuscité, et la croix portée avec lui conduit à la même vie.",
+  "apres": "Il est ressuscité, et la croix portée avec lui conduit à la même vie. Rien ne manque à sa Passion pour nous sauver, mais il veut associer les siens à son offrande : leurs peines, unies aux siennes, portent du fruit pour les autres.",
+  "raison": "Point essentiel qui manque : l'union à l'offrande du Christ. Sans lui, la croix du chrétien se réduit à une endurance personnelle, et la phrase de la ligne 347 (« ce qu'il a fait comme Sauveur n'appartient qu'à lui ») peut faire croire que nos peines n'y ont aucune part.",
+  "source": "Cours 5, leçon 10 (05.txt, ligne 895) ; Colossiens 1:24 ; Catéchisme, n. 618 ; abrégé 49 (triple office), leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Chaque bien à sa place » (ligne 222)",
+  "avant": "Cela se joue dans les petits choix de chaque jour autant que dans les grandes décisions.",
+  "apres": "Une faute plus légère ne rompt pas le lien avec Dieu, mais elle fait dévier. Les grandes décisions fixent le cap, et les petits choix de chaque jour le tiennent ou s'en écartent.",
+  "raison": "« Cela » renvoie au péché grave de la phrase d'avant : le lecteur comprendrait que chaque petit choix peut détourner de Dieu. Le cours distingue le choix qui rompt (mortel) et le désordre moins grave (véniel), puis parle des petits choix.",
+  "source": "Cours 2, leçon 11 (« Se détourner, se tourner » et « La vie ordinaire tournée vers la fin ») ; Catéchisme, n. 1855",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Les pauvres et les riches chez Luc » (ligne 291)",
+  "avant": "Il s'agit de gens qui manquent vraiment du nécessaire, qui ont faim, qui pleurent, que l'on rejette.",
+  "apres": "Il s'agit de gens qui manquent vraiment du nécessaire, qui ont faim, qui pleurent, ou que l'on rejette à cause de Jésus. Dieu ne récompense pas la misère comme un mérite : il prend le parti de ceux qui n'ont d'autre recours que lui.",
+  "raison": "Une condition de l'Évangile est tombée (« à cause du Fils de l'homme »). Et le passage ne dit pas pourquoi ces pauvres réels sont heureux, alors que l'objectif 2 demande de ne pas faire l'éloge de la misère.",
+  "source": "Luc 6:22 ; cours 4, leçon 3 (04.txt, lignes 286 et 288) ; diagramme, « le renversement »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2 (ligne 319)",
+  "avant": "Les miséricordieux, eux, secourent. On pourrait ajouter l'avertissement aux riches chez Luc.",
+  "apres": "Les miséricordieux, eux, secourent. On pourrait ajouter les doux, dont la force se maîtrise sans céder à l'injustice, et l'avertissement aux riches chez Luc.",
+  "raison": "L'objectif et le « Je sais… » portent aussi sur la faiblesse, dont le corrigé ne dit rien.",
+  "source": "Cours 4, leçon 5 (encadré sur la douceur)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, objectif 2 (ligne 259)",
+  "avant": "<li>Expliquer les huit Béatitudes sans faire l'éloge de la misère ni de la faiblesse.</li>",
+  "apres": "<li>Expliquer les Béatitudes sans faire l'éloge de la misère ni de la faiblesse.</li>",
+  "raison": "L'exercice en demande deux, et le « Je sais… » dit déjà « les Béatitudes ».",
+  "source": "Abrégé, lignes 318 et 327",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, encadré sur les commandements (ligne 273)",
+  "avant": "Elles ne remplacent pas non plus les dix autres.",
+  "apres": "Elles ne remplacent pas non plus les dix commandements.",
+  "raison": "« Les dix autres » fait des Béatitudes huit commandements de plus, ce que la phrase d'avant vient de nier.",
+  "source": "Cours 4, leçon 2 ; diagramme, « aucune ne dit “fais” »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le visage du Christ » (ligne 296)",
+  "avant": "il a pleuré sur Jérusalem et devant le tombeau de Lazare",
+  "apres": "il a pleuré sur Jérusalem et sur son ami Lazare",
+  "raison": "Jésus pleure en chemin, avant d'arriver au tombeau : « Alors Jésus pleura » est au verset 35, « Jésus arriva au tombeau » au verset 38.",
+  "source": "Jean 11:34-38",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication de la fin ultime (ligne 844)",
+  "avant": "sans un dernier but, rien ne serait voulu et aucune action ne commencerait.",
+  "apres": "sans un dernier but, rien ne serait voulu et aucune action ne s’achèverait.",
+  "raison": "Chez saint Thomas, sans fin dernière rien n'est désiré et aucune action ne parvient à son terme ; c'est sans première étape que rien ne commencerait. Le cours dit quatre fois « ne s'achèverait ».",
+  "source": "Somme théologique, I-II, q. 1, a. 4 ; cours 2, leçon 2 (02.txt, lignes 132, 135, 173 et 191)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "figure de Luc (ligne 1525)",
+  "avant": "prononcé sur un terrain plat après le choix des Douze (Luc 6:20-26).",
+  "apres": "prononcé sur un terrain plat après le choix des Douze (Luc 6:17-49).",
+  "raison": "La phrase décrit le discours entier et son lieu : le terrain plat est au verset 17, et le discours va jusqu'au verset 49. Les versets 20 à 26 ne donnent que les béatitudes et les malheurs.",
+  "source": "Luc 6:17-49",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Les Béatitudes » (ligne 1707)",
+  "avant": "les ordonnent au Royaume des Cieux.",
+  "apres": "les ordonnent au royaume des Cieux.",
+  "raison": "Lexique de la Chérubin, suivi partout ailleurs dans le diagramme.",
+  "source": "Matthieu 5:3 ; etude-accord-bibles.md, ligne 27",
+  "gravite": "léger"
+ }
+]

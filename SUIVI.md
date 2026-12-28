@@ -139,3 +139,4 @@ FINI : 69-la-confirmation
 FINI : 70-l-eucharistie
 FINI : 71-la-penitence
 FINI : 72-l-onction-des-malades
+posé : 73-l-ordre

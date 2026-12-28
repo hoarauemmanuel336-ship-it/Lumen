@@ -1,0 +1,212 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les divorcés remariés », repère 2016-2023 (l. 348)",
+  "avant": "Dans des cas complexes où elle n'est pas possible, et où le discernement reconnaît une responsabilité diminuée, l'accès aux sacrements peut s'ouvrir, sans rien d'automatique. Rome le confirme en 2023.",
+  "apres": "Dans des cas complexes où elle n'est pas possible, où la nullité du premier mariage n'a pu être obtenue et où le discernement reconnaît une responsabilité diminuée, l'accès aux sacrements peut s'ouvrir, sans rien d'automatique et en évitant le scandale. Rome le confirme en 2023.",
+  "raison": "Deux conditions des critères de Buenos Aires manquent, que les abrégés 70 (l. 280) et 88 (l. 501) donnent.",
+  "source": "Critères de la région de Buenos Aires, n. 6 à 9 (vatican.va) ; abrégés 70 et 88",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (l. 377)",
+  "avant": "dans certains cas complexes, un discernement avec un prêtre puisse ouvrir l'accès aux sacrements.",
+  "apres": "dans certains cas complexes, un discernement avec un prêtre, s'il reconnaît une responsabilité diminuée, puisse ouvrir l'accès aux sacrements.",
+  "raison": "La condition qui fonde l'ouverture manque dans la réponse modèle.",
+  "source": "Cours 5, leçon 11 ; abrégé 70, l. 311",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Sous la violence » (l. 324)",
+  "avant": "Il reste marié, sans être tenu de reprendre la vie commune tant que le danger dure.",
+  "apres": "Son mariage, s'il est valide, demeure, mais rien ne l'oblige à reprendre la vie commune tant que lui ou ses enfants n'y sont pas en sécurité.",
+  "raison": "« Tant que le danger dure » peut faire croire à une victime qu'elle doit rentrer dès une accalmie ou une promesse. Et « il reste marié » suppose le mariage valide, ce que l'abrégé dit partout ailleurs.",
+  "source": "Cours 5, leçon 2 (« si un jour il change vraiment ») ; canon 1153",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « L'enfant, un don » (l. 408)",
+  "avant": "Celle-ci leur demande de ne pas séparer dans leur union le don mutuel et l'ouverture à la vie, et c'est pourquoi elle écarte la contraception. Pour de sérieuses raisons, ils peuvent espacer les naissances en suivant les rythmes naturels de la fécondité.",
+  "apres": "Celle-ci enseigne que le don mutuel et l'ouverture à la vie ne se séparent pas dans leur union. Elle tient donc pour mauvaise en elle-même la contraception, toute action qui vise à rendre cette union inféconde. Pour de sérieuses raisons, ils peuvent espacer les naissances en s'unissant aux jours où la femme n'est pas féconde.",
+  "raison": "« Écarte » laisse croire à une simple préférence ; le mot « contraception » n'est pas défini, et les « rythmes naturels » restent obscurs pour un novice.",
+  "source": "Catéchisme 2370 ; abrégé 88, l. 254-255 ; audio de la paire",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Une clause discutée » (l. 260), Trente",
+  "avant": "celle qui permettrait de se remarier après un adultère : Marc, Luc et Paul ne connaissent aucune exception. Les Églises orthodoxes, elles, admettent un second mariage par indulgence, avec un office marqué par la pénitence.",
+  "apres": "celle qui permettrait de se remarier après un adultère : Marc, Luc et Paul ne connaissent aucune exception. En 1563, le concile de Trente a déclaré que l'Église ne se trompe pas quand elle enseigne, selon l'Évangile et les Apôtres, que l'adultère ne dissout pas le lien. Les Églises orthodoxes, elles, admettent par indulgence un second mariage du vivant du premier conjoint, avec un office marqué par la pénitence.",
+  "raison": "Le degré d'autorité manque : le lecteur ne sait pas sur quoi repose le refus. Et « un second mariage » sans précision peut se lire du veuvage, que l'Église catholique admet aussi.",
+  "source": "Cours 5, leçons 3, 7 et 8 (canon 7 de Trente)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Une clause discutée » (l. 255), le mot porneia",
+  "avant": "Le mot grec est <i>porneia</i>, « inconduite sexuelle ». On en discute depuis l'Antiquité,",
+  "apres": "Le mot grec est <i>porneia</i>, « inconduite sexuelle ». Le traduire par « union illégitime », c'est déjà choisir une lecture. Son sens se discute depuis l'Antiquité,",
+  "raison": "Le verset cité dit « union illégitime » et la phrase d'après « inconduite sexuelle » : sans explication, le lecteur ne comprend pas comment on a pu y lire l'inconduite du conjoint.",
+  "source": "Cours 5, leçon 3 (« Le choix de la traduction est déjà une interprétation »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Devant l'Église » (l. 186), début",
+  "avant": "<p>Pendant longtemps, on a pu se marier en secret.",
+  "apres": "<p>Le mariage chrétien est un acte de l'Église, et il donne aux époux un état de vie, avec des droits et des devoirs. Il se célèbre donc devant elle. L'histoire en montre une autre raison. Pendant longtemps, on a pu se marier en secret.",
+  "raison": "L'objectif 3 demande pourquoi le oui se dit devant l'Église ; la leçon ne donnait que l'abus des mariages secrets, alors que le Catéchisme place d'abord l'acte liturgique et l'état de vie.",
+  "source": "Catéchisme 1631 ; cours 3, leçon 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1 (l. 292)",
+  "avant": "Que manque-t-il, et pourquoi le mariage demande-t-il davantage ?\n<corrige><p>Il manque la durée et le don entier. Cette promesse dépend d'un sentiment et garde une porte de sortie. Dans le mariage, chacun se donne tout entier : un tel don ne se partage pas, c'est l'unité, et il ne se reprend pas, c'est l'indissolubilité. Les sentiments varient, et la volonté peut tenir sa parole avec l'aide de la grâce.</p></corrige>",
+  "apres": "Que manque-t-il ? Et pourquoi ne peut-on pas être l'époux de deux personnes à la fois ?\n<corrige><p>Il manque la durée et le don entier. Cette promesse dépend d'un sentiment et garde une porte de sortie. Dans le mariage, chacun se donne tout entier. Un tel don ne se reprend pas : c'est l'indissolubilité. Il ne se partage pas non plus : c'est l'unité, sans laquelle les époux ne seraient plus égaux, l'un donnant tout et ne recevant qu'une part. La fidélité garde cette parole, de corps et de pensée. Les sentiments varient, et la volonté peut la tenir avec l'aide de la grâce.</p></corrige>",
+  "raison": "L'objectif et le « Je sais… » portent sur l'unité et la fidélité ; la question n'éprouvait que la durée.",
+  "source": "Consigne : chaque objectif éprouvé par son exercice ; cours 4, leçons 4 et 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Un oui libre et entier » (l. 175)",
+  "avant": "Les mots peuvent être prononcés et le consentement être nul, si l'une de ces conditions manque.",
+  "apres": "Les mots peuvent être prononcés et le mariage être nul, si l'une de ces conditions manque.",
+  "raison": "Un empêchement rend le mariage nul, non le consentement, qui peut être vrai.",
+  "source": "Cours 3, leçon 1 ; canon 1107",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Devant l'Église » (l. 186), Trente",
+  "avant": "sans le curé, ou un prêtre autorisé, et sans témoins, le mariage sera nul.",
+  "apres": "le mariage sera nul s'il n'est pas conclu devant le curé, ou un prêtre autorisé, et devant des témoins.",
+  "raison": "La phrase se lisait comme si les deux absences étaient nécessaires. L'une suffit.",
+  "source": "Cours 3, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Quand un seul est catholique » (l. 194)",
+  "avant": "Si l'autre est un chrétien d'une autre confession, l'évêque doit donner sa permission.",
+  "apres": "Si l'autre est un chrétien d'une autre confession, c'est un « mariage mixte », et l'évêque doit donner sa permission.",
+  "raison": "« Mariage mixte » est dans les mots clés sans paraître dans la leçon.",
+  "source": "Cours 3, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau (l. 269)",
+  "avant": "<td>Dans certains cas, en faveur de la foi.</td>",
+  "apres": "<td>Dans certains cas, en faveur de la foi, par le privilège paulin ou par une décision du pape.</td>",
+  "raison": "Seul le privilège paulin est expliqué ensuite : on croirait qu'il est le seul cas. Le pape peut en dissoudre d'autres (privilège pétrinien).",
+  "source": "Cours 5, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, définition (l. 264)",
+  "avant": "mariage valide entre deux baptisés, que les époux ont accompli en s'unissant librement l'un à l'autre après leur consentement.",
+  "apres": "mariage valide entre deux baptisés, que les époux ont accompli, après leur consentement, par l'union librement vécue de leurs corps.",
+  "raison": "« En s'unissant l'un à l'autre » peut se comprendre du consentement lui-même : c'est l'union des corps.",
+  "source": "Canon 1061 ; cours 5, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés (l. 288)",
+  "avant": "Mariage valide entre deux baptisés, que les époux ont accompli en s'unissant librement après leur consentement.",
+  "apres": "Mariage valide entre deux baptisés, que les époux ont accompli, après leur consentement, par l'union librement vécue de leurs corps.",
+  "raison": "Même raison.",
+  "source": "Canon 1061 ; cours 5, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés (l. 289)",
+  "avant": "d'un mariage conclu entre deux non-baptisés,",
+  "apres": "du mariage de deux non-baptisés,",
+  "raison": "« Mariage conclu » vient d'être défini comme celui de deux baptisés.",
+  "source": "Canons 1061 et 1143",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3 (l. 66)",
+  "avant": "le mariage est fait pour être unique, fidèle et sans retour.",
+  "apres": "le mariage est fait pour être unique, fidèle et pour toujours.",
+  "raison": "Un amour « sans retour » se comprend comme un amour qui n'est pas partagé.",
+  "source": "Leçon 1, l. 42",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1 (l. 437)",
+  "avant": "« Nos enfants sont grands. Notre mariage a fait son temps. » Que leur répondez-vous ?",
+  "apres": "« Nos enfants sont grands. Notre mariage a fait son temps. » Que leur répondez-vous, en partant des deux fins du mariage ?",
+  "raison": "L'objectif demande de nommer les deux fins ; la question ne les demandait pas.",
+  "source": "Consigne : chaque objectif éprouvé par son exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "Église domestique, l. 119",
+  "avant": "« Aquilas et Prisca, avec",
+  "apres": "« Aquila et Prisca, avec",
+  "raison": "Erreur 1 du rédacteur, confirmée : la Chérubin écrit « Aquila ».",
+  "source": "1 Corinthiens 16:19 ; audios-a-corriger.md",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "la clause de Matthieu, l. 95",
+  "avant": "Les Pères latins, les grands auteurs chrétiens de l’Occident ancien, y voyaient",
+  "apres": "La plupart des Pères latins, les grands auteurs chrétiens de l’Occident ancien, y voyaient",
+  "raison": "Erreur 2 du rédacteur, confirmée : l'Ambrosiaster tolérait un second mariage ; le cours et le diagramme disent « la plupart ».",
+  "source": "Cours 5, leçons 3 et 6",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "la déclaration de nullité, l. 99",
+  "avant": "et les deux personnes sont libres de se marier.",
+  "apres": "et les deux personnes sont, en règle générale, libres de se marier.",
+  "raison": "Le tribunal peut poser une interdiction particulière ; l'abrégé et le cours gardent la réserve.",
+  "source": "Cours 5, leçon 9 (tableau)",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "diagramme",
+  "ou": "repère « 1439, Florence », l. 1314",
+  "avant": "près d’un siècle avant la Réforme.",
+  "apres": "environ quatre-vingts ans avant la Réforme.",
+  "raison": "Erreur 3 du rédacteur, confirmée : de 1439 à 1517, soixante-dix-huit ans.",
+  "source": "Dates du diagramme et de la Réforme (1517)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:74",
+  "ou": "cours 5, leçon 11, « Les débats », l. 6426",
+  "avant": "Ils admettent ensuite que, dans des cas complexes où elle n’est pas possible et où un discernement a établi une responsabilité diminuée, l’exhortation ouvre la possibilité d’accéder aux sacrements de la réconciliation et de l’eucharistie.",
+  "apres": "Ils admettent ensuite que, dans des cas complexes où elle n’est pas possible, où la nullité du premier mariage n’a pu être obtenue et où un discernement a établi une responsabilité diminuée, l’exhortation ouvre la possibilité d’accéder aux sacrements de la réconciliation et de l’eucharistie. Ils écartent l’idée d’un accès sans restriction et demandent d’éviter le scandale et la confusion sur l’indissolubilité.",
+  "raison": "Le cours perd des conditions du texte des évêques, que les abrégés 70 et 88 donnent.",
+  "source": "Critères de la région de Buenos Aires, n. 5 à 9 (vatican.va)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:74",
+  "ou": "cours 5, leçon 2, exemple, l. 5396",
+  "avant": "Elle ne commet aucune faute : la séparation est permise, et parfois nécessaire. Elle reste pourtant",
+  "apres": "Elle ne commet aucune faute : la séparation est permise, et parfois nécessaire. Elle peut partir aussitôt, et demander l’aide d’un proche, d’un médecin, d’une association ou de la police. Elle reste pourtant",
+  "raison": "Suggestion du rédacteur, retenue : une lectrice concernée doit savoir qu'elle n'attend aucune permission et où s'adresser.",
+  "source": "Canon 1153 § 1 ; abrégé 88, l. 492",
+  "gravite": "léger"
+ }
+]

@@ -1,0 +1,227 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une marque et une grâce », dernier paragraphe",
+  "avant": "Il n'a plus le droit de célébrer. Pourtant, auprès d'un mourant, il peut encore donner l'absolution.",
+  "apres": "Il n'a plus le droit de célébrer. S'il confessait, son absolution serait même nulle, car il y faut, en plus de l'ordination, une permission de l'Église qu'il a perdue. Auprès d'un mourant, pourtant, il peut encore absoudre.",
+  "raison": "Condition perdue : la leçon apprend qu'un acte interdit reste réel, et le lecteur en conclut que toute absolution d'un prêtre renvoyé est valide. Hors du danger de mort, elle est nulle.",
+  "source": "Cours 5, leçon 11 (lignes 969-970 et 1002) ; canons 966, 976 et 292 ; abrégé 56, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2",
+  "avant": "En danger de mort, elle lui permet d'user de ce qu'il n'a jamais cessé d'être.",
+  "apres": "En danger de mort, elle lui permet d'user de ce qu'il n'a jamais cessé d'être. Hors de ce danger, son absolution serait nulle, faute de cette permission.",
+  "raison": "Même condition, là où le lecteur l'applique.",
+  "source": "Cours 5, leçon 11 (lignes 969-970) ; canon 976",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, définition du magistère ordinaire et universel",
+  "avant": "quand ils s'accordent à présenter une doctrine comme s'imposant de manière absolue.",
+  "apres": "quand ils s'accordent à présenter une doctrine de foi ou de mœurs comme s'imposant de manière absolue.",
+  "raison": "Une des conditions de Lumen gentium 25 manque ; l'abrégé 03 la donne.",
+  "source": "Lumen gentium 25 ; cours 8, leçon 7 ; abrégé 03, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "quand ils s'accordent à présenter une doctrine comme s'imposant absolument.",
+  "apres": "quand ils s'accordent à présenter une doctrine de foi ou de mœurs comme s'imposant absolument.",
+  "raison": "Même condition dans le glossaire.",
+  "source": "Lumen gentium 25 ; cours 8, leçon 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Et les femmes diacres ? »",
+  "avant": "<p>Le principal argument contre est l'unité du sacrement : le diaconat est un degré du même ordre que le sacerdoce.</p>",
+  "apres": "<p>L'un des principaux arguments contre est l'unité du sacrement : le diaconat est un degré du même ordre que le sacerdoce.</p>",
+  "raison": "Les cours et le diagramme disent « l'un des principaux arguments » : l'abrégé en fait le premier et presque le seul, alors que l'histoire des diaconesses compte aussi.",
+  "source": "Cours 4, leçon 11 (lignes 962 et 1003) ; diagramme, section des diaconesses",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, attention de « Quand le ministre est indigne »",
+  "avant": "Quand un prêtre a commis un abus, les victimes ont droit à la justice, et couvrir sa faute par solidarité entre prêtres trahit leur fraternité.",
+  "apres": "Quand un prêtre a commis un abus, les victimes ont droit à la vérité et à la justice. Couvrir sa faute par solidarité entre prêtres les blesse encore, et trahit la fraternité que donne l'ordination.",
+  "raison": "« Leur fraternité » peut renvoyer aux victimes, et le tort semble fait d'abord aux prêtres. La personne blessée passe en premier.",
+  "source": "Cours 3, attention sur la fraternité sacerdotale (ligne 677)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3",
+  "avant": "pour lui, le ministre exerce une charge confiée par la communauté ; pour l'Église catholique, il a reçu du Christ un sacrement.",
+  "apres": "pour lui, le ministre exerce une charge voulue par Dieu et confiée par la communauté ; pour l'Église catholique, il a reçu du Christ un sacrement.",
+  "raison": "Beaucoup de protestants, les luthériens d'abord, tiennent le ministère pour institué par Dieu : l'ami ne se reconnaîtrait pas dans une simple délégation.",
+  "source": "Abrégé 57, leçon 2 (ministère « voulu par Dieu ») ; cours 1, leçon 10, premier attention",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, repère 1520",
+  "avant": "Martin Luther tient tous les baptisés pour prêtres au même titre.",
+  "apres": "Martin Luther tient tous les baptisés pour prêtres au même titre, et refuse à l'ordre le nom de sacrement.",
+  "raison": "Sans ce refus, on ne comprend pas pourquoi Trente définit, au repère suivant, que l'ordre est un vrai sacrement.",
+  "source": "Cours 1, leçon 10, L'essentiel ; diagramme, repère 1520",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Un geste et une prière », dernier paragraphe",
+  "avant": "En 1947, Pie XII a tranché : l'imposition des mains est la seule matière.",
+  "apres": "En 1947, Pie XII a tranché, sans rejuger les ordinations d'autrefois : aux trois degrés, l'imposition des mains est la seule matière.",
+  "raison": "Condition perdue : Pie XII dispose pour l'avenir, et sa décision ne permet pas de tenir pour nulles des ordinations anciennes. Elle vaut pour les trois degrés.",
+  "source": "Cours 5, leçon 2 (« La décision de Pie XII ») ; Sacramentum ordinis 4 à 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, définition « Matière et forme »",
+  "avant": "et la forme est la prière consécratoire propre à chaque degré.</definition>",
+  "apres": "et la forme est la prière consécratoire propre à chaque degré, dont quelques paroles, dites essentielles, sont exigées pour la validité.</definition>",
+  "raison": "Le tableau « Nulle ou interdite » parle des « paroles essentielles de la prière » sans qu'on les ait présentées.",
+  "source": "Cours 5, leçons 2 et 3 ; diagramme, épiclèse",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, énoncé",
+  "avant": "au XVIIe siècle, un homme est ordonné prêtre dans l'Église d'Angleterre selon son rituel.",
+  "apres": "vers 1600, un homme est ordonné prêtre dans l'Église d'Angleterre selon son rituel.",
+  "raison": "En 1662, ce rituel a reçu des mots qui nomment la charge conférée. Après cette date, Léon XIII répond surtout que l'ajout venait trop tard ; le corrigé, qui parle du seul rite, vaut sans détour pour la période d'avant.",
+  "source": "Cours 5, leçon 12 (« Le défaut de forme »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des deux disciplines",
+  "avant": "<tr><td>Peut-on ordonner prêtre un homme marié ?</td><td>Non, sauf exception.</td><td>Oui.</td></tr>",
+  "apres": "<tr><td>Peut-on ordonner prêtre un homme marié ?</td><td>Non, sauf exception.</td><td>Oui, dans presque toutes.</td></tr>",
+  "raison": "Deux grandes Églises catholiques d'Inde, la syro-malabare et la syro-malankare, ont pour règle le célibat des prêtres.",
+  "source": "National Catholic Register, article sur l'autorisation des prêtres orientaux mariés en Amérique du Nord (2014)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés, « Continence »",
+  "avant": "Abstention de relations sexuelles, demandée autrefois en Occident aux hommes mariés qu'on ordonnait.",
+  "apres": "Abstention de relations sexuelles. L'Occident la demandait autrefois aux hommes mariés qu'il ordonnait.",
+  "raison": "La leçon emploie aussi le mot pour aujourd'hui (« la continence parfaite, et donc le célibat ») : la définition ne peut pas le réserver au passé.",
+  "source": "Presbyterorum ordinis 16, cité dans la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, repère 1976",
+  "avant": "Des communautés chrétiennes, dont une partie des anglicans, commencent à ordonner des femmes.",
+  "apres": "Des communautés protestantes ont déjà des femmes pasteurs, et une partie des anglicans commence à ordonner des femmes prêtres.",
+  "raison": "Les communautés issues de la Réforme en avaient depuis longtemps ; c'est chez les anglicans que cela commence dans les années 1970.",
+  "source": "Cours 8, leçon 4 (ligne 301)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "histoire du célibat, « L'Évangile et saint Paul »",
+  "avant": "à cause du royaume des cieux. Qui peut comprendre",
+  "apres": "à cause du royaume des Cieux. Qui peut comprendre",
+  "raison": "Confirmée : graphie de la Chérubin et du site.",
+  "source": "Chérubin, Matthieu 19:12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Le choix des Douze »",
+  "avant": "en choisit douze, qu’il nomma apôtres",
+  "apres": "en choisit douze, qu’il nomma Apôtres",
+  "raison": "Confirmée : graphie de la Chérubin et du site.",
+  "source": "Chérubin, Luc 6:13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "santé du candidat",
+  "avant": "L’Ancienne Alliance exigeait des prêtres",
+  "apres": "L’ancienne Alliance exigeait des prêtres",
+  "raison": "Confirmée : « l'ancienne Alliance » sur le site.",
+  "source": "cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:73",
+  "ou": "cours 1, bilan, titre d'exercice",
+  "avant": "L’Ancienne Alliance en cinq phrases",
+  "apres": "L’ancienne Alliance en cinq phrases",
+  "raison": "Confirmée : « l'ancienne Alliance » sur le site.",
+  "source": "cours.md, même section",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:73",
+  "ou": "cours 6, leçon 8, à retenir",
+  "avant": "L’Ancienne Alliance demandait aux prêtres",
+  "apres": "L’ancienne Alliance demandait aux prêtres",
+  "raison": "Confirmée : « l'ancienne Alliance » sur le site.",
+  "source": "cours.md, même section",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:73",
+  "ou": "cours 6, leçon 8, L'essentiel",
+  "avant": "L’Ancienne Alliance exigeait des prêtres",
+  "apres": "L’ancienne Alliance exigeait des prêtres",
+  "raison": "Confirmée : « l'ancienne Alliance » sur le site.",
+  "source": "cours.md, même section",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:73",
+  "ou": "cours 5, leçon 3",
+  "avant": "le Christ a donné aux apôtres des compagnons",
+  "apres": "le Christ a donné aux Apôtres des compagnons",
+  "raison": "Confirmée : il s'agit des Douze.",
+  "source": "cours.md, même section",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:73",
+  "ou": "cours 5, leçon 3",
+  "avant": "l’Esprit même qui a fait des apôtres les fondateurs des Églises",
+  "apres": "l’Esprit même qui a fait des Apôtres les fondateurs des Églises",
+  "raison": "Confirmée : il s'agit des Douze.",
+  "source": "cours.md, même section",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:73",
+  "ou": "cours 8, leçon 1, L'essentiel",
+  "avant": "douze hommes qu’il a nommés apôtres",
+  "apres": "douze hommes qu’il a nommés Apôtres",
+  "raison": "Confirmée : reprise de Luc 6:13.",
+  "source": "Chérubin, Luc 6:13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:73",
+  "ou": "cours 8, leçon 3, question d'ouverture",
+  "avant": "Pourquoi aucun concile ne s’est-il prononcé sur l’ordination des femmes avant le vingtième siècle ?",
+  "apres": "Pourquoi aucun concile œcuménique n’a-t-il défini que le sacerdoce est réservé aux hommes ?",
+  "raison": "Confirmée : la question laisse croire qu'un concile l'a fait au XXe siècle. La rédaction proposée évite aussi « jamais prononcé sur l'ordination des femmes », trop large.",
+  "source": "Cours 8, leçon 3, premier paragraphe et L'essentiel",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:73",
+  "ou": "cours 7, leçon 4, « La discipline des Églises orientales aujourd'hui »",
+  "avant": "en pleine communion avec le pape, suivent cette discipline : Église gréco-catholique ukrainienne",
+  "apres": "en pleine communion avec le pape, suivent presque toutes cette discipline : Église gréco-catholique ukrainienne",
+  "raison": "Les Églises syro-malabare et syro-malankare, en Inde, ont pour règle le célibat des prêtres.",
+  "source": "National Catholic Register (2014), comme plus haut",
+  "gravite": "léger"
+ }
+]
