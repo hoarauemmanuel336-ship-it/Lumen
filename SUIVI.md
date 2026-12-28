@@ -12,3 +12,4 @@ posé : 15-la-royaute
 posé : 14-la-genese
 posé : 13-des-deux-royaumes-au-temps-de-jesus
 posé : 11-le-texte-les-langues-et-les-versions
+posé : 12-interpreter-l-ecriture
