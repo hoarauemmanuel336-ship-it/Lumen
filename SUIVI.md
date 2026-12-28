@@ -10,6 +10,6 @@ posé : 14-de-l-exode-au-deuteronome
 posé : 11-l-inspiration-la-verite-et-le-canon
 posé : 15-la-royaute
 posé : 14-la-genese
-posé : 13-des-deux-royaumes-au-temps-de-jesus
 posé : 11-le-texte-les-langues-et-les-versions
 posé : 12-interpreter-l-ecriture
+posé : 13-des-deux-royaumes-au-temps-de-jesus

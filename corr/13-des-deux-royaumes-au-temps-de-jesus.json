@@ -1,163 +1,19 @@
 [
  {
   "cible": "abrege",
-  "ou": "leçon 9, L'an 70, attention",
-  "avant": " En 2025, le pape Léon XIV a redit que l'Église ne tolère pas l'antisémitisme et qu'elle le combat.",
-  "apres": " Le Concile déplore aussi toute manifestation d'antisémitisme.",
-  "raison": "La phrase sur Léon XIV n'est pas dans les cours et n'a été lue qu'à travers un outil qui résume. Nostra aetate 4, déjà cité, dit la même chose avec plus d'autorité et soutient le corrigé « Parler juste ».",
-  "source": "Nostra aetate 4 (vatican.va) ; CONSIGNE.md",
-  "gravite": "grave"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 2, Jérémie et la fin du royaume, 1er paragraphe",
-  "avant": "Babylone et ses alliés abattent l'Assyrie. En 605, elle bat l'Égypte et soumet Juda. Jérémie prêche alors à la porte du Temple :",
-  "apres": "Vers 608, Jérémie prêche à la porte du Temple :",
-  "raison": "Le sermon du Temple date du début du règne de Joïaqim, en 609 ou 608, avant la domination de Babylone. L'abrégé le place après 605.",
-  "source": "Jérémie 26:1 ; 06.txt l. 1419 et 1455",
-  "gravite": "grave"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 2, Jérémie et la fin du royaume, 1er paragraphe",
-  "avant": "puis venir se dire sauvé. Il conseille de se soumettre à Babylone, dont Dieu se sert pour un temps : la révolte perdrait la ville. On le traite en traître,",
-  "apres": "puis venir se dire sauvé. Babylone et ses alliés ont alors abattu l'Assyrie. En 605, Babylone bat aussi l'Égypte, puis soumet Juda. Jérémie conseille d'accepter cette domination, dont Dieu se sert pour un temps : la révolte perdrait la ville. On le traite en traître,",
-  "raison": "Suite de la correction précédente : 605 reprend sa place, et « Il » désigne clairement Jérémie.",
-  "source": "06.txt l. 1319-1323, 1354 et 1419",
-  "gravite": "grave"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 4, Les épouses étrangères, 2e paragraphe",
-  "avant": "Le critère n'était pas le sang, puisque l'étranger qui s'attachait au Seigneur était accueilli.",
-  "apres": "Le livre parle de la « descendance sainte » mêlée aux autres peuples : il entend par là le peuple consacré à Dieu, et non une race, puisque l'étranger qui s'attachait au Seigneur était accueilli.",
-  "raison": "Le lecteur qui ouvre Esdras 9 y lit « la descendance sainte s'est mêlée aux peuples des pays » (« race sainte » dans d'autres Bibles). Dire que le critère n'est pas le sang sans parler de ce verset paraît le cacher.",
-  "source": "Esdras 9:2 et 6:21 ; 08.txt, leçon 8, « Ce que la mesure veut sauver » et corrigé « Une question de race ? »",
-  "gravite": "important"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 4, Les épouses étrangères, 3e paragraphe",
-  "avant": "Malachie défend l'épouse délaissée.",
-  "apres": "Malachie, qui blâme lui aussi ces unions, défend l'épouse répudiée.",
-  "raison": "Malachie condamne les mariages avec « la fille d'un dieu étranger » trois versets avant de défendre la femme de la jeunesse : il n'est pas simplement une voix contraire à celle d'Esdras.",
-  "source": "Malachie 2:11 et 2:14-16",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 4, exercice « Lire une page difficile », corrigé",
-  "avant": "et l'étranger qui adorait le Seigneur était accueilli. Ruth, une étrangère, est l'ancêtre de David. L'Église lit cette mesure comme une étape, et saint Paul demande de ne pas renvoyer un conjoint non croyant.",
-  "apres": "et l'étranger qui adorait le Seigneur était accueilli. La « descendance sainte » du livre d'Esdras est le peuple consacré à Dieu. Ruth, une étrangère, est l'ancêtre de David. Quant à approuver, l'Église lit cette mesure comme une étape provisoire et ne la donne pas en modèle : saint Paul demande de ne pas renvoyer un conjoint non croyant qui accepte de rester.",
-  "raison": "L'ami dit deux choses : raciste, et « ta Bible l'approuve ». Le corrigé ne répondait pas à la seconde, et la condition de saint Paul (« qu'elle consente à vivre avec lui ») avait disparu.",
-  "source": "1 Corinthiens 7:12-13 ; Dei Verbum 15 ; 08.txt, leçon 8, « Lire cette page dans la foi de l'Église »",
-  "gravite": "important"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 2, Achaz et le signe de l'Emmanuel",
-  "avant": "Beaucoup d'exégètes catholiques tiennent ensemble deux sens. Le signe concerne Achaz, puisqu'il porte sur la survie de sa dynastie menacée, et il s'ouvre sur un accomplissement plus grand.",
-  "apres": "Beaucoup d'exégètes catholiques tiennent ensemble deux sens. Pour Achaz, un enfant va naître, et avant qu'il sache choisir le bien, le pays des deux rois ennemis sera abandonné : la dynastie de David survivra. Ce premier sens s'ouvre sur un accomplissement plus grand, voulu par l'Esprit Saint.",
-  "raison": "L'abrégé dit que le signe concerne Achaz sans dire comment. Le lecteur qui ouvre Isaïe 7 lit deux versets plus loin l'annonce pour les deux rois et ne sait qu'en faire.",
-  "source": "Isaïe 7:16 ; 06.txt l. 789, 836 et encadré de la leçon 9",
-  "gravite": "important"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 2, Achaz et le signe de l'Emmanuel",
-  "avant": "Dieu en donne un malgré lui à la maison de David :",
-  "apres": "Dieu en donne un quand même à la maison de David :",
-  "raison": "« Malgré lui » peut se lire comme si Dieu agissait à contrecœur.",
-  "source": "Isaïe 7:13-14",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 2, tableau, Ézékias",
-  "avant": "En 701, l'Assyrien Sennachérib prend les villes de Juda et menace Jérusalem ; Ézékias prie.",
-  "apres": "En 701, l'Assyrien Sennachérib prend les villes de Juda. Ézékias paie un lourd tribut, puis, quand on exige aussi Jérusalem, il prie.",
-  "raison": "Le corrigé « Deux rois devant la peur » parle de « calculs politiques » que la leçon ne raconte pas, et le livre des Rois dit le tribut payé avec l'or du Temple.",
-  "source": "2 Rois 18:13-17 ; 06.txt l. 1064 et 1080",
-  "gravite": "important"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 2, exercice « Deux rois devant la peur », corrigé",
-  "avant": "Ézékias a commencé lui aussi par des calculs politiques, puis il se tourne vers Dieu, et la ville est épargnée.",
-  "apres": "Ézékias a d'abord compté sur l'Égypte et payé un tribut, puis il se tourne vers Dieu, et la ville est épargnée.",
-  "raison": "Dire les calculs plutôt que les évoquer.",
-  "source": "2 Rois 18:14-16 ; 06.txt l. 1060-1064 et 1111",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
   "ou": "leçon 2, Jérémie et la fin du royaume, 3e paragraphe",
-  "avant": "Au milieu du désastre, Jérémie achète un champ, parce que le peuple reviendra. Et il annonce",
-  "apres": "Pendant le siège, Jérémie avait acheté un champ, signe que le peuple reviendrait. Il avait aussi annoncé",
-  "raison": "Placé après l'incendie du Temple, l'achat paraît postérieur à la chute.",
-  "source": "Jérémie 32:1-15 ; plan, 7.3",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 6, Le grand prêtre et le Sanhédrin, attention",
-  "avant": "Les péchés de tous les hommes en sont la cause la plus profonde (n. 598).",
-  "apres": "Elle ajoute que tous les pécheurs en furent les auteurs, et que les chrétiens en portent la responsabilité la plus grave (n. 598).",
-  "raison": "Le n. 598 ne s'arrête pas à « tous les hommes » : il impute aux chrétiens la responsabilité la plus grave, eux qui ont trop souvent accablé les seuls Juifs. C'est le point qui interdit d'accuser les autres.",
-  "source": "Catéchisme, n. 598 (vatican.va) ; 11.txt l. 285",
-  "gravite": "important"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 6, exercice « Comprendre un procès », corrigé",
-  "avant": "L'Église refuse d'accuser tous les Juifs, d'alors ou d'aujourd'hui, et ajoute que ce sont nos péchés à tous qui l'ont conduit à la croix.",
-  "apres": "L'Église refuse d'accuser tous les Juifs d'alors ou ceux d'aujourd'hui. Elle enseigne que nos péchés à tous l'ont conduit à la croix, et d'abord ceux des chrétiens.",
-  "raison": "Même raison.",
-  "source": "Catéchisme, n. 597-598",
-  "gravite": "important"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 9, L'an 70, attention",
-  "avant": "Des auteurs chrétiens anciens ont présenté cette ruine",
-  "apres": "Beaucoup d'auteurs chrétiens anciens ont présenté cette ruine",
-  "raison": "Le cours dit « beaucoup » : « des » atténue ce que l'Église a dû rectifier.",
-  "source": "11.txt l. 1153",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 8, commencer",
-  "avant": "{Matthieu 23:3|Donc, tout ce qu’ils peuvent vous dire, faites-le et observez-le}. Il faut donc regarder de plus près.",
-  "apres": "{Matthieu 23:3|Donc, tout ce qu’ils peuvent vous dire, faites-le et observez-le}, même s'il ajoute de ne pas imiter leurs actes. Il faut regarder de plus près.",
-  "raison": "Le verset continue par « mais n'agissez pas d'après leurs actes ». Coupé là sans le dire, il paraît approuver sans réserve, et le lecteur verra la suite.",
-  "source": "Matthieu 23:3",
-  "gravite": "important"
- },
- {
-  "cible": "abrege",
-  "ou": "bilan, exercice « Une seule histoire », corrigé",
-  "avant": "Il croyait à la résurrection comme les pharisiens.",
-  "apres": "Il enseignait la résurrection, comme les pharisiens.",
-  "raison": "Jésus enseigne et confirme cette doctrine ; dire qu'il « croyait » le met au rang d'un simple croyant.",
-  "source": "Catéchisme, n. 575 ; 10.txt l. 164",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 4, Le Temple rebâti, 1er paragraphe",
-  "avant": "Zorobabel, un descendant de David nommé gouverneur, et le grand prêtre Josué relèvent l'autel, puis le chantier s'arrête, faute de moyens et à cause des voisins. En 520, deux prophètes le relancent. Aggée demande : {Aggée 1:4|Est-il temps pour vous d’habiter vos maisons lambrissées, quand cette maison est en ruines ?} Zacharie rassure Zorobabel,",
-  "apres": "Zorobabel, petit-fils du roi Joachin et donc descendant de David, est nommé gouverneur. Lui et le grand prêtre Josué relèvent l'autel, puis le chantier s'arrête, faute de moyens et à cause des voisins. En 520, deux prophètes, Aggée et Zacharie, le relancent. Zacharie rassure Zorobabel,",
-  "raison": "Le bilan « Suivre la lampe » demande de savoir que Zorobabel est le petit-fils de Joachin, ce que la leçon ne dit pas. Coupe : le verset d'Aggée 1:4, un second suffit.",
-  "source": "08.txt, leçon 3, L'essentiel ; diagramme",
+  "avant": "signe que le peuple reviendrait. Et il annonce",
+  "apres": "signe que le peuple reviendrait. Il avait aussi annoncé",
+  "raison": "Accord avec la correction déjà posée : le champ et l'annonce précèdent tous deux la chute.",
+  "source": "Jérémie 31-32",
   "gravite": "léger"
  },
  {
   "cible": "abrege",
   "ou": "leçon 1, Élie, 3e paragraphe, coupe",
-  "avant": " Après lui, son disciple Élisée multiplie les miracles de bonté, jusqu'à guérir de la lèpre un général ennemi, Naaman.",
+  "avant": " Après Élie, son disciple Élisée multiplie les miracles de bonté, jusqu'à guérir de la lèpre un général ennemi, Naaman.",
   "apres": "",
-  "raison": "Coupe : Élisée n'est repris que pour Jéhu, dans l'encadré, où il est présenté en un mot. De plus « lui » renvoyait au roi, nommé juste avant.",
+  "raison": "Coupe : Élisée n'est repris que pour Jéhu, dans l'encadré, où il est présenté en un mot.",
   "source": "plan, 6.6",
   "gravite": "léger"
  },
@@ -168,87 +24,6 @@
   "apres": "et Jéhu, le chef de l'armée que le prophète Élisée, disciple d'Élie, fait oindre roi,",
   "raison": "Suite de la coupe précédente.",
   "source": "2 Rois 9:1-6",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 2, Une lampe à Jérusalem",
-  "avant": "Dieu laisse une tribu à son petit-fils,",
-  "apres": "Dieu laisse une tribu au petit-fils de David,",
-  "raison": "« Son » peut se rapporter à Dieu.",
-  "source": "1 Rois 11:36",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 2, coupe",
-  "avant": "D'autres peuples ont aussi parlé de ces rois. Sennachérib a fait graver qu'il avait enfermé Ézékias dans Jérusalem « comme un oiseau en cage », sans prétendre avoir pris la ville. De tels textes, assyriens et babyloniens, accrochent la suite des règnes à notre calendrier, à un ou deux ans près ; quelques dates restent discutées.",
-  "apres": "Des textes assyriens et babyloniens, qui nomment plusieurs de ces rois, rattachent la suite des règnes à notre calendrier, à un ou deux ans près ; quelques dates restent discutées.",
-  "raison": "Coupe : l'inscription est un détail d'érudition. Le degré de certitude des dates reste.",
-  "source": "06.txt, leçon 2",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 3, cartes, coupe",
-  "avant": "<carte titre=\"Les idoles s'éloignent\">Après le retour, le peuple rassemblé autour du Temple ne revient plus à ses idoles d'autrefois.</carte>\n",
-  "apres": "",
-  "raison": "Coupe : la clarté nouvelle de la foi en un seul Dieu vient d'être expliquée avec le second Isaïe, et aucun exercice ne demande cette carte.",
-  "source": "07.txt, leçon 12",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 4, Des murs et un livre, coupe",
-  "avant": " Les prophètes veillent à ce que le culte ne se vide pas : Malachie rappelle aux prêtres qu'ils doivent aussi enseigner.",
-  "apres": "",
-  "raison": "Coupe : cas secondaire, que rien ne reprend ensuite.",
-  "source": "08.txt, leçon 11",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 5, Le Temple purifié, coupe",
-  "avant": "\n<verifie>Pourquoi la prière de Judas suppose-t-elle la foi en la résurrection ?<reponse>S'il n'attendait rien pour ces hommes après la mort, il serait inutile de prier pour eux. Le texte le dit lui-même : il pensait à la résurrection.</reponse></verifie>",
-  "apres": "",
-  "raison": "Coupe : la question redouble le paragraphe et le corrigé « Deux fidélités ».",
-  "source": "2 Maccabées 12:43-46",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 5, Des libérateurs aux rois, coupe",
-  "avant": " L'un de ses rois fit crucifier huit cents opposants juifs.",
-  "apres": "",
-  "raison": "Coupe : détail cru, sans suite dans la leçon.",
-  "source": "09.txt, leçon 10",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 6, Un pays partagé",
-  "avant": "Jésus est donc galiléen, sujet d'Antipas, et il est arrêté en Judée, que Pilate gouverne. Pilate l'envoie donc un moment à Hérode Antipas, le fils d'Hérode le Grand, venu pour la fête.",
-  "apres": "Jésus est un Galiléen, sujet d'Antipas, arrêté en Judée, que Pilate gouverne. C'est pourquoi Pilate l'envoie un moment à Antipas, venu pour la fête.",
-  "raison": "Coupe : deux « donc » de suite et une parenté déjà dite par le tableau.",
-  "source": "Luc 23:6-7",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 8, Les Samaritains, coupe",
-  "avant": " Il donne un Samaritain pour modèle à qui veut aimer son prochain. Ses disciples seront ses témoins jusqu'en Samarie.",
-  "apres": " Il donne un Samaritain pour modèle à qui veut aimer son prochain.",
-  "raison": "Coupe : troisième exemple, non repris dans l'exercice.",
-  "source": "10.txt, leçon 9",
-  "gravite": "léger"
- },
- {
-  "cible": "abrege",
-  "ou": "leçon 9, Jean le Baptiste, coupe",
-  "avant": "Jean ressemble par certains traits aux gens de Qumrân, mais aucun texte ne dit qu'il soit venu de chez eux. Jésus reconnaît en lui",
-  "apres": "Jésus reconnaît en lui",
-  "raison": "Coupe : question de spécialistes, qui reste au cours.",
-  "source": "10.txt, leçon 11",
   "gravite": "léger"
  },
  {
@@ -309,7 +84,7 @@
   "cible": "abrege",
   "ou": "leçon 8, Les Samaritains, coupe",
   "avant": " La rupture fut lente. Au retour d'exil, Zorobabel refuse leur aide pour le Temple. Ils bâtissent ensuite leur propre sanctuaire,",
-  "apres": " La rupture fut lente. Après l'exil, ils bâtissent leur propre sanctuaire,",
+  "apres": " La rupture fut lente. Après l'exil, les Samaritains bâtissent leur propre sanctuaire,",
   "raison": "Coupe d'une étape secondaire. Esdras 4 parle d'ailleurs des « adversaires de Juda », sans les nommer Samaritains.",
   "source": "08.txt, leçon 9 ; Esdras 4:1-3",
   "gravite": "léger"
