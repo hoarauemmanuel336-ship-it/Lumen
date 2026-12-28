@@ -30,3 +30,4 @@ FINI : 15-apres-l-exil
 posé : 18-luc
 posé : 19-romains-et-galates
 posé : 20-les-epitres-catholiques
+posé : 17-ceux-du-temps-babylonien
