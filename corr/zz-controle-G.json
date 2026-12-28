@@ -1,0 +1,259 @@
+[
+ {
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, L'essentiel",
+  "avant": "Il est de foi que le Christ n'a jamais péché ; qu'il ne pouvait pas pécher est une doctrine proche de la foi, parce que ses actes sont ceux du Fils de Dieu.",
+  "apres": "Il est de foi que le Christ n'a jamais péché. Il ne pouvait pas non plus pécher, parce que ses actes sont ceux du Fils de Dieu : cette doctrine est proche de la foi.",
+  "raison": "Raccord : le « parce que » expliquait le degré d'autorité au lieu de l'impossibilité de pécher.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, mot clé « Impeccabilité »",
+  "avant": "que le Christ, Fils de Dieu en personne, ne pouvait pas pécher est une doctrine proche de la foi.",
+  "apres": "celle du Christ, Fils de Dieu en personne, est une doctrine proche de la foi.",
+  "raison": "Phrase lourde ; tournure du cours 45.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:47-les-debuts-et-le-royaume",
+  "ou": "les tentations, explication de la tentation du Christ",
+  "avant": "Il est de foi que le Christ n’a jamais péché ; qu’il ne pouvait pas pécher est une doctrine proche de la foi, que l’Église a toujours tenue, parce que ses actes humains sont ceux du Fils de Dieu.",
+  "apres": "Il est de foi que le Christ n’a jamais péché. Il ne pouvait pas non plus pécher, parce que ses actes humains sont ceux du Fils de Dieu : cette doctrine, que l’Église a toujours tenue, est proche de la foi.",
+  "raison": "Raccord : le « parce que » expliquait le degré d'autorité au lieu de l'impossibilité de pécher.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 5, leçon 12, « Vérifiez »",
+  "avant": "toutes deux promettent le royaume des cieux.",
+  "apres": "toutes deux promettent le royaume des Cieux.",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:51",
+  "ou": "cours 6, leçon 5, « Vérifiez »",
+  "avant": "(le royaume des cieux, la consolation,",
+  "apres": "(le royaume des Cieux, la consolation,",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:53",
+  "ou": "cours 6, leçon 2",
+  "avant": "Les Béatitudes elles-mêmes répondent : le Royaume des cieux,",
+  "apres": "Les Béatitudes elles-mêmes répondent : le royaume des Cieux,",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:54",
+  "ou": "cours 6, leçon 4",
+  "avant": "Jésus compare le royaume des cieux à un champ",
+  "apres": "Jésus compare le royaume des Cieux à un champ",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:56",
+  "ou": "cours 2, leçon 11, texte et corrigé (deux endroits)",
+  "avant": "établi portier du royaume des cieux,",
+  "apres": "établi portier du royaume des Cieux,",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:57",
+  "ou": "cours 1, leçon 8, « Vérifiez »",
+  "avant": "renoncer au mariage à cause du royaume des cieux.",
+  "apres": "renoncer au mariage à cause du royaume des Cieux.",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:57",
+  "ou": "cours 4, leçon 5, description",
+  "avant": "Le célibat embrassé à cause du royaume des cieux :",
+  "apres": "Le célibat embrassé à cause du royaume des Cieux :",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:57",
+  "ou": "cours 4, leçon 5, « Vérifiez »",
+  "avant": "rendus tels eux-mêmes à cause du royaume des cieux.",
+  "apres": "rendus tels eux-mêmes à cause du royaume des Cieux.",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:57",
+  "ou": "cours 4, leçon 5, définition",
+  "avant": "le consacré, à cause du royaume des cieux, renonce",
+  "apres": "le consacré, à cause du royaume des Cieux, renonce",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:57",
+  "ou": "cours 4, leçon 5, mot clé",
+  "avant": "renonce au mariage, à cause du royaume des cieux, et",
+  "apres": "renonce au mariage, à cause du royaume des Cieux, et",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:50-la-resurrection-et-la-gloire",
+  "ou": "figure des quatre hypothèses, phrase d'ouverture",
+  "avant": "Dès le premier siècle, et surtout depuis deux cents ans, on cherche à expliquer",
+  "apres": "Dès le premier siècle, et surtout depuis deux cents ans, on a cherché à expliquer",
+  "raison": "Accord du temps : « dès… on cherche » ne se dit pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:50-la-resurrection-et-la-gloire",
+  "ou": "« Pâques », fête annuelle",
+  "avant": "célèbrent le même dimanche ; la règle qui s’est imposée ensuite retient celui qui suit",
+  "apres": "célèbrent le même dimanche, et la règle qui s’est imposée ensuite retient celui qui suit",
+  "raison": "Deux points-virgules de suite dans la même phrase.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 1, leçon 10, « La grâce sanctifiante »",
+  "avant": "tant que l'homme ne la perd pas par le péché grave.",
+  "apres": "tant que l'homme ne la perd pas par le péché mortel.",
+  "raison": "Même erreur que celle corrigée dans le diagramme du thème : ce qui fait perdre la grâce est le péché mortel, avec ses trois conditions ; le cours 10 le dit lui-même.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 1, leçon 5, « Vérifiez »",
+  "avant": "s'il a perdu la grâce par le péché grave,",
+  "apres": "s'il a perdu la grâce par le péché mortel,",
+  "raison": "Même erreur que celle corrigée dans le diagramme du thème : ce qui fait perdre la grâce est le péché mortel, avec ses trois conditions ; le cours 10 le dit lui-même.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:55",
+  "ou": "cours 3, leçon 7, L'essentiel",
+  "avant": "elle vise la conversion du pécheur, qui reste un frère à regagner, et la protection de la communauté.",
+  "apres": "elle vise la protection de la communauté et la conversion du pécheur, qui reste un frère à regagner.",
+  "raison": "Raccord : « à regagner, et la protection » se lisait comme un second complément de « regagner ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:55-les-notes-de-l-eglise",
+  "ou": "« La sainteté vient du Christ »",
+  "avant": "elle est médicinale, et vise la conversion du pécheur, qui reste un frère à regagner, et la protection de la communauté.",
+  "apres": "elle est médicinale, et vise la protection de la communauté et la conversion du pécheur, qui reste un frère à regagner.",
+  "raison": "Même raccord.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:55-les-notes-de-l-eglise",
+  "ou": "« L'erreur du groupe séparé »",
+  "avant": "Saint Augustin lui répond que sa preuve ne tient pas au sens d’un mot : ce sont les promesses de Dieu dans l’Écriture qui montrent l’Église répandue parmi toutes les nations.",
+  "apres": "Saint Augustin lui répond qu’il n’appuie pas sa preuve sur le sens d’un mot : ce sont les promesses de Dieu dans l’Écriture qui montrent l’Église répandue parmi toutes les nations.",
+  "raison": "« Sa preuve » pouvait se lire comme celle de Vincentius ; le cours dit que c'est celle d'Augustin (Lettre 93, 7, 23).",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme:58-l-eglise-et-le-salut",
+  "ou": "figure des cercles, volet « De corps, non de cœur »",
+  "avant": "mais il a perdu la charité. L’est-il encore « pleinement » ? Les théologiens en discutent, et le concile n’a pas tranché ce mot.",
+  "apres": "mais il a perdu la charité. Les théologiens discutent pour savoir s’il l’est encore « pleinement », et le concile n’a pas tranché.",
+  "raison": "Raccord : « L'est-il » suivait « il a perdu la charité » et se comprenait mal ; « trancher ce mot » est obscur.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 1, leçon 11, corrigé sur les Maccabées",
+  "avant": "Tertullien, Cyrille de Jérusalem, Augustin en témoignent.",
+  "apres": "Tertullien, les catéchèses attribuées à Cyrille de Jérusalem et Augustin en témoignent.",
+  "raison": "Même attribution discutée que dans le repère et l'autre corrigé de la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:59",
+  "ou": "cours 5, leçon 6, ouverture",
+  "avant": "les évêques de l'Empire qui protestent risquent la déposition ou l'exil, comme le patriarche Germain.",
+  "apres": "les évêques de l'Empire qui protestent risquent l'exil ou la perte de leur charge, comme le patriarche Germain.",
+  "raison": "Accord avec la leçon 5 corrigée, où Germain « doit quitter sa charge ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 1, leçon 10, « Vérifiez »",
+  "avant": "Combien de fois la mère de Jésus paraît-elle dans l'évangile selon Jean,",
+  "apres": "Combien de fois la mère de Jésus intervient-elle dans l'évangile selon Jean,",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 1, leçon 10, L'essentiel",
+  "avant": "la mère de Jésus paraît deux fois, à Cana et à la croix, et n'est jamais nommée autrement.",
+  "apres": "la mère de Jésus n'intervient que deux fois, à Cana et à la croix, et Jean ne l'appelle jamais Marie.",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon. « Jamais nommée autrement » était faux : Jean dit aussi « sa mère ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:60-marie-mere-de-dieu",
+  "ou": "Cana et la croix",
+  "avant": "la mère de Jésus paraît deux fois, au premier signe de Cana et à la croix,",
+  "apres": "la mère de Jésus n’intervient que deux fois, au premier signe de Cana et à la croix,",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:62",
+  "ou": "cours 3, leçon 1, exercice « Cana et la croix », énoncé",
+  "avant": "où paraît la mère de Jésus ont en commun",
+  "apres": "où intervient la mère de Jésus ont en commun",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:62",
+  "ou": "cours 3, leçon 1, exercice « Cana et la croix », corrigé",
+  "avant": "Marie ne paraît dans l'évangile de Jean qu'à Cana et au pied de la croix.",
+  "apres": "Marie n'intervient dans l'évangile de Jean qu'à Cana et au pied de la croix.",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 4, leçon 1, « Le degré d'autorité »",
+  "avant": "C'est donc un dogme, l'un des quatre dogmes sur Marie, même sans définition à part.",
+  "apres": "La virginité perpétuelle est donc l'un des quatre dogmes sur Marie, même si elle n'a pas reçu de définition à part.",
+  "raison": "Le dogme est la virginité perpétuelle, alors que « c' » renvoyait aux seuls deux derniers moments ; « dogme » était répété.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:62",
+  "ou": "cours 1, leçon 9",
+  "avant": "Préservée de tout péché dès sa conception, sans aucun péché personnel,",
+  "apres": "Préservée du péché originel dès sa conception, sans aucun péché personnel,",
+  "raison": "Même erreur que celle corrigée dans le diagramme du thème : le dogme de 1854 porte sur le péché originel.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:62",
+  "ou": "cours 4, leçon 7, corrigé sur les deux solennités",
+  "avant": "a préservée de tout péché dès le premier instant.",
+  "apres": "a préservée du péché originel dès le premier instant.",
+  "raison": "Même erreur que celle corrigée dans le diagramme du thème : le dogme de 1854 porte sur le péché originel.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 10, leçon 4, le ciboire",
+  "avant": "Son intérieur est doré, comme celui du calice,",
+  "apres": "Son intérieur est d'ordinaire doré, comme celui du calice,",
+  "raison": "Même nuance que pour le calice (Présentation générale du Missel romain, n. 328 : « ordinairement »).",
+  "gravite": "léger"
+ }
+]

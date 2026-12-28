@@ -1,0 +1,202 @@
+[
+ {
+  "cible": "cours:65",
+  "ou": "cours 4, leçon 1, le jeûne du Carême",
+  "avant": "en qui s'accomplissent ceux de Moïse et d'Élie",
+  "apres": "en qui s'accomplissent les quarante jours de Moïse et d'Élie",
+  "raison": "Élie marche quarante jours, nourri par l'ange ; le texte ne parle pas de jeûne. Même correction que dans le thème 82.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:65",
+  "ou": "cours 4, leçon 6, corrigé",
+  "avant": "sont précisément ceux dont le jeûne de quarante jours est lié à une rencontre avec Dieu sur la montagne",
+  "apres": "sont précisément ceux dont les quarante jours sont liés à une rencontre avec Dieu sur la montagne",
+  "raison": "Même raison.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:66",
+  "ou": "cours 3, leçon 7, L'essentiel",
+  "avant": "dont le patriarche porte le titre de Bagdad des Chaldéens et réside dans cette ville",
+  "apres": "dont le patriarche porte le titre de « patriarche de Bagdad des Chaldéens » et réside dans cette ville",
+  "raison": "« Le titre de Bagdad » ne se dit pas : le titre est « patriarche de Bagdad des Chaldéens », comme à la leçon 4.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:67",
+  "ou": "cours 3, leçon 5, corrigé",
+  "avant": "là où les apôtres envoyés par Jésus",
+  "apres": "là où les Apôtres envoyés par Jésus",
+  "raison": "Ce sont les Douze (Marc 6:7-13).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:71",
+  "ou": "cours 4, leçon 1, corrigé",
+  "avant": "il a donné à ses apôtres le pouvoir",
+  "apres": "il a donné à ses Apôtres le pouvoir",
+  "raison": "Ce sont les Douze ; même règle que dans les thèmes 68, 73 et 80.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:70-l-eucharistie",
+  "ou": "« Les sacrifices de l'ancienne Alliance »",
+  "avant": "Les sacrifices de l’Ancienne Alliance</span>",
+  "apres": "Les sacrifices de l’ancienne Alliance</span>",
+  "raison": "Graphie du site, corrigée dans le thème 73 et restée ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:74",
+  "ou": "cours 2, leçon 1, Cana",
+  "avant": "L'Ancienne Alliance est ainsi accomplie",
+  "apres": "L'ancienne Alliance est ainsi accomplie",
+  "raison": "Même raison ; le même paragraphe écrit « l'ancienne Alliance » deux phrases plus haut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:71-la-penitence",
+  "ou": "le secret, martyrs du sceau",
+  "avant": "selon une tradition ancienne dont les historiens discutent la part, et saint Jean Sarkander",
+  "apres": "selon une tradition ancienne que les historiens discutent, et saint Jean Sarkander",
+  "raison": "« Dont les historiens discutent la part » n'a pas de sens hors du cours, qui dit la part de quoi.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:79",
+  "ou": "cours 6, leçon 10, « L'enseignement de l'Église »",
+  "avant": "<p>En 2018, la Congrégation a complété cette réponse. Quand les médecins sont certains, autant que la médecine peut l'être, que l'utérus ne pourra plus jamais porter un enfant jusqu'à ce qu'il soit viable, il est permis de le retirer : la procréation n'étant plus possible, ce n'est pas une stérilisation. Un risque, même grave, ne suffit pas. Les époux restent libres de choisir une autre voie, comme de s'unir seulement dans les périodes infertiles.</p>",
+  "apres": "<p>En 2018, la Congrégation a complété cette réponse, qui garde toute sa valeur, pour un cas différent. L'état de l'utérus est irréversible, et les médecins ont acquis la certitude la plus haute que la médecine puisse donner : toute grossesse finirait par une fausse couche avant que l'enfant soit viable. Il est alors permis de retirer l'utérus : la procréation n'étant plus possible, ce n'est pas une stérilisation. Un risque pour une future grossesse, petit ou grand, ne suffit pas. La Congrégation ne dit pas que cette opération soit toujours la meilleure décision. Les époux, en parlant avec les médecins et leur guide spirituel, peuvent choisir une autre voie, comme de s'unir seulement dans les périodes infertiles ou de garder la continence complète.</p>",
+  "raison": "Texte de la réponse du 10 décembre 2018 et de sa note lu en entier sur le site du Saint-Siège : le fond était juste ; manquaient l'état irréversible, la fausse couche certaine, la continence et le conseil du guide spirituel, et « un risque, même grave » pouvait se lire contre le danger grave et présent, que la réponse de 1993 admet.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:79",
+  "ou": "cours 6, leçon 10, frise",
+  "avant": "La Congrégation pour la doctrine de la foi admet l'ablation d'un utérus qui ne pourra plus jamais mener une grossesse jusqu'à la viabilité de l'enfant.",
+  "apres": "La Congrégation pour la doctrine de la foi admet l'ablation d'un utérus quand les médecins ont la certitude qu'il ne pourra plus jamais porter un enfant jusqu'à ce qu'il soit viable.",
+  "raison": "La certitude des médecins est la condition même de la réponse.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 5, leçon 7, Attention",
+  "avant": "« la loi ancienne est imparfaite »",
+  "apres": "« la Loi ancienne est imparfaite »",
+  "raison": "Même majuscule que partout ailleurs dans le cours.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 12",
+  "avant": "et, si l'on n'est pas responsable de son erreur, l'on ne pèche pas, car",
+  "apres": "et, si l'on n'est pas responsable de son erreur, on ne pèche pas, car",
+  "raison": "« L'on » deux fois dans la même proposition.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 2, première forme",
+  "avant": "et rien de ce qu'on leur avait appris ne leur faisait soupçonner leurs mains",
+  "apres": "et rien, dans ce qu'on leur avait appris, ne faisait soupçonner leurs mains",
+  "raison": "Trois « leur » dans la même proposition.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 2, corrigé",
+  "avant": "comme pour les médecins de Vienne avant 1847, qui ne pouvaient pas soupçonner la contagion par les mains",
+  "apres": "comme pour les médecins de Vienne avant 1847, à qui rien, dans l'enseignement reçu, ne faisait soupçonner la contagion par les mains",
+  "raison": "La correction faite dans la leçon et dans le dernier Vérifiez manquait dans le corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, description",
+  "avant": "et pourquoi cette source d'erreur rassemble toutes les autres.",
+  "apres": "et comment cette source d'erreur nourrit souvent les autres.",
+  "raison": "L'affirmation que la leçon et L'essentiel nuancent restait dans la description.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, objectif",
+  "avant": "Montrer pourquoi on peut voir dans cette source d'erreur la plus profonde, et",
+  "apres": "Montrer pourquoi on peut tenir cette source d'erreur pour la plus profonde, et",
+  "raison": "La phrase se lisait de travers.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, Je sais",
+  "avant": "Je sais montrer pourquoi on peut voir dans cette source d'erreur la plus profonde, et",
+  "apres": "Je sais montrer pourquoi on peut tenir cette source d'erreur pour la plus profonde, et",
+  "raison": "Même raison.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, Vérifiez",
+  "avant": "Dans toutes, il y a un cœur qui ne se tourne pas vers Dieu et n'aime pas assez.",
+  "apres": "Dans tous ces cas, il y a un cœur qui ne se tourne pas vers Dieu et n'aime pas assez.",
+  "raison": "« Dans toutes » contredisait l'exception que la correction vient d'ajouter.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, corrigé « La racine commune »",
+  "avant": "Dans tous les cas, la source d'erreur a une racine dans un cœur",
+  "apres": "Dans chacun de ces cas, la source d'erreur a une racine dans un cœur",
+  "raison": "Même exception : celui qui ne pouvait pas savoir.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:82",
+  "ou": "cours 9, leçon 7, L'essentiel",
+  "avant": "et Élie a marché quarante jours vers l'Horeb avec la force d'un seul repas ;",
+  "apres": "et Élie a marché quarante jours vers l'Horeb, fortifié par la nourriture de l'ange ;",
+  "raison": "Élie mange deux fois avant de partir (1 Rois 19:6-8).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:83-le-peche",
+  "ou": "figure des trois conditions, case du péché véniel",
+  "avant": "il blesse la charité sans la détruire ; ou aucune faute, si la connaissance ou la liberté manque tout à fait",
+  "apres": "il blesse la charité sans la détruire ; si la connaissance ou la liberté manque tout à fait, il n’y a pas de faute",
+  "raison": "« Il blesse… ou aucune faute » ne se construit pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, Les causes dans la société",
+  "avant": "le sens de Dieu s'efface, et le sens du péché avec lui, sans qu'ils disparaissent jamais tout à fait : le péché",
+  "apres": "le sens de Dieu s'affaiblit, et le sens du péché avec lui, sans que ni l'un ni l'autre disparaisse tout à fait : le péché",
+  "raison": "« S'efface… sans disparaître » se contredit ; le diagramme dit « s'affaiblit ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, description",
+  "avant": "Ce que Pie XII appelait en 1946 le plus grand péché du monde moderne, les causes",
+  "apres": "Ce que Pie XII tenait, en 1946, pour le plus grand péché peut-être du monde moderne, les causes",
+  "raison": "Le « peut-être » de Pie XII manquait encore ici.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, La parole de Pie XII",
+  "avant": "Pie XII y voit un péché, et le plus grand.",
+  "apres": "Pie XII y voit un péché, et peut-être le plus grand.",
+  "raison": "Même raison.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, mot clé",
+  "avant": "Pie XII y voyait en 1946 le plus grand péché du monde moderne.</mot>",
+  "apres": "Pie XII y voyait, en 1946, peut-être le plus grand péché du monde moderne.</mot>",
+  "raison": "Même raison ; la définition de la leçon le dit déjà.",
+  "gravite": "léger"
+ }
+]

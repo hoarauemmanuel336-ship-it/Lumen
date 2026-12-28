@@ -1,0 +1,178 @@
+[
+ {
+  "cible": "cours:41",
+  "ou": "cours 2, leçon 10, « Une faute commise par un premier père »",
+  "avant": "se trouve en chacun comme lui étant propre. Ce n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré.",
+  "apres": "se trouve en chacun comme lui étant propre. Le refus du polygénisme n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré.",
+  "raison": "La correction posée se rattachait à la phrase d'avant, qui parle du péché originel transmis à tous : le lecteur pouvait comprendre que cette transmission n'est pas de foi, alors que le concile de Trente l'a définie.",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme:38-la-creation",
+  "ou": "« Humani generis » et le polygénisme",
+  "avant": "transmis à tous. Ce n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré.",
+  "apres": "transmis à tous. Cette interdiction n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré.",
+  "raison": "Même équivoque : « ce » peut désigner le péché originel transmis à tous, qui est de foi.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:32",
+  "ou": "cours 3, leçon 12, corrigé sur le jugement de l'Église",
+  "avant": "la liberté réduite à l'absence de contrainte, le salut réservé aux élus, et le refus de son jugement",
+  "apres": "la liberté réduite à l'absence de contrainte, l'idée que le Christ n'est mort que pour les élus, et le refus de son jugement",
+  "raison": "Même contresens que dans la leçon 2, resté ici : l'Église n'a pas condamné l'idée que seuls les élus sont sauvés, mais celle que le Christ n'est mort que pour eux (cinquième proposition, 1653).",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:32",
+  "ou": "cours 3, leçon 12, corrigé qui résume le cours",
+  "avant": "si bien que la grâce efficace est irrésistible et le salut réservé aux élus (",
+  "apres": "si bien que la grâce efficace est irrésistible, et il restreint aux élus la portée de la mort du Christ (",
+  "raison": "Même raison ; ce sont les mots du corrigé de la leçon 2.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 3, leçon 2, « Un repère donné par les Évangiles »",
+  "avant": "Les deux Évangiles qui racontent l'enfance de Jésus sont indépendants l'un de l'autre : ils ne racontent pas les mêmes épisodes, et aucun ne copie l'autre. Ils s'accordent",
+  "apres": "Les deux Évangiles qui racontent l'enfance de Jésus ne rapportent pas les mêmes épisodes, et la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre. Ils s'accordent",
+  "raison": "La nuance posée dans les cours 44 et 46 manquait ici : l'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes. Le cours 5, leçon 4, du même thème dit que certains pensent que Luc a connu Matthieu.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 3, leçon 2, corrigé « Le bon Hérode »",
+  "avant": "Les deux récits de l'enfance, indépendants l'un de l'autre, s'accordent",
+  "apres": "Les deux récits de l'enfance, très différents l'un de l'autre, s'accordent",
+  "raison": "Même raison.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 1, « Ce que les deux récits disent ensemble »",
+  "avant": "Ils puisent donc à deux traditions distinctes.",
+  "apres": "Ils puisent donc sans doute à deux traditions distinctes.",
+  "raison": "La phrase d'avant est maintenant nuancée ; la conclusion doit l'être aussi, comme dans le corrigé de la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 7, leçon 1, corrigé des trois scènes",
+  "avant": "« D'Égypte, j'ai appelé mon fils » (Matthieu 2:15).",
+  "apres": "« D'Égypte, j'ai appelé mon fils » (Osée 11:1, cité en Matthieu 2:15).",
+  "raison": "L'exercice demande la parole des prophètes : la correction posée avait fait disparaître Osée du corrigé, alors que la scène suivante renvoie à Jérémie 31:15.",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme:46-les-mysteres-de-l-enfance-et-de-la-vie-cachee",
+  "ou": "carte « Joseph, époux de Marie et père selon la loi »",
+  "avant": "Joseph, homme juste, décide de la renvoyer en secret, jusqu'à ce que l'ange lui parle.",
+  "apres": "Joseph, homme juste, décide de la renvoyer en secret ; averti en songe par l'ange, il la prend chez lui.",
+  "raison": "« Décide… jusqu'à ce que » ne s'accorde pas : avec le verbe de la Chérubin, la fin de la phrase devait changer.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:43-jesus-dans-l-histoire-et-ses-titres",
+  "ou": "carte « Le 25 décembre »",
+  "avant": "On l'explique souvent aujourd'hui par un calcul :",
+  "apres": "On explique souvent aujourd'hui la date romaine par un calcul :",
+  "raison": "Après « l'Orient fêtait la naissance le 6 janvier », « l' » semblait désigner la naissance ou le 6 janvier.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:37-la-trinite-a-l-oeuvre",
+  "ou": "explication de l'oraison",
+  "avant": "et se conclut en passant par le Christ. La première, la collecte, le fait ainsi : «",
+  "apres": "et se conclut en passant par le Christ. La première oraison de la messe, la collecte, se termine ainsi : «",
+  "raison": "« La première » n'avait pas d'antécédent : le texte ne parle que de « l'oraison », au singulier.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:45",
+  "ou": "cours 7, leçon 4, corrigé de « L'échelle d'Augustin »",
+  "avant": "elle est une doctrine proche de la foi, que l'Église a toujours tenue, tandis que",
+  "apres": "elle est proche de la foi, et l'Église l'a toujours tenue, tandis que",
+  "raison": "Le sujet est déjà « cette doctrine » : « cette doctrine… est une doctrine ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:42",
+  "ou": "cours 5, leçon 1, « Ce que la parole de Joseph apprend »",
+  "avant": "Joseph a mis plus de vingt ans à pouvoir dire sa phrase.",
+  "apres": "Joseph a mis près de quarante ans à pouvoir dire sa phrase.",
+  "raison": "Même erreur, restée dans la leçon : « sa phrase » est Genèse 50:20, dite après la mort de Jacob.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:38",
+  "ou": "cours 8, leçon 8, « Pour commencer »",
+  "avant": "Son catéchisme lui dit que Dieu a façonné l'homme avec la poussière de l'humus et lui a insufflé",
+  "apres": "Son catéchisme lui dit que Dieu a façonné l'homme avec la poussière du sol et lui a insufflé",
+  "raison": "Correction inutile, retirée : la phrase rapporte ce que dit le catéchisme d'un étudiant de 1950, non le verset de la Chérubin, cité plus bas dans la leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 1, L'essentiel sur Jean 1:1",
+  "avant": "Traduire « le Verbe était un dieu » méconnaît",
+  "apres": "Traduire « la Parole était un dieu » méconnaît",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:44",
+  "ou": "cours 1, exercice « Un dieu ? »",
+  "avant": "une traduction qui porte « le Verbe était un dieu »",
+  "apres": "une traduction qui porte « la Parole était un dieu »",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:35",
+  "ou": "exercice « L'article de Jean 1:1 »",
+  "avant": "traduit Jean 1:1 par « et le Verbe était un dieu »",
+  "apres": "traduit Jean 1:1 par « et la Parole était un dieu »",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:35",
+  "ou": "cours 4, objectifs de la leçon sur Jean 1:1",
+  "avant": "réfuter la traduction « le Verbe était un dieu »",
+  "apres": "réfuter la traduction « la Parole était un dieu »",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:35",
+  "ou": "cours 4, L'essentiel de la leçon sur Jean 1:1",
+  "avant": "Traduire « le Verbe était un dieu » contredit",
+  "apres": "Traduire « la Parole était un dieu » contredit",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:41",
+  "ou": "cours 1, présentation",
+  "avant": "comment l'homme, créé dans l'amitié de Dieu, l'a perdue",
+  "apres": "comment l'homme, établi dans l'amitié de Dieu, l'a perdue",
+  "raison": "Accord avec les corrections du thème 40 : le concile de Trente dit « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée, et le cours 40 auquel ce passage renvoie l'explique.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:41",
+  "ou": "cours 2, leçon 1, prérequis",
+  "avant": "Savoir que l'homme fut créé dans la sainteté et la justice originelles",
+  "apres": "Savoir que l'homme fut établi dans la sainteté et la justice originelles",
+  "raison": "Accord avec les corrections du thème 40 : le concile de Trente dit « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée, et le cours 40 auquel ce passage renvoie l'explique.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:41",
+  "ou": "cours 4, leçon 5",
+  "avant": "Le premier homme avait été créé dans l'amitié de Dieu",
+  "apres": "Le premier homme avait été établi dans l'amitié de Dieu",
+  "raison": "Accord avec les corrections du thème 40 : le concile de Trente dit « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée, et le cours 40 auquel ce passage renvoie l'explique.",
+  "gravite": "léger"
+ }
+]
