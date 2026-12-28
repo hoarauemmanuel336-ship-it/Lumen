@@ -171,3 +171,4 @@ posé : 95-l-ascese-et-le-combat-spirituel
 posé : 96-les-etapes-de-la-vie-spirituelle
 posé : 97-le-desert-l-orient-et-saint-benoit
 posé : 99-la-catechese
+posé : 100-la-theologie-pastorale
