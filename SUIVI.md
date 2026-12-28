@@ -169,3 +169,4 @@ NOTE 98 : ne pas suivre le point 1 de erreurs-98-le-droit (modification du Code 
 posé : 93-la-communaute-politique-la-culture-et-la-paix
 posé : 95-l-ascese-et-le-combat-spirituel
 posé : 96-les-etapes-de-la-vie-spirituelle
+posé : 97-le-desert-l-orient-et-saint-benoit
