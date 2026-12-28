@@ -1,0 +1,390 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Devant les lois contre la vie », après les cartes",
+  "avant": "<p>Ce vote ne choisit pas un moindre mal.",
+  "apres": "<p>Juger ces lois et ces actes n'est pas condamner les personnes. À celles qui ont avorté, saint Jean-Paul II demande de ne pas renoncer à l'espérance, car le Père de toute miséricorde les attend (n. 99).</p>\n<p>Le vote du parlementaire ne choisit pas un moindre mal.",
+  "raison": "La leçon parle de l'avortement sans un mot pour les femmes qui l'ont vécu. La consigne demande l'enseignement, puis le respect et la miséricorde.",
+  "source": "Evangelium vitae 99, déjà cité dans les mêmes termes dans 86-le-cinquieme-commandement (ligne 162)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau « Ce que chaque loi demande », troisième ligne",
+  "avant": "<td>Contraire à la loi de Dieu : elle commande le mal</td>",
+  "apres": "<td>Contraire à la loi de Dieu : elle commande le mal, ou défend ce que Dieu commande</td>",
+  "raison": "L'exemple donné juste après, les Apôtres à qui l'on interdit d'annoncer le Christ, est une loi qui défend un bien commandé par Dieu : la ligne ne le couvrait pas.",
+  "source": "cours 9, leçon 1, « À retenir » : « Quand elle commande ce que Dieu défend, ou défend ce que Dieu commande »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Pas par moi »",
+  "avant": "La résistance par les armes n'est qu'un recours extrême, soumis à cinq conditions qui doivent toutes être réunies (<i>Catéchisme</i>, n. 2243).",
+  "apres": "La résistance par les armes n'est qu'un recours extrême, permis seulement si cinq conditions sont réunies (<i>Catéchisme</i>, n. 2243) : des violations certaines, graves et prolongées des droits fondamentaux, tous les autres recours épuisés, l'assurance de ne pas provoquer de désordres pires, un espoir fondé de réussir, et aucune meilleure solution à prévoir.",
+  "raison": "Dire qu'il y a cinq conditions sans les donner laisse le lecteur les imaginer, sur un sujet où elles sont tout l'enseignement.",
+  "source": "Catéchisme, n. 2243 ; cours 9, leçon 5 (09.txt, ligne 481) ; diagramme, « résistance armée »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des préceptes, « Faire pénitence »",
+  "avant": "Les autres vendredis, sauf quand une solennité y tombe, s'abstenir de viande ou faire une autre pénitence, selon ce que permettent les évêques du pays. Tout le carême est aussi un temps de pénitence.",
+  "apres": "Les autres vendredis, sauf quand une solennité y tombe, s'abstenir de viande, ou faire une autre pénitence si les évêques du pays le permettent. En France, ce choix vaut hors du carême ; les vendredis de carême, on s'abstient de viande si on le peut.",
+  "raison": "Le tableau laisse croire qu'en France on peut choisir une autre pénitence aussi les vendredis de carême. La phrase retirée sur le carême fait place à la règle.",
+  "source": "Canons 1251 et 1253 ; décret des évêques de France, repris par le diocèse de Paris (dioceseparis.fr/le-jeune) ; cours 65, 04.txt, ligne 465 ; abrégé 65-l-annee-liturgique, ligne 266",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Sainte, et pourtant imparfaite »",
+  "avant": "La Loi a gardé Israël, l'a instruit et l'a préparé, surtout par des promesses terrestres et par la crainte, comme on conduit un enfant.",
+  "apres": "La Loi a gardé Israël, l'a instruit et l'a préparé. Selon saint Thomas, elle le conduisait surtout par des promesses terrestres et par la crainte, comme on conduit un enfant. Elle commandait pourtant déjà l'amour : {Deutéronome 6:5|Tu aimeras le Seigneur, ton Dieu, de tout ton cœur, de toute ton âme et de toute ta force.}",
+  "raison": "C'est un jugement de saint Thomas, donné ici comme un fait. Seul, il laisse croire que la Loi ignorait l'amour, contresens que le cours écarte et qui peut blesser un lecteur juif.",
+  "source": "I-II, q. 99, a. 6 ; cours 5, leçon 3 (« Attention » sur l'amour de Dieu et du prochain) et leçon 7 (05.txt, lignes 667 à 670)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Sainte, et pourtant imparfaite »",
+  "avant": "voilà ce que je fais.} La Loi fait connaître le péché",
+  "apres": "voilà ce que je fais.} Saint Augustin y a lu aussi le combat du chrétien. La Loi fait connaître le péché",
+  "raison": "Le « je » de Romains 7 a deux lectures dans la tradition ; l'abrégé n'en donne qu'une, comme si elle était certaine.",
+  "source": "cours 5, leçon 9, L'essentiel (05.txt, ligne 889)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": "Beaucoup de préceptes mêlent ainsi une exigence qui reste et une forme liée à un temps.",
+  "apres": "Beaucoup de préceptes mêlent ainsi une exigence qui reste et une forme liée à un temps. Dans celui du sabbat, consacrer un jour à Dieu demeure ; le septième jour a laissé la place au dimanche.",
+  "raison": "La leçon dit que les dix commandements demeurent. Le lecteur demandera aussitôt pourquoi le sabbat n'est plus gardé le samedi : c'est l'exception que le cours explique.",
+  "source": "cours 3, leçon 7, L'essentiel ; cours 5, 05.txt, lignes 273 et 301 ; Catéchisme, n. 2175-2176",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré sur les rites",
+  "avant": "n'a jamais été révoquée (n. 121)",
+  "apres": "n'a jamais été révoquée (<i>Catéchisme</i>, n. 121)",
+  "raison": "Le numéro suit la mention du concile de Florence : on ne sait pas de quel texte il vient.",
+  "source": "Catéchisme, n. 121",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel",
+  "avant": "<li>Les paroles de l'Évangile et les sacrements viennent en second, pour disposer à cette grâce et apprendre à en vivre.</li>",
+  "apres": "<li>Les paroles de l'Évangile et les sacrements viennent en second : ils disposent à cette grâce et apprennent à en vivre, et les sacrements la donnent.</li>",
+  "raison": "Dans cette ligne, lue seule, les sacrements ne font que préparer à la grâce. Ils la donnent.",
+  "source": "cours 6, leçon 4, « À retenir » et L'essentiel",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Une lumière qui peut se voiler »",
+  "avant": "sont connus de tous et ne s'effacent jamais du cœur.",
+  "apres": "sont connus de tous et ne s'effacent jamais du cœur, même si la passion peut empêcher de les appliquer à un acte.",
+  "raison": "Condition de saint Thomas perdue : le principe demeure en général, il peut manquer dans un acte particulier.",
+  "source": "I-II, q. 94, a. 6 ; cours 4, leçon 9, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Dieu commande-t-il sans raison ? »",
+  "avant": "Un dialogue de Platon pose une question redoutable.",
+  "apres": "Une question redoutable remonte à un dialogue de Platon.",
+  "raison": "Platon parle du pieux et des dieux ; la question sur le bien et Dieu en est la transposition.",
+  "source": "diagramme, dilemme d'Euthyphron : « Transposée à la morale »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, carte « La loi humaine »",
+  "avant": "Celle que des hommes portent pour une communauté, à partir de la loi naturelle : les lois des États et celles de l'Église.",
+  "apres": "Celle que des hommes portent pour une communauté. Les lois des États se tirent de la loi naturelle ; celles de l'Église précisent aussi la loi révélée.",
+  "raison": "Les préceptes de l'Église (messe, confession, communion pascale) ne se tirent pas de la seule loi naturelle : ils fixent la forme de ce que le Christ demande.",
+  "source": "cours 7, leçons 3, 7 et 8 ; leçon 5 de l'abrégé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 1",
+  "avant": "L'Église et l'État précisent ce que cette loi laisse ouvert,",
+  "apres": "L'Église et l'État précisent ce que la loi de Dieu laisse ouvert,",
+  "raison": "« Cette loi » désigne la loi naturelle, ce qui ne suffit pas pour l'Église.",
+  "source": "la même que pour la carte de la leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, L'exercice 1, question",
+  "avant": "Quel élément de la définition manque dans chaque cas ? Un conseil municipal",
+  "apres": "Quel élément de la définition manque dans chaque cas ? Un tyran interdit la couleur bleue, parce qu'elle lui déplaît. Un conseil municipal",
+  "raison": "L'objectif et le « Je sais… » portent sur les quatre éléments ; l'exercice n'en éprouvait que trois.",
+  "source": "leçon 1, objectif 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": "<corrige><p>La mesure du conseil sert",
+  "apres": "<corrige><p>L'interdit du tyran n'a pas de raison : c'est un caprice. La mesure du conseil sert",
+  "raison": "Suite de la correction de la question.",
+  "source": "leçon 1, tableau",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, question",
+  "avant": "Quel nom porte la part de l'homme ?",
+  "apres": "Quel nom porte la part de l'homme ? Quelles autres lois viennent de la même source ?",
+  "raison": "Le « Je sais… » demande de situer les autres lois ; le corrigé le fait, la question ne le demandait pas.",
+  "source": "leçon 1, objectif 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « À retenir »",
+  "avant": "\n<retenir>Une loi juste ordonne les actes à un bien, comme on ordonne un chemin vers un but. Elle s'adresse à quelqu'un qui peut la comprendre et la suivre librement.</retenir>",
+  "apres": "",
+  "raison": "À enlever : l'encadré redit la définition avec une image floue et n'ajoute rien à L'essentiel qui suit. La place compense les ajouts.",
+  "source": "CONSIGNE, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 2, question",
+  "avant": "Quelles sont ses deux erreurs ?",
+  "apres": "Quelles sont ses deux erreurs, et que commande ici la loi naturelle ?",
+  "raison": "Le « Je sais dire ce qu'elle commande » n'était pas éprouvé.",
+  "source": "leçon 2, objectif 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 2",
+  "avant": "Le principe que l'on ne doit faire de mal à personne demeure, et l'on peut toujours repartir de lui.",
+  "apres": "La loi naturelle commande de faire le bien et d'éviter le mal, et donc de ne pas nuire à ceux avec qui l'on vit. Ce principe demeure, et l'on peut toujours repartir de lui.",
+  "raison": "Suite de la correction de la question.",
+  "source": "leçon 2, tableau des inclinations",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2, question",
+  "avant": "Paul ne vole pas parce qu'il craint",
+  "apres": "Julien ne vole pas parce qu'il craint",
+  "raison": "Dans une leçon qui cite saint Paul, « Paul obéit à une pression extérieure » se lit de travers.",
+  "source": "lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 2",
+  "avant": "Paul obéit à une pression extérieure.",
+  "apres": "Julien obéit à une pression extérieure.",
+  "raison": "La même.",
+  "source": "lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, question",
+  "avant": "Que diriez-vous à chacun ?",
+  "apres": "Nommez les cinq préceptes, puis dites ce que vous répondriez à chacun.",
+  "raison": "Le « Je sais donner les cinq préceptes » n'était pas éprouvé : l'exercice n'en touchait que trois.",
+  "source": "leçon 5, objectif 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1",
+  "avant": "<corrige><p>L'infirmière a une raison sérieuse si",
+  "apres": "<corrige><p>Les cinq préceptes sont la messe et le repos des dimanches et des fêtes, la confession annuelle, la communion pascale, le jeûne et l'abstinence, le soutien de l'Église. L'infirmière a une raison sérieuse si",
+  "raison": "Suite de la correction de la question.",
+  "source": "leçon 5, tableau ; Catéchisme, n. 2042-2043",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1",
+  "avant": "Au second, on peut rappeler d'abord que les préceptes sont cinq, la messe du dimanche comprise. On peut lui dire surtout que ce minimum",
+  "apres": "Au second, on rappelle qu'il en oublie trois, dont la messe du dimanche. On peut lui dire surtout que ce minimum",
+  "raison": "Raccord avec la liste qui ouvre maintenant le corrigé.",
+  "source": "la même",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3",
+  "avant": " Tolérer a donc cette limite.</p>",
+  "apres": "</p>",
+  "raison": "À enlever : la phrase redit ce qui précède.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, deuxième ligne",
+  "avant": "On peut la suivre, et parfois on le doit, pour éviter le scandale ou un trouble plus grave.",
+  "apres": "On peut la suivre, et parfois on le doit, pour ne pas entraîner les autres au mal ou pour éviter un trouble plus grave.",
+  "raison": "« Scandale » a ici son sens moral, que le mot courant ne dit pas et qui n'est pas expliqué.",
+  "source": "Catéchisme, n. 2284 ; I-II, q. 96, a. 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Pas par moi »",
+  "avant": "Celui qui refuse de porter les armes par conscience mérite aussi le respect de la loi, enseigne le concile Vatican II, pourvu qu'il serve autrement la communauté.",
+  "apres": "Le concile Vatican II juge équitable que la loi respecte aussi celui qui refuse de porter les armes par conscience, pourvu qu'il serve autrement la communauté.",
+  "raison": "Le concile dit « il semble équitable » : la phrase le durcissait.",
+  "source": "Gaudium et spes 79 ; cours 9, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3",
+  "avant": " Celui qui a fait sien le bien qu'elle montre l'accomplit de lui-même, comme le musicien joue sans penser aux règles.</p>",
+  "apres": "</p>",
+  "raison": "À enlever : redite de l'exemple du piano, donné plus haut. La place compense les ajouts.",
+  "source": "CONSIGNE, « Abréger, c'est choisir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 3, leçon 11",
+  "avant": "Le Christ a confié aux apôtres d’apprendre",
+  "apres": "Le Christ a confié aux Apôtres d’apprendre",
+  "raison": "Il s'agit des Douze (Matthieu 28:20). Erreur du rédacteur, confirmée.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 3, leçon 11 (« À retenir ») et corrigé du bilan",
+  "avant": "le Christ a confié aux apôtres d’enseigner",
+  "apres": "le Christ a confié aux Apôtres d’enseigner",
+  "raison": "La même.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 7, leçon 9, après le canon 1253",
+  "avant": "Chaque fidèle s’informe de ce qu’a décidé la conférence de son pays.</p>",
+  "apres": "Chaque fidèle s’informe de ce qu’a décidé la conférence de son pays. En France, les fidèles s’abstiennent de viande les vendredis de carême, s’ils le peuvent ; les autres vendredis, ils choisissent entre l’abstinence de viande, une autre privation, comme l’alcool ou le tabac, et un effort de prière et de partage.</p>",
+  "raison": "La règle de France manque, alors que le cours donne celle des fêtes d'obligation en France et que le cours 65 la donne.",
+  "source": "dioceseparis.fr/le-jeune ; cours 65, 04.txt, ligne 465",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 5, leçon 2",
+  "avant": "La théologie appelle « loi ancienne »",
+  "apres": "La théologie appelle « Loi ancienne »",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 5, leçon 2, « Attention »",
+  "avant": "Ne confondez pas « loi ancienne » et",
+  "apres": "Ne confondez pas « Loi ancienne » et",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 5, leçon 2, exercice",
+  "avant": "Un camarade dit : « La loi ancienne, comme",
+  "apres": "Un camarade dit : « La Loi ancienne, comme",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 1, objectif",
+  "avant": "Dire ce que désignent les expressions « loi nouvelle » et « loi évangélique »",
+  "apres": "Dire ce que désignent les expressions « Loi nouvelle » et « Loi évangélique »",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 1, autoévaluation",
+  "avant": "Je sais dire ce que désignent les expressions « loi nouvelle » et « loi évangélique »",
+  "apres": "Je sais dire ce que désignent les expressions « Loi nouvelle » et « Loi évangélique »",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 1",
+  "avant": "Le plus courant, « loi nouvelle »,",
+  "apres": "Le plus courant, « Loi nouvelle »,",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 1",
+  "avant": "Le deuxième nom, « loi évangélique »,",
+  "apres": "Le deuxième nom, « Loi évangélique »,",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 2, exercice",
+  "avant": "tous les hommes ont la loi nouvelle, puisque",
+  "apres": "tous les hommes ont la Loi nouvelle, puisque",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 3, corrigé",
+  "avant": "Si vous avez écrit « la loi nouvelle est l’Évangile »",
+  "apres": "Si vous avez écrit « la Loi nouvelle est l’Évangile »",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 6, leçon 9, exercice",
+  "avant": "Un ami demande : « Si la loi nouvelle est",
+  "apres": "Un ami demande : « Si la Loi nouvelle est",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:80",
+  "ou": "cours 6, bilan",
+  "avant": "Un ami vous dit : « Si la loi nouvelle est une grâce",
+  "apres": "Un ami vous dit : « Si la Loi nouvelle est une grâce",
+  "raison": "Nom de l'état de la loi révélée : majuscule. Confirmé.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "témoins de l'objection, « Pierre et les Apôtres »",
+  "avant": "interdit aux apôtres d’enseigner au nom de Jésus",
+  "apres": "interdit aux Apôtres d’enseigner au nom de Jésus",
+  "raison": "Il s'agit des Douze. Erreur du rédacteur, confirmée.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, à retenir",
+  "avant": "On ne commet jamais le mal, et l'on ne s'associe jamais à celui d'un autre. On peut parfois accepter un effet mauvais que l'on n'a pas voulu, à des conditions précises.",
+  "apres": "On ne commet jamais le mal, et l'on ne fait jamais sien celui d'un autre. On peut parfois, à des conditions précises, accepter que son acte ait un effet mauvais, ou qu'un autre s'en serve pour mal faire, sans l'avoir voulu.",
+  "raison": "« Ne s'associe jamais » interdit toute coopération et contredit la leçon, qui admet la coopération matérielle à quatre conditions.",
+  "source": "Cours 7, leçons 3, 6 et 7",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Juger l'acte, confier la personne »",
+  "avant": "L'Église demande de ne pas supposer, en règle générale, que la responsabilité grave est absente.",
+  "apres": "En 1975, à propos d'une question de morale sexuelle, une déclaration romaine a demandé de ne pas supposer, en règle générale, que la responsabilité grave est absente.",
+  "raison": "La phrase vient de Persona humana et porte sur un sujet précis ; le cours et le diagramme le disent, l'abrégé en faisait une règle de l'Église pour tous les cas, juste après la dépendance et la dépression.",
+  "source": "Cours 3, leçon 10 ; Persona humana, n. 9 ; diagramme, facteurs psychiques",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exemple du pain",
+  "avant": "Celui qui prend du pain par convoitise vole.",
+  "apres": "Celui qui prend sans nécessité le pain d'un autre vole.",
+  "raison": "« Par convoitise » nomme un motif : l'exemple ferait croire que l'intention change l'objet, à l'endroit même où l'on apprend à les distinguer. C'est l'extrême nécessité qui change l'objet.",
+  "source": "Cours 4, leçon 4 ; Somme, II-II, q. 66, a. 7 ; Catéchisme, n. 2408",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, le proportionnalisme",
+  "avant": "Pour eux, aucun genre d'acte n'est mauvais en toute circonstance : on peut faire un mal si les biens obtenus sont proportionnés.",
+  "apres": "Pour eux, aucun genre d'acte n'est mauvais en toute circonstance. Causer la mort ou dire le faux serait un mal « prémoral », c'est-à-dire pas encore une faute, et n'en deviendrait une que sans raison proportionnée.",
+  "raison": "Ces théologiens ne disaient pas que l'on peut commettre une faute pour un bien. Sans la notion de mal prémoral, ils ne se reconnaîtraient pas dans ce qui est dit d'eux.",
+  "source": "Cours 8, leçon 3 ; Veritatis splendor, n. 75",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1",
+  "avant": "elle devra pourtant chercher à rendre le vélo à son propriétaire.",
+  "apres": "elle devra pourtant faire ce qu'elle peut pour que le vélo revienne à son propriétaire.",
+  "raison": "Selon l'énoncé, elle a revendu le vélo : elle ne l'a plus et ne peut pas le rendre.",
+  "source": "Énoncé de l'exercice",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3",
+  "avant": "qu'un de ses animateurs a eu des gestes déplacés envers un enfant.",
+  "apres": "qu'un de ses animateurs a abusé d'un enfant.",
+  "raison": "« Gestes déplacés » minimise l'abus et peut blesser une victime.",
+  "source": "Consigne sur les sujets douloureux",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3",
+  "avant": "il est tenu d'empêcher le mal et de le signaler aux autorités.",
+  "apres": "il est tenu d'aider celui qui a été blessé, d'empêcher que le mal recommence et de le signaler à la justice.",
+  "raison": "Le corrigé oubliait la victime, et « les autorités » restait vague pour un crime.",
+  "source": "Cours 7, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Libres pour le bien »",
+  "avant": "Elle grandit avec le bien que l'on fait et se rétrécit",
+  "apres": "La liberté, elle, grandit avec le bien que l'on fait et se rétrécit",
+  "raison": "« Elle » renvoie à « la possibilité de pécher », sujet de la phrase précédente : on lirait l'inverse de l'enseignement.",
+  "source": "Catéchisme, n. 1733 ; cours 1, leçon 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Une victime n'est pas coupable »",
+  "avant": "la peur peut paralyser tout le corps.</p></attention>",
+  "apres": "la peur peut paralyser tout le corps, et subir par peur n'est pas consentir.</p></attention>",
+  "raison": "Le paragraphe suivant dit que celui qui agit sous la menace « choisit lui aussi ». Une victime qui a cédé pourrait s'y reconnaître.",
+  "source": "Cours 3, leçon 5 ; Catéchisme, n. 2356 ; accord avec l'abrégé 88",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, coopération, la part directe",
+  "avant": "Celui qui accomplit lui-même une part d'un acte gravement mauvais n'est plus dans ce cas : cette aide est en règle générale illicite. On admet une exception pour les biens matériels, sous une menace grave.",
+  "apres": "Quand l'aide est déjà une part de l'acte mauvais, et que cet acte est grave, elle est en règle générale illicite. On admet une exception pour les biens matériels, sous une menace grave, car leur propriétaire y consentirait.",
+  "raison": "« Dans ce cas » ne renvoie à rien de clair, et la raison de l'exception, qui empêche de l'étendre à la vie d'autrui, manquait.",
+  "source": "Cours 7, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, sainte Gianna",
+  "avant": "comme sainte Gianna Beretta Molla en 1962 ;",
+  "apres": "comme sainte Gianna Beretta Molla, une mère italienne morte en 1962 après la naissance de sa fille ;",
+  "raison": "Son choix date de 1961 ; 1962 est l'année de sa mort. Le nom n'était pas présenté.",
+  "source": "Cours 6, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, la liste du concile",
+  "avant": "déshonorent ceux qui s'y livrent plus que ceux qui les subissent.",
+  "apres": "déshonorent ceux qui les font subir plus que ceux qui les subissent.",
+  "raison": "Juste après « la prostitution », « ceux qui s'y livrent » se lit comme les personnes prostituées, le contraire de ce que dit le concile.",
+  "source": "Gaudium et spes, n. 27",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, le déterminisme",
+  "avant": "Ils rendent un choix plus difficile sans le rendre inévitable.",
+  "apres": "Ils rendent d'ordinaire un choix plus difficile sans le rendre inévitable.",
+  "raison": "La leçon 2 enseigne que ces poids peuvent parfois supprimer la responsabilité (n. 1735).",
+  "source": "Catéchisme, n. 1735 ; cours 3, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, l'essentiel",
+  "avant": "<li>Ce qui pèse sur nous rend un choix",
+  "apres": "<li>Ce qui pèse sur nous rend d'ordinaire un choix",
+  "raison": "Même raison.",
+  "source": "Catéchisme, n. 1735",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Se taire »",
+  "avant": "à signaler les abus dont ils ont connaissance.",
+  "apres": "à signaler à l'autorité de l'Église les abus dont ils ont connaissance.",
+  "raison": "Le texte crée un signalement à l'autorité de l'Église ; celui dû à la justice civile relève des lois de chaque pays et demeure.",
+  "source": "François, Vos estis lux mundi, art. 3 et 19 (de mémoire, non relu)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, objectif 3",
+  "avant": "de celui que tient une habitude ou une dépendance.",
+  "apres": "de celui que tient une dépendance.",
+  "raison": "L'exercice 3 et le « Je sais… » ne portent que sur la dépendance.",
+  "source": "Exercice 3 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:79",
+  "ou": "cours 6, leçon 10, « L'enseignement de l'Église »",
+  "avant": "c’est-à-dire à stériliser. Elle n’entre pas dans le double effet.</p>",
+  "apres": "c’est-à-dire à stériliser. Elle n’entre pas dans le double effet.</p>\n<p>En 2018, la Congrégation a complété cette réponse. Quand les médecins sont certains, autant que la médecine peut l’être, que l’utérus ne pourra plus jamais porter un enfant jusqu’à ce qu’il soit viable, il est permis de le retirer : la procréation n’étant plus possible, ce n’est pas une stérilisation. Un risque, même grave, ne suffit pas. Les époux restent libres de choisir une autre voie, comme de s’unir seulement dans les périodes infertiles.</p>",
+  "raison": "Sans ce complément, une lectrice dans ce cas croirait l'opération interdite.",
+  "source": "Congrégation pour la doctrine de la foi, réponse du 10 décembre 2018, publiée le 3 janvier 2019 (press.vatican.va), lue par un outil qui résume",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:79",
+  "ou": "cours 6, leçon 10, frise",
+  "avant": "<repere titre=\"1995\"><i>Evangelium vitae</i> 62 : l’avortement direct, voulu comme fin ou comme moyen, est toujours un désordre moral grave.</repere>",
+  "apres": "<repere titre=\"1995\"><i>Evangelium vitae</i> 62 : l’avortement direct, voulu comme fin ou comme moyen, est toujours un désordre moral grave.</repere>\n<repere titre=\"2018\">La Congrégation pour la doctrine de la foi admet l’ablation d’un utérus qui ne pourra plus jamais mener une grossesse jusqu’à la viabilité de l’enfant.</repere>",
+  "raison": "Accord avec le paragraphe ajouté.",
+  "source": "Même réponse",
+  "gravite": "léger"
+ }
+]

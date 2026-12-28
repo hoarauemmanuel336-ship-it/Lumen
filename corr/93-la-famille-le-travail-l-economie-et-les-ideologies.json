@@ -1,0 +1,165 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, question d'ouverture (l. 372)",
+  "avant": "Communistes, fascistes et nazis se sont combattus à mort. Qu'avaient-ils en commun ?",
+  "apres": "Le communisme d'un côté, le fascisme et le nazisme de l'autre se sont combattus à mort. Qu'avaient-ils en commun ?",
+  "raison": "Les fascistes et les nazis étaient alliés entre eux ; la phrase dit qu'ils se sont combattus. Le cours fait justement la distinction.",
+  "source": "Cours 4, leçon 7, question et premier paragraphe (04.txt, l. 639-640)",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Trois idoles », le meurtre des malades (l. 384)",
+  "avant": "Le nazisme a tué des dizaines de milliers de malades et de handicapés, ce que l'évêque Clemens August von Galen dénonça en chaire en 1941.",
+  "apres": "Le nazisme a tué environ 250 000 malades et handicapés, d'après les historiens. L'évêque Clemens August von Galen avait dénoncé ces meurtres en chaire dès 1941.",
+  "raison": "« Des dizaines de milliers » est, dans le cours, le nombre des victimes gazées dans les centres spéciaux du programme T4 (70 273 jusqu'en août 1941). Donné comme le total des victimes du nazisme, il est trois à quatre fois trop bas.",
+  "source": "Encyclopédie du Mémorial de l'Holocauste des États-Unis, « Euthanasia Program » ; cours 4, leçon 9 (04.txt, l. 872)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Trois idoles », le communisme (l. 382)",
+  "avant": "la lutte des classes, au sens marxiste, veut l'abattre. En 1989,",
+  "apres": "la lutte des classes, au sens marxiste, veut l'abattre. Au pouvoir, le communisme a fermé des églises et déporté ceux qui résistaient. En Ukraine, la famine de 1932-1933, née de la collectivisation forcée des terres et des réquisitions, a fait plusieurs millions de morts. En 1989,",
+  "raison": "L'abrégé nomme les crimes du nazisme et ne dit rien de ceux du communisme : le lecteur croirait à une simple erreur de doctrine. Le cours et l'abrégé 33 les disent.",
+  "source": "Cours 4, leçon 3, exemple (04.txt, l. 274) et l. 280 ; abrégé 33 (Léon XIII à Pie XII), l. 259",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Le mariage et la loi », personnes homosexuelles (l. 31)",
+  "avant": "Elle demande en même temps d'accueillir les personnes homosexuelles avec respect, et d'écarter envers elles toute discrimination injuste (<i>Catéchisme</i>, n. 2358). Une loi peut s'abstenir de punir ce qu'elle n'approuve pas. L'inscrire dans le droit est autre chose.",
+  "apres": "Elle demande en même temps d'accueillir les personnes homosexuelles avec respect, compassion et délicatesse, et d'écarter envers elles toute marque de discrimination injuste (<i>Catéchisme</i>, n. 2358). Le document de 2003 rappelle que ceux qui vivent ensemble peuvent, comme tous les citoyens, régler leurs intérêts communs par le droit ordinaire. Laisser chacun libre est une chose, donner à une union un statut public en est une autre.",
+  "raison": "Placé juste après les personnes homosexuelles, « s'abstenir de punir » laisse entendre qu'on pourrait les punir, et blesse sans besoin. La précision du n. 9 (droit commun ouvert à tous), donnée par le cours, manquait.",
+  "source": "Cours 1, leçon 10 (01.txt, l. 924, 929, 932) ; Considérations de 2003, n. 5 et 9 ; Catéchisme 2358",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Le mariage et la loi », le document de 2003 (l. 31)",
+  "avant": "aux unions entre personnes de même sexe (document romain de 2003),",
+  "apres": "aux unions entre personnes de même sexe (Congrégation pour la doctrine de la foi, 2003, texte approuvé par Jean-Paul II),",
+  "raison": "« Document romain » ne dit ni qui parle, ni avec quelle autorité.",
+  "source": "Cours 1, leçon 10 (01.txt, l. 922)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, encadré Attention sur le divorce (l. 30)",
+  "avant": "La séparation peut être légitime dans certains cas, et le divorce civil toléré",
+  "apres": "La séparation peut être légitime dans certains cas, le lien du mariage demeurant, et le divorce civil toléré",
+  "raison": "La condition du Catéchisme est perdue : il s'agit d'une séparation avec maintien du lien (« sans remariage », dit le cours).",
+  "source": "Catéchisme 2383 ; cours 1, leçon 5 (01.txt, l. 456)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3, corrigé (l. 276)",
+  "avant": "et ni l'un ni l'autre ne peut présenter le sien comme celui de l'Évangile.</p></corrige>",
+  "apres": "et ni l'un ni l'autre ne peut présenter le sien comme celui de l'Évangile. À tous deux, elle rappelle leur propre part : payer l'impôt dû, et penser à ceux qui ont fabriqué ce qu'ils achètent.</p></corrige>",
+  "raison": "L'objectif 3 et son « Je sais… » annoncent « la part de responsabilité de chacun », que l'exercice nommé n'éprouvait pas ; la question « qu'a-t-elle à demander à tous deux ? » reçoit ainsi sa réponse.",
+  "source": "Abrégé, leçon 4, « L'État, et nous » ; cours 3, leçons 7 et 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, encadré Attention (l. 399)",
+  "avant": "la lutte des classes et le matérialisme viennent avec elle.",
+  "apres": "la lutte des classes et le matérialisme, qui ne voit dans l'homme et dans l'histoire que la matière et la production, viennent avec elle.",
+  "raison": "« Matérialisme » paraît ici pour la première fois et n'est expliqué nulle part.",
+  "source": "Cours 4, leçon 3, définition du matérialisme historique ; Octogesima adveniens 34",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, le communisme (l. 378)",
+  "avant": "<td>Le communisme marxiste</td>",
+  "apres": "<td>Le communisme marxiste, issu de Karl Marx (1818-1883)</td>",
+  "raison": "« Marxiste » n'est rattaché à personne : Marx n'est jamais présenté dans l'abrégé.",
+  "source": "Cours 4, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, le nazisme (l. 380)",
+  "avant": "<i>Mit brennender Sorge</i> (1937) : une idolâtrie de la race, du peuple et de l'État.",
+  "apres": "<i>Mit brennender Sorge</i> (1937) : une idolâtrie de la race, du peuple et de l'État. Le pape vise le régime sans le nommer.",
+  "raison": "Accord avec l'abrégé 33 : l'encyclique ne nomme ni Hitler ni son parti, à la différence des deux autres textes du tableau.",
+  "source": "Abrégé 33 (Léon XIII à Pie XII), l. 256 et 266",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, le fascisme (l. 383)",
+  "avant": "Deux ans plus tard, il dissolvait ses mouvements de jeunesse.",
+  "apres": "Deux ans plus tard, il dissolvait les mouvements de jeunesse catholiques.",
+  "raison": "« Ses » peut se lire comme les mouvements du régime, ce qui serait le contraire du fait.",
+  "source": "Cours 4, leçon 8 (04.txt, l. 756)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3, corrigé (l. 425)",
+  "avant": "Il travaille avec des personnes, sur un objectif précis, sans adhérer à leur doctrine, que l'Église rejette toujours.",
+  "apres": "Il travaille avec des personnes, sur un objectif précis, sans s'allier à un parti communiste ni adhérer à leur doctrine, que l'Église rejette toujours.",
+  "raison": "La leçon vient de dire que le refus de collaborer avec le communisme n'est pas levé : sans cette précision, le corrigé semble le contredire.",
+  "source": "Divini Redemptoris 58 ; Pacem in terris 159-160 ; cours 4, leçon 11, encadré Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le profit et l'entreprise » (l. 242)",
+  "avant": "de l'économie est inacceptable (n. 2424).",
+  "apres": "de l'économie est moralement inacceptable, dit le <i>Catéchisme</i> (n. 2424).",
+  "raison": "Le numéro suit une phrase de Jean-Paul II, et le Catéchisme n'est pas nommé dans cette partie : le lecteur chercherait le n. 2424 ailleurs.",
+  "source": "Catéchisme 2424 ; cours 3, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, première condition de la grève (l. 170)",
+  "avant": "le but touche aux conditions de travail et respecte le bien commun ;",
+  "apres": "le but est directement lié aux conditions de travail et respecte le bien commun ;",
+  "raison": "Le Catéchisme écarte les « objectifs non directement liés aux conditions de travail » : c'est ce mot qui exclut la grève purement politique.",
+  "source": "Catéchisme 2435 ; cours 2, leçon 7 (02.txt, l. 615 et 660)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:93",
+  "ou": "cours 2, leçon 6, définition et mot clé « Salaire familial » (02.txt, l. 512 et 546)",
+  "avant": "le salaire qui permet à un travailleur de faire vivre dignement sa famille, assuré soit par le salaire lui-même, soit par des prestations sociales qui le complètent.",
+  "apres": "salaire unique donné à un travailleur chargé de famille, suffisant pour les besoins de toute la famille ; c’est l’une des deux voies par lesquelles <i>Laborem exercens</i> 19 propose de réaliser sa juste rémunération, l’autre étant des mesures sociales comme les allocations familiales.",
+  "raison": "Jean-Paul II distingue le salaire familial des mesures sociales ; les allocations n'en font pas partie. Le cours 1, leçon 7, et le diagramme le disent justement.",
+  "source": "Laborem exercens 19, cité dans le cours 1, leçon 7 (01.txt, l. 619-622)",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "cible": "cours:93",
+  "ou": "cours 2, leçon 6, phrase avant la définition (02.txt, l. 510)",
+  "avant": "Le premier critère conduit à l’idée de salaire familial : un salaire qui permette de fonder une famille et de l’entretenir dignement, soit par un revenu suffisant, soit par des mesures sociales comme les allocations familiales.",
+  "apres": "Le premier critère demande une rémunération qui permette de fonder une famille et de l’entretenir dignement, soit par un salaire familial, assez élevé à lui seul, soit par des mesures sociales comme les allocations familiales.",
+  "raison": "Même confusion, à accorder avec la définition corrigée.",
+  "source": "Laborem exercens 19",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:93",
+  "ou": "cours 2, leçon 6, corrigé sur le salaire minimum (02.txt, l. 571)",
+  "avant": "ce qui correspond à l’idée qu’un salaire familial peut être assuré par des prestations.",
+  "apres": "ce qui correspond à la seconde voie que propose Jean-Paul II, celle des mesures sociales.",
+  "raison": "Même confusion, que le rédacteur n'avait pas relevée à cet endroit.",
+  "source": "Laborem exercens 19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:93",
+  "ou": "cours 4, leçon 9, L'essentiel (04.txt, l. 898)",
+  "avant": "Des témoins comme Lichtenberg, Maximilien Kolbe et Franz Jägerstätter ont refusé l’idole de la race au prix de leur vie ;",
+  "apres": "Des témoins comme Lichtenberg et Franz Jägerstätter ont résisté au prix de leur vie ; Maximilien Kolbe a donné la sienne à la place d’un condamné ;",
+  "raison": "Kolbe est mort en prenant la place d'un père de famille, comme le cours le raconte ; le diagramme fait la différence.",
+  "source": "Cours 4, leçon 9, carte « Maximilien Kolbe » ; diagramme, notice du nazisme",
+  "gravite": "léger"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Mère Teresa (l. 343)",
+  "avant": "enseigne en Inde depuis près de vingt ans quand elle reçoit, en 1946, un",
+  "apres": "est religieuse en Inde depuis 1929 et enseigne à Calcutta quand elle reçoit, en 1946, un",
+  "raison": "Arrivée à Calcutta le 6 janvier 1929, professe en 1931 : en 1946, elle enseigne depuis une quinzaine d'années. Les « près de vingt ans » du cours vont jusqu'au départ de 1948.",
+  "source": "Cours 16, leçon 6 (16.txt, l. 600 et 603)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Manrèse (l. 28)",
+  "avant": "Aucun péché ne lui avait été proposé : un désir bon, celui d'une conscience pure, avait été poussé à l'excès.",
+  "apres": "La tentation n'avait pas commencé par un péché : un désir bon, celui d'une conscience pure, avait été poussé à l'excès.",
+  "raison": "Inexact : au plus fort de la crise, Ignace est tenté de se donner la mort et s'en garde en se rappelant que ce serait un péché. C'est le commencement qui était bon.",
+  "source": "Cours 10, leçon 2 (10.txt, l. 143 et 150) ; Récit du pèlerin 24",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, attention sur la nuit et la dépression (l. 122)",
+  "avant": "et sans attendre si des pensées de mort apparaissent. Personne n'est bon juge de sa propre nuit : on en parle à un guide.",
+  "apres": "et sans attendre si des pensées de mort apparaissent (en France, le 3114, jour et nuit). Une nuit et une dépression peuvent aussi exister ensemble, et personne n'est bon juge de sa propre nuit : on en parle à un guide.",
+  "raison": "Accord avec l'abrégé 96, qui enseigne que les deux peuvent coexister ; sans cela, un malade croyant peut conclure qu'il doit choisir entre le médecin et le guide. Le numéro ne paraissait qu'au bilan.",
+  "source": "Abrégé 96, leçon 4 (l. 253 et 262)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, énoncé (l. 152)",
+  "avant": "Montrez ce que cette lecture confond.",
+  "apres": "Montrez ce que cette lecture confond, et dites à quoi sert la nuit.",
+  "raison": "L'objectif et le « Je sais… » portent sur la nuit et le « rien » ; l'exercice n'éprouvait que le « rien ».",
+  "source": "Consigne : chaque objectif est éprouvé par son exercice",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, corrigé (l. 153)",
+  "avant": "parce qu'il a trouvé un trésor.</p></corrige>",
+  "apres": "parce qu'il a trouvé un trésor. La nuit sert à la même liberté : Dieu retire les goûts auxquels l'âme s'attachait, pour qu'elle le cherche lui-même dans la foi. Ce n'est ni une punition ni un abandon.</p></corrige>",
+  "raison": "Suite de la correction précédente.",
+  "source": "Cours 12, La Nuit obscure ; diagramme, fiche « La Nuit obscure » (« et non un châtiment »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1, corrigé (l. 68)",
+  "avant": "Tu peux lui dire : « Attends",
+  "apres": "Vous pouvez lui dire : « Attends",
+  "raison": "Le lecteur est vouvoyé ; le « tu » ne vaut que dans la réplique à l'amie.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, objectif 2",
+  "avant": "Présenter les Exercices spirituels : leur but, leurs étapes et la liberté qu'ils demandent.",
+  "apres": "Présenter les Exercices spirituels : leur but et la liberté qu'ils demandent.",
+  "raison": "Ni l'exercice 2 ni le « Je sais… » ne portent sur les étapes.",
+  "source": "Consigne : chaque objectif est éprouvé par son exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2, corrigé",
+  "avant": "Ignace lui reprocherait de prendre la place de Dieu.",
+  "apres": "Ignace lui reprocherait de prendre la place de Dieu, dont la retraite sert justement à chercher la volonté.",
+  "raison": "Le « Je sais… » 2 porte sur ce que cherchent les Exercices ; le corrigé ne le disait pas.",
+  "source": "Cours 10, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, fondations (l. 98)",
+  "avant": "À sa mort, il y en a dix-sept. Leur but est",
+  "apres": "Jusqu'à sa mort, elle en fonde ou en fait fonder dix-sept. Leur but est",
+  "raison": "Dix-sept est le nombre des fondations, dont Caravaca et Grenade faites par d'autres sur ses instructions, et non celui des monastères ouverts à sa mort (Pastrana avait été quitté en 1574).",
+  "source": "Cours 11, leçon 4 (11.txt, l. 367) ; pour Pastrana, Livre des Fondations 17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, les quatre eaux (l. 116)",
+  "avant": "Une âme peut rester toute sa vie au puits et être très sainte :",
+  "apres": "Pour Thérèse, une âme peut rester toute sa vie au puits et être très sainte :",
+  "raison": "L'abrégé 96 présente comme discuté, et non tranché par l'Église, le lien entre la sainteté et la contemplation infuse. La phrase se donne donc comme l'enseignement de Thérèse.",
+  "source": "Cours 11 (11.txt, l. 622) ; abrégé 96, l. 180",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, adhérence (l. 203)",
+  "avant": "Le mot vient d'une phrase de saint Paul : {1 Corinthiens",
+  "apres": "Le mot vient de la traduction latine d'une phrase de saint Paul, où « s'unir » se dit <i>adhaerere</i>, « être attaché » : {1 Corinthiens",
+  "raison": "Le verset cité ne contient pas le mot : sans le latin, le lecteur ne voit pas d'où vient « adhérence ».",
+  "source": "Cours 14, leçon 4 (14.txt, l. 397)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, carte Faustine (l. 349)",
+  "avant": "l'Église interdit de répandre son message, qui circulait dans des textes mal traduits.",
+  "apres": "l'Église interdit de répandre la dévotion sous la forme que Faustine proposait : elle circulait dans des textes mal traduits et incomplets.",
+  "raison": "L'interdiction visait la forme proposée par Faustine, non le rappel de la miséricorde.",
+  "source": "Cours 16, leçon 3 (16.txt, l. 317)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, corrigé (l. 379)",
+  "avant": " Une dépression aurait aussi éteint, d'ordinaire, le goût des autres et de la vie.</p>",
+  "apres": "</p>",
+  "raison": "Le collègue parle de la foi, non d'une dépression : la phrase répond à une autre question, la leçon l'a déjà dit, et une personne déprimée peut la prendre pour elle.",
+  "source": "Lecture ; abrégé 96, l. 262",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3, énoncé (l. 381)",
+  "avant": "Son travail et son humeur en souffrent. Que lui diriez-vous ?",
+  "apres": "Son travail et son humeur en souffrent. Que lui diriez-vous, en partant de ce que les saints de cette leçon ont en commun ?",
+  "raison": "Le « Je sais… » 3 porte aussi sur ce qui unit ces saints.",
+  "source": "Consigne : chaque objectif est éprouvé par son exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3, corrigé (l. 382)",
+  "avant": "Ce que l'on imite chez un saint, c'est son amour du Christ, sa prière, son humilité, son obéissance.",
+  "apres": "Ce que l'on imite chez un saint, c'est ce que tous partagent : le Christ au centre, l'eucharistie, la croix portée avec lui, la confiance, l'amour en actes, l'obéissance à l'Église.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Abrégé, leçon 5, « Un même appel » ; cours 16, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "introduction (l. 4)",
+  "avant": "une religieuse longtemps médiocre",
+  "apres": "une religieuse longtemps tiède",
+  "raison": "« Médiocre » dépasse le cours, qui parle de tiédeur et rappelle que Thérèse n'a commis aucune faute grave.",
+  "source": "Cours 11, introduction et leçon 1 (11.txt, l. 2)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 16, leçon 1, question d'ouverture",
+  "avant": "sans un disciple et sans avoir baptisé personne : sa vie est-elle un échec ?",
+  "apres": "sans un disciple et presque sans baptême : sa vie est-elle un échec ?",
+  "raison": "Faux, et contredit par la suite du cours (« presque aucun baptême »). Foucauld a donné deux baptêmes à Béni Abbès : le petit Marie-Joseph Abdjesu Carita, trois ans et demi, le 12 juillet 1902, et la vieille Marie, le 5 mai 1903.",
+  "source": "René Bazin, Charles de Foucauld, 1921, chapitre « Beni-Abbès », qui cite le diaire ; 16.txt, l. 83 et 133",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 10, leçon 2, « La nuit des scrupules »",
+  "avant": "sans jamais proposer à Ignace un péché.",
+  "apres": "sans commencer par lui proposer un péché.",
+  "raison": "Contredit par le paragraphe précédent : Ignace est tenté de se jeter par une ouverture et s'en garde en se rappelant que ce serait un péché.",
+  "source": "10.txt, l. 143 et 146 ; Récit du pèlerin 24",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 16, exercices, « L'Église qui discerne »",
+  "avant": "Padre Pio a subi des restrictions de 1923 à 1933",
+  "apres": "Padre Pio a subi des restrictions de 1922 à 1934",
+  "raison": "La leçon 4 du même cours les fait commencer en 1922, culminer entre 1931 et 1934, et finir par un rétablissement en 1933 et 1934.",
+  "source": "16.txt, l. 387 et 391",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "fiche « Pierre de Bérulle »",
+  "avant": "il compare Jésus au soleil que Copernic venait de placer au centre du monde",
+  "apres": "il compare Jésus au soleil que Copernic avait placé au centre du monde",
+  "raison": "Le Discours est de 1623, le livre de Copernic de 1543.",
+  "source": "Cours 14, leçon 3 (14.txt, l. 262)",
+  "gravite": "léger"
+ }
+]

@@ -1,0 +1,209 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Éprouver sans éteindre » (l. 248), Porete",
+  "avant": "Elle refusa de se rétracter et mourut sur le bûcher à Paris, en 1310. Ce qu'elle voulait dire se discute encore.",
+  "apres": "Elle continua de diffuser son livre condamné, refusa de répondre à l'inquisiteur et mourut sur le bûcher à Paris, en 1310. Ce qu'elle voulait dire se discute encore. L'Église a demandé pardon en 2000 pour la violence employée au service de la vérité.",
+  "raison": "Les actes du procès disent un refus de prêter serment et de répondre, non une rétractation refusée ; l'abrégé 30 le dit ainsi. Une page noire se dit avec la repentance de l'Église.",
+  "source": "cours 30/08, lignes 232-252 ; 30-le-renouveau-religieux, l. 414 et 362",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, même paragraphe, Eckhart",
+  "avant": "certaines comme hérétiques, d'autres comme suspectes, sans le déclarer",
+  "apres": "dix-sept comme hérétiques, onze comme suspectes, sans le déclarer",
+  "raison": "Le compte exact de la bulle, et l'accord avec l'abrégé 30.",
+  "source": "bulle In agro dominico ; cours 30/08, lignes 617, 636 et 643",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, même paragraphe, conclusion",
+  "avant": "L'Église gardait par là ce que Bernard avait dit : aucune union n'efface la différence entre Dieu et l'homme, ni ne dispense de ses commandements.",
+  "apres": "Sur la doctrine, l'Église gardait ce que Bernard avait dit : aucune union n'efface la différence entre Dieu et l'homme. Elle rappelait aussi qu'aucune ne dispense des commandements.",
+  "raison": "« Par là » englobe le bûcher, comme s'il avait servi à garder la vérité ; et la dispense des commandements n'est pas un propos de Bernard cité dans l'abrégé.",
+  "source": "cours 30/08, ligne 252 ; cours 97/06, leçon 10",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, question sur une prière (l. 249)",
+  "avant": "L'Église n'a jamais garanti de telles promesses. Une vraie dévotion",
+  "apres": "De telles prières circulent sous le nom de sainte Brigitte. Leur attribution est incertaine, et l'Église n'a jamais garanti leurs promesses. Une vraie dévotion",
+  "raison": "Le cours ne parle que des prières prêtées à Brigitte ; la phrase générale dépasse sa source.",
+  "source": "cours 97/08, ligne 649",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau (l. 229)",
+  "avant": "Des poèmes en allemand sur les noces de l'âme et de Dieu",
+  "apres": "Un livre en allemand, poèmes, dialogues et visions, sur les noces de l'âme et de Dieu",
+  "raison": "Le livre n'est pas un recueil de poèmes seulement.",
+  "source": "cours 97/08, lignes 275 et 277",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau des limites (l. 384)",
+  "avant": "La plupart des laïcs se sanctifient dans leur famille, leur travail et la société.",
+  "apres": "C'est en lui que les laïcs cherchent le règne de Dieu, dans leur famille, leur travail et la société.",
+  "raison": "« La plupart » fait d'une vocation propre une affaire de nombre, et le lien avec le monde aimé de Dieu se perdait.",
+  "source": "Lumen gentium 31, cité au cours 97/09, ligne 846",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1 (l. 404)",
+  "avant": "Pourquoi un livre sur l'imitation du Christ finit-il par la communion ? Répondez en reprenant l'ordre des quatre livres.",
+  "apres": "De quel milieu vient l'<i>Imitation</i> ? Et pourquoi un livre sur l'imitation du Christ finit-il par la communion ? Reprenez l'ordre des quatre livres.",
+  "raison": "Le « Je sais dire d'où vient l'Imitation » renvoie à cet exercice, qui n'éprouvait pas l'origine du livre.",
+  "source": "objectif 1 de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1 (l. 405)",
+  "avant": "<corrige><p>Le disciple se détache de ce qui l'encombre,",
+  "apres": "<corrige><p>Elle vient de la dévotion moderne, un renouveau né aux Pays-Bas à la fin du XIVe siècle, et on l'attribue à Thomas a Kempis. Le disciple s'y détache de ce qui l'encombre,",
+  "raison": "Suite de la correction précédente.",
+  "source": "même leçon, « D'où vient ce livre »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Tout ira bien », attention (l. 313)",
+  "avant": "qu'il fallait m'en tenir fermement à la foi. »</p>",
+  "apres": "qu'il fallait m'en tenir fermement à la foi. » Elle ajoute qu'il faut croire aussi fermement que Dieu fera tout bien.</p>",
+  "raison": "Le Catéchisme cite les deux moitiés de la phrase, à propos de la providence. N'en garder qu'une cache la raison pour laquelle il la cite.",
+  "source": "Catéchisme, n. 313 ; cours 97/08, lignes 743 et 747",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Doux Christ sur la terre » (l. 303)",
+  "avant": "D'autres, dont Brigitte, avaient préparé ce retour ; Catherine y a pris une part réelle.",
+  "apres": "Il l'avait annoncé avant de la rencontrer, et d'autres, dont Brigitte, le demandaient depuis longtemps ; Catherine y a pris une part réelle.",
+  "raison": "Accord avec l'abrégé sur la crise : la décision était déjà annoncée par le pape.",
+  "source": "30-la-crise, l. 52 ; cours 97/08, leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Un moine sans cesse appelé au-dehors » (l. 23)",
+  "avant": "les princes et les évêques à Innocent II.",
+  "apres": "les princes et les évêques à Innocent II, que l'Église tient pour le pape légitime.",
+  "raison": "Le lecteur ne sait pas lequel des deux élus est le pape ; même précision dans l'abrégé 30.",
+  "source": "30-le-renouveau-religieux, l. 44",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Quatre degrés » (l. 92)",
+  "avant": "il devient mauvais quand il se ferme aux autres.",
+  "apres": "il devient mauvais quand il se ferme aux autres et à Dieu.",
+  "raison": "Nuance du cours perdue.",
+  "source": "cours 97/06, ligne 668",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2 (l. 197)",
+  "avant": "Où est la pauvreté que François aimait ?",
+  "apres": "Où est la pauvreté que François aimait, et pourquoi l'aimait-il ?",
+  "raison": "L'objectif demande pourquoi il a aimé la pauvreté ; la question ne le demandait pas.",
+  "source": "objectif 2 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2 (l. 198)",
+  "avant": "s'il se dépouille par amour du Christ pauvre. Le savant",
+  "apres": "s'il se dépouille par amour du Christ pauvre. François aimait cette pauvreté parce que le Christ, qui était riche, s'est fait pauvre pour nous. Le savant",
+  "raison": "Suite de la correction précédente.",
+  "source": "même leçon, 2 Corinthiens 8:9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 6, leçon 14, À retenir",
+  "avant": "l’aqueduc par lequel la grâce du Christ, source de vie, descend jusqu’aux hommes, Dieu ayant voulu que nous ayons tout par Marie.",
+  "apres": "l’aqueduc par lequel le Christ, source de la grâce, est descendu jusqu’aux hommes, Dieu ayant voulu que nous ayons tout par Marie, qui l’a donné au monde et qui prie pour nous.",
+  "raison": "Erreur 1 du rédacteur, confirmée : la leçon dit elle-même que Marie n’est pas un canal par où la grâce devrait passer.",
+  "source": "cours 97/06, lignes 1388-1391 et 1422 ; Mater Populi fidelis 46 et 54-55",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 6, leçon 14, L’essentiel",
+  "avant": "Marie l’aqueduc par lequel elle descend jusqu’aux hommes",
+  "apres": "Marie l’aqueduc par lequel cette source est descendue jusqu’aux hommes",
+  "raison": "Même raison.",
+  "source": "même source",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 6, leçon 14, description de la leçon",
+  "avant": "l’aqueduc par lequel nous vient la grâce",
+  "apres": "l’aqueduc par lequel le Christ est venu jusqu’à nous",
+  "raison": "Même raison ; endroit non relevé par le rédacteur.",
+  "source": "même source",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 7, leçon 1, Attention sur Thomas de Celano",
+  "avant": "au sens où l’on l’imagine parfois",
+  "apres": "au sens où on l’imagine parfois",
+  "raison": "Erreur 3 du rédacteur, confirmée (faute de langue).",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 8, leçon 3, « Le cas de Marguerite Porete »",
+  "avant": "si unie à Dieu qu’elle n’aurait plus besoin des vertus, des sacrements ni de l’Église. Condamnée pour ces thèses, elle refuse de se rétracter et meurt sur le bûcher à Paris en 1310.</p>",
+  "apres": "si unie à Dieu qu’elle « prend congé des Vertus ». Ses juges ont compris qu’une telle âme n’aurait plus besoin des vertus, des sacrements ni de l’Église ; les historiens discutent encore de ce qu’elle voulait dire. Son livre condamné, elle continue de le diffuser, refuse de répondre à l’inquisiteur et meurt sur le bûcher à Paris en 1310. En l’an 2000, l’Église a demandé pardon pour la violence employée au service de la vérité.</p>",
+  "raison": "Le cours donne pour sûre une lecture que le cours 8 du thème 30 dit discutée, et parle de rétractation là où les actes disent un refus de répondre.",
+  "source": "cours 30/08, lignes 232-252",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:97",
+  "ou": "cours 8, leçon 3, exercice « Deux béguines », corrigé",
+  "avant": "<corrige><p>Marguerite Porete décrit une âme « anéantie », si unie",
+  "apres": "<corrige><p>Marguerite Porete, telle que ses juges l’ont comprise, décrit une âme « anéantie », si unie",
+  "raison": "Même raison.",
+  "source": "même source",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "carte sur Marie",
+  "avant": "l’aqueduc par lequel la grâce descend de sa source, le Christ, jusqu’aux hommes ; cette médiation dépend tout entière de celle du Christ.",
+  "apres": "l’aqueduc par lequel le Christ, source de la grâce, est venu jusqu’aux hommes ; elle prie pour que nous recevions cette grâce, et son aide dépend tout entière de lui.",
+  "raison": "Erreur 1 du rédacteur, confirmée.",
+  "source": "cours 97/06, ligne 1391",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise des mystiques, Gertrude",
+  "avant": ">1256-1302<",
+  "apres": ">1256-1301 ou 1302<",
+  "raison": "Erreur 2 du rédacteur, confirmée : le repère de la même ligne porte déjà « 1256-1301 ou 1302 ».",
+  "source": "cours 97/08, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "figure de l’image et de la ressemblance, « Le péché »",
+  "avant": "Bernard le compare à un habit royal porté sous des haillons, toujours là, mais caché et sali.",
+  "apres": "On peut penser à un habit royal porté sous des haillons, toujours là, mais caché et sali.",
+  "raison": "L’image vient du cours, qui écrit « On peut se représenter » ; Bernard dit seulement que ces dons sont recouverts.",
+  "source": "cours 97/06, ligne 230",
+  "gravite": "léger"
+ }
+]

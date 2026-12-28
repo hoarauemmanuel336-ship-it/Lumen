@@ -1,0 +1,380 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Deux signes de grâce », encadré, ligne 106",
+  "avant": "Quant à l'État d'Israël et à ses choix politiques, le Saint-Siège a demandé en 1985 de les envisager selon les principes communs du droit international, et non dans une perspective religieuse.",
+  "apres": "Certains voient dans la naissance de l'État d'Israël l'accomplissement de cette prophétie. L'Église garde là-dessus une grande réserve : le Saint-Siège a demandé en 1985 d'envisager l'existence de cet État et ses choix politiques selon les principes communs du droit international, et non dans une perspective religieuse.",
+  "raison": "La phrase surgit sans que le lecteur sache pourquoi l'on passe de Romains 11 à un État : le contresens à écarter n'est pas nommé, et l'« existence » de l'État, que vise le texte de 1985, a disparu.",
+  "source": "cours 1, leçon 5 (01.txt l. 468 et 506) ; Notes pour une correcte présentation des Juifs et du judaïsme, 1985, VI",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Deux signes de grâce », ligne 104",
+  "avant": "« Tout Israël » désigne le peuple dans son ensemble, sans compter chaque personne une à une. Le <i>Catéchisme</i> (n. 674) enseigne",
+  "apres": "« Tout Israël » désigne, pour la plupart des commentateurs, le peuple juif dans son ensemble, sans compter chaque personne une à une. Le <i>Catéchisme</i> (n. 674) le lit ainsi, et il enseigne",
+  "raison": "Degré de certitude perdu : le cours présente trois lectures, et l'abrégé 21 (Le dessein de Dieu) le dit aussi.",
+  "source": "cours 1, leçon 5 (01.txt l. 452 à 458) ; 21-le-dessein-de-dieu, ligne 243",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le corps des défunts », ligne 279",
+  "avant": "On ne les disperse pas, on ne les partage pas et, sauf cas exceptionnel, on ne les garde pas chez soi.",
+  "apres": "On ne les disperse pas, on ne les partage pas entre les proches et, sauf cas exceptionnel, on ne les garde pas chez soi. Depuis 2023, l'autorité de l'Église peut toutefois permettre à une famille d'en garder une petite part dans un lieu qui a compté pour le défunt.",
+  "raison": "« On ne les partage pas » est devenu trop absolu depuis la réponse du Dicastère pour la doctrine de la foi du 9 décembre 2023, que les cours 75 et 77 citent.",
+  "source": "cours 4, leçon 9 (04.txt l. 730 et 736) ; réponse du 9 décembre 2023 au cardinal Zuppi, question 2 (vatican.va)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, question, ligne 369",
+  "avant": "Que répond la scène de Matthieu 25 ?\n",
+  "apres": "Que répond la scène de Matthieu 25 ? Dites qui y juge, qui est jugé et sur quoi.\n",
+  "raison": "L'objectif 1 et son « Je sais… » annoncent « qui juge, qui est jugé et sur quoi » ; l'exercice n'éprouvait que le troisième point.",
+  "source": "objectif 1 de la leçon 5 ; CONSIGNE.md",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1, ligne 370",
+  "avant": "<corrige><p>Ceux que le Roi rejette n'ont, eux non plus, frappé ni volé personne. Il leur reproche",
+  "apres": "<corrige><p>Le juge est le Christ, et toutes les nations sont devant lui : personne n'est dispensé de répondre. Or la scène ne dit pas que ceux qu'il rejette aient frappé ou volé quelqu'un. Il leur reproche",
+  "raison": "Suite de la correction précédente. De plus, Matthieu 25 ne dit pas que les rejetés n'ont commis aucun autre mal : il n'en dit rien.",
+  "source": "Matthieu 25:31-46 ; cours 6, leçons 2 et 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Le juge et ce qu'il regarde », ligne 331",
+  "avant": "et c'est le refus de Dieu qui y conduit un homme.",
+  "apres": "et c'est le refus de Dieu, gardé jusqu'à la mort, qui y conduit un homme.",
+  "raison": "Condition perdue : sans elle, le lecteur peut croire que toute omission mène à l'enfer.",
+  "source": "Catéchisme 1033 et 1037 ; cours 7, leçon 7 (« jusqu'au bout »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Tous sauvés ? », ligne 412",
+  "avant": "On peut donc espérer pour chacun, sans affirmer que tous seront sauvés.",
+  "apres": "On peut donc espérer pour chacun, sans affirmer que tous seront sauvés. Peut-on aller jusqu'à espérer qu'aucun homme ne soit damné ? Les théologiens en discutent, et l'Église n'a pas tranché.",
+  "raison": "L'objectif parle de « l'espérance du salut de tous » : il faut dire que ce point est discuté, comme le font le cours et l'abrégé 76.",
+  "source": "cours 7, leçon 7 (07.txt l. 580) ; 76-le-ciel-le-purgatoire-et-l-enfer, lignes 381 et 408",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le salut promis par la politique », ligne 200",
+  "avant": "Le mal habite la liberté de l'homme, et chaque génération doit choisir à nouveau le bien.",
+  "apres": "L'homme reste libre, même de faire le mal, et chaque génération doit choisir à nouveau le bien.",
+  "raison": "« Le mal habite la liberté » laisse croire que la liberté est mauvaise en elle-même. L'encyclique dit que la liberté reste toujours liberté, même pour le mal ; c'est aussi la formule du corrigé 3.",
+  "source": "Spe salvi 21 et 24 ; cours 8, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le même corps, transformé », ligne 276",
+  "avant": "qui les tirent des quatre contrastes de Paul : l'impassibilité, la clarté, l'agilité et la subtilité.",
+  "apres": "qui les tirent des quatre contrastes de Paul et les nomment, dans le même ordre, l'impassibilité, la clarté, l'agilité et la subtilité.",
+  "raison": "Les quatre mots savants paraissent sans explication ; « dans le même ordre » les relie aux quatre traits de la définition.",
+  "source": "cours 5, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3, ligne 304",
+  "avant": "Ce corps sera donc le sien, délivré de la maladie et de la mort.",
+  "apres": "Ce corps sera donc le sien, et il ne mourra plus.",
+  "raison": "« Délivré de la maladie » suppose le salut du défunt, que personne ne peut affirmer ; tous ressuscitent pour ne plus mourir, mais seuls les élus ne souffrent plus.",
+  "source": "cours 5, leçons 4 et 9 ; ligne 276 de l'abrégé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, définition d'« Antichrist », ligne 111",
+  "avant": "il combat le Christ en l'imitant.</definition>",
+  "apres": "il combat le Christ en l'imitant. On écrit aussi « Antéchrist ».</definition>",
+  "raison": "L'abrégé garde « Antichrist », la forme de la Chérubin et des abrégés 17, 19 et 20. Le lecteur trouvera « Antéchrist » dans les cours, le diagramme et le Catéchisme.",
+  "source": "cours 1, leçon 7 (01.txt l. 632) ; 1 Jean 2:18 et 2 Jean 1:7 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « L'épreuve finale et l'Antichrist », ligne 114",
+  "avant": "saint Irénée en donnait la réponse : si ce nom avait dû être connu, l'Apocalypse l'aurait dit.",
+  "apres": "saint Irénée refusait de le donner : si ce nom avait dû être connu d'avance, l'Apocalypse l'aurait dit.",
+  "raison": "« Il en donnait la réponse » se lit comme s'il donnait le nom. « D'avance » est dans le cours : l'Écriture donne des traits pour reconnaître l'adversaire le moment venu.",
+  "source": "cours 1, leçon 9 (01.txt l. 828 et 829)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, définition de « Parousie », ligne 23",
+  "avant": "La Bible le traduit ici par « Venue ».</definition>",
+  "apres": "Dans les versets de ce cours, il est traduit par « Venue ».</definition>",
+  "raison": "« Ici » ne renvoie à rien : le verset qui précède (Actes 1:11) n'a pas ce mot.",
+  "source": "Actes 1:11 et Matthieu 24:27 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "figure du corps glorieux, quatrième rangée, ligne 1594",
+  "avant": "<span class=\"zt\">corps animal</span>",
+  "apres": "<span class=\"zt\">corps naturel</span>",
+  "raison": "La Chérubin dit « corps naturel », comme l'explication de la même figure et tout le cours 5. « Corps animal » est la formule latine.",
+  "source": "1 Corinthiens 15:44 (Chérubin)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« La fin du monde et la venue du Fils de l'homme », ligne 620",
+  "avant": "qui voyait venir sur les nuées «",
+  "apres": "qui voyait venir, avec les nuées, «",
+  "raison": "Daniel dit « avec les nuées du ciel ».",
+  "source": "Daniel 7:13 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Maranatha », ligne 1169",
+  "avant": "<i>maran atha</i>, « le Seigneur vient »",
+  "apres": "<i>maran atha</i>, « Notre Seigneur vient »",
+  "raison": "Maran veut dire « notre Seigneur » ; le cours traduit ainsi.",
+  "source": "cours 3, leçon 7 (contenus/77.html l. 3506)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "citation de Matthieu 25:34, ligne 1733",
+  "avant": "depuis la fondation du monde. »”",
+  "apres": "depuis la fondation du monde.” »",
+  "raison": "Les deux guillemets fermants sont inversés : le guillemet intérieur se ferme le premier.",
+  "source": "typographie",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, « Le portrait de l'adversaire », ligne 784",
+  "avant": "La Chérubin traduit « l’homme de l’iniquité ». Le grec dit",
+  "apres": "La Chérubin traduit « l’homme de l’iniquité », et ce cours garde ce nom. Le grec dit",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, même paragraphe, ligne 784",
+  "avant": "disent « l’homme de l’impiété », nom que l’on emploie souvent aujourd’hui et que ce cours retient.",
+  "apres": "disent « l’homme de l’impiété », nom que l’on emploie souvent aujourd’hui.",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, définition, ligne 785",
+  "avant": "<definition terme=\"Homme de l’impiété\">figure annoncée en 2 Thessaloniciens 2:3-12, appelée aussi « homme de l’iniquité »",
+  "apres": "<definition terme=\"Homme de l’iniquité\">figure annoncée en 2 Thessaloniciens 2:3-12, appelée aussi « homme de l’impiété »",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, mots clés, ligne 834",
+  "avant": "<mot terme=\"Homme de l’impiété\">L’adversaire de 2 Thessaloniciens 2:3-12, appelé aussi homme de l’iniquité",
+  "apres": "<mot terme=\"Homme de l’iniquité\">L’adversaire de 2 Thessaloniciens 2:3-12, appelé aussi homme de l’impiété",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, leçon 8, exercice 1, ligne 841",
+  "avant": "ce que signifie « homme de l’iniquité » ou « homme de l’impiété ».",
+  "apres": "ce que signifie « homme de l’iniquité ».",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 6",
+  "avant": "saint Jean, l’« homme de l’impiété » chez saint",
+  "apres": "saint Jean, l’« homme de l’iniquité » chez saint",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 760",
+  "avant": "titre=\"L’« homme de l’impiété » et « ce qui",
+  "apres": "titre=\"L’« homme de l’iniquité » et « ce qui",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 763",
+  "avant": "<li>Décrire l’« homme de l’impiété » à partir de",
+  "apres": "<li>Décrire l’« homme de l’iniquité » à partir de",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 786",
+  "avant": "3:5</b>. L’homme de l’impiété accomplit jusqu’au",
+  "apres": "3:5</b>. L’homme de l’iniquité accomplit jusqu’au",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 788",
+  "avant": "majeurs de l’homme de l’impiété dans 2 Thessaloniciens",
+  "apres": "majeurs de l’homme de l’iniquité dans 2 Thessaloniciens",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 794",
+  "avant": "empêche pour un temps l’homme de l’impiété de se révéler ; son",
+  "apres": "empêche pour un temps l’homme de l’iniquité de se révéler ; son",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 818",
+  "avant": "armé contre l’homme de l’impiété.</p>",
+  "apres": "armé contre l’homme de l’iniquité.</p>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 822",
+  "avant": "contenu ; l’homme de l’impiété, qui se fera",
+  "apres": "contenu ; l’homme de l’iniquité, qui se fera",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 825",
+  "avant": "révélation de l’homme de l’impiété.</li>",
+  "apres": "révélation de l’homme de l’iniquité.</li>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 826",
+  "avant": "<li>L’homme de l’impiété rejette toute",
+  "apres": "<li>L’homme de l’iniquité rejette toute",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 835",
+  "avant": "empêche pour un temps l’homme de l’impiété de se révéler.</mot>",
+  "apres": "empêche pour un temps l’homme de l’iniquité de se révéler.</mot>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 845",
+  "avant": "révélation de l’homme de l’impiété : puisque ces",
+  "apres": "révélation de l’homme de l’iniquité : puisque ces",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 847",
+  "avant": "niveau=\"2\">Montrez que l’homme de l’impiété contrefait le",
+  "apres": "niveau=\"2\">Montrez que l’homme de l’iniquité contrefait le",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 848",
+  "avant": "place de ». L’homme de l’impiété est l’un et",
+  "apres": "place de ». L’homme de l’iniquité est l’un et",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 862",
+  "avant": "sais décrire l’homme de l’impiété et montrer en",
+  "apres": "sais décrire l’homme de l’iniquité et montrer en",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 876",
+  "avant": "href=\"#l8\">leçon 8</a> : l’homme de l’impiété et le <i>katechon</i>.</li>",
+  "apres": "href=\"#l8\">leçon 8</a> : l’homme de l’iniquité et le <i>katechon</i>.</li>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 890",
+  "avant": "rapprochant l’homme de l’impiété de Paul, la",
+  "apres": "rapprochant l’homme de l’iniquité de Paul, la",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 945",
+  "avant": "<mot terme=\"Homme de l’impiété\"></mot>",
+  "apres": "<mot terme=\"Homme de l’iniquité\"></mot>",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 1510",
+  "avant": "saint Jean, l’homme de l’impiété de saint Paul,",
+  "apres": "saint Jean, l’homme de l’iniquité de saint Paul,",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:77",
+  "ou": "cours 1, ligne 1511",
+  "avant": "Chez Paul, l’homme de l’impiété se fait adorer",
+  "apres": "Chez Paul, l’homme de l’iniquité se fait adorer",
+  "raison": "Choix tranché : la Chérubin fait référence. Elle dit « l'homme de l'iniquité », comme le diagramme, le cours 3 de ce thème, le cours et l'abrégé des Thessaloniciens.",
+  "source": "2 Thessaloniciens 2:3 (Chérubin)",
+  "gravite": "léger"
+ }
+]

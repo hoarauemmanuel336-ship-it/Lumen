@@ -1,0 +1,254 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Ce qui demeure », fin",
+  "avant": "et l'Église copte a suspendu le dialogue théologique en 2024.</p>",
+  "apres": "et l'Église copte a suspendu le dialogue théologique en 2024, avant de décider, en mai 2026, de le reprendre.</p>",
+  "raison": "La phrase laisse croire que le dialogue est encore arrêté. Le saint-synode copte a décidé de le reprendre le 22 mai 2026.",
+  "source": "Communiqué du saint-synode copte du 22 mai 2026, rapporté par Catholic Culture (25 mai 2026) et le Catholic Herald (23 mai 2026)",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie « Servir et témoigner ensemble »",
+  "avant": "Changer d'Église en conscience est un droit, et l'Église catholique accueille ceux qui le demandent.",
+  "apres": "Personne ne peut être contraint à croire, ni empêché de suivre sa conscience, qui a le devoir de chercher la vérité. L'Église catholique accueille ceux qui demandent à la rejoindre.",
+  "raison": "« Est un droit », sans précision, laisse entendre qu'il est moralement indifférent de quitter l'Église catholique. Le droit enseigné par le concile protège de la contrainte ; il ne dispense pas de chercher la vérité. Le cours 7 dit « peut, en conscience et librement », puis explique ce droit.",
+  "source": "Dignitatis humanae 1 et 2 ; Lumen gentium 14 ; cours 7, leçon sur le prosélytisme (07.txt, l. 892 et 896-897)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3",
+  "avant": "Il croit que le Christ est réellement présent dans l'eucharistie, comme l'Église catholique l'enseigne, et demande au prêtre de le communier.",
+  "apres": "Il dit partager toute la foi de l'Église catholique sur l'eucharistie, et demande au prêtre la communion.",
+  "raison": "Un luthérien croit ordinairement à la présence réelle : cela ne suffit pas. La condition est la foi catholique sur ce sacrement, sacrifice et prêtre ordonné compris. Le cours 70 le dit expressément. « Le communier » est aussi un tour vieilli.",
+  "source": "Canon 844 § 4 ; Ecclesia de Eucharistia 46 ; cours 70, 09.txt, l. 977",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, question",
+  "avant": "Que lui dites-vous sur ce que les baptistes veulent honorer, et sur ce que croit l'Église ?",
+  "apres": "Qu'est-ce qui l'unit déjà à ces baptistes ? Que lui dites-vous sur ce qu'ils veulent honorer, et sur ce que croit l'Église ?",
+  "raison": "Le « Je sais » 2 annonce « ce que le baptême, l'Écriture et la foi au Christ ont déjà uni » ; l'exercice ne l'éprouvait pas.",
+  "source": "Abrégé, leçon 3, objectif 2 et partie « Ce qui unit déjà »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2, début",
+  "avant": "<corrige><p>Les baptistes prennent le baptême très au sérieux",
+  "apres": "<corrige><p>Elle partage avec eux l'Écriture reçue comme Parole de Dieu, la foi en la Trinité et au Christ Sauveur. Les baptistes prennent le baptême très au sérieux",
+  "raison": "Suite de la correction de la question.",
+  "source": "Abrégé, leçon 3, partie « Ce qui unit déjà »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, le Filioque",
+  "avant": "et que le Père reste la première origine. Elle reconnaît aussi",
+  "apres": "et que le Père reste la première origine. Le concile de Florence a jugé que la formule des Pères grecs, « du Père par le Fils », dit la même foi. L'Église reconnaît aussi",
+  "raison": "Le rapprochement manque : c'est ce que le cours et le diagramme rangent sous « rapproché », et ce que disent les abrégés 28 et 29 (Florence, Catéchisme 248).",
+  "source": "Cours 2, 02.txt, l. 232 et 523 ; diagramme, Filioque ; Catéchisme 248",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau, un protestant à la messe",
+  "avant": "Seulement si cinq conditions sont réunies : un danger",
+  "apres": "Seulement si toutes ces conditions sont réunies : un danger",
+  "raison": "L'abrégé 70 et le cours 70 comptent quatre conditions, celui-ci cinq, pour le même contenu (la foi et les dispositions sont réunies là, séparées ici). Le canon ne les compte pas.",
+  "source": "Canon 844 § 4 ; abrégé 70, leçon 5 ; cours 70, 09.txt, l. 925",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau, en-tête",
+  "avant": "La règle catholique (canon 844 du Code de droit canonique)",
+  "apres": "La règle catholique (canon 844 du Code de droit canonique, qui vaut aussi pour la confession et l'onction des malades)",
+  "raison": "Le canon porte sur trois sacrements, et le lecteur ne le sait pas.",
+  "source": "Canon 844 § 2 à 4 ; cours 10, 10.txt, l. 871",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, après le tableau",
+  "avant": "les conditions précises sont de discipline, et leur application se discute, en particulier",
+  "apres": "les conditions précises sont fixées par le droit. Elles obligent, et la manière de les appliquer se discute, en particulier",
+  "raison": "« De discipline, et leur application se discute » peut se lire comme « facultatives ». Jean-Paul II rappelle qu'on ne s'en dispense pas.",
+  "source": "Ecclesia de Eucharistia 46 ; cours 10, 10.txt, l. 877-890",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "Il interdisait aux catholiques des congrès qui, selon lui, laissaient la doctrine de côté : c'était",
+  "apres": "Il interdisait aux catholiques des congrès qui, selon lui, taisaient les divergences de doctrine et cherchaient l'union sur un minimum de vérités : c'était",
+  "raison": "Trop raccourci : la conférence de Lausanne (1927), que vise l'encyclique, était consacrée aux doctrines. Le cours dit que ces congrès laissaient de côté les divergences.",
+  "source": "Cours 1, 01.txt, l. 344, 533 et 578",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « 1999 »",
+  "avant": "Méthodistes, anglicans et réformés s'y sont associés entre 2006 et 2017.",
+  "apres": "Les méthodistes et les réformés s'y sont associés, en 2006 et en 2017, et la Communion anglicane en a affirmé la substance.",
+  "raison": "Accord avec l'abrégé 53, qui distingue les deux actes.",
+  "source": "Abrégé 53, leçon 6 ; cours 5, 05.txt, l. 689",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie « La vérité dans l'amour »",
+  "avant": "Saint Paul demande de grandir {Éphésiens 4:15|En professant la vérité dans l’amour}.",
+  "apres": "Saint Paul tient les deux ensemble : {Éphésiens 4:15|En professant la vérité dans l’amour, nous grandirons de toutes manières vers celui qui est la tête, le Christ.}",
+  "raison": "Citation raccordée de travers (majuscule en milieu de phrase), et le but, le Christ, était perdu.",
+  "source": "Éphésiens 4:15, Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Trois familles »",
+  "avant": "<p>L'Église orthodoxe se comprend comme",
+  "apres": "<p>Les deux premières familles forment ensemble les Églises orientales anciennes. L'Église orthodoxe se comprend comme",
+  "raison": "« Églises orientales anciennes » et « oriental ancien » reviennent dans les leçons 1, 2 et 5 sans être expliqués, à côté d'« orthodoxes orientales ».",
+  "source": "Cours 3, leçon 1 (03.txt, l. 51-53)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « Un même Christ »",
+  "avant": "le pape Paul VI et le pape copte Chenouda III ont confessé",
+  "apres": "le pape Paul VI et Chenouda III, chef de l'Église copte, qui porte lui aussi le titre de pape, ont confessé",
+  "raison": "Un novice ne sait pas qu'il existe un « pape copte ».",
+  "source": "Cours 3, 03.txt, l. 335",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie « 1965 »",
+  "avant": "En 1054, un légat du pape et le patriarche",
+  "apres": "En 1054, un légat (un envoyé du pape) et le patriarche",
+  "raison": "Mot non expliqué.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "« Je t'accorde que l'évêque de Rome intervenait autrement en Orient, et plus rarement qu'aujourd'hui en Occident.",
+  "apres": "« Je t'accorde que l'évêque de Rome n'agissait pas en Orient comme en Occident, et qu'il ne gouvernait pas alors comme aujourd'hui.",
+  "raison": "Phrase ambiguë : on ne sait pas si l'on compare deux époques ou deux régions.",
+  "source": "Cours 2, 02.txt, l. 414 et 429",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, réformés",
+  "avant": "des assemblées de pasteurs et d'anciens, sans évêques.",
+  "apres": "des assemblées de pasteurs et d'anciens, d'ordinaire sans évêques.",
+  "raison": "Quelques Églises réformées, comme celle de Hongrie, ont des évêques.",
+  "source": "Cours 5, 05.txt, l. 424",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, luthériens",
+  "avant": "la Confession d'Augsbourg (1530)</td>",
+  "apres": "la Confession d'Augsbourg (1530), leur texte de foi</td>",
+  "raison": "Nom jamais expliqué, et l'exercice 1 s'y appuie.",
+  "source": "Cours 4, 04.txt, l. 38",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exemple des anabaptistes",
+  "avant": "Au XVIe siècle, entre deux mille et deux mille cinq cents anabaptistes, les ancêtres des mennonites, furent exécutés par des autorités catholiques surtout, et aussi protestantes.",
+  "apres": "Au XVIe siècle, au moins deux mille anabaptistes, les ancêtres des mennonites, furent exécutés, par des autorités catholiques surtout, et aussi protestantes.",
+  "raison": "L'abrégé 31 dit « de deux mille à plusieurs milliers » ; la fourchette étroite est celle d'un rapport, qui la donne comme un ordre de grandeur.",
+  "source": "Abrégé 31 (Réformes protestantes), leçon 4 ; cours 8, 08.txt, l. 840",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 11, « Une crise et une pause »",
+  "avant": "ses membres ont salué Léon XIV à l’audience générale.</p>",
+  "apres": "ses membres ont salué Léon XIV à l’audience générale. Le 22 mai 2026, après un entretien téléphonique entre Léon XIV et Tawadros II, le saint-synode copte a décidé de reprendre le dialogue théologique.</p>",
+  "raison": "Fait nouveau : la suspension a pris fin.",
+  "source": "Communiqué du saint-synode copte du 22 mai 2026, rapporté par Catholic Culture (25 mai 2026) et le Catholic Herald (23 mai 2026)",
+  "gravite": "grave"
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 11, L'essentiel",
+  "avant": "l’Église copte a suspendu le dialogue théologique avec l’Église catholique.</li>",
+  "apres": "l’Église copte a suspendu le dialogue théologique avec l’Église catholique ; elle a décidé de le reprendre en mai 2026.</li>",
+  "raison": "Même raison.",
+  "source": "Communiqué du saint-synode copte du 22 mai 2026, rapporté par Catholic Culture (25 mai 2026) et le Catholic Herald (23 mai 2026)",
+  "gravite": "grave"
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 11, L'essentiel",
+  "avant": "<li>Le dialogue se poursuit sous d’autres formes, avec une évaluation",
+  "apres": "<li>Pendant cette pause, le travail a continué sous d’autres formes, avec une évaluation",
+  "raison": "Accord avec la ligne précédente.",
+  "source": "Communiqué du saint-synode copte du 22 mai 2026, rapporté par Catholic Culture (25 mai 2026) et le Catholic Herald (23 mai 2026)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "dialogues avec les Églises orientales anciennes, questions ouvertes",
+  "avant": "l’Église copte a suspendu le dialogue théologique. Le dialogue se poursuit sous d’autres formes.</p>",
+  "apres": "l’Église copte a suspendu le dialogue théologique ; elle a décidé de le reprendre en mai 2026.</p>",
+  "raison": "Même raison.",
+  "source": "Communiqué du saint-synode copte du 22 mai 2026, rapporté par Catholic Culture (25 mai 2026) et le Catholic Herald (23 mai 2026)",
+  "gravite": "grave"
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 10, leçon 10, exemple du luthérien hospitalisé",
+  "avant": "Il croit que le Christ est réellement présent dans l’eucharistie et il y est bien disposé.",
+  "apres": "Il partage la foi catholique sur l’eucharistie, y compris sur le sacrifice et la nécessité du prêtre ordonné, et il y est bien disposé.",
+  "raison": "La seule foi en la présence réelle ne remplit pas la quatrième condition que le cours vient d'énoncer. Le cours 70 le précise.",
+  "source": "Ecclesia de Eucharistia 46 ; cours 70, 09.txt, l. 977",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 9, repère du 11 mai 2023",
+  "avant": "les vingt et un martyrs coptes tués en Libye en 2015 seront",
+  "apres": "les vingt et un martyrs tués en Libye en 2015, vingt coptes et un Ghanéen, seront",
+  "raison": "L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 3, 03.txt, l. 1058 ; cours 10, 10.txt, l. 945-946",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 9, L'essentiel",
+  "avant": "en 2023, vingt et un martyrs coptes ont été inscrits",
+  "apres": "en 2023, vingt et un martyrs de Libye, vingt coptes et un Ghanéen, ont été inscrits",
+  "raison": "L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 3, 03.txt, l. 1058 ; cours 10, 10.txt, l. 945-946",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 10, leçon 11",
+  "avant": "L’Église catholique a inscrit les vingt et un coptes dans son martyrologe",
+  "apres": "L’Église catholique a inscrit ces vingt et un hommes dans son martyrologe",
+  "raison": "L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 3, 03.txt, l. 1058 ; cours 10, 10.txt, l. 945-946",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:103",
+  "ou": "cours 10, leçon 11, L'essentiel",
+  "avant": "les vingt et un martyrs coptes de Libye comme signe",
+  "apres": "les vingt et un martyrs de Libye, vingt coptes et un Ghanéen, comme signe",
+  "raison": "L'un des vingt et un n'était pas copte : le cours 10 le dit lui-même. Relevé par le rédacteur, confirmé.",
+  "source": "Cours 3, 03.txt, l. 1058 ; cours 10, 10.txt, l. 945-946",
+  "gravite": "léger"
+ }
+]
