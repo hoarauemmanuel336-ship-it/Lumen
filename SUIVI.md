@@ -200,3 +200,4 @@ Lettre de Léon XIV du 30 nov. 2026 sur Amoris laetitia (cours 74, 88, 100 ; ini
 À vérifier à la source : phrase de Léon XIV du 9 janvier 2026 (discours au corps diplomatique) dans 87-la-bioethique, leçon 5.
 À dire à Emmanuel : l'initiation 86, qu'il avait approuvée, passe de 5 à 9 leçons.
 À trancher à la fin (IA principale) : titres et sous-titres dépassés par le contenu (10-l-antiquite « de Socrate à Plotin », 10-les-temps-modernes « au personnalisme ») ; Isaïe 7:14 (la Chérubin écrit « la Vierge », 11/10 dit « jeune femme ») ; baptême des Témoins de Jéhovah (68) ; Marc 10:1-31 absent (18-marc).
+Vérifier au contrôle final (passage d'humaniser) : 73 (absolution d'un mourant, « pour le salut des mourants »), 58 (Feeney), 85 (« C'est tout ce que Monique avait demandé », leçon 3), 19-la-vie… (« l'explication la plus profonde », leçon 6), 33-de-leon-xiii (leçons 6 et 13).
