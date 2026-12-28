@@ -1,0 +1,46 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "<p>L'ordre du monde conduit à la même conclusion. Une graine devient un arbre et non une pierre, et les astres suivent des lois si précises qu'on prévoit une éclipse des siècles à l'avance. Or ni la graine ni les astres ne pensent : ils ne peuvent pas se diriger d'eux-mêmes vers un but qu'ils ignorent. Une flèche n'atteint la cible que si un archer l'a dirigée. L'ordre du monde renvoie donc à une intelligence qui l'a pensé.</p>\n<p>La beauté mène au même point. Celle des choses est limitée et passagère : les choses ne sont donc pas belles par elles-mêmes, elles reçoivent leur beauté. Il faut une beauté sans limite, qui en soit la source.</p>",
+   "raison": "« Elles », « l' » et « elle » renvoyaient à deux noms différents dans la même phrase."
+  },
+  {
+   "i": 5,
+   "apres": "</p><p>Dieu ne sert pas non plus à expliquer ce que la science ignore encore : il deviendrait alors moins utile à chaque découverte. Le raisonnement part au contraire de ce qu'elle découvre : la nature obéit à des lois que l'intelligence peut comprendre. Plus la science fait voir cet ordre, plus on peut se demander d'où il vient.</p></attention>",
+   "raison": "« au risque de » se rattachait mal au sujet « Dieu »."
+  },
+  {
+   "i": 6,
+   "apres": "<p>L'autre chemin part de nous. Il s'appuie sur deux expériences que chacun peut faire.</p>\n<p>La première est celle de la conscience. L'homme est libre, et pourtant sa conscience lui commande parfois d'agir contre son intérêt, alors que personne ne le saura. Il ne s'est pas donné cette loi lui-même, car il pourrait alors s'en dispenser à son gré. Une loi inscrite dans le cœur suppose quelqu'un qui l'y a inscrite.</p>\n<p>La seconde est celle d'un désir sans limite. L'homme cherche le vrai même quand il ne lui sert à rien, et il désire un bonheur qu'aucun bien de ce monde ne comble. Or la matière est toujours limitée, et un être fait seulement de matière se contenterait de biens limités comme lui. Il y a donc en l'homme une âme spirituelle, qui dépasse la matière. Comme la matière ne peut pas donner ce qu'elle n'a pas, cette âme vient d'une source spirituelle, Dieu.</p>",
+   "raison": "Maillon du cours 01/02 (« la matière est toujours limitée ») ; « cette loi » précisé."
+  },
+  {
+   "i": 8,
+   "apres": "</p><p>L'Écriture honore d'ailleurs des justes qui n'appartiennent pas à Israël, le peuple que Dieu va se choisir, comme Melchisédek, un roi et prêtre étranger qui bénit Abraham, ou Job, resté droit dans le malheur. Ils ont cru au vrai Dieu bien avant la venue du Christ. Leur sainteté venait pourtant déjà de lui : toute grâce vient du Christ, même chez ceux qui ne pouvaient pas le connaître.</p>",
+   "raison": "Israël n'a pas encore été présenté : l'appel d'Abraham vient dans la partie suivante."
+  },
+  {
+   "i": 9,
+   "apres": "<p>Les descendants de Jacob, le peuple d'Israël, sont devenus esclaves en Égypte. Dieu se révèle à Moïse dans un buisson qui brûle sans se consumer, et l'envoie les délivrer. Moïse lui demande son nom, et Dieu répond : {Exode 3:14|Je suis celui qui suis.}</p>\n<p>Cette réponse dit deux choses. Dieu donne son nom : on peut donc l'appeler, et il se rend proche. Mais ce nom ne ressemble à aucun autre. Il dit que Dieu est, sans commencement et sans dépendre de personne, alors que tout le reste a reçu l'existence. Aucun mot humain ne peut l'enfermer.</p>",
+   "raison": "Rien ne reliait Jacob et le peuple d'Israël, nommé juste après."
+  },
+  {
+   "i": 12,
+   "apres": "<p>On oppose parfois le Dieu sévère de la Loi au Dieu d'amour de l'Évangile. C'est le même. Aimer Dieu de tout son cœur et son prochain comme soi-même sont deux commandements de la Loi, que Jésus cite.</p>\n<p>Ce que l'Évangile apporte de nouveau, c'est la force de les accomplir. La Loi disait ce qu'il faut faire, mais elle ne donnait pas, à elle seule, cette force. Les prophètes l'avaient promise : Dieu écrirait sa Loi dans les cœurs, et il mettrait dans les hommes son Esprit pour qu'ils gardent ses commandements. C'est cet Esprit que donne la nouvelle Alliance.</p>",
+   "raison": "« un Esprit » était flou (Ézéchiel dit « mon Esprit »), et rien ne disait que la promesse est tenue (cours 01/04, leçon 4.8, corrigé)."
+  },
+  {
+   "i": 13,
+   "apres": "</p><p>On pense d'ordinaire qu'Adam, le premier homme, est le modèle, et que le Christ vient seulement après lui, pour réparer la faute. Saint Paul voit plus loin. Il écrit d'Adam qu'il {Romains 5:14|est la figure de celui qui devait venir}. Une figure annonce plus grand qu'elle : Adam a donc été fait en vue du Christ. La raison en est que l'homme est créé à l'image de Dieu, et que l'image parfaite de Dieu, c'est le Christ.</p>\n<p>Adam est ainsi comme l'esquisse que trace un architecte, et le Christ comme l'édifice en vue duquel elle est tracée. Celui qui n'a vu que l'esquisse ne comprend vraiment ses lignes qu'en voyant l'édifice. De même, nos désirs et notre liberté ne prennent tout leur sens que dans le Christ, l'homme achevé.</p>",
+   "raison": "« Saint Paul dit l'inverse » pouvait faire croire que le Christ n'est pas venu réparer ; le verset n'était pas cité ; le mot « figure » n'était pas expliqué (cours 01/05, Romains 5:14 et corrigé)."
+  },
+  {
+   "i": 18,
+   "apres": "Les suivantes vont de la vigilance à l'interdiction. L'une d'elles vise le cas où le phénomène est bon en lui-même, mais où des personnes s'en servent à leur profit : la conduite du lieu est alors confiée à l'évêque, ou à un délégué de Rome. La dernière",
+   "raison": "Le délégué est nommé par le Saint-Siège, non par l'évêque (cours 01/07, définition de sub mandato)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 12,
+   "apres": "<p>L'Église enseigne avec eux que le salut est un don et que l'élection est gratuite. Sur le reste, le concile de Trente répond en 1547, dans son décret sur la justification, l'acte par lequel Dieu rend juste le pécheur.</p>\n<p>À Luther, il répond que la liberté est affaiblie et non détruite : mue par Dieu, elle coopère, et elle peut refuser. À la doctrine que Calvin soutient, il oppose que la grâce qui rend juste n'est pas réservée aux élus : un homme peut la recevoir vraiment, puis la perdre par sa faute. Le concile enseigne aussi que le Christ est mort pour tous, et il condamne l'idée que Dieu prédestinerait des hommes au mal.</p>",
+   "raison": "Le cours (52/09, leçon 9) ne prête pas à Calvin la thèse d'une mort du Christ pour les seuls élus, mais celle d'une grâce réservée aux élus (canon 17) : la mort pour tous (chapitre 3) est un enseignement positif du concile."
+  },
+  {
+   "i": 30,
+   "apres": "<p>La condamnation n'a pas clos la querelle. Le théologien Antoine Arnauld et ses amis de l'abbaye de Port-Royal, près de Paris, acceptent de condamner les cinq phrases, mais ils nient qu'elles expriment ce que Jansénius a voulu dire dans son livre. Ils pouvaient ainsi se soumettre au pape et garder la doctrine de l'<i>Augustinus</i>. Les papes répondent que l'Église peut juger du sens d'un livre quand la foi est en jeu.</p>\n<p>Cette doctrine reparaît plus tard chez d'autres auteurs. Pasquier Quesnel la fait passer dans un livre de piété très lu, où il écrit par exemple qu'aucune volonté humaine ne résiste à la grâce quand Dieu veut sauver une âme. En 1713, Clément XI en condamne cent une propositions par un acte solennel, la bulle <i>Unigenitus</i>, qu'une partie du clergé français refuse. En 1794, Pie VI condamne encore les thèses d'une assemblée de prêtres tenue à Pistoie, en Toscane, autour de l'évêque.</p>",
+   "raison": "« Sous d'autres noms » laisse croire que la doctrine a changé d'appellation."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

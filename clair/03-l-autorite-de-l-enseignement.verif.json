@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 10,
+   "apres": "<exemple><p>Au début du vingtième siècle, des auteurs étudient la Bible en partant souvent de l'idée que rien de surnaturel n'est possible, et leurs conclusions mettent en cause son inspiration par Dieu et sa vérité. Un organisme de Rome, la Commission biblique pontificale, répond pour protéger les fidèles. Elle défend un principe ferme, l'inspiration de l'Écriture. Mais elle y joint des positions sur l'auteur et la date de certains livres, par exemple que Moïse est à l'origine des cinq premiers.</p>\n<p>Ces questions-là relèvent de la recherche historique, et l'Église l'a rouverte à partir de 1943. Le principe, lui, n'a pas bougé. Ceux qui avaient suivi les premières réponses n'avaient pas eu tort : la mise en garde était justifiée en son temps.</p></exemple>",
+   "raison": "Durci : le cours dit « souvent liées à une philosophie qui nie le surnaturel » et « mettent en cause » (03/07)."
+  },
+  {
+   "i": 12,
+   "apres": "La conscience peut en effet se tromper, et elle a besoin d'être formée. Le chrétien la forme en écoutant l'Église. Le Magistère ne lui impose pas alors des vérités étrangères : il lui montre celles qu'elle devrait déjà posséder (saint Jean-Paul II, <i>Veritatis splendor</i> 64).</p>\n<p>La conscience garde donc toute sa place quand il faut décider d'un acte. Mais nul ne peut refuser",
+   "raison": "« d'elle-même » n'est ni dans le cours ni dans Veritatis splendor 64."
+  },
+  {
+   "i": 13,
+   "apres": "<p>Beaucoup de catholiques tiennent les deux pour vraies. La première est révélée, et l'Église la professe dans le Credo : la nier en le sachant, c'est quitter la foi. La seconde n'a pas les mêmes appuis. La Tradition enseigne que chaque baptisé a son ange gardien. L'étendre à tout être humain, même non baptisé, est l'avis général des théologiens, mais l'Église ne l'a jamais enseigné expressément : en douter, c'est s'écarter de cet avis, et non quitter la foi. Les théologiens ont forgé des outils pour dire de telles différences.</p>",
+   "raison": "« et rien de plus » contredisait le tableau de la partie 3 (« téméraire, si l'on s'en écarte sans raison sérieuse »)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

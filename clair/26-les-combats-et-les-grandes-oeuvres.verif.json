@@ -1,0 +1,34 @@
+{
+ "amender": [
+  {
+   "i": 8,
+   "apres": "et il voit dans ces mots une excuse pour les paresseux : si c'est à Dieu de donner ce qu'il commande, pense-t-il, le pécheur dira qu'il n'a rien reçu, et le chrétien tiède attendra que Dieu agisse à sa place.</p>",
+   "raison": "l'objection ne montrait pas encore le « paresseux » ; elle est rendue à Pélage et complétée (cours 26/07, leçon 8, « Pourquoi Pélage ne la supportait pas »)"
+  },
+  {
+   "i": 9,
+   "apres": "Les deux moitiés de la phrase se répondent. Si l'on devient pécheur par Adam seulement en l'imitant, on devient juste par le Christ seulement en l'imitant, et le Christ n'est plus qu'un modèle à suivre. Or il est notre Sauveur : il nous donne une vie nouvelle, et pas seulement un exemple. De la même façon, nous recevons d'Adam une nature blessée, et pas seulement un mauvais exemple.</p>",
+   "raison": "« C'est donc aussi que » se lisait mal, et la conclusion ne répondait pas à la thèse du mauvais exemple"
+  },
+  {
+   "i": 15,
+   "apres": "Jansénius avait fait un système des formules les plus dures d'Augustin, celles que l'Église avait laissées de côté. Chez lui, la volonté est dite libre dès que rien ne la contraint du dehors, mais l'attrait le plus fort décide à sa place. Pour Augustin, la grâce guérit la volonté, et c'est l'homme lui-même qui veut et qui agit avec elle.</p>",
+   "raison": "justice envers Jansénius, qui parle d'une liberté sans contrainte (cours 26/11, « Augustin n'est pas Jansénius »)"
+  },
+  {
+   "i": 20,
+   "apres": "<p>Aux nouveaux baptisés, Augustin montre le pain consacré : il « est le corps du Christ ». Or Paul donne aussi ce nom aux chrétiens : {1 Corinthiens 12:27|vous êtes le Corps du Christ}. D'où cette parole : « Soyez ce que vous voyez, et recevez ce que vous êtes. » Ils voient sur l'autel le corps du Christ, et ils doivent devenir ce corps, unis à lui et entre eux. Ils en sont déjà membres par le baptême : en communiant, ils reçoivent donc ce qu'ils sont.</p>",
+   "raison": "« c'est lui » était ambigu ; la seconde moitié de la citation est reprise dans ses mots"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 3, partie 2",
+   "obstacle": "La prière qui ouvre la leçon et indigne Pélage n'est jamais expliquée : on a l'objection, sans la réponse d'Augustin.",
+   "avant": "« en commandant, il t'avertit de faire ce que tu peux, et de demander ce que tu ne peux pas ».</p>",
+   "apres": "« en commandant, il t'avertit de faire ce que tu peux, et de demander ce que tu ne peux pas ».</p>\n<p>C'est le sens de la prière qui indignait Pélage. « Commande ce que tu veux » laisse le commandement entier : Augustin ne demande pas à Dieu d'exiger moins. « Donne ce que tu commandes » demande la force d'obéir, et il reste à obéir.</p>",
+   "source": "cours 26/07, leçon 8, « Pourquoi Pélage ne la supportait pas »"
+  }
+ ]
+}

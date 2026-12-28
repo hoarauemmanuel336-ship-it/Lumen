@@ -1,0 +1,41 @@
+{
+ "amender": [
+  {
+   "i": 6,
+   "apres": "<p>Pour Luther, le pécheur est justifié par la foi seule, la confiance qui saisit la justice du Christ. Dieu impute cette justice au croyant : il la met à son compte, et ne lui compte plus ses péchés. La justice qui le sauve reste donc celle du Christ. Dieu commence bien à renouveler ce croyant, et les bonnes œuvres suivent comme un fruit, sans rien mériter. Mais ce n'est pas ce renouvellement qui le fait tenir pour juste. Le croyant demeure « à la fois juste et pécheur » : juste, parce que Dieu lui compte la justice du Christ ; pécheur, parce que le mal l'habite encore. Il ne s'appuie donc jamais sur ce qu'il est devenu, toujours sur le Christ.</p>\n<p>Le concile doit donc dire si la justice donnée par Dieu reste hors de l'homme, ou si elle devient vraiment la sienne. Le décret du 13 janvier 1547 répond",
+   "raison": "la formule « à la fois juste et pécheur » était citée sans être expliquée (cours 31/02, leçon 9)"
+  },
+  {
+   "i": 7,
+   "apres": "<li>La justice donnée est réelle. Ce qui nous fait justes est la justice de Dieu, « non celle par laquelle il est juste lui-même, mais celle par laquelle il nous rend justes ». Il s'agit donc de la justice que Dieu nous donne, et non de celle qu'il possède en lui-même. Avec Luther, le concile dit ainsi qu'elle vient de Dieu. Contre lui, il dit qu'elle devient vraiment la nôtre : Dieu la répand dans le cœur avec la charité, et elle transforme l'homme. Quand Dieu déclare juste un pécheur, il le rend juste.</li>",
+   "raison": "la moitié « non celle par laquelle il est juste lui-même » restait sans explication, et le mot décisif, « rend », n'était pas relevé (cours 31/02, leçon 9, corrigé « Justice imputée, justice infuse »)"
+  },
+  {
+   "i": 9,
+   "apres": "<p>Le canon 9 demande une lecture exacte. Il condamne celui qui dit que l'impie, c'est-à-dire le pécheur, est justifié par la foi seule, « en ce sens que rien d'autre ne serait requis qui coopère à l'obtention de la grâce de la justification », et qu'il ne serait nullement nécessaire que sa volonté s'y prépare. Les mots « en ce sens » comptent. Le concile rejette l'idée que l'homme n'aurait aucune part à prendre au don qu'il reçoit. Appelé et aidé par la grâce, l'adulte s'y prépare : il croit, il espère en la miséricorde de Dieu, il commence à l'aimer et se détourne de son péché. Le canon ne condamne donc pas toute façon de dire « par la foi seule ». Des auteurs catholiques avaient employé ces mots avant la Réforme, dans un sens qui n'exclut pas la charité.</p>",
+   "raison": "on ne voyait ni en quoi consiste cette préparation, ni quelle façon de dire « par la foi seule » reste permise (cours 53/02, présentation du chapitre 6 ; cours 53/01, leçon 2, attention)"
+  },
+  {
+   "i": 10,
+   "apres": "<p>Les réformateurs disaient aussi que la foi qui justifie donne la certitude d'être pardonné. Le concile écarte la « vaine confiance » de celui qui se dit sûr d'être pardonné et se repose sur cette seule certitude. Personne ne peut savoir qu'il est en état de grâce aussi sûrement qu'il tient les vérités de la foi, mais tous doivent garder une ferme espérance en la miséricorde de Dieu.</p>",
+   "raison": "tournure difficile à suivre : on ne voyait plus ce qui est écarté (cours 31/09, leçon 4, définition de la vaine confiance)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 3, partie 1",
+   "obstacle": "« leur désir peut parfois en tenir lieu » : le désir de qui, et de quoi ?",
+   "avant": "et leur désir peut parfois en tenir lieu.",
+   "apres": "et le désir de les recevoir peut parfois en tenir lieu.",
+   "source": "cours 31/09, leçon 5 (canon 4 : sans eux ou sans leur désir)"
+  },
+  {
+   "ou": "leçon 3, partie 4",
+   "obstacle": "« accomplit une satisfaction » : le mot n'est expliqué que dans les mots clés",
+   "avant": "et accomplit une satisfaction, qui tire toute sa valeur des mérites du Christ.",
+   "apres": "et accomplit une satisfaction, c'est-à-dire une œuvre de pénitence, qui tire toute sa valeur des mérites du Christ.",
+   "source": "mot clé « Satisfaction » de la même leçon"
+  }
+ ]
+}

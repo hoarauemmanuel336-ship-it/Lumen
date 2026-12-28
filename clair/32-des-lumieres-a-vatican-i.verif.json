@@ -1,0 +1,31 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "Certaines mesures étaient attendues, comme un traitement digne pour les curés. Les évêques reconnaissent aussi que l'État peut régler ce qui est temporel, comme les biens et leur gestion.</p>\n<p>Mais la loi va plus loin. Elle décide seule comment on devient évêque, dans quel diocèse, et de qui l'on reçoit sa mission. Or cette mission vient du Christ, qui l'a confiée aux Apôtres et à leurs successeurs. Saint Paul dit aux responsables de l'Église d'Éphèse : {Actes 20:28|l'Esprit Saint vous a établis gardiens}. Une assemblée politique ne peut donc ni la donner ni la retirer. La loi réduit aussi",
+   "raison": "« ne contestent pas non plus » n'enchaînait sur rien, et « temporel » n'était pas expliqué (cours 32/06, leçon 3 et son corrigé)"
+  },
+  {
+   "i": 5,
+   "apres": "<p>Il en fait découler la « liberté de conscience ». Par ces mots, il désigne une thèse précise : chacun aurait le droit de croire et de professer ce qu'il veut, et l'État devrait garantir également toutes les opinions religieuses, puisque aucune ne serait plus vraie qu'une autre. C'est cette liberté, fondée sur l'indifférentisme, qu'il condamne. Il n'a pas enseigné qu'on puisse forcer quelqu'un à croire :",
+   "raison": "le raisonnement condamné se lisait comme une affirmation du cours, et la définition perdait le droit de chacun de croire et de professer ce qu'il veut (cours 32/08, leçon 4, définition et attention)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 1, partie 2, tableau",
+   "obstacle": "« Une théologie rangée sous la raison » : on ne voit pas ce que cela veut dire",
+   "avant": "<td>Une théologie rangée sous la raison</td>",
+   "apres": "<td>La théologie, mais classée parmi les savoirs que la raison juge, et non plus au-dessus d'eux</td>",
+   "source": "cours 32/05, leçon 4 (l'arbre des connaissances)"
+  },
+  {
+   "ou": "leçon 6, partie 3, encadré",
+   "obstacle": "« irréformables par elles-mêmes » : la formule est commentée sans être d'abord expliquée",
+   "avant": "et non en vertu du consentement de l'Église ». La formule vise le gallicanisme,",
+   "apres": "et non en vertu du consentement de l'Église » : elles sont définitives dès que le pape les prononce. La formule vise le gallicanisme,",
+   "source": "mot clé « Irréformable » de la même leçon ; cours 32/10"
+  }
+ ]
+}

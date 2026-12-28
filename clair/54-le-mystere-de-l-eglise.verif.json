@@ -1,0 +1,31 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "La Genèse raconte qu'à Babel les hommes avaient cessé de se comprendre et s'étaient dispersés. À la Pentecôte, chacun garde sa langue, et tous comprennent : Dieu commence à rassembler ce qui était dispersé.</p>",
+   "raison": "À Babel, les hommes ne forment encore qu'un peuple ; « dispersés » prépare la fin de la phrase suivante."
+  },
+  {
+   "i": 7,
+   "apres": "<p>La première ne garde que l'invisible : la vraie Église serait la société des seuls élus, connue de Dieu seul. Jan Hus, prêtre tchèque, l'a soutenu au début du XVe siècle, et le concile de Constance a condamné cette doctrine en 1415. Les réformateurs protestants du XVIe siècle ne vont pas aussi loin. Ils admettent une Église visible, mais, pour eux, l'Église au sens propre est l'assemblée des vrais croyants, que Dieu seul connaît avec certitude.</p>\n<p>L'idée d'une Église des seuls élus s'accorde mal avec ce que dit Jésus. Il compare le Royaume à l'œuvre dans ce monde à {Matthieu 13:47|un filet qu’on jette dans la mer et qui ramène toutes sortes de poissons}, triés seulement à la fin. Les bons et les mauvais sont donc ensemble dans le même filet jusqu'au jugement.</p>\n<p>Il y a aussi une difficulté pratique. Si Dieu seul connaît les vrais membres de l'Église, où le chrétien ira-t-il recevoir la Parole et les sacrements ? Les réformateurs répondent : là où l'Évangile est bien prêché et les sacrements bien donnés. Mais quand deux prédicateurs se contredisent, il faut encore quelqu'un pour dire lequel prêche bien l'Évangile. L'Église a donc besoin de pasteurs que l'on puisse reconnaître.</p>",
+   "raison": "« Parle autrement » visait aussi les réformateurs, qui admettent des méchants mêlés aux bons dans l'Église visible (cours 54/03, l. 499-501). Même raison de justice."
+  },
+  {
+   "i": 12,
+   "apres": "<attention><p>Dans son mystère, l'Église universelle précède donc chaque Église particulière : c'est d'elle qu'une communauté reçoit d'être Église. La lettre <i>Communionis notio</i> (1992) l'enseigne. Elle vient de la Congrégation pour la doctrine de la foi, l'organisme du Saint-Siège qui veille sur l'enseignement de la foi.</p><p>Entre 1999 et 2001, le cardinal Ratzinger et Walter Kasper, évêque devenu cardinal en 2001, ont discuté de la manière de l'expliquer. Le second craignait que l'on ne confonde l'Église universelle avec Rome, et que l'on n'en tire un centralisme romain. Tous deux refusaient de voir dans l'Église une fédération. Le débat ne portait pas sur la foi elle-même, et la lettre reste un enseignement à recevoir.</p></attention>",
+   "raison": "Nuance de la lettre (n. 9, « dans son mystère essentiel ») perdue ; la suite l'explique."
+  },
+  {
+   "i": 14,
+   "apres": "Le pape a de son côté un pouvoir plein sur toute l'Église, pasteurs et fidèles, et il peut l'exercer directement dans chaque diocèse. Mais il lui est donné pour affermir celui des évêques, et non pour le remplacer.</p>",
+   "raison": "« Pouvoir plein », terme défini à Vatican I et présent dans l'original, avait disparu."
+  },
+  {
+   "i": 17,
+   "apres": "Elle enseigne aussi, sans la définir, une doctrine à laquelle les fidèles doivent une adhésion religieuse de la volonté et de l'intelligence (<i>Lumen gentium</i> 25), par exemple sur le collège des évêques. Cette adhésion, qu'on appelle aussi soumission religieuse, n'est pas l'acte de foi que demande un dogme. Elle est pourtant intérieure et réelle : on la donne à l'enseignement du pape et des évêques parce qu'ils ont reçu du Christ la charge d'enseigner. Elle laisse enfin ouvertes certaines questions discutées entre théologiens.</p>",
+   "raison": "« Accord sincère » affaiblissait le degré ; formule accordée avec le cours et l'abrégé 03 (« adhésion intérieure et réelle », canon 752)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

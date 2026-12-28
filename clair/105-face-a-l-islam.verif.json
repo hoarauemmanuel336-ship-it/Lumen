@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "<p>La <b>nature</b> d'un être, c'est ce qu'il est ; la <b>personne</b>, c'est celui qu'il est. Pierre, Jacques et Jean ont tous une nature humaine, mais chacun a la sienne : c'est pourquoi l'on compte trois hommes. La nature divine, elle, est infinie et ne se multiplie pas. Le Père, le Fils et l'Esprit n'en ont ni une part, ni un exemplaire chacun : chacun est l'unique Dieu tout entier. On ne compte donc pas trois dieux.</p>\n<p>Al-Warrâq demanderait alors ce qui les distingue. Ce n'est rien de ce qu'ils ont, puisqu'ils ont tout en commun. C'est leur relation : le Père engendre, le Fils est engendré, l'Esprit procède de l'un et de l'autre. Être Père, c'est être Père d'un Fils ; le Père n'est donc pas le Fils. Mais cette relation n'ajoute pas un second Dieu à côté du premier. Le concile de Florence l'a dit en 1442 : en Dieu, tout est un, là où ne s'oppose pas une relation. Autant dire que les trois sont un en tout, sauf en ceci que l'un est Père, l'autre Fils, l'autre Esprit.</p>",
+   "raison": "Phrase sans verbe, difficile à suivre à l'endroit décisif."
+  },
+  {
+   "i": 6,
+   "apres": "<p>Le musulman cite à son tour l'Évangile : {Jean 14:28|le Père est plus grand que moi}, ou la prière où Jésus appelle son Père le {Jean 17:3|seul vrai Dieu}. Ces paroles sont vraies, et l'Église les reçoit. Saint Athanase expliquait déjà au IVe siècle comment les lire. Le Fils est Dieu, et il s'est fait homme : l'Écriture parle donc de lui tantôt comme Dieu, tantôt comme homme. Comme homme, il prie, il souffre, il est au-dessous du Père, et il peut dire que le Père est plus grand que lui. Comme Dieu, il est son égal, et le même Évangile le dit : {Jean 10:30|Le Père et moi, nous sommes un.}</p>\n<p>Le Père est bien le seul vrai Dieu, et la foi ne dit pas qu'il y en ait un autre à côté de lui. Mais il faut lire la phrase jusqu'au bout. La vie éternelle, dit Jésus, c'est de connaître le Père {Jean 17:3|et celui que tu as envoyé, Jésus Christ}. Aucun prophète ne se met ainsi avec Dieu comme celui qu'il faut connaître pour vivre toujours. Deux versets plus loin, il parle à son Père de {Jean 17:5|la gloire que j’avais auprès de toi avant que le monde existe}. Un simple prophète n'existait pas avant le monde. Celui qui cite les premières paroles doit donc recevoir aussi les secondes.</p>",
+   "raison": "La distinction d'Athanase répond à « plus grand que moi », non à « seul vrai Dieu », qui restait sans réponse (cours 105/10, leçon 3, tableau et corrigé sur Jean 17:3)."
+  },
+  {
+   "i": 7,
+   "apres": "<p>Le rachat, ou rédemption, n'est pas davantage la punition d'un innocent à la place des coupables. Une punition est infligée ; Jésus, lui, donne sa vie : {Jean 10:18|Personne ne me l’enlève ; c’est moi qui la donne, librement.} Les hommes avaient offensé Dieu en lui désobéissant. Le Fils de Dieu fait homme offre au Père, par amour, une obéissance qui va jusqu'à la mort. Cette offrande plaît à Dieu plus que tous les péchés ne l'ont offensé, et c'est ainsi qu'elle les répare.</p>\n<p>Mais pourquoi l'acte d'un seul vaudrait-il pour tous ? Parce que le Christ n'est pas un étranger qui paierait pour d'autres. Il s'est fait l'un de nous, et ceux qui croient en lui lui sont unis comme les membres d'un corps à leur tête. Paul le compare à Adam : par Adam, tous ont perdu le don de Dieu ; par le Christ, il est offert à tous. {Romains 5:19|Car de même que, par la désobéissance d’un seul homme, la multitude a été constituée pécheresse, de même, par l’obéissance d’un seul, la multitude sera constituée juste.}</p>",
+   "raison": "« Rendu à tous » pouvait laisser croire que tous le reçoivent de fait, alors que la phrase d'avant parle de ceux qui croient en lui."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

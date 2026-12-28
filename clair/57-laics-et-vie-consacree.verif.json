@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "Les deux premiers étaient réservés aux hommes par une tradition vénérable. L'Église pouvait la changer, car ces services reposent sur le baptême, commun aux hommes et aux femmes.</p>\n<p>L'ordination sacerdotale est d'une autre nature : elle vient d'un sacrement que l'Église a reçu du Christ, et le Christ a choisi les Douze parmi les hommes.",
+   "raison": "La raison manquait : le baptême aussi est un sacrement reçu du Christ. Le cours (57/03, l. 890) donne le choix des Douze."
+  },
+  {
+   "i": 9,
+   "apres": "<p>Luther rejetait les vœux, pour deux raisons principales. Beaucoup de moines de son temps, disait-il, faisaient profession pour mériter le ciel, comme si leurs œuvres pouvaient leur valoir ce que le Christ seul donne. Et le Christ a laissé libres la virginité et la pauvreté : s'y obliger pour la vie, c'était à ses yeux perdre la liberté de l'Évangile.</p>\n<p>L'Église reconnaît que des abus existaient. Elle répond que le vœu n'est pas un prix payé pour le salut : Dieu appelle et donne sa grâce le premier, et le religieux lui répond. Quant à la liberté, on s'en sert aussi en se donnant. Les époux s'engagent pour toute la vie, et personne ne dit qu'ils cessent par là d'être libres.</p>",
+   "raison": "L'argument est celui de Luther, dans les mots du cours (57/04, l. 157) ; dit par l'auteur, il semblait nier le mérite."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

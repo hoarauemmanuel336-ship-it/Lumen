@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 8,
+   "apres": "Ils n'avaient aucune raison de le cacher à ces hommes-là. Or on peut suivre ces évêques de l'un à l'autre depuis les Apôtres, et partout ils enseignent la même foi, sans rien savoir de l'enseignement des gnostiques. Irénée en conclut que ce secret n'a jamais existé.</p>",
+   "raison": "La conclusion appartient à l'argument d'Irénée."
+  },
+  {
+   "i": 10,
+   "apres": "<li>La doctrine a besoin de gardiens, car un texte ne s'interprète pas seul. En 1529, à Marbourg, Luther et Zwingli, réformateur de Zurich, s'appuyaient tous deux sur l'Écriture seule. Jésus dit du pain : {Matthieu 26:26|ceci est mon corps}. Luther y lisait que le corps du Christ est vraiment là, Zwingli comprenait « ceci signifie mon corps », et ils ne purent s'accorder. Quand deux lectures sincères s'opposent, il faut quelqu'un qui ait reçu la charge de dire le sens de la foi reçue.</li>",
+   "raison": "Zwingli lit « est » au sens de « signifie » (cours 103/05, l. 213-216) : le désaccord porte ainsi, comme le veut l'argument, sur le sens des mêmes mots."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 5, ouverture",
+   "obstacle": "« consubstantiel » et « curie » arrivent sans explication dès la première phrase de la leçon.",
+   "avant": "Pierre et Paul n'ont connu ni la basilique Saint-Pierre, ni le mot « consubstantiel », ni la curie.",
+   "apres": "Pierre et Paul n'ont connu ni la basilique Saint-Pierre, ni les mots savants du Credo, ni les services du Vatican.",
+   "source": "reformulation, rien d'ajouté (« consubstantiel » est expliqué dans la partie 1)"
+  }
+ ]
+}

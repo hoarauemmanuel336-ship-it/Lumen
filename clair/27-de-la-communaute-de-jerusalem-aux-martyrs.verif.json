@@ -1,0 +1,31 @@
+{
+ "amender": [
+  {
+   "i": 6,
+   "apres": "lui demande de garder la paix. Les Églises, rappelle-t-il, ne jeûnent pas non plus le même nombre de jours avant Pâques, et cette diversité est ancienne : « La différence dans le jeûne confirme l'accord dans la foi. » Des Églises qui ont depuis longtemps des usages différents, sans se séparer, montrent en effet que leur union repose sur la foi, et non sur des usages identiques.",
+   "raison": "la phrase d'Irénée porte sur le jeûne et non sur la date ; elle est citée telle que le cours la donne (27/06, leçon 6), avec le raisonnement qui la rend compréhensible"
+  },
+  {
+   "i": 7,
+   "apres": "La première lettre de Pierre choisit ses verbes avec soin : {1 Pierre 2:17|craignez Dieu, honorez le roi.} L'empereur a droit au respect, à l'obéissance et à la prière des chrétiens, mais pas à un culte.</p>",
+   "raison": "« L'adoration est à Dieu seul » redisait la deuxième phrase du paragraphe"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 3, partie 2",
+   "obstacle": "On ne voit pas pourquoi les uns tiennent au 14 Nisan et les autres au dimanche.",
+   "avant": "jour où l'on immolait l'agneau ; les autres, le dimanche suivant.",
+   "apres": "jour où les Juifs immolaient l'agneau : elles y faisaient mémoire du Christ, immolé comme lui. Les autres attendaient le dimanche suivant, jour de la Résurrection.",
+   "source": "cours 27/06, leçon 6 (les deux usages)"
+  },
+  {
+   "ou": "leçon 1, partie 2",
+   "obstacle": "« Viande étouffée » ne dit rien au lecteur, ni pourquoi ces abstentions permettent la table commune.",
+   "avant": "En renonçant aux viandes offertes aux idoles, au sang et à la viande étouffée, ils rompent avec les idoles et peuvent partager la table des croyants juifs ;",
+   "apres": "Ils renoncent aux viandes offertes aux idoles, au sang et à la viande « étouffée », celle d'un animal qu'on n'a pas saigné. Ils rompent ainsi avec les idoles, et peuvent partager la table des croyants juifs, à qui la Loi interdit de manger le sang ;",
+   "source": "cours 27/02, « Les quatre abstentions »"
+  }
+ ]
+}

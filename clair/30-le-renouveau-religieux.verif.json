@@ -1,0 +1,52 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "Les papes répondent qu'ils peuvent se servir de biens dont ils ne sont pas propriétaires : la maison et les livres appartiennent au Saint-Siège, et les frères en ont l'usage. Certains, les « spirituels », jugent cette solution trop commode. Un frère qui vit dans le confort, disent-ils, trahit son vœu de pauvreté, même s'il ne possède rien. Beaucoup sont de saints religieux ; les plus extrêmes refusent d'obéir au pape. Jean XXII les réprime, et quatre d'entre eux sont brûlés à Marseille en 1318.</p>\n<p>Le débat passe ensuite des frères au Christ. En 1322, l'assemblée de l'ordre soutient que le Christ et les Apôtres n'ont rien possédé, pas même en commun. Jean XXII déclare hérétique, en 1323, l'affirmation obstinée qu'ils n'avaient aucun droit sur aucun bien. Les défenseurs du pape s'appuient sur l'Évangile, où les disciples ont une bourse commune : {Jean 13:29|Judas tenait la bourse}. Le groupe possédait donc quelque chose en commun.</p>\n<p>L'Église a toujours tenu pour sainte la pauvreté choisie.",
+   "raison": "« Ses défenseurs » pouvait désigner ceux de la thèse condamnée (cours 30/05, leçon 6 : « Les défenseurs du pape »)"
+  },
+  {
+   "i": 4,
+   "apres": "<p>La Genèse répond à leur doctrine dès sa première page : {Genèse 1:31|Et Dieu vit tout ce qu’il avait fait : cela était très bon.} Le monde visible vient donc du Dieu bon. L'Évangile de Jean dit du Christ, qu'il appelle le Verbe : {Jean 1:14|le Verbe s’est fait chair}. Le Fils de Dieu a pris un vrai corps, ce qu'il n'aurait pas fait si la matière était l'œuvre du mal. Le quatrième concile du Latran, en 1215, confesse un seul principe de toutes choses, créateur du visible et de l'invisible. Le diable lui-même a été créé bon, et il est devenu mauvais par sa faute.</p>\n<p>Reste la question du mal, si Dieu a fait toutes choses bonnes. Saint Augustin avait répondu à des dualistes plus anciens que le mal n'est pas une chose que quelqu'un aurait faite, mais un manque dans ce qui est bon. Ainsi la cécité n'est pas une chose ajoutée à l'œil : c'est la vue qui manque à un œil fait pour voir. Un manque n'a pas besoin d'un créateur, et rien n'oblige donc à en supposer un second. Quant au mal que font les anges et les hommes, il est entré dans le monde par leur péché, parce qu'ils sont libres.</p>",
+   "raison": "la question « D'où vient le mal ? » restait sans réponse : l'exemple dit ce qu'est le mal, non d'où il vient (cours 30/07, leçon 3, corrigé : le mal moral est entré par le péché des créatures libres ; cécité : cours 42/02)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 1, partie 2, tableau",
+   "obstacle": "« l'office » n'est pas expliqué au lecteur qui découvre les moines",
+   "avant": "et rejoint les autres pour une partie de l'office.</td>",
+   "apres": "et rejoint les autres pour une partie de l'office, la prière chantée de la communauté.</td>",
+   "source": "cours 30/04, leçon 1 (l'office divin, prière chantée de la communauté)"
+  },
+  {
+   "ou": "leçon 3, partie 1",
+   "obstacle": "« les arts » désigne ici la formation générale, non les beaux-arts",
+   "avant": "<p>On y commence par les arts, surtout la logique, puis",
+   "apres": "<p>On y commence par les « arts », la formation générale où tous passent d'abord, avec la grammaire et surtout la logique, puis",
+   "source": "cours 30/06, leçon 7 (la faculté des arts)"
+  },
+  {
+   "ou": "leçon 3, partie 2",
+   "obstacle": "« condamner à Sens » : on ne voit pas qui condamne, ni que Sens est une ville",
+   "avant": "saint Bernard fait condamner à Sens des propositions",
+   "apres": "saint Bernard fait condamner, par un concile réuni dans la ville de Sens, des propositions",
+   "source": "cours 30/06, leçon 3 (le concile de Sens)"
+  },
+  {
+   "ou": "leçon 3, partie 3",
+   "obstacle": "la phrase redit, presque dans les mêmes mots, le maillon ajouté à la partie 2, et ne répond pas à l'idée de deux vérités",
+   "avant": "il répond que la vérité est une : un raisonnement qui contredit la foi contient une faute, qu'il faut trouver.",
+   "apres": "il répond que la vérité est une : la même chose ne peut pas être vraie pour la raison et fausse pour la foi.",
+   "source": "reformulation, rien d'ajouté"
+  },
+  {
+   "ou": "leçon 5, partie 1",
+   "obstacle": "« une épreuve comme le fer rouge » : on ne voit pas comment un fer rouge prouverait quelque chose",
+   "avant": "l'on prouvait par le serment, le duel ou une épreuve comme le fer rouge. Vers 1200,",
+   "apres": "l'on prouvait souvent par le serment, le duel ou une épreuve : l'accusé portait un fer rouge, et l'on attendait que Dieu fasse connaître l'innocent. Vers 1200,",
+   "source": "cours 30/09, leçon 1 (l'ordalie)"
+  }
+ ]
+}
