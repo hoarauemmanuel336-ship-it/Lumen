@@ -20,3 +20,12 @@
 - Le schisme d'Antioche, Maxime le Cynique, les synodes de 382, le Décret de Damase : cas particuliers.
 - Théodore de Mopsueste, les douze anathématismes un à un, leur autorité, l'affaire de Chypre, les séances de juillet : débats de spécialistes.
 - Le procès de 448, la déposition de Dioscore jour par jour, l'origine de chaque mot de la définition, Pierre le Foulon, les thèses des historiens sur le refus de l'Égypte.
+
+## Relecture
+Lue en entier, avec le plan de la paire et le diagramme ; faits, dates et citations comparés aux cours 28/01 à 28/05. Aucune des erreurs de `corrections-par-cours/28.txt` n'est revenue, sauf une :
+- Leçon 1, exercice 5 : « qu'on peut vénérer les images » faisait de Nicée II une simple autorisation ; les images doivent être placées dans les églises et honorées.
+Corrigé ou ajouté :
+- Leçon 2 : la condamnation d'Arius par près de cent évêques d'Égypte et de Libye manquait ; elle explique pourquoi il a fallu un concile plus large (28/02, leçon 3).
+- Leçon 3 : la phrase sur le pape Libère laissait croire que l'on discute de « la cause » et non de la formule signée.
+- Leçon 5 : « Dieu né de Dieu », omis en 381 et dit pourtant à la messe : le lecteur l'aurait cherché en vain dans le texte donné (28/03, leçon 9).
+À trancher : rien.

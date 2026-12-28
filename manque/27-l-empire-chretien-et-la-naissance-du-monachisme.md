@@ -27,3 +27,13 @@ Trente-cinq leçons de cours tenaient en six. L'initiation passe à douze : le t
 - L'histoire du Sérapéum et de sa bibliothèque, la fin des écoles païennes, les vestales : cas particuliers.
 - La crise origéniste et la dispersion de Scété, Évagre condamné, les trois collections d'apophtegmes : la leçon 10 n'en dit que l'essentiel.
 - Paul de Thèbes, Daniel le Stylite, les « brouteurs », la querelle de Mélanie et de Jérôme, la fédération de Pacôme après lui : figures secondaires.
+
+## Relecture
+Lue en entier, citations comparées aux cours une à une, faits vérifiés dans les cours 7, 8 et 9, corrections du thème 27 vérifiées (aucune erreur revenue ; les coups de verges admis par Augustin y sont).
+Corrigé :
+- Leçon 6, l'émeute d'Alexandrie : le texte disait seulement que des chrétiens avaient été tués ; il dit maintenant ce qui l'a déclenchée, des chrétiens exhibant des objets du culte païen (cours 8.8).
+- Leçon 4 : Constantin a aussi jugé lui-même l'affaire donatiste, en 316 ; on lisait qu'il l'avait seulement confiée à des évêques (cours 7.9).
+- Leçon 3 : Rome n'a pas reçu la règle de 381 sur le rang de Constantinople ; l'essentiel la donnait comme acquise (cours 6 et 7.11).
+- Leçon 3 : ce que l'on visite aujourd'hui au Saint-Sépulcre et à Saint-Pierre n'est plus l'édifice de Constantin (cours 7.7).
+- Leçon 7 : le mot « Église d'État » est présenté, avec ce qu'il ne veut pas dire (cours 8.11).
+À trancher : rien sur le fond. La réponse à « à quoi sert un moine ? » (leçon 12) est une synthèse des cours, juste.

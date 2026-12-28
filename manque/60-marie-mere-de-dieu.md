@@ -28,3 +28,13 @@ Que dit le Magnificat ? Marie savait-elle tout ? Pourquoi une épée ? Pourquoi 
 - Mitterer, le Saint-Office et Rahner (4.4), Bonose et Capoue (4.8), la liste des textes d'après le Latran (4.9) : débats de spécialistes ; ce que l'Église affirme et ce qu'elle laisse ouvert est dit.
 - L'enchaînement complet de Jérôme sur Alphée et Clopas (5.10), les deux « Marie » de Jean 19:25 (5.4) : une phrase suffit.
 - L'Immaculée Conception, l'Assomption et le culte de Marie ont chacun leur thème : ils sont situés, sans être développés.
+
+## Relecture
+Corrections :
+- L8 : Matthieu et Luc présentés comme indépendants ; ramené à ce que pensent la plupart des spécialistes (correction du thème 44, revenue ici).
+- L6 : la maternité divine est une vérité de foi définie, et non seulement un enseignement de foi ; Cyrille a attendu plus de deux semaines ; les évêques de Syrie ne refusaient pas, pour la plupart, le titre ; pourquoi « Mère du Christ » seul ne suffit pas (3.4, 3.5, 3.6).
+- L7 : l'absence de tout péché chez Marie, « proche de la foi » et affirmée à Trente (3.9) ; objection des statues retirée de l'exercice, qui n'y répondait pas.
+- L10 : les forces de chaque explication libre, les frères qui parlent en aînés, la difficulté d'Hégésippe, Joseph vierge selon Jérôme (5.8 à 5.10) ; un corrigé disait certaine une identification seulement très probable.
+- L11 : justice envers l'Église assyrienne (elle ne professe pas deux fils) ; les Églises copte, syriaque et arménienne (3.8, 3.11) ; l'exercice 1 éprouve maintenant l'objectif sur les orthodoxes.
+- L9 : la généalogie de Matthieu, qui change de formule à Joseph (1.7) ; corrigé du couple : pourquoi l'Église honore d'abord Marie. L8 : l'exercice sur les contestations couvre aussi Helvidius et Jovinien. Bilan : leçon 6 ajoutée au troisième exercice.
+Reste à trancher : rien.
