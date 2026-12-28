@@ -31,3 +31,15 @@ Pourquoi n'y a-t-il pas une seule messe ? La messe en latin et le rite romain, e
 - Le plan du livre des bénédictions, ses dates et ses signataires (4.5) ; les Préliminaires des rituels de 1970 (4.9).
 - Les trois types de célébration du rituel de 1969 et la liste des messes des défunts (5.3, 5.12) ; les Codes de 1917 et l'instruction de 1963 article par article (5.8).
 - Le plan du Directoire et ses quatre marques (6.4), l'histoire des stations et la Via Matris (6.5), les six dimensions du pèlerinage (6.7), le privilège sabbatin (6.9) : une phrase ou rien suffit à la porte d'entrée.
+
+## Fait
+Les quinze leçons sont écrites dans le `.source.html`, avec un bilan de six exercices. L'initiation passe l'assemblage (48 versets justes) et a été relue à froid en entier après le dernier assemblage. Aucune des quatre erreurs corrigées dans les cours 66 n'est revenue.
+
+## Relecture
+Corrigé :
+- Leçon 8 : le communiqué de janvier 2024 vise d'abord les pays où l'homosexualité est punie par la loi ; la précision manquait.
+- Leçon 12 : la phrase qui introduit les trois cas de refus ne s'accordait pas avec la liste ; la condition (aucun signe de repentir) y est dite d'emblée.
+Exercices complétés, l'objectif n'était pas éprouvé en entier : le cierge de la Chandeleur (l. 6) ; l'origine et la pratique du chemin de croix, la neuvaine, la confrérie (l. 14).
+Toutes les citations du corps des leçons ont été comparées mot pour mot aux cours : exactes. Corrections du cours 66 : aucune erreur revenue (Bagdad, « en dehors de dispositions », fruit du sacrement : justes).
+Plan de la paire : lu par ses questions, « À retenir » et une partie des « Attention », non ligne à ligne.
+À savoir : le numéro d'écoute 3114 (l. 12) ne vient pas des cours ; à vérifier avant la mise en ligne.

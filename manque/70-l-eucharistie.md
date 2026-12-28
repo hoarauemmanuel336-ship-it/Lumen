@@ -29,3 +29,11 @@ La paire couvre les dix cours du thème (cent dix-sept leçons) et tenait en cin
 - La formule de 1059, le détail des sessions de Trente, les encycliques présentées pour elles-mêmes (Mysterium fidei, Ecclesia de Eucharistia, Sacramentum caritatis) : histoire ; leurs phrases utiles sont placées où elles servent.
 - L'histoire détaillée du jeûne, l'office attribué à saint Thomas, Bolsena, les congrès, les fondateurs d'instituts : histoire.
 - Corpus mysticum : l'histoire du mot ; un exemple de détail pour qui veut aller plus loin.
+
+## Relecture (28 décembre 2026)
+Lue en entier, avec le diagramme et l'essentiel de chacune des cent dix-sept leçons du plan. Toutes les citations comparées par un outil au texte des cours : aucune ne s'en écarte. Points signalés dans `.relire.txt` vérifiés dans les cours : justes. Aucun fichier de corrections pour le thème 70 ; celui du 74 (divorcés remariés) : la condition perdue par le cours est bien dans l'initiation. Aucune faute de doctrine.
+Corrigé, leçon 10 :
+- « quelques minutes environ », durée de la présence du Christ après la communion : aucun cours ne le dit, retiré (reste « tant que demeurent les apparences du pain »).
+- Deux communions par jour au plus : l'exception du viatique, dans le cours, manquait.
+- Question courante absente, ajoutée d'après le cours 7, leçon 3 : dans la bouche ou dans la main, debout ou à genoux.
+À trancher : rien.

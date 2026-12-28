@@ -17,3 +17,10 @@
 - L'histoire détaillée des mots nature, essence et hypostase (cours 2, leçons 2 à 4) : spécialistes. L'image de la mémoire, de l'intelligence et de la volonté chez Augustin est traitée dans l'autre initiation du thème.
 - Les Livres carolins, le concile du Frioul, les moines de Bethléem, l'histoire politique des unions de Lyon et de Florence : histoire détaillée.
 - L'impassibilité discutée au XXe siècle (Moltmann) : la réponse est donnée, le débat reste au cours 8, leçon 6.
+
+## Relecture
+- Corrections des cours (36) : aucune des cinq erreurs n'est revenue (Jean 14:28 : Augustin pour l'homme, Athanase et Grégoire pour l'origine ; Philopon seul nommé pour l'universel).
+- Leçon 7 : « une liturgie byzantine » devient « une liturgie byzantine catholique », seul cas que traite le cours 7, leçon 13 ; le mariage du début ne se conclut plus par « ils peuvent réciter le même texte », que le cours ne dit pas, mais par la raison du cours 7, leçon 14 (deux verbes, deux vérités).
+- Leçon 7 : exercice ajouté sur « du Fils » et « par le Fils » (Florence, sa condition, Marc d'Éphèse) : l'objectif 4 n'était éprouvé que pour 1995.
+- Leçon 4 : l'exercice 1 porte aussi sur « consubstantiel » ; le précédent d'Antioche (268) ajouté aux raisons de la méfiance, au conditionnel comme dans le cours 2.
+- Rien à trancher.

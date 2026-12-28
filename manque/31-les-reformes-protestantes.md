@@ -1,0 +1,43 @@
+# Les Réformes protestantes : ce qui manquait (thème 31, cours 1 à 7, 78 leçons)
+
+L'initiation tenait en six leçons ; quatre d'entre elles tassaient chacune un ou deux cours entiers. Elle passe à treize.
+
+## À ajouter
+### Leçon 1, les causes
+1. Pourquoi la réforme n'est jamais venue du sommet (grand schisme, Constance, Bâle, la peur du concile) : le fait était dit, sans sa raison. Cours 1.1, 1.12.
+2. Cause et occasion, avec l'image de la forêt sèche. Cours 1.1.
+3. Le bénéfice, mot qui explique le cumul et l'absence ; un cas concret. Cours 1.3.
+4. La piété inquiète : un cas, et le jugement des historiens (ferveur plus que déclin). Cours 1.4.
+5. Pourquoi l'Allemagne et non la France ou l'Espagne. Cours 1.11.
+6. « Où était votre Église avant Luther ? » : Hus, les précurseurs. Cours 1.9.
+7. L'Église de 1517 avait aussi des forces de réforme. Cours 1.12, 1.5.
+### Leçon 2, nouvelle : l'affaire des indulgences (tenait en une partie)
+8. Ce que disent les 95 thèses, pourquoi elles se répandent, ce que l'Église a corrigé et ce qu'elle garde aujourd'hui. Cours 1.10, 2.4.
+### Leçon 3, Luther
+9. L'orage, le conseil de Staupitz, la théologie de Biel et sa différence avec la foi de l'Église. Cours 2.1, 2.3, 1.8.
+10. Leipzig et Hus ; les trois livres de 1520 (nommés sans être expliqués) ; Worms ; pourquoi il n'a pas fini comme Hus ; la Bible allemande n'est pas la première. Cours 2.5, 2.6, 2.7, 1.11.
+11. Conscience et autorité : l'objection de la conscience. Cours 2.7.
+### Leçon 4, nouvelle : une Église confiée aux princes
+12. Le mariage de Luther, les catéchismes, la paix de 1555, le regard de l'Église sur Luther aujourd'hui. Cours 2.11, 2.12.
+### Leçon 5, la justification
+13. La Loi et l'Évangile ; le serf arbitre et l'argument d'Érasme. Cours 2.8, 2.9.
+### Leçon 6, nouvelle : l'Écriture, le prêtre, les sacrements, la messe
+14. Un tableau donnait les réponses sans les raisons : clarté de l'Écriture, sacerdoce, nombre des sacrements, sacrifice de la messe (Hébreux), saints et purgatoire. Cours 2.8, 2.10, 3.3, 3.4, 3.6.
+### Leçon 7, Zurich et la Cène
+15. Le carême de 1522 et le droit de l'Église de donner des lois ; la première Cène ; les arguments de Zwingli ; Marbourg ; Kappel ; d'où viennent les réformés. Cours 3.3 à 3.11.
+### Leçon 8, nouvelle : les radicaux
+16. Le soir du 21 janvier 1525, Schleitheim, Müntzer, Münster, Menno, leurs héritiers, les baptistes ; les antitrinitaires, absents ; la réponse de l'Église sur le baptême, l'épée, la Trinité. Cours 4.1 à 4.10.
+### Leçon 9, Calvin et Genève
+17. Sa vie, les quatre ministères, le consistoire et la question de la dictature, le rayonnement (France, Écosse, Heidelberg). Cours 5.1 à 5.5, 5.10 à 5.12.
+### Leçon 10, nouvelle : Dieu choisit-il ceux qui seront sauvés ?
+18. La souveraineté de Dieu, la providence et le mal ; la prédestination avec ses raisons ; Dordrecht et le débat catholique laissé ouvert. Cours 5.6, 5.7, 5.12.
+### Leçon 11, Henri VIII
+19. Le procès du mariage, les étapes de la rupture, More et Fisher, les monastères et le Pèlerinage de grâce. Cours 6.1 à 6.5.
+### Leçon 12, nouvelle : l'anglicanisme
+20. Le Prayer Book, Marie et Pole, le règlement d'Élisabeth, la bulle de 1570, la Communion anglicane, Oxford, les ordinations, les ordinariats. Cours 6.6 à 6.12.
+### Leçon 13, les guerres
+21. L'Empire, la France (Ligue, conversion d'Henri IV, édit), les Pays-Bas, la guerre de Trente Ans, la carte de 1648 : à peine nommés. Cours 7.1 à 7.11.
+### Leçon 14, juger et se réconcilier
+22. Les trois exigences du jugement, « la religion rend violent », infaillibilité et actes politiques, l'œcuménisme. Cours 7.12.
+### Bilan et introduction
+23. Numéros des leçons, un tableau des familles protestantes, exercices qui croisent les nouvelles leçons.

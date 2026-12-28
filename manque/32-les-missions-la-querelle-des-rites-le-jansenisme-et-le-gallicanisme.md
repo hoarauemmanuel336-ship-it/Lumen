@@ -21,3 +21,13 @@
 - Légation de Tournon, piao, permissions de Mezzabarba, décret de 1669, bref de 1734 : procédure de la querelle des rites. Japon et Mandchoukouo (1935-1936).
 - Baïus, la nature pure, Molina, le tutiorisme : débats d'école. Dix-neuf évêques de 1667, Embrun, Noailles, figurisme, Nouvelles ecclésiastiques.
 - Richer, les six articles de 1663, l'assemblée de Vincennes, la soustraction d'obédience, Trente non reçu en France, franchises et élection de Cologne, Coblence et Ems, la Lombardie : histoire détaillée.
+
+## Relecture
+Corrigé :
+- Leçon 1 : « à leurs frais » se lisait comme aux frais des religieux ; ce sont ceux de la couronne.
+- Leçon 8 : la première condamnation de l'Augustinus (1641-1642, sans thèses désignées) manquait ; elle explique pourquoi il a fallu les cinq propositions.
+- Leçon 11 : la Déclaration ne s'éteint pas au dix-huitième siècle ; Bonaparte l'impose encore en 1802 (cours 4.9).
+Exercices complétés, l'objectif n'était pas éprouvé en entier : le Kongo devenu chrétien (l. 3), l'Inde (l. 5), le jansénisme devenu parti (l. 9).
+Corrections du cours 32 : aucune erreur revenue (Henrique et 1518, salut « réservé aux élus », Magnifica humanitas 176 : justes).
+Points signalés en relire.txt : comparés aux cours, exacts.
+Reste à trancher : rien.

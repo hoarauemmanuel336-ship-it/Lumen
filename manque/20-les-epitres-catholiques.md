@@ -33,3 +33,12 @@ Six leçons portaient cinquante leçons de cours : Jacques entier tenait en une 
 - Les lectures de Genèse 6 et le sens de Sodome chez Jude : l'arrière-plan est discuté et demande de la place.
 - L'histoire de l'onction (Innocent Ier, 1972), de la lecture de Jacques 5:16, le comma au fil des manuscrits.
 - Le reste de Deus caritas est (justice et charité, tâches de l'Église) ; Pélage, Tertullien rigoriste, Marcion.
+
+## Relecture
+Comparé aux cours 20/02 à 20/05 (leçons sources des ajouts), au diagramme et au plan. Aucune des erreurs de `corrections-par-cours/20.txt` n'est revenue.
+- Fautes de sens corrigées : la primauté de Rome semblait se déduire des fouilles (leçon 6), elle vient de la charge confiée à Pierre ; « le réserve au Christ et le partage avec tous » se contredisait (leçon 6) ; Trente « rappelait » une phrase qui est du cours (leçon 5) ; « plus que par une décision morale » affaiblissait Benoît XVI (leçon 11) ; la condition posée par le Saint-Office en 1927 manquait (leçon 10) ; Diotréphès : l'Ancien rappellera ses actes publiquement (leçon 12).
+- Justice envers Luther : la formule sur la paille a disparu de ses éditions, et des savants catholiques partageaient son doute sur l'auteur.
+- L'illustration « il y a cent ans » (leçon 8), étrangère au cours, est remplacée par 2 Pierre 3:15.
+- Ajouté : Silvain (1), « prompt à écouter » (2), ne pas juger son prochain (3, supposé connu en 4), pourquoi l'aveu au prêtre (4), la pierre d'angle (6), « le juste pour les injustes » (7), « celui qui est en vous est plus grand » (10), « Aime, et fais ce que tu veux » (11), le blasphème contre l'Esprit (12).
+- Prérequis : la convoitise sert en leçon 12, non en leçon 5.
+- Reste à trancher : rien.

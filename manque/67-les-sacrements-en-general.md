@@ -26,3 +26,18 @@ L'initiation passe de 6 à 13 leçons, le bilan de 3 à 6 exercices. Tous les ve
 - Wyclif, Hus et Constance ; Catharin et la condamnation de 1690 (05, l. 5 et 8) : querelles de spécialistes, dont la conclusion est donnée.
 - Les constitutions de Paul VI, le parti le plus sûr, l'affaire Feeney (04, l. 9 et 11 ; 08, l. 4) : détail historique ou juridique.
 - La nature du caractère selon saint Thomas, les trois degrés de l'ordre (07, l. 7 et 11) : question débattue, et sujet propre au sacrement de l'ordre.
+
+## Relecture
+Initiation lue en entier, avec le diagramme, le plan et les corrections du thème 67 (l'institution immédiate garde son degré : « les théologiens tiennent pour certain »). Citations comparées aux cours : toutes exactes.
+
+Corrigé
+- L5 : « la même personne agit et parle » était dit de tous les sacrements ; ce n'est vrai que si le geste revient au ministre (67/04, l. 6). Cas de la pénitence et du mariage ajouté, L'essentiel accordé. Onction du chrême « sur le front, en imposant la main ».
+- L7, corrigé 1 : « l'indignité du ministre ne pèse que sur lui » contredisait la leçon et l'exercice 4.
+- L11 : la reviviscence du baptême est rapportée à la doctrine des théologiens, non donnée comme un fait défini.
+- L9 : l'objectif « ce qu'il faut apporter » n'était pas éprouvé ; exercice « Deux demandes » ajouté, renvois des « Je sais… » décalés.
+- L2 : « un concile de toute l'Église » ; L3 : « presbytres » expliqué (72/01) ; L8 : doublon retiré dans la définition d'ex opere operato ; L10 : « offertoire » remplacé ; bilan 2 : leçon 10 ajoutée.
+
+Ajouté
+- L4 : le viatique (03, l. 11 ; 08, l. 10). L6 et L10 : Luther sur le ministère, canon 10 de 1547 et canon de 1563 (05, l. 2 ; 07, l. 4 ; diagramme ; « prêtres au même titre » : 73/01). L9 : comment le sacrement suppose, exprime et nourrit la foi ; lex orandi, lex credendi (01, l. 9). L12 : enfants morts sans baptême, seconde raison d'espérer et appel à ne pas retarder le baptême (68/06 et 68/08, n. 1261). L13 : le mémorial (02, l. 2).
+
+À trancher : rien sur le fond. Le sous-titre finit encore par « en abrégé », comme les autres initiations.

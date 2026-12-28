@@ -24,3 +24,14 @@ La paire couvre les huit cours du thème (quatre-vingt-dix leçons) et tenait en
 ## Fait (28 décembre 2026)
 Tous les ajouts ci-dessus sont dans le source. Neuf leçons : 1 l'annonce et l'origine ; 2 l'eau, les paroles, celui qui baptise ; 3 la célébration (nouvelle) ; 4 ce que le baptême efface et laisse ; 5 ce qu'il donne ; 6 un seul baptême ; 7 nécessaire au salut ; 8 les tout-petits ; 9 l'enfant mort sans baptême (nouvelle).
 Une seule chose est restée plus brève que prévu : le parrain orthodoxe et les empêchements de parenté spirituelle, laissés au cours.
+
+## Relecture (28 décembre 2026)
+Lue en entier, avec le diagramme et tout le plan ; dates, citations et conditions contrôlées dans les huit cours. Les cinq corrections de `corrections-par-cours/68.txt` : aucune erreur revenue. Aucune faute de doctrine.
+Corrigé :
+- L. 1 : au Jourdain, le Père, le Fils et l'Esprit se manifestent ensemble (montré par le diagramme, absent).
+- L. 2 : la Didachè demande d'abord une autre eau, et de verser seulement si l'on n'en a pas assez ; « deux raisons » puis « une troisième » : raisonnement remis en ordre.
+- L. 3 : le jour du baptême (nuit de Pâques ou dimanche) ; l'onction de chrême omise quand l'adulte est confirmé aussitôt.
+- L. 4 : celui qui a reçu le baptême en gardant un péché grave doit aussi confesser cette faute (condition du cours 4, l. 1, perdue) ; les peines ne sont pas une vengeance de Dieu ; le purgatoire est nommé.
+- L. 8 : le lien entre la gratuité du don et Marc 10:14 est dit.
+- L. 9 : Benoît XVI a approuvé la publication de l'étude de 2007, qui n'est pas une définition de la foi (« avec l'accord du pape » disait trop).
+À trancher : le baptême des Témoins de Jéhovah, que le lecteur se demandera sans doute, n'est jugé dans aucun des cours 68 ni 104 ; rien n'a été ajouté de mémoire.
