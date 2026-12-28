@@ -155,7 +155,6 @@ posé : 91-les-principes-de-la-doctrine-sociale
 NOTE 79 : les deux corrections du cours 79/6 (réponse du 10 déc. 2018 sur l'hystérectomie) à relire à la source avant pose définitive
 NOTE : formes différentes de la phrase d'Augustin « notre cœur est sans repos » dans 08, 09, 26, 40, 78 (à unifier)
 NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : regarder la case « péché véniel » du diagramme en capture ; Macaire de Corinthe « moine »/archevêque (97)
-posé : 94-la-priere
 posé : 98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise
 NOTE 77 : titre « homme de l'iniquité » aussi dans parcours/la-foi-catholique.html l. 10121 ; abrégé 25 : « Antéchrist » → « Antichrist »
 NOTE 94 : majuscules « Apôtres » à reporter aussi dans contenu/audios/94-la-priere.json (522.14 et 718.72)
@@ -175,3 +174,4 @@ FINI : 103-l-oecumenisme
 posé : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
 FINI : 77-la-fin-des-temps
 FINI : 80-la-loi
+FINI : 94-la-priere
