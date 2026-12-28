@@ -68,7 +68,6 @@ FINI : 24-jean-chrysostome-et-cyrille-d-alexandrie
 FINI : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
 FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
-posé : 27-l-empire-chretien-et-la-naissance-du-monachisme
 posé : 28-de-nicee-i-a-chalcedoine
 posé : 28-de-constantinople-ii-a-nicee-ii
 posé : 29-la-conversion-des-peuples-et-l-islam
@@ -100,3 +99,4 @@ posé : 45-le-dogme-christologique
 FINI : 14-la-genese
 FINI : 18-matthieu
 FINI : 27-de-la-communaute-de-jerusalem-aux-martyrs
+FINI : 27-l-empire-chretien-et-la-naissance-du-monachisme
