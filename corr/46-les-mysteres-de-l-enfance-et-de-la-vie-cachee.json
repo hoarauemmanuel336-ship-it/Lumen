@@ -1,0 +1,417 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, le recensement",
+  "avant": "Aucune solution ne fait l'unanimité. La naissance à Bethléem n'en dépend pas : deux récits très différents l'attestent.",
+  "apres": "Aucune solution ne fait l'unanimité, et l'Église n'en impose aucune. Ce que Luc enseigne n'en dépend pas : Jésus est né à Bethléem, au temps d'Hérode, et deux récits très différents l'attestent.",
+  "raison": "Il manquait ce que l'Église laisse libre et ce que Luc enseigne. Accord avec les abrégés 43 et 18-luc.",
+  "source": "46/03.txt, lignes 578 et 618 ; 43, ligne 105 ; 18-luc, ligne 120",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, le recensement",
+  "avant": "et Hérode est mort en 4 avant. On a pensé",
+  "apres": "et Hérode est mort en 4 avant. (Le moine qui a compté nos années à partir de Jésus s'est trompé : Jésus est né quelques années avant l'an 1.) On a pensé",
+  "raison": "L'abrégé ne dit nulle part que Jésus est né avant l'an 1. Un novice qui lit « Hérode est mort en 4 avant » croit que Jésus ne peut pas être né sous Hérode.",
+  "source": "46/03.txt, lignes 584 à 586 ; 43, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, attention sur le 25 décembre",
+  "avant": "Certains historiens l'expliquent par un calcul :",
+  "apres": "On l'explique souvent aujourd'hui par un calcul :",
+  "raison": "L'abrégé 43 donne le calcul comme l'explication la plus probable ; 46 mettait les deux hypothèses à égalité.",
+  "source": "43/03.txt, lignes 686, 694 et 698 ; abrégé 43, ligne 106",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, attention sur le 25 décembre",
+  "avant": "D'autres pensent que les chrétiens ont répondu à une fête romaine du soleil.",
+  "apres": "D'autres pensent que les chrétiens ont répondu à une fête romaine du soleil, mais rien n'atteste cette fête un 25 décembre avant celle des chrétiens.",
+  "raison": "Faiblesse connue de l'hypothèse, dite dans le cours et l'abrégé 43.",
+  "source": "43/03.txt, ligne 670 ; abrégé 43, ligne 106",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel",
+  "avant": "La naissance de la Vierge Marie est de foi ; la naissance à Bethléem sous Hérode est un enseignement constant.",
+  "apres": "Que Jésus soit né de la Vierge Marie est de foi ; qu'il soit né à Bethléem sous Hérode est un enseignement constant.",
+  "raison": "« La naissance de la Vierge Marie » se lit comme la naissance de Marie elle-même.",
+  "source": "46/03.txt, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": "la date du recensement pose un vrai problème, que personne n'a résolu, et nul ne connaît le jour de la naissance. Pour le 25 décembre, l'origine païenne est une hypothèse, le calcul à partir du 25 mars en est une autre, et l'Église",
+  "apres": "la date du recensement pose un vrai problème, où aucune solution ne s'impose à tous, et nul ne connaît le jour de la naissance. Cela ne prouve pas que le recensement soit faux. Pour le 25 décembre, l'origine païenne est une hypothèse, le calcul à partir du 25 mars en est une autre, souvent préférée aujourd'hui, et l'Église",
+  "raison": "Le collègue dit « le recensement est faux » et le corrigé ne le reprenait pas. « Personne n'a résolu » durcit le cours, qui donne trois solutions sans unanimité.",
+  "source": "46/03.txt, lignes 571 à 578 ; 43/03.txt, ligne 686",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le huitième jour »",
+  "avant": "Il la porte tout entière et l'accomplit, pour nous en libérer.",
+  "apres": "Cette Loi était bonne et sainte, mais elle montrait le chemin sans donner la force de le suivre. Jésus la porte tout entière et l'accomplit, pour nous en libérer.",
+  "raison": "Sans cette phrase, la Loi reçue de Dieu paraît un mal dont il faut délivrer Israël.",
+  "source": "46/04.txt, ligne 359",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, attention",
+  "avant": "l'imposer encore comme nécessaire au salut, ce serait nier",
+  "apres": "l'imposer encore aux chrétiens comme nécessaire au salut, ce serait nier",
+  "raison": "La phrase vise les Galates, non les Juifs qui circoncisent leurs fils.",
+  "source": "46/04.txt, leçon 6, ligne 547",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau des degrés",
+  "avant": "<td>Il a toujours eu conscience d'être le Fils et d'être envoyé par le Père.</td><td>C'est l'enseignement constant de l'Église.</td>",
+  "apres": "<td>Il a toujours eu conscience d'être le Fils et d'être envoyé par le Père, et il connaissait pleinement ce qu'il venait révéler.</td><td>C'est l'enseignement constant de l'Église (<i>Catéchisme</i>, n. 473-474).</td>",
+  "raison": "Le n. 474 manquait. Sans lui, « a réellement appris » laisse croire qu'il a découvert sa mission peu à peu. Accord avec 43, 44 et 45.",
+  "source": "abrégé 45, tableau des degrés ; abrégé 43, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau des degrés",
+  "avant": "Selon la doctrine commune, reprise par Pie XII en 1943, son âme voyait Dieu dès sa conception ; ce n'est pas un dogme défini.",
+  "apres": "Selon la doctrine commune, reprise par Pie XII en 1943, son âme voyait Dieu dès sa conception : cela se tient pour sûr, sans être un dogme défini.",
+  "raison": "Le degré était plus bas que dans l'abrégé 45 (« à tenir pour sûre, sans être un dogme »).",
+  "source": "46/09.txt, ligne 469 ; abrégé 45, tableau des degrés",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "La doctrine commune parle d'une vue de Dieu dès sa conception, sans que ce soit un dogme défini.",
+  "apres": "Selon la doctrine commune, tenue pour sûre sans être un dogme défini, son âme voyait Dieu dès sa conception.",
+  "raison": "Même accord avec 45 ; « une vue de Dieu » est obscur.",
+  "source": "abrégé 45, tableau des degrés",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Il sait qui il est, et il grandit »",
+  "avant": "Comme homme, il a une intelligence humaine, qui apprend par l'expérience.",
+  "apres": "Comme homme, il a une intelligence humaine, qui apprend par l'expérience. Sa sainteté, elle, était entière dès le début, enseigne saint Thomas : elle paraissait toujours plus dans ses actes.",
+  "raison": "Le verset dit « en grâce » et rien ne l'expliquait : on peut croire que Jésus fut d'abord moins saint.",
+  "source": "46/09.txt, lignes 750 et 784",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1",
+  "avant": "Que sait-on de la vie de Jésus à Nazareth ? Pourquoi l'Église",
+  "apres": "Que sait-on de la vie de Jésus à Nazareth, et qu'enseigne le silence des Évangiles ? Pourquoi l'Église",
+  "raison": "L'objectif et le « Je sais… » portent sur ce que le silence enseigne ; ni la question ni le corrigé n'en parlaient.",
+  "source": "objectif 1 de la leçon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1",
+  "avant": "et qu'il obéissait à ses parents. Les prodiges",
+  "apres": "et qu'il obéissait à ses parents. Ce silence enseigne que le Fils de Dieu a partagé la condition du plus grand nombre, et que l'on peut lui être uni dans les journées les plus ordinaires. Les prodiges",
+  "raison": "Réponse à la partie ajoutée à la question.",
+  "source": "46/08.txt, leçon 2 ; Catéchisme 533",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2",
+  "avant": "et presque tous les Pères ont pensé à un miracle.",
+  "apres": "et la plupart des Pères ont pensé à un miracle.",
+  "raison": "La leçon dit « la plupart des Pères ».",
+  "source": "46/05.txt, ligne 506",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Osée",
+  "avant": "Matthieu reconnaît dans cet événement une figure :",
+  "apres": "Matthieu reconnaît dans cet événement une figure, que Dieu y avait mise :",
+  "raison": "Après « Il ne prédisait rien », la figure paraît une idée de Matthieu. Le sens spirituel vient de Dieu.",
+  "source": "46/07.txt, définition du sens spirituel ; Catéchisme 117",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Nazaréen",
+  "avant": "qui désigne chez Isaïe le roi à venir, sorti de la famille de David.</p>",
+  "apres": "qui désigne chez Isaïe le roi à venir, sorti de la famille de David. On y entend aussi le serviteur méprisé que les prophètes annonçaient.</p>",
+  "raison": "L'abrégé 18-matthieu n'y lit que le Messie humble, celui-ci que le rejeton ; le cours donne les deux.",
+  "source": "46/07.txt, leçon 8, À retenir ; 18-matthieu",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, définition",
+  "avant": "La fête du 6 janvier la célèbre avec les mages,",
+  "apres": "La fête du 6 janvier, reportée en France au dimanche voisin, la célèbre avec les mages,",
+  "raison": "Le lecteur français la connaît un dimanche.",
+  "source": "46/05.txt, lignes 15 et 1014",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 3",
+  "avant": "La manière dont chaque mystère est présent se discute entre théologiens, sauf pour la messe : elle rend présent le sacrifice de la croix, et cela est de foi.",
+  "apres": "Que la messe rende présent le sacrifice de la croix est de foi ; la manière dont les autres mystères sont présents se discute entre théologiens.",
+  "raison": "« Sauf pour la messe » fait croire que la manière est définie ; c'est le fait qui est de foi.",
+  "source": "46/01.txt, lignes 1006 et 1039",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mort de Jean",
+  "avant": "Hérode Antipas, prince de Galilée, a épousé",
+  "apres": "Hérode Antipas, prince de Galilée et fils d'Hérode le Grand, a épousé",
+  "raison": "Deux Hérode paraissent dans l'abrégé sans que rien les distingue.",
+  "source": "46/02.txt, ligne 790",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Dieu dans une mangeoire »",
+  "avant": "\n<p>Jésus demandera plus tard à ses disciples de changer et de devenir {Matthieu 18:3|comme les petits enfants}. Il parle de confiance et d'humilité devant Dieu, sans leur demander d'être naïfs.</p>",
+  "apres": "",
+  "raison": "Paragraphe isolé, que ni les objectifs, ni l'essentiel, ni les exercices ne reprennent. Sa place compense les ajouts.",
+  "source": "46/03.txt, leçon 10 (reste au cours)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, À retenir",
+  "avant": "\n<retenir>Chaque événement de la vie de Jésus est un mystère, parce que le Fils de Dieu y agit : il y montre le Père, il y travaille à notre salut, et il nous y donne part.</retenir>",
+  "apres": "",
+  "raison": "Redit L'essentiel, qui suit aussitôt.",
+  "source": "coupe",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, À retenir",
+  "avant": "\n<retenir>Jésus entre dans l'Alliance d'Israël comme tout garçon juif. Il se soumet à la Loi pour l'accomplir, et des fidèles d'Israël reconnaissent en lui le salut promis à tous les peuples.</retenir>",
+  "apres": "",
+  "raison": "Redit L'essentiel, qui suit aussitôt.",
+  "source": "coupe",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés",
+  "avant": "\n<mot terme=\"Premier-né\">Titre de la Loi pour l'enfant qui ouvre le sein de sa mère, qu'il ait ensuite des frères ou non.</mot>",
+  "apres": "",
+  "raison": "Redit la leçon mot pour mot.",
+  "source": "coupe",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "\n<mot terme=\"Mages\">Sages païens d'Orient qui observaient les astres. L'Évangile ne dit ni leur nombre, ni leurs noms, ni qu'ils étaient rois.</mot>",
+  "apres": "",
+  "raison": "Redit la leçon mot pour mot.",
+  "source": "coupe",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 1, « Ce que les deux récits disent ensemble »",
+  "avant": "Cet accord pèse lourd, parce que les deux évangélistes ne se sont pas copiés. Leurs scènes",
+  "apres": "Cet accord pèse lourd, car la plupart des spécialistes pensent qu’aucun des deux évangélistes n’a copié l’autre. Leurs scènes",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 1, vérification",
+  "avant": "Parce que Matthieu et Luc ne dépendent pas l’un de l’autre pour l’enfance : leurs scènes",
+  "apres": "Parce que Matthieu et Luc, selon la plupart des spécialistes, ne dépendent pas l’un de l’autre pour l’enfance : leurs scènes",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 1, L'essentiel",
+  "avant": "viennent de deux traditions indépendantes et s’accordent sur une dizaine",
+  "apres": "viennent de deux traditions différentes et s’accordent sur une dizaine",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 1, corrigé",
+  "avant": "L’accord compte parce que les deux évangélistes ne se sont pas copiés : ils racontent",
+  "apres": "L’accord compte parce que, selon la plupart des spécialistes, aucun des deux évangélistes n’a copié l’autre : ils racontent",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 1, corrigé",
+  "avant": "Ils viennent donc de deux traditions indépendantes.",
+  "apres": "Ils viennent donc sans doute de deux traditions indépendantes.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 2, vérification",
+  "avant": "que leurs deux traditions indépendantes s’accordent sur",
+  "apres": "que leurs deux traditions, très différentes, s’accordent sur",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 2, corrigé des degrés",
+  "avant": "attestée par les deux récits indépendants et tenue",
+  "apres": "attestée par deux récits très différents et tenue",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 2, corrigé",
+  "avant": "Les deux récits viennent de traditions indépendantes et s’accordent",
+  "apres": "Les deux récits viennent de traditions différentes et s’accordent",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 6, attention",
+  "avant": "attestée par les deux récits indépendants. La foi",
+  "apres": "attestée par deux récits très différents. La foi",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 6, corrigé",
+  "avant": "attestée par deux traditions indépendantes et tenue",
+  "apres": "attestée par deux traditions différentes et tenue",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 3, bilan",
+  "avant": "parce que Matthieu et Luc, deux traditions indépendantes, l’affirment",
+  "apres": "parce que Matthieu et Luc, deux traditions différentes, l’affirment",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 7, leçon 1",
+  "avant": "pourtant tout différent et indépendant, sur les points",
+  "apres": "pourtant tout différent, sur les points",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 7, leçon 1, corrigé",
+  "avant": "avec le récit de Luc, témoin indépendant, sur la naissance",
+  "apres": "avec le récit de Luc, pourtant très différent, sur la naissance",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 7, leçon 8, corrigé",
+  "avant": "ce sur quoi les deux récits indépendants s’accordent",
+  "apres": "ce sur quoi les deux récits, très différents, s’accordent",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 7, bilan",
+  "avant": "Et Luc, indépendant de Matthieu, s’accorde avec lui",
+  "apres": "Et Luc, dont le récit est très différent, s’accorde avec lui",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 7, leçon 1, corrigé des trois scènes",
+  "avant": "« D’Égypte, j’ai appelé mon fils » (Osée 11:1)",
+  "apres": "« D’Égypte, j’ai appelé mon fils » (Matthieu 2:15)",
+  "raison": "La virgule et la majuscule sont celles de Matthieu 2:15 ; Osée 11:1 s'écrit « d’Égypte j’ai appelé mon fils ».",
+  "source": "Chérubin, Matthieu 2:15 et Osée 11:1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:46",
+  "ou": "cours 5, leçon 12, tableau des hypothèses",
+  "avant": "face à la fête romaine du Soleil invaincu, au solstice d’hiver, et le 6 janvier face à des fêtes païennes d’Égypte célébrées à cette date.</td>",
+  "apres": "face à la fête romaine du Soleil invaincu, au solstice d’hiver, et le 6 janvier face à des fêtes païennes d’Égypte célébrées à cette date. La fête du Soleil au 25 décembre n’est pourtant pas attestée avant la fête chrétienne, et beaucoup d’historiens préfèrent aujourd’hui le calcul.</td>",
+  "raison": "Accord avec le cours 43, qui pèse les deux hypothèses.",
+  "source": "43/03.txt, lignes 670 et 686",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "présentation des deux récits",
+  "avant": "deux témoins indépendants qui s’accordent sur l’essentiel valent mieux qu’un seul, ou que deux dont l’un recopierait l’autre.",
+  "apres": "la plupart des spécialistes pensent qu’aucun des deux n’a copié l’autre, et deux témoins qui s’accordent ainsi sur l’essentiel valent mieux qu’un seul.",
+  "raison": "L'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes, non un fait établi : certains pensent que Luc a lu Matthieu.",
+  "source": "cours 18, cours 2, hypothèse de Farrer-Goulder (18/02.txt, lignes 569 et 831)",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « ce qu’il souligne »",
+  "avant": "une parole des prophètes, introduite par « pour que",
+  "apres": "une parole des prophètes, souvent introduite par « pour que",
+  "raison": "Michée est introduit par « voici ce qu’a écrit le prophète », Jérémie par « Alors s’accomplit », comme le diagramme le dit lui-même plus loin.",
+  "source": "Matthieu 2:5 et 2:17 ; 46/03.txt, ligne 33",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explications de Joseph (frise et carte)",
+  "avant": "Joseph, homme juste, pense à la renvoyer sans bruit",
+  "apres": "Joseph, homme juste, décide de la renvoyer en secret",
+  "raison": "Mots actuels de la Chérubin.",
+  "source": "Matthieu 1:19",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "diagramme",
+  "ou": "fête du 2 février",
+  "avant": "Rome l’a adoptée au VIIe siècle sous le nom de Purification de la Vierge ; la bénédiction",
+  "apres": "Rome l’a adoptée au VIIe siècle, et l’Occident l’a ensuite appelée Purification de la Vierge ; la bénédiction",
+  "raison": "Le cours dit que ce nom est venu ensuite.",
+  "source": "46/06.txt, lignes 861 et 904",
+  "gravite": "léger"
+ }
+]

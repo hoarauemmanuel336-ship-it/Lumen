@@ -1,5 +1,5 @@
 # Mission d'un rédacteur
-Tu écris un abrégé pour le site catholique Lumen. Ta paire t'est donnée par son nom de fichier, NOM (par exemple `18-luc`), dont les deux premiers chiffres sont le thème NN.
+Tu écris un abrégé pour le site catholique Lumen. Ta paire t'est donnée par son nom de fichier, NOM (par exemple `18-luc`), dont les chiffres avant le premier tiret sont le thème NN.
 1. Lis EN ENTIER `/home/claude/abreges/CONSIGNE.md` et suis-la (lectures obligatoires, règles, outil, interdits, et la dernière partie, qui prime en cas d'écart).
 2. Ta matière : le plan `/home/claude/abreges/cours/NN/plan-NOM.txt`, qui nomme les textes entiers des cours couverts, et le diagramme `/home/claude/abreges/diagrammes/NOM.txt`.
 3. Écris `/home/claude/abreges/NOM.source.html`, et vérifie avec `python3 /home/claude/abreges/assembler.py NOM` jusqu'à ce que l'outil passe.

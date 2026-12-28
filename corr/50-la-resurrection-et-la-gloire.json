@@ -1,0 +1,206 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau des apparitions, encadré « Attention »",
+  "avant": "alors qu'il laisse d'autres femmes lui saisir les pieds.",
+  "apres": "alors que, chez saint Matthieu, il laisse les femmes lui saisir les pieds.",
+  "raison": "Chez Matthieu, Marie Madeleine est l'une des deux femmes qui lui saisissent les pieds : « d'autres femmes » contredit l'Évangile, et le tableau de la même leçon.",
+  "source": "Matthieu 28:1 et 28:9 ; cours 4, leçons 2 et 3",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le vol et la mort apparente »",
+  "avant": "Si d'autres avaient pris le corps, ils l'auraient montré pour faire taire les Apôtres.",
+  "apres": "Si les adversaires des Apôtres avaient eu le corps, ils l'auraient montré pour les faire taire ; et un autre n'avait aucune raison de les laisser mourir pour une erreur.",
+  "raison": "La phrase ne vaut que pour les adversaires. Un tiers (le jardinier, Joseph d'Arimathie) n'avait pas à faire taire les Apôtres : le cours répond aux deux cas séparément.",
+  "source": "cours 3, leçon 6, « D'autres voleurs ? »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 1, question",
+  "avant": "Que reconnaissez-vous de vrai, et que répondez-vous ?",
+  "apres": "Que reconnaissez-vous de vrai, et que répondez-vous ? Et si elle vous parlait plutôt d'un vol du corps ?",
+  "raison": "L'objectif et le « Je sais… » portent sur les autres explications, au pluriel ; l'exercice n'en éprouvait qu'une.",
+  "source": "RELECTURE.md ; leçon 3, objectif 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "à Jérusalem, il aurait suffi de montrer le corps.</p></corrige>",
+  "apres": "à Jérusalem, il aurait suffi de montrer le corps.</p><p>Le vol est la première idée qui vient devant un tombeau vide. Mais il n'explique pas les apparitions, et il faudrait que les disciples soient morts pour un mensonge qu'ils auraient eux-mêmes fabriqué.</p></corrige>",
+  "raison": "Réponse à la question ajoutée.",
+  "source": "cours 3, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Descendu aux enfers », Balthasar",
+  "avant": "car plusieurs de ses thèses s'accordent mal avec cet enseignement.",
+  "apres": "car plusieurs de ses thèses s'accordent mal avec l'enseignement de l'Église : le Christ descend en Sauveur, et sa souffrance s'est achevée sur la croix.",
+  "raison": "« Cet enseignement » renvoyait à la réponse faite à Calvin (la descente vient après la mort), que Balthasar ne nie pas. Le lecteur ne savait donc pas ce qui fait difficulté.",
+  "source": "cours 2, leçon 11 (à retenir) ; Catéchisme 632-637",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Descendu aux enfers », Calvin",
+  "avant": "mais que jamais il n'a perdu Dieu, et que la descente vient après la mort",
+  "apres": "mais qu'il n'a jamais subi la perte de Dieu, qui est la peine des damnés, et que la descente vient après la mort",
+  "raison": "« Perdu Dieu » reste vague pour un novice ; la peine des damnés est le point précis de la réponse.",
+  "source": "cours 2, leçon 10 (à retenir)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Ce qui a déjà commencé »",
+  "avant": "il avait annoncé qu'il se relèverait, et il a tenu parole.",
+  "apres": "il avait annoncé qu'il se relèverait, et il a tenu parole. Elle accomplit aussi les Écritures. Isaïe avait décrit un Serviteur innocent, mis à mort pour les fautes des autres, et il disait de lui : {Isaïe 53:11|Après les tourments de son âme, il verra la lumière et sera comblé.}",
+  "raison": "« Conformément aux Écritures » est cité deux fois dans la formule de la leçon 2 et n'est expliqué nulle part ; le diagramme y consacre une figure entière.",
+  "source": "cours 6, leçon 1 ; diagramme, « Les Écritures » ; Isaïe 53:4-11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « La plus ancienne annonce »",
+  "avant": "Céphas est le nom araméen de Pierre.</p>",
+  "apres": "Céphas est le nom araméen de Pierre. Le troisième jour est le dimanche, car on comptait chaque jour entamé : vendredi, samedi, dimanche.</p>",
+  "raison": "Du vendredi soir au dimanche matin, un novice ne compte pas trois jours ; l'abrégé parle pourtant des « trois jours » dès l'introduction, sans l'expliquer.",
+  "source": "cours 1, leçon 8 ; diagramme, « Le troisième jour »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un matin, quatre récits »",
+  "avant": "Quatre témoins qui n'ont pas accordé leurs récits retiennent chacun ce qui les a frappés, et des dépositions identiques",
+  "apres": "Personne n'a aligné ces récits les uns sur les autres : des témoins sincères retiennent chacun ce qui les a frappés, et des dépositions identiques",
+  "raison": "Les quatre évangélistes ne sont pas quatre témoins oculaires du tombeau (Luc dit tenir son récit de ceux qui ont vu). Le cours parle de récits « qui n'ont pas été alignés » et de témoins en général.",
+  "source": "Luc 1:2 ; cours 3, leçon 3 (à retenir)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une cause à la mesure de l'effet »",
+  "avant": "Le vendredi, les disciples ont fui, et Pierre a juré",
+  "apres": "La nuit de l'arrestation, les disciples ont fui, et Pierre a juré",
+  "raison": "La fuite et le reniement sont de la nuit du jeudi au vendredi, avant la croix.",
+  "source": "Marc 14:50 et 14:66-72 ; l'audio dit « La nuit de l'arrestation, ils s'enfuient »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une cause à la mesure de l'effet »",
+  "avant": "se rassemblent très tôt le lendemain, jour où le tombeau fut trouvé vide : c'est l'origine du dimanche.",
+  "apres": "se mettent, dès les premières années, à se rassembler le lendemain, jour où le tombeau fut trouvé vide : c'est l'origine du dimanche.",
+  "raison": "« Très tôt le lendemain » se lit comme une heure matinale.",
+  "source": "cours 3, leçon 12 (« dès les premières années, le premier jour de la semaine »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel",
+  "avant": "Des disciples dispersés sont devenus des témoins jusqu'à la mort, et ils n'en donnent qu'une cause",
+  "apres": "Des disciples dispersés sont devenus des témoins, plusieurs jusqu'à la mort, et ils n'en donnent qu'une cause",
+  "raison": "La leçon dit « plusieurs en mourront » ; L'essentiel l'étendait à tous.",
+  "source": "leçon 3 de l'abrégé ; cours 3, leçon 6 (« plusieurs jusqu'à la mort »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Un événement réel que personne n'a vu »",
+  "avant": "C'est une seule action, où chacun agit selon ce qui lui est propre.",
+  "apres": "C'est une seule action, où chacune agit selon ce qui lui est propre.",
+  "raison": "Accord avec « les trois Personnes divines ».",
+  "source": "cours 3, leçon 13 (à retenir)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:50",
+  "ou": "cours 3, leçon 6, « Des hommes incapables d'un tel coup »",
+  "avant": "Le vendredi, les disciples ont fui ; Pierre a renié son maître.",
+  "apres": "La nuit de l’arrestation, les disciples ont fui ; Pierre a renié son maître.",
+  "raison": "La fuite et le reniement précèdent le vendredi de la croix.",
+  "source": "Marc 14:50 et 14:66-72",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "figure des quatre hypothèses, phrase d'ouverture",
+  "avant": "Depuis deux siècles, on cherche à expliquer Pâques sans intervention de Dieu",
+  "apres": "Dès le premier siècle, et surtout depuis deux cents ans, on cherche à expliquer Pâques sans intervention de Dieu",
+  "raison": "La première hypothèse de la figure, le vol, est rapportée par Matthieu lui-même (erreur relevée par le rédacteur, confirmée).",
+  "source": "Matthieu 28:13-15 ; cours 3, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Pâques », fête annuelle",
+  "avant": "a voulu que tous la célèbrent le même dimanche, celui qui suit la première pleine lune du printemps ;",
+  "apres": "a voulu que tous la célèbrent le même dimanche ; la règle qui s’est imposée ensuite retient celui qui suit la première pleine lune du printemps ;",
+  "raison": "Le concile a décidé un dimanche commun ; le calcul s'est imposé ensuite.",
+  "source": "cours 6, leçon 10 (« La règle qui s'impose ensuite »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "procès de Jésus",
+  "avant": "où un Fils d’homme s’avance sur les nuées pour recevoir un royaume éternel",
+  "apres": "où un Fils d’homme s’avance avec les nuées pour recevoir un royaume éternel",
+  "raison": "Daniel 7:13 dit « avec les nuées » ; « sur les nuées » est la parole de Jésus, citée juste après.",
+  "source": "Daniel 7:13 (Chérubin) ; diagramme, « Le Fils d'homme »",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "majuscule",
+  "avant": "sur quoi repose le témoignage des apôtres",
+  "apres": "sur quoi repose le témoignage des Apôtres",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "majuscule",
+  "avant": "la peur des apôtres et leur refus de croire",
+  "apres": "la peur des Apôtres et leur refus de croire",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "majuscule",
+  "avant": "que les apôtres ont commencé à parler",
+  "apres": "que les Apôtres ont commencé à parler",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "majuscule",
+  "avant": "avant tous les autres apôtres",
+  "apres": "avant tous les autres Apôtres",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "majuscule",
+  "avant": "Les apôtres l’avaient déjà reçu",
+  "apres": "Les Apôtres l’avaient déjà reçu",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ }
+]

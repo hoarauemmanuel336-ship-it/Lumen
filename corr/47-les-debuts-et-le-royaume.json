@@ -1,0 +1,661 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Tenté sans pouvoir pécher » (l. 110)",
+  "avant": "Qu'il ne pouvait pas pécher est l'enseignement commun des théologiens, tenu pour certain : tout ce qu'il fait en homme, c'est le Fils de Dieu qui le fait.",
+  "apres": "Qu'il ne pouvait pas pécher est une doctrine proche de la foi : aucun concile ne l'a définie en termes exprès, mais l'Église l'a toujours tenue. En effet, tout ce que Jésus fait en homme, c'est le Fils de Dieu qui le fait.",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel (l. 123)",
+  "avant": "<li>Il est de foi que Jésus n'a jamais péché, et tenu pour certain qu'il ne pouvait pas pécher.</li>",
+  "apres": "<li>Il est de foi que Jésus n'a jamais péché ; qu'il ne pouvait pas pécher est une doctrine proche de la foi, que l'Église a toujours tenue.</li>",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Quarante jours »",
+  "avant": "Il est de foi que Jésus a été vraiment tenté par le diable et qu'il a vaincu sans pécher.",
+  "apres": "Il est de foi, c'est-à-dire révélé par Dieu et enseigné comme tel par l'Église, que Jésus a été vraiment tenté par le diable et qu'il a vaincu sans pécher.",
+  "raison": "« De foi » est un terme technique, employé trois fois dans la leçon sans être expliqué.",
+  "source": "CONSIGNE.md, « Chaque terme technique est défini là où il paraît »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré « Jésus s'est-il trompé »",
+  "avant": "Jésus s'est-il trompé en annonçant la fin pour bientôt ? Il dit : {",
+  "apres": "Jésus s'est-il trompé en annonçant la fin pour bientôt ? Non, et l'Église a rejeté cette idée. Il dit bien : {",
+  "raison": "L'encadré pose la question sans jamais y répondre nettement, alors que le cours le fait : l'Église a rejeté l'idée d'un Jésus qui aurait enseigné une erreur (décret Lamentabili, 1907).",
+  "source": "cours 3, leçon 10 (l. 908, 926, 931)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, même encadré",
+  "avant": "Du jour de la fin, il dit au même endroit : {Marc 13:32|personne ne les connaît,",
+  "apres": "De la fin, il dit dans le même discours : {Marc 13:32|Quant à ce jour et à cette heure, personne ne les connaît,",
+  "raison": "« Du jour de la fin… personne ne les connaît » : le pluriel n'a plus d'antécédent dans la citation coupée.",
+  "source": "Marc 13:32",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « À qui il est offert »",
+  "avant": "Croire, c'est s'appuyer sur lui et sur celui qu'il a envoyé. L'enfant en est l'image,",
+  "apres": "Croire, c'est s'appuyer sur lui et sur celui qu'il a envoyé. Le baptême scelle cette entrée, et la conversion se poursuit toute la vie. Le petit enfant est l'image de cet accueil,",
+  "raison": "Condition perdue en abrégeant : le cours et le diagramme disent que l'entrée dans le Royaume est scellée par le baptême (« à moins de naître de l'eau et de l'Esprit »).",
+  "source": "cours 3, leçon 9, L'essentiel ; diagramme, « L'entrée et le chemin » ; Jean 3:5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, carte « Une réalité sans l'Église »",
+  "avant": "mais elle n'est pas encore le Royaume achevé : elle compte des pécheurs et doit sans cesse se purifier.",
+  "apres": "mais elle n'est pas encore le Royaume achevé : sainte, elle compte pourtant des pécheurs et doit sans cesse se purifier.",
+  "raison": "Nuance perdue : le cours dit l'Église « à la fois sainte et toujours appelée à se purifier ».",
+  "source": "cours 3, leçon 13, L'essentiel ; Lumen gentium 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un bonheur annoncé d'abord »",
+  "avant": "Matthieu a rassemblé des paroles de Jésus en un grand discours, aux chapitres 5 à 7 : le Sermon sur la montagne. Jésus s'assied",
+  "apres": "Les chapitres 5 à 7 de Matthieu forment un grand discours : le Sermon sur la montagne. Selon les spécialistes, Matthieu y a rassemblé des paroles que Jésus a dites à divers moments. Jésus s'assied",
+  "raison": "Degré de certitude perdu : le cours présente ce regroupement comme une conclusion de l'exégèse, solide mais d'un autre ordre que la foi.",
+  "source": "cours 4, leçon 1, encadré « À retenir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le mariage et une clause discutée »",
+  "avant": "quand la vie commune devient impossible ou dangereuse (n. 2383).",
+  "apres": "quand la vie commune devient impossible ou dangereuse (<i>Catéchisme</i>, n. 1649 et 2383).",
+  "raison": "Le n. 2383 parle de la séparation « en certains cas prévus par le Droit canonique » ; la vie commune devenue impossible est au n. 1649 (et le danger grave au canon 1153). Le titre du livre manque aussi dans cette leçon.",
+  "source": "Catéchisme 1649 et 2383 ; Code de droit canonique, canon 1153 ; cours 88, cours 8, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, question",
+  "avant": "« Heureux ceux qui pleurent ! Tu trouves vraiment que j'ai de la chance ? » Que lui répondez-vous ?",
+  "apres": "« Heureux ceux qui pleurent ! Tu trouves vraiment que j'ai de la chance ? » Que lui répondez-vous ? Dites ensuite, pour vous-même, de qui les Béatitudes font d'abord le portrait.",
+  "raison": "L'objectif et le « Je sais… » parlent d'une promesse et d'un portrait du Christ : l'exercice n'éprouvait que la promesse.",
+  "source": "leçon 4, objectif 1 ; cours 4, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1, corrigé",
+  "avant": "On peut s'arrêter là. Une présence compte alors plus qu'une explication.</p></corrige>",
+  "apres": "On peut s'arrêter là. Une présence compte alors plus qu'une explication.</p><p>Pour vous-même : les Béatitudes sont d'abord le portrait de Jésus, pauvre de cœur, doux, artisan de paix, persécuté pour la justice. Elles décrivent ensuite ceux qui le suivent.</p></corrige>",
+  "raison": "Le corrigé répond à la question complétée.",
+  "source": "leçon 4, « Un bonheur annoncé d'abord » ; cours 4, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice « Défendre une victime »",
+  "avant": "c'est arrêter le mal, et protéger aussi tes enfants. Le pardon viendra à son heure, et il n'oblige pas à revenir.",
+  "apres": "c'est arrêter le mal, et protéger aussi tes enfants, si tu en as. Le pardon peut demander du temps, et il n'oblige pas à revenir.",
+  "raison": "L'énoncé ne parle pas d'enfants. Et « le pardon viendra à son heure » le promet à la place de la victime, alors que la leçon dit qu'on n'y pousse personne.",
+  "source": "leçon 5, « Et les victimes ? » ; abrégé 18-matthieu, encadré sur le pardon",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré pour les victimes",
+  "avant": "et appelez les secours en cas de danger.",
+  "apres": "et appelez les secours en cas de danger (le 17 ou le 112).",
+  "raison": "Le 3919 est un numéro d'écoute, non d'urgence : le numéro à appeler en cas de danger doit être donné à côté. Le 3919 lui-même est juste (jour et nuit depuis le 30 août 2021, outre-mer compris).",
+  "source": "info.gouv.fr, « Le 3919 désormais disponible à toute heure » ; numéros d'urgence français et européen",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le Notre Père »",
+  "avant": "<p>Dire « Père », c'est entrer dans la prière du Fils :",
+  "apres": "<p>C'est le texte de Matthieu. À la messe, nous disons « pardonne-nous nos offenses » là où il écrit « remets-nous nos dettes » : le sens est le même.</p>\n<p>Dire « Père », c'est entrer dans la prière du Fils :",
+  "raison": "Le lecteur connaît la prière par sa forme liturgique et ne la reconnaît pas ici : rien ne dit pourquoi les mots changent.",
+  "source": "traduction liturgique française du Notre Père ; cours 5, leçon 4 (« Les dettes »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau, « La tentation »",
+  "avant": "Lui-même {Jacques 1:13|ne tente personne}.</td>",
+  "apres": "Lui-même {Jacques 1:13|ne tente personne}. L'ancienne formule française, « ne nous soumets pas à la tentation », remplacée en 2017, pouvait faire croire le contraire.</td>",
+  "raison": "Beaucoup de lecteurs ont appris l'ancienne formule. Le cours explique le changement ; l'abrégé l'avait laissé de côté.",
+  "source": "cours 5, leçon 4, l. 317",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2, question",
+  "avant": "Un ami vous demande pourquoi l'on prie Dieu de « ne pas nous laisser entrer en tentation », et pourquoi le pain ne vient qu'en quatrième.",
+  "apres": "Un ami vous demande ce que sont « nos dettes », pourquoi l'on prie Dieu de « ne pas nous laisser entrer en tentation », et pourquoi le pain ne vient qu'en quatrième.",
+  "raison": "L'objectif porte sur les demandes du Notre Père ; l'exercice n'en éprouvait qu'une.",
+  "source": "leçon 6, objectif 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2, corrigé",
+  "avant": "<corrige><p>Dieu ne tente personne. Nous lui demandons",
+  "apres": "<corrige><p>Nos dettes, ce sont nos péchés, que Dieu seul peut remettre, et nous promettons de pardonner à notre tour. Dieu ne tente personne : nous lui demandons",
+  "raison": "Le corrigé répond à la question complétée.",
+  "source": "leçon 6, tableau ; cours 5, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 1",
+  "avant": "Au Jourdain, le Père dit qui est Jésus, avant qu'il ait rien fait.",
+  "apres": "Au Jourdain, le Père dit qui est Jésus, avant qu'il ait prêché ou guéri qui que ce soit.",
+  "raison": "Jésus a déjà vécu une trentaine d'années : « avant qu'il ait rien fait » est inexact.",
+  "source": "diagramme, « Une voix venue du ciel »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, « Sans péché, et sans pouvoir pécher »",
+  "avant": "C’est l’enseignement commun des théologiens catholiques, tenu pour certain, même s’il n’a pas fait l’objet d’une définition solennelle.",
+  "apres": "C’est une doctrine proche de la foi : aucun concile ne l’a définie en termes exprès, mais l’Église l’a toujours tenue, et le deuxième concile de Constantinople (553) a condamné l’idée que le Christ ne serait devenu incapable de pécher qu’après sa résurrection.",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, tableau",
+  "avant": "<td>Enseignement commun, tenu pour certain</td>",
+  "apres": "<td>Doctrine proche de la foi, toujours tenue par l’Église</td>",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, L'essentiel",
+  "avant": "il est tenu pour certain qu’il ne pouvait pas pécher, parce que",
+  "apres": "qu’il ne pouvait pas pécher est une doctrine proche de la foi, parce que",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, mot clé « Impeccabilité »",
+  "avant": "il est tenu pour certain que le Christ, Fils de Dieu en personne, ne pouvait pas pécher.",
+  "apres": "que le Christ, Fils de Dieu en personne, ne pouvait pas pécher est une doctrine proche de la foi.",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, corrigé « Impeccant ou impeccable ? »",
+  "avant": "La seconde est l’enseignement commun des théologiens, tenu pour certain, sans définition solennelle.",
+  "apres": "La seconde est une doctrine proche de la foi : l’Église l’a toujours tenue, sans définition en termes exprès.",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les tentations, explication de la tentation du Christ",
+  "avant": "la théologie tient en outre pour certain qu’il ne pouvait pas pécher, parce que",
+  "apres": "qu’il ne pouvait pas pécher est une doctrine proche de la foi, que l’Église a toujours tenue, parce que",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "les tentations, volet « Impeccance et impeccabilité »",
+  "avant": "la seconde est tenue pour certaine.",
+  "apres": "la seconde est une doctrine proche de la foi.",
+  "raison": "Degré tranché dans l'abrégé et les cours 45 : « proche de la foi ». Le concile de 553 (canon 12) condamne l'idée d'un Christ devenu impeccable seulement après sa résurrection. « Tenu pour certain » est trop faible.",
+  "source": "abrégé 45, l. 247 et 265 ; relecture-45 ; cours 45, cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 4, leçon 10, « Ce que l’Église admet »",
+  "avant": "quand la vie commune est devenue impossible ou dangereuse (Catéchisme de l’Église catholique 2383)",
+  "apres": "quand la vie commune est devenue impossible ou dangereuse (Catéchisme de l’Église catholique 1649 et 2383 ; Code de droit canonique, canon 1153)",
+  "raison": "Le n. 2383 renvoie au droit canonique sans parler de vie impossible ou dangereuse ; ce sont le n. 1649 et le canon 1153.",
+  "source": "Catéchisme 1649 et 2383 ; canon 1153",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 4, leçon 2, L'essentiel",
+  "avant": "« sur un terrain plat » (Luc 6:20-49).</li>",
+  "apres": "« sur un terrain plat » (Luc 6:17), et qu’il rapporte en Luc 6:20-49.</li>",
+  "raison": "Les mots cités sont au verset 17 (erreur du rédacteur, confirmée).",
+  "source": "Luc 6:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 4, leçon 2, définition « Sermon dans la plaine »",
+  "avant": "prononcé « sur un terrain plat » après le choix des Douze ;",
+  "apres": "prononcé « sur un terrain plat » (6:17) après le choix des Douze ;",
+  "raison": "Même référence.",
+  "source": "Luc 6:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 5, leçons 9 et 14 (cinq endroits)",
+  "avant": "« vous qui êtes mauvais »",
+  "apres": "« vous, qui êtes mauvais »",
+  "raison": "Ponctuation de la Chérubin (erreur du rédacteur, confirmée).",
+  "source": "Matthieu 7:11",
+  "gravite": "léger",
+  "n": 5
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2315, Le fondement du Carême",
+  "avant": "formule « Royaume des cieux » de",
+  "apres": "formule « royaume des Cieux » de",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2348, « Le temps est accompli » : la première proclamation",
+  "avant": "équivalent « Royaume des cieux »,",
+  "apres": "équivalent « royaume des Cieux »,",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2541, « Royaume des cieux » chez saint Matthieu",
+  "avant": "titre=\"« Royaume des cieux »",
+  "apres": "titre=\"« Royaume des Cieux »",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2541, « Royaume des cieux » chez saint Matthieu",
+  "avant": "écrit « Royaume des cieux » là",
+  "apres": "écrit « royaume des Cieux » là",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2543, « Royaume des cieux » chez saint Matthieu",
+  "avant": "<li>Repérer la formule « Royaume des cieux » et dire qui",
+  "apres": "<li>Repérer la formule « royaume des Cieux » et dire qui",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2546, « Royaume des cieux » chez saint Matthieu",
+  "avant": "<li>Écarter la lecture qui fait du « Royaume des cieux » un royaume situé au ciel,",
+  "apres": "<li>Écarter la lecture qui fait du « royaume des Cieux » un royaume situé au ciel,",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2551, « Royaume des cieux » chez saint Matthieu",
+  "avant": "tantôt « royaume des cieux ».",
+  "apres": "tantôt « royaume des Cieux ».",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2552, « Royaume des cieux » chez saint Matthieu",
+  "avant": "; « royaume des cieux », au",
+  "apres": "; « royaume des Cieux », au",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2557, « Royaume des cieux » chez saint Matthieu",
+  "avant": "<definition terme=\"Royaume des cieux\">formule",
+  "apres": "<definition terme=\"Royaume des Cieux\">formule",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2571, « Royaume des cieux » chez saint Matthieu",
+  "avant": "première. Le royaume des cieux et le",
+  "apres": "première. Le royaume des Cieux et le",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2572, « Royaume des cieux » chez saint Matthieu",
+  "avant": "qui prouvent que « royaume des cieux » et « règne de",
+  "apres": "qui prouvent que « royaume des Cieux » et « règne de",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2579, « Royaume des cieux » chez saint Matthieu",
+  "avant": "; « royaume des cieux » en",
+  "apres": "; « royaume des Cieux » en",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2587, « Royaume des cieux » chez saint Matthieu",
+  "avant": "formule « royaume des cieux » appartient",
+  "apres": "formule « royaume des Cieux » appartient",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2588, « Royaume des cieux » chez saint Matthieu",
+  "avant": "qui « royaume des cieux » aurait",
+  "apres": "qui « royaume des Cieux » aurait",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2593, « Royaume des cieux » chez saint Matthieu",
+  "avant": "<attention><p>« Royaume des cieux »",
+  "apres": "<attention><p>« Royaume des Cieux »",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2598, « Royaume des cieux » chez saint Matthieu",
+  "avant": "différentes. « Royaume des cieux » et",
+  "apres": "différentes. « Royaume des Cieux » et",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2598, « Royaume des cieux » chez saint Matthieu",
+  "avant": "l’autre. « Royaume des cieux » est",
+  "apres": "l’autre. « Royaume des Cieux » est",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2599, « Royaume des cieux » chez saint Matthieu",
+  "avant": "Le Royaume des cieux vient",
+  "apres": "Le royaume des Cieux vient",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2602, « Royaume des cieux » chez saint Matthieu",
+  "avant": "<li>« Royaume des cieux »,",
+  "apres": "<li>« Royaume des Cieux »,",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2603, « Royaume des cieux » chez saint Matthieu",
+  "avant": "19:23-24 prouvent que « royaume des cieux » et « règne de",
+  "apres": "19:23-24 prouvent que « royaume des Cieux » et « règne de",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2605, « Royaume des cieux » chez saint Matthieu",
+  "avant": "<li>« Royaume des cieux » est",
+  "apres": "<li>« Royaume des Cieux » est",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2607, « Royaume des cieux » chez saint Matthieu",
+  "avant": "<li>« Royaume des cieux » ne",
+  "apres": "<li>« Royaume des Cieux » ne",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2610, « Royaume des cieux » chez saint Matthieu",
+  "avant": "<mot terme=\"Royaume des cieux\">formule",
+  "apres": "<mot terme=\"Royaume des Cieux\">formule",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2617, « Royaume des cieux » chez saint Matthieu",
+  "avant": "textes, que « royaume des cieux » et «",
+  "apres": "textes, que « royaume des Cieux » et «",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2624, « Royaume des cieux » chez saint Matthieu",
+  "avant": "».</p><p>c) « Royaume des cieux » :",
+  "apres": "».</p><p>c) « Royaume des Cieux » :",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2626, « Royaume des cieux » chez saint Matthieu",
+  "avant": "formule « royaume des cieux »,",
+  "apres": "formule « royaume des Cieux »,",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2627, « Royaume des cieux » chez saint Matthieu",
+  "avant": "qui « royaume des cieux » est",
+  "apres": "qui « royaume des Cieux » est",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2627, « Royaume des cieux » chez saint Matthieu",
+  "avant": "eux, « royaume des cieux » aurait",
+  "apres": "eux, « royaume des Cieux » aurait",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2629, « Royaume des cieux » chez saint Matthieu",
+  "avant": "ici-bas, « royaume des cieux » le",
+  "apres": "ici-bas, « royaume des Cieux » le",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2629, « Royaume des cieux » chez saint Matthieu",
+  "avant": "formule « royaume des cieux » fait",
+  "apres": "formule « royaume des Cieux » fait",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2630, « Royaume des cieux » chez saint Matthieu",
+  "avant": "; « royaume des cieux » signifie",
+  "apres": "; « royaume des Cieux » signifie",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2634, « Royaume des cieux » chez saint Matthieu",
+  "avant": "repérer la formule « Royaume des cieux » et dire qui",
+  "apres": "repérer la formule « royaume des Cieux » et dire qui",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2637, « Royaume des cieux » chez saint Matthieu",
+  "avant": "écarter la lecture qui fait du « Royaume des cieux » un royaume situé au ciel,",
+  "apres": "écarter la lecture qui fait du « royaume des Cieux » un royaume situé au ciel,",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2807, Le Royaume déjà présent : « au milieu de vous »",
+  "avant": "le Royaume des cieux (Catéchisme",
+  "apres": "le royaume des Cieux (Catéchisme",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 2877, Le Christ, « Royaume en personne » : l’autobasileia",
+  "avant": "lui-même le Royaume des cieux. Il",
+  "apres": "lui-même le royaume des Cieux. Il",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 3714, Le Royaume et l’Église : « germe et commencement »",
+  "avant": "4:17). « Royaume des cieux » est",
+  "apres": "4:17). « Royaume des Cieux » est",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 3770, Un discours composé et ses auditeurs",
+  "avant": "justice du Royaume des cieux. Le",
+  "apres": "justice du royaume des Cieux. Le",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 3834, Un discours composé et ses auditeurs",
+  "avant": "du Royaume des cieux ; son",
+  "apres": "du royaume des Cieux ; son",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 4086, Les Béatitudes, porte du Sermon",
+  "avant": "le Royaume des cieux, chez",
+  "apres": "le royaume des Cieux, chez",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 4127, Les Béatitudes, porte du Sermon",
+  "avant": "le Royaume des cieux, qui",
+  "apres": "le royaume des Cieux, qui",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 6238, La porte étroite et les faux prophètes",
+  "avant": "le royaume des cieux comme",
+  "apres": "le royaume des Cieux comme",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 8069, Le discours en paraboles",
+  "avant": "ou Royaume des cieux, désigne",
+  "apres": "ou royaume des Cieux, désigne",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "l. 20190, Les clés du Royaume et l’intendant du palais",
+  "avant": "le « royaume des cieux » chez",
+  "apres": "le « royaume des Cieux » chez",
+  "raison": "Lexique de la Chérubin : « royaume des Cieux ». Les mots repris d'Augustin, de la Mishna, du Catéchisme et de Jean-Paul II restent tels quels.",
+  "source": "etude-accord-bibles.md, règles du lexique ; Matthieu 4:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:47",
+  "ou": "cours 7 et suivants, mots clés repris du cours 3 (deux endroits)",
+  "avant": "<mot terme=\"Royaume des cieux\"></mot>",
+  "apres": "<mot terme=\"Royaume des Cieux\"></mot>",
+  "raison": "Ces deux entrées vides reprennent la définition du cours 3, leçon 3 : le terme doit garder la même orthographe pour que le glossaire la retrouve.",
+  "source": "etude-accord-bibles.md, règles du lexique",
+  "gravite": "léger",
+  "n": 2
+ }
+]

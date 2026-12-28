@@ -2,7 +2,7 @@
 """verifcorr.py NOM : vérifie corr/NOM.json (chaque « avant » existe bien, n fois, dans sa cible).
 verifcorr.py NOM --poser [--sauf 3,7] : pose dans l'abrégé les corrections de cible « abrege » (réservé à l'IA principale)."""
 import json,re,sys,os,glob
-D='/home/claude/abreges/'; nom=sys.argv[1]; k=nom[:2]; J=json.load(open(D+f'corr/{nom}.json',encoding='utf8')); T={}
+D='/home/claude/abreges/'; nom=sys.argv[1]; k=nom.split('-')[0]; J=json.load(open(D+f'corr/{nom}.json',encoding='utf8')); T={}
 def chemin(c):
     if c=='abrege': return D+nom+'.source.html'
     if c.startswith('cours:'): return D+f'contenus/{c[6:]}.html'

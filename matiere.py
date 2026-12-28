@@ -6,7 +6,7 @@ at=lambda s,a:html.unescape((re.search(a+r'="([^"]*)"',s) or [0,''])[1])
 nu=lambda s:re.sub(r'[ \t]+',' ',html.unescape(re.sub(r'<[^>]+>',' ',s))).strip()
 pl=lambda s:re.sub(r'\s+',' ',nu(s))
 def cours(p):
-    n=os.path.basename(p); k=n[:2]; os.makedirs(D+'cours/'+k,exist_ok=True); shutil.copy(p,D+'cours/'+n); os.makedirs(D+'contenus',exist_ok=True); tmp=D+f'contenus/{k}.html'
+    n=os.path.basename(p); k=n.split('-')[0]; os.makedirs(D+'cours/'+k,exist_ok=True); shutil.copy(p,D+'cours/'+n); os.makedirs(D+'contenus',exist_ok=True); tmp=D+f'contenus/{k}.html'
     subprocess.run(['python3',S+'/moteur/assembler.py','--extraire',p,tmp],check=True,capture_output=True)
     t=open(tmp,encoding='utf8').read(); P=[]; tot=0
     for i,c in enumerate(re.findall(r'<cours .*?</cours>',t,flags=re.S),1):

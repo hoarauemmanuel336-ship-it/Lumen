@@ -1,0 +1,221 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Quand la guérison ne vient pas », encadré",
+  "avant": "On prie avec lui, on le soigne, et l'on peut lui dire",
+  "apres": "On prie avec lui, on le soigne, on peut lui proposer l'onction des malades, un sacrement qui donne réconfort, paix et courage, et parfois la santé du corps. On peut aussi lui dire",
+  "raison": "Point essentiel absent : ce que l'Église offre au malade qui ne guérit pas. L'encadré répond par la prière, les soins et la promesse, et oublie le sacrement institué pour lui.",
+  "source": "cours/72/03.txt, l. 41 (Trente) et l. 126 (Catéchisme 1520) ; cours/47/11.txt, leçon 3, l. 224-238",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Jésus et les démons »",
+  "avant": "sont des malades. L'épilepsie, la dépression et les autres troubles de ce genre relèvent de la médecine.</p>",
+  "apres": "sont des malades. L'enfant du père qui criait « Je crois ! » avait des crises semblables à l'épilepsie, et Jésus le délivra d'un esprit. Le récit parle de cet enfant, et l'on ne peut en conclure que les épileptiques sont possédés. L'épilepsie et la dépression sont des maladies, qui relèvent de la médecine.</p>",
+  "raison": "La leçon cite Marc 9:24 et parle plus loin d'épilepsie sans dire que l'enfant de ce récit a justement ces crises (Matthieu 17:15 le dit « épileptique »). Le lecteur qui touche la référence trouve la difficulté sans réponse, et une personne épileptique peut en être blessée. Le cours juge ce contresens « faux et grave ». « Troubles de ce genre » rangeait aussi l'épilepsie et la dépression dans une même espèce.",
+  "source": "Marc 9:17-27 ; Matthieu 17:15 ; cours/47/11.txt, leçon 9, l. 752-753",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Encore une année »",
+  "avant": "<p>On annonce à Jésus des morts brutales : des hommes massacrés, d'autres écrasés par une tour. Étaient-ils plus coupables que les autres ? Il répond :",
+  "apres": "<p>On annonce à Jésus un massacre. Il rappelle lui-même un accident : une tour a tué dix-huit personnes en tombant. Ces morts étaient-ils plus coupables que les autres ? Il répond :",
+  "raison": "On ne lui annonce que le massacre des Galiléens ; c'est Jésus qui ajoute la tour de Siloé, et le verset cité (13:5) est sa réponse sur la tour.",
+  "source": "Luc 13:1-5 ; cours/47/09.txt, leçon 1, l. 43 et 47",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Comment les lire »",
+  "avant": "Pour saint Augustin, le blessé soigné par le Samaritain est Adam, et l'auberge est l'Église.",
+  "apres": "Pour saint Augustin, le bon Samaritain est le Christ, le blessé est Adam, et l'auberge est l'Église.",
+  "raison": "La phrase d'avant dit que les Pères cherchaient le Christ, et l'exemple n'indique pas où il est.",
+  "source": "cours/47/06.txt, leçon 5, L'essentiel ; diagramme, saint Augustin vers 400",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, première ligne",
+  "avant": "<td>Chacun reçoit sa rétribution aussitôt après sa mort : c'est le jugement particulier.</td>",
+  "apres": "<td>Aussitôt après sa mort, chacun reçoit sa rétribution éternelle : le ciel, au besoin après une purification, ou l'enfer. C'est le jugement particulier.</td>",
+  "raison": "La vérité définie comprend la purification, que le cours rappelle. Sans elle, une ligne marquée « De foi » laisse croire à un ciel ou un enfer sans purgatoire.",
+  "source": "cours/47/09.txt, l. 562 (Benedictus Deus, 1336) ; Catéchisme 1022",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « L'œil mauvais »",
+  "avant": "il couronne ses propres dons.</p>\n<verifie>Que perdent les ouvriers",
+  "apres": "il couronne ses propres dons.</p>\n<p>La comparaison gâte aussi la prière. Au Temple, un pharisien énumère devant Dieu ses bonnes œuvres, qui sont réelles, et s'en sert pour mépriser son voisin. Un collecteur d'impôts dit seulement : {Luc 18:13|Mon Dieu, prends pitié du pécheur que je suis !} C'est lui qui repart pardonné.</p>\n<verifie>Que perdent les ouvriers",
+  "raison": "Le pharisien et le publicain, que montrent le diagramme, l'audio et une leçon entière du cours, manquent dans l'abrégé, et le rédacteur ne les cite pas parmi ce qu'il a laissé. L'humilité devant Dieu n'y est donc dite nulle part. « Qui sont réelles » garde la nuance du cours : les œuvres ne sont pas la faute.",
+  "source": "Luc 18:9-14 ; cours/47/08.txt, leçon 9 ; diagramme, « Deux hommes montent au Temple »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « L'œil mauvais »",
+  "avant": "l'Église enseigne par ailleurs le droit au juste salaire. Elle ne dit pas non plus que nos œuvres ne comptent pas.",
+  "apres": "l'Église enseigne par ailleurs le droit au juste salaire. La parabole ne dit pas non plus que nos œuvres ne comptent pas.",
+  "raison": "« Elle » renvoie à l'Église, dernière nommée, et la phrase devient fausse ou obscure.",
+  "source": "Lecture du texte ; cours/47/08.txt, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés",
+  "avant": "Récompense que Dieu a librement voulu attacher aux actes bons accomplis dans sa grâce. Il est lui-même un don de Dieu.",
+  "apres": "Droit à une récompense, que Dieu attache librement aux actes bons accomplis dans sa grâce. Il est lui-même un don de Dieu.",
+  "raison": "Le mérite n'est pas la récompense : il est ce qui y donne droit, parce que Dieu l'a voulu.",
+  "source": "cours/47/08.txt, leçon 8, définition du mérite (Catéchisme 2006-2008)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "Le plus jeune a quitté la maison ; l'aîné a quitté le cœur du père sans changer d'adresse.",
+  "apres": "Le plus jeune a quitté la maison ; l'aîné s'est éloigné de son père sans en sortir.",
+  "raison": "« A quitté le cœur du père » peut se lire « le père ne l'aime plus », à l'opposé de la parabole.",
+  "source": "Luc 15:31 ; cours/47/08.txt, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, question",
+  "avant": "Je suis donc comme le serviteur sans pitié. » Que lui réponds-tu ?",
+  "apres": "Je suis donc comme le serviteur sans pitié. » Que lui réponds-tu ? Dis-lui aussi pourquoi le pardon reçu doit être donné.",
+  "raison": "L'objectif « expliquer pourquoi le pardon reçu doit être donné » n'était pas demandé par l'exercice que nomme son « Je sais… ».",
+  "source": "Consigne de relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, corrigé",
+  "avant": "Nous essayons de pardonner parce que Dieu nous a pardonné le premier.</p>",
+  "apres": "Dieu nous a pardonné le premier, gratuitement. Un cœur qui refuse toute pitié se ferme à ce pardon, et c'est pourquoi nous essayons de le donner à notre tour.</p>",
+  "raison": "Le corrigé répond ainsi à l'objectif ; la seule phrase d'avant ne disait pas pourquoi.",
+  "source": "Matthieu 18:33 ; cours/47/08.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1, corrigé",
+  "avant": "n'a pas été délivré de ce qu'il demandait.",
+  "apres": "n'a pas été délivré du mal dont il se plaignait.",
+  "raison": "La phrase dit l'inverse de ce qu'elle veut dire : Paul demandait à être délivré, il n'est pas délivré « de ce qu'il demandait ».",
+  "source": "2 Corinthiens 12:7-9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3, question",
+  "avant": "Prenez ensuite celui des pains : que voit la foule, et que manque-t-elle ?",
+  "apres": "Prenez ensuite celui des pains : que voit la foule, que manque-t-elle, et vers quoi les sept signes conduisent-ils ?",
+  "raison": "L'objectif « dire vers quoi ils conduisent » n'était pas demandé.",
+  "source": "Consigne de relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3, corrigé",
+  "avant": "Celui qui s'arrête au prodige passe à côté de la personne.</p>",
+  "apres": "Celui qui s'arrête au prodige passe à côté de la personne. Les sept signes conduisent à croire en Jésus, le Fils de Dieu, et au plus grand de tous, sa mort et sa Résurrection.</p>",
+  "raison": "Même raison : le corrigé ne répondait pas à cette partie de l'objectif.",
+  "source": "Jean 20:31 ; cours/47/12.txt, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Le blé et l'ivraie »",
+  "avant": "Le champ est le monde, l'ennemi est le diable,",
+  "apres": "Le champ est le monde. Le bon grain, ce sont ceux qui appartiennent au Royaume, et l'ivraie, ceux qui se sont rangés du côté du Mauvais. L'ennemi est le diable,",
+  "raison": "« La clé » omet ce que sont le blé et l'ivraie, alors que toute la suite en dépend (l'Église, le tri, l'ivraie qui devient blé). Le sens n'était que dans les mots clés.",
+  "source": "Matthieu 13:38 ; cours/47/07.txt, l. 437-446",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « À ceux du dehors »",
+  "avant": "<li>Marc dit plus loin que Jésus parlait à la foule {Marc 4:33|dans la mesure où ils pouvaient l’entendre}, et que rien n'est caché qui ne doive {Marc 4:22|être mis au jour}.</li>",
+  "apres": "<li>Plus loin, Jésus dit que rien n'est caché qui ne doive {Marc 4:22|être mis au jour}, et Marc note qu'il parlait à la foule {Marc 4:33|dans la mesure où ils pouvaient l’entendre}.</li>",
+  "raison": "La parole de 4:22 est de Jésus, non de l'évangéliste, et elle vient avant.",
+  "source": "Marc 4:21-22 et 4:33 ; cours/47/06.txt, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Refuser d'avance ? »",
+  "avant": "et il est toujours plus probable que les témoins se trompent.",
+  "apres": "et il est plus raisonnable de penser que les témoins se trompent, à moins que leur erreur ne soit plus incroyable encore que le miracle.",
+  "raison": "Le « toujours » ôte à Hume la condition de sa maxime. L'adversaire se présente avec ses vraies raisons ; la réponse n'en souffre pas.",
+  "source": "cours/47/10.txt, leçon 9, « L'argument de Hume » et définition de sa maxime",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Ce que dit l'historien »",
+  "avant": "<li>Ses adversaires ne les nient pas. Ils disent :",
+  "apres": "<li>D'ordinaire, ses adversaires ne les nient pas. Des scribes disent :",
+  "raison": "Nuance du cours perdue (« D'ordinaire, ils ne nient pas ») ; en Jean 9:18, certains refusent d'abord de croire à la guérison de l'aveugle. Marc 3:22 nomme les scribes.",
+  "source": "cours/47/10.txt, leçon 7, « Le témoignage des adversaires » ; Marc 3:22",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, corrigé",
+  "avant": "Écouter et protéger les victimes, sanctionner le coupable, c'est le devoir de l'Église,",
+  "apres": "Écouter et protéger les victimes, signaler les faits à la justice quand la loi le demande, sanctionner le coupable, c'est le devoir de l'Église,",
+  "raison": "Devant un abus, le corrigé ne parlait que de la sanction de l'Église : une victime pourrait croire que tout se règle entre soi. Le cours n'en parle pas ; phrase sans référence dans le texte.",
+  "source": "Vos estis lux mundi (2023), art. 20, « Respect des lois de l'État », lu à travers un outil qui résume ; cours/47/07.txt, l. 472",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Comment les lire »",
+  "avant": "On reconnaît ensuite les correspondances que le récit appelle lui-même. Jésus en donne lui-même pour le semeur et pour l'ivraie.",
+  "apres": "Viennent ensuite les correspondances que le récit appelle, comme celles que Jésus donne pour le semeur et pour l'ivraie.",
+  "raison": "Répétition de « lui-même » ; phrase resserrée.",
+  "source": "Lecture du texte",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le figuier stérile, explication de l'ouverture",
+  "avant": "On rapporte à Jésus deux malheurs du jour : des Galiléens massacrés par Pilate, dix-huit personnes tuées par la chute d’une tour. Il répond que",
+  "apres": "On rapporte à Jésus le massacre de Galiléens par Pilate, et il y ajoute lui-même un accident : dix-huit personnes tuées par la chute d’une tour. Il répond que",
+  "raison": "Même erreur que dans l'abrégé : la tour est un exemple que Jésus ajoute.",
+  "source": "Luc 13:1-4 ; cours/47/09.txt, leçon 1, l. 43",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "septième signe, Lazare",
+  "avant": "Et le mort sort, car il est vraiment Dieu.",
+  "apres": "Et le mort sort, car Jésus est vraiment Dieu.",
+  "raison": "« Il » désigne le mort. Déjà notée dans audios-a-corriger.md ; confirmée.",
+  "source": "Jean 11:43-44",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "introduction des sept signes",
+  "avant": "La tradition en compte sept, avant le récit de sa mort.",
+  "apres": "On en compte d’ordinaire sept, avant le récit de sa mort.",
+  "raison": "Ce compte vient des commentateurs, surtout modernes. Déjà notée dans audios-a-corriger.md ; confirmée.",
+  "source": "cours/47/12.txt, leçon 1, « Les sept signes et le nombre sept »",
+  "gravite": "léger",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "le festin de noces",
+  "avant": "Beaucoup de Pères ont vu dans cet habit la charité",
+  "apres": "Saint Augustin et saint Grégoire le Grand ont vu dans cet habit la charité",
+  "raison": "Le cours ne nomme que ces deux Pères. Déjà notée dans audios-a-corriger.md ; confirmée.",
+  "source": "cours/47/09.txt, l. 306 et 328",
+  "gravite": "léger",
+  "voix": true
+ }
+]

@@ -1,0 +1,300 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le cri de la foule »",
+  "avant": "Quand Pilate se lave les mains, la foule répond : {Matthieu 27:25|Que son sang soit sur nous et sur nos enfants !} On y a lu une malédiction",
+  "apres": "Quand Pilate se lave les mains, Matthieu écrit : {Matthieu 27:25|Et tout le peuple répondit : “Que son sang soit sur nous et sur nos enfants !”} On y a lu une malédiction",
+  "raison": "Le verset dit « tout le peuple », et c'est sur ces mots que l'accusation s'est appuyée. L'abrégé les remplaçait par « la foule » sans le dire : le lecteur qui ouvre la Bible trouve la difficulté là où l'abrégé l'a tue. L'abrégé 18-matthieu cite le verset entier et l'explique.",
+  "source": "Matthieu 27:25 ; cours/48/07.txt, l. 46, 200 et 226 environ (leçon 3, « Qui crie ») ; 18-matthieu.source.html, l. 458-461",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le cri de la foule »",
+  "avant": "Ils ne parlent que pour eux. Associer ses enfants",
+  "apres": "« Tout le peuple », ce sont les gens réunis là ce matin-là, que leurs chefs ont persuadés, et ils ne parlent que pour eux. Associer ses enfants",
+  "raison": "Suite de la correction précédente : dire qui est ce peuple.",
+  "source": "Matthieu 27:20 ; cours/48/07.txt, l. 46 ; Catéchisme 597 (« foule manipulée »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 1",
+  "avant": "Pourquoi les chefs ne parlent-ils plus de blasphème devant Pilate ? Que lui disent-ils à la place ?",
+  "apres": "Pourquoi les chefs ne présentent-ils pas d'abord Jésus à Pilate comme un blasphémateur ? Que lui disent-ils à la place ?",
+  "raison": "L'énoncé affirme une chose inexacte : chez Jean, les accusateurs reviennent devant Pilate au reproche religieux, « d'après cette Loi il doit mourir, parce qu'il s'est fait Fils de Dieu ».",
+  "source": "Jean 19:7 ; cours/48/04.txt, l. 1098 et 1185",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 1",
+  "avant": "un homme qui se dit roi, ce qui est un crime contre l'empereur. Chacune des deux accusations",
+  "apres": "un homme qui se dit roi, ce qui est un crime contre l'empereur. Chez Jean, le premier reproche reparaît quand Pilate résiste : {Jean 19:7|il s’est fait Fils de Dieu}. Chacune des deux accusations",
+  "raison": "Même point : le corrigé doit dire que l'accusation religieuse revient.",
+  "source": "Jean 19:7 ; cours/48/04.txt, l. 1098",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Ce que tu veux »",
+  "avant": "C'est l'homme en lui qui recule devant la mort, comme tout être vivant.",
+  "apres": "C'est sa volonté humaine qui recule devant la mort, comme chez tout homme.",
+  "raison": "« L'homme en lui » fait penser à un second sujet logé dans le Fils de Dieu, ce que la leçon veut justement écarter. Le cours dit « sa volonté humaine » et met en garde contre « deux “moi” qui se disputent ».",
+  "source": "cours/48/03.txt, leçon 4, encadré après la définition de la volonté humaine ; diagramme, deuxième prière",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Quel repas ? »",
+  "avant": "L'Église n'a pas tranché. Elle tient que, dans un cas comme dans l'autre, la Cène est la Pâque de Jésus et donne à la Pâque juive son sens définitif (<i>Catéchisme</i>, n. 1340).",
+  "apres": "L'Église n'a pas tranché cette question d'histoire. Le <i>Catéchisme</i> (n. 1340) parle du « repas pascal », et il enseigne que Jésus y a donné à la Pâque juive son sens définitif. Dans un cas comme dans l'autre, la Cène est donc la Pâque de Jésus.",
+  "raison": "Le n. 1340 ne dit pas « dans un cas comme dans l'autre » : il situe la Cène « au cours du repas pascal » et ne parle pas de l'autre date. L'abrégé lui prêtait la conclusion du cours. L'abrégé 43 le dit déjà ainsi.",
+  "source": "Catéchisme 1340 (vatican.va) ; cours/48/02.txt, l. 78-81 ; 43-jesus-dans-l-histoire-et-ses-titres.source.html, l. 130",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1",
+  "avant": "Un homme sans crainte devant la mort n'aurait eu de l'homme que l'apparence. La peur de Jésus n'est ni un péché, ni un manque de foi :",
+  "apres": "S'il avait été incapable de craindre la mort, il n'aurait eu de l'homme que l'apparence. La peur de Jésus n'est ni un péché, ni un manque de confiance en son Père :",
+  "raison": "Tel quel, le corrigé dit que les martyrs qui vont à la mort en chantant (question d'ouverture de la leçon) n'ont de l'homme que l'apparence. Et « manque de foi » convient mal au Christ, à qui la théologie commune n'attribue pas la foi, mais la vision.",
+  "source": "48-la-passion.source.html, ouverture de la leçon 3 ; cours/48/06.txt, « La douleur et la paix au même moment »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 1",
+  "avant": "Récrivez la phrase pour qu'elle soit exacte, et expliquez votre correction.",
+  "apres": "Récrivez la phrase en nommant ceux qui ont agi, puis dites pourquoi leur faute ne passe pas aux autres Juifs.",
+  "raison": "L'objectif 1 demande de nommer les acteurs et de dire pourquoi leur faute ne passe pas à un peuple ; l'énoncé ne demandait ni l'un ni l'autre clairement.",
+  "source": "Objectif 1 de la leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1",
+  "avant": "« Une partie des autorités de Jérusalem a livré Jésus au préfet Ponce Pilate, qui l'a condamné, et des soldats romains l'ont crucifié. »",
+  "apres": "« Judas a livré Jésus à une partie des autorités de Jérusalem, qui l'ont remis au préfet Ponce Pilate. Une foule a réclamé la croix, Pilate a condamné Jésus, et des soldats romains l'ont crucifié. »",
+  "raison": "Judas et la foule manquaient au corrigé, alors que la leçon en fait des acteurs.",
+  "source": "Tableau de la leçon 6 ; cours/48/07.txt, l. 82",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Des acteurs précis »",
+  "avant": "Le <i>Catéchisme</i> (n. 597) en conclut qu'on ne peut attribuer la mort de Jésus à l'ensemble des Juifs de Jérusalem, et que le péché de chacun est connu de Dieu seul.",
+  "apres": "Le <i>Catéchisme</i> (n. 597) rappelle combien ce procès fut complexe : on ne peut attribuer la mort de Jésus à l'ensemble des Juifs de Jérusalem, et le péché de chacun est connu de Dieu seul.",
+  "raison": "« En conclut » fait reposer la règle sur l'ignorance seule. Le n. 597 l'appuie d'abord sur « la complexité historique du procès ».",
+  "source": "Catéchisme 597 ; cours/48/07.txt, l. 151 environ et L'essentiel de la leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, tableau des acteurs",
+  "avant": "<th>Le motif que l'on devine</th>",
+  "apres": "<th>Le motif que laissent voir les textes</th>",
+  "raison": "Les motifs ne sont pas devinés : les Évangiles nomment l'argent, le blasphème, la jalousie, la peur.",
+  "source": "cours/48/07.txt, l. 60, tableau (« Motif que les textes laissent voir ») ; Marc 15:10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, repère « Au Moyen Âge »",
+  "avant": "Massacres, accusations mensongères, signes distinctifs, expulsions. Des papes et des saints",
+  "apres": "Des croisés massacrent des communautés juives, on accuse les Juifs de crimes inventés, le quatrième concile du Latran leur impose un signe distinctif (1215), des royaumes les expulsent. Des papes et des saints",
+  "raison": "Quatre noms sans auteur : on ne sait pas qui a massacré ni qui a imposé le signe. La consigne demande de dire les responsabilités d'une page noire.",
+  "source": "cours/48/07.txt, leçon 6, repères 1096, 1144, 1215 et 1290-1492",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel",
+  "avant": "Rome réservait au préfet le droit de condamner à mort, et devant lui l'accusation devient politique.",
+  "apres": "En règle générale, Rome réservait la peine de mort au préfet, et devant lui l'accusation devient politique.",
+  "raison": "La nuance « en règle générale », donnée dans la leçon, se perd dans L'essentiel ; il y avait des exceptions (la barrière du Temple).",
+  "source": "cours/48/04.txt, l. 491 ; cours/48/01.txt, L'essentiel de la leçon 5",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Il remet l'esprit »",
+  "avant": "Les Pères de l'Église y ont vu le baptême, l'eucharistie et la naissance de l'Église.</li>\n</ul>",
+  "apres": "Les Pères de l'Église y ont vu le baptême, l'eucharistie et la naissance de l'Église.</li>\n</ul>\n<p>Avant le sabbat, Joseph d'Arimathie, aidé de Nicodème, dépose son corps dans un tombeau neuf, tout près de là.</p>",
+  "raison": "L'abrégé s'arrête au coup de lance : la mise au tombeau, que le Credo nomme (« et a été enseveli »), n'est dite nulle part. Une phrase suffit.",
+  "source": "Jean 19:38-42 ; diagramme, quatorzième station ; audio",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Ce que tu veux »",
+  "avant": "la deuxième prière est déjà plus loin que la première :",
+  "apres": "la deuxième prière va déjà plus loin que la première :",
+  "raison": "Français : une prière va plus loin, elle n'« est » pas plus loin.",
+  "source": "cours/48/03.txt, leçon 4, « Trois prières qui s'approfondissent »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « En mémoire de moi »",
+  "avant": "\n<verifie>À la messe, sacrifie-t-on Jésus une nouvelle fois ?<reponse>Non. Il est mort une fois pour toutes. La messe rend présent cet unique sacrifice, pour que nous en recevions les fruits.</reponse></verifie>",
+  "apres": "",
+  "raison": "La question redit la phrase qui la précède (« la messe le rend présent sans le répéter »), que L'essentiel reprend encore. Sa coupe compense les additions.",
+  "source": "48-la-passion.source.html, même partie et L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "chronologie, explication « au lever du jour »",
+  "avant": "devant Rome, on ne parlera plus de blasphème, mais d’un homme qui se fait « roi des Juifs ».",
+  "apres": "devant Rome, on parlera d’abord d’un homme qui se fait « roi des Juifs », et non de blasphème.",
+  "raison": "Contredit par Jean 19:7 et par le diagramme lui-même, qui dit plus loin : « La vraie accusation reparaît, “il s’est fait Fils de Dieu” ».",
+  "source": "Jean 19:7 ; diagramme, « Voici l’homme »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "chemin de croix, deuxième station",
+  "avant": "Jean le dit en trois mots : « portant lui-même sa croix ».",
+  "apres": "Jean le dit en quelques mots : « portant lui-même sa croix ».",
+  "raison": "La citation compte plus de trois mots. Relevé par le rédacteur, confirmé.",
+  "source": "Jean 19:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "responsabilité, « Les péchés de tous les hommes »",
+  "avant": "La faute des chrétiens qui pèchent est même plus grande, parce qu’ils connaissent celui qu’ils offensent",
+  "apres": "La faute des chrétiens qui pèchent est même plus grande que celle de ceux qui ont crucifié Jésus sans savoir qui il était, parce qu’ils connaissent celui qu’ils offensent",
+  "raison": "Comparaison sans second terme. Relevé par le rédacteur, confirmé.",
+  "source": "Catéchisme 598 ; cours/48/07.txt, leçon 7, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "audio",
+  "ou": "« La deuxième profondeur est celle des causes »",
+  "avant": "la faute des chrétiens qui pèchent est plus grande que celle des acteurs de la Passion, parce qu’ils connaissent celui qu’ils offensent.",
+  "apres": "la faute des chrétiens qui pèchent est plus grande que celle de ceux qui ont crucifié Jésus sans savoir qui il était, parce qu’ils connaissent celui qu’ils offensent.",
+  "raison": "Judas est un acteur de la Passion et connaissait Jésus : le Catéchisme romain ne compare pas avec lui. Déjà noté dans audios-a-corriger.md, confirmé.",
+  "source": "Catéchisme 598 ; cours/48/07.txt, leçon 7",
+  "gravite": "important",
+  "voix": true
+ },
+ {
+  "cible": "audio",
+  "ou": "les trois dons de la Cène",
+  "avant": "le Christ établit ses apôtres prêtres",
+  "apres": "le Christ établit ses Apôtres prêtres",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "« Pendant des siècles, pourtant »",
+  "avant": "comme sa mère, ses apôtres et la première Église",
+  "apres": "comme sa mère, ses Apôtres et la première Église",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "audio",
+  "ou": "la tunique tirée au sort",
+  "avant": "**Psaumes 22:19**",
+  "apres": "**Psaume 22:19**",
+  "raison": "Un psaume se cite au singulier ; 56 références des textes d'audio sur 64 le font déjà.",
+  "source": "CONSIGNE.md (« on cite “Psaume 23:1” »)",
+  "gravite": "léger",
+  "voix": false
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 1 (et cours 3, une fois), « le sanhédrin »",
+  "avant": "le sanhédrin",
+  "apres": "le Sanhédrin",
+  "raison": "La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.",
+  "source": "documentation/etude-accord-bibles.md ; Marc 14:55, Luc 22:66",
+  "gravite": "léger",
+  "n": 26
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 1 (et cours 3, une fois), « Le sanhédrin »",
+  "avant": "Le sanhédrin",
+  "apres": "Le Sanhédrin",
+  "raison": "La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.",
+  "source": "documentation/etude-accord-bibles.md ; Marc 14:55, Luc 22:66",
+  "gravite": "léger",
+  "n": 11
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 1 (et cours 3, une fois), « du sanhédrin »",
+  "avant": "du sanhédrin",
+  "apres": "du Sanhédrin",
+  "raison": "La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.",
+  "source": "documentation/etude-accord-bibles.md ; Marc 14:55, Luc 22:66",
+  "gravite": "léger",
+  "n": 13
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 1 (et cours 3, une fois), « au sanhédrin »",
+  "avant": "au sanhédrin",
+  "apres": "au Sanhédrin",
+  "raison": "La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.",
+  "source": "documentation/etude-accord-bibles.md ; Marc 14:55, Luc 22:66",
+  "gravite": "léger",
+  "n": 5
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 1 (et cours 3, une fois), « même sanhédrin »",
+  "avant": "même sanhédrin",
+  "apres": "même Sanhédrin",
+  "raison": "La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.",
+  "source": "documentation/etude-accord-bibles.md ; Marc 14:55, Luc 22:66",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 1 (et cours 3, une fois), « un sanhédrin »",
+  "avant": "un sanhédrin",
+  "apres": "un Sanhédrin",
+  "raison": "La Chérubin écrit toujours « Sanhédrin » pour le grand conseil de Jérusalem, comme les cours 4, 5 et 7, le diagramme et l'audio. Relevé par le rédacteur, confirmé. Restent en minuscule : le mot expliqué (« sanhédrin » entre guillemets ou en italique) et les « petits sanhédrins » des villes.",
+  "source": "documentation/etude-accord-bibles.md ; Marc 14:55, Luc 22:66",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 1, leçon 5, exercice sur les pouvoirs",
+  "avant": "interdire aux apôtres d’enseigner",
+  "apres": "interdire aux Apôtres d’enseigner",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, l. 44",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 2, exercice « Ce que le canon ne dit pas »",
+  "avant": "« Selon Trente, les apôtres ont été ordonnés",
+  "apres": "« Selon Trente, les Apôtres ont été ordonnés",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, l. 44",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:48",
+  "ou": "cours 3, exercice « Veiller aujourd’hui »",
+  "avant": "c’était bon pour les apôtres, cette nuit-là",
+  "apres": "c’était bon pour les Apôtres, cette nuit-là",
+  "raison": "« les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, l. 44",
+  "gravite": "léger"
+ }
+]
