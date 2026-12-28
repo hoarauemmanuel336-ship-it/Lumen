@@ -30,3 +30,10 @@
 - Zacharie 13:2-6 (les faux prophètes) et les deux houlettes : le cours les lit en détail.
 - Les lectures de Malachie 2:15 et l'état du texte de 2:16 : une phrase suffit ici.
 - L'histoire du rite des cendres et les règles précises du jeûne : le cours les donne.
+
+## Relecture
+Lue d'une traite, de l'introduction au bilan, comparée au plan des quatre cours, à leurs leçons, au diagramme et à la liste des corrections : aucune des erreurs corrigées n'est revenue (« la femme de ton alliance », avec la minuscule, est juste).
+- Ajouté : Malachie 1:11 dans la troisième prière eucharistique (leçon 8), que tout catholique entend et qui manquait ; la communion reçue indignement, 1 Corinthiens 11:27 et Catéchisme 1385 (leçon 3) ; Jésus marqué du sceau du Père (leçon 3, diagramme) ; Joël lu à la veille de la Pentecôte (leçon 2) ; Malachie dernier livre de l'Ancien Testament dans la plupart des Bibles chrétiennes (leçon 10).
+- Corrigé : la citation de Zacharie 12:10 répétée deux lignes plus loin (leçon 6).
+- Points signalés, vérifiés : sacrements et dispositions (n. 1128), Désiré des nations (sens littéral et lecture de l'Église), lecture juive (Commission biblique, 2001), « Je frapperai le berger » avec la responsabilité des hommes (n. 599-600), mariage et divorce : conformes aux cours.
+- Pas dans le cours 22 : la phrase qui met hors de cause la femme quittée et celle qui part pour échapper à la violence (leçon 9). Elle est juste et utile, laissée.

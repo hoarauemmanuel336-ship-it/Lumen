@@ -31,3 +31,14 @@
 - Les vœux en détail, les sept contrastes de l'Exode, la galerie des ancêtres portrait par portrait.
 - Le prologue de saint Jean verset par verset, Philon, saint Irénée et l'Esprit : le cours 1, leçons 9 à 11.
 - La querelle arienne en détail, Pie IX et Siracide 24, les titres de Marie autres que Siège de la Sagesse.
+
+## Relecture
+Lue en entier avec le diagramme et le plan de la paire ; ajouts, citations (Bernard, Jean-Paul II), dates et numéros du Catéchisme comparés aux cours 1, 2 et 5 à 9 ; les trois points de `16-les-livres-de-sagesse.relire.txt` (leçons 5, 13, 14) sont conformes aux cours. Aucune erreur de `corrections-par-cours/16.txt` n'est revenue.
+Corrigé :
+- Leçon 6 : les Morales de saint Grégoire étaient dites écrites par le pape ; commencées pour quelques moines avant son élection, achevées vers 595 (cours 2, leçon 19).
+- Leçon 8 : l'épilogue de Qohélet donné pour certain à un disciple ; c'est probable (cours 6, leçon 11). Le vœu, mot clé absent de la leçon, y est maintenant expliqué.
+- Leçon 15 : Qohélet « croyait que toute peine se perdait » ; il n'en voyait rien demeurer après la mort.
+Ajouté :
+- Leçon 9 : « Je suis noire, mais belle ». Leçon 10 : la quête nocturne lue à la fête de sainte Marie Madeleine. Leçon 11 : l'humilité (Siracide 3:18). Leçon 14 : les quatre vertus cardinales (Sagesse 8:7), Romains 1:20 et Vatican I, le mot Révélation dans le texte.
+- Exercices qui n'éprouvaient pas tout leur objectif : leçon 9 (fort comme la mort), leçon 14 (la relecture de l'Exode), leçon 15 (ce que les livres trouvent dans le Christ, avec son « Je sais… »).
+À trancher : rien.

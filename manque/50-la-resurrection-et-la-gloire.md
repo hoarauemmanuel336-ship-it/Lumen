@@ -32,3 +32,16 @@ L'initiation passe de cinq à dix leçons : chaque cours de la paire a maintenan
 - Les causes exemplaire et efficiente : dites en mots simples (modèle et source).
 - Les sermons de saint Léon, la messe de l'Ascension, les Rogations : une phrase suffit ici.
 - Photin, le modalisme, la grâce capitale, le Psaume 68 : vocabulaire de spécialistes.
+
+## Relecture
+Corrigé, le sens d'abord :
+- Leçon 8, exercice 2 : Pâques orthodoxe « deux semaines après » n'arrive pas (cours 6.10 : une semaine, parfois quatre ou cinq) -> « une semaine ».
+- Leçon 1, partie 2 : « nous mourons parce que nous sommes pécheurs » laissait croire à une punition personnelle -> la condition de tous les héritiers d'Adam ; leçon 7, partie 5 : la mise en garde du cours 6.8 est ajoutée (un enfant qui meurt n'est pas puni).
+- Leçon 10, partie 3 : la royauté du Christ « s'exerce au grand jour » contredisait le règne caché jusqu'au retour -> plein exercice reçu à l'Ascension, manifesté à tous au retour (cours 8.6 et 8.9).
+- Leçon 7, partie 3 : Jésus nomme ses disciples « frères » pour la première fois « dans l'Évangile de Jean » (la condition du cours était tombée) ; baptême en versant l'eau, tout aussi valide.
+- Leçon 8 : la nuit de l'Exode est nommée ; Abitène : les assemblées sont interdites sous Dioclétien, et non par un édit de 304.
+- Leçon 4 : les quarante jours ne comprennent pas l'apparition à Paul ; leçon 2 : « à chaque page » retiré.
+Ajouté : « Je suis la résurrection et la vie » et « Où est-elle, ô mort, ta victoire ? » (leçon 7).
+Exercices élargis pour vérifier vraiment leur objectif : Saint-Sépulcre (leçon 1), victoire sur le diable (2), mort apparente et légende (5), Vigile et cinquante jours (8), textes de l'image (10).
+Corrections du cours 50 (la fuite des disciples la nuit de l'arrestation) : l'erreur n'est pas revenue.
+Reste à trancher : rien.

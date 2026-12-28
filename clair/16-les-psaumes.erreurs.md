@@ -1,0 +1,1 @@
+- cours 16/03.txt l. 1550 et 16/04.txt l. 749 : l'auteur du Psaume 16 « ne voyait sans doute pas clairement » la résurrection, « ne savait pas jusqu'où irait la réponse ». Preuve : corrections-par-cours/16.txt (sens plénier : « n'a pas clairement exprimé ») et Actes 2:31, « Il a vu d'avance la résurrection du Christ ».

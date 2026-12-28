@@ -39,3 +39,14 @@ La paire couvre deux cours (3, « Le livre des Psaumes », vingt leçons ; 4, «
 - Les huit noms de la Loi, les instruments du Psaume 150, les quatre récits du Psaume 107, le Psaume 101 : détail d'un psaume.
 - L'histoire des sept psaumes (Cassiodore, livres d'heures, musique) et de l'office : une autre paire porte la Liturgie des Heures.
 - Le détail des psaumes cités dans l'épître aux Hébreux.
+
+## Relecture
+Corrigé
+- Une erreur du cours était revenue deux fois : l'auteur du Psaume 16 « ne voyait pas » la résurrection (L4, L7). La formule de 1993 dit seulement qu'il ne l'a pas clairement exprimée, et saint Pierre dit de David qu'il « a vu d'avance » (Actes 2:31, ajouté en L7).
+- L5 : le lien du Psaume 89 avec 587 était donné pour certain ; le cours dit « beaucoup pensent » (4.7). Texte et corrigé.
+- L2, tableau : les sept psaumes de la pénitence n'ont pas été « chantés ensemble » en Israël ; la tradition chrétienne les a réunis (4.15).
+- L4, corrigé 4 : « la mort n'arrache personne à cette présence » semblait promettre le salut à tous.
+- Ajouts : le Psaume 137:1 dans l'exil (L1), « heureux », les deux chemins et les Béatitudes dans les psaumes de sagesse (L6, 4.13), dont le bilan se servait sans qu'on l'ait dit ; saint Augustin présenté en L1, sa présentation en double retirée de L7.
+- Tableau « par où commencer » (L8) : chaque psaume contrôlé dans les cours. Les autres corrections du cours 16 (titres, Hallel, montées, Psaume 88 aux complies) sont respectées.
+À trancher
+- Le cours garde l'ancienne formule sur le Psaume 16 en deux endroits : 03.txt l. 1550 (corrigé, « ne voyait sans doute pas clairement ») et 04.txt l. 749 (« ne savait pas jusqu'où irait la réponse de Dieu »).

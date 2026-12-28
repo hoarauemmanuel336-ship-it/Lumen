@@ -15,3 +15,10 @@
 - Les guerres d'Israël et d'Édom roi par roi : histoire détaillée.
 - Le commentaire de Qumrân dans le détail de ses personnages, et le récit de Daniel 14.
 - Les lectures des Pères sur Habacuc 3 (les deux vivants, les cornes) sauf l'essentiel ; l'histoire musicale du Dies irae ; le rapprochement d'Hérode et d'Ésaü, méditation de la tradition.
+
+## Relecture
+- Corrections de `corrections-par-cours/17.txt` : passées une à une, aucune des anciennes erreurs n'est revenue.
+- Le sens : « un État qui vit de rapine » remplacé par la phrase du cours (« qui ne sert pas la justice ») ; saint Augustin voit les croyants de Judée « et d'abord » les Apôtres ; Abdias daté après 587 « sans doute » ; Visitation : l'Église « propose » ce chant (une autre lecture est possible) ; réserve de certains spécialistes sur l'allusion de saint Luc ; à l'homme en deuil, le corrigé dit maintenant que Dieu peut tirer un bien d'un mal, ce que la leçon 4 enseigne, sans que le mal devienne un bien.
+- Remis : le plan de Sophonie (jugement de Juda, des nations, salut) et son sens ; les trois parties d'Habacuc ; *chaire*, le mot grec commun à Sophonie et à l'Annonciation, et le thème du roi ; ce qui a changé à la fin d'Habacuc (son appui, non la situation) ; le Psaume 137 contre Édom ; la restauration de Sion avant le dernier verset d'Abdias.
+- Laissé : Koushi, père de Sophonie (annoncé dans la liste, jamais écrit) : détail d'érudition.
+- À trancher : rien.

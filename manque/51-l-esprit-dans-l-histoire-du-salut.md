@@ -21,3 +21,12 @@
 - Les retouches de Pierre à Joël verset par verset, la liste des peuples commentée, Simon le magicien : détail.
 - Les encycliques présentées une à une, l'histoire et la métrique des deux chants, les épiclèses des liturgies orientales : érudition.
 - Les sept dons, les fruits et les charismes : l'autre paire du thème.
+
+## Relecture
+- Leçon 8 : le texte laissait croire que le baptême des Samaritains était sans effet ; il dit maintenant ce que ce baptême avait donné, et ce qui manquait (la confirmation) — 02, leçon 8 ; 05, leçon 6.
+- Leçon 5 : au Jourdain, la manifestation des trois Personnes et la voix du Père manquaient (04, leçon 3 ; diagramme) ; à Nazareth, on ne voyait pas pourquoi la foule passe à la fureur (04, leçon 5).
+- Leçon 11 : le Canon romain fait les deux demandes sans nommer l'Esprit (10, leçon 9).
+- Leçon 7 : « Cinquante jours plus tôt » devient « Sept semaines plus tôt » (le reniement précède Pâques).
+- Bilan : la leçon 6 ajoutée au renvoi de « Passer de « sur » à « en » ».
+- Filioque, « baptême dans l'Esprit », chrétiens séparés, épiclèse : comparés au cours, justes. Aucune des erreurs de `corrections-par-cours/51.txt` n'est revenue.
+- Rien à trancher.

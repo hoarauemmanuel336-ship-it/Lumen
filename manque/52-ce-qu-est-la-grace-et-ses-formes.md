@@ -27,3 +27,11 @@ L'initiation passe de cinq à six leçons.
 - Rahner, Cajetan, Suárez, Garrigou-Lagrange nommés : le débat est dit sans eux.
 - Les deux secours selon saint Augustin, le détail des canons 13 et 14, la foi fiduciale : histoire de la controverse.
 - Suffisante et efficace dans le détail, prédestination, Pélage, Orange, jansénisme : matière de la paire sur les controverses.
+
+## Relecture
+Lue en entier avec le diagramme et le plan ; faits, dates, degrés d'autorité et citations comparés aux cours 1 à 4 et 10 ; points signalés (nature pure, péché mortel, contrition, mérites, Pharaon) vérifiés. Aucune erreur de `corrections-par-cours/52.txt` n'est revenue.
+Corrigé :
+- Leçon 5 : après « Dieu décide de ne plus donner sa lumière » (Pharaon), le lecteur croyait lire le contraire du tableau, où l'endurci reçoit toujours quelque grâce. Le texte et le corrigé disent maintenant les deux ensemble (cours 4, leçon 8).
+Ajouté :
+- Leçon 4 : après l'adulte qui désire le baptême, le martyr non baptisé et le petit enfant mort sans baptême (Catéchisme, n. 1261), question que tout lecteur se pose. Source : thème 68, cours 6.
+À trancher : rien.

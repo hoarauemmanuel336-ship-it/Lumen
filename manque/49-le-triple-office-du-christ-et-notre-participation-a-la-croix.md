@@ -22,3 +22,15 @@ Six leçons au départ, huit maintenant (nouvelles : 5 « Le Christ roi et la ci
 - Les trois pouvoirs de Quas primas (législatif, judiciaire, exécutif), Léon XIII, Gaudium et spes 76 et 36 : doctrine détaillée.
 - Les figures d'âmes victimes (Padre Pio, Marthe Robin) ; les récits de Rufin, Paulin et Judas Cyriaque ; Héraclius à la porte de Jérusalem.
 - Les autres sacrements et la Croix (tableau 10.5) : cas par cas, au cours.
+
+## Relecture
+Initiation lue en entier ; plan de la paire lu en entier ; cours relus dans le texte : 6.4, 7.4, 7.8 (en grande partie), 8.9, 9.7, 9.9, 10.1 (en grande partie), 10.3, 10.6, 10.7, 10.9, 10.11 ; le reste contrôlé par recherche, point par point. Diagramme : ses étiquettes seulement. Citations longues vérifiées par programme. Aucune des erreurs de `corrections-par-cours/49.txt` n'est revenue.
+### Corrigé
+- Leçon 5, « Pour commencer » : on ne voyait pas quelles étaient les deux positions que l'Église écarte (imposer la religion par la loi, enfermer la foi à la maison).
+- Leçon 7 : la réparation concerne tout baptisé ; seule l'offrande comme victime est un appel particulier (10.7). Le texte pouvait laisser croire que toute réparation était réservée à quelques-uns.
+- Bilan, « Tenir ensemble trois visages » : renvoie aussi à la leçon 4, où Jésus refuse la couronne.
+### Ajouté
+- Leçon 3 : une révélation privée, même reconnue, n'oblige pas à croire (10.7).
+- Leçon 7 : sainte Rose de Lima, « pas d'autre échelle » (diagramme ; 10.3).
+### À trancher
+- Rien.
