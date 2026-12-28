@@ -17,7 +17,6 @@ FINI : 20-l-apocalypse
 FINI : 17-ezechiel
 FINI : 17-le-prophetisme
 FINI : 17-daniel
-posé : 17-les-petits-prophetes-du-temps-assyrien
 FINI : 12-interpreter-l-ecriture
 FINI : 18-marc
 FINI : 18-la-formation-et-l-historicite-des-evangiles
@@ -72,3 +71,4 @@ posé : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 posé : 26-la-vie-les-confessions-et-le-philosophe
 posé : 26-les-combats-et-les-grandes-oeuvres
 FINI : 17-isaie
+FINI : 17-les-petits-prophetes-du-temps-assyrien
