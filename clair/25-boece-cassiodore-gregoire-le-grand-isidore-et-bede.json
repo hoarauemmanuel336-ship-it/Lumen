@@ -1,0 +1,142 @@
+[
+ {
+  "ou": "leçon 1, partie 2",
+  "obstacle": "On ne sait pas de quoi Rome et Constantinople se sont réconciliées, ni pourquoi cela inquiète le roi ; la « liberté romaine » n'est pas expliquée.",
+  "avant": "<p>Mais Théodoric vieillit et s'inquiète : Rome et Constantinople se sont réconciliées en 519, et les sénateurs catholiques ont maintenant à l'est un empereur de leur foi. En 523, le sénateur Albinus est accusé d'avoir écrit à cet empereur contre le roi. Boèce prend sa défense devant Théodoric. L'accusation se retourne contre lui. On lui reproche d'avoir protégé le Sénat, d'avoir espéré la « liberté romaine » dans des lettres qu'il dit forgées, et de s'être livré à la magie. Il est condamné sans avoir été entendu, enfermé à Pavie et exécuté vers 524. Son beau-père Symmaque est mis à mort peu après, et le pape Jean Ier meurt en 526 dans les prisons du même roi.</p>",
+  "apres": "<p>Mais Théodoric vieillit et s'inquiète. Depuis trente-cinq ans, un schisme, c'est-à-dire une rupture de communion, séparait l'Église de Rome et celle de Constantinople. En 519, l'empereur y met fin. Les sénateurs catholiques de Rome ont maintenant à l'est un souverain de leur foi, et le roi arien craint qu'ils ne choisissent l'empereur contre lui.</p>\n<p>En 523, le sénateur Albinus est accusé d'avoir écrit à cet empereur contre le roi. Boèce prend sa défense devant Théodoric, et l'accusation se retourne contre lui. On lui reproche d'avoir protégé le Sénat et de s'être livré à la magie. On lui attribue aussi des lettres où il aurait espéré la « liberté romaine », c'est-à-dire la fin du règne des Goths ; il répond qu'elles ont été fabriquées pour le perdre. Il est condamné sans avoir été entendu, enfermé à Pavie et exécuté vers 524. Son beau-père Symmaque est mis à mort peu après, et le pape Jean Ier meurt en 526 dans les prisons du même roi.</p>",
+  "source": "cours 25/06, leçon 2 (schisme d'Acace, trois accusations)"
+ },
+ {
+  "ou": "leçon 1, partie 5",
+  "obstacle": "Chalcédoine, les deux erreurs, la distinction nature/personne et la conclusion tiennent en quatre phrases ; on ne voit pas quelle confusion Boèce défait ni pourquoi il doit définir la personne.",
+  "avant": "<p>Boèce met aussi cette logique au service de la foi, dans cinq courts traités de théologie. L'un d'eux défend le concile de Chalcédoine, tenu en 451, contre deux erreurs contraires. On attribue à Nestorius d'avoir vu dans le Christ deux personnes, l'homme et le Fils de Dieu ; Eutychès ne garde qu'une nature, où l'humanité se perd. Boèce répond que la nature dit ce qu'est un être, et la personne qui il est : le Christ est une seule personne, en deux natures. Il fallait donc définir la personne, et sa définition est restée.</p>",
+  "apres": "<p>Boèce met aussi cette logique au service de la foi, dans cinq courts traités de théologie. L'un d'eux défend la foi du concile de Chalcédoine, tenu en 451 : le Christ est une seule personne en deux natures. Il est vraiment Dieu et vraiment homme, et il est un seul.</p>\n<p>Deux erreurs contraires s'y opposent. On attribue à Nestorius d'avoir vu dans le Christ deux personnes, l'homme et le Fils de Dieu, parce qu'il y a en lui deux natures. Eutychès part de ce que le Christ est une seule personne, et en conclut qu'il n'a plus qu'une nature, où l'humanité est comme absorbée par la divinité.</p>\n<p>Pour Boèce, l'un et l'autre confondent la nature et la personne. La nature dit ce qu'est un être ; la personne dit qui il est. Si l'on demande ce qu'est le Christ, il faut répondre deux choses : il est Dieu, et il est homme. Si l'on demande qui il est, il n'y a qu'une réponse : le Fils de Dieu. Encore fallait-il dire avec précision ce qu'est une personne. Boèce l'a définie, et sa définition est restée.</p>",
+  "source": "cours 25/06, leçon 7 (parties « Nestorius et Eutychès », « D'abord définir », corrigé « Une même confusion »)"
+ },
+ {
+  "ou": "leçon 1, partie 5",
+  "obstacle": "On ne voit pas quel mot de la définition écarte la couleur, l'homme en général ou le chien, ni pourquoi l'humanité du Christ n'est pas une personne.",
+  "avant": "<p>Chaque mot écarte quelque chose. Une couleur n'existe que dans autre chose ; « l'homme en général » n'est personne ; la nature d'un chien n'est pas raisonnable. L'humanité du Christ, elle, n'est pas une seconde personne, parce qu'elle n'existe pas à part : elle est celle du Fils de Dieu, qui l'a prise.</p>",
+  "apres": "<p>Chaque mot écarte quelque chose. « Substance » écarte ce qui n'existe que dans autre chose : une couleur est toujours la couleur de quelqu'un ou de quelque chose, et n'est pas une personne. « Individuelle » écarte les idées générales : Cicéron est une personne, « l'homme en général » n'en est pas une. « De nature raisonnable » écarte la pierre, l'arbre et l'animal : un chien existe en lui-même et il est unique, mais sa nature n'est pas raisonnable.</p>\n<p>Le premier mot répond à l'erreur attribuée à Nestorius. L'humanité du Christ est complète, avec un corps et une âme raisonnable. Elle n'est pourtant pas une seconde personne, parce qu'elle n'existe pas à part, en elle-même : elle est celle du Fils de Dieu, qui l'a prise.</p>",
+  "source": "cours 25/06, leçon 8 (« Construire une définition », « Ce que dit chaque mot », application au Christ)"
+ },
+ {
+  "ou": "leçon 1, partie 6",
+  "obstacle": "« Des biens séparés, qui n'en donnent chacun qu'une ombre » reste abstrait : on ne sait pas de quels biens il s'agit ni ce que leur séparation change.",
+  "avant": "Les hommes le cherchent dans des biens séparés, qui n'en donnent chacun qu'une ombre. Le bien parfait, qui les réunit tous, est Dieu,",
+  "apres": "L'un le cherche dans la richesse, l'autre dans les honneurs, le pouvoir, la gloire ou le plaisir. Ces biens ne sont pas mauvais, mais chacun ne donne qu'un morceau du bonheur, et il se perd. Le bien parfait, à qui rien ne manque, est Dieu,",
+  "source": "cours 25/06, « Le bonheur et les faux biens »"
+ },
+ {
+  "ou": "leçon 1, partie 6",
+  "obstacle": "On ne voit pas ce que prouve l'écrit publié en 1877, ni qui est l'auteur dont on doutait.",
+  "avant": "<p>Le Christ n'est pourtant jamais nommé, et des savants modernes en ont conclu que l'auteur était resté païen. Un écrit de Cassiodore, publié en 1877, atteste qu'il a bien écrit des traités sur la Trinité et contre Nestorius. L'explication la plus juste tient au projet du livre : montrer jusqu'où la raison peut conduire un homme dans l'épreuve. Tout n'y est pas doctrine de l'Église : un poème inspiré de Platon semble supposer que les âmes existent avant les corps, ce que l'Église rejette.</p>",
+  "apres": "<p>Le Christ n'est pourtant jamais nommé dans ce livre. Des savants modernes en ont conclu que son auteur était resté païen, et que les traités de théologie étaient d'un autre. Un texte publié en 1877 a réglé la question : c'est un écrit de Cassiodore, qui a connu Boèce, et il atteste que Boèce a bien écrit des traités sur la Trinité et contre Nestorius. L'auteur de la <i>Consolation</i> était donc chrétien. S'il ne nomme pas le Christ, l'explication la plus juste tient au projet du livre : montrer jusqu'où la raison peut conduire un homme dans l'épreuve.</p>\n<p>Tout, dans ce livre, n'est pas doctrine de l'Église : un poème inspiré de Platon semble supposer que les âmes existent avant les corps, ce que l'Église rejette.</p>",
+  "source": "cours 25/06, leçon 6 (l'Anecdoton Holderi)"
+ },
+ {
+  "ou": "leçon 1, partie 7",
+  "obstacle": "La réponse « trop facile » est citée sans être exposée, et la raison de son rejet (« restent liés dans les deux cas ») ne se comprend pas.",
+  "avant": "<p>Reste la question la plus grave. Dieu ne se trompe pas ; s'il voit que je mentirai demain, comment pourrais-je ne pas mentir ? Boèce refuse une réponse trop facile, « Dieu le prévoit parce que cela arrivera » : une prévision infaillible et l'événement restent liés dans les deux cas. Il cherche ailleurs, dans la manière dont Dieu existe.</p>",
+  "apres": "<p>Reste la question la plus grave. Dieu ne se trompe pas ; s'il voit que je mentirai demain, comment pourrais-je ne pas mentir ?</p>\n<p>D'autres avaient répondu que la prévision de Dieu ne cause rien : il prévoit mon mensonge parce que je mentirai. Boèce juge la réponse trop facile. Peu importe lequel des deux dépend de l'autre : si Dieu a prévu mon mensonge et ne peut pas se tromper, ce mensonge semble inévitable. Boèce cherche donc ailleurs, dans la manière dont Dieu existe.</p>",
+  "source": "cours 25/06, leçon 11, « Le problème : si Dieu prévoit tout, sommes-nous libres ? »"
+ },
+ {
+  "ou": "leçon 1, partie 7",
+  "obstacle": "Il manque le lien entre la définition de l'éternité et la question posée (mentirai-je demain ?).",
+  "avant": "<p>Ce qui est pour nous passé, présent ou futur, Dieu le voit donc dans son présent. Or voir une chose ne la cause pas.</p>",
+  "apres": "<p>Dieu ne prévoit donc pas mon mensonge comme un événement encore à venir. Ce qui est pour nous passé, présent ou futur, il le voit dans son présent. Or voir une chose ne la cause pas.</p>",
+  "source": "cours 25/06, leçon 11 (« non une prévision, mais une vision »)"
+ },
+ {
+  "ou": "leçon 1, partie 7",
+  "obstacle": "« Certains sous le regard de Dieu, et libres en eux-mêmes » : on ne voit pas comment un acte peut être l'un et l'autre, ni pourquoi la prière retrouve son sens.",
+  "avant": "<p>Ainsi, nos actes libres sont certains sous le regard de Dieu, et libres en eux-mêmes. La justice, l'espérance et la prière gardent leur sens.",
+  "apres": "<p>Il en va de même de nos actes libres. Ils sont certains sous le regard de Dieu, puisqu'il les voit. Ils restent libres en eux-mêmes, puisqu'ils viennent de notre volonté, qui aurait pu choisir autrement. Nous en répondons donc, et la justice, l'espérance et la prière gardent leur sens.",
+  "source": "cours 25/06, leçon 11 (nécessité simple et nécessité de condition)"
+ },
+ {
+  "ou": "leçon 2, partie 4",
+  "obstacle": "« Ces arts aident à comprendre l'Écriture » est affirmé sans qu'on voie comment.",
+  "avant": "Ces arts aident à comprendre l'Écriture.</p>",
+  "apres": "Ces arts aident à comprendre l'Écriture : dans son commentaire des psaumes, Cassiodore relève les figures de style, les définitions, les arguments et les nombres, et le moine qui a étudié les arts sait les reconnaître.</p>",
+  "source": "cours 25/07, leçon 7 (chapitre 27 des Institutions) et leçon sur l'Exposition des Psaumes"
+ },
+ {
+  "ou": "leçon 2, partie 5",
+  "obstacle": "La phrase sur le Codex Amiatinus empile six informations ; on ne comprend pas ce que « modèle pour la présentation et non pour le texte » veut dire.",
+  "avant": "Vers 678, des abbés anglais rapportent d'Italie, selon toute vraisemblance, une grande Bible de Vivarium. Elle sert de modèle, pour la présentation et non pour le texte, au <i>Codex Amiatinus</i>, la plus ancienne Bible latine complète de la traduction de saint Jérôme qui nous soit parvenue en un volume. Ce livre a été écrit dans le monastère où vivait Bède.</p>",
+  "apres": "</p>\n<p>L'une de ses Bibles a eu un destin singulier. Vers 678, des abbés anglais la rapportent d'Italie, selon toute vraisemblance. Elle contenait une ancienne traduction latine. Les moines de leur monastère imitent sa grande écriture claire et sa mise en page, mais ils y mettent un autre texte, la traduction de saint Jérôme. Leur livre, le <i>Codex Amiatinus</i>, est la plus ancienne Bible latine complète de cette traduction qui nous soit parvenue en un volume. Il a été écrit dans le monastère où vivait Bède.</p>",
+  "source": "cours 25/07, « Le voyage d'une Bible : du Codex grandior au Codex Amiatinus »"
+ },
+ {
+  "ou": "leçon 3, partie 2",
+  "obstacle": "« Pouvoir temporel » est un terme technique non expliqué.",
+  "avant": "une racine lointaine du pouvoir temporel des papes, né au VIIIe siècle.</p></attention>",
+  "apres": "une racine lointaine du pouvoir temporel des papes, c'est-à-dire de leur gouvernement sur un territoire, né au VIIIe siècle.</p></attention>",
+  "source": "cours 25/08, leçon 2 (encadré sur l'État pontifical)"
+ },
+ {
+  "ou": "leçon 3, partie 3",
+  "obstacle": "On ne comprend ni ce que le titre voulait dire à Constantinople, ni pourquoi « universel » menacerait les autres évêques, ni ce que répond la citation.",
+  "avant": "<p>L'évêque de Constantinople se fait alors appeler « patriarche œcuménique ». Là-bas, le mot visait sans doute l'Empire. Grégoire entend « évêque universel », c'est-à-dire seul évêque de toute l'Église, et il combat ce titre. Quand l'évêque d'Alexandrie l'appelle lui-même « pape universel », il le refuse aussi : « Mon honneur, c'est l'honneur de l'Église universelle. Mon honneur, c'est la vigueur solide de mes frères. »</p>",
+  "apres": "<p>L'évêque de Constantinople porte alors le titre de « patriarche œcuménique ». Dans sa ville, on entendait sans doute par là le patriarche de la capitale de l'Empire. Grégoire comprend « évêque universel », et le mot sonne pour lui comme « unique » : si un seul homme était l'évêque de toute l'Église, les autres ne seraient plus que ses délégués. Il combat donc ce titre.</p>\n<p>Il le refuse aussi pour lui-même. Quand l'évêque d'Alexandrie, croyant lui faire plaisir, l'appelle « pape universel », il répond qu'il ne tient pas pour un honneur ce qui ferait perdre le leur à ses frères évêques : « Mon honneur, c'est l'honneur de l'Église universelle. Mon honneur, c'est la vigueur solide de mes frères. »</p>",
+  "source": "cours 25/08, leçon 4 (« La querelle du patriarche œcuménique », « Refuser d'être appelé “ pape universel ” »)"
+ },
+ {
+  "ou": "leçon 3, partie 3",
+  "obstacle": "La règle de Grégoire (soumission quand une faute l'exige, égalité sinon) est donnée en une phrase serrée, et « les deux » que tient Vatican II ne sont pas nommés.",
+  "avant": "<p>Ce refus n'est pas un renoncement. Grégoire rappelle que le Christ a confié à Pierre le soin de toute l'Église, et il écrit qu'aucun évêque n'échappe au siège apostolique, celui de Rome, quand une faute l'exige ; sinon, tous sont égaux selon l'humilité. Pour lui, l'autorité du pape affermit les évêques sans prendre leur place. Le Christ avait dit à Pierre : {Luc 22:32|affermis tes frères}. Le concile Vatican II tient les deux ensemble : le pape a un pouvoir plein sur toute l'Église, et les évêques ne sont pas ses délégués, mais les vrais pasteurs de leurs Églises.</p>",
+  "apres": "<p>Grégoire ne renonce pas pour autant à son autorité. Le Christ a confié à Pierre le soin de toute l'Église, et l'évêque de Rome est le successeur de Pierre. Quand un évêque a commis une faute, écrit Grégoire, il est soumis au « siège apostolique », celui de Rome, et aucun n'y échappe. Quand aucune faute ne l'exige, tous les évêques sont égaux selon l'humilité.</p>\n<p>L'autorité du pape sert donc à affermir les évêques, sans prendre leur place. C'est ce que le Christ avait demandé à Pierre : {Luc 22:32|affermis tes frères}. Le concile Vatican II enseigne les deux choses ensemble : le pape a un pouvoir plein sur toute l'Église, et les évêques ne sont pas ses délégués, mais les vrais pasteurs de leurs Églises.</p>",
+  "source": "cours 25/08, leçon 4, « L'humilité et l'autorité du siège apostolique »"
+ },
+ {
+  "ou": "leçon 4, partie 2",
+  "obstacle": "La phrase du peintre laid est citée sans explication : le lecteur ne sait pas qui est le bel homme.",
+  "avant": "Il doit alors rentrer en lui-même. Grégoire finit son livre ainsi : « moi, peintre laid, j'ai peint un bel homme ».</p>",
+  "apres": "Il doit alors rentrer en lui-même et reconnaître sa faiblesse. Grégoire le fait en finissant son livre. Il vient de décrire le pasteur tel qu'il doit être, et il se sait loin de ce modèle : « moi, peintre laid, j'ai peint un bel homme ».</p>",
+  "source": "cours 25/08, leçon 7, « Revenir à soi : le peintre laid »"
+ },
+ {
+  "ou": "leçon 4, partie 4",
+  "obstacle": "Le raisonnement tiré de Matthieu 12:32 saute une étape, la phrase de Paul sur l'œuvre qui brûle n'est pas expliquée, et la condition posée par Grégoire ne se comprend pas.",
+  "avant": "<p>Il s'appuie sur l'Écriture. Le Christ dit du péché contre l'Esprit : {Matthieu 12:32|cela ne lui sera pardonné ni en ce monde ni dans le monde à venir}. Grégoire en conclut que d'autres fautes peuvent être remises dans le monde à venir. Saint Paul parle d'un homme dont l'œuvre brûle : {1 Corinthiens 3:15|lui-même sera sauvé, mais comme à travers le feu}. Grégoire pose une condition : cette purification profite à celui qui l'a méritée par ses bonnes œuvres pendant sa vie. Le <i>Catéchisme</i> (n. 1031) cite ce passage quand il enseigne le purgatoire, que l'Église a défini plus tard sans dire ce qu'est ce feu.</p>",
+  "apres": "<p>Il s'appuie sur deux textes de l'Écriture. Le Christ dit du péché contre l'Esprit : {Matthieu 12:32|cela ne lui sera pardonné ni en ce monde ni dans le monde à venir}. S'il précise que ce péché-là ne sera pas remis dans le monde à venir, raisonne Grégoire, c'est que d'autres fautes peuvent l'être. Il faut donc qu'il y ait, après la mort, un pardon et une purification pour les fautes légères. Le second texte est de saint Paul. Il parle d'un homme dont l'œuvre ne résiste pas au feu et se consume : {1 Corinthiens 3:15|lui-même sera sauvé, mais comme à travers le feu}. Cet homme perd quelque chose, et il est pourtant sauvé.</p>\n<p>Grégoire pose une condition. Cette purification ne remplace pas une vie bonne : elle ne profite qu'à celui qui, par ses bonnes œuvres sur la terre, a mérité de la recevoir. Le <i>Catéchisme</i> (n. 1031) cite ce passage quand il enseigne le purgatoire, que l'Église a défini plus tard sans dire ce qu'est ce feu.</p>",
+  "source": "cours 25/08, leçon 10, « Le livre IV : l'âme après la mort et le feu purificateur »"
+ },
+ {
+  "ou": "leçon 5, « Pour commencer »",
+  "obstacle": "« A répondu non à la contrainte, et a gardé ses effets » : formule qu'on ne peut comprendre avant d'avoir lu la leçon.",
+  "avant": "<p>En 633, un concile présidé par un saint a répondu non à la contrainte, et a gardé ses effets.",
+  "apres": "<p>En 633, un concile présidé par un saint a interdit de forcer quelqu'un à croire. Il a pourtant décidé que les Juifs déjà baptisés de force resteraient chrétiens.",
+  "source": "cours 25/09, leçon sur le IVe concile de Tolède"
+ },
+ {
+  "ou": "leçon 5, partie 2",
+  "obstacle": "La raison de l'interdiction et celle de l'obligation contraire manquent : on ne comprend pas comment le même texte peut dire les deux.",
+  "avant": "Le canon 57, une des règles votées, prescrit donc « de ne plus faire violence à personne pour le faire croire ».</p>\n<p>Le même canon oblige pourtant ceux qu'on a baptisés de force à rester chrétiens. Les suivants retirent des enfants à leurs parents revenus au judaïsme et écartent les Juifs des charges publiques.</p>",
+  "apres": "Le canon 57, une des règles votées, prescrit donc « de ne plus faire violence à personne pour le faire croire ». La raison est donnée : un homme doit être sauvé de son plein gré, et non malgré lui.</p>\n<p>Restaient ceux qu'on avait déjà baptisés de force sous Sisebut. Le même canon les oblige à garder la foi, parce qu'ils ont reçu les sacrements. Il maintient ainsi sur eux la contrainte qu'il vient d'interdire. Les canons suivants retirent des enfants à leurs parents revenus au judaïsme et écartent les Juifs des charges publiques.</p>",
+  "source": "cours 25/09, leçon sur le IVe concile de Tolède (raisons données par le canon 57)"
+ },
+ {
+  "ou": "leçon 6, partie 3",
+  "obstacle": "« Dater par les consuls » suppose connu un usage romain.",
+  "avant": "On date par les consuls, par les rois ou par des ères locales.",
+  "apres": "On date par les consuls, des magistrats romains dont le nom désignait l'année, par les rois ou par des ères locales.",
+  "source": "cours 25/07, leçon 2 (« l'année porte son nom »)"
+ },
+ {
+  "ou": "leçon 6, partie 4",
+  "obstacle": "« Selon la forme de leur sens » est une citation obscure, laissée sans explication.",
+  "avant": "Il note ce qu'ont dit les Pères et ajoute, là où ils se taisent, « selon la forme de leur sens ».",
+  "apres": "Il note brièvement ce qu'ont dit les Pères. Là où ils n'ont rien dit, il propose sa propre explication, mais « selon la forme de leur sens », c'est-à-dire dans la même ligne qu'eux.",
+  "source": "cours 25/10, leçon 8 (commentaire d'Histoire ecclésiastique V, 24)"
+ },
+ {
+  "ou": "leçon 6, partie 5",
+  "obstacle": "Le titre et la citation « c'est achevé » font allusion à la mort du Christ sans le dire.",
+  "avant": "Quand elle est écrite, il dit : « c'est achevé », chante « Gloire au Père » et meurt.</p>",
+  "apres": "Quand elle est écrite, il dit : « c'est achevé ». Le mot vaut pour le livre, et il rappelle la mort du Christ en croix. Puis il chante « Gloire au Père » et meurt.</p>",
+  "source": "cours 25/10, leçon 3 (corrigé : « c'est achevé » rappelle la mort du Christ en croix)"
+ }
+]

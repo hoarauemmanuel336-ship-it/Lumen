@@ -1,0 +1,149 @@
+[
+ {
+  "ou": "leçon 1, entrée en matière",
+  "obstacle": "pourquoi « nous » annule le baptême, et pourquoi l'ordination tombe avec lui ; « nul » n'est pas encore expliqué",
+  "avant": "<p>C'est arrivé en 2020 à un jeune prêtre de Detroit, aux États-Unis. Celui qui l'avait baptisé enfant avait dit « Nous te baptisons » au lieu de « Je te baptise ». Ce baptême était nul, et son ordination aussi. Il a reçu en quelques jours tous les sacrements qu'il croyait avoir. Personne, dans sa famille, n'avait commis de faute.</p>",
+  "apres": "<p>C'est arrivé en 2020 à un jeune prêtre de Detroit, aux États-Unis. En regardant la vidéo de son baptême, il entend le diacre dire « Nous te baptisons » au lieu de « Je te baptise ». Or Rome vient de déclarer que cette formule rend le baptême nul : elle attribue le baptême à l'assemblée, alors que c'est le Christ qui baptise, par son ministre.</p>\n<p>Ce prêtre n'avait donc jamais été baptisé. Et comme il faut l'être pour recevoir tout autre sacrement, sa confirmation et son ordination n'avaient pas eu lieu non plus. Il a reçu en quelques jours tous les sacrements qu'il croyait avoir. Personne, dans sa famille, n'avait commis de faute.</p>",
+  "source": "cours 98/09, leçon 1 (la vidéo, la formule, les sacrements suivants)"
+ },
+ {
+  "ou": "leçon 1, partie 1, tableau",
+  "obstacle": "« excommunié » n'est pas expliqué avant la leçon 2, et « hors de tout cas permis » reste obscur",
+  "avant": "<tr><td>Un prêtre excommunié célèbre la messe hors de tout cas permis.</td><td>Valide et gravement illicite : c'est une vraie messe.</td></tr>",
+  "apres": "<tr><td>Un prêtre excommunié, à qui cette peine interdit de célébrer, dit la messe sans être dans un des cas où le droit le lui permet encore.</td><td>Valide et gravement illicite : il désobéit, mais c'est une vraie messe.</td></tr>",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 1, partie 3, premier paragraphe",
+  "obstacle": "le « donc » : on ne voit pas pourquoi avoir reçu les sacrements réserve leurs règles à la seule autorité suprême",
+  "avant": "L'Église a reçu les sacrements, elle ne les a pas inventés. Seule son autorité suprême, c'est-à-dire le pape, ou le collège des évêques uni à lui, détermine donc ce qui est requis pour leur validité (canon 841), sans pouvoir toucher à ce que le Christ a fixé, comme l'eau du baptême ou le pain et le vin. À plus forte raison, un ministre n'ajoute, n'enlève et ne change rien de sa propre autorité (canon 846).</p>",
+  "apres": "L'Église a reçu les sacrements, elle ne les a pas inventés. Elle ne peut donc pas toucher à ce que le Christ a fixé, comme l'eau du baptême ou le pain et le vin de la messe.</p>\n<p>Le Christ lui a pourtant laissé des points à déterminer. Si chaque diocèse les réglait à sa façon, un sacrement valide à Lyon pourrait être nul à Milan. C'est pourquoi seule l'autorité suprême de l'Église, c'est-à-dire le pape, ou le collège des évêques uni à lui, détermine ce qui est requis pour la validité (canon 841). À plus forte raison, un ministre n'ajoute, n'enlève et ne change rien de sa propre autorité (canon 846).</p>",
+  "source": "cours 98/09, leçon 1, partie « Qui fixe les conditions de validité » (Lyon et Milan, la substance)"
+ },
+ {
+  "ou": "leçon 1, partie 3, dernier paragraphe",
+  "obstacle": "ce que produit un sacrement donné « sous condition »",
+  "avant": "Si une enquête sérieuse laisse un doute fondé, on les donne sous condition : « Si tu n'es pas baptisé, je te baptise… » (canon 845).</p>",
+  "apres": "Il arrive que l'on ne sache pas si une personne a été baptisée, faute de registre ou de témoin. Si une enquête sérieuse laisse un doute fondé, on donne le sacrement sous condition : « Si tu n'es pas baptisé, je te baptise… » (canon 845). Si la personne était déjà baptisée, rien de nouveau ne se produit ; si elle ne l'était pas, elle l'est désormais.</p>",
+  "source": "cours 98/09, leçon 1, partie « Quand la validité est douteuse »"
+ },
+ {
+  "ou": "leçon 2, partie 1, La communion",
+  "obstacle": "« contrition parfaite » n'est pas expliquée, et la phrase enchaîne règle, exception et condition",
+  "avant": "<p>Le canon 916 parle à chaque fidèle : celui qui a conscience d'un péché grave ne communie pas sans s'être confessé, sauf raison grave et impossibilité de le faire ; il pose alors un acte de contrition parfaite, avec la volonté de se confesser au plus tôt. Saint Paul",
+  "apres": "<p>Le canon 916 parle à chaque fidèle : celui qui a conscience d'un péché grave ne communie pas sans s'être confessé. Une exception est prévue, s'il a une raison grave de communier et s'il lui est impossible de se confesser avant. Il fait alors un acte de contrition parfaite, c'est-à-dire qu'il regrette son péché par amour de Dieu, avec la volonté de se confesser au plus tôt. Saint Paul",
+  "source": "cours 98/09, leçon 3 (canon 916) ; définition de la contrition parfaite : cours 71"
+ },
+ {
+  "ou": "leçon 2, partie 2, premier paragraphe",
+  "obstacle": "le lien entre le verset et la règle : pourquoi « donc » entre catholiques",
+  "avant": "En règle générale, les sacrements se donnent et se reçoivent donc entre catholiques, qui partagent la même foi et la même Église. Le canon 844 ouvre des exceptions pour trois d'entre eux : la pénitence, l'eucharistie et l'onction des malades.</p>",
+  "apres": "Recevoir ce pain, c'est dire que l'on forme un seul corps avec ceux qui le reçoivent. Des chrétiens encore séparés ne peuvent pas le dire en vérité comme si leur unité était achevée. En règle générale, les sacrements se donnent et se reçoivent donc entre catholiques, qui partagent la même foi et la même Église. Le canon 844 ouvre des exceptions pour trois sacrements : la pénitence, l'eucharistie et l'onction des malades.</p>",
+  "source": "cours 98/09, leçon sur le canon 844"
+ },
+ {
+  "ou": "leçon 2, partie 2, « Vérifiez »",
+  "obstacle": "ce que le sacrement de l'ordre a à voir avec la cène",
+  "avant": "L'Église reconnaît l'eucharistie des orthodoxes, qui ont gardé le sacrement de l'ordre, et tient que les communautés nées de la Réforme ne l'ont pas conservé. Beaucoup",
+  "apres": "Or seul un prêtre validement ordonné peut consacrer le pain et le vin. Les orthodoxes ont gardé le sacrement de l'ordre, qui fait les prêtres : l'Église reconnaît leur eucharistie. Elle tient que les communautés nées de la Réforme n'ont pas conservé ce sacrement : le catholique ne trouverait donc pas chez elles l'eucharistie qu'il cherche. Beaucoup",
+  "source": "cours 98/09, leçon sur le canon 844 (Unitatis redintegratio 22)"
+ },
+ {
+  "ou": "leçon 3, partie 2, tableau, « Savoir »",
+  "obstacle": "l'erreur « sur une qualité visée directement et avant tout, plus que la personne » n'a aucun cas concret, et trois cas tiennent en une phrase",
+  "avant": "<td>Elle s'est trompée sur l'identité de l'autre ; ou sur une qualité qu'elle visait directement et avant tout, plus que la personne ; ou on l'a trompée pour obtenir son oui, sur une chose capable, par sa nature, de troubler gravement la vie conjugale : c'est le dol (canons 1097 et 1098).</td>",
+  "apres": "<td>Elle s'est trompée sur l'identité de l'autre. Ou elle voulait avant tout une qualité, plus que la personne elle-même, et cette qualité manquait : ainsi la croyante qui n'aurait jamais épousé qu'un catholique pratiquant, et découvre que son mari ne croit pas en Dieu. Ou on l'a trompée exprès, pour obtenir son oui, sur une chose capable, par sa nature, de troubler gravement la vie conjugale : c'est le dol (canons 1097 et 1098).</td>",
+  "source": "cours 98/10, leçon sur l'erreur (exemple de Mathilde)"
+ },
+ {
+  "ou": "leçon 3, partie 2, tableau, « Vouloir »",
+  "obstacle": "pourquoi une condition sur l'avenir annule le oui",
+  "avant": "Ou elle posait une condition sur l'avenir. Ou elle ne se mariait",
+  "apres": "Ou elle faisait dépendre son oui d'un fait à venir, par exemple « je t'épouse à condition que tu arrêtes de boire » : son consentement restait suspendu, elle ne se donnait pas ce jour-là. Ou elle ne se mariait",
+  "source": "cours 98/10, leçon sur la condition (canon 1102)"
+ },
+ {
+  "ou": "leçon 3, partie 3, tableau, « La personne elle-même »",
+  "obstacle": "« impuissance » est pris dans un sens précis, que la suite distingue de la stérilité",
+  "avant": "l'impuissance, antérieure au mariage et définitive ;",
+  "apres": "l'impuissance, c'est-à-dire l'incapacité d'accomplir l'union conjugale, si elle est antérieure au mariage et définitive ;",
+  "source": "cours 98/11, leçon 4"
+ },
+ {
+  "ou": "leçon 3, partie 3, dernier paragraphe",
+  "obstacle": "différence entre stérilité et impuissance",
+  "avant": "<p>La stérilité, elle, n'empêche pas de se marier, et le mariage est entier. Cachée",
+  "apres": "<p>La stérilité, c'est-à-dire le fait de ne pas pouvoir avoir d'enfant, est autre chose que l'impuissance : elle n'empêche pas de se marier, et le mariage est entier. Cachée",
+  "source": "cours 98/10 et 98/11 (canon 1084 §3)"
+ },
+ {
+  "ou": "leçon 3, partie 4, paragraphe après la définition",
+  "obstacle": "trois idées tassées (l'histoire, qui est obligé, les exceptions) ; la dernière phrase ne se comprend pas",
+  "avant": "<p>Le concile de Trente l'a imposée en 1563, parce que des mariages conclus en secret, vrais mais impossibles à prouver, pouvaient être niés par celui qui abandonnait son époux. Elle oblige dès que l'un des deux est catholique, même s'il ne pratique plus. Deux protestants mariés au temple sont donc présumés mariés validement, alors qu'un catholique marié seulement à la mairie, sans dispense, n'est pas marié devant l'Église. Des exceptions existent : ainsi, quand aucun ministre ayant ce pouvoir ne peut venir sans grave inconvénient, les deux témoins suffisent en danger de mort, ou si l'on prévoit que cela durera un mois.</p>",
+  "apres": "<p>Le concile de Trente l'a imposée en 1563. Jusque-là, deux personnes qui échangeaient leur oui en secret étaient vraiment mariées, mais rien ne le prouvait : l'une pouvait nier le mariage et abandonner l'autre. La présence d'un ministre et de témoins protège les époux.</p>\n<p>La forme oblige dès que l'un des deux est catholique, même s'il ne pratique plus. Un catholique marié seulement à la mairie, sans dispense, n'est donc pas marié devant l'Église. Deux protestants n'y sont pas tenus : mariés au temple, ils sont présumés mariés validement.</p>\n<p>Des exceptions existent. Il peut arriver qu'aucun ministre ayant ce pouvoir ne puisse venir sans grave inconvénient. Les époux peuvent alors se marier devant les deux témoins seuls, si l'un d'eux est en danger de mort, ou si l'on prévoit que cette absence durera un mois.</p>",
+  "source": "cours 98/10, leçons sur la forme canonique (décret Tametsi) et sur la forme extraordinaire (canon 1116)"
+ },
+ {
+  "ou": "leçon 4, partie 1, dernier paragraphe",
+  "obstacle": "pourquoi la communion est refusée au divorcé remarié ; « continence » et « responsabilité diminuée » ne sont pas expliquées ; quatre situations dans un seul paragraphe",
+  "avant": "La personne divorcée qui ne s'est pas remariée peut recevoir les sacrements. Celle qui s'est remariée civilement, alors que le premier lien demeure, n'est pas excommuniée, et la communauté doit l'entourer. Pour les sacrements, saint Jean-Paul II a rappelé en 1981 qu'elle ne peut être admise à la communion tant qu'elle vit maritalement dans cette union. Le pape François a demandé en 2016 un discernement avec un prêtre : la continence est proposée d'abord et, dans certains cas complexes où la responsabilité est diminuée, l'accès aux sacrements peut s'ouvrir.</p>",
+  "apres": "La personne divorcée qui ne s'est pas remariée peut recevoir les sacrements.</p>\n<p>La situation est différente pour celle qui s'est remariée civilement alors que le premier lien demeure. Elle n'est pas excommuniée, elle garde sa place dans l'Église, et la communauté doit l'entourer. Mais, aux yeux de l'Église, elle est toujours l'époux ou l'épouse d'un autre. Or l'eucharistie rend présente l'union fidèle du Christ et de l'Église, dont le mariage est le signe. Saint Jean-Paul II a donc rappelé en 1981 qu'elle ne peut être admise à la communion tant qu'elle vit maritalement dans cette union, parce que cet état de vie contredit ce signe. Il ne juge pas pour autant sa conscience.</p>\n<p>Le pape François a demandé en 2016 que chacun examine sa situation avec un prêtre. La continence, c'est-à-dire la vie commune sans les actes réservés aux époux, est proposée d'abord. Mais on peut se trouver dans une situation contraire à la loi de Dieu sans en être pleinement responsable. Dans certains cas complexes où la responsabilité est ainsi diminuée, l'accès aux sacrements peut s'ouvrir.</p>",
+  "source": "cours 74/05, leçons 10 et 11 (Familiaris consortio 84, Amoris laetitia 305 et notes)"
+ },
+ {
+  "ou": "leçon 4, partie 4, premier paragraphe",
+  "obstacle": "pourquoi être « signe de l'union du Christ et de l'Église » rend le lien indissoluble",
+  "avant": "Il est le signe achevé de l'union du Christ et de l'Église. Pour les autres mariages valides, que les époux ne peuvent pas défaire eux non plus, le droit prévoit quelques cas de dissolution.</p>",
+  "apres": "La raison en est le sacrement : ce mariage est le signe achevé de l'union du Christ et de l'Église, et cette union ne se rompt jamais.</p>\n<p>Les autres mariages valides n'ont pas cette solidité entière, parce qu'ils ne sont pas sacramentels ou n'ont pas été consommés. Les époux ne peuvent pas les défaire eux-mêmes, mais le droit prévoit quelques cas de dissolution.</p>",
+  "source": "cours 98/10, leçon 2, partie III (canon 1141)"
+ },
+ {
+  "ou": "leçon 4, partie 4, privilège paulin",
+  "obstacle": "une phrase à quatre conditions emboîtées ; ce que l'on demande à l'autre époux n'est pas dit",
+  "avant": "<li>Le mariage de deux non-baptisés, quand l'un reçoit le baptême et que l'autre refuse de vivre avec lui, ou de vivre en paix sans offenser Dieu, sans que le baptisé lui en ait donné un juste motif depuis son baptême. Saint Paul écrit : {1 Corinthiens 7:15|Mais si la partie non croyante veut se séparer, qu’elle se sépare : dans ce cas, le frère ou la sœur ne sont pas liés.} On appelle ce cas le privilège paulin. L'ancien lien cesse quand le baptisé se remarie, après que l'autre a été interrogé.</li>",
+  "apres": "<li>Le mariage de deux non-baptisés, quand l'un reçoit ensuite le baptême et que l'autre s'en va. Refuser de vivre en paix avec le baptisé sans offenser Dieu, par exemple en l'empêchant de pratiquer sa foi, compte aussi comme un départ. Saint Paul écrit : {1 Corinthiens 7:15|Mais si la partie non croyante veut se séparer, qu’elle se sépare : dans ce cas, le frère ou la sœur ne sont pas liés.} On appelle donc ce cas le privilège paulin. Il ne vaut pas si le baptisé a lui-même donné à l'autre, depuis son baptême, un juste motif de partir. On demande d'abord à l'autre s'il veut être baptisé, ou au moins vivre en paix avec lui. S'il refuse, le baptisé peut se remarier, et c'est ce nouveau mariage qui met fin à l'ancien lien.</li>",
+  "source": "cours 98/10, leçon 18 (canons 1143 à 1145)"
+ },
+ {
+  "ou": "leçon 5, partie 2, les deux sortes de peines",
+  "obstacle": "la phrase sur la censure empile la durée, la condition et une réserve ; la différence des deux peines ne se voit pas sur un cas",
+  "avant": "<p>Les peines sont de deux sortes. La censure veut d'abord la conversion du coupable, et elle dure tant qu'il s'obstine : dès qu'il s'est repenti et a réparé, ou a sérieusement promis de le faire, la levée lui est due, même si l'évêque peut attendre que le dommage soit réparé (canons 1358 et 1361). La peine expiatoire vise d'abord à réparer la justice et le scandale, et l'autorité juge si et quand elle peut la remettre.</p>",
+  "apres": "<p>Les peines sont de deux sortes. La censure veut d'abord la conversion du coupable, et elle dure tant qu'il s'obstine. Quand il s'est repenti et a réparé, ou a sérieusement promis de le faire, elle a atteint son but : la levée lui est due (canon 1358). L'évêque peut seulement attendre, pour la lever, que le dommage soit réparé (canon 1361). La peine expiatoire vise d'abord à réparer la justice et le scandale. Elle ne tombe pas d'elle-même avec le repentir : l'autorité juge si et quand elle peut la remettre.</p>\n<p>Un prêtre détourne l'argent de sa paroisse et refuse de le rendre malgré les avertissements. L'évêque peut lui interdire d'exercer son ministère tant qu'il s'obstine : c'est une censure, qui prend fin s'il rend l'argent et change de conduite. Il peut aussi lui retirer sa charge de curé : c'est une peine expiatoire, qui demeure après son repentir.</p>",
+  "source": "cours 98/12, leçon sur les censures et les peines expiatoires (exemple du prêtre qui détourne des fonds)"
+ },
+ {
+  "ou": "leçon 5, partie 3, exemple",
+  "obstacle": "la Fraternité Saint-Pie-X n'est pas présentée, et « sans aucune mission dans l'Église » n'est pas expliqué",
+  "avant": "<exemple><p>Le 1er juillet 2026, deux évêques de la Fraternité Saint-Pie-X en consacrent quatre autres sans l'accord du pape Léon XIV. Le lendemain, Rome déclare que les six ont encouru l'excommunication. De telles consécrations sont valides, mais gravement illicites : ceux qui les reçoivent sont évêques, sans aucune mission dans l'Église.</p></exemple>",
+  "apres": "<exemple><p>La Fraternité Saint-Pie-X a été fondée en 1970 par Mgr Marcel Lefebvre, un évêque opposé à plusieurs orientations du concile Vatican II. Le 1er juillet 2026, deux de ses évêques en consacrent quatre autres sans l'accord du pape Léon XIV. Le lendemain, Rome déclare que les six ont encouru l'excommunication. De telles consécrations sont valides, mais gravement illicites : ceux qui les reçoivent sont vraiment évêques, mais ils n'ont reçu aucune mission de l'Église et n'exercent pas en elle de ministère légitime.</p></exemple>",
+  "source": "cours 98/13, leçon 7 ; cours 33/09, leçon 9 (fondation en 1970)"
+ },
+ {
+  "ou": "leçon 5, partie 3, « Comment on en sort »",
+  "obstacle": "la règle du canon 1357 est donnée sans le problème qu'elle résout ; « que l'autorité n'a pas déclarées » n'est pas expliqué",
+  "avant": "<p>Celui qui regrette va se confesser. Pour l'avortement, tout prêtre peut absoudre depuis 2016 et lever la peine s'il y en a une. Pour les autres peines automatiques que l'autorité n'a pas déclarées, tout confesseur peut lever aussitôt l'excommunication ou l'interdit quand il serait dur au pénitent d'attendre en état de péché grave ; il l'oblige alors à s'adresser dans le mois à l'autorité compétente, ce que le prêtre peut faire pour lui sans le nommer (canon 1357). En danger de mort, tout prêtre absout de tout.</p>",
+  "apres": "<p>Celui qui regrette va se confesser. Pour l'avortement, tout prêtre peut absoudre depuis 2016 et lever la peine s'il y en a une.</p>\n<p>Pour les autres délits, une difficulté se présente. L'excommunié ne peut pas recevoir les sacrements, donc pas non plus l'absolution, tant que sa peine n'est pas levée ; or un simple confesseur n'a pas d'ordinaire le pouvoir de la lever. Le droit ne veut pas que celui qui se repent attende des semaines en état de péché grave. Quand cette attente lui serait dure, tout confesseur peut donc lever aussitôt l'excommunication ou l'interdit automatiques, à condition que l'autorité n'ait pas déjà constaté la peine par une décision publique. Il oblige alors le pénitent à s'adresser dans le mois à l'autorité compétente, ce que le prêtre peut faire pour lui sans le nommer (canon 1357). En danger de mort, tout prêtre absout de tout.</p>",
+  "source": "cours 98/12, leçon 12 (canon 1357) et leçon 9 (la déclaration)"
+ },
+ {
+  "ou": "leçon 5, corrigé « Démêler une peur »",
+  "obstacle": "« cette peine » : on ne sait plus laquelle ; la raison pour la mère n'est pas dite",
+  "avant": "<corrige><p>À la mère : à quinze ans, il n'encourt aucune peine de l'Église. Il a commis un péché grave, il a besoin d'être repris, de comprendre et de se confesser. À la collègue : elle a pu encourir l'excommunication, mais elle y échappe si, par exemple, elle ignorait cette peine sans faute de sa part. Dans les deux cas, le chemin commence auprès d'un prêtre. Cette peine n'est pas réservée à Rome, et l'Église ne peut la maintenir contre celle qui revient.</p></corrige>",
+  "apres": "<corrige><p>À la mère : le droit pénal de l'Église ne punit pas celui qui n'a pas seize ans, et son fils n'est donc pas excommunié. Il a commis un péché grave, il a besoin d'être repris, de comprendre et de se confesser.</p><p>À la collègue : renier publiquement toute la foi chrétienne est une apostasie, et elle a pu encourir l'excommunication. Elle y échappe si, par exemple, elle ignorait cette peine sans faute de sa part. Si elle l'a encourue, la levée de cette peine n'est pas réservée à Rome, et l'Église ne peut la maintenir contre celle qui se repent et revient. Dans les deux cas, le chemin commence auprès d'un prêtre.</p></corrige>",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 6, partie 1, secret de la confession",
+  "obstacle": "« autrement que dans le domaine de la conscience » : le lecteur ne sait pas ce que cela couvre",
+  "avant": "Mais ce qu'il apprend autrement que dans le domaine de la conscience, par une victime, un témoin ou un document, il doit le signaler.</p>",
+  "apres": "</p>\n<p>L'obligation de signaler s'arrête donc à ce que le prêtre apprend, dans son ministère, au titre de la conscience : la confession d'abord, et le dialogue spirituel. Tout ce qu'il apprend autrement, par une victime, un témoin ou un document, il doit le signaler.</p>",
+  "source": "cours 98/13, leçon 13 (limite de l'obligation) ; cours 74/05, leçon 11 (définition du for interne)"
+ },
+ {
+  "ou": "leçon 6, partie 2, premier paragraphe",
+  "obstacle": "« il part de l'enfant blessé, et non plus d'abord du célibat manqué » : allusion à l'ancien classement, qui n'est pas dit",
+  "avant": "Depuis 2021, le Code range l'abus d'un mineur, ou d'une personne protégée comme lui, parmi les délits contre la vie, la dignité et la liberté de l'homme (canon 1398) : il part de l'enfant blessé, et non plus d'abord du célibat manqué. Est mineur",
+  "apres": "Avant 2021, le Code rangeait pourtant l'abus d'un mineur par un clerc parmi les manquements du clerc à ses obligations, comme une faute contre le célibat, et la victime n'y paraissait pas au premier plan. Il le range désormais, avec l'abus d'une personne que le droit protège comme un mineur, parmi les délits contre la vie, la dignité et la liberté de l'homme (canon 1398) : le délit se définit par le mal fait à l'enfant. Est mineur",
+  "source": "cours 98/13, leçon 12 (du canon 1395 §2 au canon 1398)"
+ }
+]

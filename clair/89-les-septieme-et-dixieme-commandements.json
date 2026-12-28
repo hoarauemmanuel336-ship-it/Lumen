@@ -1,0 +1,86 @@
+[
+ {
+  "ou": "leçon 1, partie 3",
+  "obstacle": "L'image de l'hypothèque n'est pas appliquée : on ne sait pas quelle est la dette, ni envers qui.",
+  "avant": "<p>La propriété est donc un moyen, et la destination universelle est son but. Saint Jean-Paul II parlait d'une « hypothèque sociale » : une maison hypothéquée est bien à son propriétaire, et elle répond pourtant d'une dette.</p>",
+  "apres": "<p>La propriété est donc un moyen, et la destination universelle est son but. Saint Jean-Paul II parlait d'une « hypothèque sociale ». Une maison hypothéquée est bien à son propriétaire, et elle répond pourtant d'une dette. De même, ce que je possède est à moi, et j'en dois une part à ceux qui manquent, puisque la terre a été donnée à tous.</p>",
+  "source": "cours 89/01, leçon « La destination universelle des biens » (l'hypothèque sociale)"
+ },
+ {
+  "ou": "leçon 1, partie 4",
+  "obstacle": "« Ne pas partager, c'est voler » : la conclusion surprend, il manque la raison (ce que l'on garde en trop était destiné à l'autre).",
+  "avant": "Ce riche n'a frappé ni volé personne : il n'a rien donné. Chrysostome en conclut que ne pas partager ses biens avec les pauvres, c'est les voler (<i>Catéchisme</i>, n. 2446).</p>",
+  "apres": "Ce riche n'a frappé ni volé personne : il n'a rien donné. Or les biens de la terre sont destinés à tous. Celui qui garde ce dont il n'a pas besoin, pendant qu'un autre en manque, retient donc ce qui était destiné à cet autre. Chrysostome en conclut que ne pas partager ses biens avec les pauvres, c'est les voler (<i>Catéchisme</i>, n. 2446).</p>",
+  "source": "cours 89/01, leçon « Saint Jean Chrysostome et le pauvre Lazare »"
+ },
+ {
+  "ou": "leçon 2, partie 2",
+  "obstacle": "« L'Église l'a rappelé en 1679, sous Innocent XI » : allusion à une querelle inconnue, sans la raison du refus.",
+  "avant": "ne permet pas de se servir : l'Église l'a rappelé en 1679, sous Innocent XI. Ce besoin oblige",
+  "apres": "ne permet pas de se servir. Des moralistes l'avaient soutenu au dix-septième siècle, et le pape Innocent XI a condamné leur thèse en 1679, car presque tout vol trouverait alors une excuse. Ce besoin oblige",
+  "source": "cours 89/01, leçon « L'état de nécessité extrême »"
+ },
+ {
+  "ou": "leçon 3, partie 2",
+  "obstacle": "Le lecteur ne voit pas pourquoi un gain tiré du prêt serait injuste, donc ni pourquoi l'Église l'a condamné, ni ce qu'est « le principe » qui n'a pas changé.",
+  "avant": "Celui qui empruntait alors était le plus souvent un paysan qui avait perdu sa récolte. Pendant des siècles, l'Église a condamné tout gain tiré du seul prêt. Aujourd'hui, elle admet un intérêt modéré.</p>\n<p>L'encyclique <i>Vix pervenit</i> (1745), de Benoît XIV, donne la clé. Le prêt, par lui-même, n'oblige à rendre que ce qu'on a reçu. Mais le prêteur peut subir une perte, renoncer à un gain ou courir un risque, et il est juste de l'en dédommager. Ces cas étaient rares ; depuis que l'argent peut presque toujours s'investir, ils sont devenus habituels. Au dix-neuvième siècle, Rome demande de ne plus inquiéter ceux qui prêtent à un taux modéré. La règle pratique a donc changé avec l'économie, et le principe est resté le même.</p>",
+  "apres": "Celui qui empruntait alors était le plus souvent un paysan qui avait perdu sa récolte : demander un intérêt, c'était s'enrichir de sa détresse. Pendant des siècles, l'Église a condamné tout gain tiré du seul prêt. Aujourd'hui, elle admet un intérêt modéré.</p>\n<p>Saint Thomas d'Aquin explique l'ancienne condamnation. Celui qui loue une maison peut demander un loyer, parce qu'on se sert de la maison et qu'on la rend ensuite. L'argent, comme le blé, ne sert qu'en étant dépensé. Si vous prêtez dix sacs de blé, on vous en doit dix. En exiger un onzième parce que l'emprunteur s'est servi du blé, ce serait faire payer deux fois la même chose.</p>\n<p>L'encyclique <i>Vix pervenit</i> (1745), de Benoît XIV, garde ce principe : le prêt, par lui-même, n'oblige à rendre que ce qu'on a reçu. Mais elle reconnaît que d'autres raisons peuvent s'y ajouter. En prêtant, on peut subir une perte, renoncer à un gain ou courir un risque, et il est juste d'en être dédommagé. Ces cas étaient rares. Depuis que l'argent peut presque toujours s'investir, celui qui prête renonce presque toujours à un gain. Au dix-neuvième siècle, Rome demande donc de ne plus inquiéter ceux qui prêtent à un taux modéré. La règle pratique a changé avec l'économie, et le principe est resté le même.</p>",
+  "source": "cours 89/02, leçon « L'usure et le prêt à intérêt » (saint Thomas ; Vix pervenit)"
+ },
+ {
+  "ou": "leçon 3, partie 3 (tableau)",
+  "obstacle": "La cellule « Exemple » contient une règle de restitution et son exception, incompréhensibles à cet endroit : on les explique sous le tableau.",
+  "avant": "<td>Payer le prix, rembourser, livrer ce qui est promis. Elle seule oblige, par elle-même, à restituer. Mais celui qui a fraudé l'impôt ou touché une aide indue détient une somme précise, qu'il doit rendre aussi.</td>",
+  "apres": "<td>Payer le prix, rembourser, livrer ce qui est promis.</td>",
+  "source": "déplacé sous le tableau"
+ },
+ {
+  "ou": "leçon 3, partie 3",
+  "obstacle": "Pourquoi seule la justice commutative oblige à rendre n'est pas dit ; la définition de la justice sociale est tout abstraite, sans un cas.",
+  "avant": "<definition terme=\"Justice sociale\">elle est assurée quand la société met chacun, et chaque groupe, en état d'obtenir ce qui lui est dû selon sa nature et sa vocation (<i>Catéchisme</i>, n. 1928).</definition>\n<p>Cette justice ne réclame pas",
+  "apres": "<p>La première seule oblige, par elle-même, à restituer. Quand on la viole, une chose précise manque à une personne précise, et le tort dure tant qu'on ne l'a pas rendue. Celui qui a fraudé l'impôt ou touché une aide indue doit pourtant rendre lui aussi, car il détient une somme précise qui n'est pas à lui.</p>\n<definition terme=\"Justice sociale\">elle est assurée quand la société met chacun, et chaque groupe, en état d'obtenir ce qui lui est dû selon sa nature et sa vocation (<i>Catéchisme</i>, n. 1928).</definition>\n<p>La société n'a donc pas à tout distribuer elle-même. Elle crée des conditions : des lois justes, un accès au travail, à l'école et aux soins, grâce auxquelles chacun peut obtenir ce qui lui revient. Elle laisse aussi les familles, les syndicats et les associations exister et agir.</p>\n<p>Cette justice ne réclame pas",
+  "source": "cours 89/03, leçons « La seule justice qui oblige à restituer » et « La justice sociale selon le Catéchisme »"
+ },
+ {
+  "ou": "leçon 3, exercice 2",
+  "obstacle": "Le corrigé revient en arrière (« elle condamnait… et ce principe tient toujours ») : on ne sait plus ce qui a changé.",
+  "avant": "<corrige><p>Tu as raison, la règle pratique a changé. L'Église dit toujours que le prêt, par lui-même, n'autorise pas à réclamer plus que la somme prêtée. Mais Benoît XIV reconnaissait déjà, en 1745, qu'on pouvait dédommager le prêteur d'une perte, d'un gain manqué ou d'un risque. Autrefois, ces cas étaient l'exception. Aujourd'hui, l'argent prêté aurait presque toujours pu rapporter ailleurs. Elle condamnait tout gain tiré du seul prêt, même modéré, même demandé à un riche, et ce principe tient toujours. Profiter de la misère de l'emprunteur reste un péché grave.</p></corrige>",
+  "apres": "<corrige><p>« Tu as raison, la règle pratique a changé. Le principe, lui, tient toujours : le prêt, par lui-même, n'autorise pas à réclamer plus que la somme prêtée, même si l'intérêt est modéré, même si l'emprunteur est riche. Mais Benoît XIV reconnaissait déjà, en 1745, que l'on pouvait dédommager le prêteur d'une perte, d'un gain manqué ou d'un risque. Autrefois, ces cas étaient l'exception. Aujourd'hui, l'argent prêté aurait presque toujours pu rapporter ailleurs, et l'intérêt modéré compense ce gain manqué. »</p><p>Profiter de la misère de l'emprunteur reste un péché grave.</p></corrige>",
+  "source": "reformulation, rien d'ajouté (cours 89/02, Vix pervenit)"
+ },
+ {
+  "ou": "leçon 4, partie 3",
+  "obstacle": "« La tendresse des méchants est cruelle » : le paradoxe du verset n'est pas expliqué.",
+  "avant": "mais la tendresse des méchants est cruelle.} La cruauté offense Dieu,",
+  "apres": "mais la tendresse des méchants est cruelle.} Le proverbe reconnaît un homme juste au soin qu'il prend de ses bêtes, et un méchant à sa dureté, même quand il se croit bon. La cruauté offense Dieu,",
+  "source": "cours 89/04, leçon « La cruauté envers les animaux »"
+ },
+ {
+  "ou": "leçon 5, partie 1",
+  "obstacle": "La dernière phrase répond à une objection qui n'est pas dite (la miséricorde ferait tort à la justice), et l'exemple manque.",
+  "avant": "Celui qui ne donnerait que ce qu'il doit laisserait sans secours l'homme à qui personne ne doit rien. Et l'on peut remettre une dette sans léser personne, puisque l'on ne donne que du sien.</p>",
+  "apres": "Celui qui ne donnerait que ce qu'il doit laisserait sans secours l'homme à qui personne ne doit rien.</p>\n<p>La miséricorde ne fait-elle pas alors tort à la justice ? Saint Thomas d'Aquin répond par un exemple. Un homme doit cent pièces et en donne deux cents : la dette est payée, et le reste est un don qu'il prend sur son propre bien. De même, celui qui efface la dette d'un autre renonce à ce qui est à lui, et personne n'est lésé. Mais on ne peut pas remettre ce qui est dû à quelqu'un d'autre.</p>",
+  "source": "cours 89/03, leçon « La miséricorde, au-delà de la justice »"
+ },
+ {
+  "ou": "leçon 5, partie 2",
+  "obstacle": "Le passage de « condamnés pour ce qu'ils n'ont pas fait » à « personne n'achète le ciel » répond à une question non posée, et le verset n'est pas expliqué.",
+  "avant": "Personne n'achète pour autant le ciel par ses bonnes œuvres : le Royaume est un héritage que l'on reçoit, avec {Galates 5:6|la foi qui agit par la charité}.</p>",
+  "apres": "Faut-il en conclure que l'on achète le ciel par ses bonnes œuvres ? Non : le Royaume est un héritage, et un héritage se reçoit. On le reçoit par la foi, mais par une foi vivante, celle dont saint Paul dit qu'elle est {Galates 5:6|la foi qui agit par la charité}. Celui qui laisse le pauvre à sa porte montre que la sienne n'agit pas.</p>",
+  "source": "reformulation, le verset expliqué (cours 89/05, leçon « Le jugement dernier selon Matthieu 25 »)"
+ },
+ {
+  "ou": "leçon 6, partie 1",
+  "obstacle": "« Prend la gravité de l'acte désiré » reste abstrait, et « ce commandement garde le septième » ne dit pas comment.",
+  "avant": "<p>La convoitise pleinement consentie prend la gravité de l'acte désiré. Tous les péchés contre les biens naissent là, et voilà pourquoi ce commandement garde le septième.</p>",
+  "apres": "<p>La convoitise pleinement consentie prend la gravité de l'acte désiré. Vouloir pour de bon ruiner quelqu'un afin de s'enrichir est déjà une faute grave ; s'attarder un moment sur l'envie d'un objet de peu de prix est une faute légère. Le vol, la fraude et les autres péchés contre les biens naissent de ces désirs. Celui qui observe le dixième commandement ne manquera donc guère au septième.</p>",
+  "source": "cours 89/06, leçon « La convoitise, désir désordonné du bien d'autrui » (La gravité de la convoitise)"
+ },
+ {
+  "ou": "leçon 6, partie 4",
+  "obstacle": "Quatre idées s'enchaînent sans lien (le trésor, Thérèse, le bien sans limite, la béatitude), et « Dieu le promet » ne dit pas ce qui est promis.",
+  "avant": "<p>On ne vient guère à bout d'un désir par la seule volonté. Il cède devant un désir plus grand, comme chez l'homme de la parabole qui trouve un trésor dans un champ : {Matthieu 13:44|dans sa joie, il va vendre tout ce qu'il possède, et il achète ce champ}. Enfant, sainte Thérèse d'Avila disait : « Je veux voir Dieu. » Nos désirs cherchent un bien sans limite, et aucune chose ne l'est. Dieu le promet : {Matthieu 5:8|Heureux les cœurs purs, car ils verront Dieu !} Ce désir est une grâce",
+  "apres": "<p>On ne vient guère à bout d'un désir par la seule volonté. Il cède devant un désir plus grand, comme chez l'homme de la parabole qui trouve un trésor dans un champ : {Matthieu 13:44|dans sa joie, il va vendre tout ce qu'il possède, et il achète ce champ}.</p>\n<p>Ce désir plus grand est celui de Dieu. Si l'on veut toujours davantage, c'est que le cœur humain est fait pour un bien sans limite, et qu'aucune chose ne peut le combler. Dieu seul est ce bien. Enfant, sainte Thérèse d'Avila disait : « Je veux voir Dieu. » Jésus promet que ce désir sera comblé : {Matthieu 5:8|Heureux les cœurs purs, car ils verront Dieu !} Le désir de Dieu est lui-même une grâce",
+  "source": "cours 89/06, leçons « L'avarice et le riche insensé » et « Je veux voir Dieu »"
+ }
+]

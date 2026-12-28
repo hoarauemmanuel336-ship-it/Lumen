@@ -1,0 +1,44 @@
+[
+ {
+  "ou": "leçon 1, partie 1, dernier paragraphe",
+  "obstacle": "la « hiérarchie des vérités » arrive sans cas concret : on ne voit pas ce que veut dire « plus proche du centre »",
+  "avant": "<p>« Éducation » dit plus qu'instruction : c'est toute la personne qui grandit. « Systématique » veut dire que l'enseignement suit un programme qui couvre l'ensemble. « Organique » veut dire que chaque vérité y est reliée au centre, le mystère du Christ. Ainsi, la Résurrection éclaire l'eucharistie, où l'on reçoit le Christ vivant. L'ordre des vérités autour de ce centre s'appelle la hiérarchie des vérités : certaines sont plus proches du centre, et toutes sont crues de la même foi.</p>",
+  "apres": "<p>« Éducation » dit plus qu'instruction : c'est toute la personne qui grandit. « Systématique » veut dire que l'enseignement suit un programme qui couvre l'ensemble. « Organique » veut dire que chaque vérité y est reliée au centre, le mystère du Christ.</p>\n<p>L'ordre des vérités autour de ce centre s'appelle la hiérarchie des vérités. Certaines en sont plus proches, et elles éclairent les autres. Ainsi, c'est la Résurrection qui fait comprendre l'eucharistie, où l'on reçoit le Christ vivant : une catéchèse parle donc d'abord de l'une pour expliquer l'autre. Cet ordre ne rend aucune vérité facultative : toutes sont crues de la même foi.</p>",
+  "source": "cours 99/01, leçon 1 (définition et encadré sur la hiérarchie des vérités)"
+ },
+ {
+  "ou": "leçon 2, partie 2, encadré",
+  "obstacle": "l'encadré répond à une objection qui n'est pas exposée (une « doctrine secrète »)",
+  "avant": "<attention><p>L'Église ancienne n'avait pas de doctrine secrète : elle prêchait en public le Christ mort et ressuscité. Elle gardait seulement une réserve sur certains rites et certains textes, par respect, et parce qu'on comprend mieux ce que l'on a vécu.</p></attention>",
+  "apres": "<attention><p>Le catéchumène quittait l'assemblée avant l'eucharistie, et on ne lui expliquait certains rites qu'une fois baptisé. Certains en ont conclu que l'Église ancienne réservait une doctrine secrète à des initiés. Mais elle prêchait en public le Christ mort et ressuscité. Sa réserve portait seulement sur certains rites et certains textes : elle la gardait par respect, et parce qu'on comprend mieux ce que l'on a vécu.</p></attention>",
+  "source": "cours 99/02, leçon sur la remise du Symbole (discipline de l'arcane)"
+ },
+ {
+  "ou": "leçon 2, partie 3, premier paragraphe",
+  "obstacle": "pourquoi la crainte de la pénitence faisait retarder le baptême : il manque que le baptême efface tout et que la pénitence ne se recevait qu'une fois",
+  "avant": "Au quatrième, au contraire, beaucoup retardaient leur baptême, par crainte de la pénitence publique, longue et sévère, qui attendait celui qui péchait gravement après l'avoir reçu. Saint Augustin",
+  "apres": "Au quatrième, au contraire, beaucoup retardaient le leur. Le baptême remet tous les péchés. Pour ceux qui péchaient gravement ensuite, il n'y avait qu'une pénitence publique, longue et sévère, que l'on ne recevait le plus souvent qu'une fois dans sa vie. On préférait donc attendre d'être sûr de ne plus retomber. Saint Augustin",
+  "source": "cours 99/02, leçon sur le déclin du catéchuménat"
+ },
+ {
+  "ou": "leçon 2, partie 3, deuxième paragraphe",
+  "obstacle": "trois causes tassées ; « ce qui ôte la raison de retarder »",
+  "avant": "<p>À partir du cinquième siècle, dans l'Empire romain, presque tout le monde naît dans une famille chrétienne. La doctrine du péché originel fait sentir l'urgence de baptiser sans attendre : depuis la première faute, tout homme naît privé de la grâce, et le baptême efface ce péché. Peu à peu, la confession devient privée et peut se renouveler, ce qui ôte la raison de retarder le baptême. Celui des nouveau-nés devient la règle, et le catéchuménat se vide, faute d'adultes à baptiser.</p>",
+  "apres": "<p>À partir du cinquième siècle, dans l'Empire romain, presque tout le monde naît dans une famille chrétienne. Deux autres raisons poussent alors à baptiser les enfants sans attendre. La première est la doctrine du péché originel : depuis la première faute, tout homme naît privé de la grâce, et le baptême efface ce péché. La seconde est que la confession devient peu à peu privée et peut se renouveler : on n'a plus de motif de retarder le baptême par crainte de pécher après lui. Celui des nouveau-nés devient la règle, et le catéchuménat se vide, faute d'adultes à baptiser.</p>",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 3, partie 3, encadré",
+  "obstacle": "« dogme » n'est pas expliqué, et la dernière phrase est trop brève pour qu'on voie ce qu'elle oppose",
+  "avant": "<attention><p>« Sûr » ne veut pas dire que chaque phrase serait un dogme. Le livre n'en définit aucun de nouveau, et chaque enseignement y garde le poids qu'il avait déjà. Une rédaction peut être révisée, comme celle sur la peine de mort en 2018. Un dogme demeure.</p></attention>",
+  "apres": "<attention><p>« Sûr » ne veut pas dire que chaque phrase serait un dogme, c'est-à-dire une vérité que l'Église enseigne de façon définitive comme révélée par Dieu. Le livre n'en définit aucun de nouveau, et chaque enseignement y garde le poids qu'il avait déjà. L'Église peut donc réviser la rédaction d'un paragraphe, comme elle l'a fait en 2018 pour celui de la peine de mort. Les dogmes que le livre rappelle, eux, demeurent.</p></attention>",
+  "source": "cours 99/04 (révision du n. 2267) ; définition du dogme : cours 03"
+ },
+ {
+  "ou": "leçon 4, partie 3, l'ordre des sacrements",
+  "obstacle": "« l'ordre s'est inversé » : quel ordre, et comment les deux décisions l'ont inversé",
+  "avant": "<p>Les adultes, les enfants baptisés après l'âge de raison et ceux des Églises orientales, comme celles de rite byzantin, reçoivent la confirmation avant l'eucharistie. Chez beaucoup d'enfants latins baptisés tout petits, l'ordre s'est inversé quand on a réservé la confirmation à l'évêque, puis avancé la première communion. Benoît XVI a précisé que ces différences sont pastorales et ne touchent pas au dogme.</p>",
+  "apres": "<p>À l'origine, on recevait dans l'ordre le baptême, la confirmation, puis l'eucharistie. Cet ordre reste celui des adultes, des enfants baptisés après l'âge de raison et des enfants des Églises orientales, comme celles de rite byzantin. Beaucoup d'enfants latins baptisés tout petits communient au contraire avant d'être confirmés. Personne n'a décidé un jour ce renversement : il vient de deux mesures prises chacune pour une bonne raison. En Occident, on a réservé la confirmation à l'évêque, qui ne pouvait être présent à chaque baptême ; elle a donc été donnée plus tard. Puis la première communion a été avancée à l'âge de raison, et elle est passée devant. Benoît XVI a précisé que ces différences sont pastorales et ne touchent pas au dogme.</p>",
+  "source": "cours 99/02 (séparation des trois sacrements) et 99/06 (encadré sur l'ordre des sacrements)"
+ }
+]

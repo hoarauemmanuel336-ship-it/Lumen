@@ -1,0 +1,1 @@
+- Leçon 5, partie 2, carte « L'ordre » : l'abrégé écrit « diffère par essence, et non par degré ». Le cours 67/07 (À retenir, et leçon sur le caractère du baptême, l. 766) dit « par essence et non seulement par degré », d'après Lumen gentium 10. Corrigé dans la réécriture de cette carte.

@@ -1,0 +1,44 @@
+[
+ {
+  "ou": "leçon 1, partie 2 (attention)",
+  "obstacle": "Le verset de la Sagesse est posé sans dire ce qu'il change à la promesse de longs jours.",
+  "avant": "{Sagesse 4:9|l’âge de la vieillesse, c’est une vie sans tache}.</p></attention>",
+  "apres": "{Sagesse 4:9|l’âge de la vieillesse, c’est une vie sans tache}. Celui qui a vécu droitement a eu une vie pleine, même courte.</p></attention>",
+  "source": "cours 85/01, ligne 66"
+ },
+ {
+  "ou": "leçon 2, partie 2",
+  "obstacle": "« des personnes qui se donnent […], si bien que chacune devient davantage elle-même » : le paradoxe n'est pas relevé, on ne comprend pas comment se donner fait devenir soi.",
+  "avant": "si bien que chacune devient davantage elle-même.</definition>\n<p>Cette communion",
+  "apres": "si bien que chacune devient davantage elle-même.</definition>\n<p>On croirait plutôt que l'on se perd en se donnant. Le concile Vatican II enseigne l'inverse : l'homme ne se trouve pleinement que par le don désintéressé de lui-même (<i>Gaudium et spes</i> 24). Il est fait pour aimer, et c'est en aimant qu'il devient ce qu'il est.</p>\n<p>Cette communion",
+  "source": "cours 85/01, lignes 286 à 289"
+ },
+ {
+  "ou": "leçon 7, partie 1",
+  "obstacle": "La question de la leçon (Dieu approuve-t-il Néron ?) ne reçoit pas de réponse explicite : la distinction entre l'autorité, que Dieu veut, et l'usage qu'en fait celui qui l'exerce n'apparaît que dans un corrigé.",
+  "avant": "L'autorité répond donc à ce que Dieu a voulu. Le choix du régime et des dirigeants, lui, revient aux citoyens (concile Vatican II, <i>Gaudium et spes</i> 74).</p>",
+  "apres": "L'autorité répond donc à ce que Dieu a voulu. Le choix du régime et des dirigeants, lui, revient aux citoyens (concile Vatican II, <i>Gaudium et spes</i> 74).</p>\n<p>Paul parle ainsi de l'autorité elle-même, et il dit à quoi elle sert : encourager le bien et punir le mal. Il ne dit pas que Dieu approuve tout ce que fait celui qui l'exerce. Que Néron ait une autorité répond à ce que Dieu veut ; qu'il s'en serve pour tuer des innocents est contraire à ce que Dieu veut.</p>",
+  "source": "cours 85/05, lignes 20 à 48 (leçon 1), et le corrigé « Écarter un contresens » de l'abrégé"
+ },
+ {
+  "ou": "leçon 7, partie 1",
+  "obstacle": "« Elle oblige la conscience, alors que la force se contente de contraindre » : distinction abstraite, sans cas concret, dont tout dépend ensuite.",
+  "avant": "alors que la force se contente de contraindre.</definition>\n<p>Cela écarte deux erreurs.",
+  "apres": "alors que la force se contente de contraindre.</definition>\n<p>Un bandit armé peut vous prendre votre portefeuille : il vous contraint, et vous ne lui devez rien. L'agent qui vous fait signe de vous arrêter n'a peut-être pas d'arme, mais il agit au nom de la communauté et pour son bien. Vous lui devez obéissance, même s'il ne pouvait pas vous y forcer.</p>\n<p>Que l'autorité vienne de Dieu écarte deux erreurs.",
+  "source": "cours 85/05, ligne 14"
+ },
+ {
+  "ou": "leçon 7, partie 2",
+  "obstacle": "La formule de saint Augustin (« de grandes bandes de brigands ») n'est pas expliquée.",
+  "avant": "<p>Une autorité est légitime par la façon dont elle a reçu le pouvoir et par l'usage qu'elle en fait. Saint Augustin demandait ce que sont les royaumes sans la justice, sinon de grandes bandes de brigands.</p>",
+  "apres": "<p>Une autorité est légitime par la façon dont elle a reçu le pouvoir et par l'usage qu'elle en fait. Saint Augustin demandait ce que sont les royaumes sans la justice, sinon de grandes bandes de brigands. Une bande, disait-il, a elle aussi un chef, des règles et un partage du butin. La puissance ne suffit donc pas à faire une autorité : il y faut la justice.</p>",
+  "source": "cours 85/05, lignes 146 à 152"
+ },
+ {
+  "ou": "leçon 8, partie 4",
+  "obstacle": "« Le fidèle fait donc une différence » : trois degrés d'engagement se suivent en un paragraphe, dont deux sans exemple, et on ne voit pas qu'il y en a trois.",
+  "avant": "Le fidèle fait donc une différence. Les principes obligent sa conscience, comme le respect de toute vie humaine ou l'accueil du pauvre. Quand l'Église juge, au nom de ces principes, qu'une loi précise est injuste, il reçoit ce jugement avec sérieux et le laisse guider son action. Sur les moyens pratiques, des chrétiens peuvent souvent être d'avis différents.</p>",
+  "apres": "Quand il l'entend parler de politique, le fidèle distingue donc trois choses, qui n'ont pas le même poids.</p>\n<ul>\n<li>Les principes, comme l'interdiction de tuer un innocent ou le devoir de justice envers les pauvres. Ils ne changent pas, et ils obligent sa conscience.</li>\n<li>Le jugement que l'Église porte, au nom de ces principes, sur un cas précis : telle loi est injuste. Il reçoit ce jugement avec sérieux et le laisse guider son action.</li>\n<li>Les moyens pratiques, comme la meilleure façon de lutter contre le chômage. Des chrétiens qui servent les mêmes principes peuvent souvent être d'avis différents.</li>\n</ul>",
+  "source": "cours 85/05, lignes 833 à 838"
+ }
+]

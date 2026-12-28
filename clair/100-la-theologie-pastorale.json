@@ -1,0 +1,65 @@
+[
+ {
+  "ou": "leçon 1, partie 1, dernier paragraphe",
+  "obstacle": "le « sacerdoce » des baptisés n'a jamais été présenté, et « ordonné à l'autre » est pris dans un sens technique",
+  "avant": "Leur sacerdoce et celui des baptisés diffèrent par nature, et chacun est ordonné à l'autre.</p>",
+  "apres": "</p>\n<p>L'Église parle aussi d'un sacerdoce commun à tous les baptisés : ils offrent leur vie à Dieu, prient, reçoivent les sacrements et témoignent de l'Évangile. Celui des évêques et des prêtres est d'une autre nature, il n'en est pas un degré plus élevé. Les deux viennent de l'unique sacerdoce du Christ, et chacun est au service de l'autre.</p>",
+  "source": "cours 100/01, leçon sur la part des fidèles (Lumen gentium 10)"
+ },
+ {
+  "ou": "leçon 1, partie 4, après la définition du cléricalisme",
+  "obstacle": "quatre idées en un paragraphe ; la phrase d'Augustin est citée sans dire ce qu'elle montre",
+  "avant": "<p>En 2018, après la révélation de nombreux abus commis par des clercs, le pape François a écrit que le cléricalisme favorise les abus de pouvoir, de conscience et les abus sexuels. Supprimer l'autorité n'y remédierait pas : un troupeau sans berger est livré au loup. Le pasteur enseigne et décide pour de bon, dans un but que saint Paul nomme : {Éphésiens 4:12|former les saints pour l’œuvre du ministère}, si bien que les croyants deviennent adultes dans la foi. Saint Augustin, évêque, disait à son peuple : « pour vous, je suis évêque ; avec vous je suis chrétien ».</p>",
+  "apres": "<p>En 2018, après la révélation de nombreux abus commis par des clercs, le pape François a écrit que le cléricalisme favorise les abus de pouvoir, de conscience et les abus sexuels.</p>\n<p>On pourrait en conclure qu'il faut supprimer l'autorité. Mais un troupeau sans berger est livré au loup : les plus faibles seraient les premiers à en souffrir. Le pasteur enseigne et décide donc pour de bon. Ce qui distingue son autorité d'une domination, c'est le but que saint Paul lui donne : {Éphésiens 4:12|former les saints pour l’œuvre du ministère}. « Les saints » sont ici les baptisés : le pasteur les aide à devenir adultes dans la foi, capables de servir à leur tour.</p>\n<p>Saint Augustin, évêque, disait à son peuple : « pour vous, je suis évêque ; avec vous je suis chrétien ». Sa charge le met à la tête du troupeau, et son baptême le place d'abord au milieu de lui.</p>",
+  "source": "cours 100/02 (1 Pierre 5, la formule d'Augustin et son commentaire)"
+ },
+ {
+  "ou": "leçon 2, partie 2, carte « La pastorale contre la doctrine »",
+  "obstacle": "« double statut de la vérité morale » n'est pas expliqué",
+  "avant": "Saint Jean-Paul II parle d'un « double statut de la vérité morale » (<i>Veritatis splendor</i> 56). On croit être bon",
+  "apres": "Saint Jean-Paul II parle d'un « double statut de la vérité morale » (<i>Veritatis splendor</i> 56) : la même vérité obligerait dans l'enseignement et pourrait céder dans la pratique. On croit être bon",
+  "source": "cours 100/01, leçon sur la doctrine et la pastorale (définition du double statut)"
+ },
+ {
+  "ou": "leçon 3, partie 2, dernier paragraphe",
+  "obstacle": "« la proximité comme critère décisif » : de quoi, et pour décider quoi",
+  "avant": "<p>Beaucoup de diocèses regroupent leurs paroisses, faute de prêtres ; une instruction romaine de 2020 donne la proximité comme critère décisif. Le pape",
+  "apres": "<p>Beaucoup de diocèses regroupent leurs paroisses, faute de prêtres. Une instruction romaine de 2020 donne le critère pour en juger : l'Église doit rester proche des gens. Un regroupement où toute la vie paroissiale se concentrerait dans la ville principale manquerait ce but.</p>\n<p>Le pape",
+  "source": "cours 100/03, leçons 7 et 8"
+ },
+ {
+  "ou": "leçon 3, partie 3, qui fait l'homélie",
+  "obstacle": "trois raisons tiennent en une ligne, dont « elle relève de la présidence de la célébration », que le lecteur ne peut pas comprendre",
+  "avant": "L'homélie est un acte liturgique : elle relève de la présidence de la célébration, elle parle au nom de l'Église, et l'ordination consacre pour annoncer l'Évangile. Les laïcs annoncent",
+  "apres": "Elle tient à ce qu'est l'homélie, un acte de la liturgie. À la messe, l'écoute de la Parole et l'eucharistie forment une seule action, que conduit un seul président : celui qui rompt le pain explique aussi la Parole, ou la confie au diacre qui sert avec lui à l'autel. L'homélie n'est pas non plus l'avis d'un croyant parmi d'autres. Elle est dite au nom de l'Église, par un homme que l'ordination a consacré et envoyé pour annoncer l'Évangile.</p>\n<p>Les laïcs annoncent",
+  "source": "cours 100/04, leçon « L'homélie, partie de la liturgie, réservée au ministre ordonné »"
+ },
+ {
+  "ou": "leçon 4, partie 1, « Pourquoi moi ? »",
+  "obstacle": "« où la souffrance humaine elle-même a été rachetée » : on ne voit ni en quoi la Croix répond, ni ce que veut dire une souffrance « rachetée »",
+  "avant": "Puis ils ont voulu expliquer, et ils l'ont blessé. La souffrance n'est pas toujours une punition, rappelle saint Jean-Paul II (<i>Salvifici doloris</i>, 1984). Dieu a répondu à la question par la Croix de son Fils, où la souffrance humaine elle-même a été rachetée. Celui qui souffre peut s'unir au Christ et lui offrir ce qu'il vit. Il le découvre à son heure, et cela ne dispense jamais de le soulager.</p>",
+  "apres": "Puis ils ont voulu expliquer : s'il souffrait, disaient-ils, c'est qu'il avait péché. Ils l'ont blessé, et Dieu leur a donné tort. La souffrance n'est pas toujours une punition, rappelle saint Jean-Paul II (<i>Salvifici doloris</i>, 1984).</p>\n<p>Dieu n'a pas répondu au « pourquoi » par une explication. Il a répondu par la Croix, où son Fils, innocent, a souffert par amour pour les autres. Depuis, dit Jean-Paul II, la souffrance humaine elle-même a été rachetée : elle reste un mal, mais elle peut être vécue avec le Christ. Celui qui souffre peut s'unir à lui et lui offrir ce qu'il vit, pour le bien des autres. Il le découvre à son heure, et cela ne dispense jamais de le soulager.</p>",
+  "source": "cours 100/05, leçon 2 (Salvifici doloris 11, 13, 19 et 26)"
+ },
+ {
+  "ou": "leçon 5, partie 4, paragraphe après le tableau",
+  "obstacle": "pourquoi la nouvelle union contredirait « l'union du Christ et de l'Église » : le lien avec le mariage manque",
+  "avant": "Leur nouvelle union contredit pourtant objectivement l'union du Christ et de l'Église, que l'eucharistie signifie. « Objectivement » décrit la situation, sans mesurer la faute, que Dieu seul connaît.</p>",
+  "apres": "</p>\n<p>Une difficulté demeure pour la communion. L'eucharistie signifie l'union du Christ et de l'Église, qui ne se rompt pas, et le mariage est le signe de cette même union. Vivre avec un autre comme avec un époux, alors que le premier lien demeure, contredit donc objectivement ce que l'on reçoit en communiant. « Objectivement » décrit la situation, sans mesurer la faute, que Dieu seul connaît.</p>",
+  "source": "cours 100/06 et 74/05, leçon 10 (Familiaris consortio 84)"
+ },
+ {
+  "ou": "leçon 5, partie 4, repère 2016",
+  "obstacle": "ce que change une responsabilité diminuée n'est pas dit",
+  "avant": "Des circonstances peuvent diminuer la responsabilité, et l'aide de l'Église peut être, « dans certains cas », celle des sacrements, dit une note.</repere>",
+  "apres": "Une personne peut vivre dans une situation contraire à la loi de Dieu sans en être pleinement responsable, à cause des circonstances. L'Église doit l'aider, et cette aide peut être, « dans certains cas », celle des sacrements, dit une note.</repere>",
+  "source": "cours 74/05, leçon 11 (Amoris laetitia 305 et note 351)"
+ },
+ {
+  "ou": "leçon 5, partie 4, repère 2016-2023",
+  "obstacle": "une seule phrase porte quatre conditions ; « éviter le scandale » n'est pas expliqué",
+  "avant": "les critères des évêques de Buenos Aires : proposer d'abord la continence ; dans des cas plus complexes, quand elle n'est pas réalisable, que la nullité du premier mariage n'a pu être obtenue et que la responsabilité est diminuée, un discernement avec un prêtre peut ouvrir l'accès aux sacrements, en évitant le scandale. Rome précise",
+  "apres": "les critères des évêques de Buenos Aires. On propose d'abord la continence. Il y a des cas plus complexes, où elle n'est pas réalisable et où la nullité du premier mariage n'a pu être obtenue. Si la responsabilité de la personne est diminuée, un discernement avec un prêtre peut alors ouvrir l'accès aux sacrements. On veille à éviter le scandale, c'est-à-dire à ne pas laisser croire que le lien du mariage peut se rompre. Rome précise",
+  "source": "cours 100/06, leçon sur Amoris laetitia ; pour le scandale, Familiaris consortio 84 dans le cours 74/05"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "ou": "leçon 1, partie 1",
+  "obstacle": "la conclusion de l'argument manquait : que répond-on à l'hérétique, une fois dit que l'Écriture appartient à l'Église ?",
+  "avant": "Avant de discuter un verset avec un hérétique, il demande à qui l'Écriture a été confiée. Elle appartient à l'Église, qui l'a reçue des Apôtres avec la règle de foi.</p>",
+  "apres": "Avant de discuter un verset avec un hérétique, il demande à qui l'Écriture a été confiée. Elle appartient à l'Église, qui l'a reçue des Apôtres avec la règle de foi. Celui qui enseigne autre chose que les Églises fondées par les Apôtres n'a donc aucun titre pour s'en servir contre elles.</p>",
+  "source": "cours 23/13, leçon sur la Prescription (« Voici donc la prescription que nous posons »)"
+ },
+ {
+  "ou": "leçon 1, partie 1, attention",
+  "obstacle": "on démentait une phrase sans dire qui la lui prête ; et pourquoi une chose « inepte » serait croyable",
+  "avant": "<attention><p>Il n'a jamais écrit « je crois parce que c'est absurde ». Il commente saint Paul : {1 Corinthiens 1:23|nous, nous proclamons un Christ crucifié, scandale pour les Juifs, folie pour les païens}. La mort du Fils de Dieu, dit-il, est croyable parce qu'elle paraît inepte au monde. Le livre où il le dit raisonne d'un bout à l'autre.</p></attention>",
+  "apres": "<attention><p>On attribue souvent à Tertullien la phrase « je crois parce que c'est absurde », comme si la foi devait renoncer à la raison. Elle ne se trouve dans aucun de ses écrits. Il dit que la mort du Fils de Dieu est croyable parce qu'elle paraît inepte au monde, et il commente là saint Paul : {1 Corinthiens 1:23|nous, nous proclamons un Christ crucifié, scandale pour les Juifs, folie pour les païens}. Son idée est probablement celle-ci : personne n'aurait inventé, pour plaire, un Dieu crucifié. Le livre où il le dit raisonne d'un bout à l'autre.</p></attention>",
+  "source": "cours 23/13, leçon sur La Chair du Christ 5 (« Plusieurs historiens pensent… »)"
+ },
+ {
+  "ou": "leçon 1, partie 2",
+  "obstacle": "pourquoi confondre le Père et le Fils revient à « crucifier le Père »",
+  "avant": "<p>Un certain Praxéas confondait le Père et le Fils pour sauver l'unité de Dieu. Tertullien lui reproche d'avoir « crucifié le Père ».</p>",
+  "apres": "<p>Un certain Praxéas confondait le Père et le Fils pour sauver l'unité de Dieu. Si le Fils n'est que le Père sous un autre nom, c'est le Père qui est mort sur la croix : Tertullien reproche donc à Praxéas d'avoir « crucifié le Père ».</p>",
+  "source": "cours 23/13, leçon sur Contre Praxéas"
+ },
+ {
+  "ou": "leçon 1, partie 2",
+  "obstacle": "d'où Tertullien tire « une seule réalité, et non un seul personnage »",
+  "avant": "Tertullien explique : une seule réalité, et non un seul personnage. L'Occident dira « une seule substance, trois personnes ». Certaines formules de Tertullien restent pourtant insuffisantes : il dit par exemple que le Fils est « une portion du tout ». Le concile de Nicée précisera",
+  "apres": "Praxéas y voyait la preuve que le Père et le Fils sont le même. Tertullien fait remarquer que Jésus dit « un » au neutre, « une seule chose », et non « un seul » au masculin ; et il dit « nous sommes », au pluriel. Le Père et le Fils sont donc une seule réalité, et non un seul personnage. L'Occident dira « une seule substance, trois personnes ».</p>\n<p>Certaines formules de Tertullien restent pourtant insuffisantes. Il dit par exemple que le Fils est « une portion du tout », comme s'il avait moins que le Père. Le concile de Nicée précisera",
+  "source": "cours 23/13, leçon sur Contre Praxéas (corrigé sur Jean 10:30, et limites)"
+ },
+ {
+  "ou": "leçon 3, partie 1",
+  "obstacle": "quelle part de la foi chacun défend, et ce qu'ils craignent",
+  "avant": "Chacun défend une part de la foi, avec des mots encore maladroits.",
+  "apres": "Chacun défend une part de la foi, avec des mots encore maladroits : Hippolyte veut que le Fils soit distinct du Père, Calliste que Dieu reste un.",
+  "source": "cours 23/19, leçon 3 (« Le conflit oppose deux craintes »)"
+ },
+ {
+  "ou": "leçon 3, partie 2",
+  "obstacle": "quelle est l'erreur de Damase",
+  "avant": "Damase le rattache toutefois, par erreur, au schisme de Novatien.</p>",
+  "apres": "Damase se trompe toutefois de schisme : il parle de celui de Novatien, né en 251, bien après la déportation d'Hippolyte.</p>",
+  "source": "cours 23/19, leçon sur Damase ; dates déjà dans l'abrégé (235 et 251)"
+ },
+ {
+  "ou": "leçon 3, partie 3, tableau",
+  "obstacle": "ce que la phrase d'Étienne répond à la question du baptême",
+  "avant": "<td>« Qu'on n'innove rien en dehors de ce qui a été transmis. »</td>",
+  "apres": "<td>La coutume reçue est de ne pas les rebaptiser : « Qu'on n'innove rien en dehors de ce qui a été transmis. »</td>",
+  "source": "cours 23/14, leçon sur la querelle du baptême (Lettre 74, 1)"
+ },
+ {
+  "ou": "leçon 3, partie 3, définition",
+  "obstacle": "trois idées dans une définition, « celle-ci » sans référent clair, et pas de lien avec Cyprien",
+  "avant": "<definition terme=\"Validité et fruit\">un sacrement est valide quand il est vraiment donné. Il porte son fruit quand celui qui le reçoit en accueille la grâce ; saint Augustin liait ce fruit à l'unité de l'Église. Celle-ci précise aujourd'hui que ceux qui naissent dans une communauté séparée, sans être coupables de la division, sont justifiés par la foi reçue au baptême.</definition>",
+  "apres": "<definition terme=\"Validité et fruit\">un sacrement est valide quand il est vraiment donné. Il porte son fruit quand celui qui le reçoit en accueille la grâce.</definition>\n<p>Cette distinction montre ce que Cyprien avait vu et ce qui lui échappait. Pour saint Augustin, le baptême donné hors de l'Église existe bel et bien, et ne porte son fruit que dans l'unité : Cyprien avait raison d'attacher le fruit à l'Église, et tort d'en conclure que ce baptême n'existait pas. L'Église précise aujourd'hui que ceux qui naissent dans une communauté séparée, sans être coupables de la division, sont justifiés par la foi reçue au baptême.</p>",
+  "source": "cours 23/14, leçon sur la querelle du baptême (Augustin)"
+ },
+ {
+  "ou": "leçon 3, partie 4",
+  "obstacle": "quelle doctrine Vatican I a définie",
+  "avant": "L'Église voit en lui un témoin ancien du rôle de Pierre, sans lui prêter la doctrine que le concile Vatican I définira en 1870.</p>",
+  "apres": "L'Église voit en lui un témoin ancien du rôle de Pierre. Elle ne lui prête pas pour autant toute la doctrine de la primauté du pape, qu'elle a formulée peu à peu et que le concile Vatican I définira en 1870.</p>",
+  "source": "cours 23/14, leçon sur la primauté"
+ },
+ {
+  "ou": "leçon 5, partie 2",
+  "obstacle": "à quoi servent les signes : « ce qui manque à l'hébreu ou ce qui a été ajouté d'après lui »",
+  "avant": "Des signes marquent dans celle-ci ce qui manque à l'hébreu ou ce qui a été ajouté d'après lui.</p>",
+  "apres": "Dans la colonne de la Septante, un premier signe marque les mots que l'hébreu n'a pas. Un second marque ceux qu'elle avait omis, et qu'Origène ajoute d'après l'hébreu.</p>",
+  "source": "cours 23/17, « Les signes du grammairien »"
+ },
+ {
+  "ou": "leçon 5, partie 3",
+  "obstacle": "la comparaison avec l'Incarnation, puis le passage de deux termes (lettre et esprit) à trois (corps, âme, esprit)",
+  "avant": "<p>Pour Origène, le Verbe de Dieu, qui a pris chair en Jésus, est aussi venu à nous revêtu de mots. Dans l'Écriture, la lettre est comme la chair que tout le monde voyait ; le sens spirituel, comme la divinité que peu reconnaissaient. Un texte a donc, comme l'homme, un corps, une âme et un esprit. Voici comment il lit l'arche de Noé.</p>",
+  "apres": "<p>Pour Origène, le Verbe de Dieu, qui a pris chair en Jésus, est aussi venu à nous revêtu de mots. Ceux qui croisaient Jésus voyaient sa chair, et peu reconnaissaient le Fils de Dieu. De même, tout lecteur voit la lettre de l'Écriture, et il doit chercher le Verbe qui s'y donne.</p>\n<p>Pour mener cette recherche, il compare l'Écriture à l'homme, fait d'un corps, d'une âme et d'un esprit. Le corps est ce qui se voit ; l'âme est le lieu des choix et du progrès moral ; l'esprit est ce qui s'ouvre à Dieu. Un texte a donc lui aussi trois sens. Voici comment il lit l'arche de Noé.</p>",
+  "source": "cours 23/18, leçons 1 et 2 (Homélies sur le Lévitique I, 1 ; Traité des principes IV, 2, 4)"
+ },
+ {
+  "ou": "leçon 5, partie 3",
+  "obstacle": "ce que veut dire « la lettre tue »",
+  "avant": "{2 Corinthiens 3:6|la lettre tue, mais l’Esprit donne la vie}. Certains passages, pris à la lettre,",
+  "apres": "{2 Corinthiens 3:6|la lettre tue, mais l’Esprit donne la vie}. Origène l'entend ainsi : celui qui s'arrête aux mots manque la vie que Dieu y a mise. Certains passages, d'ailleurs, pris à la lettre,",
+  "source": "reformulation d'après le cours 23/18, leçons 1 et 2"
+ },
+ {
+  "ou": "leçon 6, partie 2, tableau",
+  "obstacle": "en quoi l'hypothèse répond à la question de l'inégalité",
+  "avant": "Selon leur chute, ils sont devenus anges, âmes humaines ou démons.</td>",
+  "apres": "Selon leur chute, ils sont devenus anges, âmes humaines ou démons. L'inégalité vient donc de leur liberté, et Dieu n'est pas injuste.</td>",
+  "source": "cours 23/18, leçon 6"
+ }
+]

@@ -2,7 +2,12 @@
 """verifclair.py NOM : vérifie clair/NOM.json (« avant » unique) et essaie les réécritures sur une copie (versets, structure).
 verifclair.py NOM --poser [--sauf 3,7] : pose dans l'abrégé (réservé à l'IA principale)."""
 import json,re,sys,os,subprocess
-D='/home/claude/abreges/'; nom=sys.argv[1]; J=json.load(open(D+f'clair/{nom}.json',encoding='utf8')); P=D+nom+'.source.html'
+D='/home/claude/abreges/'; nom=sys.argv[1]; J=json.load(open(D+f'clair/{nom}.json',encoding='utf8')); F=D+f'clair/{nom}.verif.json'
+if os.path.exists(F):   # la relecture : amender (n° de la réécriture), retirer, ajouter
+    V=json.load(open(F,encoding='utf8')); R={x['i'] for x in V.get('retirer',[])}
+    for x in V.get('amender',[]): J[x['i']-1]['apres']=x['apres']
+    J=[c for i,c in enumerate(J,1) if i not in R]+V.get('ajouter',[])
+P=D+nom+'.source.html'
 t=open(P,encoding='utf8').read(); m0=len(re.sub('<[^>]+>',' ',t).split()); bad=0; sauf=set()
 if '--sauf' in sys.argv: sauf={int(x) for x in sys.argv[sys.argv.index('--sauf')+1].split(',')}
 def motif(a): return re.sub(r'(?:\\ |\\\n|\s)+',r'\\s+',re.escape(a.strip())).replace('’',"'").replace("\\'","'").replace("'","['’]")
