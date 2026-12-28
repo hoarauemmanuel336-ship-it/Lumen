@@ -39,7 +39,6 @@ FINI : 13-des-deux-royaumes-au-temps-de-jesus
 NOTE : cours 19/2 leçon 6 « près de dix ans » en Syrie et à Tarse -> les dates du cours (37 à 45) font environ huit ans : à corriger dans le cours.
 NOTE : les deux Cyrille docteurs en 1882 (bref du 28 juillet 1882) : diagramme 24-athanase… dit deux fois 1883, à corriger.
 NOTE : diagramme 23 : la partie Hippolyte est dans 23-apologistes, l'abrégé la traite dans 23-afrique (à signaler à Emmanuel).
-posé : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
 FINI : 17-isaie
 FINI : 17-les-petits-prophetes-du-temps-assyrien
 FINI : 18-matthieu
@@ -86,3 +85,4 @@ posé : 31-trente-et-la-reforme-catholique
 posé : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
 posé : 32-des-lumieres-a-vatican-i
 posé : 33-de-leon-xiii-a-pie-xii
+FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
