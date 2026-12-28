@@ -52,7 +52,6 @@ FINI : 06-la-connaissance
 FINI : 06-la-logique
 FINI : 07-l-etre-et-ses-principes
 FINI : 08-la-personne-humaine
-FINI : 09-dieu-connu-par-la-raison
 FINI : 10-l-antiquite
 FINI : 10-le-moyen-age
 FINI : 22-la-patristique
@@ -184,3 +183,4 @@ FINI : 105-ce-qu-est-la-controverse
 FINI : 105-face-aux-orthodoxes
 FINI : 105-face-a-l-islam
 FINI : 105-face-a-l-hindouisme
+FINI : 09-dieu-connu-par-la-raison
