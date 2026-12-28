@@ -17,7 +17,6 @@ FINI : 17-ezechiel
 FINI : 17-le-prophetisme
 FINI : 17-daniel
 FINI : 12-interpreter-l-ecriture
-FINI : 18-marc
 FINI : 18-la-formation-et-l-historicite-des-evangiles
 FINI : 16-les-psaumes
 FINI : 16-les-livres-de-sagesse
@@ -128,3 +127,4 @@ posé : 63-le-mystere-celebre
 posé : 63-les-signes-de-la-celebration
 posé : 64-la-messe
 posé : 65-l-annee-liturgique
+FINI : 18-marc
