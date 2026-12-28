@@ -68,7 +68,6 @@ FINI : 24-jean-chrysostome-et-cyrille-d-alexandrie
 FINI : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
 FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
-posé : 32-des-lumieres-a-vatican-i
 posé : 33-de-leon-xiii-a-pie-xii
 FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
 FINI : 26-les-combats-et-les-grandes-oeuvres
@@ -100,3 +99,4 @@ FINI : 30-la-crise
 FINI : 31-les-reformes-protestantes
 FINI : 31-trente-et-la-reforme-catholique
 FINI : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
+FINI : 32-des-lumieres-a-vatican-i
