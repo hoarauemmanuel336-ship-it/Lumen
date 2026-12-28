@@ -139,7 +139,7 @@ FINI : 69-la-confirmation
 FINI : 70-l-eucharistie
 FINI : 71-la-penitence
 FINI : 72-l-onction-des-malades
-posé : 75-la-mort-et-le-jugement-particulier
 FINI : 73-l-ordre
 FINI : 78-la-fin-de-l-homme
 FINI : 74-le-mariage
+FINI : 75-la-mort-et-le-jugement-particulier
