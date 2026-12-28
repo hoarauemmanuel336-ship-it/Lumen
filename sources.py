@@ -17,9 +17,9 @@ for f in ordre:
     for i,c in enumerate(json.load(open(f,encoding='utf8')),1):
         q=c['cible']
         if q in('abrege','audio'): continue
-        r=('contenus/'+q[6:] if q.startswith('cours:') else 'diagrammes/'+nom)+'.html'
+        r=('contenus/'+q[6:] if q.startswith('cours:') else 'diagrammes/'+(q[10:] if q.startswith('diagramme:') else nom))+'.html'
         if r not in T: T[r]=open(D+r,encoding='utf8').read()
-        b=c['apres'] if q!='diagramme' else typo(c['apres'])
+        b=c['apres'] if not q.startswith('diagramme') else typo(c['apres'])
         m=motif(c['avant']); n=len(re.findall(m,T[r])); v=c.get('n',1)
         if n!=v:
             deja=len(re.findall(motif(c['apres']),T[r])) if c['apres'] else 0

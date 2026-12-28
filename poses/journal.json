@@ -1820,6 +1820,106 @@
   "n": 1
  },
  {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "cours:105",
+  "ou": "cours 19, leçon 8",
+  "avant": "se fierait-on aux convictions de l’esprit d’un singe, s’il en a ?</p>",
+  "apres": "se fierait-on aux convictions de l’esprit d’un singe, s’il en a ? Il faut le citer exactement : Darwin parlait de sa propre conviction que l’univers n’est pas l’effet du hasard, et non de la science.</p>",
+  "raison": "Sans ce contexte, l'interlocuteur qui connaît la lettre retournera la citation.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "cours:102",
+  "ou": "cours 102, leçon 10",
+  "avant": "« d’une façon que Dieu connaît », d’être associés au mystère du Christ (",
+  "apres": "« d’une façon que Dieu connaît », la possibilité d’être associés au mystère pascal (",
+  "raison": "Le concile dit « la possibilité d'être associé au mystère pascal ».",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "cours:102",
+  "ou": "cours 102, leçon 10, corrigé",
+  "avant": "d’une façon que Dieu connaît, d’être associés au mystère du Christ (",
+  "apres": "d’une façon que Dieu connaît, la possibilité d’être associés au mystère pascal (",
+  "raison": "Même correction.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "cours:105",
+  "ou": "cours 19, leçon 11",
+  "avant": "et jusqu’à aujourd’hui, ajoutait-il, nous n’avons pas d’autre option.",
+  "apres": "et jusqu’à aujourd’hui, ajoutait-il, il n’y a pas d’alternative.",
+  "raison": "La « phrase exacte » de l'encadré qui suit est rendue autrement (erreur relevée par le rédacteur, confirmée).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "cours:105",
+  "ou": "cours 19, leçon 11, corrigé",
+  "avant": "et que jusqu’à aujourd’hui nous n’avons pas d’autre option.",
+  "apres": "et que jusqu’à aujourd’hui il n’y a pas d’alternative.",
+  "raison": "Même correction : ce corrigé demande de « citer la phrase exacte ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "cours:105",
+  "ou": "cours 20, leçon 13, repère",
+  "avant": "<repere titre=\"1976\">« La présomption d’athéisme ».</repere>",
+  "apres": "<repere titre=\"1972\">« La présomption d’athéisme », article repris en volume en 1976.</repere>",
+  "raison": "Le cours 19 et le diagramme donnent 1972 (erreur relevée par le rédacteur, confirmée).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "cours:105",
+  "ou": "cours 20, leçon 13, L'essentiel",
+  "avant": "parabole du jardinier invisible (1950), présomption d’athéisme (1976).</li>",
+  "apres": "parabole du jardinier invisible (1950), présomption d’athéisme (1972).</li>",
+  "raison": "Même correction.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "cours:105",
+  "ou": "cours 19, leçon 7",
+  "avant": "elle apprend ce que cela fait de voir du rouge. Si c’est le cas, tout savoir physique n’est pas tout savoir.</p>",
+  "apres": "elle apprend ce que cela fait de voir du rouge. Si c’est le cas, tout savoir physique n’est pas tout savoir. Jackson lui-même a renoncé à l’argument à la fin des années 1990 : il juge désormais que Marie acquiert une capacité, et non une vérité nouvelle.</p>",
+  "raison": "Fait essentiel pour un usage honnête en débat.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "diagramme",
+  "ou": "diagramme, « Marie »",
+  "avant": "elle apprend quelque chose : tout savoir physique n’est donc pas tout savoir.",
+  "apres": "elle semble apprendre quelque chose : tout savoir physique ne serait donc pas tout savoir. Jackson y a lui-même renoncé plus tard.",
+  "raison": "Le diagramme durcit le cours (« Il semble que oui ») et tait le changement d'avis de l'auteur.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-a-l-atheisme",
+  "cible": "diagramme",
+  "ou": "diagramme, nouvel athéisme",
+  "avant": "L’athéisme ancien disait que Dieu n’existe pas ; celui-ci ajoute que la croyance est dangereuse et qu’il faut la combattre, ce que",
+  "apres": "Il ne dit pas seulement que Dieu n’existe pas : il juge la croyance dangereuse et veut la combattre, ce que",
+  "raison": "L'athéisme ancien l'a souvent dit aussi : le diagramme cite Lénine.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
   "paire": "105-face-a-l-hindouisme",
   "cible": "cours:105",
   "ou": "cours 16, leçon 8, tableau des objections",
@@ -12896,6 +12996,116 @@
   "avant": "dans des directoires nationaux, confirmés par le Saint-Siège.",
   "apres": "dans des directoires nationaux, approuvés par le Saint-Siège.",
   "raison": "« Confirmation » est le mot du canon 775 §2 pour les catéchismes ; pour les directoires, le cours dit « approuvés ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:19",
+  "ou": "cours 4, leçon 2",
+  "avant": "Ce séjour, d'environ 52 à 55, est",
+  "apres": "Ce séjour, d'environ 53 à 56, est",
+  "raison": "Le même séjour est placé « vers 53-56 » dans le cours sur la vie de Paul, avec un départ d'Antioche vers 53 et 1 Corinthiens vers 54-55.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:19",
+  "ou": "cours 5, leçon 3",
+  "avant": "Ces trois années se placent environ de 52 à 55.",
+  "apres": "Ces trois années se placent environ de 53 à 56.",
+  "raison": "Le même séjour est placé « vers 53-56 » dans le cours sur la vie de Paul, avec un départ d'Antioche vers 53 et 1 Corinthiens vers 54-55.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 6",
+  "avant": "puis disparaît pendant près de dix ans dans sa région natale",
+  "apres": "puis disparaît pendant environ huit ans dans sa région natale",
+  "raison": "D'après les dates mêmes du cours (Jérusalem vers 37, Antioche vers 45), il s'agit d'environ huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 6",
+  "avant": "Il passe ensuite près de dix ans en Syrie et en Cilicie, années",
+  "apres": "Il passe ensuite environ huit ans en Syrie et en Cilicie, années",
+  "raison": "D'après les dates mêmes du cours (Jérusalem vers 37, Antioche vers 45), il s'agit d'environ huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 6",
+  "avant": "a d'abord connu près de dix ans d'obscurité",
+  "apres": "a d'abord connu environ huit ans d'obscurité",
+  "raison": "D'après les dates mêmes du cours (Jérusalem vers 37, Antioche vers 45), il s'agit d'environ huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 6",
+  "avant": "Il passe ensuite près de dix ans en Syrie et en Cilicie, jusqu'à",
+  "apres": "Il passe ensuite environ huit ans en Syrie et en Cilicie, jusqu'à",
+  "raison": "D'après les dates mêmes du cours (Jérusalem vers 37, Antioche vers 45), il s'agit d'environ huit ans.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:12",
+  "ou": "cours 4, leçon 6",
+  "avant": "menacé par ses voisins vers 735 avant Jésus-Christ",
+  "apres": "menacé par ses voisins vers 734 avant Jésus-Christ",
+  "raison": "Tous les autres cours placent la crise d'Achaz vers 734.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:12",
+  "ou": "cours 4, leçon 6",
+  "avant": "au roi Achaz vers 735 avant Jésus-Christ, menacé",
+  "apres": "au roi Achaz vers 734 avant Jésus-Christ, menacé",
+  "raison": "Tous les autres cours placent la crise d'Achaz vers 734.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:17",
+  "ou": "cours 3, leçon 16",
+  "avant": "<partie titre=\"Un chant à trois voix\">",
+  "apres": "<partie titre=\"Un chant en trois parties\">",
+  "raison": "Le chant a trois parties, mais deux voix seulement : Dieu, un « nous », puis Dieu de nouveau, comme le dit l'essentiel de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "cours:17",
+  "ou": "cours 3, leçon 16",
+  "avant": "<exercice nom=\"Les trois voix\"",
+  "apres": "<exercice nom=\"Les trois parties\"",
+  "raison": "Le chant a trois parties, mais deux voix seulement : Dieu, un « nous », puis Dieu de nouveau, comme le dit l'essentiel de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "diagramme:43-jesus-dans-l-histoire-et-ses-titres",
+  "ou": "25 décembre",
+  "avant": "Elle vient sans doute d'un calcul :",
+  "apres": "On l'explique souvent aujourd'hui par un calcul :",
+  "raison": "L'origine de la date est discutée : le calcul est une explication, non un fait établi.",
   "gravite": "léger",
   "n": 1
  }
