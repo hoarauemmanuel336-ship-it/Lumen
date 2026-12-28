@@ -28,6 +28,14 @@ Ce qu'Emmanuel a dit, et qui commande tout :
 
 Pour lancer des agents, une ligne suffit : « Lis en entier /home/claude/abreges/MANQUE.md et applique-la, en prenant tes initiations dans la file (trois au plus). Réponse finale : trois lignes au plus par initiation. » De même avec `RELIRE.md` (deux lignes) et `HUMANISER.md` (une ligne). Quand un agent s'arrête avant la fin, son initiation reste en `completer…` : la relire (`git log`, `git diff`), puis la remettre en `ouvert` dans `manque/file.json`.
 
+## Conduire le travail, au quotidien
+- Garder jusqu'à 32 agents en marche : à chaque agent qui finit, en relancer un. Environ un sur cinq en relecture (`RELIRE.md`), les autres à compléter (`MANQUE.md`) tant qu'il reste des `ouvert` ; puis tout le monde à la relecture, puis à humaniser.
+- Un agent dit dans son rapport ce qui mérite d'être relu de près : si `manque/<NOM>.relire.txt` n'existe pas, l'y mettre (`./noter.sh NOM "points"`). Le relecteur le lit.
+- Lire soi-même, de temps en temps, une leçon ajoutée : a-t-elle le ton des cours, explique-t-elle vraiment ?
+- Un désaccord entre deux cours se tranche d'après `corrections-par-cours/`, puis à la source, et le degré retenu s'écrit dans les `.note.txt` des initiations concernées. Tranché : l'impossibilité pour le Christ de pécher est « proche de la foi ».
+- `bash sauver-tout.sh` toutes les dix minutes environ. Un seul compte à la fois travaille sur la branche.
+- Parler à Emmanuel en langage courant, brièvement, sans noms de fichiers ; ne le déranger que pour une vraie décision.
+
 ## Installer
 Il faut l'accès au dépôt public `hoarauemmanuel336-ship-it/Lumen` (en écriture pour sauvegarder et envoyer) et au dépôt privé `relais-images` (les skills). Puis :
 ```

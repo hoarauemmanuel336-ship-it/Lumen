@@ -19,3 +19,13 @@
 - La métrique de la complainte, l'acrostiche triple, les poèmes sumériens.
 - Les listes de Pères et de conciles sur Baruch, les arguments de datation, la satire de la Lettre verset par verset.
 - Les scènes les plus dures du siège (Lm 4:10), dites sans être détaillées.
+
+## Relecture
+Corrigé :
+- Leçon 1 : Nabuchodonosor n'était pas encore roi à Karkémish (05, leçon 3) ; il le devient la même année.
+- Leçon 2 : le joug de fer annoncé en réponse à Hananya manquait (05, leçon 11).
+- Leçon 3 : « beaucoup pensent » au sujet des déportés (et non tous), date de la lettre « sans doute vers 594 » (05, leçons 4 et 12) ; « six siècles » avant l'Apocalypse retiré, chiffre faux et absent du cours ; exercice 1 accordé à l'objectif.
+- Leçon 5 : droit de rachat et prière de Jérémie après l'achat du champ, « y a-t-il rien qui me soit impossible ? » (05, leçon 15) ; Rama située.
+- Leçon 6 : le deuxième poème était le seul sans explication, il en a une (06, leçon 5) ; le « comme » de « comme un ennemi » expliqué ; une balise en trop ôtée.
+Vérifié sans changement : la leçon 3 entière, « Reine du ciel », Lamentations 3:38, la Loi nouvelle de saint Thomas, Florence et Trente. Aucune des erreurs corrigées dans les cours n'est revenue.
+À trancher : rien.

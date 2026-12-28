@@ -2,7 +2,7 @@
 
 L'initiation couvre sept cours (75 leçons) en six leçons. Le dernier cours, la famille, tient en une seule partie ; la préparation, la célébration et les mariages mixtes, en deux paragraphes.
 
-## À ajouter
+## Ajouté
 - Le mariage chez tous les peuples, la loi naturelle, l'antériorité sur l'État, l'homme et la femme : la question d'ouverture de la leçon 1 (« chaque société fabrique le mariage ») restait sans réponse. Leçon 1, partie nouvelle (cours 1, leçon 12 ; cours 88/08, leçon 12).
 - Sens du sommeil et de la côte, « Soyez féconds » bénédiction avant d'être ordre, convoitise, Lamek, ce que la Loi limite et pourquoi elle n'interdit pas. Leçon 1 (cours 1, leçons 3, 5, 6, 7, 8).
 - Le Cantique et Tobie, montrés par le diagramme, absents. Leçon 1, partie nouvelle (cours 1, leçons 10 et 11).

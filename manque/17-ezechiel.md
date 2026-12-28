@@ -19,3 +19,13 @@
 - Liste entière des mesures, des fêtes et des parts des tribus : le sens du plan suffit.
 - Identifications savantes de Gog (Gygès), scène du banquet des oiseaux : cas secondaires.
 - Répartitions des symboles des évangélistes chez saint Irénée et saint Augustin, inventaire des œuvres d'art : une phrase.
+
+## Relecture
+Lue en entier, comparée au cours 17/08 (les vingt et une leçons), au diagramme et au plan. Aucune des erreurs de `corrections-par-cours/17.txt` n'y est revenue.
+- Leçon 7 : « pour toujours » était dit « nouveau » au chapitre 43 ; le chapitre 37, cité leçon 6, le disait déjà. Corrigé.
+- Leçon 4 : « Dieu ne se fait pas connaître en écrasant son peuple » contredisait la partie d'avant (connu d'abord par le jugement). Réécrit ; ajout des nations qui sauront et de la mission de l'Église.
+- Leçon 6 : saint Augustin ne pouvait écarter « ces lectures » (Mongols, Russie) : « ce genre de lecture », avec sa propre explication. Ajout de la dernière épreuve (Catéchisme 675-677).
+- Leçon 5 : l'Alliance nouvelle n'était pas menée jusqu'à la Cène, ni l'Esprit promis jusqu'à la Pentecôte. Ajouté. Mot clé : la nouvelle Alliance n'est plus dite « à la place » de la première.
+- Leçon 8 : le Vidi aquam était donné comme entier ; les Pères n'ont pas « chacun » leur répartition ; Catéchisme 1225 ajouté.
+- Leçon 1 : d'où vient le titre de Fils de l'homme que Jésus se donne.
+- À trancher : le sous-titre du cours finit toujours par « en abrégé », comme dans toutes les autres. La mort de la femme du prophète (leçon 2) peut troubler un lecteur ; le cours n'en dit pas plus.

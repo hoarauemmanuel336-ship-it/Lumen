@@ -30,3 +30,15 @@ Leçon du dimanche
 - Kardec, les sœurs Fox, Saül à Ein-Dor, la théosophie, Feuerbach, Nietzsche, Sartre, Marx : noms et histoire ; l'idée est donnée.
 - Le tétragramme dans la Bible grecque et la lettre de 2008, Sédécias, Saül et Jonathan, Jägerstätter, les prêtres réfractaires : seconds exemples.
 - Ignace, Pline, la Didachè, les années sabbatiques, la Mishna, les dix fêtes de précepte, Dies Domini : témoins et détails de plus.
+
+## Relecture
+Corrigé
+- Leçon 8 : « Le sabbat a été fait pour l'homme » était donné comme la réponse de Jésus à ceux qui lui reprochent ses guérisons ; c'est sa réponse sur les épis arrachés (Marc 2). Les deux scènes sont distinguées (06, leçon 3). La condition sur le travail du dimanche (ne pas en faire une habitude) est rétablie.
+- Leçon 2 : perdre la grâce demande aussi le consentement délibéré. Leçon 4 : Nicée II a « défini », non « enseigné ».
+- Leçon 6 : « trois formes principales » d'irréligion ; ce qui rend le sacrilège le plus grave, et la maladresse qui n'en est pas un ; le salut de ceux qui ignorent Dieu sans faute (Lumen gentium 16, 04, leçon 10).
+- Leçon 7 : le blasphème s'étend à l'Église, aux saints et aux choses sacrées.
+Ajouté
+- Leçon 4 : l'espérance, réduite à une ligne de tableau, a sa partie, deux mots clés et un exercice (03, leçon 3).
+- Leçon 5 : consulter « pour voir », le recours aux démons, un exercice sur la voyance et la magie. Leçon 7 : le serment qu'on doit refuser est maintenant éprouvé par un exercice. Leçon 8 : l'exercice 1 éprouve aussi ce que Jésus révèle du sabbat.
+Corrections du thème 84 (saint Charles Borromée) : sans objet, il n'est pas cité.
+À trancher : rien.
