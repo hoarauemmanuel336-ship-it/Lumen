@@ -51,3 +51,4 @@ posé : 01-la-revelation
 posé : 02-la-transmission-de-la-revelation
 posé : 03-l-autorite-de-l-enseignement
 posé : 04-la-foi
+posé : 05-les-symboles-de-foi
