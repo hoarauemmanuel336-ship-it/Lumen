@@ -100,7 +100,6 @@ FINI : 41-le-peche-originel
 FINI : 42-le-mystere-du-mal
 FINI : 44-l-incarnation
 FINI : 45-le-dogme-christologique
-FINI : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
 FINI : 47-les-debuts-et-le-royaume
 FINI : 47-les-paraboles-et-les-miracles
 FINI : 47-les-disciples-et-la-montee-vers-jerusalem
@@ -128,3 +127,4 @@ posé : 64-la-messe
 posé : 65-l-annee-liturgique
 FINI : 18-marc
 FINI : 43-jesus-dans-l-histoire-et-ses-titres
+FINI : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
