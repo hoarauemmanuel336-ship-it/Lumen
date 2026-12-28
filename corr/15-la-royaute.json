@@ -1,0 +1,218 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Obéir vaut mieux que sacrifier », l. 88",
+  "avant": "Il offre un sacrifice sans attendre Samuel, comme il en avait reçu l'ordre. Puis, vainqueur des Amalécites, il garde",
+  "apres": "Samuel lui avait ordonné de l'attendre pour le sacrifice ; le prophète tarde, et Saül l'offre sans lui. Puis, vainqueur des Amalécites, un peuple ennemi d'Israël depuis la sortie d'Égypte, il garde",
+  "raison": "La phrase resserrée dit deux choses à la fois : on peut lire que Saül avait reçu l'ordre de ne pas attendre. Elle laisse croire aussi qu'il n'a pas attendu du tout, alors qu'il a attendu sept jours. Les Amalécites ne sont présentés nulle part, et c'est contre eux que porte l'ordre terrible de l'encadré.",
+  "source": "1 Samuel 10:8 ; 13:8-13 ; 15:2 ; 05.txt l. 475 et 499",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Obéir vaut mieux que sacrifier », l. 89",
+  "avant": "Dieu le rejette comme roi.</p>",
+  "apres": "Dieu le rejette comme roi, même s'il garde le trône jusqu'à sa mort.</p>",
+  "raison": "Sans cette suite, le lecteur ne comprend pas pourquoi Saül rejeté règne encore, poursuit David et reste « l'oint du Seigneur » deux paragraphes plus loin.",
+  "source": "1 Samuel 15:26 ; 24:7 ; diagramme, notice de Saül (« Il garde pourtant le trône jusqu'à sa mort »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Dieu se repent-il ? », l. 94",
+  "avant": "Les Pères de l'Église et les théologiens l'ont précisé",
+  "apres": "Les Pères de l'Église, les grands auteurs chrétiens des premiers siècles, et les théologiens l'ont précisé",
+  "raison": "Premier emploi du terme, repris aux leçons 2 et 3 sans jamais être expliqué. Même explication que dans l'abrégé 13.",
+  "source": "CONSIGNE.md ; 05.txt l. 535",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Le berger qui attend », l. 97",
+  "avant": "Il choisit le plus jeune, David, qui garde les brebis.",
+  "apres": "Il choisit le plus jeune, David, qui garde les brebis, et l'Esprit du Seigneur vient sur lui.",
+  "raison": "L'abrégé dit que l'Esprit vient sur Saül, puis le quitte, et ne dit plus qu'il vient sur David. C'est le pivot du récit, dans le cours comme dans le diagramme.",
+  "source": "1 Samuel 16:13 ; 05.txt, leçon 10, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Le berger qui attend », l. 99",
+  "avant": "Le lendemain, Saül et ses fils meurent sur le mont Guilboa, et David les pleure",
+  "apres": "Le lendemain, Saül et trois de ses fils, dont Jonathan, meurent sur le mont Guilboa, et David les pleure",
+  "raison": "Un quatrième fils, Ishboshet, survit et règne sur le Nord pendant que David n'est roi que de Juda, ce que la leçon 3 suppose (« sept ans et demi plus tard »). Nommer Jonathan rend le deuil de David clair.",
+  "source": "1 Samuel 31:2 et 31:6 ; 2 Samuel 2:8-10 ; 05.txt l. 760",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Qui bâtira une maison à qui ? », l. 148",
+  "avant": "la touche pour la retenir et meurt : ce récit rude rappelle que la présence de Dieu est sainte et ne se traite pas comme une chose ordinaire.",
+  "apres": "la touche pour la retenir et meurt. Ce récit rude ne dit pas que Dieu punit une bonne intention. La Loi voulait que l'arche soit portée à l'épaule, sans qu'on y touche, et on l'avait mise sur un chariot : la présence de Dieu est sainte et ne se traite pas comme une chose ordinaire.",
+  "raison": "La coupe a fait tomber la nuance que le cours met en encadré, et la faute elle-même. Tel quel, le novice voit un homme tué pour avoir voulu bien faire.",
+  "source": "Nombres 4:15 et 7:9 ; 1 Chroniques 15:13-15 ; 05.txt l. 854 et 856",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Ce que le pardon laisse à porter », l. 162",
+  "avant": "La peste frappe. Il avoue, intercède pour les siens et achète",
+  "apres": "Il avoue sa faute, et la peste frappe le peuple. Il intercède alors pour les siens et achète",
+  "raison": "Ordre des faits renversé : David avoue avant que la peste vienne ; pendant la peste, il prie pour son peuple.",
+  "source": "2 Samuel 24:10, 24:15 et 24:17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, accroche, l. 271",
+  "avant": "a épousé une princesse de Phénicie, Jézabel, qui a apporté son dieu avec elle.",
+  "apres": "a épousé Jézabel, une princesse de Phénicie, sur la côte au nord d'Israël. Elle a apporté son dieu avec elle.",
+  "raison": "La Phénicie n'est située nulle part, alors que le « pays même de Baal » en dépend au paragraphe suivant.",
+  "source": "06.txt l. 176 et 377",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, encadré sur les prophètes de Baal, l. 277",
+  "avant": "le récit où deux ourses tuent de jeunes garçons",
+  "apres": "le récit où deux ourses déchirent de jeunes garçons",
+  "raison": "Le texte dit « déchirèrent », et le cours le suit ; il ne dit pas qu'ils moururent tous.",
+  "source": "2 Rois 2:24 ; 06.txt l. 579",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, repères, l. 342",
+  "avant": "la ville est prise, le Temple brûlé, le peuple déporté.",
+  "apres": "la ville est prise, le Temple brûlé, et une grande partie du peuple déportée.",
+  "raison": "Le livre dit qu'on laissa des pauvres du pays pour cultiver la terre.",
+  "source": "2 Rois 25:11-12 ; 06.txt l. 829 ; diagramme (« une grande partie du peuple »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Jérusalem brûle », l. 346",
+  "avant": "descendant de David, libre à la table d'un roi étranger.",
+  "apres": "descendant de David, sorti de prison et reçu à la table d'un roi étranger.",
+  "raison": "« Libre » va trop loin : Joachin reste à Babylone toute sa vie, parmi « les autres rois retenus avec lui ».",
+  "source": "2 Rois 25:27-30 ; 06.txt l. 840-841",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés, « Exil », l. 357",
+  "avant": "Séjour forcé des habitants de Juda à Babylone, après les déportations de 597 et de 587, jusqu'à l'édit de Cyrus en 538.",
+  "apres": "Séjour forcé d'une grande partie des habitants de Juda à Babylone, après les déportations de 597 et de 587, jusqu'en 538, quand Cyrus, roi de Perse, leur permet de rentrer.",
+  "raison": "Même précision que dans le repère. Cyrus et son édit ne sont présentés qu'à la leçon 7.",
+  "source": "2 Rois 25:12 ; 2 Chroniques 36:22-23",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, accroche, l. 390",
+  "avant": "Bethsabée a disparu de l'histoire de David, et le pire des rois se convertit.",
+  "apres": "La faute de David avec Bethsabée a disparu, et le pire des rois se convertit.",
+  "raison": "Bethsabée n'a pas disparu : les Chroniques la nomment parmi les femmes de David, comme mère de Salomon, sous la forme Bath-Shoua. C'est la faute qu'elles taisent, comme le dit bien le tableau.",
+  "source": "1 Chroniques 3:5 ; 07.txt l. 758",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 7, tableau, ligne « Il ajoute », l. 402",
+  "avant": "<td>Manassé meurt sans se convertir.</td>",
+  "apres": "<td>Rien sur une conversion de Manassé.</td>",
+  "raison": "Le livre des Rois se tait, il n'affirme pas que Manassé soit mort sans se convertir. Tel quel, le tableau fait des deux récits inspirés deux affirmations contraires, ce que la leçon veut justement écarter.",
+  "source": "2 Rois 21:16-18 ; 07.txt l. 607 et 611 (« sans un mot de repentir »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, « Le trône de David », l. 464",
+  "avant": "Les prophètes annoncent un nouveau David. Isaïe compare",
+  "apres": "Avant la chute déjà, puis pendant l'exil, les prophètes annoncent un nouveau David. Isaïe compare",
+  "raison": "Placée après « Quand il n'y a plus de roi », la phrase fait croire qu'Isaïe parle après 587, alors qu'il vit au temps d'Ézékias.",
+  "source": "Isaïe 1:1 ; diagramme (« les prophètes, avant et pendant l'exil »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, « Anne, l'arche et Marie », l. 473",
+  "avant": "et David, effrayé, s'était demandé",
+  "apres": "et David, effrayé par la mort d'Ouzza, s'était demandé",
+  "raison": "La frayeur de David n'a plus de cause dans le texte resserré.",
+  "source": "2 Samuel 6:7-9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 8, corrigé 3, l. 502",
+  "avant": "En se disant plus que Salomon, il ajoute que la Sagesse de Dieu est devant eux :",
+  "apres": "Ailleurs, à ceux qui réclament un signe, il se dit plus que Salomon : la Sagesse de Dieu est devant eux, et ils ne l'écoutent pas ;",
+  "raison": "Le corrigé soude deux scènes : la phrase sur Salomon n'est pas dite aux habitants de Nazareth, mais aux scribes et aux pharisiens qui demandent un signe. La leçon elle-même les distingue.",
+  "source": "Luc 4:25-29 ; Matthieu 12:38-42 ; 06.txt, leçon 20",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le Temple, étiquette de la grande salle (l. 1040)",
+  "avant": "<div class=\"tp-k\">vingt mètres</div>",
+  "apres": "<div class=\"tp-k\">dix-huit mètres</div>",
+  "raison": "La coudée vaut environ quarante-cinq centimètres, dans le cours et dans la phrase d'ouverture du même diagramme (vingt-sept mètres sur neuf). Ces étiquettes comptent une coudée de cinquante centimètres.",
+  "source": "1 Rois 6:2, 6:17 et 6:20 ; 06.txt l. 182 à 189 et 211",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le Temple, étiquette du Saint des saints (l. 1041)",
+  "avant": "<div class=\"tp-k\">un cube de dix mètres</div>",
+  "apres": "<div class=\"tp-k\">un cube de neuf mètres</div>",
+  "raison": "La coudée vaut environ quarante-cinq centimètres, dans le cours et dans la phrase d'ouverture du même diagramme (vingt-sept mètres sur neuf). Ces étiquettes comptent une coudée de cinquante centimètres.",
+  "source": "1 Rois 6:2, 6:17 et 6:20 ; 06.txt l. 182 à 189 et 211",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le Temple, échelle sous le plan (l. 1044)",
+  "avant": "la maison : 30 m sur 10, sans le vestibule",
+  "apres": "la maison : 27 m sur 9, sans le vestibule",
+  "raison": "La coudée vaut environ quarante-cinq centimètres, dans le cours et dans la phrase d'ouverture du même diagramme (vingt-sept mètres sur neuf). Ces étiquettes comptent une coudée de cinquante centimètres.",
+  "source": "1 Rois 6:2, 6:17 et 6:20 ; 06.txt l. 182 à 189 et 211",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "le Temple, explication du Saint des saints (l. 1063)",
+  "avant": "Le Saint des saints, au fond, est un cube parfait de dix mètres.",
+  "apres": "Le Saint des saints, au fond, est un cube parfait de neuf mètres.",
+  "raison": "La coudée vaut environ quarante-cinq centimètres, dans le cours et dans la phrase d'ouverture du même diagramme (vingt-sept mètres sur neuf). Ces étiquettes comptent une coudée de cinquante centimètres.",
+  "source": "1 Rois 6:2, 6:17 et 6:20 ; 06.txt l. 182 à 189 et 211",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 7, « Le droit du roi »",
+  "avant": "soumis à la loi qu’il copiera et lira tous les jours de sa vie",
+  "apres": "soumis à la Loi qu’il copiera et lira tous les jours de sa vie",
+  "raison": "C'est la Loi de Moïse, que le verset résumé écrit avec une majuscule.",
+  "source": "Deutéronome 17:18-19 ; documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 7, tableau du droit du roi",
+  "avant": "il lira la loi tous les jours.",
+  "apres": "il lira la Loi tous les jours.",
+  "raison": "Même raison.",
+  "source": "Deutéronome 17:18-19",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:15",
+  "ou": "cours 7, leçon 8, L'essentiel",
+  "avant": "Son Alliance avec les rois d’Israël lui vaut",
+  "apres": "Son alliance avec les rois d’Israël lui vaut",
+  "raison": "Il s'agit d'un pacte politique ; la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "source": "2 Chroniques 19:2 et 20:35-37 ; documentation/cours.md, même section",
+  "gravite": "léger"
+ }
+]
