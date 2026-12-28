@@ -1,0 +1,137 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, partie 3, attention",
+  "avant": "Les Trois ne sont pas un seul Dieu parce qu'ils seraient très unis, comme le sont une famille ou un peuple.",
+  "apres": "Si les Trois sont un seul Dieu, ce n'est pas parce qu'ils seraient très unis, comme le sont une famille ou un peuple.",
+  "raison": "La phrase commence par « Les Trois ne sont pas un seul Dieu » : un novice peut y lire la négation de la foi avant d'arriver à « parce que ».",
+  "source": "Cours 6, leçon 10 ; Latran IV (1215)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie 4, premier paragraphe",
+  "avant": "Deux processions donnent ainsi quatre relations.</p>",
+  "apres": "Deux processions donnent ainsi quatre relations. L'image s'arrête là : les deux sens d'une route ne sont que deux façons de la prendre, alors que celui qui engendre et celui qui est engendré sont réellement distincts.</p>",
+  "raison": "Sans sa limite, l'image de la route fait des relations deux points de vue sur une même réalité, ce qui mène au modalisme. Le cours pose expressément cette limite.",
+  "source": "Cours 4, leçon 11, attention et corrigé « Le chemin de Thèbes »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie 4, premier paragraphe",
+  "avant": "On peut donc venir d'un autre et avoir sa nature sans être son enfant. L'Esprit n'est pas engendré : il procède.",
+  "apres": "L'exemple ne dit pas comment vient l'Esprit. Il montre seulement qu'on peut venir d'un autre et avoir sa nature sans être son enfant. L'Esprit n'est pas engendré : il procède.",
+  "raison": "La limite de l'exemple d'Ève manque : il défait l'argument, il ne décrit pas la procession de l'Esprit.",
+  "source": "Cours 3, leçon 7, exemple et corrigé « Ève et Seth » (Grégoire de Nazianze, Discours 31, 8 et 11)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie 3, deuxième paragraphe",
+  "avant": "l'Esprit Saint comme l'élan de celui qui aime. L'Écriture relie",
+  "apres": "l'Esprit Saint comme l'élan de celui qui aime. En nous, cet élan passe et n'est pas quelqu'un ; en Dieu, il est une Personne. L'Écriture relie",
+  "raison": "La leçon donne la limite de la comparaison pour la parole, non pour l'amour : l'Esprit pourrait passer pour un simple élan de Dieu.",
+  "source": "Cours 12, leçon 5 : en Dieu, « l'Amour est quelqu'un »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, partie 3, définition",
+  "avant": "une relation qui existe par elle-même, au lieu de s'ajouter à quelqu'un. Saint Thomas",
+  "apres": "une relation qui existe par elle-même, au lieu de s'ajouter à quelqu'un, parce qu'elle est Dieu même. Saint Thomas",
+  "raison": "La raison qui fait subsister la relation manque à la définition : son être est l'être même de Dieu. Sans elle, la formule paraît arbitraire et l'unité de nature en sort.",
+  "source": "Cours 4, leçon 4, définition (Somme théologique I, q. 28, a. 2 ; q. 29, a. 4)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés",
+  "avant": "Relation qui existe par elle-même, au lieu de s'ajouter à quelqu'un ; définition",
+  "apres": "Relation qui existe par elle-même, au lieu de s'ajouter à quelqu'un, parce qu'elle est Dieu même ; définition",
+  "raison": "Même correction que dans la définition.",
+  "source": "Cours 4, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2",
+  "avant": "La spiration active est réelle, mais une relation ne fait une Personne distincte que si elle s'oppose à ce qu'ont les autres. Or on peut être Père et spirer l'Esprit, être Fils et le spirer. Elle appartient donc aux deux, et l'on s'arrête à trois.",
+  "apres": "La spiration active est réelle, mais elle ne s'oppose ni à la paternité ni à la filiation : on peut être Père et spirer l'Esprit, être Fils et le spirer. Elle appartient donc aux deux, au lieu de faire une Personne de plus, et l'on s'arrête à trois.",
+  "raison": "La règle telle qu'elle est dite se retourne : la spiration active s'oppose bien à ce qu'a l'Esprit, la spiration passive (le tableau de la leçon le dit). Ce qui compte est qu'elle ne s'oppose ni à la paternité ni à la filiation.",
+  "source": "Cours 4, leçon 9 (Somme théologique I, q. 30, a. 2)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 4, à retenir",
+  "avant": "Ce qui est propre à une Personne n'est qu'à elle, et tient toujours à son origine. Ce qu'on lui approprie appartient aux Trois.",
+  "apres": "Ce qui distingue une Personne des deux autres n'est qu'à elle, et tient à l'origine : engendrer, être engendré, procéder. Ce qu'on lui approprie appartient aux Trois.",
+  "raison": "Contradiction avec l'encadré voisin et le corrigé 3 : l'Incarnation est propre au Fils sans être ce qui le distingue de toute éternité.",
+  "source": "Cours 5, leçon 1 ; Catéchisme 254-255, 258",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3",
+  "avant": "mais le Fils seul s'est fait homme et est mort sur la croix : cela lui est propre.",
+  "apres": "mais le Fils seul s'est fait homme et est mort sur la croix : cela n'appartient qu'à lui.",
+  "raison": "« Propre » vient d'être réservé à ce qui tient à l'origine éternelle.",
+  "source": "Cours 5, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, partie 5, premier paragraphe",
+  "avant": "{Galates 4:6|l’Esprit de son Fils}. L'Église catholique",
+  "apres": "{Galates 4:6|l’Esprit de son Fils}. C'est encore Jésus qui l'envoie d'auprès du Père, et une Personne divine n'est envoyée que par celle dont elle vient. L'Église catholique",
+  "raison": "La leçon 1 pose cette règle à propos de « je vous enverrai », où Jésus envoie l'Esprit, sans jamais en tirer la conséquence : le lecteur attentif reste avec une difficulté, alors que c'est un des appuis de la doctrine.",
+  "source": "Cours 3, leçon 3, tableau des envois",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1, énoncé",
+  "avant": "Dans Jean 15:26, Jésus dit de l'Esprit « je vous enverrai » et « qui procède du Père ». Que dit chacun des deux verbes ? Pourquoi l'Église passe-t-elle du premier au second ?",
+  "apres": "Jésus dit de lui-même « je suis sorti du Père » et « je suis venu dans le monde ». Il dit de l'Esprit « je vous enverrai » et « qui procède du Père ». Dans chaque cas, qu'est-ce qui dit l'envoi, et qu'est-ce qui dit l'origine ? Pourquoi l'Église passe-t-elle de l'un à l'autre ?",
+  "raison": "L'objectif et le « Je sais » portent sur le Fils et l'Esprit ; l'exercice n'éprouvait que l'Esprit.",
+  "source": "Cours 3, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": "<p>« Je vous enverrai » est au futur : c'est la mission, l'envoi de l'Esprit aux disciples. « Qui procède » est un présent sans date : l'Église y lit l'origine éternelle de l'Esprit.",
+  "apres": "<p>« Je suis venu dans le monde » dit l'envoi du Fils ; « je suis sorti du Père » dit de qui il vient. Pour l'Esprit, « je vous enverrai » est au futur : c'est la mission, l'envoi aux disciples. « Qui procède » est un présent sans date : l'Église y lit son origine éternelle.",
+  "raison": "Le corrigé suit l'énoncé élargi au Fils.",
+  "source": "Cours 3, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, énoncé",
+  "avant": "Répondez avec deux des trois raisons de saint Thomas, dans vos mots.",
+  "apres": "Répondez avec deux des trois raisons de saint Thomas, dans vos mots, puis dites ce qu'il en est de l'Esprit Saint.",
+  "raison": "L'objectif porte sur chaque Personne dans les deux autres ; l'exercice laissait l'Esprit de côté.",
+  "source": "Cours 6, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1",
+  "avant": "La troisième raison est la relation : le Père n'est Père que tourné vers son Fils.",
+  "apres": "La troisième raison est la relation : le Père n'est Père que tourné vers son Fils. L'Esprit, lui aussi, a reçu toute la divinité et demeure dans le Père et le Fils dont il vient : il est en eux, et eux en lui.",
+  "raison": "Le corrigé suit l'énoncé complété.",
+  "source": "Cours 6, leçons 5 et 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3",
+  "avant": "Dieu se connaît et il aime, lui aussi. Mais sa Parole et son Amour sont quelqu'un : son Fils et l'Esprit Saint.",
+  "apres": "Dieu le Père se connaît et il aime, lui aussi, depuis toujours. Mais sa Parole est quelqu'un, son Fils, et son Amour est quelqu'un, l'Esprit Saint.",
+  "raison": "« Sont quelqu'un », au singulier, peut faire de la Parole et de l'Amour une seule Personne ; et « Dieu » tout court, placé avant le Fils et l'Esprit, laisse croire qu'ils viennent après Dieu.",
+  "source": "Cours 12, leçon 5 ; Catéchisme 254",
+  "gravite": "important"
+ }
+]

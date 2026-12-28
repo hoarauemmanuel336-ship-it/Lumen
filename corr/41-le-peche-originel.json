@@ -1,0 +1,146 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un premier père, et les sciences » (ligne 250)",
+  "avant": "commis par un seul Adam et transmis à tous par la naissance. Depuis, la génétique",
+  "apres": "commis par un seul Adam et transmis à tous par la naissance. Ce n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré. Depuis, la génétique",
+  "raison": "Le degré d'autorité manque : le lecteur peut y voir un dogme, ou une consigne de 1950 que la génétique aurait rendue caduque. L'abrégé 38 le dit en ces termes.",
+  "source": "Humani generis 37 ; cours 38/08.txt lignes 859 et 890 ; 38-la-creation, ligne 408",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3 (ligne 283)",
+  "avant": "pour cette raison, Pie XII a dit que les fidèles ne pouvaient pas adopter le polygénisme.",
+  "apres": "pour cette raison, Pie XII a déclaré que les fidèles ne peuvent pas adopter le polygénisme, et cet enseignement n'a pas été retiré.",
+  "raison": "L'imparfait laisse croire que la règle a cessé de valoir.",
+  "source": "Humani generis 37 ; cours 38/08.txt ligne 890",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, encadré sur eph' hô (ligne 234)",
+  "avant": "Cette traduction est discutable. La doctrine s'appuie",
+  "apres": "Cette traduction est discutable, mais l'Église comprend bien que tous les hommes sont impliqués dans le péché d'Adam (<i>Catéchisme</i>, n. 402). La doctrine s'appuie",
+  "raison": "Tel quel, « du fait que tous ont péché » se lit des seuls péchés personnels, et l'encadré semble donner raison à l'objection. Le cours distingue la question de grammaire et la question de doctrine : de quel péché parle « tous ont péché » ?",
+  "source": "Cours 4, leçon 2 (04.txt lignes 179-187) ; CEC 402 et 404 ; Trente, session V, canon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, enfants morts sans baptême (ligne 186)",
+  "avant": "Au Moyen Âge, des théologiens ont imaginé pour eux les limbes, un bonheur naturel sans la vision de Dieu. Ces opinions n'ont jamais été définies, et le <i>Catéchisme</i> ne parle pas des limbes. L'espérance dont parle le <i>Catéchisme</i> n'est pas une certitude, et l'Église demande de ne pas tarder à baptiser les tout-petits. Des parents en deuil peuvent s'y appuyer.",
+  "apres": "Au Moyen Âge, des théologiens ont parlé pour eux des limbes, un bonheur naturel sans la vision de Dieu. On l'a longtemps enseigné, mais l'Église n'en a jamais fait une vérité de foi, et le <i>Catéchisme</i> n'en parle pas. L'espérance qu'il propose n'est pas une certitude ; des parents en deuil peuvent pourtant s'y appuyer. L'Église demande aussi de ne pas tarder à baptiser les tout-petits (n. 1250).",
+  "raison": "« Imaginé » fait des limbes une fantaisie de quelques auteurs, alors que ce fut l'enseignement commun jusqu'au milieu du XXe siècle, sans être une vérité de foi. De plus, « s'y appuyer » était séparé de l'espérance par la demande de baptiser vite ; cette demande reçoit son numéro.",
+  "source": "Commission théologique internationale, L'espérance du salut pour les enfants qui meurent sans baptême (2007), n. 26 et 41 ; CEC 1250 et 1261 ; 26-les-combats, ligne 189",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 (ligne 209)",
+  "avant": "« Ce qu'on t'a dit n'est pas l'enseignement de l'Église. Les limbes étaient une idée de théologiens, et l'Église ne l'a jamais définie. Elle confie ton enfant",
+  "apres": "« On l'a longtemps enseigné, mais ce n'est pas une vérité de foi. Les limbes étaient une explication de théologiens, et l'Église ne l'a jamais définie. Elle confie ton enfant",
+  "raison": "Dire à cette mère que ce n'était pas enseigné est inexact : elle l'a peut-être appris au catéchisme. La réponse vraie console autant.",
+  "source": "Commission théologique internationale (2007), n. 26 ; CEC 1261",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés, « Limbes » (ligne 199)",
+  "avant": "sans la vision de Dieu, imaginé pour les enfants morts sans baptême. Cette opinion n'a jamais été définie par l'Église.",
+  "apres": "sans la vision de Dieu, que des théologiens ont proposé pour les enfants morts sans baptême. Longtemps enseignée, cette opinion n'a jamais été définie par l'Église.",
+  "raison": "Même correction qu'à la ligne 186.",
+  "source": "Commission théologique internationale (2007), n. 26 et 41",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, déclaration de 1999 (ligne 335)",
+  "avant": "et qu'il doit lutter toute sa vie ; chacun garde, sur le nom à donner à cette inclination, sa manière de parler.",
+  "apres": "et qu'il doit lutter toute sa vie. Le nom à donner à cette inclination les sépare encore : un vrai péché, mais qui ne règne plus, pour les luthériens ; pour les catholiques, avec Trente, un désordre contraire au dessein de Dieu, et non un péché au sens propre.",
+  "raison": "« Sa manière de parler » réduit l'écart à une question de mots et laisse croire que la doctrine de Trente n'est plus tenue. Le cours donne les deux positions et précise que Trente reste l'enseignement de l'Église.",
+  "source": "Cours 6, leçon 10 (06.txt lignes 923-927) ; Déclaration commune, n. 28-30",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, question (ligne 356)",
+  "avant": "il faut le briser. » Que leur manque-t-il à chacun ?",
+  "apres": "il faut le briser. » Que leur manque-t-il à chacun ? Dites d'abord ce que le péché a ôté à l'homme, et ce qu'il a seulement blessé.",
+  "raison": "L'objectif et le « Je sais… » portent sur ce qui est ôté et ce qui est blessé ; la question ne le demandait pas.",
+  "source": "CONSIGNE.md ; leçon 5, objectif 1",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 1, corrigé (ligne 357)",
+  "avant": "<corrige><p>Le premier oublie la blessure :",
+  "apres": "<corrige><p>Le péché a ôté à l'homme la grâce et les dons ajoutés à sa nature ; il a blessé, sans les détruire, la raison, la volonté et les désirs. Le premier parent oublie la blessure :",
+  "raison": "Le corrigé ne disait pas ce qui a été ôté.",
+  "source": "Cours 5, leçon 4 ; CEC 405",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1 (ligne 134)",
+  "avant": "L'harmonie de l'homme venait de son amitié avec Dieu.",
+  "apres": "L'harmonie de l'homme, la justice originelle, venait de son amitié avec Dieu, la sainteté originelle.",
+  "raison": "L'objectif « ce que l'homme avait reçu » tient dans ces deux termes, que le corrigé ne nommait pas.",
+  "source": "CEC 375-376 et 404 ; cours 3, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Tant de malheurs pour un fruit ? » (ligne 48)",
+  "avant": "Et il l'a fait en pleine lumière, sans ignorance ni faiblesse pour l'excuser.",
+  "apres": "Et il l'a fait en connaissant le commandement et ses suites, sans qu'aucune faiblesse l'excuse.",
+  "raison": "« Sans ignorance » contredit en apparence « La femme a été trompée », quelques lignes plus haut. Le cours précise ce qu'ils savaient : le commandement et ses suites.",
+  "source": "Cours 2, leçons 6 et 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, encadré (ligne 31)",
+  "avant": "la tradition a toujours lu ce récit comme le miroir de nos péchés.",
+  "apres": "la tradition lit aussi ce récit comme le miroir de nos péchés.",
+  "raison": "« Toujours » est plus fort que le cours, qui parle d'une lecture traditionnelle.",
+  "source": "Cours 2, leçon 9, encadré Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, repère « Début des années 250 » (ligne 240)",
+  "avant": "écrit avec soixante-six évêques qu'on peut",
+  "apres": "écrit au nom de soixante-six évêques qu'on peut",
+  "raison": "Accord avec le cours et le diagramme : la lettre donne la décision d'un synode de soixante-six évêques.",
+  "source": "Cours 7, leçon 3 (07.txt lignes 244 et 313) ; Cyprien, Lettre 64",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « La tête et le talon » (ligne 388)",
+  "avant": "et la reprend ainsi de son côté.",
+  "apres": "et reprend ainsi la femme de son côté.",
+  "raison": "« La » renvoie grammaticalement à l'hostilité.",
+  "source": "Cours 8, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:41",
+  "ou": "cours 3, leçon 5, encadré Attention",
+  "avant": "des dix-huit hommes tués par la chute d’une tour",
+  "apres": "des dix-huit personnes tuées par la chute d’une tour",
+  "raison": "Accord avec la Chérubin : « ces dix-huit personnes sur qui la tour de Siloé est tombée ». Erreur relevée par le rédacteur, confirmée.",
+  "source": "Luc 13:4 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:41",
+  "ou": "cours 2, leçon 10, « Une faute commise par un premier père »",
+  "avant": "transmis à tous par la génération, se trouve en chacun comme lui étant propre.",
+  "apres": "transmis à tous par la génération, se trouve en chacun comme lui étant propre. Ce n’est pas une définition de foi, mais un enseignement ferme, qui n’a pas été retiré.",
+  "raison": "Le cours donne la règle sans son degré d'autorité, que le cours du thème 38 précise.",
+  "source": "Humani generis 37 ; cours 38/08.txt lignes 859 et 890",
+  "gravite": "léger"
+ }
+]

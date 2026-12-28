@@ -1,0 +1,476 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, deux siècles de recherche",
+  "avant": "comme l'impossibilité du miracle. Dans son livre",
+  "apres": "comme l'impossibilité du miracle. Elle affirme sans hésiter que les quatre Évangiles sont historiques, et qu'ils transmettent fidèlement ce que Jésus a réellement fait et enseigné (concile Vatican II, <i>Dei Verbum</i> 19). Dans son livre",
+  "raison": "L'abrégé expose deux siècles de doute sur les Évangiles sans dire nulle part ce que l'Église enseigne fermement de leur historicité ; le lecteur ne trouve en réponse qu'un livre personnel de Benoît XVI.",
+  "source": "Dei Verbum 19 ; 04.txt, leçon 9, À retenir ; diagramme, « Dei Verbum 19 »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, essentiel, 4e point",
+  "avant": "<li>Schweitzer a montré que les auteurs des vies de Jésus y retrouvaient leur propre idéal.</li>",
+  "apres": "<li>L'Église enseigne que les quatre Évangiles transmettent fidèlement ce que Jésus a réellement fait et enseigné.</li>",
+  "raison": "L'enseignement ferme de l'Église passe avant le bilan de Schweitzer, qui reste dans le corps de la leçon.",
+  "source": "Dei Verbum 19 ; 04.txt, leçon 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mourir sous Ponce Pilate",
+  "avant": "les astronomes peuvent chercher les années où le 14 Nisan tombait un vendredi. Sous Pilate, et une fois écartée l'an 27, trop précoce, il reste deux dates.",
+  "apres": "les astronomes peuvent chercher les années où le 14 Nisan, le jour de sa mort selon Jean, tombait un vendredi. Sous Pilate, et une fois écarté l'an 27, trop précoce, il reste deux dates.",
+  "raison": "Condition perdue : les deux dates ne valent que si Jésus est mort un 14 Nisan, comme chez Jean. La partie suivante dit que les trois autres Évangiles placent la mort le 15, sans que le lecteur puisse faire le lien. Et « an » est masculin.",
+  "source": "03.txt, leçon 6, lignes 494 à 496 et 508",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, ce que l'Église tient",
+  "avant": "Le <i>Catéchisme</i> donne deux repères : Jésus a appris et grandi comme nous (n. 472), et il avait de son Père une connaissance intime et immédiate (n. 473). La manière dont ces deux vérités s'accordent est laissée aux théologiens.",
+  "apres": "Le <i>Catéchisme</i> donne trois repères : Jésus a appris et grandi comme nous (n. 472), il avait de son Père une connaissance intime et immédiate (n. 473), et son intelligence d'homme, unie au Fils éternel, connaissait pleinement les desseins de Dieu qu'il venait révéler (n. 474). La manière dont ces vérités s'accordent est laissée aux théologiens.",
+  "raison": "Le n. 474 manque dans la leçon même qui traite la question, alors que les abrégés 44 et 45 le donnent : l'intelligence humaine de Jésus n'ignorait rien de sa mission. Sans lui, « a appris et grandi » peut faire croire qu'il l'a découverte peu à peu.",
+  "source": "Catéchisme 472 à 474 ; 05.txt, ligne 185 ; abrégés 44 (leçon sur le Fils devenu homme) et 45 (tableau des degrés)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, ce que les témoins établissent ensemble",
+  "avant": "et ils ne peuvent établir ni sa Résurrection ni sa divinité.</p>\n<retenir>",
+  "apres": "et ils ne peuvent établir ni sa Résurrection ni sa divinité. Pour le reste, l'historien se tourne vers les sources chrétiennes : les lettres de Paul, écrites à partir de l'an 50 environ, puis les quatre Évangiles, écrits du vivant des témoins ou de leurs auditeurs.</p>\n<retenir>",
+  "raison": "La leçon s'ouvre sur la crainte que les disciples aient « tout arrangé », et rien ne dit ensuite que les écrits chrétiens sont les sources principales, ni qu'ils sont proches des faits. C'est tout le cours 2 et un bloc entier du diagramme.",
+  "source": "02.txt, leçon 1 (À retenir) et leçon 6 (À retenir)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, ce que l'histoire ne peut ni prouver ni exclure",
+  "avant": "L'historien peut établir que Jésus est mort en croix et que ses disciples l'ont bientôt proclamé ressuscité.",
+  "apres": "L'historien peut établir que Jésus est mort en croix et que ses disciples l'ont proclamé ressuscité dès les premières années. Paul cite une formule qu'il a reçue, sans doute au plus tard vers 35-37, et qui dit déjà : {1 Corinthiens 15:4|il est ressuscité le troisième jour, conformément aux Écritures}.",
+  "raison": "« Bientôt » reste vague ; la formule de foi reçue par Paul est la pièce la plus forte du dossier et un point du diagramme. Elle répond aussi à l'idée d'une foi tardive (leçon 6 et bilan).",
+  "source": "02.txt, leçon 2 ; diagramme, « Le credo de 1 Corinthiens 15 »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau des critères, embarras",
+  "avant": "Ainsi le baptême de Jésus par Jean, un baptême pour le pardon des péchés.",
+  "apres": "Ainsi le baptême de Jésus par Jean : on y venait pour le pardon des péchés, et ils proclamaient Jésus sans péché.",
+  "raison": "Un novice ne voit pas où est la gêne.",
+  "source": "05.txt, leçon 2, ligne 130, et leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, six faits",
+  "avant": "des guérisons et des exorcismes reconnus même par ses adversaires,",
+  "apres": "des actes tenus même par ses adversaires pour des guérisons et des exorcismes,",
+  "raison": "Nuance perdue : l'historien établit des actes tenus pour des miracles, non le miracle lui-même.",
+  "source": "05.txt, leçon 7 (réponse de Meier et À retenir)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, deux siècles de recherche",
+  "avant": "menée d'abord par des savants protestants allemands",
+  "apres": "menée surtout par des savants allemands de milieu protestant",
+  "raison": "Reimarus, le premier, est déiste et rejette la révélation ; le cours dit « beaucoup », non « d'abord ».",
+  "source": "04.txt, leçons 1 et 2 ; diagramme, « Les chercheurs »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Quirinius",
+  "avant": "Plusieurs solutions sont proposées, aucune n'est démontrée, et l'Église n'en impose pas.",
+  "apres": "Plusieurs solutions sont proposées, aucune n'est démontrée. L'Église tient que l'Écriture enseigne sans erreur la vérité que Dieu y a mise pour notre salut, et elle n'impose aucune de ces solutions.",
+  "raison": "Le cours distingue ce qui est de foi (l'Écriture sans erreur) et ce qui est libre (le choix d'une solution) ; seul le second restait.",
+  "source": "03.txt, leçon 3, À retenir ; Dei Verbum 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "Jean n'a pas pour autant inventé sa date : la solution la plus suivie la tient pour historique.",
+  "apres": "On n'en conclut pas forcément que Jean a déplacé la date : la solution la plus suivie la tient pour historique.",
+  "raison": "Trop affirmatif : l'abrégé 21-le-culte dit que certains pensent que Jean a déplacé le jour pour en montrer le sens, et l'Église n'a pas tranché.",
+  "source": "21-le-culte, leçon 5 ; 03.txt, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Fils de Dieu",
+  "avant": "sans jamais se ranger avec ses disciples sous un même « notre Père ».",
+  "apres": "sans jamais se ranger avec ses disciples sous un même « notre Père » : la prière qui commence ainsi, il la leur donne à dire.",
+  "raison": "Tout lecteur pense aussitôt à la prière du Notre Père ; sans cette précision, la phrase paraît fausse.",
+  "source": "Catéchisme 443 ; 08.txt, leçon 3, lignes 225-226",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, Marana tha",
+  "avant": "À la fin d'une lettre écrite en grec, vers 54, Paul",
+  "apres": "À la fin d'une lettre écrite en grec, vers 54-55, Paul",
+  "raison": "Même date que dans l'abrégé des épîtres aux Corinthiens et dans le cours 2.",
+  "source": "19-les-epitres-aux-corinthiens ; 02.txt, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, thèse mythiste, 1er argument",
+  "avant": "Pilate lui-même n'est connu que par une inscription et quelques auteurs.",
+  "apres": "Pilate lui-même n'est nommé que par une inscription sûre et quelques auteurs.",
+  "raison": "On connaît aussi les monnaies qu'il a frappées, qui ne portent pas son nom.",
+  "source": "02.txt, leçon 11, lignes 918 et 924",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, le roi, le prêtre, le prophète (coupe)",
+  "avant": "<p>Une page de l'Apocalypse montre comment ces titres se corrigent l'un l'autre. On annonce à Jean un vainqueur, {Apocalypse 5:5|le lion de la tribu de Juda}. Il regarde, et il voit {Apocalypse 5:6|un Agneau debout, comme immolé}. Le roi promis a vaincu en se laissant immoler, et s'il est debout, c'est qu'il est ressuscité. Le ciel rend à cet Agneau la même louange qu'à Dieu.</p>\n",
+  "apres": "",
+  "raison": "Coupe : sujet entier, bien traité dans le cours 7, dont le lecteur n'a pas besoin pour tenir l'ensemble des titres.",
+  "source": "CONSIGNE.md, « Repères de longueur »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 3 (suit la coupe)",
+  "avant": " Pourquoi Jean voit-il un agneau quand on lui annonce un lion ? Et que dit de plus le titre de Verbe ?",
+  "apres": " Que dit de plus le titre de Verbe ?",
+  "raison": "Coupe : suit le retrait du passage de l'Apocalypse.",
+  "source": "même raison",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (suit la coupe)",
+  "avant": " Le lion annonce le roi vainqueur, et l'agneau dit comment il a vaincu : en donnant sa vie. Le titre de Verbe",
+  "apres": " Le titre de Verbe",
+  "raison": "Coupe : suit le retrait du passage de l'Apocalypse.",
+  "source": "même raison",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, retenir (coupe)",
+  "avant": "\n<retenir>Le Fils de l'homme est l'homme pauvre qui pardonne, le Serviteur qui donne sa vie et le juge qui viendra. Les autres titres complètent le portrait, et aucun ne suffit seul.</retenir>",
+  "apres": "",
+  "raison": "Coupe : redit L'essentiel, qui suit aussitôt.",
+  "source": "CONSIGNE.md, « encadré qui répète »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, pourquoi si peu après lui (coupe)",
+  "avant": "<verifie>En quoi la rareté de ce titre dans l'Église rassure-t-elle l'historien ?<reponse>L'Église ne l'employait presque pas dans ses confessions de foi. Elle n'avait donc pas de raison de le placer dans la bouche de Jésus, et presque tous les historiens admettent qu'il vient de lui.</reponse></verifie>",
+  "apres": "<p>L'Église, qui l'employait si peu, n'avait pas de raison de le prêter à Jésus : presque tous les historiens admettent qu'il vient de lui.</p>",
+  "raison": "Coupe : même idée en une phrase.",
+  "source": "06.txt, ligne 914",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, retenir (coupe)",
+  "avant": "\n<retenir>Jésus est le Messie, mais un Messie qui sauve par la croix. Il est le Fils de Dieu par nature. Il est le Seigneur, et ce nom est celui de Dieu.</retenir>",
+  "apres": "",
+  "raison": "Coupe : redit L'essentiel, qui suit aussitôt.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, essentiel, 3e point (suit la coupe)",
+  "avant": "parce que beaucoup attendaient un libérateur politique.</li>",
+  "apres": "parce que beaucoup attendaient un libérateur politique ; il est un Messie qui sauve par la croix.</li>",
+  "raison": "Garde dans L'essentiel la seule idée que l'encadré retiré portait en plus.",
+  "source": "06.txt, leçon 4, À retenir",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés (coupe)",
+  "avant": "<mot terme=\"Fils unique\">Titre de Jésus, Fils de Dieu par nature et de toute éternité, alors que les croyants le deviennent par adoption.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le texte et L'essentiel.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, critiques des critères (coupe)",
+  "avant": "\n<p>Les critères ont été critiqués, parce qu'ils découpent les paroles une à une et soupçonnent les témoins. Beaucoup de chercheurs lisent plutôt les Évangiles comme le souvenir que Jésus a laissé à ses disciples, et gardent les critères comme de simples indices.</p>",
+  "apres": "",
+  "raison": "Coupe : débat de spécialistes ; les limites des critères sont déjà dans le tableau et dans l'encadré.",
+  "source": "CONSIGNE.md, « Les règles »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés (coupe)",
+  "avant": "<mot terme=\"Christ de la foi\">Jésus tel que l'Église le confesse à la lumière de Pâques : Messie, Seigneur, Fils de Dieu mort et ressuscité.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit la carte de la première partie.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, naître sous Hérode (coupe)",
+  "avant": " La foi confesse que le Fils de Dieu est né dans l'histoire ; elle ne tient à aucun numéro d'année.</p>",
+  "apres": "</p>",
+  "raison": "Coupe : redit par l'encadré À retenir de la même leçon.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, essentiel, 1er point (coupe)",
+  "avant": "<li>La conscience messianique est le savoir que Jésus avait, dans son intelligence humaine, d'être le Messie et le Fils de Dieu.</li>\n",
+  "apres": "",
+  "raison": "Coupe : troisième emploi de la même définition (corps, mots clés).",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, essentiel, 5e point (coupe)",
+  "avant": "<li>Ou bien Jésus blasphème, ou bien il dit vrai.</li>\n",
+  "apres": "",
+  "raison": "Coupe : phrase obscure hors de son contexte.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés (coupe)",
+  "avant": "<mot terme=\"Lamentabili\">Décret de 1907, approuvé par saint Pie X. Il condamne, entre autres, l'idée que le Christ n'aurait pas toujours su qu'il était le Messie.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le corps et le corrigé 3.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, ce que l'Église tient (coupe)",
+  "avant": "<verifie>Pour rendre Jésus plus proche, quelqu'un dit qu'il a cru en Dieu comme nous, sans savoir qui il était. Est-ce ce que l'Église enseigne ?<reponse>Non. Il est vraiment homme, il a appris et souffert. Mais il connaissait le Père de façon intime et immédiate, et il savait qu'il était son Fils. L'Église a rappelé en 2006 qu'il n'est pas « un croyant comme nous ».</reponse></verifie>",
+  "apres": "<p>Vraiment homme, il n'est pourtant pas « un croyant comme nous », a rappelé Rome en 2006 : il connaît le Père, et c'est lui qui nous le révèle.</p>",
+  "raison": "Coupe : double les phrases a et c de l'exercice 3 ; le rappel de 2006 reste.",
+  "source": "08.txt, leçon 10, ligne 805",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, mots clés (coupe)",
+  "avant": "<mot terme=\"Denys le Petit\">Moine qui, en 525, compte les années depuis l'Incarnation du Christ. Notre ère vient de lui, avec son erreur de quelques années.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le corps et L'essentiel.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, mots clés, quête (coupe)",
+  "avant": "<mot terme=\"Quête du Jésus historique\">Recherche qui, depuis la fin du XVIIIe siècle, tente de reconstruire la vie de Jésus avec les seuls moyens de l'histoire.</mot>\n",
+  "apres": "",
+  "raison": "Coupe : redit le corps et L'essentiel.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, essentiel, 1er et 2e points (coupe)",
+  "avant": "<li>Jésus veut dire « le Seigneur sauve » ; Christ, Fils de Dieu et Seigneur sont des titres.</li>\n<li>Christ et Messie disent la même chose : l'oint, celui que Dieu consacre pour une mission.</li>",
+  "apres": "<li>Jésus veut dire « le Seigneur sauve » ; Christ, comme Messie, veut dire « oint », celui que Dieu consacre pour une mission.</li>",
+  "raison": "Coupe : deux points en un.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés (coupe)",
+  "avant": "\n<mot terme=\"Emmanuel\">« Dieu avec nous », en hébreu : l'enfant annoncé par Isaïe, que Matthieu reconnaît en Jésus.</mot>",
+  "apres": "",
+  "raison": "Coupe : le tableau donne déjà le sens.",
+  "source": "CONSIGNE.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 1, leçon 4, ligne 404",
+  "avant": "un copiste chrétien a ajouté cette phrase et deux autres.",
+  "apres": "un copiste chrétien a sans doute ajouté cette phrase et deux autres.",
+  "raison": "Degré de certitude : le cours dit « très probablement » et cite les historiens d'un autre avis.",
+  "source": "01.txt, leçon 4, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 1, bilan, corrigé, ligne 995",
+  "avant": "Un copiste chrétien y a ajouté trois phrases, que la critique externe",
+  "apres": "Un copiste chrétien y a très probablement ajouté trois phrases, que la critique externe",
+  "raison": "Même raison.",
+  "source": "01.txt, leçon 4, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, leçon 8, exercice, ligne 1778",
+  "avant": "pour connaître la prédication des apôtres.",
+  "apres": "pour connaître la prédication des Apôtres.",
+  "raison": "Règle du lexique : « les Apôtres » pour les Douze.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 104:3",
+  "apres": "Psaume 104:3",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 106:16",
+  "apres": "Psaume 106:16",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 110:1",
+  "apres": "Psaume 110:1",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 110:4",
+  "apres": "Psaume 110:4",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 22:9",
+  "apres": "Psaume 22:9",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 23:1",
+  "apres": "Psaume 23:1",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger",
+  "n": 3
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 27:8",
+  "apres": "Psaume 27:8",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 2:7",
+  "apres": "Psaume 2:7",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger",
+  "n": 3
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 33:6",
+  "apres": "Psaume 33:6",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 89:27",
+  "apres": "Psaume 89:27",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 89:38",
+  "apres": "Psaume 89:38",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:43",
+  "ou": "cours 2, 4, 6, 7 et 8, référence",
+  "avant": "Psaumes 8:5",
+  "apres": "Psaume 8:5",
+  "raison": "Forme de citation du site.",
+  "source": "CONSIGNE.md, « La matière »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bloc 1, fiche de Josèphe, ligne 490",
+  "avant": "Un copiste chrétien y a ajouté trois phrases,",
+  "apres": "Un copiste chrétien y a très probablement ajouté trois phrases,",
+  "raison": "Degré de certitude perdu.",
+  "source": "01.txt, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bloc 1, les outils, ligne 399",
+  "avant": "dont un passage a été retouché par un copiste chrétien.",
+  "apres": "dont un passage a très probablement été retouché par un copiste chrétien.",
+  "raison": "Même raison.",
+  "source": "01.txt, leçon 1, Attention",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bloc 2, frise, ligne 757",
+  "avant": "2 · La prédication des apôtres<",
+  "apres": "2 · La prédication des Apôtres<",
+  "raison": "Règle du lexique ; le titre de la même case l'écrit déjà ainsi.",
+  "source": "documentation/cours.md",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "dernier bloc, « Laissé à la réflexion théologique », ligne 2321",
+  "avant": "reste un champ de réflexion pour les théologiens. La foi ne dépend pas de la réponse",
+  "apres": "reste un champ de réflexion pour les théologiens. Le Catéchisme en dit pourtant l’essentiel : Jésus a appris et grandi (472), il connaissait son Père de façon intime et immédiate (473), et il savait pleinement ce qu’il venait révéler (474). La foi ne dépend pas du reste de la réponse",
+  "raison": "Le lecteur peut croire que l'Église ne dit rien du « comment ».",
+  "source": "08.txt, leçon 10, tableau des degrés ; Catéchisme 472 à 474",
+  "gravite": "important"
+ }
+]

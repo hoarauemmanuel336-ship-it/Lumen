@@ -1,0 +1,273 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Quelle autorité ? »",
+  "avant": "Un dogme déjà défini, que le concile reprend, engage la foi ; une consigne pratique liée à l'époque demande un autre accueil.",
+  "apres": "Un dogme déjà défini, que le concile reprend, engage la foi. Une doctrine qu'il enseigne avec insistance, comme celle du collège des évêques, demande une adhésion réelle, même sans définition. Une consigne pratique liée à l'époque demande un autre accueil.",
+  "raison": "Le passage ne connaît que deux degrés, le dogme et la consigne. Il manque celui qui porte presque tout le concile, la doctrine enseignée sans définition : le lecteur pourrait croire que ce qui n'est pas dogme est pratique.",
+  "source": "08.txt, leçon 1, « Quelle autorité ? » ; Lumen gentium 25",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 1, question",
+  "avant": "Corrigez cette phrase d'après le discours d'ouverture de Jean XXIII.",
+  "apres": "Corrigez cette phrase d'après le discours d'ouverture de Jean XXIII, et dites ce qu'il attendait du concile.",
+  "raison": "L'objectif et le « Je sais… » demandent aussi pourquoi Jean XXIII réunit un concile ; l'exercice ne l'éprouvait pas.",
+  "source": "CONSIGNE.md ; leçon 1 de l'abrégé",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 1",
+  "avant": "L'Église regarde son époque afin de mieux lui transmettre ce qu'elle a reçu.</p>",
+  "apres": "Du concile, il attendait que la foi soit gardée et enseignée de façon plus efficace, et que l'unité des chrétiens avance.</p>",
+  "raison": "Répond à la question ajoutée.",
+  "source": "07.txt, leçons 2 et 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Les autres chrétiens »",
+  "avant": "vouent à l'oubli les excommunications échangées en 1054.",
+  "apres": "vouent à l'oubli les excommunications échangées en 1054, qui excluaient de la communion de l'Église.",
+  "raison": "Premier emploi du mot « excommunication », qui n'est expliqué nulle part.",
+  "source": "CONSIGNE.md (tout terme est défini où il paraît)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, exercice 3, question",
+  "avant": "« Depuis le concile, l'Église admet que toutes les religions mènent à Dieu. À quoi bon évangéliser ? » Répondez avec <i>Nostra aetate</i>.",
+  "apres": "« Depuis le concile, l'Église admet que toutes les Églises et toutes les religions se valent. À quoi bon évangéliser ? » Répondez avec le décret sur l'œcuménisme et <i>Nostra aetate</i>.",
+  "raison": "L'objectif et le « Je sais… » portent sur les autres chrétiens et les autres religions ; l'exercice n'éprouvait que les religions.",
+  "source": "leçon 2 de l'abrégé",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3",
+  "avant": "<corrige><p>Le texte reconnaît ce qui est vrai et saint dans les autres religions, comme un rayon",
+  "apres": "<corrige><p>Le concile appelle les autres baptisés des frères dans le Seigneur, et maintient que la plénitude des moyens de salut se trouve dans la seule Église catholique. <i>Nostra aetate</i> reconnaît ce qui est vrai et saint dans les autres religions, comme un rayon",
+  "raison": "Répond à la question complétée.",
+  "source": "Unitatis redintegratio 3 ; 08.txt, leçon 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « L'épreuve de la liberté religieuse »",
+  "avant": "que toutes les religions se valent et que la conscience ne dépend d'aucune vérité. Que déclare",
+  "apres": "que toutes les religions se valent et que la conscience ne dépend d'aucune vérité. Ils voulaient aussi que l'État reconnaisse la vraie religion : les autres cultes pouvaient être tolérés, sans y avoir droit. Que déclare",
+  "raison": "La leçon dit ensuite qu'un « jugement sur l'État » a changé, sans avoir dit quel était l'ancien. L'objection perd sa force, et la nouveauté réelle ne se voit pas.",
+  "source": "08.txt, leçon 10, « D'où vient la question » et corrigé « Tolérance et liberté »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Mgr Lefebvre et les sacres d'Écône »",
+  "avant": "la collégialité, et rejette la messe de Paul VI. Son approbation",
+  "apres": "la collégialité, et rejette la messe de Paul VI. Elle reconnaît le pape et se voit comme la gardienne de la Tradition dans une Église en crise. Son approbation",
+  "raison": "La Fraternité doit pouvoir se reconnaître dans ce qui est dit d'elle, et le lecteur comprendre pourquoi des catholiques sincères la rejoignent. Le jugement de l'Église suit et reste entier.",
+  "source": "09.txt, leçon 9, « Ce que la Fraternité reproche au concile » ; CONSIGNE.md, histoire de l'Église",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Mgr Lefebvre et les sacres d'Écône »",
+  "avant": "rappelle l'excommunication qu'il entraîne. Jean-Paul II",
+  "apres": "rappelle l'excommunication qu'il entraîne, la peine qui prive des sacrements. Jean-Paul II",
+  "raison": "Terme de droit employé trois fois dans la leçon sans être expliqué.",
+  "source": "Catéchisme de l'Église catholique 1463",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, sacres de 2026",
+  "avant": "les évêques en cause ont encouru l'excommunication, et les facultés accordées par François prennent fin.</p>",
+  "apres": "les évêques en cause ont encouru l'excommunication, les fidèles sont avertis qu'adhérer au schisme les exposerait à la même peine, et ce que François avait accordé pour les confessions et les mariages prend fin.</p>",
+  "raison": "L'avertissement aux fidèles, donné par le cours, est ce qui touche le plus le lecteur et l'ami de l'exercice 3. « Facultés » est un terme de droit non expliqué.",
+  "source": "09.txt, leçon 10, « Les suites, de 1988 à 2026 »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Amoris laetitia",
+  "avant": "On a débattu de l'accès des divorcés remariés aux sacrements. Rome a répondu en 2023",
+  "apres": "On a débattu de l'accès aux sacrements des divorcés remariés civilement, à qui Jean-Paul II avait demandé en 1981 de vivre dans la continence pour communier. Rome a répondu en 2023",
+  "raison": "Sans la règle rappelée en 1981, le lecteur ne sait pas sur quoi porte le débat ni pourquoi la réponse de 2023 reste partagée.",
+  "source": "10.txt, leçon 10, « Amoris laetitia (2016) et ses débats » ; Familiaris consortio 84",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, repère 2008-2010",
+  "avant": "Il dit sa honte et durcit les règles.",
+  "apres": "Il dit sa honte, demande pardon et durcit les règles.",
+  "raison": "La demande de pardon, que le cours retient, manquait.",
+  "source": "10.txt, leçon 11, « À retenir »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, exercice 2, question",
+  "avant": "L'Église n'a donc rien à se reprocher. » Que répondez-vous ?",
+  "apres": "L'Église n'a donc rien à se reprocher, et elle n'a rien fait. » Que répondez-vous ?",
+  "raison": "L'objectif et le « Je sais… » portent aussi sur les réponses apportées, que l'exercice n'éprouvait pas.",
+  "source": "leçon 5 de l'abrégé",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2",
+  "avant": "<corrige><p>La première phrase est exacte : le chiffre vient d'un sondage, avec une marge importante et une méthode discutée. La seconde n'en découle pas.",
+  "apres": "<corrige><p>Le chiffre est bien une estimation, tirée d'un sondage, avec une marge importante et une méthode discutée. La suite n'en découle pas.",
+  "raison": "Déclarer « exacte » une phrase qui dit que des victimes « ne sont qu'une estimation » peut blesser une victime. Seule la nature du chiffre est à concéder.",
+  "source": "10.txt, leçon 11, encadré « Attention »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 2, suite",
+  "avant": "L'Église reconnaît elle-même les crimes et leur dissimulation. Être exact",
+  "apres": "L'Église reconnaît elle-même les crimes et leur dissimulation. Elle a agi, tard : ces crimes sont jugés à Rome depuis 2001, et depuis 2019 clercs et religieux doivent les signaler. La justice due aux victimes reste un chantier. Être exact",
+  "raison": "Répond à la question complétée.",
+  "source": "10.txt, leçon 11, « Les réponses des papes »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, définition de la canonisation",
+  "avant": "déclare qu'un défunt est au ciel et permet son culte dans toute l'Église.</definition>",
+  "apres": "déclare qu'un défunt est au ciel et veut qu'il soit honoré comme saint dans toute l'Église.</definition>",
+  "raison": "C'est la béatification qui permet un culte, et un culte limité. La canonisation le prescrit à toute l'Église : la formule latine dit que les saints « doivent être honorés » dans l'Église entière.",
+  "source": "Formule de canonisation (« statuentes eos in universa Ecclesia inter Sanctos pia devotione recoli debere »), citée de mémoire",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés",
+  "avant": "Acte par lequel le pape déclare qu'un défunt est au ciel et permet son culte dans toute l'Église.",
+  "apres": "Acte par lequel le pape déclare qu'un défunt est au ciel et veut qu'il soit honoré comme saint dans toute l'Église.",
+  "raison": "Même correction que dans la définition.",
+  "source": "même source",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Ce que dit une canonisation »",
+  "avant": "reconnu plus tard coupable d'abus, parce qu'il avait cru ses dénégations mensongères.",
+  "apres": "reconnu plus tard coupable d'abus, en se fiant à ses dénégations mensongères.",
+  "raison": "Le cours dit que le pape s'est fié à ces dénégations ; « parce que » en fait la cause unique, et la phrase peut se lire de travers (coupable parce que…).",
+  "source": "10.txt, leçon 12, encadré « Attention »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Une norme sûre »",
+  "avant": "et l'on sait mieux protéger la société. Des théologiens contestent",
+  "apres": "et l'on sait mieux protéger la société. Le magistère l'a redit en 2020 et en 2024. Des théologiens contestent",
+  "raison": "Sans cette confirmation, le paragraphe finit sur la seule contestation, et l'enseignement paraît être un avis parmi d'autres.",
+  "source": "11.txt, leçon 11 : Fratelli tutti 263 et Dignitas infinita 34",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3, question",
+  "avant": "même la divinité du Christ. » Que lui dites-vous ?",
+  "apres": "même la divinité du Christ. » Que lui dites-vous, et comment lui conseillez-vous de lire ce numéro ?",
+  "raison": "L'objectif et le « Je sais… » disent « et s'en servir » ; aucun exercice ne l'éprouvait.",
+  "source": "leçon 6 de l'abrégé, « S'en servir »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3",
+  "avant": "Le <i>Catéchisme</i> est sûr dans son ensemble, et l'on cite toujours sa rédaction en vigueur.</p>",
+  "apres": "Le <i>Catéchisme</i> est sûr dans son ensemble. Conseillez-lui de prendre la rédaction en vigueur, de lire l'article entier et son « En bref », puis de suivre les renvois en marge.</p>",
+  "raison": "Répond à la question complétée.",
+  "source": "leçon 6 de l'abrégé, « S'en servir » ; 11.txt, leçon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 9, leçon 4, « Mesurer la crise »",
+  "avant": "elles ne sont plus que 42 000 environ en 2022.",
+  "apres": "elles ne sont plus que 36 000 environ en 2021.",
+  "raison": "Le rapport du CARA de 2023 donne 36 321 religieuses en 2021, d'après l'Official Catholic Directory de 2022. Elles étaient 178 740 en 1965 et sont 33 135 en 2025 : « 42 000 en 2022 » est trop haut.",
+  "source": "CARA, rapport spécial 2023 (cara.georgetown.edu/s/specialrepsum2023-br2f.pdf) ; Catholic World Report, 11 mars 2026 (chiffres de 1965 et 2025) ; lus à travers l'outil de lecture",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 9, leçon 4, corrigé",
+  "avant": "passent d’environ 180 000 en 1965 à environ 42 000 en 2022.",
+  "apres": "passent d’environ 180 000 en 1965 à environ 36 000 en 2021.",
+  "raison": "Le rapport du CARA de 2023 donne 36 321 religieuses en 2021, d'après l'Official Catholic Directory de 2022. Elles étaient 178 740 en 1965 et sont 33 135 en 2025 : « 42 000 en 2022 » est trop haut.",
+  "source": "CARA, rapport spécial 2023 (cara.georgetown.edu/s/specialrepsum2023-br2f.pdf) ; Catholic World Report, 11 mars 2026 (chiffres de 1965 et 2025) ; lus à travers l'outil de lecture",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "la crise de l'après-concile",
+  "avant": "passent d’environ 180 000 en 1965 à moins de 40 000 en 2022.",
+  "apres": "passent d’environ 180 000 en 1965 à environ 36 000 en 2021.",
+  "raison": "« Moins de 40 000 » est juste ; la correction donne le même chiffre et la même année que le cours.",
+  "source": "CARA, rapport spécial 2023 (cara.georgetown.edu/s/specialrepsum2023-br2f.pdf) ; Catholic World Report, 11 mars 2026 (chiffres de 1965 et 2025) ; lus à travers l'outil de lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 7, leçon 5, les commissions",
+  "avant": "Chacune compte vingt-quatre membres : seize élus par les Pères et huit nommés par le pape.",
+  "apres": "Chacune compte vingt-cinq membres : seize élus par les Pères et neuf nommés par le pape, un de plus que le règlement ne le prévoyait.",
+  "raison": "Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.",
+  "source": "Joseph Komonchak, étude sur l'élection des commissions conciliaires (isidore.co, « elections.pdf »), lue à travers l'outil de lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 7, leçon 5, carte",
+  "avant": "Dix commissions de vingt-quatre membres, seize élus et huit nommés ;",
+  "apres": "Dix commissions de vingt-cinq membres, seize élus et neuf nommés ;",
+  "raison": "Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.",
+  "source": "Joseph Komonchak, étude sur l'élection des commissions conciliaires (isidore.co, « elections.pdf »), lue à travers l'outil de lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 7, leçon 5, L'essentiel",
+  "avant": "dix commissions de vingt-quatre membres, dont seize élus par les Pères.",
+  "apres": "dix commissions de vingt-cinq membres, dont seize élus par les Pères.",
+  "raison": "Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.",
+  "source": "Joseph Komonchak, étude sur l'élection des commissions conciliaires (isidore.co, « elections.pdf »), lue à travers l'outil de lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 7, leçon 5, mots clés",
+  "avant": "groupe de vingt-quatre Pères, seize élus et huit nommés par le pape,",
+  "apres": "groupe de vingt-cinq Pères, seize élus et neuf nommés par le pape,",
+  "raison": "Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.",
+  "source": "Joseph Komonchak, étude sur l'élection des commissions conciliaires (isidore.co, « elections.pdf »), lue à travers l'outil de lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 7, leçon 5, corrigé",
+  "avant": "les dix commissions conciliaires, de vingt-quatre membres dont seize élus,",
+  "apres": "les dix commissions conciliaires, de vingt-cinq membres dont seize élus,",
+  "raison": "Le règlement prévoyait vingt-quatre membres, dont huit nommés. Jean XXIII en a nommé neuf dans chaque commission, annoncés le 29 octobre 1962, pour que leur nombre soit impair. Le diagramme (« environ vingt-cinq ») est donc juste, et c'est le cours qui se corrige.",
+  "source": "Joseph Komonchak, étude sur l'élection des commissions conciliaires (isidore.co, « elections.pdf »), lue à travers l'outil de lecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:33",
+  "ou": "cours 10, leçon 12, définition et mots clés",
+  "avant": "l’inscrit au nombre des saints et permet son culte dans toute l’Église ;",
+  "apres": "l’inscrit au nombre des saints et veut qu’il soit honoré comme tel dans toute l’Église ;",
+  "raison": "La béatification permet un culte limité ; la canonisation le prescrit à toute l'Église.",
+  "source": "Formule de canonisation, citée de mémoire",
+  "gravite": "léger",
+  "n": 2
+ }
+]

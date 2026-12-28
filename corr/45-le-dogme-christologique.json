@@ -1,0 +1,164 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des autorités (l. 247)",
+  "avant": "<td>Aucun concile ne l'a défini en termes exprès. L'Église l'a toujours tenu, et les théologiens l'enseignent comme une vérité certaine, très proche de la foi.</td>",
+  "apres": "<td>Doctrine proche de la foi. Aucun concile ne l'a définie en termes exprès, mais l'Église l'a toujours tenue. Le concile de 553 a condamné l'idée que le Christ ne serait devenu incapable de pécher qu'après sa résurrection.</td>",
+  "raison": "« Certaine » et « très proche de la foi » mêlaient deux degrés. Le bon est « proche de la foi » : l'Église l'a toujours tenu, et la condamnation de 553 suppose que le Christ était déjà impeccable.",
+  "source": "Cours 4, leçon 11 ; cours 7, leçon 4 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel (l. 265)",
+  "avant": "Il est de foi que le Christ est sans péché ; l'Église a toujours tenu qu'il ne pouvait pas pécher.",
+  "apres": "Il est de foi que le Christ est sans péché ; qu'il ne pouvait pas pécher est une doctrine proche de la foi, que l'Église a toujours tenue.",
+  "raison": "Le même degré partout.",
+  "source": "Cours 4, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, partie 1 (l. 235)",
+  "avant": "qu'il y a en lui deux volontés : l'humaine n'est pas opposée",
+  "apres": "qu'il y a en lui deux volontés et deux manières d'agir, la divine et l'humaine. Sa volonté humaine n'est pas opposée",
+  "raison": "Le paragraphe précédent parle des deux activités du Christ ; le concile les définit avec les deux volontés, comme le disent les abrégés 24 et 28.",
+  "source": "Constantinople III ; cours 4, leçon 7 ; abrégés 24 et 28",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 3 (l. 282)",
+  "avant": "« Tenter quelqu'un qui ne peut pas tomber, c'est du théâtre. » Que répondez-vous ?",
+  "apres": "« Tenter quelqu'un qui ne peut pas tomber, c'est du théâtre. » Répondez, en disant aussi pourquoi Jésus ne pouvait pas pécher.",
+  "raison": "L'objectif 3 et son « Je sais… » demandent aussi la raison de l'impossibilité de pécher, que la question n'éprouvait pas.",
+  "source": "Objectif 3 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3 (l. 283)",
+  "avant": "Jésus ne pouvait pas pécher parce qu'il est le Fils de Dieu, et il a donné sa vie de lui-même.",
+  "apres": "Jésus ne pouvait pas pécher, parce que ses actes sont ceux du Fils de Dieu et que Dieu ne peut pas se détourner de Dieu. Il a pourtant donné sa vie de lui-même.",
+  "raison": "Le corrigé donne la raison que la question demande maintenant.",
+  "source": "Cours 7, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des autorités (l. 336)",
+  "avant": "légitime si elle garde ce qui précède : la connaissance immédiate du Père et l'absence d'ignorance sur sa mission. Le <i>Catéchisme</i> n'emploie pas l'expression « vision béatifique ».</td>",
+  "apres": "légitime si elle garde la connaissance immédiate du Père et l'absence d'erreur et d'ignorance sur sa mission. Le <i>Catéchisme</i> n'emploie pas l'expression « vision béatifique » ; en 2006, Rome a de nouveau parlé d'une « vision » du Père, que demandent l'union au Fils et la mission du Christ.</td>",
+  "raison": "Le silence du Catéchisme, cité seul, laisse croire que Rome a abandonné la vision du Père. La notification de 2006 la dit requise par l'union hypostatique et par la mission.",
+  "source": "Notification du 26 novembre 2006 sur Jon Sobrino, n. 8 ; cours 6, leçon 9",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Marie, Mère de Dieu (l. 181)",
+  "avant": "il sépare dans le Christ le Verbe et l'homme né de Marie.</p>",
+  "apres": "il sépare dans le Christ le Verbe et l'homme né de Marie. Les historiens discutent encore de ce qu'il pensait au fond ; l'Église a condamné la doctrine des deux sujets.</p>",
+  "raison": "Nuance du cours perdue. Les abrégés 24 et 28 la donnent tous les deux.",
+  "source": "Cours 1, leçon 7 (attention) ; abrégés 24 et 28",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, définition de Chalcédoine (l. 44)",
+  "avant": "« En deux natures » : la divinité et l'humanité demeurent entières après l'union. Un alliage vient aussi de deux métaux, mais ils y ont disparu.",
+  "apres": "« En deux natures », et non seulement « de deux natures » : un alliage vient de deux métaux, mais ils y ont disparu. Dans le Christ, la divinité et l'humanité demeurent entières après l'union.",
+  "raison": "Sans l'opposition entre « en » et « de », la phrase sur l'alliage ne se comprend pas.",
+  "source": "Cours 2, leçon 6 ; diagramme, « Reconnu en deux natures »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, définition de Chalcédoine (l. 44)",
+  "avant": "c'est-à-dire de même nature que lui, selon la divinité ;",
+  "apres": "c'est-à-dire de même nature que lui, un seul Dieu avec lui, selon la divinité ;",
+  "raison": "Le même mot sert ensuite pour nous. Deux hommes de même nature font deux hommes : sans cette précision, le novice peut croire à deux dieux.",
+  "source": "Cours 2, leçon 5 : « il est un seul Dieu avec le Père et l'Esprit »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, L'essentiel (l. 196)",
+  "avant": "le Fils a vraiment souffert et vraiment est mort dans sa chair.",
+  "apres": "le Fils a vraiment souffert et il est vraiment mort, dans sa chair.",
+  "raison": "Phrase maladroite.",
+  "source": "Relecture",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, les trois amours (l. 412)",
+  "avant": "celle qui l'a fait pleurer devant le tombeau de Lazare.",
+  "apres": "celle qui l'a fait pleurer en allant au tombeau de Lazare.",
+  "raison": "Jésus pleure en Jean 11:35 et n'arrive au tombeau qu'en Jean 11:38.",
+  "source": "Jean 11:34-38 ; cours 7, leçon 6 ; cours 8, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 2 (l. 447)",
+  "avant": "Devant le tombeau de Lazare, Jésus pleure, décide de ramener son ami à la vie, et le ramène.",
+  "apres": "Lazare est mort. Jésus décide d'aller le réveiller, pleure en chemin vers le tombeau, puis le rappelle à la vie.",
+  "raison": "Même inexactitude ; de plus la décision précède les larmes (« je vais aller le réveiller », Jean 11:11).",
+  "source": "Jean 11:11.35.38.43",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exercice 3 (l. 450)",
+  "avant": "je suis tranquille pour mon salut. » Que lui dites-vous ?",
+  "apres": "je suis tranquille pour mon salut. » Que lui dites-vous de cette promesse, et de ce qui fonde le culte du Sacré-Cœur ?",
+  "raison": "L'objectif demande de situer la dévotion ; la question n'éprouvait que la promesse.",
+  "source": "Objectif 3 de la leçon",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3 (l. 451)",
+  "avant": "Mais elle vient d'une révélation privée, et elle parle de communions faites par amour.",
+  "apres": "Mais elle vient d'une révélation privée, alors que le culte du Sacré-Cœur repose sur l'Écriture et sur la foi au Christ. Et elle parle de communions faites par amour.",
+  "raison": "Le corrigé répond à la question complétée.",
+  "source": "Haurietis aquas 96 ; cours 8, leçons 5 et 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:45",
+  "ou": "cours 7, leçon 4, attention sur les degrés d'autorité",
+  "avant": "c’est l’enseignement commun des théologiens, tenu pour certain, parce qu’il découle directement de l’union hypostatique.",
+  "apres": "c’est une doctrine proche de la foi, que l’Église a toujours tenue et que les théologiens tiennent pour révélée, parce qu’elle découle directement de l’union hypostatique.",
+  "raison": "Contradiction avec le cours 4, leçon 11, qui dit « proche de la foi ». Ce degré est le bon : le canon 12 de 553, cité dans les deux leçons, condamne celui qui fait du Christ un homme devenu impeccable après sa résurrection. « Certain » qualifie mieux l'explication (d'où vient cette impossibilité) que le fait lui-même.",
+  "source": "Cours 4, leçon 11 ; Constantinople II, canon 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:45",
+  "ou": "cours 7, leçon 4, L'essentiel",
+  "avant": "c’est l’enseignement commun et certain des théologiens.",
+  "apres": "c’est une doctrine proche de la foi, que l’Église a toujours tenue.",
+  "raison": "Même accord.",
+  "source": "Cours 4, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:45",
+  "ou": "cours 7, leçon 4, corrigé de « L'échelle d'Augustin »",
+  "avant": "elle est l’enseignement commun des théologiens, tenu pour certain, tandis que",
+  "apres": "elle est une doctrine proche de la foi, que l’Église a toujours tenue, tandis que",
+  "raison": "Même accord.",
+  "source": "Cours 4, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:45",
+  "ou": "cours 1, leçon 11, « Le Typos, le Latran et les confesseurs »",
+  "avant": "la remplace par un décret appelé le <i>Typos</i>, la « règle » :",
+  "apres": "la remplace par un décret appelé le <i>Typos</i>, la « règle », ou en français le <i>Type</i> :",
+  "raison": "Le cours 4, le diagramme et les abrégés 24 et 28 disent « le Type » : le lecteur doit savoir que c'est le même texte. Une phrase suffit, sans changer les autres mentions.",
+  "source": "Cours 4, leçon 3",
+  "gravite": "léger"
+ }
+]

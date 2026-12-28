@@ -1,0 +1,281 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel, dernier point",
+  "avant": "<li>Reste discutée la part du Fils à l'être même de l'Esprit.</li>",
+  "apres": "<li>L'Église catholique a défini que l'Esprit tient aussi son être du Fils, qui le reçoit du Père ; beaucoup d'orthodoxes ne l'admettent pas, et le dialogue continue.</li>",
+  "raison": "Lu seul, le point laisse croire que la question est ouverte pour l'Église catholique. Elle est définie à Lyon et à Florence ; c'est l'accord avec les orthodoxes qui manque.",
+  "source": "Cours 7, leçons 10, 11 et 14 (« une question de fond, que l'Église catholique a tranchée pour elle-même ») ; Catéchisme 246",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, repère 1014",
+  "avant": "<repere titre=\"1014\">Rome chante à son tour le Credo avec le <i>Filioque</i>.</repere>",
+  "apres": "<repere titre=\"1014\">Rome chante à son tour le Credo avec le <i>Filioque</i>. L'Orient lui reproche de changer seule un texte reçu de tous.</repere>\n<repere titre=\"1054\">Rome et Constantinople se séparent. Le <i>Filioque</i> n'est pas la seule cause, mais il devient le signe de la rupture.</repere>",
+  "raison": "La leçon annonce trois questions, puis ne dit jamais le reproche de l'Orient sur les deux dernières (le droit d'ajouter, et par qui) ; l'abrégé 05 le dit. Et elle parle d'« union » à Florence et à Lyon sans avoir dit la séparation.",
+  "source": "Cours 7, leçons 1 et 8 (07.txt, l. 755-761) ; diagramme, cases 1014 et 1054 ; abrégé 05, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Trois hommes, trois dieux ? »",
+  "avant": "Ils ont une seule volonté et une seule action. Ce qui les distingue, c'est leur origine.",
+  "apres": "Ils ont une seule volonté et une seule action. À Gethsémani, quand Jésus distingue sa volonté de celle du Père, il parle de sa volonté d'homme. Ce qui distingue les trois, c'est leur origine.",
+  "raison": "La leçon 2 cite « non pas comme je veux, mais comme tu veux » pour montrer deux Personnes ; la leçon 3 dit qu'elles n'ont qu'une volonté. Sans cette phrase, le lecteur voit une contradiction, ou deux volontés en Dieu.",
+  "source": "Cours 2, leçon 2 (02.txt, l. 171-174) ; IIIe concile de Constantinople",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Trois affirmations à tenir ensemble »",
+  "avant": "Il n'y a donc que deux pentes : sacrifier la distinction des Personnes, ou sacrifier l'unité de Dieu. Cette leçon suit la première.",
+  "apres": "Ces trois erreurs suivent deux pentes : sacrifier la distinction des Personnes, ou sacrifier l'unité de Dieu. Placer des êtres divins inférieurs à côté du vrai Dieu, c'est encore briser l'unité, par degrés. Cette leçon suit la première pente.",
+  "raison": "Le tableau a trois lignes et la phrase conclut « donc » à deux pentes : le lecteur ne voit pas où va la deuxième ligne. Le cours l'explique.",
+  "source": "Cours 8, leçon 1 (08.txt, l. 41-54)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Des faux amis »",
+  "avant": "<i>Ousia</i> dira ce qui est commun aux trois, et hypostase ce qui est propre à chacun. La lettre de 382",
+  "apres": "<i>Ousia</i> dira ce qui est commun aux trois, et hypostase ce qui est propre à chacun : une seule essence, trois hypostases. La lettre de 382",
+  "raison": "La formule des Pères de Cappadoce, but de toute cette histoire, n'est écrite nulle part dans l'abrégé.",
+  "source": "Cours 1, leçon 7 ; cours 2, leçon 4 ; diagramme ; abrégé 24, leçon 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Jean Philopon",
+  "avant": "et il existerait trois êtres divins. À la fin du onzième siècle",
+  "apres": "et il existerait trois êtres divins. Il croyait expliquer la foi des Pères, et non quitter le Dieu unique. À la fin du onzième siècle",
+  "raison": "Justice : Philopon n'aurait pas accepté qu'on le dise sorti du monothéisme.",
+  "source": "Cours 8, leçon 11, « Attention » (08.txt, l. 1210)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Aujourd'hui, à votre porte »",
+  "avant": "L'Église des saints des derniers jours, ou <b>mormons</b>, tient le Père",
+  "apres": "L'Église de Jésus-Christ des saints des derniers jours, dont les fidèles sont appelés <b>mormons</b>, tient le Père",
+  "raison": "Nom tronqué : cette Église porte le nom de Jésus-Christ, et ses fidèles y tiennent. « Église, ou mormons » est aussi mal construit.",
+  "source": "Cours 8, leçon 11 (08.txt, l. 1236)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, les deux Denys",
+  "avant": "Il insiste tant sur leur différence qu'il compare le Fils à une barque et le Père au charpentier : le Fils semble devenir une chose fabriquée.",
+  "apres": "Il insiste tant sur leur différence qu'on l'accuse de comparer le Fils à une barque et le Père au charpentier : le Fils serait une chose fabriquée.",
+  "raison": "Le cours écrit « aurait-il écrit » : on connaît ces images par l'accusation, que Denys a contestée.",
+  "source": "Cours 1, leçon 4 (01.txt, l. 335)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, les deux Denys, fin",
+  "avant": "Denys d'Alexandrie s'expliqua, et l'on reconnut sa foi.",
+  "apres": "Denys d'Alexandrie s'expliqua : on avait sorti ses images de leur contexte, et il tenait le Fils pour « de même substance » que le Père. L'affaire finit en paix.",
+  "raison": "Suite de la correction précédente. « On reconnut sa foi » dit un peu plus que la source.",
+  "source": "Cours 1, leçon 4, « La réponse de Denys d'Alexandrie »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Quand les mots de la Bible ne suffisent plus »",
+  "avant": "Saint Athanase, qui y était, raconte la difficulté.",
+  "apres": "Saint Athanase, futur évêque d'Alexandrie, y était et raconte la difficulté.",
+  "raison": "Nom non présenté à son premier emploi ; il revient aux leçons 3 et 4.",
+  "source": "Cours 1, leçons 5 et 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Quand les mots de la Bible ne suffisent plus »",
+  "avant": "<p>Ces mots viennent de la philosophie, du théâtre, du droit.",
+  "apres": "<p>Les mots du dogme viennent de la philosophie, du théâtre, du droit.",
+  "raison": "« Ces mots » ne renvoie à rien : un seul mot vient d'être nommé, « consubstantiel ».",
+  "source": "Cours 2, leçon 1",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, question",
+  "avant": "Veut-il dire que la formule est fausse, ou qu'on pourrait en changer selon les époques ?",
+  "apres": "Veut-il dire que la formule est fausse, ou qu'on pourrait en changer selon les époques ? Que font alors les conciles suivants ?",
+  "raison": "L'objectif 3 (« dire comment le dogme se précise sans que la foi change ») n'était pas demandé par la question.",
+  "source": "Objectif 3 et « Je sais… » 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3, corrigé",
+  "avant": "Les conciles suivants la précisent et n'en changent pas le sens.",
+  "apres": "Les conciles suivants la précisent sans en changer le sens. En 1215, par exemple, celui du Latran écarte une erreur nouvelle en disant que l'unique réalité divine est chacun des trois.",
+  "raison": "Suite de la correction précédente : un exemple, pris dans la leçon.",
+  "source": "Cours 1, leçon 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, auteurs d'avant Nicée",
+  "avant": "on corrige leurs formules sans en faire des hérétiques.",
+  "apres": "on corrige leurs formules sans les dire hérétiques pour cela.",
+  "raison": "Vrai sur ce point seulement : Tertullien a quitté l'Église pour les montanistes, et des thèses attribuées à Origène ont été condamnées.",
+  "source": "Cours 8, leçon 7 ; thème 23",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Jean 14:28",
+  "avant": "Athanase et Grégoire de Nazianze l'entendent de l'origine",
+  "apres": "Athanase et saint Grégoire de Nazianze, un évêque grec plus jeune que lui, l'entendent de l'origine",
+  "raison": "Nom non présenté à son premier emploi.",
+  "source": "Cours 1, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Roscelin, « Vérifiez »",
+  "avant": "<reponse>Saint Anselme répond que le Fils",
+  "apres": "<reponse>Saint Anselme, son contemporain, répond que le Fils",
+  "raison": "Nom non présenté.",
+  "source": "Cours 8, leçon 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des définitions, Boèce",
+  "avant": "La personne se distingue de la nature. Mais l'essence de Dieu, qui est unique, semblerait répondre à la définition et devenir une personne de plus.",
+  "apres": "La personne se distingue de la nature. Pour Dieu, il faut entendre « individuelle » au sens d'« incommunicable » ; sinon son essence, qui est unique, deviendrait une personne de plus.",
+  "raison": "La définition reste reçue : saint Thomas la défend en l'entendant ainsi. Le tableau la donnait pour manquée.",
+  "source": "Cours 2, leçon 12, « Attention » ; Somme théologique I, q. 29, a. 1 et a. 3, ad 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, repère 810",
+  "avant": "Le pape Léon III approuve la doctrine, que chantent les Francs, et refuse de l'ajouter au Credo.",
+  "apres": "Les Francs de Charlemagne chantent déjà le Credo avec l'ajout. Le pape Léon III approuve la doctrine et refuse de toucher au texte des conciles.",
+  "raison": "La phrase serrée cachait que les Francs avaient déjà fait l'ajout, et qui ils sont.",
+  "source": "Cours 7, leçon 7 ; abrégé 05, leçon 4",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, les Pères grecs",
+  "avant": "et Grégoire de Nysse voit dans le Fils un médiateur de cette origine.",
+  "apres": "et saint Grégoire de Nysse, frère de Basile, voit dans le Fils un médiateur de cette origine.",
+  "raison": "Nom non présenté ; à distinguer de l'autre Grégoire.",
+  "source": "Cours 7, leçon 4 (07.txt, l. 336)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Florence",
+  "avant": "En 1439, au concile de Florence, Latins et Grecs lisent",
+  "apres": "En 1439, au concile de Florence, réuni pour refaire l'unité, Latins et Grecs lisent",
+  "raison": "« Cette union », plus bas, n'était pas annoncée.",
+  "source": "Cours 1, leçon 14",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, Florence, Marc d'Éphèse",
+  "avant": "L'Orient a rejeté cette union, comme celle de Lyon,",
+  "apres": "L'Orient a rejeté cette union, comme celle qu'on avait signée à Lyon,",
+  "raison": "La leçon n'avait pas dit que Lyon était aussi un concile d'union.",
+  "source": "Cours 7, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, İznik",
+  "avant": "Le pape Léon XIV l'a fait avec le patriarche Bartholomée Ier le 28 novembre 2025",
+  "apres": "Le pape Léon XIV l'a fait avec Bartholomée Ier, patriarche de Constantinople, le 28 novembre 2025",
+  "raison": "Nom non présenté.",
+  "source": "Cours 7, leçon 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 2, corrigé",
+  "avant": "on a traduit un mot par un autre qui lui ressemblait,",
+  "apres": "on a traduit un mot par un autre qui semblait lui répondre,",
+  "raison": "<i>Ekporeuesthai</i> et <i>procedere</i> ne se ressemblent pas ; seuls <i>hypostasis</i> et <i>substantia</i> sont bâtis de même.",
+  "source": "Cours 7, leçon 14 ; cours 2, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:36",
+  "ou": "cours 8, leçon 1, « Trois affirmations à tenir ensemble »",
+  "avant": "Jésus prie son Père, l’envoie, est envoyé par lui",
+  "apres": "Jésus prie son Père et il est envoyé par lui",
+  "raison": "Le Fils n'envoie pas le Père, qui n'est envoyé par personne.",
+  "source": "Cours 1, leçon 10 ; cours 7, leçon 2 ; Jean 17",
+  "gravite": "grave"
+ },
+ {
+  "cible": "cours:36",
+  "ou": "cours 8, bilan, corrigé sur Jean 10:30 et 14:28",
+  "avant": "dans la condition de serviteur qu’il a prise (Athanase, Augustin), ou en tant qu’il est le principe d’où vient le Fils, qui lui est égal par la nature (Grégoire de Nazianze)",
+  "apres": "dans la condition de serviteur qu’il a prise (Augustin), ou en tant qu’il est le principe d’où vient le Fils, qui lui est égal par la nature (Athanase, Grégoire de Nazianze)",
+  "raison": "Erreur non relevée par le rédacteur. Athanase lit ce verset de l'origine, comme le disent la leçon 7 du même cours et le cours 1.",
+  "source": "Cours 8, leçon 7 (08.txt, l. 753 et 760) ; cours 1, leçon 6 (01.txt, l. 594 et 627) ; Discours contre les ariens I, 58",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:36",
+  "ou": "cours 8, leçon 12, tableau",
+  "avant": "L’universel n’existe que dans l’esprit (Aristote)",
+  "apres": "L’universel n’existe que dans l’esprit (Philopon, d’après Aristote)",
+  "raison": "C'est la lecture que Philopon fait d'Aristote.",
+  "source": "Cours 8, leçon 11 (08.txt, l. 1202, 1204, 1244)",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:36",
+  "ou": "cours 7, leçon 13, « Le principe »",
+  "avant": "Le pape Léon III la faisait déjà en 810.",
+  "apres": "Le pape Léon III faisait déjà cette distinction en 810.",
+  "raison": "« La » n'a pas d'antécédent.",
+  "source": "Cours 7, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:36",
+  "ou": "cours 8, leçon 7, Origène",
+  "avant": "Origène d’Alexandrie, mort vers 254,",
+  "apres": "Origène d’Alexandrie, mort vers 253,",
+  "raison": "Le cours 2 du même thème écrit « vers 253 », comme la plupart des thèmes. Les deux dates se défendent.",
+  "source": "Cours 2, leçon 4 (02.txt, l. 369)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "frise « En deux siècles… », case Tertullien",
+  "avant": "<div class=\"fr-d\">« une seule substance, trois personnes »</div>",
+  "apres": "<div class=\"fr-d\">« d’une seule substance », et trois personnes</div>",
+  "raison": "La formule entière, entre guillemets, n'est pas dans son œuvre.",
+  "source": "Cours 1, leçon 3, « Attention »",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "histoire du Filioque, case 589",
+  "avant": "« et du Fils » dans le Credo, contre les ariens",
+  "apres": "l’Esprit procède du Père et du Fils, contre les ariens",
+  "raison": "Le concile confesse la doctrine ; que les mots aient été dans son Credo est discuté, et l'explication dépliée de la même case le dit.",
+  "source": "Cours 7, leçon 6, « Ce que l'on sait et ce que l'on discute »",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication « Jean Philopon »",
+  "avant": "appliqua à la Trinité le principe d’Aristote selon lequel l’universel (« homme », « Dieu ») n’existe que dans l’esprit",
+  "apres": "appliqua à la Trinité un principe qu’il tirait d’Aristote : l’universel (« homme », « Dieu ») n’existe que dans l’esprit",
+  "raison": "Même raison que dans le cours 8.",
+  "source": "Cours 8, leçon 11, L'essentiel",
+  "gravite": "important"
+ }
+]
