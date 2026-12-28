@@ -127,7 +127,6 @@ FINI : 62-marie-dans-l-eglise
 FINI : 63-le-mystere-celebre
 FINI : 63-les-signes-de-la-celebration
 FINI : 65-l-annee-liturgique
-posé : 67-les-sacrements-en-general
 posé : 68-le-bapteme
 posé : 69-la-confirmation
 posé : 70-l-eucharistie
@@ -139,3 +138,4 @@ PROTOCOLE D'ENVOI : 1) reprendre au coffre et sauvegarder la version en ligne de
 FINI : 65-la-semaine-sainte-et-le-triduum-pascal
 FINI : 65-la-liturgie-des-heures
 FINI : 66-les-rites-les-sacramentaux-et-la-piete
+FINI : 67-les-sacrements-en-general
