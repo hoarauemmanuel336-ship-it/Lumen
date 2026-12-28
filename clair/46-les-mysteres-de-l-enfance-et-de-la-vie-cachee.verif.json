@@ -1,0 +1,26 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>Saint Irénée, évêque de Lyon au IIe siècle, explique ainsi l'enfance de Jésus. Le Christ venait sauver les hommes de tous les âges. Il a donc vécu lui-même les âges de la vie, nouveau-né avec les nouveau-nés, enfant avec les enfants, pour les sanctifier tous.</p>",
+   "raison": "« les nouveau-nés comme les anciens » fait se demander comment Jésus, mort vers trente ans, a été ancien (le cours dit que l'Église n'a pas suivi Irénée sur ce point) ; plus court"
+  },
+  {
+   "i": 12,
+   "apres": "Cette Loi était bonne et sainte, mais elle montrait le chemin sans donner la force de le suivre, et elle accusait ceux qui s'en écartaient. Aucun homme ne l'avait accomplie parfaitement.</p>\n<p>Jésus la prend sur lui et l'accomplit jusqu'au bout, jusqu'à la croix. Il ouvre ainsi aux hommes une autre manière de vivre devant Dieu, celle de fils qui reçoivent l'Esprit Saint : c'est en ce sens qu'il les libère de la Loi. Son obéissance commence là, au huitième jour. La circoncision montre aussi",
+   "raison": "répétition de « circoncision » d'une phrase à l'autre"
+  },
+  {
+   "i": 13,
+   "apres": "C'était un vrai signe, voulu par Dieu, et l'Église y voit une figure du baptême, c'est-à-dire une réalité ancienne qui en annonce une plus grande. La circoncision faisait entrer un garçon dans le peuple de l'Alliance et marquait sa chair. Le baptême fait entrer hommes et femmes dans l'Église et les délivre du péché. Saint Paul l'appelle {Colossiens 2:11|la circoncision du Christ}.</p><p>Le baptême donne donc ce que la circoncision annonçait. Imposer encore la circoncision aux chrétiens comme nécessaire au salut, ce serait dire que le don du Christ ne suffit pas.</p></attention>",
+   "raison": "« L' » pouvait renvoyer au baptême"
+  }
+ ],
+ "retirer": [
+  {
+   "i": 14,
+   "raison": "le texte d'origine se comprend du premier coup : la phrase d'avant dit déjà ce que prétend l'astrologie"
+  }
+ ],
+ "ajouter": []
+}

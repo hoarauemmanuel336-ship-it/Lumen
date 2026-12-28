@@ -1,0 +1,41 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "<p>Hilaire connaissait-il seulement le Credo de Nicée ? Il l'avouera plus tard : « je n'ai entendu la foi de Nicée qu'au moment de partir en exil ; mais les Évangiles et les écrits des apôtres m'avaient fait entendre ce que signifient <i>homoousios</i> et <i>homoiousios</i> » (<i>Sur les synodes</i> 91). Il n'avait donc pas entendu le Credo du concile, mais il croyait déjà ce que ce Credo dit du Fils, parce qu'il l'avait lu dans l'Écriture. Le mot est récent, la foi ne l'est pas.</p>",
+   "raison": "Hilaire dit n'avoir pas entendu la foi de Nicée, non ignorer le mot (cours 25/01, Sur les synodes 91)"
+  },
+  {
+   "i": 6,
+   "apres": "Leur crainte se comprend, leur dit-il : on peut mal entendre le mot de Nicée, comme si le Père et le Fils n'étaient qu'une seule personne sous deux noms.</p>\n<p>Mais il les invite à aller au bout de leur propre mot. Ils disent le Fils semblable au Père dans sa nature. Or « il n'existe pas de vraie ressemblance là où il n'y a pas d'égalité de nature » (<i>Sur les synodes</i> 76). Si le Fils avait une nature inférieure, il ne ressemblerait pas vraiment au Père. Il lui est donc égal par la nature. Et comme il n'y a qu'un seul Dieu, cette égalité ne fait pas deux natures divines : le Père et le Fils ont une seule et même nature. Ils sont un, écrit Hilaire, « non par l'unité de la personne, mais par l'égalité de la nature » (74). C'est ce que dit le mot du concile, et il laisse le Père et le Fils distincts, comme les homéousiens le demandent.</p>",
+   "raison": "« puisqu'il n'y a qu'un Dieu » était jeté en fin de phrase ; le maillon est déroulé, et la phrase de Sur les synodes 74, citée par le cours, répond à la crainte exposée juste avant"
+  },
+  {
+   "i": 9,
+   "apres": "Il en a aussi de croyant. L'Évangile applique à l'enfant Jésus, revenu d'Égypte, une parole du prophète Osée : {Matthieu 2:15|D’Égypte, j’ai appelé mon fils.} Dans la Septante, on lit « ses enfants », et la phrase ne peut plus se dire du Christ. L'hébreu dit bien « mon fils ». L'Évangile lui-même cite donc ici le prophète d'après l'hébreu.</p>",
+   "raison": "« ne se trouve que » allait plus loin que la comparaison faite, qui oppose l'hébreu et la Septante"
+  },
+  {
+   "i": 12,
+   "apres": "Jérôme défend cette doctrine, mais il va trop loin. Saint Paul avait écrit : {1 Corinthiens 7:1|Il est bon pour l’homme de s’abstenir de la femme}. Jérôme en tire que, si cela est bon, il est mauvais de s'unir à une femme, car, dit-il, seul le mal s'oppose au bien. Le raisonnement est faux, et saint Paul lui-même l'écarte : {1 Corinthiens 7:38|celui qui épouse sa fiancée fait bien, et celui qui ne l’épouse pas fera mieux}. Il compare un bien et un bien plus grand.</p>",
+   "raison": "le maillon du raisonnement de Jérôme manquait (cours 25/03, Contre Jovinien I, 7)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 3",
+   "obstacle": "On ne sait ni pourquoi la loi devait une réparation, ni pourquoi Ambroise proteste.",
+   "avant": "L'empereur Théodose ordonne qu'elle soit rebâtie aux frais de cet évêque. Ambroise proteste. Il refuse de célébrer la messe tant que l'ordre n'est pas retiré, et Théodose cède.</p>\n<p>Des coupables échappent ainsi à la justice,",
+   "apres": "La loi romaine permet pourtant le judaïsme et protège ses synagogues. L'empereur Théodose ordonne donc que les coupables soient punis, et que la synagogue soit rebâtie aux frais de cet évêque.</p>\n<p>Ambroise proteste. Il soutient qu'on ne peut pas contraindre un évêque chrétien à bâtir un lieu de culte pour ceux qui rejettent le Christ, et qu'un empereur qui punit des chrétiens pour cela se fait complice de l'incrédulité. Il refuse de célébrer la messe tant que l'ordre n'est pas retiré, et Théodose cède.</p>\n<p>Cette raison n'excuse pas l'incendie. Des coupables échappent à la justice,",
+   "source": "cours 27/08, leçon sur Ambroise et Théodose, « Un premier affrontement : Callinicum (388) »"
+  },
+  {
+   "ou": "leçon 2, mots clés",
+   "obstacle": "« Elle lui est ordonnée » emploie « ordonnée » dans un sens technique que le lecteur prendra pour un commandement.",
+   "avant": "La propriété privée est légitime, et elle lui est ordonnée.</mot>",
+   "apres": "La propriété privée est légitime, et elle reste au service de ce don : le superflu doit servir à ceux qui manquent du nécessaire.</mot>",
+   "source": "même abrégé, leçon 2, partie 4 (encadré)"
+  }
+ ]
+}

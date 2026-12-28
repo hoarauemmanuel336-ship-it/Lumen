@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>À partir de 1296, le roi de France Philippe le Bel et le pape Boniface VIII s'opposent deux fois : d'abord sur les impôts que le roi lève sur le clergé, puis, en 1301, sur une question plus grave, celle de savoir si un roi est soumis à l'autorité du pape, et en quoi. En 1303, à Anagni, près de Rome, les hommes du roi s'emparent du pape, qui meurt un mois plus tard. Rome est déchirée entre de grandes familles, et les terres du pape en Italie sont en révolte.</p>\n<p>En 1305, les cardinaux élisent l'archevêque de Bordeaux, qui devient Clément V. Plusieurs raisons le retiennent au nord des Alpes. Le roi exige deux procès, l'un contre la mémoire de Boniface VIII, l'autre contre les Templiers, un ordre de religieux qui sont aussi des soldats, et le pape veut rester assez près pour peser sur leur issue. Il a aussi un concile à préparer, l'Italie est en guerre, et il est souvent malade. Il s'installe à Avignon en 1309, pour un temps qu'il croit court.</p>",
+   "raison": "le conflit commence en 1296 et non au XIVe siècle (cours 30/02, l. 638) ; l. 661 : la querelle de l'impôt est réglée en 1297, et le conflit qui mène à Anagni « ne porte plus sur l'argent mais sur la souveraineté elle-même » ; les Templiers n'étaient pas présentés"
+  },
+  {
+   "i": 3,
+   "apres": "<p>Chaque camp cite l'Écriture. Les partisans du concile rappellent ce que dit Jésus du frère qui a péché et n'écoute personne : {Matthieu 18:17|dis-le à l’Église}. L'Église serait donc le dernier juge de tout chrétien, le pape compris. Leurs adversaires répondent que Jésus a confié l'Église à Pierre : {Matthieu 16:18|tu es Pierre, et sur cette pierre je bâtirai mon Église}. Il lui a dit aussi : {Luc 22:32|affermis tes frères}. Pour eux, c'est donc Pierre qui affermit les autres, et non les autres qui le jugent.</p>",
+   "raison": "on ne savait plus qui conclut ; cours 30/13, l. 871 : « Pour eux »"
+  },
+  {
+   "i": 6,
+   "apres": "<p>L'Église croit elle aussi à la prédestination, qui respecte la liberté de chacun et ne destine personne à l'enfer (<i>Catéchisme</i>, n. 600 et 1037). Mais Dieu seul connaît les siens. Si l'Église était faite d'eux seuls, personne ne saurait où elle est. Pour la foi catholique, elle est à la fois visible et spirituelle : un peuple que l'on voit, uni par la foi, les sacrements et la conduite des pasteurs.</p>\n<p>Ce peuple compte des pécheurs jusqu'à la fin. Jésus l'a dit dans une parabole où la mauvaise herbe, l'ivraie, pousse au milieu du blé. Les serviteurs veulent l'arracher, et le maître du champ les arrête : {Matthieu 13:30|Laissez-les pousser ensemble jusqu’à la moisson}. Le tri des bons et des mauvais appartient à Dieu, à la fin des temps. Un mauvais pasteur garde donc sa charge tant que l'Église ne la lui retire pas, parce qu'il la tient du Christ et non de ses vertus.</p>",
+   "raison": "« donc » faisait d'un enseignement de foi la conclusion d'un raisonnement qui n'y suffit pas ; cours 30/14, l. 867-869 (Lumen gentium 8)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

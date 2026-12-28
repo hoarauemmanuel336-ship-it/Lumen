@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "<p>Les uns et les autres lisent donc différemment les mêmes Écritures. En 2001, la Commission biblique, un groupe de spécialistes réuni par le Saint-Siège, a écrit que les chrétiens doivent admettre la lecture juive comme une lecture possible, parce qu'elle est dans la continuité des Écritures juives d'avant la destruction du Temple. Elle ne dit pas que les deux lectures se valent : pour la foi chrétienne, c'est la lumière du Christ qui révèle le sens plein des Écritures. Les études de cette commission ne sont pas des actes du Magistère, l'autorité qui enseigne dans l'Église.</p>",
+   "raison": "le document (104/02, l. 451) parle d'une continuité avec les Écritures juives du second Temple, non avec la lecture qu'en faisaient les juifs"
+  },
+  {
+   "i": 9,
+   "apres": "<p>On dit souvent que les religions sont des sentiers qui montent, par des versants différents, vers le même sommet. L'image veut la paix, et elle paraît humble : aucun sentier ne se dirait le seul bon.</p>\n<p>Mais les religions ne disent pas la même chose. Jésus est mort sur la croix, comme le croient les chrétiens, ou il ne l'est pas, comme l'affirme le Coran. L'homme vit une seule vie, ou il en vit plusieurs. Sur chacun de ces points, les deux réponses ne peuvent pas être vraies en même temps.</p>\n<p>L'image n'est pas si humble non plus. Pour savoir que tous les sentiers se rejoignent, il faudrait déjà voir le sommet. Celui qui l'affirme prétend donc connaître Dieu mieux que toutes les religions.</p>\n<p>Enfin, si aucune religion n'est plus vraie qu'une autre, les croyants n'ont plus rien à chercher ensemble, et le dialogue perd son objet. L'égalité, dans le dialogue, est celle des personnes, qui ont la même dignité. Leurs doctrines ne sont pas équivalentes pour autant.</p>\n<p>Un texte a pu troubler sur ce point. En février 2019, à Abou Dabi, le pape François et une haute autorité de l'islam sunnite, le grand imam d'al-Azhar, ont signé un document sur la fraternité humaine. On y lit que la diversité des religions, comme celle des races et des langues, est « une sage volonté divine ». Pris à la lettre, ce passage semble dire que Dieu veut plusieurs religions comme il veut plusieurs langues, et des catholiques s'en sont inquiétés. Le pape s'en est expliqué deux mois plus tard : Dieu a voulu permettre qu'il y ait beaucoup de religions, et ce qu'il veut, c'est la fraternité entre les hommes.</p>\n<p>Vouloir et permettre sont en effet deux choses différentes. Dieu veut la diversité des peuples et des cultures, qui est une richesse de sa création. Il permet celle des religions, où des erreurs se mêlent à des éléments de vérité et de sainteté, comme il permet bien des choses qu'il ne veut pas pour elles-mêmes.</p>",
+   "raison": "on ne voyait pas pourquoi la phrase de 2019 trouble, ni ce que veut dire « permettre » ; il manquait la fin de l'explication du pape (cours 104/10, « Un texte qui a fait débat »)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

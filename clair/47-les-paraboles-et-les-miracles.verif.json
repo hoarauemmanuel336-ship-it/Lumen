@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "</p>\n<p>Puisque tous reçoivent le même denier, nos bonnes œuvres sont-elles inutiles ? Non. L'Église enseigne que Dieu les récompense vraiment, et elle appelle mérite ce droit à une récompense. Ce droit ne vient pas de l'homme, qui a tout reçu de Dieu, même la force d'agir bien, et qui ne peut rien exiger de lui. Il vient de Dieu, qui a voulu que ses propres dons deviennent nos mérites : quand il les récompense, il couronne ce qu'il a lui-même donné.</p>",
+   "raison": "« droit à une récompense » puis « ne peut rien exiger » se contredisaient en apparence (cours 47/08, l. 830-831)"
+  },
+  {
+   "i": 5,
+   "apres": "Des scribes disent : {Marc 3:22|C’est par le chef des démons qu’il chasse les démons.} Ils contestent l'origine de ce pouvoir, et admettent donc qu'il l'exerce. Les premiers chrétiens n'auraient guère inventé une accusation aussi gênante.",
+   "raison": "tour incorrect"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

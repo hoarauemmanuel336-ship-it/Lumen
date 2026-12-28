@@ -1,0 +1,29 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "Le même verbe dira plus tard que Dieu va et vient dans la Tente, au milieu d'Israël. Le jardin était donc comme un premier sanctuaire, et quand Dieu en renvoie l'homme et la femme, c'est cette présence qu'ils perdent.</p>",
+   "raison": "le paragraphe s'ouvre déjà sur « Le premier lieu de cette présence » ; le renvoi du jardin n'était dit nulle part"
+  },
+  {
+   "i": 8,
+   "apres": "« Baptiser », en grec, veut dire « plonger ». Les Hébreux ont été comme plongés dans la nuée qui les couvrait et dans la mer qu'ils traversaient, et ils ont été ainsi liés à Moïse, leur guide. Paul y voit une figure du baptême, qui unit au Christ. La mer a englouti l'oppresseur ; le baptême efface le péché. C'est pourquoi",
+   "raison": "« baptisés en Moïse » restait inexpliqué ; cours 21/05, leçon 8 (l. 699 et 754)"
+  },
+  {
+   "i": 12,
+   "apres": "Les deux participent à l'unique sacerdoce du Christ, et ils diffèrent par nature, non par degré seulement. Le prêtre n'a donc pas simplement davantage de ce que tout baptisé possède : l'ordination lui donne d'agir au nom du Christ, tête de l'Église, et de rendre présent son sacrifice, ce que le baptême ne donne pas. Les fidèles joignent leur vie à ce sacrifice. Cette offrande des fidèles n'ajoute rien à la croix, elle y prend part.</p>",
+   "raison": "« une autre charge » réduisait la différence de nature à une fonction ; cours 21/06, leçon 9 (l. 791 et 846)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 2",
+   "obstacle": "le verset sur la foi du peuple suivait la phrase sur les eaux séparées sans lien avec elle",
+   "avant": "Comme à la création, Dieu sépare les eaux pour que la vie paraisse : {Exode 14:31|",
+   "apres": "Comme à la création, Dieu sépare les eaux pour que la vie paraisse. Sauvé, le peuple se met à croire : {Exode 14:31|",
+   "source": "reformulation d'après le verset"
+  }
+ ]
+}

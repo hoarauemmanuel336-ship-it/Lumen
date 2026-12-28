@@ -1,0 +1,36 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>Le système se brise dès 305. Cette année-là, Dioclétien et l'autre Auguste se retirent, leurs deux Césars prennent leur place, et il faut nommer de nouveaux adjoints. La règle est de les choisir au mérite, non par la naissance. Galère, l'un des deux nouveaux Augustes, fait nommer deux de ses fidèles, et l'on écarte les fils des empereurs, Constantin et Maxence, auxquels les soldats de leurs pères restent attachés.</p>\n<p>En 306, le père de Constantin meurt à York, et son armée acclame aussitôt le fils, qui rend la liberté de culte aux chrétiens de ses provinces. La même année, Maxence prend le pouvoir à Rome. Plusieurs empereurs se disputent alors l'Empire, et le sort des chrétiens dépend de celui dont ils sont les sujets.</p>\n<p>En 311, Galère, malade, arrête la persécution par un édit : il n'a pas réussi à ramener les chrétiens aux dieux. En Orient, un autre empereur, Maximin Daïa, la reprend bientôt, jusqu'en 313. En 312, Constantin marche contre Maxence. La religion n'est pas la cause de cette guerre, car Maxence ne persécute pas les chrétiens : les deux hommes se battent pour le pouvoir.</p>",
+   "raison": "« On écarte donc » présentait l'éviction comme un effet de la seule règle ; cours 27/07, l. 34 et 101 : Galère place deux de ses fidèles"
+  },
+  {
+   "i": 4,
+   "apres": "<p>Au XIXe siècle, l'historien Jacob Burckhardt voyait en Constantin un politique indifférent à la religion, qui s'est servi des chrétiens pour gouverner. Cette thèse est abandonnée, pour deux raisons. Les lettres de Constantin montrent un homme sans cesse occupé de Dieu, ce qui ne va pas avec l'indifférence. Et en 312, les chrétiens étaient une minorité, presque absente de l'armée de Gaule et de l'aristocratie romaine : miser sur eux contre la majorité païenne n'était pas un calcul évident.</p>\n<p>La plupart des historiens tiennent donc Constantin pour chrétien à ses propres yeux dès 312 au plus tard. S'il ménage les cultes païens, c'est selon eux par prudence, dans un Empire où les païens sont les plus nombreux. On discute encore de la part que le culte du Soleil gardait dans sa religion avant 324.</p>",
+   "raison": "l'explication est celle des historiens (cours 27/07, l. 437 et suite)"
+  },
+  {
+   "i": 6,
+   "apres": "<p>Cette foi était-elle libre de tout calcul ? L'historien établit des actes, il ne lit pas dans un cœur. Un homme peut d'ailleurs croire et calculer en même temps. L'Écriture rappelle cette limite quand Dieu choisit pour roi le jeune David, à qui personne ne pensait : {1 Samuel 16:7|l’homme regarde l’apparence, mais le Seigneur regarde le cœur}.",
+   "raison": "la phrase d'avant vient de dire « Sa foi est réelle » : la question la contredisait, et « croire par intérêt » n'a pas de sens clair"
+  },
+  {
+   "i": 8,
+   "apres": "<p>La dernière ligne du tableau répond à la question. Après le concile, Constantin change d'avis : il rappelle celui que Nicée a condamné et exile celui qui défend Nicée. Si la foi de Nicée n'avait tenu qu'à lui, elle serait tombée avec ce revirement. Elle est restée, parce que son autorité ne venait pas de lui : les évêques y avaient confessé la foi reçue des Apôtres, et l'Église entière y a reconnu la sienne.</p>",
+   "raison": "« avait été la sienne » pouvait s'entendre « s'il l'avait partagée »"
+  },
+  {
+   "i": 13,
+   "apres": "<p>L'Église s'est-elle donc contredite ? Il faut distinguer le principe et son application. Le principe est constant : la réponse de foi doit être libre, et personne ne doit être contraint à croire (<i>Dignitatis humanae</i> 10). Tertullien, Athanase et Augustin l'affirment. Ce qui a mûri, c'est ce qu'on en tire pour l'État. À la fin du IVe siècle, la plupart des évêques admettaient qu'il contraigne les hérétiques et ferme les temples ; l'Église enseigne aujourd'hui qu'il ne doit contraindre personne en matière religieuse, tant que l'ordre public juste est respecté.</p>\n<p>Elle ne dit pas pour autant que toutes les religions se valent. Le même texte du concile laisse intacte la doctrine traditionnelle : les hommes et les sociétés ont un devoir moral envers la vraie religion et l'unique Église du Christ (n. 1). Ce devoir demeure. Ce que le concile exclut, c'est la contrainte, car la vérité « ne s'impose que par la force de la vérité elle-même » (n. 1). Le concile reconnaît enfin qu'il y a eu parmi les chrétiens des manières d'agir contraires à l'esprit de l'Évangile (n. 12).</p>",
+   "raison": "« s'adresse à la conscience » réduisait à l'individu un devoir qui est aussi celui des sociétés ; cours 27/08, l. 1060 ; cours 49 (« Le devoir demeure ; ce qui est exclu, c'est la contrainte ») ; citation : cours 105, leçon 15, et cours 58"
+  },
+  {
+   "i": 14,
+   "apres": "<p>Le mot « unifié » s'éclaire par une remarque de saint Paul. Celui qui n'est pas marié, dit-il, cherche à plaire au Seigneur ; l'homme marié a aussi le souci des affaires du monde : {1 Corinthiens 7:33-34|il cherche à plaire à sa femme, et le voilà partagé}. Le moine choisit le célibat pour garder son cœur tout entier à Dieu.</p>\n<p>Ce choix n'est pas nouveau. Depuis les Apôtres, des chrétiens et des chrétiennes renonçaient au mariage pour le Royaume, jeûnaient et priaient. On les appelle des ascètes, et ils restaient dans leur ville. La nouveauté du IVe siècle est de partir et de former des groupes à part.</p>",
+   "raison": "le verset dit « il cherche à plaire au Seigneur » ; « ne pense qu'à » le durcissait"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

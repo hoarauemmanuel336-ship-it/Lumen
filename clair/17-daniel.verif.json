@@ -1,0 +1,34 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "</p>\n<p>Leur principal argument vient du chapitre 11, où un ange annonce à Daniel les guerres des rois grecs. Jusqu'à la profanation du Temple en 167, cette annonce suit les événements avec une grande précision. Elle décrit ensuite le camp d'Antiochus en terre d'Israël et place là, semble-t-il, la fin du roi ; or il est mort en Perse, en 164. Selon ces exégètes, l'auteur connaît donc les faits jusqu'en 167 et ignore comment le roi est mort : il a vraisemblablement achevé le livre entre ces deux dates.</p>",
+   "raison": "La conclusion était affirmée comme un fait : le cours dit « vraisemblablement achevé » et l'attribue aux exégètes (17/09, l. 127 et 168)."
+  },
+  {
+   "i": 5,
+   "apres": "qu’il buvait}. Le texte ne détaille pas ses raisons, mais le mot « se souiller » les fait comprendre. La table d'un roi païen servait des viandes que la Loi de Moïse déclare impures, et une partie des mets et du vin avait souvent été offerte aux dieux. En manger, c'était enfreindre la Loi et prendre part, de loin, au culte des idoles. Daniel demande avec courtoisie une autre nourriture,",
+   "raison": "Nuance du cours perdue : « Le texte ne détaille pas, mais le mot “se souiller” oriente » (17/09, l. 470)."
+  },
+  {
+   "i": 6,
+   "apres": "<p>Les deux listes ne s'appuient pas sur la même chose. Les Pères suivent l'histoire jusqu'à l'empire sous lequel le Christ est né, celui de Rome. La plupart des exégètes suivent le livre lui-même, qui distingue un royaume des Mèdes avant celui des Perses et dont les visions conduisent jusqu'aux rois grecs.</p>\n<p>À la fin du songe du roi, une pierre se détache d'une montagne,",
+   "raison": "Raccord : après le nouveau paragraphe sur les deux listes, « alors » ne renvoyait plus à rien."
+  },
+  {
+   "i": 8,
+   "apres": "</p>\n<p>Une corne figure la force d'un roi, et les premiers lecteurs reconnaissaient Antiochus IV dans celle-ci. Les « temps » sont le calendrier des fêtes, qu'il ordonna de profaner ; la « loi » est la Loi de Moïse, qu'il interdit. La durée s'additionne : un temps, deux temps et la moitié d'un temps font trois temps et demi, la moitié de sept, le nombre d'une épreuve limitée. Si l'on compte une année pour chaque temps, on retrouve à peu près la durée de la persécution, de 167 à 164. Les chapitres 8 et 11",
+   "raison": "Il manquait le passage des « temps » aux années, et la persécution n'a pas duré exactement trois ans et demi (17/09, l. 1059 : « durée approximative »)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 2, encadré",
+   "obstacle": "On ne voit pas le rapport entre le signe donné au roi et la maladie mentale en général.",
+   "avant": "Quant à la folie de Nabuchodonosor, elle est un signe donné à un roi, et la maladie mentale n'est pas une punition de l'orgueil.",
+   "apres": "Quant à la folie de Nabuchodonosor, le récit y voit un signe donné à ce roi, pour qu'il apprenne que le Très-Haut domine sur les rois. On ne peut pas en conclure que la maladie mentale serait une punition de l'orgueil.",
+   "source": "cours 17/09, l. 803"
+  }
+ ]
+}

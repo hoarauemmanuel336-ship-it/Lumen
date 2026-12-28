@@ -1,0 +1,29 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>Le signe avait un sens pour Achaz : le danger passerait avant que l'enfant ait grandi. Le texte ne dit pas qui est cet enfant, et la question reste ouverte. Mais la promesse dépasse la situation du roi, car elle s'adresse à toute la maison de David, et la suite du livre donne à l'enfant royal des noms qui dépassent tout roi humain, comme {Isaïe 9:5|Dieu fort}.</p>\n<p>Matthieu la reconnaît accomplie en Jésus : né dans la maison de David, conçu d'une vierge, il est Dieu avec nous en personne. Cette lecture appartient à l'Écriture inspirée. L'Église tient donc que Dieu préparait par la parole d'Isaïe plus que ce que ses premiers auditeurs pouvaient voir.</p>",
+   "raison": "Formule du cours, sans la durcir (cours 60/01, leçon 3)."
+  },
+  {
+   "i": 4,
+   "apres": "<p>Un jour, on annonce à Jésus que sa mère et ses frères l'attendent dehors. Il répond : {Luc 8:21|Ma mère et mes frères, ce sont ceux qui écoutent la parole de Dieu et la mettent en pratique.} Une autre fois, une femme bénit le sein qui l'a porté. Il répond : {Luc 11:28|Bien plus : heureux ceux qui écoutent la parole de Dieu et qui la gardent !} On pourrait croire qu'il écarte sa mère au profit de ceux qui croient.</p>\n<p>Or Luc a montré que Marie est la première d'entre eux. Elle a cru l'ange, elle gardait les événements dans son cœur, et Élisabeth lui avait dit : {Luc 1:45|Heureuse celle qui a cru}. Jésus ne refuse donc pas la louange faite à sa mère, il en donne la vraie raison, qui est la foi de Marie. Saint Augustin l'explique ainsi : Marie est plus heureuse d'avoir reçu la foi du Christ que d'avoir conçu sa chair.</p>",
+   "raison": "La même idée était dite deux fois de suite, par le texte puis par saint Augustin."
+  },
+  {
+   "i": 12,
+   "apres": "faisait de Jacques, frère du Seigneur, l'un des Douze. Or Jean écrit que, pendant la vie publique, {Jean 7:5|même ses frères ne croyaient pas en lui} : on comprend mal que l'un d'eux ait été choisi parmi les Apôtres.",
+   "raison": "Le verset était posé sans la conclusion (cours 60/05, leçon 10)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 5, partie 4",
+   "obstacle": "« Cette dernière sous une forme corrigée » : on ne savait ni quelle explication, ni quelle correction.",
+   "avant": "Beaucoup de spécialistes catholiques gardent cette dernière sous une forme corrigée.",
+   "apres": "Beaucoup de spécialistes catholiques gardent l'explication des cousins sous une forme corrigée, où ce Jacques n'est plus l'un des Douze.",
+   "source": "cours 60/05, leçon 10, partie « Les faiblesses de la thèse, et sa forme corrigée »"
+  }
+ ]
+}

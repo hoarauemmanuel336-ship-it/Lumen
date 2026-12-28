@@ -1,0 +1,19 @@
+{
+ "amender": [
+  {
+   "i": 7,
+   "apres": "<p>Laquelle de ces deux éditions est la Parole de Dieu ? L'Église tient le livre pour inspiré, sans dire que l'une des deux le serait seule. Elle a d'ailleurs reçu les deux textes. La Septante lui vient des Apôtres, et c'est sur l'hébreu que saint Jérôme a fait sa traduction latine, la Vulgate.</p>",
+   "raison": "« Laquelle » n'avait pas de nom auquel renvoyer au début du paragraphe."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 4",
+   "obstacle": "« une lettre » : on ne sait pas laquelle, ni ce qu'elle a à voir avec la Loi écrite dans les cœurs.",
+   "avant": "Saint Paul parle d'une lettre {2 Corinthiens 3:3|écrite",
+   "apres": "Saint Paul le dit aux chrétiens de Corinthe : ils sont eux-mêmes comme une lettre du Christ, {2 Corinthiens 3:3|écrite",
+   "source": "cours 17/05, l. 2107 et 2152"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>L'Église enseigne aussi que l'État ne doit pas donner de reconnaissance juridique aux unions entre personnes de même sexe (Congrégation pour la doctrine de la foi, 2003, texte approuvé par Jean-Paul II). Voici sa raison. Si la loi protège le mariage plus que d'autres liens, c'est à cause du service qu'il rend à toute la société : l'union d'un homme et d'une femme est ouverte par sa nature à la transmission de la vie, et des enfants peuvent y naître et y être élevés. En donnant un statut légal à des unions qui n'ont pas cette nature, l'État manquerait à son devoir de protéger le mariage.</p>\n<p>Ce jugement ne demande pas à la loi de punir : elle peut laisser aux personnes leur liberté sans donner à leur union un statut public. Il porte sur une institution, et non sur la valeur des personnes. L'Église demande d'accueillir les personnes homosexuelles avec respect, compassion et délicatesse, et d'écarter envers elles toute marque de discrimination injuste (<i>Catéchisme</i>, n. 2358). Le document de 2003 rappelle que ceux qui vivent ensemble peuvent, comme tous les citoyens, régler leurs intérêts communs par le droit ordinaire.</p>",
+   "raison": "le cours 93/01 (« Les unions entre personnes de même sexe » et « Tolérer n'est pas approuver ») refuse toute reconnaissance juridique, et non seulement le même statut ; la phrase finale retirée portait la distinction entre laisser libre et donner un statut public, rétablie en clair"
+  },
+  {
+   "i": 4,
+   "apres": "<p>La première est une philosophie, héritée des Lumières. Elle défend la liberté de penser, de croire et de publier. Mais elle fait de la raison humaine l'autorité suprême, qui n'a de comptes à rendre ni à Dieu, ni à une loi morale qu'elle n'aurait pas posée. Dans ce système, résume Léon XIII, « chacun est à soi-même sa propre loi ». Il en découle qu'aucune religion ne peut se dire vraie, et que toutes se valent.</p>\n<p>Les papes ont condamné cette thèse, dès Grégoire XVI en 1832, parce que la conscience a des devoirs envers la vérité. Ils n'ont condamné ni la liberté elle-même, que Léon XIII appelle un bien excellent, ni les régimes où le peuple a sa part. En 1965, le concile Vatican II tient les deux ensemble : nul ne doit être contraint en matière religieuse, et chacun a le devoir de chercher la vérité.</p>",
+   "raison": "la raison donnée n'est pas dans le cours ; 93/04, corrigé « Une liberté sans vérité », donne celle-ci"
+  },
+  {
+   "i": 6,
+   "apres": "Lui ôter cet espoir, c'est le rendre plus dépendant.</p>\n<p>Le pape ajoute que posséder est un droit que l'homme tient de sa nature, et que l'État ne peut pas l'abolir. Si l'État possédait tout, il deviendrait aussi le maître de la vie des familles. Le socialisme repose enfin sur l'idée que riches et pauvres sont ennemis par nature, alors qu'ils ont besoin les uns des autres.</p>",
+   "raison": "« retirer » exclurait l'expropriation avec indemnité, que l'Église admet ; Rerum novarum vise l'abolition"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

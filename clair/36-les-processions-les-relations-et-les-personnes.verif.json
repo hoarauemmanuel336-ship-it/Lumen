@@ -1,0 +1,46 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>Ces versets parlent d'abord de la venue du Fils et de l'Esprit parmi nous. L'Église y a lu aussi leur origine en Dieu. Un ambassadeur arrive un jour dans un pays, et son arrivée fait connaître un lien plus ancien qu'elle, celui qui l'unit au chef d'État qui l'envoie. De même, la venue du Fils et de l'Esprit fait connaître de qui ils viennent.</p>\n<p>L'image a une limite : l'ambassadeur a été nommé un jour, alors qu'en Dieu ce lien n'a pas commencé. Jésus parle à son Père de {Jean 17:5|la gloire que j’avais auprès de toi avant que le monde existe}. Il était donc auprès du Père avant de venir chez nous.</p>",
+   "raison": "la limite de l'image, que donne le cours (36/03, exemple de l'ambassadeur : une nomination), manquait"
+  },
+  {
+   "i": 4,
+   "apres": "La théologie s'appuie sur ce nom. Quand vous réfléchissez à vous-même, vous formez une idée de vous, plus ou moins ressemblante. Le Père se connaît parfaitement, et il se dit tout entier dans une seule Parole, qui lui ressemble en tout.</p>\n<p>Pourquoi cette Parole est-elle un Fils, alors que nos idées ne sont pas nos enfants ? Un fils est un vivant qui vient d'un autre, qui lui ressemble et qui a la même nature que lui. L'idée que vous avez de vous vient bien de vous et vous ressemble, mais elle n'a pas votre nature : elle est une pensée, et non un homme. Votre esprit existait avant elle, et il demeure quand elle est passée. En Dieu, connaître ne s'ajoute pas à être, c'est une seule et même chose. La Parole que le Père conçoit en se connaissant a donc la nature divine elle-même : elle est Dieu, comme lui. Elle vient de lui, elle lui ressemble parfaitement et elle a sa nature : c'est ce qui fait un fils. Voilà pourquoi la même Personne s'appelle Verbe et Fils.</p>",
+   "raison": "« qui existait avant elle » était ambigu, et la conclusion ne revenait pas à la définition du fils (36/03, leçon 4)"
+  },
+  {
+   "i": 9,
+   "apres": "</p>\n<p>Saint Augustin s'en est servi contre les disciples d'Arius. Leur argument était le suivant. Rien ne change en Dieu : tout ce qu'on dit de lui dit donc sa nature, et jamais une qualité qui pourrait venir ou s'en aller. Or le Père est inengendré, et le Fils est engendré. Ils auraient donc deux natures différentes.</p>\n<p>Augustin accorde que rien ne change en Dieu. Mais, à côté de la nature et des qualités qui passent, il y a une troisième manière de parler, qui dit un rapport à un autre. « Dieu », « bon », « éternel » disent la nature, et se disent du Père comme du Fils. « Père » et « Fils » disent une relation, et cette relation est éternelle. Il en va de même d'« engendré », car on est engendré par quelqu'un ; et « inengendré » dit seulement que le Père ne vient de personne. L'un est toujours Père, l'autre toujours Fils, et leur nature est la même.</p>",
+   "raison": "« troisième » sans que l'on voie les deux autres ; l'argument des ariens portait sur « inengendré » et « engendré », et la réponse n'y revenait pas (36/04, livre V de La Trinité)"
+  },
+  {
+   "i": 10,
+   "apres": "<p>En Dieu, rien ne s'ajoute, car il n'est pas fait de morceaux assemblés. Un homme peut perdre sa bonté et rester un homme : elle est en lui une qualité de plus. La bonté de Dieu n'est pas une qualité qu'il aurait et pourrait perdre, elle est Dieu même. Il en va ainsi de tout ce qui est en lui.</p>\n<p>Appliquons cela à la relation. Le Père n'est pas quelqu'un qui existerait d'abord et qui aurait, en plus, un Fils. Il est Père de tout son être et depuis toujours. Sa paternité, c'est-à-dire sa relation au Fils, ne s'ajoute donc pas à lui comme celle de Paul. Elle est Dieu même, et elle existe par elle-même, sans avoir besoin d'être portée par un autre. Or une relation qui existe par elle-même, et qui se distingue de la relation opposée, est quelqu'un. En Dieu, la paternité est quelqu'un : le Père.</p>",
+   "raison": "« sa relation est le Père » restait posé : le maillon du cours (36/04, leçon 4 : une relation qui subsiste et se distingue par son opposition, c'est quelqu'un) manquait"
+  },
+  {
+   "i": 12,
+   "apres": "Ses noms surprennent, car ils semblent convenir aussi bien aux deux autres Personnes : le Père et le Fils sont esprit, ils sont saints, ils aiment. Cela tient à la pauvreté de notre langue. Pour ce que produit la connaissance, elle a des mots, comme « pensée » ou « parole » ; pour ce que l'amour fait naître en celui qui aime, elle n'en a presque pas. La tradition latine retient pourtant trois noms propres de l'Esprit.</p>",
+   "raison": "formule peu claire"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 5, partie 1",
+   "obstacle": "l'ambassadeur, qui dans la leçon 1 aide à comprendre l'envoi du Fils, sert ici de contre-exemple sans qu'on dise où la comparaison cesse",
+   "avant": "Un ambassadeur porte la parole de son roi, et pourtant personne ne dirait qu'en le voyant on a vu le roi. Jésus dit bien plus : le Père est en lui, et lui dans le Père.</p>",
+   "apres": "Un ambassadeur vient de la part de son roi et porte sa parole. Mais il ne répondrait pas à celui qui demande à voir le roi : « Qui m'a vu a vu le roi. » Son visage n'est pas celui du roi, et le roi, resté dans son pays, n'est pas en lui. La comparaison convient donc à l'envoi de Jésus, et elle ne suffit pas à dire son union avec le Père : le Père est en lui, et lui dans le Père.</p>",
+   "source": "cours 36/06, premier exemple (« Jésus va plus loin que tout ambassadeur »), et 36/03 (l'ambassadeur et l'envoi)"
+  },
+  {
+   "ou": "leçon 5, partie 1",
+   "obstacle": "« À cause de cette unité » : la citation renvoie à une phrase que le lecteur n'a pas",
+   "avant": "étend cette parole aux trois Personnes : « À cause de cette unité,",
+   "apres": "étend cette parole aux trois Personnes. Il vient de rappeler qu'elles sont un seul Dieu, parce qu'elles ont une seule nature, et il en tire la conséquence : « À cause de cette unité,",
+   "source": "cours 36/06, explication du décret de Florence"
+  }
+ ]
+}

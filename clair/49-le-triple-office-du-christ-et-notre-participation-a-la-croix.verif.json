@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 6,
+   "apres": "Saint Augustin résume la prière du Christ en trois temps. Le Christ prie pour nous comme notre prêtre. Il prie en nous comme notre tête : l'Église est son corps, nous en sommes les membres, et notre prière devient la sienne. Et nous le prions comme notre Dieu.</p>",
+   "raison": "« le » ne renvoyait à rien de précis. Le cours 49/07 (l. 560) dit : notre prière devient la sienne ; la réécriture l'inversait."
+  },
+  {
+   "i": 8,
+   "apres": "<p>Le <i>Catéchisme de l'Église catholique</i> (n. 2105) rappelle que les sociétés, comme les personnes, ont un devoir moral envers la vraie religion et l'unique Église du Christ. Concrètement, les lois d'un pays doivent respecter la loi morale que Dieu a inscrite dans le cœur de l'homme, la vie publique rester ouverte à Dieu, et l'Église y être libre d'annoncer l'Évangile et de servir.</p>\n<p>Ce devoir permet-il d'imposer la foi par la loi ? Le concile Vatican II répond non : nul ne peut être forcé de croire ni, dans de justes limites, empêché de suivre sa conscience en matière religieuse. L'acte de foi est libre, et aucune loi ne peut le produire. Le concile n'a pas supprimé pour autant le devoir des sociétés : il précise que ce devoir demeure intact. La société est appelée à reconnaître le Christ, mais elle ne peut contraindre personne à croire en lui.</p>\n<p>Ce sont surtout les laïcs,",
+   "raison": "« leurs » pouvait renvoyer aux personnes. Le raisonnement tenait dans une formule ; il manquait que la société est appelée à reconnaître le Christ (cours 49/09, l. 850 et 905)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 5, début",
+   "obstacle": "on ne voit pas ce que l'image de Dieu vient faire dans la réponse sur l'impôt : le rapprochement avec l'image de l'empereur sur la pièce n'est pas dit",
+   "avant": "L'État est légitime dans son domaine. Il ne peut pas réclamer l'homme tout entier, qui porte l'image de Dieu, et quand il commande le mal,",
+   "apres": "La pièce qui sert à payer l'impôt porte l'image de l'empereur : elle lui revient, et l'État est légitime dans son domaine. Mais l'homme porte l'image de Dieu, qui l'a créé : il revient tout entier à Dieu, et l'État ne peut pas le réclamer pour lui. Quand l'État commande le mal,",
+   "source": "cours 49/09, leçon 9 (l. 816 et 896)"
+  }
+ ]
+}

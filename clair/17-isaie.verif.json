@@ -1,0 +1,41 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "Beaucoup de ceux qui soutenaient cette idée raisonnaient ainsi : personne ne peut connaître l'avenir, donc un texte qui nomme Cyrus a été écrit après Cyrus. La Commission voulait surtout écarter ce principe, qui revient à dire que Dieu ne peut pas parler par un prophète. Cette décision était une directive de prudence, et non une définition de foi. En 1955,",
+   "raison": "« Sa réponse » : aucune question posée à la Commission n'a été mentionnée."
+  },
+  {
+   "i": 5,
+   "apres": "jusqu’à ce que soit entrée la plénitude des nations}. Les « nations » sont les peuples non juifs, à qui l'Évangile est alors annoncé, et leur « plénitude » veut dire que ces peuples seront entrés au complet dans le peuple de Dieu. Le refus d'une partie d'Israël prendra fin à ce moment, et Paul ajoute : {Romains 11:26|Et ainsi, tout Israël sera sauvé}.</p>\n<p>Quant à celui",
+   "raison": "« Plénitude » restait inexpliqué, et la suite du verset montre à quoi mène la fin de l'endurcissement (19/03, l. 1558-1559)."
+  },
+  {
+   "i": 6,
+   "apres": "</p>\n<p>Une rançon est le prix que l'on verse pour libérer un captif. L'image dit ici ce que notre libération a coûté au Christ : sa propre vie. Elle ne décrit pas un marché, comme s'il avait fallu payer quelqu'un qui aurait eu des droits sur les hommes. Le prophète annonçait déjà un rachat sans paiement : {Isaïe 52:3|vous serez rachetés sans argent}. Le Christ offre sa vie à Dieu, par amour pour nous.</p>",
+   "raison": "La querelle de la rançon payée au démon est un détail d'histoire que le lecteur n'a pas en tête : on la retire, comme CLARTE.md le permet. Le point de doctrine reste (aucun marché, personne n'a de droits sur les hommes, l'offrande va à Dieu), appuyé sur le livre d'Isaïe lui-même (17/03, l. 857 et 862)."
+  },
+  {
+   "i": 8,
+   "apres": "c'est parce qu'il est innocent que son offrande peut leur profiter. Un coupable que l'on punit paie pour sa propre faute ; lui n'en a aucune, et ce qu'il souffre, il le souffre pour les autres.</p>",
+   "raison": "« Un coupable qui souffre porte sa propre faute » ramenait l'idée, écartée dans la partie précédente, que la souffrance est une punition."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 3, partie 1",
+   "obstacle": "« Il » suit le nom d'Achaz et désigne l'envoyé assyrien ; « les dieux vaincus » n'est pas expliqué.",
+   "avant": "Il range le Seigneur parmi les dieux vaincus.",
+   "apres": "L'envoyé rappelle que les dieux des autres peuples n'ont pas sauvé leur pays de l'Assyrie, et il met le Seigneur au même rang qu'eux.",
+   "source": "cours 17/02, l. 1387-1388"
+  },
+  {
+   "ou": "leçon 5, partie 4",
+   "obstacle": "« la descendance qu'il fait vivre » : on ne sait pas de qui il s'agit.",
+   "avant": "puis elle s'ouvre sur la descendance qu'il fait vivre.</p>",
+   "apres": "puis elle s'ouvre de nouveau sur un grand nombre, sa descendance, ceux qui deviennent à leur tour serviteurs de Dieu grâce à lui.</p>",
+   "source": "cours 17/03, l. 1544-1545"
+  }
+ ]
+}

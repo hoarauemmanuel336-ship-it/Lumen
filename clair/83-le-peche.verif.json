@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 5,
+   "apres": "<p>Après le pardon, tout n'est pas encore guéri. Par tout péché, même véniel, on a voulu un plaisir ou un avantage plus qu'il ne fallait, et le cœur en garde un pli. L'amitié avec Dieu est rétablie, mais ce pli doit être redressé, ici-bas par la pénitence et les épreuves acceptées, ou, après la mort, au purgatoire. Cette purification se nomme la peine temporelle, parce qu'elle a une fin.</p>",
+   "raison": "la réécriture avait perdu « tout péché » ; le Catéchisme et le cours (83/03, n. 1472) disent « tout péché, même véniel »"
+  },
+  {
+   "i": 6,
+   "apres": "Une fraude ruine une entreprise et laisse des employés sans travail : ils en souffrent, ils n'en sont pas coupables. Les suites d'une faute passent aux autres, la culpabilité ne passe pas.</p>\n<p>L'Église refuse donc l'idée qu'un peuple entier serait coupable. Pendant des siècles, on a accusé les Juifs en bloc de la mort de Jésus. Le concile Vatican II a écarté cette accusation (<i>Nostra aetate</i>, 1965) : ce qui a été commis pendant la Passion ne peut être imputé ni à tous les Juifs vivant alors, sans distinction, ni aux Juifs d'aujourd'hui. Il rappelle que le Christ est mort en raison des péchés de tous les hommes.</p>\n<p>Dire qu'un groupe n'est pas coupable en bloc ne veut pas dire que personne ne l'est. Dans tout mal commis à plusieurs, une guerre ou une fraude, chacun répond de sa propre part, grande ou petite.</p>",
+   "raison": "l'accusation était écartée sans dire ce que le concile enseigne, et la phrase « Mais, dans un mal commis à plusieurs, chacun répond de sa part » semblait viser encore les Juifs (cours 83/06, « Pas de culpabilité collective »)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

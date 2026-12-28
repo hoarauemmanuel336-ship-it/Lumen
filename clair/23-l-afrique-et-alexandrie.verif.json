@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<attention><p>On attribue souvent à Tertullien la phrase « je crois parce que c'est absurde », comme si la foi devait renoncer à la raison. Elle ne se trouve dans aucun de ses écrits. Il dit que la mort du Fils de Dieu est croyable parce qu'elle paraît inepte au monde, et il commente là saint Paul : {1 Corinthiens 1:23|nous, nous proclamons un Christ crucifié, scandale pour les Juifs, folie pour les païens}. Plusieurs historiens pensent qu'il raisonne ici en orateur : ce que personne n'aurait inventé pour plaire, un Dieu crucifié, porte la marque de la vérité. Le livre où il le dit raisonne d'un bout à l'autre.</p></attention>",
+   "raison": "le cours dit « plusieurs historiens pensent », non « probablement », et donne la conclusion qui manquait ; 23/13, l. 701"
+  },
+  {
+   "i": 8,
+   "apres": "<definition terme=\"Validité et fruit\">un sacrement est valide quand il est vraiment donné. Il porte son fruit quand celui qui le reçoit en accueille la grâce.</definition>\n<p>Cette distinction montre ce que Cyprien avait vu et ce qui lui échappait. Pour saint Augustin, un baptême donné hors de l'Église est valide, mais il ne porte son fruit, la grâce du salut, que dans l'unité de l'Église. Cyprien, dit-il, avait donc raison de lier à l'Église le salut que donne le baptême ; il avait tort d'en conclure que ce baptême n'existait pas.</p>\n<p>L'Église a précisé ce point pour ceux qui naissent dans une communauté séparée, sans être coupables de la division : elle enseigne aujourd'hui que la foi reçue au baptême les justifie, c'est-à-dire que ce baptême leur donne la grâce.</p>",
+   "raison": "le fruit n'était pas nommé, l'avis d'Augustin et l'enseignement actuel se suivaient sans que l'on voie que le second corrige l'application du premier ; cours 23/14, l. 1110 et 1119"
+  },
+  {
+   "i": 13,
+   "apres": "Selon leur chute, ils sont devenus anges, âmes humaines ou démons. L'inégalité viendrait donc de leur liberté, et non d'une injustice de Dieu.</td>",
+   "raison": "une hypothèse rejetée ne se dit pas à l'indicatif, qui la ferait prendre pour vraie"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

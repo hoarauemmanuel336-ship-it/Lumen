@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "</p>\n<p>Les trois premières règles portent sur la nourriture. La Loi interdisait ces aliments aux Juifs : si les païens s'en abstenaient, tous pouvaient manger à la même table. Elles sont tombées quand la question ne se posait plus. La dernière relève de la loi morale et demeure.</p>",
+   "raison": "le sang n'est pas une viande"
+  },
+  {
+   "i": 6,
+   "apres": "<p>Cette dispute entre deux apôtres a beaucoup occupé les Pères de l'Église, ces grands maîtres des premiers siècles. Saint Jérôme pensait qu'elle était convenue : chacun aurait joué un rôle, pour instruire les fidèles. Saint Augustin lui répondit que Paul écrit que Pierre « était dans son tort » : si ce n'était pas vrai, l'Écriture contiendrait un mensonge, et l'on ne pourrait plus s'y fier. La faute était donc réelle, et Augustin admirait l'humilité de Pierre à recevoir le reproche. Sa lecture s'est imposée dans l'Église latine.</p>",
+   "raison": "« gênés » n'est pas dans le cours (« l'incident a beaucoup occupé les Pères ») ; « joué un rôle » fait comprendre l'argument d'Augustin sur le mensonge"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, corrigé 2",
+   "obstacle": "le corrigé passe de 51-52 à 50-51 sans dire pourquoi",
+   "avant": "Paul, qui comparaît devant lui, est à Corinthe vers 50-51.",
+   "apres": "Paul, qui comparaît devant lui vers la fin d'un séjour d'un an et demi, est à Corinthe vers 50-51.",
+   "source": "cours 19/02, leçon 12"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "ou": "leçon 1, partie 1",
+  "obstacle": "Deux phrases paraissent se contredire : la foi suppose que l'on sache d'abord que Dieu existe, et pourtant on peut tenir l'existence de Dieu par la foi.",
+  "avant": "<p>Celui qui ne suit pas la démonstration peut tenir ces vérités par la foi, parce que Dieu les a révélées aussi. Sa foi n'en est pas moins sûre.</p>",
+  "apres": "<p>Faut-il alors avoir démontré que Dieu existe pour avoir le droit de croire ? Non. La plupart des hommes n'ont jamais suivi une telle démonstration. Or Dieu a révélé aussi ces vérités que la raison peut atteindre : quand on croit ce qu'il a dit, transmis par l'Église, on croit du même coup qu'il existe. La même vérité est donc sue par celui qui suit la preuve, et crue par les autres, dont la foi n'est pas moins sûre.</p>",
+  "source": "cours 09/01, leçon 2 (texte et corrigé)"
+ },
+ {
+  "ou": "leçon 2, partie 3, première voie",
+  "obstacle": "La conclusion « il faut donc une source » arrive sans que l'on voie pourquoi la suite des causes ne pourrait pas continuer sans fin.",
+  "avant": "Si ce qui fait changer change aussi, il reçoit d'un autre à son tour. Il faut donc une source de tout changement qui n'ait elle-même rien à recevoir.",
+  "apres": "Si ce qui fait changer change aussi, il reçoit d'un autre à son tour. Mais une suite où chacun ne ferait que transmettre ne donnerait rien, comme les bâtons sans la main. Il faut donc une source de tout changement qui n'ait elle-même rien à recevoir.",
+  "source": "cours 09/02, leçon 3"
+ },
+ {
+  "ou": "leçon 2, partie 3, troisième voie",
+  "obstacle": "L'argument est réduit à une phrase (« rien n'assurerait qu'il y ait quelque chose »), puis l'expression « l'être nécessaire par soi » et une difficulté de spécialistes arrivent sans explication.",
+  "avant": "<p>Le chêne a commencé et il finira. Il existe, et il pourrait ne pas exister. Si tout était ainsi, rien n'assurerait qu'il y ait quelque chose, car de rien, rien ne vient. Il existe donc un être qui ne peut pas ne pas être. S'il tenait cela d'un autre, il faudrait remonter jusqu'à celui qui ne le doit à personne : l'être nécessaire par soi. Saint Thomas écrit ici que, si tout pouvait ne pas être, à un moment rien n'aurait existé. Ce passage est discuté, et l'on en propose plusieurs lectures.</p>",
+  "apres": "<p>Le chêne a commencé et il finira. Il existe, et il pourrait ne pas exister : rien en lui ne lui assure l'existence. Supposons que tout soit ainsi. Rien ne garantirait alors qu'il y ait quelque chose. Et s'il n'y avait rien, rien ne pourrait commencer, car de rien, rien ne vient. Or le monde existe. Tout n'est donc pas comme le chêne : il y a un être qui ne peut pas ne pas être. On l'appelle nécessaire.</p>\n<p>Cet être doit-il sa solidité à un autre ? Il faudrait alors remonter à cet autre, et finalement à celui qui ne la doit à personne : l'être nécessaire par soi. Une étape du texte de saint Thomas, où il dit que, si tout pouvait ne pas être, à un moment rien n'aurait existé, est discutée, et l'on en propose plusieurs lectures.</p>",
+  "source": "cours 09/02, leçon 5"
+ },
+ {
+  "ou": "leçon 2, partie 3, quatrième voie",
+  "obstacle": "« Ce qui est bon en partie seulement ne l'est pas par soi-même, sinon rien ne limiterait sa bonté » : le cœur de l'argument tient en une incise que l'on ne comprend pas ; la réserve sur le poids reste sans raison.",
+  "avant": "Ce qui est bon en partie seulement ne l'est pas par soi-même, sinon rien ne limiterait sa bonté. Il la reçoit, comme la lune sa lumière du soleil. Il existe donc une source pleinement bonne et vraie, d'où vient toute perfection. Le raisonnement vaut pour l'être, le vrai et le bien, qui n'enferment aucune limite. Il ne vaut pas pour le poids ou la taille.</p>",
+  "apres": "Les hommes et les choses sont donc bons, mais aucun ne l'est tout à fait. Cette limite est un signe. La lumière de la lune est faible parce que la lune ne brille pas d'elle-même : elle reçoit sa lumière du soleil. De même, ce qui serait bon par sa seule nature le serait sans limite ; ce qui n'est bon qu'en partie a reçu sa bonté. Il existe donc une source pleinement bonne et vraie, d'où vient toute perfection.</p>\n<p>On ne peut pas raisonner ainsi sur le poids, et conclure à un être infiniment lourd. Le poids appartient aux corps, qui ont toujours une limite. L'être, le vrai et le bien n'en enferment aucune.</p>",
+  "source": "cours 09/02, leçon 6"
+ },
+ {
+  "ou": "leçon 2, partie 4",
+  "obstacle": "On répond à une objection tirée de Newton sans l'avoir exposée : on ne voit pas en quoi un corps qui continue tout droit gênerait la première voie.",
+  "avant": "Selon Newton, un corps lancé continue tout droit, à la même vitesse, sans que rien le pousse. Mais ce principe ne porte que sur le déplacement, et la première voie part de tout changement. Newton lui-même demande une force pour que le corps accélère, freine ou tourne.</p>",
+  "apres": "La première voie dit que tout ce qui change reçoit d'un autre. Or, selon Newton, un corps lancé continue tout droit, à la même vitesse, sans que rien le pousse. Voilà, dit-on, un mouvement qui se passe de moteur, et la voie s'effondre.</p>\n<p>On répond deux choses. Ce principe ne porte que sur le déplacement des corps, alors que la première voie part de tout changement : l'eau qui chauffe, la pomme qui mûrit. Et le corps dont parle Newton garde le même état, il ne reçoit rien de nouveau. Dès que son état change, qu'il accélère, freine ou tourne, Newton demande lui aussi une cause, qu'il appelle une force.</p>",
+  "source": "cours 09/02, leçon 9"
+ },
+ {
+  "ou": "leçon 3, partie 1",
+  "obstacle": "La dernière phrase de la critique (« il faudrait savoir ce qu'il est, et nous ne le savons pas ») ne se rattache pas à ce qui précède.",
+  "avant": "cela ne fait pas vivre ce héros hors du livre. Pour voir dans l'idée de Dieu qu'il existe, il faudrait savoir ce qu'il est, et nous ne le savons pas. Il faut partir de ses œuvres.</p>",
+  "apres": "cela ne fait pas vivre ce héros hors du livre. De même, je dois penser comme existant l'être le plus grand que l'on puisse penser, et cela ne montre pas encore qu'il existe hors de ma pensée.</p>\n<p>Celui qui verrait Dieu tel qu'il est verrait aussi qu'il existe nécessairement. Mais nous ne le voyons pas, et notre idée de lui ne remplace pas cette vue. Nous ne connaissons que ses œuvres : c'est d'elles qu'il faut partir.</p>",
+  "source": "cours 09/03, leçon 6 ; cours 09/01, leçon 6"
+ },
+ {
+  "ou": "leçon 3, partie 2, la vérité",
+  "obstacle": "On ne voit pas pourquoi cette vérité serait « au-dessus » de l'esprit, ni comment on passe de 7 + 3 = 10 à Dieu ; la dernière phrase est une énigme.",
+  "avant": "Saint Augustin en conclut que notre esprit découvre au-dessus de lui une vérité qu'il ne fait pas. Ou bien elle est Dieu, ou bien ce qui est plus haut qu'elle est Dieu.</p>",
+  "apres": "Saint Augustin compare cette vérité à notre esprit. Est-elle au-dessous de lui ? Non : nous jugeons ce qui est au-dessous de nous, un mur qui devrait être droit, alors que personne ne juge que sept et trois devraient faire dix. C'est cette vérité qui nous corrige. Est-elle son égale ? Non plus : notre esprit change, apprend et se trompe, et elle ne change pas. Elle est donc au-dessus de lui.</p>\n<p>Augustin en tire sa conclusion. Tous appellent Dieu ce qui n'a rien au-dessus de soi. Si rien n'est plus haut que cette vérité, elle est Dieu ; et s'il y a quelque chose de plus haut qu'elle, c'est cela qui est Dieu. Dans les deux cas, Dieu existe.</p>",
+  "source": "cours 09/04, leçon 1"
+ },
+ {
+  "ou": "leçon 5, partie 1, liste",
+  "obstacle": "Le premier point enchaîne trois idées (le mal est un manque, il n'est pas un dieu rival, la révolte suppose un ordre du bien) ; on ne voit pas où il mène ni pourquoi l'ordre « demande une source ».",
+  "avant": "Le mal n'est donc pas une seconde puissance en face de Dieu. Et pour parler d'un manque, il faut savoir ce qui devrait être. Celui qui se révolte devant l'enfant malade a raison : ce mal ne devrait pas être. Sa révolte suppose un ordre du bien, et cet ordre demande lui-même une source.</li>",
+  "apres": "Le mal n'est donc pas une chose que Dieu aurait créée, ni une seconde puissance en face de lui. De plus, on ne parle d'un manque que si l'on sait ce qui devrait être. Celui qui se révolte devant l'enfant malade dit que ce mal ne devrait pas être, et il a raison. Mais il reconnaît par là que le bien est la règle, et non une affaire de goût. Or, si Dieu n'existe pas, d'où viendrait cette règle ? Le philosophe Boèce posait déjà les deux questions ensemble : si Dieu existe, d'où vient le mal ? Et s'il n'existe pas, d'où vient le bien ?</li>",
+  "source": "cours 09/08, leçon 3"
+ },
+ {
+  "ou": "leçon 5, partie 2, tableau",
+  "obstacle": "« La charité vient d'un amour assez plein pour se donner » : on ne voit pas en quoi cela répond à Nietzsche.",
+  "avant": "<td>Il constate un déclin, il ne démontre rien. La charité vient d'un amour assez plein pour se donner.</td>",
+  "apres": "<td>Il constate un déclin, il ne démontre rien. On peut certes pardonner parce qu'on n'ose pas se venger, et garder sa rancune. Mais le chrétien est appelé à autre chose : pardonner alors qu'il pourrait se venger, parce qu'il aime.</td>",
+  "source": "cours 09/08, leçon 6"
+ },
+ {
+  "ou": "leçon 5, partie 4",
+  "obstacle": "L'argument de Dawkins saute un maillon (pourquoi « compliqué » voudrait-il dire « improbable » ?), si bien que la réponse « Dieu est simple » ne se comprend pas.",
+  "avant": "Un créateur, dit-il, devrait être au moins aussi compliqué que l'univers, donc plus improbable encore.</p>\n<p>L'argument vaudrait contre un être fait de pièces assemblées. Dieu est simple, sans parties, et il n'est pas un objet de plus dans l'univers : il le fait exister.</p>",
+  "apres": "Plus une chose est compliquée, dit-il, moins il est probable qu'elle se trouve là par hasard : il faut que beaucoup de pièces se soient bien assemblées. Or un créateur devrait être au moins aussi compliqué que l'univers qu'il a conçu. Son existence serait donc plus improbable encore, et il faudrait expliquer d'où il vient.</p>\n<p>L'argument vaudrait contre un être fait de pièces assemblées. Mais Dieu est simple : il n'a pas de parties, et personne n'a eu à les réunir. Il n'est pas non plus un objet de plus dans l'univers, dont on calculerait les chances d'exister : il est ce qui fait exister l'univers.</p>",
+  "source": "cours 09/08, leçon 10"
+ },
+ {
+  "ou": "leçon 6, partie 3",
+  "obstacle": "« Une exigence de la vie morale » et « toutes les preuves reviennent en secret à celle qui part de l'idée de Dieu » sont deux allusions que le lecteur ne peut pas suivre ; la seconde est pourtant celle à laquelle on répond ensuite.",
+  "avant": "Kant n'est pas athée pour autant : il garde Dieu comme une exigence de la vie morale. Il ajoute que toutes les preuves reviennent en secret à celle qui part de l'idée de Dieu.</p>",
+  "apres": "Kant n'est pas athée pour autant. Le devoir, dit-il, a un sens si la vertu et le bonheur finissent par s'accorder, et Dieu seul peut les accorder : il faut donc admettre qu'il existe, même si on ne peut pas le démontrer.</p>\n<p>Kant critique aussi les preuves elles-mêmes. Selon lui, celles qui partent du monde ne mènent qu'à un être nécessaire. Pour dire que cet être est Dieu, le plus parfait de tous, elles s'appuieraient en secret sur l'argument de saint Anselme, qui part de l'idée de Dieu. Si cet argument tombe, toutes tomberaient avec lui.</p>",
+  "source": "cours 10/13, leçon 8 (postulat) ; cours 09/03, leçon 10 (les preuves)"
+ },
+ {
+  "ou": "leçon 6, partie 3, liste",
+  "obstacle": "Les trois réponses sont des formules : « elle est ce par quoi nous connaissons », « il a regardé par-dessus ses lunettes », « partent de choses qui existent » ; on ne voit pas à quoi chacune répond.",
+  "avant": "<li>L'idée n'est pas un écran devant la chose. Elle est ce par quoi nous connaissons la chose, comme on lit le sens à travers les lettres.</li>\n<li>Celui qui dit que nous ne voyons que des apparences prétend savoir ce qu'est réellement notre esprit. Il a donc regardé par-dessus ses lunettes.</li>\n<li>Les cinq voies partent de choses qui existent, et non d'une idée. Saint Thomas avait lui-même écarté la preuve par l'idée, cinq siècles avant Kant.</li>",
+  "apres": "<li>L'idée n'est pas un écran devant la chose. Quand vous lisez une phrase, vous ne regardez pas d'abord des lettres : vous saisissez le sens à travers elles. De même, nous ne connaissons pas d'abord nos idées ; par elles, nous connaissons les choses.</li>\n<li>La thèse de Kant se contredit. Dire que tout homme ne connaît que des apparences, c'est affirmer ce qu'est réellement l'esprit humain, et non ce qu'il paraît être. Celui qui parle ainsi prétend donc savoir au moins une chose telle qu'elle est : il a regardé par-dessus ses lunettes.</li>\n<li>Les cinq voies ne s'appuient pas sur l'idée de Dieu. Elles partent de choses qui existent, l'eau qui chauffe ou le chêne qui pousse, et remontent à ce dont elles dépendent. Saint Thomas avait lui-même écarté la preuve par l'idée, cinq siècles avant Kant.</li>",
+  "source": "cours 09/09, leçon 7 ; cours 09/03, leçon 10"
+ }
+]

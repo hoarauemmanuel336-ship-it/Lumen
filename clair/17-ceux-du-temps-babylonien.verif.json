@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 5,
+   "apres": "<p>L'Église enseigne que ce don est gratuit (<i>Catéchisme</i>, n. 1992, et concile de Trente, au XVIe siècle). Le Christ l'a mérité pour nous par sa Passion, et nous le recevons par la foi et le baptême. Rien de ce qui précède ce don ne le mérite, ni nos œuvres, ni même notre foi. La foi est pourtant, dit le concile, « le commencement du salut de l'homme » : par elle, on s'appuie sur Dieu et l'on accueille ce qu'il donne. Mais elle n'est pas un prix, contre lequel Dieu nous devrait la justice.</p>\n<p>De quelle foi s'agit-il ? L'Église précise que la foi qui justifie est une foi vivante, c'est-à-dire unie à l'espérance et à la charité, l'amour de Dieu et du prochain. Une foi sans charité ne suffit pas à sauver : celle dont parle Paul est {Galates 5:6|la foi qui agit par la charité}. On retrouve là les deux sens du mot d'Habacuc : la foi, qui s'appuie sur Dieu, et la fidélité, qui se montre dans la conduite.</p>",
+   "raison": "deux « mais » de suite ; « croire, c'est recevoir » réduisait la foi au fait de recevoir, à la manière de la foi seule ; le cours 17/16 dit, d'après Trente, qu'elle est le commencement du salut, sans mériter la justification ; deux « ainsi » de suite, et un conditionnel qui affaiblissait l'enseignement (cours : « il serait faux de dire qu'une foi sans charité suffit à sauver »)"
+  },
+  {
+   "i": 6,
+   "apres": "Les peuples écrasés prennent la parole contre leur oppresseur, dans cinq menaces qui contiennent chacune le mot « malheur ». Elles disent par exemple : malheur à celui qui entasse le bien des autres, à celui qui bâtit une ville dans le sang. Presque chaque fois, le mal annoncé est celui que l'oppresseur a commis : il a pillé, il sera pillé.",
+   "raison": "deux menaces sur cinq : la liste paraissait complète"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 9,
+   "apres": "<p>L'Église enseigne le fait : quand elle célèbre l'eucharistie, la Pâque du Christ « devient présente » (<i>Catéchisme</i>, n. 1364). Elle ne tranche pas la manière exacte dont un acte accompli un jour précis de l'histoire peut être présent aujourd'hui. Au XXe siècle, le moine allemand Odo Casel a soutenu que c'est l'acte même du Christ qui est là, sous le voile des rites. On lui a objecté qu'un acte est lié à son moment : comment celui-ci pourrait-il être présent lui-même sans être répété ?</p>\n<p>Des théologiens fidèles à saint Thomas d'Aquin répondent que c'est la puissance de cet acte qui est présente. C'est une puissance divine, qui agit par l'humanité du Christ, et elle atteint tous les temps. D'autres disent que l'acte est présent parce que le Christ ressuscité, qui l'a accompli, est là avec son offrande, que le Père agrée pour toujours. L'Église laisse ce débat ouvert.</p>",
+   "raison": "Le cours 63/03, leçon 8 (l. 662, 711), donne trois positions : l'acte lui-même, sa puissance, le Christ glorifié présent avec son offrande. La troisième manquait, et l'on ne voyait pas ce qu'on objectait à Casel."
+  },
+  {
+   "i": 13,
+   "apres": "<p>La liturgie a servi de témoin dans d'autres questions. Depuis des siècles, des chrétiens fêtaient la Conception de Marie, le moment où sa mère l'avait conçue. D'ordinaire, on fête un saint au jour de sa mort. Fêter la conception de Marie, c'était dire qu'il y avait déjà en ce premier instant quelque chose de saint. Restait à dire quoi, et les théologiens en ont longtemps discuté. L'objection la plus forte était celle-ci : si Marie n'avait jamais eu le péché originel, comment le Christ était-il aussi son Sauveur ? La réponse fut qu'il l'avait sauvée d'une manière plus parfaite, en la préservant du péché au lieu de l'en délivrer. En 1854, Pie IX a défini l'Immaculée Conception : Marie a été préservée du péché originel dès le premier instant de sa conception, en vue des mérites du Christ. La fête avait témoigné d'une conviction et posé la question ; c'est le pape qui a jugé.</p>",
+   "raison": "Ton de conversation (« Mais quoi, au juste ? ») ; la question sur le Sauveur est une objection, celle de saint Thomas (cours 63/12, l. 431)."
+  },
+  {
+   "i": 17,
+   "apres": "soutient que le nouveau rite s'éloigne de la doctrine de Trente sur la messe. Il relève, entre autres, que l'introduction du missel définit la messe comme l'assemblée réunie, sous la présidence du prêtre, pour célébrer le mémorial du Seigneur, sans nommer le sacrifice ni la présence réelle. Mgr",
+   "raison": "Le cours (64/10, l. 670) donne la définition de 1969 avec « sous la présidence du prêtre » ; l'omettre la durcit et laisse croire que le prêtre y manquait."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

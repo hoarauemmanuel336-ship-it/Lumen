@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "l'appellent aussi le <b>huitième jour</b>. Le sabbat est le septième jour, celui où la création s'achève dans le repos de Dieu. Le dimanche, qui vient après lui, commence une nouvelle semaine ; mais si l'on continue de compter, il est le huitième, un jour au-delà des sept de la semaine. Ce nom convient au jour de la Résurrection : le Christ y est entré dans une vie que la mort ne touche plus, et le dimanche annonce cette vie sans fin.</p>",
+   "raison": "Le compte jusqu'à huit restait à deviner, et « dépasse le retour des semaines » ne se comprenait pas du premier coup (cours 65/01, l. 453-454)."
+  },
+  {
+   "i": 7,
+   "apres": "La prière ne change pas leur sort éternel, qui est fixé à la mort. Mais ceux qui sont morts dans l'amitié de Dieu peuvent avoir encore besoin d'être purifiés avant de le voir, et la prière les aide à achever cette purification.</p>",
+   "raison": "Le cours 65/10 (l. 1119, 1152) dit « sort éternel » : sans ce mot, la phrase suivante semble encore la contredire. La purification est, pour le reste, exacte."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 6, corrigé « Lire les couleurs »",
+   "obstacle": "Le corrigé répond « c'est l'une des exceptions » sans dire pourquoi Jean est en blanc.",
+   "avant": "Jean est fêté en blanc, bien qu'il soit apôtre : c'est l'une des exceptions. Fin novembre,",
+   "apres": "Jean est fêté en blanc, bien qu'il soit apôtre : selon la tradition, il n'est pas mort martyr, mais très âgé, et sa fête prend la couleur des saints qui ne sont pas martyrs. Fin novembre,",
+   "source": "cours 65/11, l. 334 et 341"
+  }
+ ]
+}

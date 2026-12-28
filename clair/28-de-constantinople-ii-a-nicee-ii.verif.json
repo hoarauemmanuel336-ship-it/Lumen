@@ -1,0 +1,34 @@
+{
+ "amender": [
+  {
+   "i": 6,
+   "apres": "<td>Défendre l'humanité du Christ sans dire clairement que Jésus, celui qui agit et qui souffre, est le Verbe lui-même</td>",
+   "raison": "« en cet homme » faisait entendre un Verbe qui habite un homme, l'idée même qu'on reproche à Théodore ; cours 28/06, l. 440 : « le sujet unique de l'homme Jésus est le Verbe lui-même »"
+  },
+  {
+   "i": 8,
+   "apres": "<p>Justinien avait pourtant raison de penser que les disciples de Cyrille et ceux de Chalcédoine professaient au fond la même foi. Mais il avait voulu imposer l'accord par la contrainte, et elle avait durci les refus. Au XXe siècle, le dialogue a pu l'établir : Paul VI avec le patriarche copte Chenouda III, en 1973, puis Jean-Paul II avec le patriarche syriaque Ignace Zakka Ier, en 1984, ont reconnu une même foi au Christ sous des formules différentes.",
+   "raison": "« l'imposer » n'avait pas d'antécédent clair (la foi ?) ; répétition ôtée"
+  },
+  {
+   "i": 10,
+   "apres": "<p>En 633, un accord est conclu sur cette base à Alexandrie, et des milliers de fidèles reviennent. Un vieux moine, Sophrone, proteste. Si l'humanité du Christ n'a pas d'activité à elle, dit-il en substance, elle n'est plus qu'un instrument que la divinité fait bouger, et le Christ n'est plus vraiment homme. Bientôt patriarche de Jérusalem, il défend publiquement les deux opérations.</p>\n<p>Serge change alors de terrain. Il interdit de compter les opérations, parce que parler de deux opérations, dit-il, ferait croire à deux volontés contraires dans le Christ. Le débat passe ainsi de l'opération à la volonté. En 638, l'empereur publie l'<i>Ecthèse</i>, « exposé » en grec, qui impose à tous de confesser dans le Christ une seule volonté.</p>",
+   "raison": "« cette » ne renvoyait à rien : on venait de parler de deux volontés"
+  },
+  {
+   "i": 13,
+   "apres": "<p>Reste la peur d'un Christ déchiré entre deux volontés contraires. Maxime distingue ici deux choses que nous confondons. La première est la faculté de vouloir : tout homme l'a, et le Christ l'a prise avec notre nature. La seconde est notre façon d'hésiter entre plusieurs partis, parce que nous ne voyons pas clairement où est le bien. Le Christ n'a pas cette hésitation, car sa volonté d'homme est toujours unie à Dieu. À Gethsémani, elle recule devant la mort, comme toute nature qui aime la vie, puis elle se donne librement au Père, sans entrer en conflit avec lui.</p>",
+   "raison": "après « il n'a pas cette hésitation », le recul de Gethsémani paraissait la contredire ; cours 28/07, l. 418 : « sans aucun conflit avec Dieu »"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 1",
+   "obstacle": "« orthodoxe » se lit aujourd'hui « membre de l'Église orthodoxe »",
+   "avant": "avaient alors reconnu Ibas pour orthodoxe : la condamner",
+   "apres": "avaient alors reconnu Ibas pour orthodoxe, c'est-à-dire de foi droite : la condamner",
+   "source": "cours 28/06, l. 326"
+  }
+ ]
+}

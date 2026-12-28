@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>Chez Jean, ceux qui accusent Jésus le vendredi matin veulent encore {Jean 18:28|pouvoir manger la Pâque} : dans son récit, le repas de la Pâque n'a donc pas encore eu lieu, et la Cène est venue avant. La solution la plus suivie, reprise par Benoît XVI, retient la date de Jean. Selon elle, Jésus savait qu'il ne pourrait pas célébrer la Pâque ; il a pris la veille avec ses disciples un repas d'adieu, auquel il a donné le sens d'une Pâque nouvelle, en y donnant son corps et son sang. Les trois premiers Évangiles diraient alors ce que ce repas signifie, et Jean le jour où il a eu lieu.</p>\n<p>D'autres gardent la date des trois premiers Évangiles et comprennent autrement les mots de Jean. D'autres encore supposent que Jésus suivait un calendrier différent de celui du Temple. L'Église n'a pas tranché la date. Le <i>Catéchisme de l'Église catholique</i> (n. 1340) parle du « repas pascal », et il enseigne que Jésus a donné à la Pâque juive son sens définitif.</p>",
+   "raison": "la solution « la plus suivie » était donnée comme un fait établi ; le cours en fait une opinion (43/03, l. 570, 585 et 631), et l'institution de l'eucharistie, elle, ne dépend pas de la date"
+  },
+  {
+   "i": 11,
+   "apres": "<p>Dans la vision, chaque bête représente un empire et son roi. De même, ce personnage représente le peuple fidèle à Dieu, et l'on peut aussi voir en lui une personne réelle, à la tête de ce peuple.",
+   "raison": "« celui en qui ce peuple reçoit la royauté » restait obscur ; le cours dit « celui qui le représente et le conduit » (43/06, l. 686)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 3, exercice 3, corrigé",
+   "obstacle": "après la citation des Actes, « la » ne renvoie plus à la parole de Marc",
+   "avant": "Si aucun critère ne la retenait, on ne pourrait pas la dire inventée : la méthode",
+   "apres": "Quant à la seconde question, si aucun critère ne retenait cette parole de Marc, on ne pourrait pas la dire inventée : la méthode",
+   "source": "reformulation, rien d'ajouté"
+  }
+ ]
+}

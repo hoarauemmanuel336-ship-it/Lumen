@@ -1,0 +1,26 @@
+{
+ "amender": [
+  {
+   "i": 6,
+   "apres": "Marc, Luc et Paul ne connaissent aucune exception.</p>\n<p>Les Églises orthodoxes, elles, admettent par indulgence un second mariage du vivant du premier conjoint, avec un office marqué par la pénitence. Le concile de Trente en a tenu compte en 1563. Il répondait aux réformateurs, qui accusaient l'Église de contredire l'Évangile, et ne voulait pas condamner du même coup les chrétiens d'Orient. Il a donc condamné l'accusation, sans condamner directement l'usage oriental, qu'il n'approuvait pas pour autant. L'Église ne se trompe pas, déclare-t-il, quand elle enseigne, selon l'Évangile et les Apôtres, que l'adultère ne dissout pas le lien. Cette différence fait partie du dialogue entre les Églises.</p>",
+   "raison": "on ne voyait pas en quoi la formule épargnait les Orientaux (cours 74/05, leçon 7)"
+  },
+  {
+   "i": 9,
+   "apres": "<repere titre=\"2016\">Dans <i>Amoris laetitia</i>, le pape François redit que le mariage est indissoluble. Il rappelle une distinction ancienne : une situation peut être contraire à la loi de Dieu sans que la personne en soit pleinement coupable, quand l'ignorance, la peur ou la contrainte diminuent sa responsabilité. La situation n'en devient pas bonne. Il demande donc un discernement avec un prêtre, et évoque en note, « dans certains cas », l'aide des sacrements.</repere>",
+   "raison": "« parce que » faisait une règle de ce qui n'est vrai que dans certains cas (cours 74/05 : « peuvent diminuer »)"
+  },
+  {
+   "i": 11,
+   "apres": "Leur conscience se laisse éclairer par la loi de Dieu et l'enseignement de l'Église.</p>\n<p>L'Église enseigne que l'union des époux porte deux significations, le don mutuel et l'ouverture à la vie, et que l'homme ne peut pas les séparer de sa propre initiative. Elle tient donc pour mauvaise en elle-même la contraception, c'est-à-dire toute action qui vise à rendre cette union inféconde.</p>\n<p>Pour de sérieuses raisons, les époux peuvent espacer les naissances en s'unissant aux jours où la femme n'est pas féconde. On demande souvent où est la différence, puisque le but est le même. Elle tient à ce que l'on fait. Par la contraception, on rend volontairement l'union inféconde. Les époux qui attendent les jours inféconds ne changent rien à l'union elle-même : ils s'en abstiennent aux moments où elle pourrait donner la vie.</p>",
+   "raison": "« premier cas » et « second » se lisaient à l'envers, les jours inféconds venant d'être nommés ; termes du cours 88/05"
+  },
+  {
+   "i": 12,
+   "apres": "Il demeure tourné vers la vie, même si l'enfant n'est pas garanti : un gland est fait pour devenir un chêne, et reste un gland même s'il ne germe pas. Les époux s'unissent comme s'unissent ceux qui transmettent la vie, et une cause indépendante de leur volonté empêche l'enfant de venir. Leur bien mutuel, l'autre fin du mariage, demeure entier.",
+   "raison": "tautologie"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

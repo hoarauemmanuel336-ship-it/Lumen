@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>Les Églises copte, syriaque, arménienne et d'autres Églises d'Orient n'ont pas reçu ce concile. Elles gardent une formule de saint Cyrille, évêque d'Alexandrie au Ve siècle : « une seule nature du Verbe incarnée ». À cause de cette formule, on a longtemps confondu ces Églises avec les disciples d'Eutychès. Elles condamnent pourtant Eutychès et confessent l'humanité entière du Christ.</p>\n<p>Le mot « nature » n'a pas le même sens des deux côtés. À Chalcédoine, il désigne ce qu'est un être, et il y en a deux dans le Christ. Dans la formule de Cyrille, il désigne l'être concret qui existe, et il n'y en a qu'un, le Verbe fait chair. En entendant « deux natures », ces chrétiens craignaient qu'on fasse du Christ deux sujets, comme Nestorius. En 1973, le pape Paul VI et le pape copte Chenouda III ont confessé ensemble la même foi au Christ.</p>",
+   "raison": "« à cause d'elle » était mal placé"
+  },
+  {
+   "i": 8,
+   "apres": "Elle suppose des communions vraies, faites par amour et en état de grâce, c'est-à-dire dans l'amitié de Dieu, sans péché mortel dont on n'aurait pas reçu le pardon.",
+   "raison": "la définition ne disait que l'absence de péché ; le cours 52 (52/03, l. 31) définit d'abord l'état de grâce par l'union et l'amitié avec Dieu, perdues par le péché mortel"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 5, partie 4, tableau",
+   "obstacle": "« a défendu d'enseigner » peut se lire « a soutenu », et la phrase se comprend à l'envers",
+   "avant": "Doctrine que Rome, en 1918, a défendu d'enseigner comme incertaine, et que Pie XII enseigne en 1943.",
+   "apres": "Rome, en 1918, a interdit d'enseigner cette doctrine comme incertaine, et Pie XII l'enseigne en 1943.",
+   "source": "cours 45/06, l. 705"
+  }
+ ]
+}

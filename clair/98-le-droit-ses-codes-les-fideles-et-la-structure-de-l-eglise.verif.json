@@ -1,0 +1,13 @@
+{
+ "amender": [],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 5, exercice 1",
+   "obstacle": "La leçon réécrite explique elle-même la différence entre l'évêque et le préfet : l'exercice « Corriger une image » n'avait plus rien à faire chercher. Le nouvel exercice éprouve le même objectif sur un cas.",
+   "avant": "<exercice nom=\"Corriger une image\" niveau=\"1\">« L'évêque est au pape ce que le préfet est à l'État. » Qu'est-ce qui est faux dans cette comparaison ?\n<corrige><p>Un préfet exécute au nom du gouvernement qui l'envoie. L'évêque gouverne au nom du Christ, avec un pouvoir propre, et fait lui-même les lois de son diocèse. La comparaison a une part de vrai : le pape le nomme et garde autorité sur lui. Ce pouvoir est dit « propre » parce que l'évêque l'exerce en son nom ; il n'est pas pour autant sans limites.</p></corrige>",
+   "apres": "<exercice nom=\"Une règle nouvelle\" niveau=\"1\">Un évêque publie, pour son diocèse, une règle sur la préparation au baptême. Un paroissien proteste : « Rome ne la lui a pas demandée, il n'en a pas le droit. » Un autre répond : « Chez lui, un évêque fait ce qu'il veut. » Que dites-vous à chacun ?\n<corrige><p>Au premier, que l'évêque n'a pas à attendre un ordre de Rome. Il gouverne son diocèse au nom du Christ, avec un pouvoir propre, et c'est lui qui en fait les lois. Au second, que ce pouvoir a des limites. L'évêque l'exerce en communion avec le pape et sous son autorité. Le droit l'oblige aussi à demander certains avis avant de décider, et même, pour vendre un bien important, à obtenir l'accord de deux conseils.</p></corrige>",
+   "source": "leçon 5, partie 1 de l'abrégé ; cours 98/06 (Lumen gentium 27) et 98/01 (l'évêque, législateur de son diocèse)"
+  }
+ ]
+}

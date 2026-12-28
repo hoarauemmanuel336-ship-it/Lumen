@@ -1,0 +1,19 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "écrit à une veuve romaine, Proba, que cette prière continuelle est un désir, celui de la vie heureuse auprès de Dieu. Ce désir peut durer au milieu des occupations, même quand on ne dit aucune prière. Ailleurs, Augustin le résume ainsi : votre désir est votre prière. Les soucis refroidissent pourtant ce désir. On prie donc aussi avec des mots, à certaines heures, pour se rappeler ce que l'on désire et le ranimer.</p>",
+   "raison": "« Celui qui travaille ne dit pas de prières » est faux pris à la lettre, et le cours ne le dit pas (il montre des moines qui prient en travaillant)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 1, partie 1",
+   "obstacle": "La formule d'Origène tourne sur elle-même : on ne voit pas ce qu'est unir la prière à ses œuvres.",
+   "avant": "ses œuvres à la prière. Saint Augustin, au début du Ve siècle,",
+   "apres": "ses œuvres à la prière : le travail fait pour Dieu et le service du prochain entrent alors dans la prière. Saint Augustin, au début du Ve siècle,",
+   "source": "cours 65/12, l. 31"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "ou": "leçon 1, partie 1",
+  "obstacle": "Le texte dit que ces versets ne prouvent rien, sans dire alors d'où l'Église tient que la Bible est inspirée.",
+  "avant": "Ils montrent comment l'Écriture se comprend elle-même.</p>",
+  "apres": "L'Église ne raisonne pas ainsi : elle a reçu cette foi des Apôtres, par la Tradition, c'est-à-dire par ce qu'elle transmet depuis eux. Les versets montrent que la Bible elle-même se comprend de cette façon.</p>",
+  "source": "cours 11/01, leçon 1 (corrigé « Une preuve qui tourne en rond ? »)"
+ },
+ {
+  "ou": "leçon 2, partie 2",
+  "obstacle": "« Il a pris fin avec l'âge des Apôtres : aucun livre nouveau ne peut s'ajouter » : la conclusion arrive sans sa raison.",
+  "avant": "Il a pris fin avec l'âge des Apôtres : aucun livre nouveau ne peut s'ajouter à la Bible.</p>",
+  "apres": "Il a pris fin avec l'âge des Apôtres. Dieu a tout dit en son Fils, et les Apôtres en ont été les témoins : l'Église n'attend plus d'autre révélation publique avant le retour du Christ. Aucun livre nouveau ne peut donc s'ajouter à la Bible.</p>",
+  "source": "cours 11/01, leçon 7"
+ },
+ {
+  "ou": "leçon 2, partie 4",
+  "obstacle": "« religion du Livre » et « religion de la Parole de Dieu » : le lecteur ne voit pas la différence, ni comment la Parole est quelqu'un.",
+  "avant": "<p>Le christianisme n'est pourtant pas une « religion du Livre ». Le <i>Catéchisme de l'Église catholique</i> (n. 108) l'appelle la religion de la Parole de Dieu, et cette Parole est le Christ vivant.</p>",
+  "apres": "<p>Le christianisme n'est pourtant pas une « religion du Livre », où tout reposerait sur un texte. Le <i>Catéchisme de l'Église catholique</i> (n. 108) l'appelle la religion de la Parole de Dieu. Or cette Parole, avant d'être un écrit, est quelqu'un : le Christ, le Verbe de Dieu, qui est vivant. L'Écriture le fait connaître, et c'est lui qui, par l'Esprit Saint, ouvre l'esprit du lecteur pour qu'il la comprenne.</p>",
+  "source": "cours 11/01, leçon 9"
+ },
+ {
+  "ou": "leçon 3, partie 2",
+  "obstacle": "Le mot 'emet, un verset et sa traduction sont tassés en une phrase ; on ne voit pas ce que la « fidélité » a à faire avec la vérité.",
+  "avant": "<p>Le mot hébreu pour « vérité », <i>'emet</i>, se dit aussi de ce qui est ferme, et surtout de Dieu, {Exode 34:6|riche en amour et en fidélité}, où il est traduit par « fidélité ». L'Écriture est vraie parce qu'elle dit ce qui est, et aussi parce que l'on peut s'appuyer sur elle.</p>",
+  "apres": "<p>L'hébreu ajoute une nuance à notre mot « vérité ». Il dit <i>'emet</i>, d'une racine qui veut dire « être ferme, solide » : est vrai ce qui tient, ce sur quoi l'on peut s'appuyer. Le même mot dit la fidélité de Dieu, qui tient parole. C'est lui que la Bible traduit par « fidélité » quand Dieu se dit {Exode 34:6|riche en amour et en fidélité}. L'Écriture est donc vraie en deux sens : elle dit ce qui est, et l'on peut s'appuyer sur elle.</p>",
+  "source": "cours 11/02, leçon 1"
+ },
+ {
+  "ou": "leçon 4, partie 3",
+  "obstacle": "Jésus parle du divorce, et le texte en tire une règle pour les pages violentes sans dire laquelle ; « l'Ancien Testament ne se trompait pas » ne suit pas.",
+  "avant": "<p>Jésus en donne la clé à propos du divorce : {Matthieu 19:8|C’est à cause de la dureté de votre cœur que Moïse vous a permis de renvoyer vos femmes ; mais au commencement, il n’en était pas ainsi.} L'Ancien Testament ne se trompait pas : il conduisait un peuple encore dur vers celui qui dirait : {Matthieu 5:44|aimez vos ennemis et priez pour ceux qui vous persécutent}. Personne ne peut donc s'autoriser de ces pages pour faire violence au nom de Dieu.</p>",
+  "apres": "<p>Jésus en donne la clé à propos du divorce : {Matthieu 19:8|C’est à cause de la dureté de votre cœur que Moïse vous a permis de renvoyer vos femmes ; mais au commencement, il n’en était pas ainsi.} La Loi de Moïse contenait donc une permission qui ne disait pas ce que Dieu voulait depuis le commencement. Dieu tolérait pour un temps ce que ce peuple au cœur dur ne pouvait pas encore quitter.</p>\n<p>D'autres pages de l'Ancien Testament se lisent de même. Elles ne sont pas fausses : elles sont une étape, vraie, d'un chemin, et l'on ne comprend une étape qu'en sachant où mène le chemin. Celui-ci mène à Jésus, qui dira : {Matthieu 5:44|aimez vos ennemis et priez pour ceux qui vous persécutent}. Personne ne peut donc s'autoriser de ces pages pour faire violence au nom de Dieu.</p>",
+  "source": "cours 11/02, leçon 9"
+ },
+ {
+  "ou": "leçon 7, partie 3",
+  "obstacle": "« L'Église y reconnaît un témoignage sur le purgatoire » : on ne voit pas comment un sacrifice pour des soldats morts mène à cette doctrine.",
+  "avant": "L'Église y reconnaît un témoignage sur le purgatoire, la purification de ceux qui meurent dans l'amitié de Dieu sans être encore pleinement purifiés.</p>",
+  "apres": "Si l'on peut prier pour que des morts soient délivrés de leur péché, c'est qu'une purification est encore possible après la mort. L'Église y reconnaît un témoignage sur le purgatoire, la purification de ceux qui meurent dans l'amitié de Dieu sans être encore pleinement purifiés.</p>",
+  "source": "cours 11/05, leçon 8"
+ }
+]

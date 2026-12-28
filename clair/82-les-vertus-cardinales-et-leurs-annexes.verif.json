@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "La vertu grandit ensuite par des actes aussi fervents qu'elle, ou plus fervents encore : celui qui a appris à donner de bon cœur, et qui ne donne plus que du bout des doigts, ne devient pas plus généreux. Elle s'use par l'abandon ou par les actes contraires, mais celle que l'on a ainsi formée ne se perd pas en une fois.</p>",
+   "raison": "« autant d'ardeur qu'on en a acquis » restait obscur ; le cours (82/01, leçon 9) dit « des actes aussi fervents qu'elle ou plus »"
+  },
+  {
+   "i": 10,
+   "apres": "Son juste milieu se mesure sur la chose elle-même, alors que la bonne portion d'un repas change avec chacun. Si je vous dois cent, il faut rendre cent, quelle que soit mon humeur.</p>",
+   "raison": "« ne dépend pas de la personne, comme la bonne portion » se lisait à l'envers"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

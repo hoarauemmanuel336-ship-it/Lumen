@@ -1,0 +1,39 @@
+{
+ "amender": [
+  {
+   "i": 5,
+   "apres": "</p>\n<p>Le jugement de l'Église sur cette peine est donc devenu plus sévère. L'Église présente ce changement comme un développement de sa doctrine, sans contradiction avec ce qu'elle enseignait : les principes demeurent, et l'on comprend mieux ce qu'ils demandent. Ces principes sont la dignité de toute personne et le devoir de l'autorité de protéger la société. Des théologiens discutent encore du sens du mot « inadmissible ». Pour les uns, il veut dire que la peine de mort n'est plus jamais justifiée dans les sociétés d'aujourd'hui. Pour d'autres, il veut dire qu'elle est contraire en elle-même à la dignité de la personne, et il leur faut expliquer pourquoi l'Église l'a longtemps admise. Le fidèle reçoit l'enseignement actuel ; la discussion porte sur la manière de l'expliquer.</p>",
+   "raison": "« L'enseignement a donc changé sur ce point » durcit le cours (86/08) : le jugement se durcit, l'Église y voit un développement « sans contradiction » avec le Magistère antérieur. Lecture de principe : « contraire à la dignité, en elle-même »."
+  },
+  {
+   "i": 8,
+   "apres": "<p>Le scandale se répare : on cesse la conduite qui entraînait les autres, on reconnaît qu'elle était mauvaise, on aide ceux qu'elle a fait tomber. Mais éviter le scandale ne veut jamais dire couvrir une faute grave pour protéger une réputation. Le silence qui protège un coupable laisse ses victimes sans justice et met d'autres personnes en danger : il est lui-même un scandale.</p>",
+   "raison": "« On ne cache jamais une faute grave » semblait obliger chacun à publier ses fautes, alors que le cours 86/07 dit que nul n'est tenu de révéler ses fautes cachées ; il s'agit de couvrir un coupable."
+  },
+  {
+   "i": 9,
+   "apres": "<p>L'ordre dont parle Augustin est celui d'une société où chacun est à sa juste place et reçoit ce qui lui est dû. La tranquillité est le calme stable qui en résulte. Deux pays qui ne se battent pas, mais pointent leurs missiles l'un vers l'autre, ne sont donc pas encore en paix.</p>\n<p>Le Christ est la source de cette paix. Saint Paul le dit des Juifs et des païens, que la haine séparait et que la croix a réconciliés avec Dieu et entre eux : {Éphésiens 2:14|Car c’est lui qui est notre paix : des deux peuples il n’en a fait qu’un, et il a abattu le mur qui les séparait, la haine, dans sa chair.} Jésus",
+   "raison": "« à sa place » pouvait se lire comme un ordre social imposé ; le cours 86/09 dit « à sa juste place » et « ce qui lui est dû »."
+  },
+  {
+   "i": 11,
+   "apres": "<p>Les deux papes demandent donc de dépasser une théorie qui a trop souvent servi à justifier la guerre. Ils gardent le droit d'un peuple attaqué à se défendre, dans des limites strictes, et le <i>Catéchisme</i> maintient ses quatre conditions. Les théologiens discutent encore de la portée de ces textes. Pour les uns, il faut remplacer la doctrine de la guerre juste par une réflexion centrée sur la prévention des conflits. Pour les autres, il faut la garder en la rendant plus exigeante.</p>",
+   "raison": "« écartent » est plus fort que « dépasser », et « presque tous les belligérants » est l'argument d'un camp de théologiens, non celui des papes (cours 86/09)."
+  }
+ ],
+ "retirer": [
+  {
+   "i": 3,
+   "raison": "Souffle la réponse de l'exercice « l'héritier empoisonne son oncle », qui donne déjà cet exemple dans son corrigé ; abrégé approuvé par Emmanuel."
+  }
+ ],
+ "ajouter": [
+  {
+   "ou": "leçon 3, partie 1",
+   "obstacle": "La Didachè est nommée sans être présentée : le lecteur ne sait pas en quoi elle témoigne.",
+   "avant": "comme en témoigne la <i>Didachè</i>.",
+   "apres": "comme en témoigne la <i>Didachè</i>, l'un des plus anciens écrits chrétiens après le Nouveau Testament.",
+   "source": "cours 86/03, leçon sur la Didachè"
+  }
+ ]
+}

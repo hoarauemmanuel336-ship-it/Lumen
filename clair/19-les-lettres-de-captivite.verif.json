@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>D'autres maintiennent que Paul en est l'auteur, et répondent à ces arguments. Le style dépend du genre : ces lettres prient et contemplent, tandis que d'autres discutent avec des adversaires. Paul confiait aussi parfois la rédaction à un secrétaire. Enfin, une pensée mûrit avec les années.",
+   "raison": "« maintiennent Paul » était elliptique"
+  },
+  {
+   "i": 3,
+   "apres": "La tête gouverne le corps, et elle le fait vivre. Quant au mot « plénitude », les commentateurs l'entendent de deux manières, qui se rejoignent : l'Église est remplie de la vie du Christ, et elle le complète comme un corps complète sa tête. Le Christ ne manque pourtant de rien : c'est par amour qu'il a voulu ne pas être sans elle.</p>",
+   "raison": "nuance du cours 19/07, leçon 6 : le Christ ne manque de rien"
+  },
+  {
+   "i": 5,
+   "apres": "Les commandements moraux demeurent, et Paul en cite un plus loin.</p>\n<p>Comment la croix abat-elle ce mur ? Le Christ y réconcilie les uns et les autres avec Dieu en les unissant dans un seul corps, le sien. Ils ont désormais le même accès au Père, dans un même Esprit : la haine et les règles qui les tenaient à distance n'ont plus de raison d'être.</p>",
+   "raison": "il manquait « en un seul corps », qui est la raison donnée par Paul et que reprend le corrigé"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

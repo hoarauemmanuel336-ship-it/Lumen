@@ -1,0 +1,31 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>Il verse un peu d'eau dans le vin, et demande que nous soyons « unis à la divinité de Celui qui a voulu prendre notre humanité ». Dans ce geste, l'eau figure les hommes et le vin figure le Christ. L'eau versée dans le vin ne peut plus en être retirée : de même, rien ne doit séparer du Christ le peuple qui lui est uni. Le prêtre se lave ensuite",
+   "raison": "« Puis… puis » dans la même phrase."
+  },
+  {
+   "i": 7,
+   "apres": "L'introduction du missel définissait en effet la messe comme l'assemblée réunie, sous la présidence du prêtre, pour célébrer le mémorial du Seigneur, sans nommer le sacrifice ni la présence réelle. L'Église a examiné ces critiques. Dans l'édition de 1970, la définition est récrite : elle dit que le sacrifice de la croix est perpétué à la messe et que le Christ y est réellement présent. Sur le missel lui-même, la réponse est ferme :",
+   "raison": "Le cours (64/10, l. 670) donne la définition de 1969 avec « sous la présidence du prêtre » ; l'omission la déforme."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 5, partie 2, tableau, ligne « La place du prêtre »",
+   "obstacle": "« Vers l'Orient » n'est expliqué nulle part dans l'abrégé.",
+   "avant": "<td>Tourné vers l'Orient, avec le peuple</td>",
+   "apres": "<td>Du même côté de l'autel que le peuple, tourné avec lui vers l'Orient, le côté du soleil levant, signe du Christ qui doit venir</td>",
+   "source": "cours 64/10, l. 505 et 513"
+  },
+  {
+   "ou": "leçon 5, partie 3",
+   "obstacle": "« Discipline » est pris dans un sens technique, et l'on ne voit pas pourquoi deux papes ont pu décider autrement.",
+   "avant": "<p>Les règles sur l'ancien missel relèvent de la discipline, que les papes peuvent modifier. Un catholique",
+   "apres": "<p>Les règles sur l'ancien missel ne définissent pas une vérité de foi. Elles relèvent de la discipline, c'est-à-dire des règles par lesquelles l'Église organise son culte, et chaque pape peut les modifier. Un catholique",
+   "source": "cours 64/10, l. 711 et 935"
+  }
+ ]
+}

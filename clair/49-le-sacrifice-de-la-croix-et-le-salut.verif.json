@@ -1,0 +1,31 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>Il obéit parce qu'il aime, et son obéissance répare un refus, celui d'Adam, le premier homme, dont la désobéissance a atteint tous ses descendants. Saint Paul compare les deux : {Romains 5:19",
+   "raison": "« entraîné dans son péché » laissait croire que chacun a commis la faute d'Adam"
+  },
+  {
+   "i": 5,
+   "apres": "<p>Il faut distinguer dans le péché deux choses, comme dans l'exemple de l'objet brisé. Il y a la faute, l'acte mauvais qui rompt ou blesse l'amitié avec Dieu : seul son pardon l'efface. Il y a aussi le désordre que la faute laisse derrière elle : l'ami a pardonné, et l'objet est toujours cassé. La justice demande que ce désordre soit réglé, et il peut l'être de deux façons. Ou bien le coupable subit une souffrance ou une privation, due à sa faute : c'est la peine. Ou bien quelqu'un répare librement, par amour : c'est la satisfaction.</p>",
+   "raison": "« due pour cela au pécheur » et « l'autre manière de le régler » se lisaient mal ; les deux voies sont mises en regard, comme chez Anselme juste après (cours 49/03, l. 25-40)"
+  },
+  {
+   "i": 6,
+   "apres": "<li>La créature doit à Dieu de vouloir ce qu'il veut. Pécher, c'est lui refuser cela, et Anselme appelle ce refus « ravir à Dieu son honneur ». Dieu n'y perd rien en lui-même. Mais l'homme sort de la place que Dieu lui avait donnée, et l'ordre du monde en est blessé.</li>\n<li>Pardonner sans rien régler laisserait ce désordre en place, ce qui ne convient pas à Dieu. Il n'y a que deux façons de le régler : ou la satisfaction, que le pécheur offre librement, ou la peine, qu'il subit en perdant le bonheur. Or Dieu a créé l'homme pour le bonheur, et son dessein ne peut pas échouer. Il faut donc une satisfaction.</li>\n<li>Qui peut l'offrir ? C'est à l'homme de réparer, puisque la faute est la sienne. Mais tout ce qu'il ferait de bien, il le doit déjà à Dieu : il n'a rien à donner en plus. De plus, la gravité d'une offense se mesure à celui qu'elle atteint, et offenser Dieu pèse plus lourd que la création entière. Il faudrait donc offrir un bien plus grand que toute la création, et Dieu seul le peut.</li>\n<li>L'homme doit réparer, et Dieu seul le peut : il faut quelqu'un qui soit à la fois Dieu et homme, le Christ. Comme homme, il doit lui aussi à Dieu son obéissance. Mais la mort est venue du péché, et il est sans péché : sa mort, il ne la devait pas. En donnant librement sa vie, il offre donc quelque chose « en plus », et la vie du Fils de Dieu pèse plus que tous nos péchés.</li>\n<li>Un tel don mérite une récompense. Comme rien ne manque au Fils, elle passe à ses frères : la dette est remise à ceux qui s'approchent de cette grâce avec foi.</li>\n</ol>\n<p>Où est la miséricorde dans ce raisonnement ? Pour Anselme, elle est dans le don du Fils : l'homme ne pouvait pas réparer, et Dieu lui donne lui-même de quoi le faire.</p>",
+   "raison": "maillons et nuances du cours rétablis : pourquoi Dieu ne peut pas laisser l'homme se perdre (son dessein ne peut échouer, l. 231), pourquoi il faut un bien plus grand que la création (l. 291-292), et la condition de la foi (l. 316) ; le quatrième point portait deux étapes"
+  },
+  {
+   "i": 9,
+   "apres": "<tr><td>Un Dieu qui n'aurait pas pu faire autrement</td><td>La critique touche juste : Anselme veut trop prouver, et Dieu était libre de nous sauver d'une autre manière. Anselme précise toutefois que rien ne contraint Dieu, qui est seulement fidèle à son propre dessein.</td></tr>\n<tr><td>Une croix sans la Résurrection</td><td>La critique touche juste : le livre ne parle guère que de la mort du Christ. Mais il ne prétend pas dire tout le salut : il répond à une seule question, pourquoi un Dieu homme.</td></tr>",
+   "raison": "« Il » renvoyait à Dieu ; la raison du cours (l. 392) est rendue"
+  },
+  {
+   "i": 14,
+   "apres": "<p>Les jansénistes tenaient, avec raison, à la gratuité du salut, et ils raisonnaient ainsi. Supposons que le Christ soit mort pour tous et que Dieu offre à tous sa grâce. Comme tous ne sont pas sauvés, c'est que certains l'acceptent et que d'autres la refusent. Le salut dépendrait alors du choix de l'homme, et non plus de Dieu. Pour l'éviter, ils concluaient que l'on ne résiste pas à la grâce, que Dieu ne la donne qu'aux élus, et que le Christ n'est mort que pour eux.</p>\n<p>L'Église a refusé cette conclusion. En 1653, le pape Innocent X condamne cinq propositions tirées du livre de Jansénius. La cinquième dit que c'est une erreur d'enseigner que le Christ est mort pour tous. Le pape la déclare fausse ; et si elle veut dire que le Christ est mort pour les seuls prédestinés, il la déclare hérétique. En 1690, l'Église écarte aussi l'idée d'une mort pour les seuls croyants.</p>\n<p>À la crainte des jansénistes, elle répond que l'homme peut refuser la grâce sans que son salut vienne de lui-même : celui qui dit oui le dit par un don de la grâce, et n'a pas à s'en vanter ; celui qui dit non résiste à une grâce qui lui était réellement offerte.</p>",
+   "raison": "la conclusion sur la mort du Christ, objet même de la condamnation, manquait ; la réponse de l'Église dit maintenant en quoi le raisonnement est faux (cours 49/05, l. 445 et 494)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

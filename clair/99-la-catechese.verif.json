@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "Au quatrième, au contraire, beaucoup retardaient leur baptême. Ce sacrement remet en effet tous les péchés. Pour ceux qui péchaient gravement ensuite, il n'y avait qu'une pénitence publique, longue et sévère, que l'on ne recevait le plus souvent qu'une fois dans sa vie. On préférait donc attendre d'être sûr de ne plus retomber. Saint Augustin",
+   "raison": "« le leur » n'avait pas de nom auquel renvoyer ; le lien avec la raison manquait"
+  },
+  {
+   "i": 4,
+   "apres": "<p>À partir du cinquième siècle, dans l'Empire romain, presque tout le monde naît dans une famille chrétienne. Deux autres raisons poussent alors à baptiser les enfants sans attendre. La première est la doctrine du péché originel : depuis la première faute, tout homme naît privé de la grâce, et le baptême efface ce péché. La seconde est que la confession devient peu à peu privée et peut se renouveler : on n'a plus de motif de retarder le baptême par crainte de pécher après lui. Le baptême des nouveau-nés devient la règle, et le catéchuménat se vide, faute d'adultes à baptiser.</p>",
+   "raison": "« celui » renvoyait trop loin"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

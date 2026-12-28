@@ -1,0 +1,11 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "Celui qui empruntait alors était le plus souvent un paysan qui avait perdu sa récolte : demander un intérêt, c'était s'enrichir de sa détresse. Pendant des siècles, l'Église a condamné tout gain tiré du seul prêt. Aujourd'hui, elle admet un intérêt modéré.</p>\n<p>Saint Thomas d'Aquin explique l'ancienne condamnation. Celui qui loue une maison peut demander un loyer, parce qu'on se sert de la maison et qu'on la rend ensuite. Pour le blé, c'est impossible : on ne s'en sert qu'en le mangeant ou en le semant, et son usage ne se sépare pas de lui. Si vous prêtez dix sacs de blé, on vous en doit dix. En exiger un onzième parce que l'emprunteur s'est servi du blé, ce serait lui faire payer deux fois la même chose. L'argent est dans le même cas, puisqu'on ne s'en sert qu'en le dépensant.</p>\n<p>L'encyclique <i>Vix pervenit</i> (1745), de Benoît XIV, garde ce principe : le prêt, par lui-même, n'oblige à rendre que ce qu'on a reçu. Mais elle reconnaît que d'autres raisons peuvent s'y ajouter. En prêtant, on peut subir une perte, renoncer à un gain ou courir un risque, et il est juste d'en être dédommagé. Ces cas étaient rares. Depuis que l'argent peut presque toujours s'investir, celui qui prête renonce presque toujours à un gain. Au dix-neuvième siècle, Rome demande donc de ne plus inquiéter ceux qui prêtent à un taux modéré. La règle pratique a changé avec l'économie, et le principe est resté le même.</p>",
+   "raison": "Il manquait le maillon de saint Thomas (l'usage ne se sépare pas de la chose), sans quoi « payer deux fois » ne se comprend pas ; et le blé n'est pas « dépensé » (cours 89/02, l. 656-658)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

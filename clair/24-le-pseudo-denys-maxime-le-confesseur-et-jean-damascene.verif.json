@@ -1,0 +1,36 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "Entre le Créateur et la créature, enseigne le quatrième concile du Latran en 1215, toute ressemblance s'accompagne d'une dissemblance plus grande encore (<i>Catéchisme de l'Église catholique</i>, n. 43). Un homme bon ressemble à Dieu, qui est la source de sa bonté : la ressemblance permet d'affirmer. Mais la différence entre sa bonté et celle de Dieu est plus grande encore que cette ressemblance : la dissemblance oblige à nier.",
+   "raison": "La ressemblance va de la créature à Dieu, comme dans le cours (24/10, l. 501 et 538), et non de Dieu à l'homme."
+  },
+  {
+   "i": 6,
+   "apres": "<p>Le vieux Sophrone proteste aussitôt : une seule opération suppose une seule nature, car une nature se reconnaît à ce qu'elle fait. Le feu chauffe, l'homme pense et parle. Si le Christ n'agit pas en homme, on dit encore qu'il a une nature humaine, mais ce n'est plus qu'un mot. L'argument vaut aussi pour la volonté : si le Christ ne veut pas en homme, il lui manque une part de la nature humaine.",
+   "raison": "L'argument propre de Sophrone selon le cours (24/11, l. 128 et 133), puis son extension à la volonté (l. 137), au lieu d'un argument annoncé avant d'être dit."
+  },
+  {
+   "i": 8,
+   "apres": "Jean leur retourne le reproche. Votre livre, répond-il, appelle le Christ Parole et Esprit de Dieu. Or la Parole de Dieu et son Esprit sont en Dieu, et non à côté de lui. Dire que le Christ est Dieu, ce n'est donc pas associer à Dieu un autre dieu. Dire qu'il est hors de Dieu, c'est retrancher de Dieu sa Parole et son Esprit : c'est vous qui le mutilez.</p>",
+   "raison": "« N'ajoute personne à Dieu » prêtait à confusion avec les trois Personnes ; on répond au mot « associateurs »."
+  },
+  {
+   "i": 9,
+   "apres": "</p><p>Un autre point touche l'origine de l'Esprit Saint. Le Credo dit qu'il « procède », c'est-à-dire qu'il vient d'un autre comme de son origine. En Dieu, cela n'a pas de commencement : l'Esprit procède de toute éternité, sans être ni créé, ni engendré comme le Fils. De qui procède-t-il ? Jean écrit qu'il procède du Père et qu'il est communiqué par le Fils, mais il refuse de dire qu'il vient du Fils. Or le Credo latin dit : « du Père et du Fils ». Saint Thomas a donc critiqué la phrase de Jean, sans doute plus sévèrement qu'elle ne le demandait.</p><p>En 1439, le concile de Florence a reconnu que la formule grecque « du Père par le Fils » et la formule latine disent la même foi, quand on les comprend bien. La première insiste sur le Père, origine première de l'Esprit. La seconde insiste sur la communion du Père et du Fils, d'où l'Esprit procède comme d'un seul principe.</p></attention>",
+   "raison": "La définition proposée (« il a son origine en Dieu ») convenait aussi bien au Fils et à toute créature. Définition du cours 36/03 (l. 19-21) et 36/01 (l. 778) : venir d'un autre comme de son principe, éternellement, sans création ni génération. « Comme d'un seul principe » (Florence, cours 36/01) écarte deux sources ; Florence et le jugement nuancé sur Thomas viennent du cours 24/12 (l. 583-584)."
+  },
+  {
+   "i": 10,
+   "apres": "Le Christ est Dieu et homme, dit-il. Si le peintre prétend montrer aussi sa divinité, il mêle ses deux natures. S'il ne montre que l'homme, il le sépare de Dieu, comme si cet homme était une personne à part. Dans les deux cas, il tombe dans une erreur que les conciles ont condamnée. L'argument retourne ainsi contre les images la foi même de ceux qui les défendent.</p>",
+   "raison": "« Il » était ambigu (cours 24/12, l. 721)."
+  },
+  {
+   "i": 12,
+   "apres": "Dans le grec, le premier verbe, « adorer », est celui de la <i>proskynêsis</i>, et le second, « servir », celui de la <i>latreia</i>. Les deux s'adressent ici à Dieu, mais les mots « lui seul » accompagnent le second. C'est donc la <i>latreia</i> que Dieu se réserve absolument ; on peut s'incliner devant un autre que lui, si l'on ne le prend pas pour Dieu.",
+   "raison": "C'est le français qui traduit le grec, et non l'inverse ; le cours (24/12, l. 857) précise que les deux gestes s'adressent ici à Dieu."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

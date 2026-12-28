@@ -1,0 +1,34 @@
+{
+ "amender": [
+  {
+   "i": 12,
+   "apres": "<p>Une plainte court parmi les exilés : ils paient pour les fautes de leurs pères, et il est donc inutile de changer de vie. Ézéchiel ne nie pas que les fautes d'un peuple pèsent sur son histoire. Il répond que chacun reste libre devant Dieu, et que le méchant qui se détourne de ses péchés vivra : {Ézéchiel 18:32|Convertissez-vous donc, et vivez !}</p>\n<p>Cette conversion, l'homme n'en est pas capable par ses seules forces, et Dieu promet de la lui donner :",
+   "raison": "« aussi » ne renvoyait à aucune parole des exilés ; mots du cours 13/07, leçon 9"
+  },
+  {
+   "i": 16,
+   "apres": "<p>Zorobabel gouverne sans être roi. La promesse faite à David tient-elle encore ? Le sceau d'un roi, qui marque ses actes, est souvent un anneau, et il le garde à la main. Avant l'exil, Dieu avait dit au roi Joachin, par Jérémie, qu'il l'arracherait de sa main droite, même s'il était le sceau qu'il y porte. Aggée reprend l'image pour son petit-fils : Dieu fera de Zorobabel {Aggée 2:23|comme un sceau}, car c'est lui qu'il a choisi. La promesse faite à David n'est donc pas révoquée.</p>\n<p>Zorobabel ne devient pourtant jamais roi, et il disparaît des textes. L'espérance se reporte sur un descendant de David à venir, que Jérémie et Zacharie appellent le Germe. Zacharie dit de ce Germe : {Zacharie 6:13|il siégera en souverain sur son trône ; il sera prêtre sur son trône}. L'Église reconnaît le Christ dans ce roi qui est aussi prêtre.</p>",
+   "raison": "Jérémie 22:24 est une supposition (« quand toi, Jékonias, tu serais le sceau »), pas une comparaison affirmée ; la conclusion répond à la question posée et suit le cours 13/08, leçon 5 (« n'est pas révoquée »), sans laisser croire que la famille de David avait cessé d'être choisie"
+  },
+  {
+   "i": 20,
+   "apres": "<p>Selon l'Alliance, la royauté revenait aux descendants de David, et le grand sacerdoce se transmettait dans une même lignée de prêtres. La famille qui s'était levée pour défendre la Loi a pris les deux charges, sans descendre de David et sans appartenir à cette lignée de prêtres. Beaucoup de Juifs pieux attendent alors avec plus d'ardeur un roi qui soit vraiment fils de David.</p>",
+   "raison": "« ni à l'une ni à l'autre » semblait renvoyer aux charges"
+  },
+  {
+   "i": 30,
+   "apres": "il répond par la Loi de Moïse, dont ils reconnaissent l'autorité. Dieu y dit à Moïse qu'il est le Dieu d'Abraham, d'Isaac et de Jacob, morts depuis longtemps. Or {Marc 12:27|Il n’est pas le Dieu des morts, mais des vivants.} Si Dieu se dit encore leur Dieu, c'est que ces trois hommes vivent pour lui : le lien qu'il noue avec l'homme ne s'éteint pas dans la mort.</p>\n<p>Jésus mange chez des pharisiens",
+   "raison": "le maillon et la conclusion du cours 13/10, leçon 3 (« vivent pour lui : la relation que Dieu noue avec l'homme ne s'éteint pas dans la mort »)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 6, partie 3",
+   "obstacle": "on ne voit pas en quoi la réponse de Jésus serait un blasphème",
+   "avant": "Le Sanhédrin condamne Jésus pour blasphème, quand Jésus dit être le Christ et le Fils de l'homme, celui que le prophète Daniel avait vu recevoir de Dieu un règne éternel. Mais Rome se réserve la peine de mort.",
+   "apres": "Le Sanhédrin condamne Jésus pour blasphème, c'est-à-dire pour une parole qui outrage Dieu. Jésus a dit être le Christ et le Fils de l'homme, celui que le prophète Daniel avait vu recevoir de Dieu un règne éternel, et il a ajouté qu'on le verrait siéger à la droite de Dieu. Aux yeux du conseil, il s'attribue ainsi une place divine. Mais Rome se réserve la peine de mort.",
+   "source": "cours 13/11, leçon 3 (« il s'attribue une place divine ») et mot clé Blasphème ; Marc 14:62"
+  }
+ ]
+}

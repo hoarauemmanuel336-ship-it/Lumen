@@ -1,0 +1,19 @@
+{
+ "amender": [
+  {
+   "i": 5,
+   "apres": "<p>Ruth va trouver Boaz de nuit et lui dit : {Ruth 3:9|Étends sur ta servante l’aile de ton manteau}. Étendre sur une femme le pan de son manteau, c'était la prendre pour épouse. Ruth demande donc à Boaz de racheter le champ de la famille et de se marier avec elle. La Loi n'attachait pas le mariage au droit de rachat. Mais le mari de Ruth est mort sans enfant, et son nom va s'éteindre : un fils né de Ruth et de Boaz serait compté comme son descendant et garderait son nom vivant.</p>\n<p>Boaz avait demandé à Dieu de récompenser celle qui était venue s'abriter sous ses ailes, et c'est par lui que Dieu la récompense. Un parent plus proche passait avant lui ; il renonce à son droit, et Boaz rachète le champ et épouse Ruth.</p>",
+   "raison": "Le cours 15/04 laisse ouverte l'existence d'une coutume plus large : on ne peut dire absolument que rien n'obligeait ; il manquait aussi pourquoi l'enfant de Boaz garde le nom du mort (compté pour la famille du défunt)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 3, encadré",
+   "obstacle": "Le vœu de Jephté est jugé sans avoir été raconté : on ne sait pas ce qu'il a promis ni pourquoi sa fille meurt.",
+   "avant": "La Loi interdisait les sacrifices d'enfants, et le récit",
+   "apres": "Jephté avait fait ce vœu : si Dieu lui donnait la victoire, il lui offrirait en sacrifice le premier qui sortirait de sa maison à son retour. Ce fut sa fille. La Loi interdisait les sacrifices d'enfants, et le récit",
+   "source": "cours 15/03, leçon « Jephté et son vœu » (Juges 11:30-31)"
+  }
+ ]
+}

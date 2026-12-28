@@ -18,3 +18,6 @@ Une erreur de fond de l'abrégé ou du cours : une ligne, avec sa preuve, dans `
 
 Règles de forme : celles de CLARTE.md (versets `{Référence|texte exact}`, apostrophes droites, aucun tiret long, aucun fait de mémoire). Interdits : modifier un `.source.html`, le `.json` d'origine ou tout autre fichier, pousser sur GitHub, lancer un agent, aller sur internet ou dans un navigateur. Travail dans `/tmp/verif-<NOM>/`.
 Réponse finale, cinq lignes au plus : par abrégé, amendées / retirées / ajoutées, puis les erreurs de sens graves trouvées et ce qui reste douteux.
+
+## La charge des leçons (ajouté le 28 décembre 2026)
+Ces abrégés s'appelleront « Initiation » : ils prennent quelqu'un qui découvre et l'accompagnent depuis le début. Pour chaque leçon où ce lecteur se noierait, même si chaque point est clair (trop de noms, de dates, de thèses, de cas secondaires pour en garder le fil), écris une ligne dans `clair/<NOM>.charge.md` : la leçon, ce qui noie, ce que tu retirerais (balises exactes ou titre de partie) et ce qui tomberait avec (objectif, exercice, mot clé). Tu ne retires rien toi-même. Rien à signaler : pas de fichier.

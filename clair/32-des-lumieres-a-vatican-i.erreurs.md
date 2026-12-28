@@ -1,0 +1,1 @@
+- Leçon 1, tableau, ligne Encyclopédie : l'abrégé donnait le « jeu de renvois d'un article à l'autre » comme le moyen de la critique. Le cours (32/05, leçon 4, « Ce procédé est pourtant resté limité ») dit que ces renvois sont en petit nombre et que pèsent davantage les articles sur les miracles, les moines, l'intolérance. La réécriture 2 du fichier de clarté le corrige.

@@ -1,0 +1,31 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<attention><p>L'Église parle aussi de mérite, le droit à une récompense que donne un acte libre, et l'on croit parfois qu'elle fait gagner la grâce. L'ordre est inverse. Un acte humain, si bon soit-il, n'est pas à la mesure de la vie de Dieu. Rien de ce que l'homme fait auparavant, ni sa foi ni ses œuvres, ne mérite donc la grâce qui le fait passer du péché à l'amitié de Dieu : c'est un enseignement de foi, rappelé par le concile de Trente en 1547.</p>\n<p>Une fois dans la grâce, l'homme mérite vraiment. Ses actes sont alors portés par la vie de Dieu en lui, et Dieu a librement promis de les récompenser. Le mérite est ainsi un fruit de la grâce. Quand Dieu couronne nos mérites, il couronne ce qu'il nous a lui-même donné.</p></attention>",
+   "raison": "« ce qui précède » se lisait comme un renvoi au texte (52/01, l. 153)."
+  },
+  {
+   "i": 2,
+   "apres": "<p>Au XVIe siècle, on se divise sur une question : qu'est-ce qui rend le pécheur juste devant Dieu ? Martin Luther, moine allemand devenu réformateur, enseigne que Dieu le déclare juste en mettant à son compte la justice du Christ, qui lui reste extérieure. Les réformateurs parlent aussi d'une vie renouvelée. Mais ce renouvellement, disent-ils, est distinct de la déclaration, et ce n'est pas lui qui rend l'homme juste devant Dieu.</p>\n<p>Le concile de Trente définit que la grâce qui nous rend justes n'est pas seulement la faveur de Dieu, sa bienveillance envers nous. Elle est répandue dans nos cœurs par l'Esprit Saint et y demeure (session VI, canon 11). La justice que Dieu nous donne ne reste donc pas hors de nous : elle devient réellement la nôtre, et elle nous transforme.</p>",
+   "raison": "La question posée laissait croire que Luther nie tout changement, ce que la suite contredit ; « extérieure » prépare la réponse du concile (52/01, l. 663 ; 52/10, l. 146)."
+  },
+  {
+   "i": 3,
+   "apres": "<p>Luther, puis Jean Calvin, réformateur français établi à Genève, ont jugé le mal plus profond. Pour eux, la nature n'est pas seulement blessée : elle est corrompue dans toutes ses facultés. Ils admettaient qu'un homme sans la grâce peut être honnête en société, mais ses œuvres, disaient-ils, ne sont pas bonnes devant Dieu. Luther tenait en outre que la volonté de l'homme, captive du péché, ne peut rien pour son salut, et que la concupiscence du baptisé est un vrai péché.</p>\n<p>Le concile de Trente répond sur trois points. La liberté est affaiblie, elle n'est pas éteinte. Les œuvres faites avant que Dieu nous rende justes ne sont pas toutes des péchés. Enfin, la concupiscence du baptisé n'est pas un péché à proprement parler : elle vient du péché et y incline, sans nuire à celui qui n'y consent pas. Celui qui sent monter en lui une jalousie qu'il n'a pas voulue, et qui la repousse, n'a donc pas péché. Le <i>Catéchisme",
+   "raison": "Le concile répondait sur la liberté à une thèse qui n'avait pas été énoncée (52/02, l. 839-842). La condition manquait : un mouvement non voulu et combattu, comme dans l'exercice 2."
+  },
+  {
+   "i": 9,
+   "apres": "<p>Dieu est la source de l'acte, l'homme le pose librement. Comment Dieu peut-il faire agir une liberté sans la forcer ? Un conseiller nous parle du dehors. Dieu, qui a créé notre liberté, agit au-dedans, là où naît le vouloir : il ne veut pas à notre place, il nous donne de vouloir. Et comme la liberté est le pouvoir de se porter vers le bien, et que le péché l'asservit, plus Dieu agit en elle, plus elle est libre.</p>\n<p>Le concile de Trente a défini que la liberté mue par la grâce coopère, et qu'elle peut refuser (session VI, canon 4). Saint Augustin l'avait dit d'une phrase : « Celui qui t'a créé sans toi ne te justifiera pas sans toi. » Dieu n'a pas demandé notre avis pour nous créer ; pour nous rendre justes, il veut notre consentement, et sa grâce nous fait elle-même vouloir ce que nous choisissons librement.</p>",
+   "raison": "Formule obscure (« il nous donne de le lui donner ») ; le cours 52/04 (l. 319) dit : « il nous fait vouloir »."
+  },
+  {
+   "i": 10,
+   "apres": "<p>Au début du XVIe siècle, Luther, encore moine, est angoissé par ses péchés. Il cherche la paix hors de lui-même, dans la promesse de Dieu, qui pardonne à cause du Christ. Il en vient à enseigner que la foi qui rend juste comprend une certitude personnelle : mes propres péchés sont pardonnés. En douter, ce serait douter de la promesse.</p>\n<p>L'Église partage son souci de fonder la paix sur Dieu. Mais si cette certitude fait partie de la foi qui rend juste, celui qui ne l'a pas n'est pas pardonné. L'Église refuse d'en faire une condition du pardon. On peut croire de tout son cœur que Dieu pardonne au pécheur repentant, et ne pas savoir avec certitude si son propre repentir est entier.</p>",
+   "raison": "Le cours (52/10, l. 58) parle d'un élément essentiel de la foi qui justifie ; la phrase suivante reprend cette expression, qui n'était plus posée."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

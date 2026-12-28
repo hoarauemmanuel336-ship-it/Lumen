@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>L'action de grâce tient la promesse faite dans la détresse. Le fidèle délivré raconte devant tous : j'étais perdu, j'ai crié, il m'a répondu. Au Temple, ce psaume accompagnait un sacrifice, la <i>todah</i>, « action de grâce » en hébreu. Le fidèle partageait ensuite la viande offerte avec les siens, dans un repas où l'on élevait la coupe : {Psaume 116:13|J’élèverai la coupe du salut, j’invoquerai le nom du Seigneur.}</p>\n<p>« Eucharistie » veut dire en grec « action de grâce ». Des théologiens, dont Joseph Ratzinger, devenu le pape Benoît XVI, ont montré ce que l'Eucharistie a de commun avec la <i>todah</i> : dans les deux cas, quelqu'un que Dieu a sauvé rend grâce et raconte sa délivrance, et l'on partage un repas, avec du pain et une coupe. À la messe, l'action de grâce d'Israël s'accomplit dans celle du Christ ressuscité : son sacrifice sur la croix y est rendu présent, et il est donné en repas.</p>",
+   "raison": "énumération mal construite (une phrase puis des noms)"
+  },
+  {
+   "i": 4,
+   "apres": "<p>Jésus avait fait de même avec le Psaume 110, que l'on attribue à David : {Psaume 110:1|Le Seigneur a dit à mon Seigneur : “Assieds-toi à ma droite”}. Il le lit comme une parole de David sur le Messie : le premier « Seigneur » est Dieu, le second est le Messie, que Dieu fait asseoir à sa droite. Un ancêtre ne donne pas ce titre à son descendant. Si David appelle le Messie « mon Seigneur », le Messie est donc plus que son descendant. Aucun texte de l'Ancien Testament n'est plus souvent cité par le Nouveau.</p>\n<p>Le même psaume dit à ce roi qu'il est {Psaume 110:4|prêtre pour toujours selon l’ordre de Melchisédek}. En Israël, les prêtres venaient de la famille d'Aaron et les rois de celle de David : comment un roi pouvait-il être prêtre ? Le psaume répond en remontant plus haut, à un personnage de la Genèse, Melchisédek, roi de Salem et prêtre du Dieu Très-Haut, qui avait béni Abraham. L'épître aux Hébreux y lit l'annonce du Christ, roi et prêtre pour toujours.</p>",
+   "raison": "le cours 16/03 demande de ne pas confondre le sens premier (le roi de Jérusalem) et la lecture de Jésus (le Messie) ; la phrase les mêlait ; « personne n'était les deux à la fois » est absolu et n'est pas dans le cours 16/03, qui pose la question ; raccord avec la question"
+  },
+  {
+   "i": 6,
+   "apres": "L'Église donne pour raison une difficulté psychologique, que l'on comprend sans peine : celui qui prie a du mal à dire en son propre nom des mots aussi violents. C'est une décision pastorale, prise pour l'aider, et elle ne retire rien à l'Écriture. Ces textes restent dans la Bible, et ils y restent Parole de Dieu.</p>",
+   "raison": "l'explication de la difficulté était prêtée à l'Église, dont le texte ne donne que les mots « difficulté psychologique » ; elle est maintenant donnée comme un éclairage"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

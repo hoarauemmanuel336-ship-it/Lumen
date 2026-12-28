@@ -1,0 +1,86 @@
+[
+ {
+  "ou": "leçon 1, partie 2",
+  "obstacle": "« L'Église y reconnaît aussi l'eucharistie et le baptême » : on ne voit pas d'où sortent ces deux sacrements dans la scène.",
+  "avant": "Saint Jean atteste un fait. L'Église y reconnaît aussi l'eucharistie et le baptême, qui tirent leur vie de cette mort.</p>",
+  "apres": "Saint Jean atteste un fait. L'Église y voit aussi un signe : l'eau est celle du baptême, le sang celui de l'eucharistie. Tous deux sortent du corps de Jésus mort, parce que c'est sa mort qui leur donne de communiquer la vie.</p>",
+  "source": "cours 68/01, le côté ouvert ; reformulation du texte de l'abrégé"
+ },
+ {
+  "ou": "leçon 2, partie 3",
+  "obstacle": "« Le baptisé a part au Christ prêtre, prophète et roi » n'est pas compréhensible pour qui ne sait pas qui l'on oignait dans la Bible ; le cierge est cité sans son sens.",
+  "avant": "<carte titre=\"Les signes\">L'onction du saint chrême, huile parfumée consacrée par l'évêque, dit que le baptisé a part au Christ prêtre, prophète et roi. Le vêtement blanc dit que l'on a revêtu le Christ. Le cierge s'allume au cierge pascal.</carte>",
+  "apres": "<carte titre=\"Les signes\">On oint l'enfant de saint chrême, une huile parfumée consacrée par l'évêque. Le vêtement blanc dit qu'il a revêtu le Christ. Son cierge est allumé au cierge pascal, signe du Christ ressuscité : il a été illuminé par lui.</carte>",
+  "source": "cours 68/03, les rites explicatifs (vêtement, cierge)"
+ },
+ {
+  "ou": "leçon 2, partie 3",
+  "obstacle": "Suite : le sens de l'onction « prêtre, prophète et roi » demande quelques lignes que la carte ne peut pas porter.",
+  "avant": "<carte titre=\"L'autel\">On dit le Notre Père devant la table où l'enfant recevra un jour l'eucharistie.</carte>\n</cartes>",
+  "apres": "<carte titre=\"L'autel\">On dit le Notre Père devant la table où l'enfant recevra un jour l'eucharistie.</carte>\n</cartes>\n<p>L'onction de chrême vient de l'Ancien Testament. On y versait de l'huile sur les prêtres, sur les rois et sur certains prophètes, que Dieu choisissait pour une mission. Le Christ, dont le nom veut dire « oint », réunit ces trois missions : il est prêtre, parce qu'il s'offre à son Père ; prophète, parce qu'il annonce la parole de Dieu ; roi, parce qu'il règne en servant. L'onction dit que le baptisé y prend part à sa mesure, en offrant sa vie à Dieu, en parlant du Christ et en servant les autres.</p>",
+  "source": "cours 68/03, leçon sur l'onction de chrême, « Prêtre, prophète et roi »"
+ },
+ {
+  "ou": "leçon 3, partie 1",
+  "obstacle": "« Le péché n'est pas seulement couvert, il est enlevé » répond à une thèse que le lecteur ne connaît pas.",
+  "avant": "<p>Ce pardon est réel. Selon le concile de Trente, réuni au XVIe siècle, le péché n'est pas seulement couvert, il est enlevé. La peine due",
+  "apres": "<p>Que veut dire « remettre » un péché ? Au XVIe siècle, plusieurs réformateurs protestants enseignaient que le péché demeure dans le baptisé, et que Dieu ne le lui compte plus. Le concile de Trente a répondu que le baptême ne se contente pas de couvrir le péché : il l'enlève. Le baptisé n'est pas un pécheur que Dieu regarderait autrement, il est rendu juste.</p>\n<p>La peine due",
+  "source": "cours 68/04, leçon 1 (décret de Trente sur le péché originel, 1546)"
+ },
+ {
+  "ou": "leçon 3, partie 2",
+  "obstacle": "Le lecteur se demande pourquoi le baptême laisse la souffrance et la mort ; la réponse n'est qu'effleurée (« qui est lui-même passé par la mort »).",
+  "avant": "<p>Le baptisé la combat avec la grâce du Christ, qui est lui-même passé par la mort avant de ressusciter. Ce que le baptême laisse sera guéri à la résurrection.</p>",
+  "apres": "<p>Pourquoi le baptême, qui efface le péché, n'efface-t-il pas aussi la souffrance et la mort ? Saint Thomas d'Aquin en donne une raison principale. Le baptisé est devenu membre du Christ, et les membres suivent le chemin de leur tête : le Christ a souffert et il est mort avant d'entrer dans la gloire. Le baptisé passe par la même route, et la grâce du Christ lui donne la force de combattre le mal. Ce que le baptême laisse sera guéri à la résurrection.</p>",
+  "source": "cours 68/04, leçon 3, « La souffrance et la mort » (Somme, IIIa, q. 69, a. 3)"
+ },
+ {
+  "ou": "leçon 4, partie 2",
+  "obstacle": "L'argument de Cyprien est réduit à une demi-phrase : on ne voit pas pourquoi ces groupes n'auraient pas l'Esprit, ni ce que cela a de sérieux.",
+  "avant": "Saint Cyprien, évêque de Carthage, tient leur baptême pour nul : on ne peut pas donner l'Esprit que l'on n'a pas. Il les fait donc baptiser. Le pape Étienne Ier refuse, au nom de la tradition reçue.</p>",
+  "apres": "Leur premier baptême compte-t-il ? Saint Cyprien, évêque de Carthage, répond que non. L'Esprit Saint, dit-il, est donné dans l'Église, et ceux qui en sont séparés ne l'ont pas. Or personne ne peut donner ce qu'il n'a pas : leur baptême n'en est donc pas un. Cyprien les fait baptiser. Le pape Étienne Ier refuse, au nom de la tradition reçue : on ne baptise pas de nouveau ceux qui viennent de ces groupes.</p>",
+  "source": "cours 68/05, leçon 2, le raisonnement de Cyprien et la règle d'Étienne"
+ },
+ {
+  "ou": "leçon 4, partie 2",
+  "obstacle": "La réponse à Cyprien n'est pas donnée : la phrase d'Augustin est citée, et l'on ne voit pas qu'elle renverse l'argument « on ne donne que ce qu'on a ».",
+  "avant": "<p>Que Pierre baptise, que Paul baptise, que Judas baptise, dit Augustin, c'est le Christ qui baptise. La sainteté et la foi du ministre ne décident donc de rien.",
+  "apres": "<p>Cette raison répond à Cyprien. Que Pierre baptise, que Paul baptise, que Judas baptise, dit Augustin, c'est le Christ qui baptise. Le ministre ne donne pas un bien qui serait à lui : le Christ donne le sien par ses mains. La sainteté et la foi du ministre ne décident donc pas de la vérité du baptême.",
+  "source": "cours 68/05, leçon 5 (Augustin : le baptême appartient au Christ, non à celui qui le donne)"
+ },
+ {
+  "ou": "leçon 5, partie 2",
+  "obstacle": "Sigle et vocabulaire inconnus dans le texte (« Saint-Office »), défini seulement dans les mots clés.",
+  "avant": "une lettre du Saint-Office, en 1949, rappelle",
+  "apres": "une lettre du Saint-Office, le service de Rome alors chargé de garder la doctrine, rappelle en 1949",
+  "source": "mot clé « Saint-Office » de l'abrégé, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 5, partie 2",
+  "obstacle": "La phrase d'Ambroise joue sur « régénérer » et « perdu », et le texte n'en donne pas le sens.",
+  "avant": "<p>Ambroise a donc pu dire de Valentinien : « celui que j'allais régénérer, je l'ai perdu ; mais lui n'a pas perdu la grâce qu'il a demandée ».</p>",
+  "apres": "<p>Ambroise a donc pu dire de Valentinien : « celui que j'allais régénérer, je l'ai perdu ; mais lui n'a pas perdu la grâce qu'il a demandée ». « Régénérer », faire renaître, veut dire ici baptiser. Ambroise n'a pas pu donner le sacrement. L'empereur a reçu pourtant la grâce du baptême, parce qu'il avait demandé ce baptême et que la mort seule l'en a privé.</p>",
+  "source": "cours 68/06, leçon sur Valentinien II, corrigé de la phrase d'Ambroise"
+ },
+ {
+  "ou": "leçon 6, partie 4",
+  "obstacle": "« Le tout-petit ne peut pas désirer le baptême, et il ne meurt pas d'ordinaire à cause du Christ » : on ne voit pas pourquoi cela est dit, le lien avec les deux voies du salut sans baptême manque.",
+  "avant": "Des parents croyants y ajoutent parfois la peur pour lui. Le tout-petit ne peut pas désirer le baptême, et il ne meurt pas d'ordinaire à cause du Christ, à la différence des enfants de Bethléem tués par Hérode, que l'Église fête en martyrs. Dieu n'a rien révélé de précis sur son sort.</p>",
+  "apres": "Des parents croyants y ajoutent parfois la peur pour lui.</p>\n<p>L'Église connaît deux voies pour ceux qui meurent sans le baptême d'eau, le désir du baptême et la mort subie pour le Christ. Elles ne règlent pas la question du tout-petit. Il ne peut pas encore désirer le baptême. Et il ne meurt pas d'ordinaire à cause du Christ, à la différence des enfants de Bethléem tués par Hérode, que l'Église fête en martyrs. Dieu n'a rien révélé de précis sur son sort.</p>",
+  "source": "cours 68/08, leçon 1, « Les suppléances et l'enfant »"
+ },
+ {
+  "ou": "leçon 6, partie 4",
+  "obstacle": "Les limbes sont définis, mais on ne voit pas d'où vient l'idée : quelle difficulté elle voulait résoudre, et en quoi l'espérance de l'Église répond autrement.",
+  "avant": "<p>On a beaucoup parlé des limbes.</p>",
+  "apres": "<p>On a beaucoup parlé des limbes. Des théologiens cherchaient à accorder deux choses. Sans la grâce, nul ne voit Dieu, et cet enfant est né privé de la grâce. Mais il n'a commis aucune faute, et ne peut pas être puni comme un pécheur. Ils ont donc proposé un état intermédiaire.</p>",
+  "source": "cours 68/08, leçon 5, « D'une question de sacrement à une question des fins dernières »"
+ },
+ {
+  "ou": "leçon 6, partie 4",
+  "obstacle": "Suite : le lecteur ne sait pas comment tenir ensemble l'hypothèse permise et l'espérance enseignée.",
+  "avant": "et l'Église ne l'a jamais définie.</definition>\n<attention>",
+  "apres": "et l'Église ne l'a jamais définie.</definition>\n<p>Cette hypothèse suppose que l'enfant est mort sans avoir reçu la grâce. Or cela n'est pas certain : Dieu, qui n'est pas lié à ses sacrements, a pu la lui donner par un chemin que l'Église ne connaît pas. C'est ce que l'Église espère quand elle confie l'enfant à sa miséricorde.</p>\n<attention>",
+  "source": "cours 68/08, leçon 5, « Ce qui est certain, ce qui reste ouvert »"
+ }
+]

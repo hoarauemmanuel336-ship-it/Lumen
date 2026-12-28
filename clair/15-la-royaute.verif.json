@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "selon une manière ancienne de penser, où toute la famille ne fait qu'un avec son chef et subit avec lui les suites de sa faute. La Loi défend pourtant de mettre à mort les fils pour les pères : {Deutéronome 24:16|chacun sera mis à mort pour son propre péché}.",
+   "raison": "« Porte la faute » allait plus loin que le cours ; le Deutéronome, que cite le cours 15/07 (l. 852 et 879) avec Ézéchiel, est ajouté avant la phrase sur Ézéchiel"
+  },
+  {
+   "i": 10,
+   "apres": "<p>Israël perd les trois dons qui le faisaient vivre, la terre, le roi et le Temple. Un exilé pouvait croire que les dieux de Babylone avaient vaincu le sien. Le livre lui montre que ce malheur vient au contraire confirmer la parole de Dieu : ses prophètes l'avaient annoncé, et {2 Rois 10:10|rien ne tombe à terre de la parole du Seigneur}, c'est-à-dire que rien n'en reste sans effet.</p>\n<p>Or cette parole contient aussi des promesses, et l'exilé peut compter sur elles, puisqu'il a vu s'accomplir les menaces. Les menaces elles-mêmes étaient des appels à revenir : quand Achab s'humilie, Dieu retarde le châtiment, et quand Ézékias prie, il sauve la ville. Salomon avait d'ailleurs demandé d'avance le pardon pour les exilés qui se tourneraient vers Dieu.</p>",
+   "raison": "comparaison boiteuse : le lien est une raison"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 3, partie 3",
+   "obstacle": "« Une figure du Christ » : mot technique défini seulement à la leçon 8, et l'on ne voit pas quelle ressemblance les Pères ont remarquée.",
+   "avant": "les Pères de l'Église y ont vu une figure du Christ à l'heure de sa Passion.",
+   "apres": "les Pères de l'Église y ont vu une figure du Christ, c'est-à-dire une annonce : la nuit de sa Passion, Jésus priera dans l'angoisse sur ce même mont.",
+   "source": "cours 15/05, « Le roi qui pleure sur le mont des Oliviers » (l. 1062-1065)"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "amender": [
+  {
+   "i": 5,
+   "apres": "Irénée dit aussi qu'il avait vu les Apôtres.</p>\n<p>Clément était-il déjà seul à la tête de cette Église ? Beaucoup d'historiens ne le pensent pas. Sa lettre dit toujours « nous », et un autre chrétien de Rome, Hermas, parle des « presbytres qui président l'Église ». Ils en concluent qu'un groupe de presbytres dirigeait l'Église de Rome, et que Clément était l'un d'eux, chargé des relations avec les autres Églises. D'autres jugent ces indices trop minces : une lettre envoyée au nom d'une Église dit naturellement « nous ». La question reste ouverte.</p>\n<p>La lecture catholique tient ensemble ces faits et la liste d'Irénée. Une telle liste nomme ceux qui ont eu la première place, avec la charge de veiller sur la communion de l'Église romaine. Le vocabulaire et la forme du ministère se sont précisés avec le temps ; la charge, reçue des Apôtres et transmise, n'a pas changé. C'est en ce sens que l'Église reconnaît en Clément le successeur de Pierre.</p>",
+   "raison": "Le lien manquait entre « un groupe de presbytres » et « successeur de Pierre » : ce que nomme la liste d'Irénée, et la raison de ceux qui jugent les indices minces (cours 23/02, l. 52-56)."
+  },
+  {
+   "i": 7,
+   "apres": "</p>\n<p>Il écrit aux Éphésiens : « Il n'y a qu'un seul médecin, charnel et spirituel, engendré et inengendré, Dieu venu dans la chair » (7, 2). Chaque couple de mots réunit ce qui regarde l'humanité du Christ et ce qui regarde sa divinité. « Engendré » : il est né de Marie. « Inengendré » : Fils éternel du Père, il n'est pas créé et n'a pas de commencement.</p>\n<p>Le Credo dit pourtant du Fils qu'il est « engendré, non pas créé ». La contradiction n'est que dans les mots. En grec, deux adjectifs se confondaient alors dans l'écriture : <i>agennêtos</i>, « non engendré », et <i>agenêtos</i>, « non devenu », c'est-à-dire sans commencement. Saint Athanase, au IVe siècle, explique la phrase d'Ignace dans ce second sens : le Christ y est dit « inengendré » parce qu'il n'a été ni fait ni créé.</p>\n<p>À la même époque, contre ceux qui faisaient du Fils une créature, l'Église sépare nettement les deux idées. Le Fils est engendré par le Père de toute éternité, et il n'est pas créé. Le Père seul est inengendré au sens strict, puisqu'il ne vient de personne. Ignace et le Credo confessent le même Fils éternel.</p>",
+   "raison": "« Les mots se sont précisés » restait une affirmation : le cours donne la raison (les deux mots grecs voisins, l'explication d'Athanase), et il fallait dire que le Père seul est inengendré au sens strict (cours 23/03, l. 990-992 ; cours 36/01, l. 675)."
+  },
+  {
+   "i": 10,
+   "apres": "L'Église enseigne que les évêques ont succédé aux Apôtres par institution divine. Elle distingue la charge et sa forme : la charge des Apôtres vient du Christ ; la forme précise, en trois degrés, s'est dégagée dans les premières générations, et Ignace est le plus ancien témoin qui la montre nettement.</p>",
+   "raison": "Mots du cours (23/03, l. 900) : c'est la forme précise qui s'est dégagée, le ministère étant d'institution divine."
+  },
+  {
+   "i": 12,
+   "apres": "Marc, « devenu l'interprète de Pierre », a écrit « avec exactitude, mais non dans l'ordre » ce dont il se souvenait. L'interprète est ici celui qui a transmis, et peut-être traduit, la prédication de Pierre. Le manque d'ordre vient de Pierre lui-même, qui enseignait selon les besoins, sans faire un récit suivi. Toute la tradition ancienne confirme ce lien entre Marc et Pierre.</carte>",
+   "raison": "La phrase portait trois incises de suite ; une idée par phrase."
+  },
+  {
+   "i": 18,
+   "apres": "<p>Reste la dernière question de Diognète : pourquoi Dieu a-t-il envoyé son Fils si tard ? Il a laissé les hommes éprouver qu'ils ne pouvaient pas se sauver seuls, afin qu'ils reçoivent le salut comme un don. Pendant ce temps, il supportait leurs péchés sans les approuver. Puis il a livré son Fils, « le juste pour les injustes ».</p>\n<p>L'auteur s'écrie alors : « Ô doux échange ! […] L'iniquité d'un grand nombre est cachée dans un seul juste, et la justice d'un seul justifie un grand nombre de pécheurs » (9, 5). Dans un échange, chacun donne ce qu'il a et reçoit ce qu'avait l'autre. Le Fils prend sur lui nos péchés et nous donne sa justice.</p>\n<p>Cet échange naît de l'amour du Père, qui « ne nous a pas haïs ». L'échange ne laisse pas l'homme tel qu'il était : la justice du Christ renouvelle le pécheur de l'intérieur.",
+   "raison": "« Il » pouvait renvoyer au Père."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 1, partie 4",
+   "obstacle": "« Il » n'a plus d'antécédent proche après le paragraphe sur Malachie.",
+   "avant": "Il donne aussi des prières sur la coupe et sur le pain.",
+   "apres": "Le livre donne aussi des prières sur la coupe et sur le pain.",
+   "source": "reformulation, rien d'ajouté"
+  }
+ ]
+}

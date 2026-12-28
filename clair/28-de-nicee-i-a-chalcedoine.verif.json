@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>Il veut défendre l'unique Dieu, et il cite la Bible. Au livre des Proverbes, la Sagesse de Dieu parle comme une personne et raconte son origine. Les chrétiens y reconnaissaient le Fils. Le texte hébreu dit : {Proverbes 8:22|Le Seigneur m’a engendrée au commencement de son œuvre}. Mais Arius et ses adversaires lisaient une traduction grecque, qui disait : « le Seigneur m'a créée ». Arius en concluait que, d'après l'Écriture elle-même, le Fils est une créature. Un seul verset, traduit d'une certaine manière, ne peut pourtant pas l'emporter sur l'ensemble de la Bible.</p>",
+   "raison": "« tout a été fait par le Verbe » ne répondait pas à Arius, qui le disait lui aussi (« par qui Dieu a créé tout le reste ») ; l'argument exact du cours passe au paragraphe suivant, avec son verset"
+  },
+  {
+   "i": 3,
+   "apres": "<p>Alexandre répond que Dieu n'a jamais été sans son Verbe, qui est le Fils. On n'est père que si l'on a un enfant : si Dieu avait d'abord été seul, comme le veut Arius, il n'aurait pas toujours été Père. L'Évangile de Jean commence par là : {Jean 1:1|Au commencement était le Verbe, et le Verbe était auprès de Dieu, et le Verbe était Dieu.} Il ajoute que {Jean 1:3|rien de ce qui existe n’a été fait sans lui} : le Verbe n'est donc pas lui-même une chose faite.</p>\n<p>La question touche aussi la prière et le salut. Les chrétiens adoraient le Christ, et l'on n'adore que Dieu. Ils attendaient de lui d'être unis à Dieu, ce qu'aucune créature ne peut donner.</p>",
+   "raison": "le verset n'était pas expliqué et la réponse à « le Fils est une créature » manquait ; cours 28/02, l. 91 (« si le Verbe était fait, il aurait été fait sans lui-même »)"
+  },
+  {
+   "i": 11,
+   "apres": "<p>Eutychès croyait défendre l'unité du Christ, et il disait bien que le Verbe a pris chair de la Vierge. Ses juges voyaient où menait sa formule. Dieu nous sauve en se faisant l'un de nous, en vivant une vie d'homme et en mourant d'une mort d'homme. Si l'humanité de Jésus se perd dans sa divinité, il n'est plus l'un de nous, et ce salut disparaît. La lettre aux Hébreux dit au contraire qu'il {Hébreux 4:15|a été, comme nous, éprouvé en tout, à l’exception du péché} : son épreuve est la nôtre, parce que son humanité est la nôtre.</p>",
+   "raison": "« en mourant d'une vie d'homme » est une construction fautive"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

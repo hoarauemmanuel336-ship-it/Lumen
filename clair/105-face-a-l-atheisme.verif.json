@@ -1,0 +1,48 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "Il semble bien qu'elle apprenne quelque chose : ce que cela fait de voir du rouge. Or elle savait déjà tout ce que la physique peut en dire. Il y aurait donc quelque chose à connaître que la physique ne contient pas.</p>\n<p>L'argument reste discuté. Jackson lui-même l'a abandonné plus tard. Il a jugé que Marie acquiert seulement une capacité, celle de reconnaître ou d'imaginer le rouge, et qu'elle n'apprend aucune vérité nouvelle sur le monde. De même, celui qui a tout lu sur la nage et qui entre dans l'eau acquiert un savoir-faire, sans découvrir un fait que ses livres ignoraient.</p>",
+   "raison": "la différence entre une capacité et une vérité, sur laquelle tout repose, restait abstraite (exemple de reformulation, aucun fait ajouté)"
+  },
+  {
+   "i": 10,
+   "apres": "<p>L'athée a une réplique de premier ordre, tirée d'un dialogue de Platon, l'<i>Euthyphron</i>. Elle demande de choisir. Ou bien une chose est bonne parce que Dieu la veut : il aurait alors pu décréter que la cruauté est bonne, et le bien est arbitraire. Ou bien Dieu la veut parce qu'elle est bonne : le bien existe alors avant sa décision, et il se passe de lui.</p>\n<p>La tradition catholique refuse les deux branches, parce qu'il y a une troisième issue. Le bien n'est ni un caprice de Dieu, ni une règle placée au-dessus de lui : il est la bonté même de Dieu. Ce que Dieu commande vient de ce qu'il est. Il ne peut donc pas vouloir la cruauté, et il n'obéit pourtant à personne.</p>\n<p>L'athée peut insister : la question ne serait que déplacée. Dieu est-il bon pour la seule raison qu'il est Dieu ? S'il avait été cruel, la cruauté serait alors le bien. Ou bien l'appelle-t-on bon d'après une règle du bien ? Elle serait alors au-dessus de lui.</p>\n<p>On répond en distinguant ce qui reçoit le bien et ce qui en est la source. Les choses et les hommes sont plus ou moins bons : ils ont une part du bien, qu'ils tiennent d'un autre. Dieu n'en a pas une part, il est le bien en plénitude. Il n'y a donc rien de plus haut d'après quoi le juger, et un Dieu cruel est une contradiction, comme une lumière obscure. Nous n'appelons pas pour autant Dieu bon sans savoir ce que nous disons. Notre raison reconnaît le bien dans les choses, et elle participe ainsi à la sagesse de Dieu, dont ce bien vient.</p>",
+   "raison": "l'objection avait changé de sens (comment savoir que Dieu est bon ?) alors que l'athée redouble le dilemme ; la réponse « un bien plus grand qu'elle » était inexacte. Source et participation : cours 105/19, l. 961, et 09/02, l. 481-521"
+  },
+  {
+   "i": 13,
+   "apres": "<li>Une probabilité se juge sur tout ce que l'on sait. Un enquêteur ne conclut pas sur un seul indice : il pèse aussi les autres. Celui qui a par ailleurs de fortes raisons de croire en Dieu, tirées du monde ou du Christ, les met en balance avec la souffrance du faon. Elle peut rester pour lui une énigme sans renverser sa conclusion. Rowe admettait lui-même qu'un tel croyant peut être raisonnable.</li>",
+   "raison": "« un indice contre Dieu » accordait plus que le cours, qui parle de l'apparence d'un mal gratuit à peser contre les autres données (42/01, l. 872)"
+  },
+  {
+   "i": 14,
+   "apres": "<p>On peut contester une étape de l'argument, celle qui veut qu'un Dieu aimant se montre toujours tout de suite. L'amour peut avoir des raisons d'attendre. En voici deux. La première est la liberté : une présence écrasante ne laisserait guère de place à un oui libre. La seconde est la pureté du désir : dans l'attente, on apprend à chercher Dieu pour lui-même, et non pour ses faveurs.</p>\n<p>Schellenberg réplique que cette liberté peut grandir dans une amitié avec Dieu déjà commencée : pour l'exercer, il ne serait pas nécessaire d'ignorer que Dieu existe. Le débat reste ouvert.</p>",
+   "raison": "le cours en donne davantage (102/03, l. 1092-1097) : la liste paraissait fermée"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 6, partie 1, l'argument de Rowe",
+   "obstacle": "« Rowe en conclut que Dieu est improbable » : le passage de « on ne voit aucun bien » à « Dieu est improbable » n'est pas montré, si bien que la réponse ne dit pas où elle porte.",
+   "avant": "On ne voit aucun bien que cette souffrance servirait, et un Dieu tout-puissant pouvait l'éviter. Rowe en conclut que Dieu est improbable.</p>",
+   "apres": "On ne voit aucun bien que cette souffrance servirait, et un Dieu tout-puissant pouvait l'éviter.</p>\n<p>Rowe ne prétend pas prouver qu'elle ne sert à rien. Il dit que, si nous ne voyons aucun bien, nous avons une bonne raison de penser qu'il n'y en a pas. Or un Dieu bon ne laisserait pas souffrir ainsi pour rien. Il est donc improbable, conclut Rowe, qu'un tel Dieu existe.</p>",
+   "source": "cours 42/01, l. 855-859, et 102/03, l. 380"
+  },
+  {
+   "ou": "leçon 6, partie 1, première réponse",
+   "obstacle": "Rowe accorde déjà que ne pas voir n'est pas une preuve : la réponse paraissait passer à côté ; il manque ce qu'elle conteste, le passage de « nous ne voyons pas » à « il n'y a probablement rien ».",
+   "avant": "<li>Ne pas voir une raison ne prouve pas qu'elle manque. Un enfant de trois ans ne comprend pas la piqûre que ses parents laissent faire. Entre Dieu et nous, la distance est plus grande encore : {Isaïe 55:8|Car mes pensées ne sont pas vos pensées}.</li>",
+   "apres": "<li>Ne pas voir une raison ne prouve pas qu'elle manque. Pour que ce soit même un signe de son absence, il faudrait que l'on puisse s'attendre à la voir. Un enfant de trois ans ne comprend pas la piqûre que ses parents laissent faire, et il n'est pas en mesure de la comprendre. Entre Dieu et nous, la distance est plus grande encore : {Isaïe 55:8|Car mes pensées ne sont pas vos pensées}. Si Dieu existe, il est donc normal que bien de ses raisons nous échappent.</li>",
+   "source": "cours 42/01, « Le théisme sceptique », l. 864-870"
+  },
+  {
+   "ou": "leçon 6, partie 2, encadré",
+   "obstacle": "On ne voit pas que la citation du concile répond aussi à Schellenberg, qui tient la relation à Dieu pour impossible à celui qui ne croit pas qu'il existe.",
+   "avant": "22) : Dieu peut agir dans une vie qui ne sait pas encore le nommer.</p></attention>",
+   "apres": "22). Dieu peut donc agir dans une vie qui ne sait pas encore le nommer. C'est une autre réponse à Schellenberg : la relation à Dieu ne se réduit pas à croire explicitement qu'il existe.</p></attention>",
+   "source": "cours 102/03, l. 1097"
+  }
+ ]
+}

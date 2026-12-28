@@ -1,0 +1,13 @@
+{
+ "amender": [],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 1, partie 1",
+   "obstacle": "« Le plus haut des trois » : le lecteur ne sait pas de quelle hauteur il s'agit.",
+   "avant": "de saint Jean-Paul II, le plus haut des trois.</p>",
+   "apres": "de saint Jean-Paul II, celui des trois qui a la plus grande autorité.</p>",
+   "source": "cours 87/07 (l'encyclique, l'une des formes les plus hautes de l'enseignement ordinaire du pape)"
+  }
+ ]
+}

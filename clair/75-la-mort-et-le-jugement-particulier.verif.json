@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>Jésus est mort comme meurt tout homme : son âme s'est séparée de son corps, que l'on a mis au tombeau. La mort les a séparés l'un de l'autre, mais elle ne les a séparés ni l'un ni l'autre du Fils de Dieu. C'est donc le Fils de Dieu lui-même qui, dans son humanité, a connu la mort.</p>\n<p>Il n'avait pas de péché, et la mort, entrée dans le monde par le péché, n'avait aucun droit sur lui. Il l'a acceptée librement, par obéissance au Père et par amour pour nous.</p>",
+   "raison": "précision : la divinité ne meurt pas"
+  },
+  {
+   "i": 5,
+   "apres": "Par sa seule nature, dit encore saint Thomas, l'âme séparée ne connaît plus ce qui se passe sur la terre, mais Dieu peut le lui révéler. Les saints, qui voient Dieu, connaissent en lui ce qui les regarde ici-bas, comme les prières qu'on leur adresse. Celui qui est mort dans l'amitié de Dieu continue donc d'aimer les siens, et l'on peut espérer que ceux que nous avons perdus pensent à nous.",
+   "raison": "« elle » renvoyait à la charité ; la réponse à la question de départ manquait de son maillon, l'amour qui demeure (cours 75/03, leçon sur la connaissance de l'âme séparée)"
+  },
+  {
+   "i": 6,
+   "apres": "<p>On ne peut pas tenir à la fois la foi chrétienne et la réincarnation, pour trois raisons.</p>\n<ul>\n<li>La vie sur la terre est unique. La lettre aux Hébreux enseigne que {Hébreux 9:27|le sort des hommes est de mourir une seule fois, après quoi vient le jugement}.</li>\n<li>L'âme n'est pas un passager qui changerait de véhicule. Elle est ce qui fait de ce corps le corps de cette personne. Mon âme ne peut donc pas devenir celle d'un autre corps, et c'est le mien qui ressuscitera.</li>\n<li>Le salut est un don du Christ. Dans la réincarnation, l'homme se purifie par ses propres actes, vie après vie ; pour la foi, il est sauvé par un autre, qui lui pardonne.</li>\n</ul>\n<p>L'Église dit donc nettement qu'il n'y a pas de réincarnation après la mort (<i>Catéchisme</i>, n. 1013). Aucun concile ne l'a condamnée par une définition solennelle. Mais elle contredit des vérités que l'Église a définies, comme la résurrection de la chair et le sort que chacun reçoit aussitôt après sa mort, et un catholique ne peut pas la tenir.</p>",
+   "raison": "accord avec la leçon 4 : c'est ce sort qui est défini (1336), le jugement étant doctrine certaine"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

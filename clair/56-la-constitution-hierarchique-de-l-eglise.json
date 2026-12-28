@@ -1,0 +1,100 @@
+[
+ {
+  "ou": "leçon 1, partie 3",
+  "obstacle": "Un seul paragraphe mêle les hypothèses des historiens, l'avis de Jérôme, la thèse réformée et la réponse : on ne sait plus qui parle, et l'on ne voit pas pourquoi l'ordination répond à l'objection.",
+  "avant": "<p>Les historiens discutent la manière dont on est passé de plusieurs évêques à un seul. L'un des presbytres a pu recevoir la présidence, ou les successeurs des délégués des Apôtres se fixer dans une ville ; les deux ont pu se produire selon les lieux. Saint Jérôme voyait déjà dans la place de l'évêque au-dessus des prêtres une coutume de l'Église, plutôt qu'une disposition du Seigneur. Les Églises réformées, nées de Calvin au XVIe siècle, vont plus loin : l'Église serait libre de s'organiser sans évêques. L'Église catholique répond que cette objection oublie l'autorité des Apôtres et de leurs délégués, qui établissaient les presbytres et leur imposaient les mains. C'est cette charge que l'évêque a reçue. Le pouvoir d'ordonner, que Jérôme lui-même réservait à l'évêque, en est le signe.</p>",
+  "apres": "<p>Les historiens discutent la manière dont on est passé de plusieurs évêques à un seul. L'un des presbytres a pu recevoir la présidence, ou les successeurs des délégués des Apôtres se fixer dans une ville ; les deux ont pu se produire selon les lieux.</p>\n<p>Une objection en est née. Puisque « presbytre » et « évêque » désignaient les mêmes hommes, l'évêque ne serait-il qu'un prêtre à qui l'on a donné la première place ? Saint Jérôme, au IVe siècle, le pensait déjà : il voyait dans cette place une coutume de l'Église, plutôt qu'une disposition du Seigneur. Les Églises réformées, nées de Calvin au XVIe siècle, vont plus loin : si l'évêque unique est venu de l'histoire, l'Église est libre de s'organiser sans lui.</p>\n<p>L'Église catholique répond que l'objection ne regarde que les presbytres de chaque ville. Au-dessus d'eux se tenaient les Apôtres et leurs délégués, comme Timothée et Tite, qui les établissaient et leur imposaient les mains. C'est cette charge que l'évêque a reçue, et non celle d'un président choisi parmi les presbytres. Un signe le montre : lui seul peut ordonner d'autres ministres, et Jérôme lui-même le reconnaissait.</p>",
+  "source": "cours 56/01, « La réponse catholique » (l. 1078-1086)"
+ },
+ {
+  "ou": "leçon 1, partie 4",
+  "obstacle": "« Trois faces… elles peuvent se séparer » : sans cas concret, le lecteur ne voit pas comment, ni le rapport avec le tableau.",
+  "avant": "<p>La succession a trois faces : la suite des évêques sur un même siège, la chaîne des ordinations, la communion avec le collège des évêques et avec le pape. Elles vont normalement ensemble, mais elles peuvent se séparer, et cela éclaire la situation des autres chrétiens.</p>",
+  "apres": "<p>La succession a trois faces : la suite des évêques sur un même siège, la chaîne des ordinations, la communion avec le collège des évêques et avec le pape. Elles vont normalement ensemble, mais l'une peut manquer quand les autres demeurent. Une Église peut avoir de vrais évêques, ordonnés par de vrais évêques, sans être en pleine communion avec Rome. Une autre peut garder la suite de ses sièges alors que la chaîne des ordinations s'est rompue. Le tableau suivant applique cette distinction aux autres chrétiens.</p>",
+  "source": "cours 56/01, l. 666-669"
+ },
+ {
+  "ou": "leçon 1, partie 4, tableau",
+  "obstacle": "« Avait changé le sens du sacrement » ne dit pas ce qui avait changé.",
+  "avant": "parce que le rituel du XVIe siècle avait changé le sens du sacrement.",
+  "apres": "parce que le rituel du XVIe siècle avait retiré ce qui exprimait que le prêtre est ordonné pour offrir le sacrifice de la messe.",
+  "source": "cours 56/01, l. 666"
+ },
+ {
+  "ou": "leçon 2, partie 1",
+  "obstacle": "La carte des clés donne un fait sur le palais des rois sans dire ce qu'il apprend sur Pierre.",
+  "avant": "Quand il partait, un autre recevait la charge.</carte>",
+  "apres": "Pierre reçoit donc la charge de gouverner la maison du Christ en son nom. Et quand l'intendant partait, un autre recevait la clé.</carte>",
+  "source": "corrigé du même abrégé (« Lire une image ») ; cours 56/02, leçon 3"
+ },
+ {
+  "ou": "leçon 2, partie 3",
+  "obstacle": "Le passage de « Pierre est mort à Rome » à « l'évêque de Rome lui succède » saute l'argument central de la leçon.",
+  "avant": "La charge que Pierre a portée jusqu'à sa mort dans cette Église y demeure : celui qui devient évêque de Rome lui succède.</p>",
+  "apres": "</p>\n<p>Que Pierre soit mort à Rome ne suffit pas à faire de l'évêque de Rome son successeur. L'Église s'appuie sur deux choses. La première est la volonté du Christ : il a bâti son Église sur Pierre pour qu'elle dure jusqu'à la fin, et la charge de Pierre doit donc durer avec elle. La seconde est ce que l'ancienne Église a reconnu : cette charge est restée dans l'Église où Pierre l'a portée jusqu'à sa mort. Celui qui devient évêque de Rome succède donc à Pierre. Voici quelques-uns de ces témoins.</p>",
+  "source": "cours 56/02, l. 762 ; 56/03, leçon 1"
+ },
+ {
+  "ou": "leçon 2, partie 4",
+  "obstacle": "La réponse aux protestants (« une Église faite pour durer garde le fondement visible ») est elliptique, et on ne voit pas ce qu'elle accorde.",
+  "avant": "Son seul chef est le Christ. L'Église confesse aussi que le Christ est le seul fondement par lui-même. Mais une Église faite pour durer garde le fondement visible qu'il lui a donné, et l'ancienne Église a reconnu très tôt une place à part au siège de Rome.</p>",
+  "apres": "Son seul chef est le Christ.</p>\n<p>L'Église accorde que le Christ est le seul fondement par lui-même, et que Pierre ne l'est que par lui. Mais elle remarque que Jésus parle d'une Église à bâtir, que la mort ne vaincra pas. Pierre, lui, est mort. Si le fondement visible que le Christ a donné à son Église ne servait qu'aux premières années, elle en serait privée depuis. L'ancienne Église l'a compris autrement, puisqu'elle a reconnu très tôt une place à part au siège de Rome.</p>",
+  "source": "reformulation de la phrase d'origine avec Matthieu 16:18, cité dans la leçon ; cours 56/02 et 56/03, leçon 3"
+ },
+ {
+  "ou": "leçon 3, partie 1",
+  "obstacle": "« Conciliarisme » et « gallicanisme » arrivent l'un sur l'autre, et l'on ne comprend pas pourquoi l'Église rejette une conclusion que les faits semblaient appuyer.",
+  "avant": "<p>Ces mots répondent à une histoire. De 1378 à 1417, deux puis trois hommes se sont dits papes en même temps, et c'est un concile, à Constance, qui a rendu l'unité à l'Église. Beaucoup en ont conclu que le concile était au-dessus du pape : c'est le conciliarisme. Plus tard, en France, le gallicanisme a voulu que les jugements du pape ne deviennent définitifs qu'avec le consentement de l'Église. Ces doctrines partaient de crises réelles et défendaient des choses justes, comme les traditions des Églises et le pouvoir propre des évêques. L'Église a gardé cela, et elle a écarté l'idée qu'une autorité placée au-dessus du pape pourrait le juger ou compléter son pouvoir.</p>",
+  "apres": "<p>Ces mots répondent à une histoire. De 1378 à 1417, deux puis trois hommes se sont dits papes en même temps, et c'est un concile, à Constance, qui a rendu l'unité à l'Église. Beaucoup en ont conclu que le concile, qui représente toute l'Église, est au-dessus du pape et peut le juger : c'est le conciliarisme. Plus tard, en France, le gallicanisme a soutenu que le jugement du pape sur la foi ne devient définitif que si l'Église y consent.</p>\n<p>Ces doctrines partaient de crises réelles et défendaient des choses justes, comme les traditions des Églises et le pouvoir propre des évêques. L'Église a gardé cela. Mais la première doctrine supposait que le pape tient son pouvoir de l'Église, et la seconde que ce pouvoir reste incomplet sans elle. Le concile Vatican I répond que Pierre a reçu sa charge du Christ lui-même : elle est donnée pour l'Église, non par elle, et rien ne lui manque. Aucune autorité ne peut donc juger le pape ni compléter son pouvoir.</p>",
+  "source": "cours 56/03, l. 287, 334, leçons 10 et 11"
+ },
+ {
+  "ou": "leçon 3, partie 2",
+  "obstacle": "L'encadré tasse quatre sortes d'actes et de réponses : gouvernement, définition, enseignement ordinaire, avis des fidèles.",
+  "avant": "<p>Gouverner toute l'Église et être infaillible sont deux choses. Le pape gouverne chaque jour : il nomme un évêque, il porte une loi, et ces actes ne sont pas infaillibles. Il est gardé de l'erreur quand il définit solennellement, pour toute l'Église, une doctrine de foi ou de mœurs, ce qui est rare. Son enseignement ordinaire, sans être infaillible, demande une adhésion religieuse, c'est-à-dire une intelligence et une volonté disposées à le recevoir. Un fidèle peut faire connaître avec respect son avis sur ce qui touche au bien de l'Église, même au pape.</p>",
+  "apres": "<p>Gouverner toute l'Église et être infaillible sont deux choses.</p><p>Le pape gouverne chaque jour : il nomme un évêque, il porte une loi. Ces actes obligent, et il peut s'y tromper.</p><p>Il est gardé de l'erreur quand il définit solennellement, pour toute l'Église, une doctrine de foi ou de mœurs. C'est rare.</p><p>Entre les deux, il enseigne au long des jours. Cet enseignement ordinaire n'est pas infaillible, mais le fidèle ne le traite pas comme une opinion parmi d'autres : il lui doit une adhésion religieuse, c'est-à-dire une intelligence et une volonté disposées à le recevoir. Il peut aussi faire connaître avec respect son avis sur ce qui touche au bien de l'Église, même au pape.</p>",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 3, partie 3",
+  "obstacle": "Les cas de l'évêque retiré, de l'évêque illicite et des évêques orthodoxes s'enchaînent sans que le lecteur voie laquelle des deux conditions manque à chacun.",
+  "avant": "<p>On y entre par l'ordination épiscopale et par la communion avec le pape et les autres évêques. Les deux sont nécessaires. Un évêque retiré, qui les garde, reste membre du collège. Un évêque ordonné contre la volonté du pape est vraiment évêque si le rite a été respecté, mais l'acte est gravement interdit, sous peine d'excommunication, et il ne fait pas de lui un membre du collège au sens plein. Les évêques orthodoxes, vraiment ordonnés, ont avec Rome une communion réelle mais incomplète : il leur manque avec le pape le lien que demande le concile, et les théologiens discutent de leur rapport au collège.</p>",
+  "apres": "<p>On y entre par l'ordination épiscopale et par la communion avec le pape et les autres évêques. Les deux conditions sont nécessaires.</p>\n<ul>\n<li>Un évêque retiré garde l'une et l'autre : il reste membre du collège.</li>\n<li>Un évêque ordonné contre la volonté du pape a la première, si le rite a été respecté : il est vraiment évêque. La seconde lui manque, et il n'est pas membre du collège au sens plein. L'acte est d'ailleurs gravement interdit, sous peine d'excommunication.</li>\n<li>Les évêques orthodoxes sont vraiment ordonnés, et leur communion avec Rome est réelle mais incomplète. Il leur manque avec le pape le lien que demande le concile, et les théologiens discutent de leur rapport au collège.</li>\n</ul>",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 3, partie 3",
+  "obstacle": "Deux pouvoirs suprêmes (le pape, le collège) semblent se contredire ; la phrase qui répond (« la distinction est entre le pape seul et le pape avec les évêques ») arrive trop tard et trop vite.",
+  "avant": "<p>Le concile Vatican II enseigne que ce collège possède lui aussi le pouvoir suprême sur toute l'Église, toujours uni au pape et jamais sans lui (<i>Lumen gentium</i> 22). Une note jointe au texte par l'autorité du pape le précise : le pape peut exercer son pouvoir en tout temps, tandis que le collège n'agit comme un seul corps que par moments, et avec le consentement de son chef. La distinction est donc entre le pape seul et le pape avec les évêques : un groupe d'évêques séparé de lui n'est pas le collège.</p>",
+  "apres": "<p>Le concile Vatican II enseigne que ce collège possède lui aussi le pouvoir suprême sur toute l'Église, toujours uni au pape et jamais sans lui (<i>Lumen gentium</i> 22). Y aurait-il donc deux chefs dans l'Église ? Non, car le pape fait partie du collège, dont il est la tête. Un corps peut agir par sa tête seule, ou tout entier avec sa tête, et c'est chaque fois la même tête qui commande. De même, le pouvoir suprême s'exerce de deux façons : par le pape seul, ou par le pape avec les évêques.</p>\n<p>Une note jointe au texte par l'autorité du pape précise la différence. Le pape peut exercer son pouvoir en tout temps. Le collège n'agit comme un seul corps que par moments, et avec le consentement de son chef. Un groupe d'évêques séparé du pape, même nombreux, n'est donc pas le collège.</p>",
+  "source": "cours 56/04, leçon 3 (« Pourquoi jamais sans lui »)"
+ },
+ {
+  "ou": "leçon 4, partie 1",
+  "obstacle": "Le mot « sacerdoce », sur lequel repose toute la distinction entre prêtre et diacre, n'est pas expliqué.",
+  "avant": "<p>Chaque degré se reçoit par l'imposition des mains de l'évêque et la prière d'ordination. L'ordination marque pour toujours : elle ne s'efface pas et ne se répète pas.</p>",
+  "apres": "<p>Le « sacerdoce » est ici la charge d'offrir, au nom du Christ, le sacrifice de la messe, et de pardonner les péchés. L'évêque et le prêtre l'ont tous deux. Le diacre reçoit le même sacrement de l'ordre, mais pour une autre tâche, le service.</p>\n<p>Chaque degré se reçoit par l'imposition des mains de l'évêque et la prière d'ordination. L'ordination marque pour toujours : elle ne s'efface pas et ne se répète pas.</p>",
+  "source": "tableau et suite de la leçon ; cours 56/07, l. 205-214"
+ },
+ {
+  "ou": "leçon 4, partie 2",
+  "obstacle": "« Principe visible d'unité » n'est pas expliqué, et la phrase d'Ignace est citée sans dire ce qu'elle montre.",
+  "avant": "L'évêque en est le principe visible d'unité, et c'est pourquoi son nom est prononcé à chaque messe. Ignace d'Antioche l'écrivait déjà : « là où paraît l'évêque, que là soit la communauté, de même que là où est le Christ Jésus, là est l'Église catholique ».</p>",
+  "apres": "L'évêque en est le principe visible d'unité : on est uni à cette Église en étant uni à lui, et c'est pourquoi son nom est prononcé à chaque messe. Ignace d'Antioche l'écrivait déjà : « là où paraît l'évêque, que là soit la communauté, de même que là où est le Christ Jésus, là est l'Église catholique ». Le Christ rassemble toute l'Église, et l'évêque, dans son diocèse, rend visible ce rassemblement, d'abord à l'autel.</p>",
+  "source": "cours 56/05, l. 226-237"
+ },
+ {
+  "ou": "leçon 4, partie 3",
+  "obstacle": "« Elle ne l'a pas mandaté comme un délégué ; il peut la représenter parce qu'il représente le Christ » : le raisonnement est renversé par rapport à ce que le lecteur attend, sans être expliqué.",
+  "avant": "<p>Le prêtre partage le sacerdoce de l'évêque. Quand il prononce les paroles de la consécration ou celles de l'absolution, il agit <i>in persona Christi Capitis</i>, « en la personne du Christ Tête » : le Christ, vivant, agit lui-même par lui. Il prie aussi au nom de toute l'Église. Elle ne l'a pas mandaté comme un délégué ; il peut la représenter parce qu'il représente le Christ, dont elle est le corps.</p>",
+  "apres": "<p>Le prêtre partage le sacerdoce de l'évêque. À la messe, il ne dit pas « Ceci est le corps du Christ », mais « Ceci est mon corps ». Il agit, là comme dans la confession, <i>in persona Christi Capitis</i>, « en la personne du Christ Tête » : le Christ, vivant, agit lui-même par lui.</p>\n<p>Il prie aussi au nom de toute l'Église. On pourrait croire qu'elle l'a choisi pour porte-parole, comme une assemblée élit un délégué. L'ordre est inverse. Il représente d'abord le Christ, et le Christ est la tête dont l'Église est le corps : c'est pour cela qu'il peut parler au nom de tous.</p>",
+  "source": "cours 56/06, leçon sur le prêtre « en la personne du Christ » (l. 216-221) ; « Ceci est mon corps », abrégé 57, leçon 2"
+ },
+ {
+  "ou": "leçon 5, partie 1",
+  "obstacle": "« Diffèrent par nature, et chacun est fait pour l'autre » : la phrase est affirmée sans aucun exemple.",
+  "avant": "Le sacerdoce des prêtres et celui de tous les baptisés diffèrent par nature, et chacun est fait pour l'autre.</p>",
+  "apres": "</p>\n<p>Le sacerdoce des prêtres et celui de tous les baptisés diffèrent par nature, et non comme le plus et le moins. Un prêtre n'est pas un baptisé qui aurait davantage de baptême. Il a reçu en plus, par l'ordination, de consacrer l'eucharistie et de pardonner les péchés. Mais chacun est fait pour l'autre : le prêtre a reçu cette charge pour que les baptisés puissent offrir leur vie à Dieu avec le Christ.</p>",
+  "source": "cours 56/08, l. 792-795 et 850"
+ }
+]

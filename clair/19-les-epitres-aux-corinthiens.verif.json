@@ -1,0 +1,39 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "Les Corinthiens parlent grec : si cette prière a gardé sa forme araméenne, c'est qu'elle leur vient des premiers disciples, en Palestine, qui parlaient cette langue. Ceux-ci invoquaient donc déjà Jésus comme le Seigneur. On peut couper l'expression autrement et comprendre « Notre Seigneur vient », mais la prière est la lecture la plus probable.</p>",
+   "raison": "le cours est ferme sur l'origine araméenne et palestinienne, mais dit la lecture en prière « la plus probable » : ce degré manquait"
+  },
+  {
+   "i": 5,
+   "apres": "Paul ordonne à l'assemblée de « livrer à Satan » cet homme. Dans sa pensée, le Christ règne dans l'Église, et le monde qui est au-dehors est encore soumis au mal : livrer à Satan, c'est donc renvoyer quelqu'un hors de la communauté et le priver de la communion de l'Église.</p>\n<p>Paul en dit le but : {1 Corinthiens 5:5|afin que son esprit soit sauvé au jour du Seigneur}. L'épreuve de la séparation doit détacher le coupable de son péché et l'amener à se repentir. Elle protège aussi les autres, car un mal grave que l'on tolère les gagne, comme un peu de levain fait lever toute la pâte.</p>",
+   "raison": "but de l'exclusion remis d'après le cours 19/04, leçon 6 ; « priver de sa communion » n'avait pas de complément clair"
+  },
+  {
+   "i": 8,
+   "apres": "<p>Une chose reste interdite, quel que soit le regard des autres : prendre part au culte des idoles. La statue n'est rien, Paul le maintient. Mais derrière le culte qu'on lui rend, il voit des puissances réelles, hostiles à Dieu, les démons. Le repas du Seigneur unit au Christ ; s'asseoir au repas d'un sacrifice païen, c'est s'unir aux démons, et l'on ne peut pas avoir part aux deux tables.</p>\n<p>Hors de ce culte, la viande redevient un simple aliment. Celle du marché se mange sans question, et celle d'un hôte païen aussi, sauf si quelqu'un signale qu'elle vient d'un sacrifice. Une règle résume tout : {1 Corinthiens 10:31|quoi que vous fassiez, faites tout pour la gloire de Dieu}.</p>",
+   "raison": "« elles » était trop loin de « puissances »"
+  },
+  {
+   "i": 9,
+   "apres": "L'Église comprend qu'il parle de la charge officielle d'enseigner dans l'assemblée. La déclaration <i>Inter insigniores</i> ne met pas cette règle sur le même plan que le voile : le voile tenait aux usages du temps et n'oblige plus, alors que Paul rattache cette règle au dessein de Dieu.</p>",
+   "raison": "« et elle demeure » n'est pas dans le cours, et la suite (les femmes enseignent la catéchèse et la théologie) aurait paru la contredire"
+  },
+  {
+   "i": 13,
+   "apres": "<p>Paul rappelle ensuite un récit de l'Exode. Quand Moïse avait parlé avec Dieu, son visage rayonnait ; après avoir transmis au peuple ce qu'il avait entendu, il se couvrait le visage d'un voile. Paul y voit une image : un voile semblable reste posé sur la lecture de l'ancienne Alliance tant qu'on n'y reconnaît pas le Christ. On lit le texte sans voir vers qui il conduit, {2 Corinthiens 3:16|mais quand on se tourne vers le Seigneur, le voile est enlevé}. Paul ne justifie ainsi aucun mépris du peuple juif, le sien, dont il dit ailleurs que Dieu l'aime toujours.</p>",
+   "raison": "« le » pouvait renvoyer au peuple ; le verset était posé sans lien"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 7, corrigé 1",
+   "obstacle": "l'exercice demande pourquoi la lettre « tue », et le corrigé ne le dit pas",
+   "avant": "Elle est sainte, mais, seule, elle commande sans donner la force d'obéir. L'Esprit écrit",
+   "apres": "Elle est sainte, mais, seule, elle commande sans donner la force d'obéir, et ne peut donc que condamner la faute : en ce sens, elle « tue ». L'Esprit écrit",
+   "source": "cours 19/05, leçon 5"
+  }
+ ]
+}

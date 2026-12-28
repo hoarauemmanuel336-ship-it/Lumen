@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 6,
+   "apres": "<p>L'Église de l'île a longtemps parlé de cette religion avec dureté. Beaucoup d'engagés et de leurs descendants ont été pressés, parfois contraints, de recevoir le baptême. D'après des témoignages recueillis dans les familles, des prêtres ont réprimé les pratiques hindoues de leurs paroissiens jusque dans les années 1970.</p>\n<p>Or personne ne peut être amené à la foi par la contrainte. L'Église l'a toujours enseigné, et le concile Vatican II l'a rappelé en 1965. Ceux qui ont imposé le baptême ont donc agi contre la doctrine même de l'Église.</p>\n<p>La même année, la déclaration <i>Nostra aetate</i> (n. 2) a dit comment regarder les autres religions : l'Église « ne rejette rien de ce qui est vrai et saint » en elles, et elle est tenue d'annoncer sans cesse le Christ.</p>",
+   "raison": "le cours (104/05, l. 1045) dit « beaucoup d'engagés et de leurs descendants » : l'ampleur était affaiblie"
+  },
+  {
+   "i": 9,
+   "apres": "<attention><p>Le repas sacré lui-même, pris à la table d'une divinité, est un autre cas : Paul l'interdit sans exception. {1 Corinthiens 10:21|vous ne pouvez pas avoir part à la table du Seigneur et à la table des démons}, écrit-il quelques lignes plus haut. Manger à une table sacrée, c'est entrer en communion avec celui que l'on y honore, et le chrétien communie au Christ.</p><p>Paul appelle « démons » les puissances auxquelles s'adressait le culte de Corinthe. L'Église n'a pas défini ce qu'il faut penser de chaque divinité. Et Paul ne traite pas ses voisins en ennemis, puisqu'il permet d'accepter leurs invitations. Personne ne peut donc s'appuyer sur ce verset pour insulter les siens.</p></attention>",
+   "raison": "« Paul le défend toujours » peut se lire « Paul en prend la défense », le contraire du sens"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

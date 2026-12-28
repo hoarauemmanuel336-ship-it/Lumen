@@ -1,0 +1,19 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "<p>Augustin en est sorti en regardant comment les choses s'abîment. Une pomme qui pourrit perd sa fermeté, sa saveur, son unité. Pour s'abîmer ainsi, il faut avoir un bien à perdre. Et si la pourriture allait jusqu'au bout, il ne resterait pas une pomme entièrement mauvaise : il ne resterait plus de pomme du tout.</p>\n<p>Tant qu'une chose existe, elle garde donc quelque chose de bon. Le pourri n'est pas une seconde chose ajoutée à la pomme : il est la pomme elle-même, en train de perdre ce qu'elle avait de bon. De même, le mal n'est pas une chose de plus dans le monde, et il n'y a pas à chercher quel dieu l'aurait créé : il est un bien qui manque.</p>",
+   "raison": "« le pourri est ce qui lui manque » est inexact : le cours dit que le pourri est la pomme elle-même, en tant qu'elle perd son bien (42/02, l. 158)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 2",
+   "obstacle": "« tant qu'elle est en chemin » : on ne sait pas de quel chemin il s'agit",
+   "avant": "Tant qu'elle est en chemin, cette liberté peut dire non.",
+   "apres": "Tant qu'elle n'est pas fixée pour toujours en Dieu, comme l'est celle des saints du ciel, cette liberté peut dire non.",
+   "source": "cours 42/04, l. 528 (Catéchisme, n. 1732) et l. 545"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "voulait rebaptiser ceux qu'une secte avait baptisés. Rome lui a donné tort : un baptême donné selon le rite de l'Église, avec l'intention de faire ce qu'elle fait, est valide, c'est-à-dire vraiment donné, même par un hérétique, et il ne se répète pas.</p><p>Cyprien est pourtant un Père. Il s'est trompé sur une question qu'aucun concile de toute l'Église n'avait encore réglée. Il n'a jamais rompu la communion, et il est mort martyr. Un hérétique fait autre chose : il refuse obstinément une vérité de foi qu'il sait enseignée par l'Église.</p></attention>",
+   "raison": "condition de l'intention perdue et « valide » non expliqué ; cours 22/01, leçon 3 (l. 312)"
+  },
+  {
+   "i": 9,
+   "apres": "<p>L'Écriture et le Magistère ne suffisent-ils pas ? Les Pères ne s'y ajoutent pas comme une autorité de plus : ils sont les témoins de la Tradition, la foi que l'Église a reçue des Apôtres. La foi se reçoit en effet de ceux qui l'ont portée avant nous, et l'on comprend mieux ce que l'Église enseigne quand on sait comment elle en est venue à le dire. Or les Pères ont vécu au moment où elle donnait à la foi ses formes durables :",
+   "raison": "sans la Tradition, la phrase semblait ôter aux Pères l'autorité de témoins que donne la leçon 3 ; cours 22/01 (l. 990-1014)"
+  },
+  {
+   "i": 10,
+   "apres": "<p>Augustin lui-même a pourtant écrit une page qui met la femme au-dessous de l'homme. L'homme, dit-il, est pleinement image de Dieu à lui seul. La femme l'est avec son mari, et ne l'est pas quand on la considère à part, dans son rôle d'aide. Un peu plus loin, il affirme cependant qu'elle est renouvelée comme lui à l'image de Dieu, dans l'esprit, là où il n'y a pas de sexe. L'Église s'en tient",
+   "raison": "« la » n'avait pas d'antécédent ; ce que change « dans l'esprit » manquait. Page confirmée : cours 26/08, l. 820-821 (La Trinité XII, 7, 10 et 12)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 4, partie 2",
+   "obstacle": "les « deux natures » n'étaient pas nommées avant la formule du concile",
+   "avant": "confesse un seul et même Christ, une seule personne en deux natures, « sans",
+   "apres": "confesse un seul et même Christ, une seule personne en deux natures, la divine et l'humaine, « sans",
+   "source": "reformulation ; Chalcédoine, cours 22/04"
+  },
+  {
+   "ou": "leçon 6, exercice 3, corrigé",
+   "obstacle": "« immédiatement » pris en un sens technique, que l'on comprend comme « aussitôt »",
+   "avant": "chaque âme est créée immédiatement par Dieu (",
+   "apres": "chaque âme est créée immédiatement par Dieu, c'est-à-dire par lui-même, et non produite par les parents (",
+   "source": "cours 22/03, l. 595"
+  }
+ ]
+}

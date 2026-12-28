@@ -1,0 +1,24 @@
+{
+ "amender": [
+  {
+   "i": 7,
+   "apres": "<p>Vatican II leur reconnaît une « place particulière » : ils gardent en partie les traditions et les structures catholiques. Pourtant, en 1896, le pape Léon XIII a déclaré nulles leurs ordinations.</p>\n<p>Sa raison tient au rite. Les paroles d'une ordination doivent dire ce que l'on donne. Or, au XVIe siècle, les réformateurs anglais avaient changé celles de leur rite, exprès pour en retirer l'offrande du sacrifice de la messe. Offrir ce sacrifice est pourtant, selon l'Église, le pouvoir principal du prêtre. Les paroles ne disaient donc plus ce qu'il est, et montraient une intention contraire à celle de l'Église. L'archevêque de Cantorbéry dont descendent les évêques anglicans fut consacré, en 1559, selon ce rite : la succession des Apôtres, aux yeux de Rome, s'est interrompue là. En 1998, Rome a cité ce jugement parmi ceux qui sont à tenir de manière définitive. Les anglicans, eux, défendent la validité de leur rite.</p>",
+   "raison": "le « donc » supposait connu le lien entre le prêtre et le sacrifice (103/06, leçon 4)"
+  },
+  {
+   "i": 8,
+   "apres": "<p>Prenons la « foi seule ». Trente condamnait l'idée que la foi suffise, sans que l'homme ait à coopérer à la grâce ni à aimer. Dans la Déclaration, les luthériens disent toujours « par la foi seule », mais ils précisent que cette foi n'est jamais sans l'amour et les œuvres qui en naissent, même si, pour eux, cet amour et ces œuvres ne sont pas le fondement de la justification. Les catholiques refusent la formule quand elle écarte la charité et la coopération de l'homme ; mais ils tiennent, avec Trente lui-même, que rien de ce qui précède la justification ne la mérite. Les manières de parler diffèrent encore, et l'essentiel est commun.</p>\n<p>Ainsi présenté, l'enseignement luthérien ne tombe pas sous les condamnations de Trente. Aucun canon du concile n'est aboli : ce qu'il condamne reste condamné. L'accord laisse",
+   "raison": "« les catholiques n'emploient pas cette formule » est inexact : l'Église la refuse dans un sens précis, et l'Annexe de 1999, signée des deux côtés, l'emploie (103/04, leçons 3 et 11) ; l'amour aussi, et non les seules œuvres, n'est pas le fondement pour les luthériens"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 2, troisième paragraphe",
+   "obstacle": "le tableau dit que l'Église assyrienne préfère « Mère du Christ » à « Mère de Dieu » : le lecteur ne sait pas si elle nie que Jésus soit Dieu, et l'accord de 1994 est cité sans son contenu",
+   "avant": "D'autres accords ont suivi, dont celui de 1994 entre Jean-Paul II et le patriarche assyrien Mar Dinkha IV.",
+   "apres": "D'autres accords ont suivi, dont celui de 1994 entre Jean-Paul II et le patriarche assyrien Mar Dinkha IV. Cet accord reconnaît dans les deux titres de Marie, « Mère de Dieu » et « Mère du Christ notre Dieu et Sauveur », l'expression d'une même foi.",
+   "source": "cours 103/03, leçon sur la déclaration de 1994"
+  }
+ ]
+}

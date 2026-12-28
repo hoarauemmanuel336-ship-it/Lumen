@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "<attention><p>Marie n'est pas la figure de l'Église en tout. Elle n'a reçu ni le ministère des Apôtres ni la charge de gouverner, que le Christ a confiés à Pierre et aux autres. Mais le ministère et la sainteté ne sont pas au même rang. Le ministère est un moyen : il sert à rendre les hommes saints. La sainteté est le but, et Marie y précède tous les fidèles. Voilà pourquoi le <i>Catéchisme de l'Église catholique</i> (n. 773) dit que la dimension mariale de l'Église, sa sainteté, précède sa dimension pétrinienne, celle de Pierre et du ministère. Cela ne donne à Marie aucun pouvoir de gouverner.</p></attention>",
+   "raison": "« Les deux » ne renvoyait à rien : la sainteté n'était pas encore nommée."
+  },
+  {
+   "i": 9,
+   "apres": "À Fatima, selon les voyants, la Vierge leur a confié un secret en trois parties, dont la dernière est restée longtemps à Rome sans être publiée. On a beaucoup répété qu'elle annonçait la fin du monde. Cette troisième partie, parue en 2000, ne fixe ni date ni catastrophe.",
+   "raison": "Raccord : la phrase suivante dit « avec elle, elle montre »."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

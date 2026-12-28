@@ -1,0 +1,36 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>Avant l'interdit, il y a un don : {Genèse 2:16|Tu peux manger de tous les arbres du jardin}. Un seul arbre est réservé : {Genèse 2:17|mais l'arbre de la connaissance du bien et du mal, tu n'en mangeras pas ; car le jour où tu en mangeras, tu mourras à coup sûr}.</p>\n<p>Dieu ne veut pas garder l'homme dans l'ignorance. Discerner le bien et le mal, c'est les reconnaître tels qu'ils sont, et Dieu lui-même l'apprend à l'homme. L'interdit porte sur autre chose, la prétention d'en décider à la place de Dieu. Un étudiant qui se demande si tricher est juste cherche une vérité : il discerne. S'il se dit que ce n'est pas mal pour lui, puisqu'il en a besoin, il décide.</p>",
+   "raison": "le verset s'arrêtait avant la menace de mort, que le serpent nie juste après (« Vous ne mourrez pas ») : cours 41/01, l. 262"
+  },
+  {
+   "i": 7,
+   "apres": "<p>On lit parfois que le péché originel serait né d'une erreur de traduction. L'objection porte sur la fin du verset 12. La vieille traduction latine disait « en qui tous ont péché ». Saint Augustin a compris « en Adam », et il y lisait que tous ont péché en lui. Or les mots grecs, <i>eph' hô</i>, veulent dire d'ordinaire « parce que », « du fait que ». La Chérubin, la Bible citée ici, traduit ainsi : {Romains 5:12|du fait que tous ont péché}.</p>\n<p>Sur la traduction, la plupart des spécialistes donnent raison à l'objection. Mais la doctrine ne repose pas sur ces deux mots. Le verset 19 dit que la désobéissance d'un seul a constitué pécheresse la multitude. La première lettre aux Corinthiens montre le même lien entre Adam et tous les hommes : {1 Corinthiens 15:22|de même que tous meurent en Adam, de même tous seront rendus à la vie dans le Christ}. Enfin, l'Église baptise les petits enfants pour la rémission des péchés, alors qu'ils n'ont commis aucune faute : cette pratique est ancienne, et elle ne dépend d'aucune traduction.</p>\n<p>À la lumière de tout le passage, l'Église comprend donc ainsi la fin du verset 12 : si tous ont péché, c'est d'abord que tous sont impliqués dans le péché d'Adam (<i>Catéchisme</i>, n. 402).</p>",
+   "raison": "on ne voyait pas ce que « tous ont péché » veut dire une fois « en Adam » abandonné, ni ce que prouve le baptême des enfants : cours 41/04, l. 180-215"
+  },
+  {
+   "i": 11,
+   "apres": "<p>Luther jugeait autrement. Dieu, dit-il, commande de l'aimer de tout son cœur, et il défend même de convoiter. L'inclination qui résiste à Dieu désobéit donc à sa loi, même quand la volonté ne la suit pas : c'est pour Luther un vrai péché. Il demeure chez le baptisé ; Dieu le couvre et ne le compte plus, et l'Esprit Saint le combat.</p>\n<p>L'Église catholique répond que ce commandement défend de consentir à la convoitise et de la suivre. Il ne peut pas défendre un mouvement qui naît avant toute volonté. Et le baptême fait plus que couvrir le péché : il enlève tout ce qui est vraiment péché, et il renouvelle l'homme. L'inclination qui reste après lui n'est donc pas un péché.</p>\n<p>En 1999, catholiques et luthériens ont signé une déclaration commune sur la justification, l'acte par lequel Dieu rend l'homme juste. Ils y disent ensemble que le baptisé est réellement renouvelé et qu'il doit lutter toute sa vie. Le nom à donner à cette inclination les sépare encore. Pour les luthériens, elle est un vrai péché, mais un péché qui ne règne plus sur le croyant et ne le sépare plus de Dieu. Pour les catholiques, avec Trente, elle est un désordre contraire au dessein de Dieu, et non un péché au sens propre, parce que le péché suppose la volonté.</p>",
+   "raison": "« dit-il » marque que Luther parle ; son avis complet (l'Esprit combat ce péché) ; la réponse catholique va jusqu'à sa conclusion : cours 41/06, l. 899 et 917-921"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 1, partie 2",
+   "obstacle": "« cette parole » ne renvoie plus à rien de proche après l'exemple ajouté",
+   "avant": "<p>Le serpent commence par déformer cette parole, comme si Dieu avait tout interdit.",
+   "apres": "<p>Le serpent commence par déformer la parole de Dieu, comme si Dieu avait tout interdit.",
+   "source": "reformulation, rien d'ajouté"
+  },
+  {
+   "ou": "leçon 4, partie 4",
+   "obstacle": "« comme l'unique corps d'un homme unique » n'est pas expliqué, alors que c'est la réponse à la question de la leçon",
+   "avant": "« comme l'unique corps d'un homme unique », et il ajoute que la transmission de ce péché est un mystère que nous ne pouvons pas comprendre pleinement.",
+   "apres": "« comme l'unique corps d'un homme unique ». Saint Thomas d'Aquin éclaire cette unité par une image. Quand un homme commet un meurtre, c'est sa main qui frappe. La main n'a pas de volonté propre ; elle a pourtant part à l'acte, parce qu'elle appartient au corps que la volonté de cet homme fait mouvoir. De même, l'état où nous naissons ne vient pas de notre volonté, mais de celle d'Adam, de qui nous recevons notre nature.</p>\n<p>L'image a sa limite, car chaque homme a son âme et sa volonté, ce que la main n'a pas. Le <i>Catéchisme</i> ajoute donc que la transmission de ce péché est un mystère que nous ne pouvons pas comprendre pleinement.",
+   "source": "cours 41/04, leçon 7 (l. 676-678) et l. 879"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+[
+ {
+  "ou": "leçon 1, partie 2",
+  "obstacle": "Le tableau ne dit pas comment le lire, et la ligne « Sans l'apostolicité, une Église des purs » ne montre pas le lien entre les deux.",
+  "avant": "<td>Sans l'apostolicité, une « Église des purs », fondée sur le mérite de ses membres.</td>",
+  "apres": "<td>Sans l'apostolicité, une « Église des purs » : elle compte sur la vertu de ses membres, et non sur les moyens que le Christ a confiés aux Apôtres.</td>",
+  "source": "cours 55/01, leçon 9, tableau « Ce qui arrive quand on sépare les notes »"
+ },
+ {
+  "ou": "leçon 1, partie 2",
+  "obstacle": "Même tableau : le lecteur ne sait pas pourquoi une note séparée des autres se déforme.",
+  "avant": "<p>Ce sont quatre aspects d'une seule Église, et ils ont une seule source : c'est le Christ qui, par l'Esprit Saint, donne à l'Église d'être ce qu'elle est (<i>Catéchisme de l'Église catholique</i>, n. 811). Les notes appartiennent ainsi à l'Église comme telle. Elles ne disent pas le mérite de chacun de ses membres.</p>",
+  "apres": "<p>Les quatre notes ressemblent aux traits d'un visage : un seul, pris à part, ne donne plus le portrait. Chacune se déforme quand on la coupe des autres, comme le montre la dernière colonne.</p>\n<p>Elles se tiennent parce qu'elles ont une seule source : c'est le Christ qui, par l'Esprit Saint, donne à l'Église d'être ce qu'elle est (<i>Catéchisme de l'Église catholique</i>, n. 811). Elles appartiennent ainsi à l'Église comme telle, et ne disent pas le mérite de chacun de ses membres.</p>",
+  "source": "cours 55/01, leçon 9 (exemple du visage)"
+ },
+ {
+  "ou": "leçon 1, partie 3",
+  "obstacle": "L'image du levain et des pains sans levain n'est pas expliquée, et la phrase de Paul paraît se contredire (devenir ce qu'on est déjà).",
+  "avant": "<p>Saint Paul écrit aux Corinthiens, qui toléraient un scandale : {1 Corinthiens 5:7|Purifiez-vous du vieux levain pour être une pâte nouvelle, puisque vous êtes des pains sans levain.} Ils doivent devenir ce qu'ils sont déjà par le don du Christ. Il en va de même des notes.",
+  "apres": "<p>Saint Paul écrit aux Corinthiens, qui toléraient un scandale : {1 Corinthiens 5:7|Purifiez-vous du vieux levain pour être une pâte nouvelle, puisque vous êtes des pains sans levain.} Le vieux levain est ici l'image du péché qu'ils laissent agir parmi eux. Paul leur demande de l'ôter, et la raison qu'il donne surprend : ils sont déjà des pains sans levain. Le Christ les a purifiés ; il leur reste à vivre comme des hommes purifiés.</p>\n<p>Il en va de même des notes.",
+  "source": "cours 55/01, l. 884-885"
+ },
+ {
+  "ou": "leçon 1, partie 4",
+  "obstacle": "« Un signe levé parmi les nations » : l'image et ce qu'elle ajoute à la voie des notes ne se comprennent pas.",
+  "avant": "Le concile Vatican I (1870) voit dans l'Église elle-même un signe levé parmi les nations.",
+  "apres": "Cette recherche demande du temps et de la science. Le concile Vatican I (1870) indique un chemin ouvert à tous : regarder l'Église elle-même, sa sainteté, son unité, sa durée. Il la compare à un « signe levé parmi les nations », comme l'étendard que l'on dressait sur une hauteur pour rassembler des hommes dispersés.",
+  "source": "cours 55/01, leçon 8 (Dei Filius et l'étendard d'Isaïe)"
+ },
+ {
+  "ou": "leçon 2, partie 1",
+  "obstacle": "La question de départ (comment dire « une » une Église dont des chrétiens se sont séparés ?) n'a pas de réponse claire : « l'Église ne peut pas la perdre » est affirmé sans raison.",
+  "avant": "Cette unité, l'Église ne peut pas la perdre.</p>\n<p>Elle est faite aussi pour être vue, « pour que le monde croie ». C'est pourquoi la division des chrétiens est si grave : elle contredit la volonté du Christ et fait obstacle à l'Évangile.</p>",
+  "apres": "Comme elle vient de Dieu, l'Église ne peut pas la perdre.</p>\n<p>Des chrétiens se sont pourtant séparés. Leur départ n'a pas fait naître plusieurs Églises du Christ : l'unité qu'il a donnée à son Église y demeure. Ce qui est atteint, c'est la pleine communion de ces baptisés avec elle.</p>\n<p>La blessure est grave, car l'unité est faite aussi pour être vue, « pour que le monde croie ». La division des chrétiens contredit la volonté du Christ et fait obstacle à l'Évangile.</p>",
+  "source": "cours 55/01, l. 328 ; 55/02, leçon 1 (l. 52)"
+ },
+ {
+  "ou": "leçon 3, partie 2",
+  "obstacle": "« Ils pèchent en s'y soustrayant » : la raison pour laquelle l'Église reste sainte avec des membres pécheurs passe trop vite.",
+  "avant": "<p>Saint Paul VI explique comment les deux tiennent ensemble. La vie propre de l'Église est la grâce : ses membres deviennent saints en vivant de cette vie, et ils pèchent en s'y soustrayant. Le péché n'est donc pas son œuvre : il la blesse, et il cache sa sainteté aux yeux du monde.</p>",
+  "apres": "<p>Comment les deux tiennent-ils ensemble ? Saint Paul VI l'explique ainsi. L'Église n'a pas d'autre vie que la grâce, celle que Dieu lui donne. Quand un chrétien vit de cette vie, il devient saint. Quand il pèche, il s'en écarte : son péché ne vient donc pas de ce que l'Église lui a donné, mais de ce qu'il l'a refusé. Ce péché n'est pas l'œuvre de l'Église. Il se commet contre elle, il la blesse, et il cache sa sainteté aux yeux du monde.</p>",
+  "source": "cours 55/03, l. 490-491"
+ },
+ {
+  "ou": "leçon 5, partie 1",
+  "obstacle": "« Il n'exerce pas cette charge dans sa plénitude » : le lecteur ne voit pas ce que l'évêque séparé a et ce qui lui manque.",
+  "avant": "<p>Un évêque ordonné hors de cette communion reste vraiment évêque, mais il n'exerce pas cette charge dans sa plénitude.</p>",
+  "apres": "<p>La définition demande donc deux choses, l'ordination et la communion. Un évêque ordonné hors de la communion de l'Église a reçu la première : il est vraiment évêque. La seconde lui manque, et il n'exerce pas pleinement la charge des Apôtres.</p>",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 5, partie 2",
+  "obstacle": "L'argument d'Irénée saute l'étape qui conclut : on ne voit pas pourquoi la suite des évêques prouve qu'il n'y a pas eu de secret.",
+  "avant": "Or on peut suivre ces évêques de l'un à l'autre, et partout ils enseignent la même foi, qui n'est pas celle des gnostiques.</p>",
+  "apres": "Ils n'avaient aucune raison de le cacher à ces hommes-là. Or on peut suivre ces évêques de l'un à l'autre depuis les Apôtres, et partout ils enseignent la même foi, sans rien savoir de l'enseignement des gnostiques. Ce secret n'a donc jamais existé.</p>",
+  "source": "reformulation, d'après l'argument donné ; cours 55/05, leçon 6"
+ },
+ {
+  "ou": "leçon 5, partie 3",
+  "obstacle": "Deux conceptions, trois raisons et un verset s'enchaînent dans un seul paragraphe : on ne voit pas où est le désaccord, ni ce que le verset prouve.",
+  "avant": "<p>Au XVIe siècle, Luther et Calvin confessent eux aussi l'Église apostolique. Mais pour eux, l'Église est là où l'Évangile est purement prêché et les sacrements droitement administrés, et elle est apostolique par sa fidélité à la doctrine des Apôtres. Leurs raisons sont sérieuses. Beaucoup d'évêques vivaient en princes et prêchaient peu. Des évêques, dans l'histoire, sont tombés dans l'erreur. Et saint Paul soumet tout à l'Évangile, lui compris : {Galates 1:8|Mais si nous-mêmes, ou un ange venu du ciel, vous annoncions une Bonne Nouvelle différente de celle que nous vous avons annoncée : qu’il soit maudit !}</p>",
+  "apres": "<p>Au XVIe siècle, Luther et Calvin confessent eux aussi l'Église apostolique, mais ils l'entendent autrement. Pour eux, une Église est apostolique quand elle enseigne ce que les Apôtres ont enseigné. On la reconnaît à l'Évangile purement prêché et aux sacrements droitement administrés. Que ses pasteurs aient été ordonnés par des évêques, à la suite des Apôtres, est secondaire.</p>\n<p>Leurs raisons sont sérieuses. Beaucoup d'évêques vivaient en princes et prêchaient peu. D'autres, dans l'histoire, sont tombés dans l'erreur : la succession ne les en avait donc pas préservés. Enfin, saint Paul soumet tout à l'Évangile, lui compris : {Galates 1:8|Mais si nous-mêmes, ou un ange venu du ciel, vous annoncions une Bonne Nouvelle différente de celle que nous vous avons annoncée : qu’il soit maudit !} Si même un Apôtre doit être jugé d'après l'Évangile, ses successeurs le doivent à plus forte raison.</p>",
+  "source": "cours 55/05, leçon 8 (« L'apostolicité selon la Réforme », « L'objection sous sa forme la plus forte »)"
+ },
+ {
+  "ou": "leçon 5, partie 3",
+  "obstacle": "L'exemple de Marbourg ne dit pas sur quoi portait le désaccord, ni pourquoi il répond à la Réforme.",
+  "avant": "<li>La doctrine a besoin de gardiens. En 1529, à Marbourg, Luther et Zwingli, qui s'appuyaient tous deux sur l'Écriture seule, ne purent s'accorder sur le sens de {Matthieu 26:26|ceci est mon corps}. Il faut quelqu'un qui ait reçu la charge de dire le sens de la foi reçue.</li>",
+  "apres": "<li>La doctrine a besoin de gardiens, car un texte ne s'interprète pas seul. En 1529, à Marbourg, Luther et Zwingli, réformateur de Zurich, s'appuyaient tous deux sur l'Écriture seule. Jésus dit du pain : {Matthieu 26:26|ceci est mon corps}. Luther y lisait que le corps du Christ est vraiment là, Zwingli que le pain en est le symbole, et ils ne purent s'accorder. Quand deux lectures sincères s'opposent, il faut quelqu'un qui ait reçu la charge de dire le sens de la foi reçue.</li>",
+  "source": "cours 55/05, l. 764 ; 103/04, l. 516 (position de Zwingli)"
+ },
+ {
+  "ou": "leçon 6, partie 1",
+  "obstacle": "On ne voit pas quel problème posait « est », ni pourquoi « subsiste dans » le résout.",
+  "avant": "Les premiers projets du concile disaient donc « est ». La commission qui préparait le texte a choisi « subsiste dans » pour que la phrase s'accorde avec la reconnaissance de vrais biens d'Église au dehors. En 2007, la Congrégation pour la doctrine de la foi, avec l'approbation de Benoît XVI, a précisé que le concile n'avait pas changé la doctrine, mais l'avait développée, et que l'expression indique la pleine identité de l'Église du Christ avec l'Église catholique. Les théologiens discutent encore le sens exact du verbe, dans ces limites.</p>",
+  "apres": "Les premiers projets du concile disaient donc : l'Église du Christ « est » l'Église catholique.</p>\n<p>Mais le même texte reconnaissait au dehors de vrais biens d'Église, comme le baptême. Si les deux mots se recouvrent exactement, comment y aurait-il quelque chose de l'Église hors de l'Église ? La commission qui préparait le texte a donc choisi « subsiste dans ». Ce verbe dit que l'Église du Christ existe tout entière dans l'Église catholique, et il laisse la place de dire que des biens qui lui appartiennent se trouvent ailleurs.</p>\n<p>La doctrine a-t-elle changé ? En 2007, la Congrégation pour la doctrine de la foi, avec l'approbation de Benoît XVI, a répondu que non : le concile l'a développée, et l'expression indique la pleine identité de l'Église du Christ avec l'Église catholique. Les théologiens discutent encore le sens exact du verbe, dans ces limites.</p>",
+  "source": "cours 55/06, leçon 2 (« La raison du changement »)"
+ },
+ {
+  "ou": "leçon 6, partie 2",
+  "obstacle": "L'épisode des Douze est suivi d'une liste sans que le lien soit dit : on ne voit pas ce que la réponse de Jésus montre ici.",
+  "avant": "Ils voulurent l'en empêcher, et Jésus répondit : {Marc 9:39|Ne l’empêchez pas}. L'Écriture, la vie de la grâce, la foi, l'espérance et la charité, le baptême existent hors des limites visibles de l'Église catholique. Ils viennent du Christ, conduisent à lui et appartiennent à son unique Église.</p>",
+  "apres": "Ils voulurent l'en empêcher, et Jésus répondit : {Marc 9:39|Ne l’empêchez pas}. Un bien qui vient du Christ reste donc un bien, même chez celui qui ne marche pas avec les Douze.</p>\n<p>De tels biens existent hors des limites visibles de l'Église catholique : l'Écriture, le baptême, la vie de la grâce, la foi, l'espérance et la charité. Ils viennent du Christ, conduisent à lui et appartiennent à son unique Église.</p>",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 6, partie 2",
+  "obstacle": "« Moyens de salut, dont la force vient de la plénitude confiée à l'Église catholique » : la phrase est dense et on ne voit pas ce qu'elle accorde ni ce qu'elle réserve.",
+  "avant": "L'Esprit du Christ se sert de leurs communautés comme de moyens de salut, dont la force vient de la plénitude confiée à l'Église catholique. Cette plénitude des moyens du salut, elle seule l'a reçue.</p>",
+  "apres": "</p>\n<p>Leurs communautés elles-mêmes comptent dans l'œuvre du salut : l'Esprit du Christ s'en sert pour conduire des hommes à Dieu. Cette force ne leur vient pas d'une autre source. Elle vient de ce que le Christ a confié à son Église, comme l'eau d'un canal vient de la fontaine. L'Église catholique est la seule à avoir reçu tous les moyens du salut.</p>",
+  "source": "cours 55/06, l. 307-312"
+ },
+ {
+  "ou": "leçon 6, partie 3",
+  "obstacle": "« La véritable Église n'a qu'une seule subsistance » est du vocabulaire d'école, et l'argument contre l'Église « somme » tient en une demi-phrase.",
+  "avant": "L'idée paraît fraternelle, mais l'Église une n'existerait alors nulle part, contre la promesse du Christ. En 1985, Rome l'a redit au théologien Leonardo Boff : la véritable Église n'a qu'une seule subsistance.</li>",
+  "apres": "L'idée paraît fraternelle. Mais si chaque Église n'avait qu'un morceau, l'Église une que confesse le Credo n'existerait plus nulle part. Or le Christ a promis que la mort ne l'emporterait pas sur elle et qu'il serait avec elle tous les jours. En 1985, Rome a répondu au théologien Leonardo Boff, qui pensait que l'Église du Christ peut subsister aussi dans d'autres Églises : elle ne subsiste que dans une seule.</li>",
+  "source": "cours 55/06, l. 232 et l. 575-576"
+ }
+]

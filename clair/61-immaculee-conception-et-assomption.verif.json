@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 5,
+   "apres": "<p>Elle y pose une question. En Occident, on ne fête que ce qui est saint. Fêter la conception de Marie, c'était donc laisser entendre qu'elle était sainte dès ce moment, et non sanctifiée plus tard, entre sa conception et sa naissance. Vers 1125, un moine de Canterbury, Eadmer, écrit pour défendre la fête le premier traité qui affirme clairement que Marie a été conçue sans péché. Il la compare à la châtaigne, formée au milieu des épines sans en être blessée : de même, Marie est conçue au milieu d'une humanité pécheresse sans être touchée par le péché.</p>",
+   "raison": "« Et non seulement avant de naître » ne se comprenait pas (cours 61/03, leçons 2 et 4)."
+  },
+  {
+   "i": 7,
+   "apres": "<p>Le bienheureux Jean Duns Scot, un franciscain mort en 1308, part de la même vérité que Thomas : le Christ est le Sauveur de tous. Mais il montre qu'il y a deux manières de sauver quelqu'un du péché. On peut l'en délivrer quand il y est tombé, ou le garder d'y tomber. La seconde est plus parfaite, car c'est un plus grand bienfait d'épargner un mal que d'en guérir.</p>\n<p>Or le Christ est le sauveur le plus parfait. Il convenait donc qu'il sauve au moins une personne de cette manière, et que ce soit sa mère. Marie n'échappe pas au salut : fille d'Adam, elle aurait eu le péché originel si la grâce du Christ ne l'en avait gardée. Elle est donc rachetée elle aussi, et plus que tous. Scot reste prudent. Il ne prétend pas savoir ce que Dieu a fait : il lui semble probable qu'il faut attribuer à Marie ce qui est le plus excellent, si l'autorité de l'Église et celle de l'Écriture ne s'y opposent pas.</p>",
+   "raison": "Après un exposé écrit à l'indicatif, « cela lui paraît probable » ne disait plus sur quoi porte la prudence ; formule du cours rendue (cours 61/03, leçon 6)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

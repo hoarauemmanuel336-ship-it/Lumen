@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "<p>La messe du prêtre vaut celle de l'évêque, car le Christ y est aussi réellement présent. L'eucharistie est le sommet de son ministère.</p>\n<p>Le concile Vatican II dit pourtant que le premier devoir des prêtres est d'annoncer l'Évangile. « Premier » et « sommet » ne répondent pas à la même question. L'annonce est première dans l'ordre du chemin : les sacrements supposent la foi, et la foi naît de la parole entendue. L'eucharistie est le but où ce chemin conduit. Dans une maison, on passe d'abord la porte, et c'est pour arriver à la table.</p>\n<p>Ce qui anime tout ce ministère est la charité pastorale, le don de soi à l'exemple du bon Pasteur.</p>",
+   "raison": "on ne savait pas quels mots ; trop dur : les petits enfants sont baptisés dans la foi de l'Église (cours 73/03)"
+  },
+  {
+   "i": 4,
+   "apres": "Quand il baptise, c'est bien le Christ qui baptise. Le diacre n'agit pourtant pas en la personne du Christ Tête. Cette expression vise ce qui appartient au sacerdoce : consacrer l'eucharistie, pardonner les péchés, conduire le peuple de Dieu au nom du Christ. Le diacre reçoit, lui, la force de servir ce peuple. Benoît XVI a inscrit cette distinction dans le droit de l'Église en 2009.",
+   "raison": "la conclusion n'était pas dite et « en son nom » était ambigu (cours 73/04, leçon 5)"
+  },
+  {
+   "i": 13,
+   "apres": "<p>Un prêtre qui vit dans un péché grave peut-il encore donner les sacrements ? Aux IVe et Ve siècles, en Afrique du Nord, les donatistes répondaient non, et tenaient pour nuls les sacrements des ministres indignes. L'Église a refusé cette idée. Le pardon et l'eucharistie ne viennent pas du prêtre, qui n'est que l'instrument du Christ. C'est le Christ qui agit par lui, et « l'indignité de celui-ci n'empêche pas le Christ d'agir » (<i>Catéchisme</i>, n. 1584).</p>\n<p>Paul se comparait à un vase fragile, qui porte un bien dont il n'est pas la source : {2 Corinthiens 4:7|Mais ce trésor, nous le portons dans des vases d’argile, pour que la puissance extraordinaire soit celle de Dieu et ne vienne pas de nous.} Les fidèles n'ont donc pas à sonder le cœur de leur prêtre avant de communier.</p>",
+   "raison": "grammaire"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

@@ -1,0 +1,26 @@
+{
+ "amender": [
+  {
+   "i": 8,
+   "apres": "<p>À la fin du XIe siècle, saint Anselme, archevêque de Canterbury, raisonne ainsi. L'homme a offensé Dieu, et c'est à lui de réparer. Mais il ne le peut pas : l'offense touche Dieu, qui est infiniment grand, et tout le bien que l'homme pourrait offrir, il le devait déjà. Dieu seul est capable d'une telle réparation. Il faut donc, conclut Anselme, quelqu'un qui soit à la fois Dieu et homme.</p>\n<p>Au XIIIe siècle, saint Thomas d'Aquin garde l'idée de réparation : seul quelqu'un qui soit Dieu et homme pouvait en offrir une à la mesure de l'offense. Mais il corrige le « il faut ». Dieu peut tout, et il aurait pu nous relever autrement, par exemple en pardonnant. L'Incarnation n'était donc pas une obligation. Thomas la dit convenable, et le mot a ici un sens précis.</p>",
+   "raison": "on ne voyait pas ce que Thomas garde d'Anselme : cours 44/02, l. 772"
+  },
+  {
+   "i": 10,
+   "apres": "<p>Le bienheureux Jean Duns Scot, franciscain venu d'Écosse, mort en 1308, part de l'ordre dans lequel Dieu veut. Celui qui veut avec sagesse veut d'abord le but, puis ce qui en est le plus proche, et ensuite seulement le reste. Or le but que Dieu se donne librement est d'être aimé par d'autres que lui. Le plus proche de ce but est celui qui l'aime le plus parfaitement : c'est le Christ, dont l'âme humaine est unie au Verbe.</p>\n<p>Le Christ est donc voulu le premier, et les anges et les hommes sont voulus pour lui, afin d'aimer avec lui. Le péché n'est prévu que plus loin dans cet ordre. Il ne peut donc pas être la raison pour laquelle Dieu a voulu le Christ.</p>",
+   "raison": "« voilà le but » est du ton de la conversation"
+  },
+  {
+   "i": 11,
+   "apres": "Ceux de Thomas répondent que ce verset donne au Christ la première place dans la création, ce que tous admettent. Il ne dit pas si Dieu la lui a donnée en tenant compte du péché à venir, ou indépendamment de lui.",
+   "raison": "« sans y regarder » est familier et laisse croire à une négligence"
+  },
+  {
+   "i": 12,
+   "apres": "Dieu lui a-t-il donné cette première place en tenant compte du péché, ou indépendamment de lui ?",
+   "raison": "même raison, pour que le tableau s'accorde avec le texte"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

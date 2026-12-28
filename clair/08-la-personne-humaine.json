@@ -1,0 +1,86 @@
+[
+ {
+  "ou": "leçon 2, partie 1, tableau",
+  "obstacle": "« Une décharge électrique ne porte sur rien » : le sens de « porter sur » n'est pas donné, et l'on ne voit pas en quoi cela réfute le matérialisme.",
+  "avant": "<td>La pensée elle-même : une décharge électrique ne porte sur rien, alors que je pense à ma mère, et que je juge si une phrase est vraie.</td>",
+  "apres": "<td>La pensée elle-même. Quand je pense à ma mère, ma pensée parle de quelqu'un, et je peux juger si elle est vraie. Une décharge électrique dans le cerveau n'est à propos de rien, et n'est ni vraie ni fausse. L'une ne se réduit donc pas à l'autre.</td>",
+  "source": "cours 08/02, leçon 7"
+ },
+ {
+  "ou": "leçon 2, partie 2",
+  "obstacle": "La survie de l'âme arrive sans que l'on voie la difficulté : si l'âme est comme l'empreinte dans la cire, pourquoi ne disparaît-elle pas avec le corps ?",
+  "avant": "<p>C'est donc le même homme qui a mal au pied et qui comprend un problème : son âme et son corps sont les deux principes d'un seul être. Mais de toutes les âmes, celle de l'homme est la seule qui comprenne, ce qu'aucun organe ne peut faire. Elle peut ainsi survivre au corps dont elle est la forme.</p>",
+  "apres": "<p>C'est donc le même homme qui a mal au pied et qui comprend un problème : son âme et son corps sont les deux principes d'un seul être.</p>\n<p>L'image de la cire a pourtant une limite. Quand la cire fond, l'empreinte disparaît. L'âme disparaît-elle de même avec le corps ? Celle de l'animal, oui, car tout ce qu'elle fait passe par le corps. Celle de l'homme fait en plus une chose qu'aucun organe ne peut faire : elle comprend. Saint Thomas en conclut qu'elle a une existence à elle, et qu'elle peut survivre au corps dont elle est la forme.</p>",
+  "source": "cours 08/02, leçons 1 et 8 ; cours 08/08, leçon 4"
+ },
+ {
+  "ou": "leçon 3, partie 2, liste",
+  "obstacle": "Le deuxième signe dit un fait (la vérité ne blesse pas l'intelligence) sans dire pourquoi il prouve l'absence d'organe.",
+  "avant": "<li>Une lumière trop forte blesse l'œil, un bruit trop fort l'oreille. Une grande vérité enfin comprise rend au contraire l'intelligence plus capable de comprendre le reste.</li>",
+  "apres": "<li>Une lumière trop forte blesse l'œil, un bruit trop fort l'oreille, parce que ces organes sont des corps, et qu'une impression trop forte rompt leur équilibre. Si l'intelligence était un organe, une grande vérité devrait l'abîmer. Or, une fois comprise, elle la rend au contraire plus capable de comprendre le reste.</li>",
+  "source": "cours 08/03, leçon 4"
+ },
+ {
+  "ou": "leçon 4, partie 1",
+  "obstacle": "« Sous l'aspect du bien » est une expression technique, et « séparé de ce qui le rendrait vraiment bon » reste abstrait ; le voleur du début n'y est pas ramené.",
+  "avant": "<p>La volonté ne se porte vers rien que sous l'aspect du bien. Celui qui fait le mal cherche un bien réel, un plaisir, de l'argent ou sa revanche, mais séparé de ce qui le rendrait vraiment bon.</p>",
+  "apres": "<p>On ne veut donc jamais une chose que parce qu'on y voit un bien. Cela est vrai aussi de celui qui fait le mal. Le voleur ne veut pas l'injustice pour elle-même : il veut l'argent, et l'argent est un bien. Mais cet argent appartient à un autre, et le prendre le sépare de la justice, sans laquelle il n'est plus bon de l'avoir.</p>",
+  "source": "reformulation à partir de la leçon (question, attention et corrigé 1) ; cours 08/04, leçon 5"
+ },
+ {
+  "ou": "leçon 4, partie 2",
+  "obstacle": "On passe de « une faculté capable du bien sans limite » à « Dieu seul peut la combler » sans dire que Dieu est ce bien.",
+  "avant": "<p>Une faculté capable de concevoir et de vouloir le bien sans limite ne trouve le repos dans aucun bien limité. Dieu seul peut donc la combler. Augustin",
+  "apres": "<p>L'homme peut penser à un bien qui n'aurait aucune limite, et le vouloir. Aucun bien limité, ni même la somme de tous, ne suffit donc à son désir. Dieu seul est le bien sans limite, et lui seul peut le combler. Augustin",
+  "source": "cours 08/04, leçon 6"
+ },
+ {
+  "ou": "leçon 4, partie 3",
+  "obstacle": "« Seul un bien sans aucun manque l'emporterait, et nous ne le voyons pas encore » : on ne voit pas de quoi il s'agit.",
+  "avant": "Seul un bien sans aucun manque l'emporterait, et nous ne le voyons pas encore. Libre, l'homme peut aussi agir ou ne pas agir :",
+  "apres": "Seul un bien en qui l'on ne verrait aucun manque emporterait la volonté : c'est Dieu, et nous ne le voyons pas encore face à face.</p>\n<p>Être libre, c'est aussi pouvoir agir ou ne pas agir. L'homme répond donc de ce qu'il fait, et il répond aussi de ses omissions :",
+  "source": "cours 08/05, leçons 3 et 4"
+ },
+ {
+  "ou": "leçon 5, partie 1",
+  "obstacle": "On ne voit pas ce que l'expérience de Libet voudrait prouver, ni en quoi un geste « accepté d'avance » y répond ; plus loin, « le saut imprévisible d'une particule » est une allusion à une physique que le lecteur ne connaît pas.",
+  "avant": "Une activité du cerveau y précède le moment où des volontaires disent avoir décidé de bouger le poignet. Le geste était sans enjeu et accepté d'avance, et les chercheurs discutent encore du sens de ces mesures. Pour qui voit dans l'âme la forme du corps, il est normal que toute décision ait sa part corporelle.</p>\n<p>Le hasard ne sauverait pas la liberté. Un pardon qui dépendrait du saut imprévisible d'une particule ne viendrait pas plus de moi que s'il était fixé d'avance.</p>",
+  "apres": "Des volontaires bougent le poignet quand ils le veulent, et notent l'instant où ils l'ont décidé. Or une activité de leur cerveau commence un peu avant cet instant. Certains en ont conclu que le cerveau décide avant nous.</p>\n<p>L'expérience ne montre pas tant de choses. Les volontaires avaient déjà accepté de faire ce geste sans enjeu, et ne choisissaient que l'instant. Et une préparation du cerveau n'est pas encore une décision. Pour qui voit dans l'âme la forme du corps, il est d'ailleurs normal que toute décision ait sa part corporelle. Les chercheurs discutent encore du sens de ces mesures.</p>\n<p>Certains cherchent la liberté du côté du hasard, puisque la physique d'aujourd'hui ne prédit pas tout ce que fait une particule. Mais le hasard ne la sauverait pas. Si je pardonnais parce qu'une particule a bougé au hasard dans mon cerveau, ce pardon ne viendrait pas plus de moi que s'il était fixé d'avance.</p>",
+  "source": "cours 08/05, leçon 7"
+ },
+ {
+  "ou": "leçon 5, partie 3",
+  "obstacle": "Le paragraphe enchaîne le destin, la providence, l'image de la table et l'action « du dedans » : on ne voit pas la différence entre destin et providence, ni pourquoi mouvoir du dedans ne serait pas forcer.",
+  "avant": "<p>Si Dieu sait tout et conduit tout, que me reste-t-il ? Le destin des Anciens imposait une issue quoi que l'on fasse. La providence, la sagesse par laquelle Dieu mène toutes choses à leur fin, passe par nos actes libres et les veut libres. Dieu et l'homme ne se partagent pas une action comme deux hommes portent une table, où la part de l'un allège celle de l'autre. Dieu, qui a créé la volonté, peut la mouvoir du dedans sans la forcer, et c'est de lui qu'elle tient d'agir librement. Saint Paul écrit :",
+  "apres": "<p>Si Dieu sait tout et conduit tout, que me reste-t-il ? On pense alors au destin des Anciens. Dans la légende grecque, un oracle annonce qu'Œdipe tuera son père ; il fuit pour l'éviter, et c'est en fuyant qu'il accomplit l'oracle. Le destin impose son issue quoi que l'on fasse, et nos choix n'y changent rien.</p>\n<p>La <b>providence</b> est autre chose : la sagesse par laquelle Dieu mène toutes choses à leur fin. Elle passe par nos actes libres, et les veut libres. Dieu sait ce que je choisirai demain, et il le sait comme un choix qui vient de moi.</p>\n<p>Mais Dieu agit aussi dans ma volonté. Ne la force-t-il pas ? On force une chose quand on la pousse du dehors contre ce qu'elle est, comme une pierre que l'on lance en l'air. Dieu n'est pas au-dehors : il a créé la volonté, et c'est de lui qu'elle tient à chaque instant de vouloir librement. Il peut donc la mouvoir du dedans sans lui faire violence. Son action et la mienne ne se partagent pas comme le poids d'une table entre deux porteurs, où la part de l'un allège celle de l'autre : c'est bien moi qui veux, et c'est lui qui me donne de vouloir. Saint Paul écrit :",
+  "source": "cours 08/05, leçon 10 ; cours 08/04, leçon 12"
+ },
+ {
+  "ou": "leçon 5, partie 4",
+  "obstacle": "On oppose « pouvoir mal agir » et liberté sans avoir exposé l'idée courante que l'on corrige, si bien que « Dieu ne peut pas pécher, et il est souverainement libre » surprend sans convaincre.",
+  "avant": "La liberté grandit de la même façon, par l'exercice du bien. Une faute de langue montre qu'on ne parle pas encore parfaitement ; pouvoir mal agir montre que la liberté n'est pas achevée. « Plus on fait le bien, plus on devient libre » (<i>Catéchisme</i>, n. 1733).</p>\n<p>Dieu ne peut pas pécher, et il est souverainement libre. Les saints du ciel, qui le voient, gardent le choix entre bien des choses bonnes ; ils ne peuvent plus vouloir se détourner de lui, comme nous ne pouvons pas vouloir être malheureux.",
+  "apres": "La liberté grandit de la même façon, par l'exercice du bien. « Plus on fait le bien, plus on devient libre » (<i>Catéchisme</i>, n. 1733).</p>\n<p>On objecte souvent que, pour être libre, il faut pouvoir choisir aussi le mal. Saint Thomas répond par l'exemple de l'intelligence. Un bon mathématicien peut suivre plusieurs démonstrations, et c'est sa force ; qu'il puisse se tromper n'est pas une force de plus, c'est un défaut. De même, choisir entre plusieurs biens est la perfection de la liberté, et pouvoir se détourner du bien est un défaut de la nôtre.</p>\n<p>Dieu n'a pas ce défaut : il ne peut pas pécher, et il est souverainement libre. Les saints du ciel gardent le choix entre bien des choses bonnes. Mais ils voient Dieu, en qui se trouve tout le bonheur qu'ils désirent : ils ne peuvent plus vouloir se détourner de lui, comme nous ne pouvons pas vouloir être malheureux.",
+  "source": "cours 08/05, leçons 5 et 12"
+ },
+ {
+  "ou": "leçon 6, partie 2",
+  "obstacle": "« Comme un chef gouverne des hommes libres » : on ne voit pas de quoi la sensibilité est libre, ni comment la raison peut la « persuader ».",
+  "avant": "<p>On ne chasse pas une peur en se donnant un ordre. La raison gouverne la sensibilité comme un chef gouverne des hommes libres, en la persuadant et en la formant. Une colère est juste",
+  "apres": "<p>Cela ne se fait pas d'un mot. Ma main obéit dès que je décide de la lever, mais on ne chasse pas une peur en se donnant un ordre. La sensibilité suit aussi ce que les sens et l'imagination lui présentent : l'odeur d'une cigarette réveille l'envie de celui qui a décidé de ne plus fumer. La raison la gouverne donc comme un chef gouverne des hommes libres, qui peuvent résister : elle la persuade et la forme peu à peu.</p>\n<p>Une colère est juste",
+  "source": "cours 08/04, leçon 10"
+ },
+ {
+  "ou": "leçon 7, partie 1",
+  "obstacle": "Le deuxième pas est le cœur de la preuve et n'est pas démontré : on ne voit pas pourquoi agir sans organe ferait exister sans le corps.",
+  "avant": "<li>Ce qui agit sans organe existe d'une existence qui ne dépend pas du corps. L'âme humaine est donc spirituelle.</li>",
+  "apres": "<li>Une chose ne peut agir par elle-même que si elle existe par elle-même. L'empreinte dans la cire ne fait rien toute seule, parce qu'elle n'existe que dans la cire. L'âme humaine, elle, comprend sans qu'un organe le fasse avec elle. Elle a donc une existence qui ne dépend pas du corps : elle est spirituelle.</li>",
+  "source": "cours 08/08, leçon 4"
+ },
+ {
+  "ou": "leçon 7, partie 2",
+  "obstacle": "On ne voit pas ce qu'une intelligence unique pour tous les hommes a à voir avec l'immortalité de chacun.",
+  "avant": "Des philosophes pensaient en effet, à la suite d'Averroès, penseur musulman du XIIe siècle, qu'une seule intelligence pense en tous les hommes. Le concile s'appuie",
+  "apres": "Il répondait à des philosophes qui suivaient Averroès, penseur musulman du XIIe siècle. Selon eux, une seule intelligence pense en tous les hommes. Elle seule ne meurt pas ; chaque homme n'a en propre que ce qui le fait vivre, sentir et imaginer, et qui finit avec son corps. Rien de Pierre ni de Marie ne survivrait donc. C'est pourquoi le concile dit les deux choses ensemble : l'âme est immortelle, et chacun a la sienne. Il s'appuie",
+  "source": "cours 08/03, leçon 8 ; cours 08/08, leçon 10"
+ }
+]

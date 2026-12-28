@@ -1,0 +1,26 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>La liturgie le montre par la manière dont ces célébrations s'ouvrent et se ferment. Une messe commence d'ordinaire par le signe de croix ; elle se termine par la bénédiction et par l'envoi, quand on dit aux fidèles d'aller dans la paix du Christ. La messe du jeudi soir s'ouvre ainsi, mais elle n'a ni bénédiction ni envoi : on se retire en silence. Le vendredi, la célébration commence sans signe de croix et finit sans envoi. Le samedi n'a pas de célébration propre en dehors de l'office, la prière de l'Église aux différentes heures du jour. L'envoi ne vient qu'au terme de la nuit de Pâques. Ce qui s'est ouvert le jeudi ne se ferme que là : du jeudi à cette nuit, l'Église n'a fait qu'une seule célébration.</p>",
+   "raison": "Resserré : l'ouverture et la fin d'une messe tiennent en une phrase."
+  },
+  {
+   "i": 6,
+   "apres": "<p>L'huile servait autrefois à soigner les plaies et à fortifier le corps des lutteurs. Elle servait aussi à consacrer : on oignait d'huile les rois et les prêtres, pour marquer qu'ils appartenaient à Dieu. Le mot « Christ » vient de là : il veut dire « l'Oint », celui qui a reçu l'onction. À cette messe, l'Évangile montre Jésus à Nazareth, qui s'applique une parole d'Isaïe : {Luc 4:18|L’Esprit du Seigneur est sur moi, car il m’a consacré par l’onction}. L'onction de Jésus est donc l'Esprit Saint, et les huiles bénites ce jour-là servent à y faire participer les hommes.</p>",
+   "raison": "« Il a reçu l'Esprit Saint lui-même » se lisait de deux façons ; il faut dire que l'onction de Jésus est l'Esprit (cours 65/05, l. 487, 545, 591, 619)."
+  },
+  {
+   "i": 10,
+   "apres": "On en donne deux raisons.</p>\n<p>La première tient à ce qu'est la messe. Elle rend présent le sacrifice de la Croix sous les signes du pain et du vin, dans un repas. Le Vendredi saint, l'Église ne refait pas ces signes et se tourne vers l'événement lui-même : elle écoute le récit de la Passion et elle adore la Croix.</p>\n<p>La seconde tient au jeûne. Jésus avait annoncé que ses amis jeûneraient le jour où l'Époux leur serait enlevé. Or l'eucharistie est le repas de noce de cet Époux avec son Église. Le jour où il lui est enlevé, l'Église jeûne donc aussi de ce repas : elle ne le célèbre pas.</p>\n<p>Ce jour-là, seules la confession",
+   "raison": "L'image de l'Époux est déjà expliquée à la leçon 1 : inutile de la reprendre du début ; « laisse ces signes de côté » contredisait la communion du même jour."
+  },
+  {
+   "i": 19,
+   "apres": "Son refrain, « Voici la nuit », revient devant chacune des grandes œuvres du salut, comme le passage de la mer Rouge, le baptême et la victoire du Christ sur la mort. Il les attribue toutes à cette nuit, parce que la liturgie les rend présentes à ceux qui la célèbrent.</definition>",
+   "raison": "« Il les dit de cette nuit même » n'était pas clair (cours 65/07, l. 487 et 497)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

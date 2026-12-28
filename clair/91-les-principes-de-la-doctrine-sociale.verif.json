@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "<p>L'Église a donc salué la Déclaration universelle des droits de l'homme, adoptée par les Nations unies en 1948. Jean XXIII y voit un acte des plus importants, tout en notant que certains points ont suscité des réserves justifiées. Il ne dit pas lesquels. La suite de l'enseignement de l'Église montre où est la difficulté principale : le texte affirme la dignité de l'homme sans dire d'où elle vient, et il ne nomme ni Dieu ni la nature humaine.</p>\n<p>Or un droit coupé de la nature de l'homme ne repose plus que sur un vote, et un autre vote peut le défaire. On finit aussi par appeler « droit » n'importe quel désir, puisque rien ne permet plus de distinguer ce qui est dû à l'homme de ce qu'il souhaite.</p>",
+   "raison": "le cours 91/02 précise que Jean XXIII ne nomme pas ces points ; le passage lui prêtait le jugement sur le fondement"
+  },
+  {
+   "i": 10,
+   "apres": "<p>L'Église distingue plusieurs pauvretés. Le manque du nécessaire est un mal à combattre, et l'option pour les pauvres le vise d'abord. Le manque d'instruction en est une autre : celui qui ne sait pas lire comprend mal ses droits et participe difficilement à la vie commune. L'éloignement de Dieu est aussi une misère, et elle peut atteindre un homme riche. La pauvreté choisie par amour, à l'exemple du Christ, comme celle des religieux, n'est pas un mal : elle est un chemin de liberté.</p>\n<p>Les riches ne sont donc pas rejetés, puisque l'éloignement de Dieu les touche aussi.",
+   "raison": "la numérotation fermait à trois une liste que le cours laisse ouverte (misère morale, pauvreté culturelle…)"
+  },
+  {
+   "i": 11,
+   "apres": "<p>L'État peut manquer au premier versant en croyant bien faire. Saint Jean-Paul II nomme « État de l'assistance » celui qui se charge de tout à la place des familles, des voisins et des associations (<i>Centesimus annus</i> 48). La société perd alors ses responsabilités, et les énergies qu'elle aurait mises au service des autres restent inemployées. Le pape vise cet excès, et non la protection des plus faibles, que l'État doit garantir.</p>\n<p>Le principe vaut aussi entre les nations. Certains problèmes dépassent chaque État, comme la paix ou les biens communs de la planète. Pour ceux-là, l'Église souhaite une autorité mondiale, établie d'un commun accord et qui ne se substitue pas aux États. Sa forme se discute.</p>",
+   "raison": "détail dont le lecteur n'a pas besoin pour comprendre ; allège"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

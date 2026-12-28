@@ -1,0 +1,86 @@
+[
+ {
+  "ou": "leçon 2, partie 2, tableau, troisième question",
+  "obstacle": "« Elle subsiste dans l'Église catholique » : le verbe est technique et rien ne l'explique",
+  "avant": "Elle subsiste dans l'Église catholique.</td>",
+  "apres": "Elle subsiste dans l'Église catholique : elle s'y trouve tout entière, même si beaucoup des biens du Christ, comme le baptême et l'Écriture, existent aussi ailleurs.</td>",
+  "source": "cours 102/02, leçon sur les notes de l'Église (Lumen gentium 8)"
+ },
+ {
+  "ou": "leçon 2, partie 4, après le tableau",
+  "obstacle": "« motif de la foi » et « motifs de crédibilité » se confondent ; « si la foi reposait sur des arguments, elle tomberait avec eux » arrive sans lien",
+  "avant": "<p>On croit à cause de l'autorité de Dieu qui parle, et qui ne peut ni se tromper ni nous tromper : c'est le motif de la foi. Les motifs de crédibilité, eux, montrent que c'est bien lui qui parle. Si la foi reposait sur des arguments, elle tomberait avec eux. </p>",
+  "apres": "<p>Il faut donc distinguer deux questions. La première est de savoir si c'est bien Dieu qui parle : les signes, ou motifs de crédibilité, permettent d'y répondre, comme le juré examine si le témoin est digne de foi. La seconde est de savoir pourquoi l'on tient pour vrai ce qui est dit. On le croit parce que c'est Dieu qui le dit, lui qui ne peut ni se tromper ni nous tromper : l'Église appelle cela le motif de la foi.</p>\n<p>La foi s'appuie ainsi sur la parole de Dieu, et non sur les arguments qui ont conduit jusqu'à elle. Si elle reposait sur eux, elle serait aussi fragile qu'eux, et tomberait à la première objection sans réponse.</p>",
+  "source": "cours 102/01, leçon 6 (le motif de la foi, Catéchisme 156 ; l'exemple du juré)"
+ },
+ {
+  "ou": "leçon 3, partie 1, deuxième et troisième paragraphes",
+  "obstacle": "les preuves restent abstraites : on ne voit aucun raisonnement, ni quels « principes » il faut admettre",
+  "avant": "Elles partent de ce que chacun constate, le monde ou la conscience, et demandent d'où cela vient. L'Église a défini que la raison peut connaître Dieu avec certitude à partir des choses créées, sans imposer aucun argument particulier.</p>\n<p>Pourquoi tous ne sont-ils pas convaincus ? Ces raisonnements reposent sur des principes qu'il faut d'abord admettre, et leur conclusion engage toute une vie.</p>",
+  "apres": "Elles partent de ce que chacun constate, le monde ou la conscience, et remontent à la cause, comme on remonte de la fumée au feu. Voici l'une d'elles : les êtres qui nous entourent pourraient ne pas exister ; ils ne tiennent donc pas d'eux-mêmes leur existence, et il faut qu'ils la reçoivent d'un être qui, lui, ne la reçoit de personne.</p>\n<p>L'Église a défini que la raison peut connaître Dieu avec certitude à partir des choses créées, sans imposer aucun argument particulier.</p>\n<p>Pourquoi tous ne sont-ils pas convaincus ? D'abord, ces raisonnements reposent sur des principes qu'il faut admettre, par exemple que ce qui ne s'explique pas par soi-même a une cause. Des philosophes modernes doutent que ce principe vaille au-delà de ce que l'on peut observer. Ensuite, un théorème ne demande rien à celui qui l'accepte, alors que l'existence de Dieu change toute une vie.</p>",
+  "source": "cours 102/03, leçon 1 (la fumée et le feu, la contingence, pourquoi ces preuves ne forcent pas l'assentiment)"
+ },
+ {
+  "ou": "leçon 3, partie 2, l'évolution",
+  "obstacle": "« Dieu crée immédiatement chaque âme » : le mot a un sens technique",
+  "avant": "en maintenant que Dieu crée immédiatement chaque âme.",
+  "apres": "en maintenant que Dieu crée lui-même, sans intermédiaire, l'âme de chaque homme : elle ne vient ni de la matière ni des parents.",
+  "source": "cours 102/03, leçon 3 (Catéchisme 366)"
+ },
+ {
+  "ou": "leçon 3, partie 2, encadré",
+  "obstacle": "le lien entre un premier couple et le péché originel n'est pas dit, ni ce que la génétique vient compliquer",
+  "avant": "<attention><p>Toutes les questions ne sont pas closes. L'Église enseigne que le premier péché est un événement réel, survenu au commencement de l'histoire humaine. Pie XII n'a pas permis de soutenir que l'humanité descende de plusieurs premiers couples, parce qu'on ne voyait pas comment l'accorder avec ce péché. Comment tenir compte de ce que la génétique dit des premières populations humaines ? Les théologiens catholiques en discutent, et l'on peut le dire simplement.</p></attention>",
+  "apres": "<attention><p>Toutes les questions ne sont pas closes. L'Église enseigne que le premier péché est un événement réel, survenu au commencement de l'histoire humaine, et que tous les hommes en portent les suites. Si l'humanité descendait de plusieurs premiers couples, comment ce péché atteindrait-il tous les hommes ? Pie XII ne voyait pas comment accorder les deux, et n'a donc pas permis aux fidèles de soutenir cette idée. Or la génétique étudie aujourd'hui les premières populations humaines. Les théologiens catholiques cherchent comment tenir compte de ce qu'elle en dit sans rien perdre de la foi, et ils en discutent encore. On peut le dire simplement.</p></attention>",
+  "source": "cours 102/03, leçon 3 (tableau des degrés d'autorité et encadré sur le péché originel)"
+ },
+ {
+  "ou": "leçon 3, partie 3, le mal physique et le bien tiré du mal",
+  "obstacle": "« un monde encore en chemin » n'explique pas à lui seul la maladie ; « faire sortir le bien » du mal n'a aucun cas",
+  "avant": "<li>La maladie ou le séisme tiennent à un monde encore en chemin vers sa perfection, où des êtres naissent et disparaissent (<i>Catéchisme</i>, n. 310).</li>\n<li>Dieu ne permettrait pas le mal s'il n'en faisait sortir le bien. Le mal ne devient pas bon pour autant, et le plus souvent nous ne voyons pas quel bien en sortira.</li>",
+  "apres": "<li>La maladie ou le séisme ne viennent pas d'une volonté mauvaise. Dieu a voulu un monde qui n'est pas achevé, mais en chemin vers sa perfection. Tant qu'il est en chemin, des êtres y naissent et d'autres disparaissent, et la nature détruit aussi bien qu'elle construit (<i>Catéchisme</i>, n. 310).</li>\n<li>Dieu ne permettrait pas le mal s'il n'en faisait sortir le bien. De la trahison de Judas, il a tiré le salut du monde, et cette trahison reste un crime : le mal ne devient pas bon pour autant. Le plus souvent, nous ne voyons pas quel bien sortira d'un mal.</li>",
+  "source": "cours 102/03, leçon 4 (Catéchisme 310, 312 et 324)"
+ },
+ {
+  "ou": "leçon 4, partie 4, le trilemme",
+  "obstacle": "pourquoi « menteur, fou ou Seigneur » : les trois cas ne sont pas déroulés",
+  "avant": "<p>L'argument suppose que Jésus a vraiment parlé ainsi",
+  "apres": "<p>S'il savait que c'était faux, il mentait. S'il le croyait à tort, il avait perdu la raison. Sinon, il disait vrai. Dans les deux premiers cas, on ne peut plus l'admirer comme un maître de sagesse.</p>\n<p>L'argument suppose que Jésus a vraiment parlé ainsi",
+  "source": "cours 102/04 (définition du trilemme) ; déroulé de l'argument, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 5, partie 1, tableau, l'Inquisition",
+  "obstacle": "« dire que l'État seul exécutait est une échappatoire » : la façon de faire n'est pas dite",
+  "avant": "Dire que l'État seul exécutait est une échappatoire : le juge d'Église savait ce qui attendait le condamné.</td>",
+  "apres": "On dit aussi que l'Église n'a tué personne, parce que l'exécution revenait à l'État. C'est une excuse : le tribunal d'Église jugeait, puis livrait le condamné au pouvoir civil en sachant qu'il serait exécuté.</td>",
+  "source": "cours 102/05, leçon 1 (corrigé sur la légende dorée)"
+ },
+ {
+  "ou": "leçon 5, partie 3, « Faut-il alors garder Jésus »",
+  "obstacle": "la parole à Saul est citée sans dire ce qu'elle montre",
+  "avant": "À Saul, qui persécutait les chrétiens, il demande : {Actes 9:4|pourquoi me persécutes-tu ?} Presque tout",
+  "apres": "À Saul, qui persécutait les chrétiens, il demande : {Actes 9:4|pourquoi me persécutes-tu ?} Il ne dit pas « mes disciples », il dit « me » : ce qu'on fait à son Église, c'est à lui qu'on le fait. Enfin, presque tout",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 6, partie 1, saint Justin",
+  "obstacle": "« juger sur leurs actes, et non sur leur nom » : on ne sait pas qu'être chrétien suffisait pour être condamné",
+  "avant": "<repere titre=\"Saint Justin, vers 150-155\">Philosophe converti, il écrit à l'empereur pour que l'on juge les chrétiens sur leurs actes, et non sur leur nom.",
+  "apres": "<repere titre=\"Saint Justin, vers 150-155\">À son époque, il suffit de porter le nom de chrétien pour être condamné, sans enquête. Ce philosophe converti écrit à l'empereur et demande que l'on juge les chrétiens sur leurs actes, comme tout le monde.",
+  "source": "cours 102/06, leçon 1"
+ },
+ {
+  "ou": "leçon 6, partie 2, le pari",
+  "obstacle": "« vous êtes embarqué » et « on risque un bien limité pour un bien infini » : l'image et le calcul ne sont pas expliqués",
+  "avant": "<p>À celui qui préfère ne pas se prononcer, il répond : « vous êtes embarqué ». Vivre sans choisir, c'est déjà vivre comme si Dieu n'existait pas. Mieux vaut parier que Dieu est : on risque un bien limité pour un bien infini.</p>",
+  "apres": "<p>À celui qui préfère ne pas se prononcer, il répond : « vous êtes embarqué ». Le passager d'un navire avance avec lui, qu'il le veuille ou non. De même, celui qui refuse de choisir ne cherche pas Dieu et ne le prie pas : il vit déjà comme si Dieu n'existait pas.</p>\n<p>Puisqu'il faut choisir, Pascal invite à parier que Dieu est, et compare ce que l'on risque et ce que l'on peut gagner. Si Dieu n'existe pas, on aura perdu quelques plaisirs de cette vie, un bien limité. S'il existe, on gagne une vie infiniment heureuse.</p>",
+  "source": "cours 102/06, leçon sur le pari (le navire, le gain et la perte)"
+ },
+ {
+  "ou": "leçon 6, partie 3, dernière phrase",
+  "obstacle": "la phrase de Newman est citée sans dire ce qu'elle distingue",
+  "avant": "Newman a aussi cette phrase, que cite le <i>Catéchisme</i> (n. 157) : « Dix mille difficultés ne font pas un seul doute. »</p>",
+  "apres": "Newman a aussi cette phrase, que cite le <i>Catéchisme</i> (n. 157) : « Dix mille difficultés ne font pas un seul doute. » On peut avoir des questions auxquelles on ne sait pas répondre, et rester certain de ce que l'on croit.</p>",
+  "source": "cours 102/06, leçon sur Newman"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "ou": "leçon 1, partie 4",
+  "obstacle": "On ne voyait pas comment un envoi dans l'histoire peut dire quelque chose de l'éternité.",
+  "avant": "<p>Dieu n'est pas devenu Trinité à Noël ou à la Pentecôte. Il agit ainsi parce qu'il est Père, Fils et Esprit de toute éternité.</p>",
+  "apres": "<p>Dieu n'est pas devenu Trinité à Noël ou à la Pentecôte. Si le Père envoie son Fils dans le monde, c'est que le Fils vient de lui depuis toujours ; s'il envoie l'Esprit, c'est que l'Esprit vient aussi de lui. Dieu agit ainsi parce qu'il est Père, Fils et Esprit de toute éternité.</p>",
+  "source": "cours 35/01, leçon sur les missions divines (« l'envoi dans le temps fait connaître l'origine dans l'éternité »)"
+ },
+ {
+  "ou": "leçon 2, partie 2",
+  "obstacle": "Le psaume 110 était donné comme exemple de lecture qui fait autorité, sans qu'on voie ce qu'il a à faire avec la Trinité.",
+  "avant": "<td>{Psaume 110:1|Le Seigneur a dit à mon Seigneur}, que Jésus applique au Messie.</td>",
+  "apres": "<td>{Psaume 110:1|Le Seigneur a dit à mon Seigneur}. Jésus l'applique au Messie, et fait remarquer que David, l'auteur du psaume, appelle le Messie son Seigneur : celui-ci est donc plus que son descendant. Les premiers chrétiens y ont lu le Père qui parle au Fils.</td>",
+  "source": "cours 35/04, leçon sur le titre de Seigneur (Psaume 110:1, Marc 12:35-37)"
+ },
+ {
+  "ou": "leçon 2, partie 4",
+  "obstacle": "La réponse d'Athanase allait trop vite : on ne voyait pas pourquoi « créée » pourrait se dire du Fils.",
+  "avant": "répond que ce mot vise l'humanité que le Fils a prise ; comme Dieu, il est engendré de toute éternité.",
+  "apres": "répond en distinguant deux choses dans le Christ. Le Fils s'est fait homme, et l'humanité qu'il a prise est créée : c'est d'elle que parle le mot. Comme Dieu, le Fils est engendré de toute éternité, et les versets suivants parlent bien d'une Sagesse enfantée avant le monde.",
+  "source": "cours 35/02, leçon sur la Sagesse (la réponse d'Athanase)"
+ },
+ {
+  "ou": "leçon 3, partie 3",
+  "obstacle": "L'argument d'Athanase s'arrêtait avant sa conclusion.",
+  "avant": "Or Dieu ne change pas.</p>",
+  "apres": "Or Dieu ne change pas. Il est donc Père depuis toujours, et son Fils est depuis toujours avec lui.</p>",
+  "source": "cours 35/03 (la paternité éternelle) ; reformulation"
+ },
+ {
+  "ou": "leçon 4, partie 1",
+  "obstacle": "L'argument de l'article grec était dit en termes de grammaire non expliqués ; on ne distinguait pas l'objection et les trois réponses.",
+  "avant": "parce que le mot grec, qui a l'article dans « auprès de Dieu », ne l'a plus dans « était Dieu ». Mais saint Jean l'écrit aussi sans article, quelques lignes plus loin, pour le Dieu unique : {Jean 1:6|Il y eut un homme envoyé par Dieu}. Et un attribut placé avant le verbe se passe ordinairement d'article en grec. Sans article, le mot dit ce qu'est le Verbe ; avec l'article, il le confondrait avec le Père. Un second dieu, plus petit, contredirait toute la Bible.</p></attention>",
+  "apres": "parce que le mot grec, qui a l'article dans « auprès de Dieu » (mot à mot, « auprès du Dieu »), ne l'a plus dans « était Dieu ». Mais l'absence d'article ne veut pas dire « un dieu ». Quelques lignes plus loin, saint Jean écrit le mot sans article pour le Dieu unique : {Jean 1:6|Il y eut un homme envoyé par Dieu}. Personne ne traduit « envoyé par un dieu ».</p><p>L'article manque pour une bonne raison. Avec lui, « le Dieu » désigne ici le Père, et la phrase dirait que le Verbe est le Père. Sans lui, le mot dit ce qu'est le Verbe : il a la nature divine. Le grec, d'ailleurs, se passe ordinairement d'article dans une phrase ainsi tournée. Un second dieu, plus petit, contredirait enfin toute la Bible.</p></attention>",
+  "source": "cours 35/03, leçon sur Jean 1:1, et cours 35/04, leçon sur le prologue (les trois raisons)"
+ },
+ {
+  "ou": "leçon 5, partie 4",
+  "obstacle": "On ne voyait pas ce que chaque tradition veut dire, ni pourquoi les deux formules se complètent.",
+  "avant": "La tradition grecque dit plutôt que l'Esprit procède du Père par le Fils. Le <i>Catéchisme</i> tient ces deux manières de parler pour complémentaires, si on ne les durcit pas (n. 248).</p>",
+  "apres": "La tradition grecque dit plutôt que l'Esprit procède du Père par le Fils : elle met en avant le Père, origine première. La tradition latine met en avant la communion du Père et du Fils, qui ont la même divinité. Le <i>Catéchisme</i> tient ces deux manières de parler pour complémentaires, si on ne les durcit pas (n. 248).</p>",
+  "source": "cours 36/07 (Catéchisme n. 248, Florence)"
+ }
+]

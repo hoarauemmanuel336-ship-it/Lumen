@@ -1,0 +1,43 @@
+{
+ "amender": [
+  {
+   "i": 8,
+   "apres": "<p>Les deux camps citent {Galates 5:6|la foi qui agit par la charité}, et tous deux disent que la foi qui justifie n'est jamais sans la charité. Ils se séparent sur la place de celle-ci. Pour le protestant, la foi justifie seule, et la charité la suit toujours, comme un bon arbre porte de bons fruits. Pour le catholique, la charité est ce qui fait vivre la foi. Sans elle, on croit encore ce que Dieu a révélé, mais cette foi est morte : elle n'unit pas parfaitement au Christ.</p>\n<p>Paul va dans ce sens : {1 Corinthiens 13:2|quand j’aurais la foi la plus totale, celle qui transporte les montagnes, si je n’ai pas la charité, je ne suis rien.} S'il n'est rien sans la charité, même avec une telle foi, la charité n'est pas seulement un fruit qui vient après. Et elle n'est pas une œuvre dont l'homme se glorifierait, puisque l'Esprit Saint la répand dans son cœur. Benoît XVI a pu dire que « la foi seule » est une formule vraie, si l'on n'oppose pas la foi à la charité.</p>",
+   "raison": "Trente dit « n'unit pas parfaitement au Christ » (cours 105/08, leçon 7) : la nuance était durcie."
+  },
+  {
+   "i": 14,
+   "apres": "<p>Zwingli, et avec lui la plupart des évangéliques, lisent « ceci signifie mon corps ». Jésus, disent-ils, parle souvent par images : il dit aussi « Je suis la porte », et personne ne croit qu'il est en bois.</p>\n<p>Le catholique accorde que Jésus emploie des images. Il demande à quoi on les reconnaît. Quand Jésus se dit la porte, personne ne le prend à la lettre. Quand il met ses disciples en garde contre le levain des pharisiens, ils croient qu'il parle de pain ; il leur explique aussitôt qu'il parle de leur enseignement. Une image se comprend donc d'elle-même, ou Jésus corrige ceux qui s'y trompent.</p>\n<p>Il en va autrement à Capharnaüm, une ville de Galilée où Jésus parle du pain de vie. Il s'agit d'abord d'un pain que l'on reçoit en croyant, et les évangéliques ont raison de le dire. Puis il promet : {Jean 6:51|le pain que je donnerai, c’est ma chair, pour la vie du monde.} Ses auditeurs se demandent comment il peut donner sa chair à manger, et se disputent. S'il parlait par image, c'était le moment de le dire. Il insiste au contraire : {Jean 6:55|ma chair est vraiment une nourriture}. Alors {Jean 6:66|beaucoup de ses disciples s’en retournèrent}, et il les laisse partir. Il voulait donc être pris au mot. Ce pain qu'il promet, il le donne à la Cène, son dernier repas, quand il dit : « Ceci est mon corps. »</p>",
+   "raison": "L'argument n'était pas déroulé : il manquait que Jésus corrige ailleurs ceux qui prennent une image à la lettre (le levain), en quoi il insiste, la conclusion, et le lien entre Capharnaüm et « Ceci est mon corps » (cours 105/06, leçon 6 ; cours 64/07, leçon 1)."
+  },
+  {
+   "i": 17,
+   "apres": "<p>Que reste-t-il donc à purifier, si le péché est pardonné ? Le pardon efface la faute, mais elle laisse des suites. Celui qui a volé et qui est pardonné garde en lui l'avidité qui l'a fait voler. Il lui faut encore s'en défaire : c'est cette purification que l'Église appelle ici une peine, et c'est sur elle que porte l'indulgence. L'indulgence ne dispense jamais de rendre l'argent volé. Elle ne pardonne pas le péché, ne permet pas de pécher et ne s'achète pas.</p>\n<p>En 1517, des prédicateurs promettaient pourtant la délivrance des morts contre de l'argent.",
+   "raison": "La peine n'est pas l'attache elle-même, mais la purification qu'elle demande, comme le dit la définition placée juste avant."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 4",
+   "obstacle": "« Une question de salut, la circoncision des païens » : on ne sait pas quelle était la question, ni ce que l'épisode montre.",
+   "avant": "Aux premiers temps, une question de salut, la circoncision des païens, fut portée à Jérusalem. Les Apôtres et les presbytres tranchèrent :",
+   "apres": "Aux premiers temps, des chrétiens enseignaient que les païens convertis devaient être circoncis pour être sauvés, et ils avaient des textes de l'Écriture pour eux. On ne laissa pas chacun en juger selon sa lecture : la question fut portée à Jérusalem. Les Apôtres et les presbytres, c'est-à-dire les anciens, tranchèrent :",
+   "source": "cours 105/07, leçon sur Actes 15"
+  },
+  {
+   "ou": "leçon 4, partie 1",
+   "obstacle": "L'incident d'Antioche est supposé connu : on ne sait pas ce que Paul reproche à Pierre.",
+   "avant": "Mais Pierre manquait de courage dans sa conduite ; il n'enseignait pas une erreur.",
+   "apres": "Pierre mangeait avec les chrétiens venus du paganisme ; puis, par crainte de ceux qui tenaient à la circoncision, il s'était mis à l'écart. Il manquait donc de courage dans sa conduite ; il n'enseignait pas une erreur.",
+   "source": "cours 105/06, leçon 3 (« L'incident d'Antioche »)"
+  },
+  {
+   "ou": "leçon 4, partie 4",
+   "obstacle": "La réponse à Jean 6:63 et l'argument tiré de Paul étaient en une phrase chacun ; on ne voyait pas ce que montre le verset de Paul.",
+   "avant": "<p>On cite aussi {Jean 6:63|la chair ne sert de rien}. Jésus parle ici de l'homme livré à lui-même, sans l'Esprit, car il vient de dire que sa propre chair est donnée pour la vie du monde. Quant à Paul, il écrit que manger ce pain indignement, c'est être {1 Corinthiens 11:27|coupable envers le corps et le sang du Seigneur}. Vers 110,",
+   "apres": "<p>On oppose au catholique une phrase du même discours : {Jean 6:63|la chair ne sert de rien}. Mais Jésus dit « la chair », et non « ma chair ». Il parle de l'homme livré à lui-même, qui ne peut comprendre sans l'Esprit les choses de Dieu. Il ne dit pas que sa propre chair est inutile, puisqu'il vient de la promettre pour la vie du monde.</p>\n<p>Paul comprend lui aussi que ce pain est le corps du Christ. Celui qui le mange indignement, écrit-il, est {1 Corinthiens 11:27|coupable envers le corps et le sang du Seigneur}. On n'est pas coupable envers le corps de quelqu'un pour avoir mal traité son portrait. Vers 110,",
+   "source": "cours 105/06, leçon 6 (« La chair ne sert de rien », « Signe ou réalité »)"
+  }
+ ]
+}

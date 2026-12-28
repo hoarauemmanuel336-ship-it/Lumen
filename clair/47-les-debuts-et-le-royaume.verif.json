@@ -1,0 +1,36 @@
+{
+ "amender": [
+  {
+   "i": 2,
+   "apres": "Il refuse la manière de les obtenir : se servir de Dieu pour son propre compte, et régner sans passer par la croix. Le diable lui offre tout, tout de suite, sans qu'il ait à obéir ni à souffrir. Jésus attend du Père la royauté que le tentateur lui propose, et il la recevra après la croix : ressuscité, il dira que tout pouvoir lui a été donné. La même tentation reviendra au Calvaire, dans la bouche des passants :",
+   "raison": "« se servir de Dieu », dont dépend le corrigé « Trouver la racine », avait disparu ; « sans avoir à obéir » se rapportait au diable"
+  },
+  {
+   "i": 6,
+   "apres": "<p>L'Église catholique enseigne de manière définitive qu'entre baptisés le mariage conclu par le consentement des époux et consommé par l'union de leurs corps dure tant que les deux époux vivent, et que même l'adultère ne le rompt pas. Elle n'enferme personne dans le danger : les époux peuvent se séparer quand la vie commune devient impossible ou dangereuse (<i>Catéchisme</i>, n. 1649 et 2383). Un tribunal de l'Église peut aussi constater qu'un mariage n'était pas valide, c'est-à-dire qu'il n'a jamais existé, par exemple parce que l'un des deux n'avait pas vraiment consenti : il ne rompt pas un lien, il reconnaît qu'il n'y en a jamais eu. Et l'on",
+   "raison": "« conclu » restait inexpliqué, et le consentement est ce qui fait le mariage (cours 74/03, l. 168-179) ; « valide » revient dans le corrigé « Lire une clause »"
+  },
+  {
+   "i": 7,
+   "apres": "Ils en concluent que l'homme n'a plus qu'à se confier au Christ et à son pardon. D'autres, au contraire, en ont fait un programme à appliquer par la seule volonté. Il manque la même chose aux deux lectures : la grâce, l'aide que Dieu donne gratuitement, rend l'homme capable de vivre ce qu'il demande.</p>",
+   "raison": "injuste envers les premiers : la lecture luthérienne ne laisse pas l'homme à ses forces, elle le renvoie à la foi au Christ (cours 47/05, l. 1207) ; ce qui lui manque est que la grâce rende le Sermon possible"
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 2, partie 3, « Que Jésus n'ait jamais péché est de foi »",
+   "obstacle": "degré d'autorité différent de celui du cours 47, et « proche de la foi » n'est pas expliqué",
+   "avant": "Qu'il ne pouvait pas pécher est une doctrine proche de la foi : aucun concile ne l'a définie en termes exprès, mais l'Église l'a toujours tenue.",
+   "apres": "Qu'il ne pouvait pas pécher n'a été défini en termes exprès par aucun concile. Mais l'Église l'a toujours tenu, et c'est l'enseignement commun des théologiens catholiques, qui le donnent pour certain.",
+   "source": "cours 47/02, l. 269, 273, 297 ; 47/01, l. 235 ; 45/07, l. 361 (« enseignement commun et certain ») ; 45/04, l. 875 (« aucun concile ne l'a définie en termes exprès… l'Église l'a toujours tenue »)"
+  },
+  {
+   "ou": "leçon 2, L'essentiel",
+   "obstacle": "même point",
+   "avant": "qu'il ne pouvait pas pécher est une doctrine proche de la foi, que l'Église a toujours tenue.</li>",
+   "apres": "qu'il ne pouvait pas pécher n'a pas été défini, mais l'Église l'a toujours tenu, et les théologiens catholiques l'enseignent comme certain.</li>",
+   "source": "les mêmes"
+  }
+ ]
+}

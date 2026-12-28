@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<carte titre=\"La Loi\">Elle déclarait maudit par Dieu l'homme pendu au bois, et Paul tenait donc Jésus crucifié pour un maudit. Or Dieu l'a ressuscité : il lui a donné raison. La Loi n'a donc pas le dernier mot quand il s'agit de dire qui est juste.</carte>",
+   "raison": "tournure embarrassée ; le cours dit « le dernier mot sur la justice »"
+  },
+  {
+   "i": 7,
+   "apres": "<attention><p>On sépare parfois la justification, où Dieu prononcerait un simple verdict, de la sanctification, par laquelle il changerait ensuite l'homme. L'Église enseigne que la justification comprend les deux : elle est le pardon des péchés, et aussi la sanctification et le renouvellement intérieur (<i>Catéchisme</i>, n. 1989). Paul en parle comme d'un seul événement : {1 Corinthiens 6:11|vous avez été lavés, vous avez été sanctifiés, vous avez été justifiés}.</p>\n<p>Cette justice reçue peut ensuite grandir toute la vie, par les bonnes œuvres que la grâce fait naître.</p></attention>",
+   "raison": "« deux moments », « plus tard » durcissait la position protestante, qui parle de deux dons distincts mais inséparables"
+  },
+  {
+   "i": 8,
+   "apres": "<p>Cette question a divisé l'Occident au seizième siècle. Pour Luther, la justification est d'abord une déclaration : Dieu porte au compte du pécheur la justice du Christ, comme on porte une somme au compte de quelqu'un. L'homme est alors tenu pour juste à cause du Christ, mais il reste pécheur en lui-même.</p>\n<p>Les luthériens ne nient pas que Dieu renouvelle le croyant. Mais ils y voient un second don, la sanctification, qui suit la justification comme son fruit : l'homme n'est pas déclaré juste parce qu'il a changé.</p>\n<p>Le concile de Trente enseigne que ce renouvellement appartient à la justification elle-même. Dieu ne déclare pas juste sans rendre juste : le péché est réellement ôté, et non seulement couvert, et l'homme reçoit du Christ une justice qui devient la sienne.</p>\n<p>En 1999, l'Église catholique et la Fédération luthérienne mondiale ont signé une Déclaration commune. Elles s'accordent sur les vérités fondamentales, et les différences qui demeurent ne sont plus jugées séparatrices sur ce point.</p>",
+   "raison": "justice envers Luther : il manquait que la théologie luthérienne admet le renouvellement du croyant et le place dans la sanctification (cours 53/04, sur le canon 11) ; c'est là que se situe le désaccord, comme dans le modèle de la consigne"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

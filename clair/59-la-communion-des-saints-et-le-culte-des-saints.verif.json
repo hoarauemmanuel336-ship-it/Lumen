@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 10,
+   "apres": "<p>L'Église pourrait-elle canoniser un damné ? Des témoins peuvent mentir, et personne ne voit les cœurs. De plus, ni l'Écriture ni la tradition des Apôtres ne disent que Carlo Acutis, par exemple, est au ciel : ce n'est pas une vérité révélée par Dieu.</p>\n<p>Saint Thomas répond pourtant qu'il faut croire pieusement que l'Église ne se trompe pas en cela. Son raisonnement part du culte. Honorer un saint, c'est professer qu'il est dans la gloire. En canonisant, l'Église entière fait cette profession, et l'Esprit Saint ne la laisse pas professer une erreur. « Pieusement » veut dire que cette certitude convient à un croyant, sans être un dogme défini.</p>\n<p>Aucun concile n'a en effet défini ce point. La grande majorité des théologiens a suivi saint Thomas, même si quelques auteurs en discutent encore. En 1998, une note du Saint-Siège a rangé les canonisations parmi les vérités à tenir de manière définitive, sans qu'elles soient révélées : un catholique ne peut pas tenir qu'une canonisation est peut-être fausse.</p>",
+   "raison": "Les deux dates étaient une allusion que le lecteur ne peut pas comprendre ; Carlo Acutis ouvre la leçon."
+  },
+  {
+   "i": 11,
+   "apres": "<attention><p>On accuse parfois l'Église catholique d'avoir effacé ce commandement, parce que certains petits catéchismes, qui résument les commandements en formules courtes, ne parlent pas des images. Le texte est pourtant entier dans la Bible catholique, et le <i>Catéchisme de l'Église catholique</i> l'explique longuement. La Bible parle de dix paroles sans les numéroter, et chacun a dû choisir où passer de l'une à l'autre. À la suite de saint Augustin, les catholiques comptent l'interdit des idoles avec le premier commandement, car se faire une idole, c'est avoir un autre dieu ; les luthériens font de même. Les réformés, héritiers de Calvin, et les orthodoxes en font un commandement à part. Or les orthodoxes vénèrent les icônes : la question ne dépend donc pas de la manière de compter.</p></attention>",
+   "raison": "Le cours dit « certaines », non « souvent » (cours 59/05, leçon 1)."
+  },
+  {
+   "i": 14,
+   "apres": "<p>La réponse catholique tient en deux points. D'abord, l'Écriture contient ce dont cette prière découle : les chrétiens prient les uns pour les autres, les justes vivent auprès de Dieu, le ciel porte les prières de la terre. Si l'on peut demander à un frère de prier, et si les saints sont des frères vivants, on peut le leur demander aussi.</p>\n<p>Ensuite, l'objection suppose une règle : ce que l'Écriture ne commande pas serait exclu. Or cette règle ne se trouve pas elle-même dans l'Écriture, et les protestants ne l'appliquent pas partout. Aucun livre de la Bible ne dresse la liste des livres inspirés, et ils ont pourtant, pour le Nouveau Testament, la même liste que les catholiques : elle a été reconnue par l'Église des premiers siècles. Le mot « Trinité » n'est pas non plus dans la Bible, et ils l'emploient. Le silence de l'Écriture n'est donc pas un interdit.</p>\n<p>L'Église lit l'Écriture dans la Tradition, la transmission vivante de ce que les Apôtres ont donné. Or les chrétiens invoquent les saints dès le IIIe siècle, et ceux qui le contestent dans l'Antiquité restent isolés.</p>",
+   "raison": "La règle est celle que le cours énonce, et son premier défaut manquait (cours 59/07, leçon 4)."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

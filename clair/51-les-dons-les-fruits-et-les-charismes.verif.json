@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>Saint Thomas juge les dons nécessaires au salut. Pour apprendre un métier ou gouverner sa maison, dit-il, la raison et les vertus suffisent. Mais Dieu nous appelle à vivre avec lui, et ce but dépasse notre nature. Même éclairée par la foi, notre raison ne connaît Dieu qu'imparfaitement : elle a besoin d'être conduite vers lui par l'Esprit, qui le connaît parfaitement. Les dons la rendent docile à cette conduite.</p>\n<p>Les dons ne sont donc pas réservés aux mystiques. La mère",
+   "raison": "Le paragraphe devait montrer que les dons sont nécessaires et ne les nommait plus (51/06, l. 246)."
+  },
+  {
+   "i": 2,
+   "apres": "<p>Saint Augustin, évêque en Afrique du Nord, a rapproché les sept dons des Béatitudes, les paroles de Jésus qui ouvrent le Sermon sur la montagne et commencent toutes par « Heureux ». À chaque don répond une Béatitude. La première est {Matthieu 5:3|Heureux les pauvres de cœur} : la crainte de Dieu lui répond, car celui qui reconnaît la grandeur de Dieu perd son orgueil, et le pauvre de cœur est l'homme humble. Plus loin vient {Matthieu 5:9|Heureux les artisans de paix} : la sagesse lui répond, car le sage met chaque chose à sa place sous Dieu, et de cet ordre naît la paix.</p>\n<p>Augustin a remarqué que les deux listes vont en sens contraire. Isaïe commence par la sagesse, le don le plus haut, et finit par la crainte : il montre l'Esprit qui descend de Dieu vers l'homme. Jésus commence par l'humilité et finit par la paix : il montre le chemin de l'homme qui monte vers Dieu. Ce rapprochement est une interprétation, que l'Église n'a pas définie.</p>",
+   "raison": "« y conduit » : on ne voyait ni à quoi, ni le lien entre pauvreté de cœur et humilité (51/06, l. 446 et 454). Le maillon entre l'ordre et la paix manquait (51/06, même tableau)."
+  },
+  {
+   "i": 3,
+   "apres": "Saint Thomas les range selon ce qu'il faut pour amener quelqu'un à Dieu. Il faut d'abord bien connaître ce que l'on annonce. Il faut ensuite le confirmer, parce que la foi dépasse la raison et ne se démontre pas : une guérison que Dieu seul peut faire, ou une prophétie que lui seul peut inspirer, montre que la parole vient de lui. Il faut enfin se faire comprendre.</p>",
+   "raison": "Avec les virgules, toute guérison paraissait réservée à Dieu, médecine comprise."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

@@ -1,0 +1,46 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "<p>À Capharnaüm, Jésus dit à un paralysé que ses péchés sont remis. Les scribes, des spécialistes de la Loi, y voient un blasphème : {Marc 2:7|Qui peut remettre les péchés, sinon Dieu seul ?} Leur principe est juste. Seul celui qui a été offensé peut remettre l'offense, et tout péché offense Dieu, même quand il blesse un homme.</p>\n<p>Personne ne peut vérifier, en revanche, que des péchés ont été remis. Jésus accomplit donc ce qui se voit pour attester ce qui ne se voit pas : il guérit le malade, {Marc 2:10|pour que vous sachiez que le Fils de l’homme a, sur la terre, le pouvoir de remettre les péchés}. Les scribes se trompent donc sur celui qui leur parle : il est le Fils de Dieu fait homme.</p>",
+   "raison": "« leur principe est juste » était redit"
+  },
+  {
+   "i": 9,
+   "apres": "<p>Celui qui cache exprès un péché mortel ne reçoit aucun pardon, même pour les fautes qu'il a dites. La contrition lui manque : on ne peut pas regretter d'avoir offensé Dieu et garder en même temps, volontairement, une offense grave hors du pardon. Il abuse aussi du sacrement, qui est une chose sainte : c'est pourquoi l'on parle de confession sacrilège.</p>\n<p>La porte lui reste ouverte. Il revient et dit ce qu'il a caché. Il reprend aussi les péchés mortels avoués ce jour-là et dans les confessions suivantes où il s'est tu encore, puisque aucune n'a rien remis.</p>\n<p>Avoir honte est tout autre chose. On peut dire : « Il y a une faute que j'ai du mal à avouer », et le prêtre aidera. On peut aussi choisir un prêtre qui ne nous connaît pas, ou se confesser derrière une grille.</p>",
+   "raison": "le mot « sacrilège » n'était pas éclairé"
+  },
+  {
+   "i": 10,
+   "apres": "<p>Le scrupuleux craint d'avoir mal dit, mal regretté, oublié un détail. Il voudrait tout recommencer. À une autre personne, on conseille de s'examiner avec soin et de dire même un péché dont elle doute. Lui le fait déjà sans fin, et ces conseils nourrissent son angoisse.</p>\n<p>Il lui en faut donc d'autres : s'examiner peu de temps, garder le même confesseur et s'en remettre à lui sur ce point. Le confesseur peut lui demander de ne plus revenir sur le passé, ou de ne dire que ce dont il est certain, et il fait bien d'obéir, même si l'inquiétude demeure.</p>\n<p>Dieu demande ce que l'on peut faire de bonne foi, et rien de plus. Saint Jean écrit : {1 Jean 3:20|si notre cœur nous condamne, Dieu est plus grand que notre cœur, et il connaît tout}. Le pardon dépend donc de Dieu, qui voit la bonne foi, et non de l'impression que l'on garde d'avoir bien ou mal fait.</p>",
+   "raison": "image inutile"
+  },
+  {
+   "i": 12,
+   "apres": "<p>Pour absoudre, il faut être évêque ou prêtre, et avoir reçu de l'Église la faculté de confesser, c'est-à-dire l'autorisation d'exercer ce ministère. En danger de mort, tout prêtre peut absoudre de tout.</p>\n<p>Quelques fautes très graves, comme la profanation de l'eucharistie, peuvent entraîner une excommunication, une peine qui prive des sacrements pour amener le coupable à se convertir. Seul le Saint-Siège peut d'ordinaire lever quelques-unes de ces peines. Le pardon n'est pas refusé pour autant à celui qui se repent : le confesseur lui indique la marche à suivre et peut, dans un cas urgent, l'absoudre aussitôt ; le pénitent s'adresse ensuite à l'autorité compétente.</p>",
+   "raison": "phrase bancale ; « lui » désignait mal le pénitent (cours 71/04, 71/06)"
+  },
+  {
+   "i": 13,
+   "apres": "<definition terme=\"Peine temporelle\">la purification, souvent pénible, que demande tout péché, même véniel et même pardonné, parce qu'il laisse dans le cœur un attachement mauvais aux choses créées. On la dit temporelle parce qu'elle a une fin.</definition>\n<p>Une branche longtemps tenue courbée par un poids garde sa courbure quand on retire le poids. Pour la redresser, il faut la tenir un certain temps dans l'autre sens, et cette tension a quelque chose de pénible. Il en va de même du cœur. Le pardon retire le poids : la faute est effacée. Mais le cœur reste attaché de travers à ce qu'il avait préféré à Dieu. Une femme s'est confessée d'avoir dit du mal des autres ; elle est pardonnée, et elle garde pourtant le goût de critiquer. Défaire cet attachement coûte, et c'est pourquoi l'on parle d'une peine.</p>\n<p>Cette purification s'accomplit ici-bas ou, après la mort, au purgatoire, où l'achèvent ceux qui meurent dans l'amitié de Dieu sans être encore entièrement purifiés.</p>",
+   "raison": "l'exemple du menteur était inventé : celui du cours (71/08, exercice « Faute ou peine ? ») le remplace ; image de la branche complétée d'après 71/05, leçon 2"
+  },
+  {
+   "i": 14,
+   "apres": "<p>Le péché mortel entraîne une autre peine, la peine éternelle, qui est la perte de Dieu. L'absolution la remet tout entière avec la faute. Elle remet la peine temporelle au moins en partie, et le concile de Trente a défini qu'il en reste le plus souvent quelque chose.</p>\n<p>L'Écriture le montre dans l'histoire d'Israël au désert. Dieu a tiré son peuple de l'esclavage en Égypte. Arrivés devant le pays qu'il leur a promis, les Israélites refusent d'y entrer et veulent retourner en arrière. Moïse prie pour eux, et Dieu répond : {Nombres 14:20|Je pardonne, selon ta parole.} Il annonce pourtant que ces hommes ne verront pas le pays promis : ils erreront quarante ans au désert. Dieu ne rejette pas son peuple, et leurs enfants entreront dans le pays. L'Église retient de ce récit que Dieu peut remettre la faute sans remettre toute la peine.</p>",
+   "raison": "l'exemple de David faisait lire la mort d'un enfant comme la peine de ses parents ; le cours (71/05, leçon 3) donne le peuple au désert, qui prouve la même chose sans ce contresens"
+  },
+  {
+   "i": 18,
+   "apres": "<p>Dans l'Église ancienne, l'évêque pouvait abréger la pénitence publique d'un pécheur dont il voyait la ferveur. Pendant les persécutions, des chrétiens emprisonnés pour leur foi lui recommandaient aussi des pénitents. L'évêque examinait le repentir du pécheur et, s'il le trouvait sincère, raccourcissait sa pénitence en considération de ce que ces chrétiens souffraient. Le bien des uns servait déjà aux autres, par l'autorité de l'Église.</p>\n<p>Au XIe siècle, ces remises ne sont plus seulement accordées à un pénitent particulier. Des évêques, puis des papes, les offrent à tous ceux qui accomplissent une œuvre fixée, comme un pèlerinage : ce sont les premières indulgences.</p>",
+   "raison": "« ces martyrs » n'avaient pas été nommés"
+  },
+  {
+   "i": 20,
+   "apres": "Le garçon reste pourtant étourdi, comme le cœur pardonné garde un attachement mauvais. Se corriger lui demandera du temps et des efforts, même après le pardon : c'est ce qui ressemble à la peine temporelle.",
+   "raison": "accord avec la définition ; « attaché au mal » durcissait"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

@@ -1,0 +1,11 @@
+{
+ "amender": [
+  {
+   "i": 7,
+   "apres": "<p>Les papes citent la parole de Jésus à Pierre : {Luc 22:32|Et toi, quand tu seras revenu, affermis tes frères.} Ils y lisent une charge confiée à Pierre envers tous les autres, et que ses successeurs ont reçue après lui. L'Église catholique a défini au concile Vatican I, en 1870, que le pape a une vraie autorité de gouvernement sur toute l'Église. Vatican II a replacé cette autorité au milieu des évêques : ceux du monde entier forment un corps, le collège des évêques, dont le pape est la tête.</p>\n<p>Les orthodoxes pensent que les anciens conciles ne donnaient pas à Rome ce pouvoir de gouverner les autres Églises, et qu'elle a perdu sa première place en se l'attribuant.</p>",
+   "raison": "« a ajouté… que le pape exerce sa charge comme la tête de ce corps » pouvait laisser croire que Vatican II limite la définition de 1870 ; le cours 29/08, l. 161, dit « a replacé cette primauté au sein du collège des évêques »"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

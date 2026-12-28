@@ -1,0 +1,16 @@
+{
+ "amender": [
+  {
+   "i": 1,
+   "apres": "C'est juste après cet interdit que la Loi promet un prophète à Israël. Les autres peuples interrogent leurs devins ; Israël n'en a pas besoin, puisque Dieu veut lui-même lui faire connaître sa volonté, par un homme qu'il enverra.</p>",
+   "raison": "« lui fera connaître lui-même » : on ne savait plus à qui renvoyait « lui-même »."
+  },
+  {
+   "i": 8,
+   "apres": "</p>\n<p>Elle dit aussi que les deux Testaments viennent du même Dieu. Au IIe siècle, un certain Marcion l'avait nié : il opposait le Dieu de l'Ancien Testament, qu'il jugeait cruel, au Dieu bon révélé par Jésus, et il rejetait l'Ancien Testament, prophètes compris. L'Église l'a condamné. Si l'Esprit Saint, que les chrétiens adorent avec le Père et le Fils, a parlé par les prophètes, le Dieu des prophètes est bien le Père de Jésus.</p>",
+   "raison": "La réécriture avait perdu le rejet de l'Ancien Testament tout entier, que disait l'abrégé."
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

@@ -1,0 +1,11 @@
+{
+ "amender": [
+  {
+   "i": 14,
+   "apres": "<p>L'argument de Bossuet part d'un principe : la vérité que Dieu a révélée ne change pas, et une doctrine qui ne cesse de changer vient donc des hommes. Un pasteur, Jurieu, lui a répliqué que l'Église catholique avait changé elle aussi.</p>\n<p>La réponse la plus juste est venue au XIXe siècle, avec saint John Henry Newman, un Anglais devenu catholique. Il distingue changer et se développer. Une doctrine change quand elle prend un autre sens ; elle se développe quand l'Église l'exprime plus complètement sans en changer le sens, comme le gland devient chêne en restant le même vivant. On peut donc accorder à Jurieu que l'Église n'a pas toujours exprimé sa foi comme aujourd'hui, ce que Bossuet ne disait pas assez : elle a développé sa doctrine, sans en changer le sens.</p>",
+   "raison": "on ne voyait pas ce que la distinction de Newman répond à Jurieu, ni ce que l'image du gland montre (cours 105/03, l. 1643 et 1694)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

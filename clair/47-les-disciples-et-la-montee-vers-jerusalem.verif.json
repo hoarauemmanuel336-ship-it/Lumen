@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 4,
+   "apres": "<attention><p>L'Église voit dans cette prière de Jésus un don fait aussi aux successeurs de Pierre, puisqu'ils doivent eux aussi affermir leurs frères dans la foi. Le concile de 1870 cite ce verset quand il définit l'infaillibilité du pape : le pape est gardé de l'erreur quand il définit solennellement, pour toute l'Église, une doctrine de foi ou de morale. Ce don porte sur ces définitions, et non sur sa conduite. Le pape reste un homme qui peut pécher, comme Pierre.</p></attention>",
+   "raison": "« son enseignement » étendait l'infaillibilité au-delà des définitions solennelles (cours 47/16, l. 622-624)"
+  },
+  {
+   "i": 6,
+   "apres": "Au XIVe siècle, saint Grégoire Palamas enseigne que cette lumière est incréée : elle n'est pas une chose que Dieu a faite, comme la lumière du soleil, elle est Dieu lui-même qui rayonne et se donne. Palamas distingue en effet ce que Dieu est en lui-même, que nulle créature ne peut atteindre, et Dieu qui agit et se communique, à qui les saints peuvent avoir part dès cette vie. L'Église catholique n'a ni condamné ni défini cette doctrine.",
+   "raison": "« elle » pouvait renvoyer à la divinisation, sujet de la phrase d'avant"
+  },
+  {
+   "i": 8,
+   "apres": "Jésus leur rappelle ce que Dieu dit à Moïse, au buisson ardent : {Marc 12:26|Je suis le Dieu d’Abraham, le Dieu d’Isaac et le Dieu de Jacob}. Ces trois hommes étaient morts depuis des siècles, et Dieu se dit encore leur Dieu. Son alliance avec eux tient donc toujours : ils vivent pour lui, et ils ressusciteront, car il {Marc 12:27|n’est pas le Dieu des morts, mais des vivants}.</p>\n<p>Un scribe",
+   "raison": "il manquait la conclusion que l'on attend, la résurrection (cours 47/13, l. 634)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

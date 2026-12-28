@@ -1,0 +1,21 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "Un catholique reçoit ces textes, et les lit avec tous les autres.</p>\n<p>Quand Jésus appelle le Père « le seul vrai Dieu », il l'oppose aux faux dieux, et non à lui-même. Il se place en effet aussitôt à côté du Père, car la vie éternelle est de les connaître tous les deux : {Jean 17:3|toi le seul vrai Dieu, et celui que tu as envoyé, Jésus Christ}. Et la première lettre de Jean donne au Fils le même titre : {1 Jean 5:20|nous sommes en celui qui est vrai, en son Fils Jésus Christ. C’est lui le vrai Dieu et la vie éternelle.}</p>",
+   "raison": "« il l'oppose » : on ne savait pas à qui renvoient les pronoms ni ce que le texte n'oppose pas ; 1 Jean 5:20 est cité avec « son Fils », sans quoi « C'est lui » ne montre rien (cours 104/08, l. 729)"
+  },
+  {
+   "i": 4,
+   "apres": "Au début de son évangile, saint Jean appelle le Fils « le Verbe », c'est-à-dire la Parole de Dieu, et il écrit : {Jean 1:1|le Verbe était Dieu}. La Bible des Témoins écrit ici « un dieu », parce que le mot grec n'a pas d'article. Mais le grec omet normalement l'article quand l'attribut est placé avant le verbe, comme dans cette phrase. L'absence d'article dit ici ce qu'est le Verbe : il est Dieu par nature, sans être le Père, auprès de qui il est.",
+   "raison": "la remarque de grammaire s'arrêtait avant sa conclusion (cours 104/08, l. 642)"
+  },
+  {
+   "i": 5,
+   "apres": "Et le Père est la source : le Fils reçoit tout de lui, sans être d'une autre nature.</p>\n<p>Le débat est ancien. Au IVe siècle, un prêtre, Arius, voyait déjà dans le Fils la plus haute des créatures. Le concile de Nicée lui a répondu en 325 en confessant le Fils « engendré, non pas créé, de même substance que le Père ». Un homme fabrique un objet, qui n'est pas un homme ; il engendre un fils, qui est homme comme lui. Dire que le Fils est engendré par le Père, c'est donc dire qu'il est Dieu comme lui, et non une chose qu'il aurait faite. La comparaison a sa limite. Un père existe avant son fils, et ils sont deux hommes. Le Fils de Dieu, lui, est engendré de toute éternité, sans commencement, et il a la même et unique nature que le Père : ils sont un seul Dieu.</p>",
+   "raison": "l'image du père et du fils, laissée seule, donnait un Fils qui commence et deux dieux ; la limite est dans le cours 05/04, l. 469 (« ici la même, et de toute éternité »)"
+  }
+ ],
+ "retirer": [],
+ "ajouter": []
+}

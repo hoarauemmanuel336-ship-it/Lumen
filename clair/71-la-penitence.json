@@ -31,7 +31,7 @@
   "ou": "leçon 2, partie 3",
   "obstacle": "les « obligations à vie » sont une allusion que rien n'explique",
   "avant": "<p>Une pénitence unique, qui laissait des obligations à vie, finit par décourager : on la repoussait à l'heure de la mort.",
-  "apres": "<p>Une pénitence que l'on ne pouvait recevoir qu'une fois finit par décourager. Celui qui retombait n'y avait plus droit, et même réconcilié on gardait des obligations à vie, comme l'interdiction de devenir clerc. On la repoussait donc à l'heure de la mort.",
+  "apres": "<p>Une pénitence que l'on ne pouvait recevoir qu'une fois finit par décourager. Celui qui retombait n'y avait plus droit, et celui que l'évêque avait réconcilié gardait des obligations à vie, comme l'interdiction de devenir clerc. On la repoussait donc à l'heure de la mort.",
   "source": "cours 71/02, leçon 3 (ligne 266) et leçon sur la pénitence des moines (ligne 773)"
  },
  {
@@ -137,6 +137,13 @@
   "obstacle": "l'étourderie « ressemble à ce que purifie la peine temporelle » : la phrase est contournée",
   "avant": "L'étourderie dont le garçon doit se corriger ressemble à ce que purifie la peine temporelle : elle demande du temps, même après le pardon.",
   "apres": "Le garçon reste pourtant étourdi, comme le cœur pardonné reste attaché au mal. Se corriger lui demandera du temps et des efforts, même après le pardon : c'est ce qui ressemble à la peine temporelle.",
+  "source": "reformulation, rien d'ajouté"
+ },
+ {
+  "ou": "leçon 6, partie 1",
+  "obstacle": "après l'histoire de David, « cette peine » se lirait de la mort de l'enfant",
+  "avant": "<attention><p>Cette peine découle du péché lui-même",
+  "apres": "<attention><p>La peine temporelle découle du péché lui-même",
   "source": "reformulation, rien d'ajouté"
  }
 ]

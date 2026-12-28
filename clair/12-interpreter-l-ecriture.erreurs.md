@@ -1,0 +1,1 @@
+- Date de l'oracle à Achaz : l'abrégé (leçon 2, partie 3) écrit « Vers 734 » ; le cours 12 écrit « vers 735 » (12/01, leçon 8 ; 12/04, lignes 585 et 622), le cours 11 « vers 734 » (11/08, leçon 2). À accorder.

@@ -1,0 +1,72 @@
+[
+ {
+  "ou": "leçon 1, partie 2, tableau",
+  "obstacle": "Le « Dieu horloger » est une allusion : le lecteur ne voit pas ce que l'image veut prouver.",
+  "avant": "<td>Un Dieu « horloger » du monde, utile à la morale</td>",
+  "apres": "<td>Un Dieu « horloger » : un monde si bien réglé suppose quelqu'un qui l'a fait. Croire en ce Dieu qui juge est utile à la morale</td>",
+  "source": "cours 32/05, leçon 3 (le déisme de Voltaire)"
+ },
+ {
+  "ou": "leçon 1, partie 2, tableau",
+  "obstacle": "« un jeu de renvois d'un article à l'autre » : on ne voit pas comment un renvoi peut critiquer la foi.",
+  "avant": "<td>L'autorité de la foi, critiquée par un jeu de renvois d'un article à l'autre</td>",
+  "apres": "<td>L'autorité de la foi, critiquée de façon indirecte à cause de la censure : par des articles sur les miracles ou l'intolérance, et parfois par un article anodin qui renvoie à un autre, où il est contredit</td>",
+  "source": "cours 32/05, leçon 4 (la critique indirecte et les renvois)"
+ },
+ {
+  "ou": "leçon 2, partie 2, liste",
+  "obstacle": "« recevra sa mission » : le mot est pris dans un sens technique, et tout le désaccord porte sur lui.",
+  "avant": "<li>L'évêque élu recevra sa mission d'un autre évêque français, et il écrira au pape en simple signe de communion.</li>",
+  "apres": "<li>L'évêque élu recevra sa mission, c'est-à-dire la charge de gouverner son diocèse, d'un autre évêque français. Le pape, qui la donnait jusque-là, recevra seulement une lettre, en signe de communion.</li>",
+  "source": "cours 32/06, leçon 3 (l'institution canonique)"
+ },
+ {
+  "ou": "leçon 2, partie 2",
+  "obstacle": "L'argument central est tassé en une phrase, et le verset est posé sans que l'on voie ce qu'il montre ; on ne sait pas non plus ce que l'État pouvait légitimement régler.",
+  "avant": "Certaines mesures étaient attendues, comme un traitement digne pour les curés. Mais elle décide de la mission des pasteurs sans l'Église, alors que cette mission vient du Christ par les Apôtres. Saint Paul dit aux responsables de l'Église d'Éphèse : {Actes 20:28|l'Esprit Saint vous a établis gardiens}. La loi réduit aussi",
+  "apres": "Certaines mesures étaient attendues, comme un traitement digne pour les curés. Les évêques ne contestent pas non plus que l'État puisse régler ce qui est temporel.</p>\n<p>Mais la loi va plus loin. Elle décide seule comment on devient évêque, dans quel diocèse, et de qui l'on reçoit sa mission. Or cette mission vient du Christ, qui l'a confiée aux Apôtres et à leurs successeurs. Saint Paul dit aux responsables de l'Église d'Éphèse : {Actes 20:28|l'Esprit Saint vous a établis gardiens}. Une assemblée politique ne peut donc ni la donner ni la retirer. La loi réduit aussi",
+  "source": "cours 32/06, leçon 3 (l'Exposition des principes, ce que l'État peut régler)"
+ },
+ {
+  "ou": "leçon 4, partie 2",
+  "obstacle": "C'est le point décisif de la leçon, et la phrase est abstraite : on ne voit pas ce qui relie l'indifférentisme à la « liberté de conscience », ni quel sens Grégoire XVI donne à ces mots.",
+  "avant": "<p>Il en fait découler la « liberté de conscience », qu'il comprend comme un droit égal de toutes les opinions religieuses, que l'État devrait garantir. Il n'a pas enseigné qu'on puisse forcer quelqu'un à croire :",
+  "apres": "<p>Il en fait découler la « liberté de conscience ». Si toutes les religions se valent, en effet, toutes les opinions religieuses ont un droit égal, et l'État doit le garantir de la même façon à toutes. Voilà ce que le pape entend par ces mots, et ce qu'il condamne. Il n'a pas enseigné qu'on puisse forcer quelqu'un à croire :",
+  "source": "cours 32/08, leçon 4 (la liberté de conscience dans Mirari vos)"
+ },
+ {
+  "ou": "leçon 4, partie 4",
+  "obstacle": "« au rang d'un moindre mal » : on ne voit pas ce qui manquait à cette explication, ni ce que Vatican II apporte de nouveau.",
+  "avant": "L'explication laissait pourtant la liberté religieuse au rang d'un moindre mal.</p>",
+  "apres": "L'explication laissait pourtant la liberté religieuse au rang d'un moindre mal : on l'acceptait parce que la société était divisée, sans dire en quoi elle est juste par elle-même.</p>",
+  "source": "cours 32/08, leçon 11 (attention sur la thèse et l'hypothèse)"
+ },
+ {
+  "ou": "leçon 5, partie 3",
+  "obstacle": "« un engagement pris en 1864 » : allusion à un accord dont rien n'a été dit.",
+  "avant": "<p>L'Italie rompait ainsi un engagement pris en 1864, et achevait une unité",
+  "apres": "<p>En 1864, l'Italie avait promis à la France de respecter le territoire du pape, en échange du départ des soldats français. En prenant Rome, elle rompait cet engagement, et elle achevait une unité",
+  "source": "cours 32/09, leçon 4 (la Convention de septembre)"
+ },
+ {
+  "ou": "leçon 6, partie 1",
+  "obstacle": "« des signes » : le lecteur ne sait pas de quels signes il s'agit.",
+  "avant": "à cause de l'autorité de Dieu qui le révèle, et des signes montrent qu'il est raisonnable de croire.</li>",
+  "apres": "à cause de l'autorité de Dieu qui le révèle. Des signes, comme les miracles, les prophéties et l'Église elle-même, montrent qu'il est raisonnable de croire.</li>",
+  "source": "cours 32/10, leçon 5 (chapitre 3 de Dei Filius)"
+ },
+ {
+  "ou": "leçon 6, partie 2",
+  "obstacle": "Le pape et l'évêque ont tous deux un pouvoir « immédiat » sur les mêmes fidèles : la difficulté n'est pas dite, et la phrase paraît se contredire.",
+  "avant": "Le même texte dit que l'évêque a lui aussi, dans son diocèse, un pouvoir ordinaire et immédiat, que le pape affermit et défend.</p>",
+  "apres": "On pourrait en conclure que l'évêque ne compte plus. Le même texte dit au contraire qu'il a lui aussi, dans son diocèse, un pouvoir ordinaire et immédiat, que le pape affermit et défend. Le pape est le pasteur de l'ensemble, et chaque évêque, le pasteur de son Église.</p>",
+  "source": "cours 32/10, leçon 7 ; reformulation d'après le corrigé « Répondre à Bismarck » de la leçon"
+ },
+ {
+  "ou": "leçon 6, partie 4",
+  "obstacle": "La réponse (« Mais ces lettres… ») vient sans que l'objection soit énoncée : on ne voit pas en quoi Honorius gêne la définition.",
+  "avant": "Au VIIe siècle, le pape Honorius avait écrit des lettres dont les formules maladroites ont servi une erreur sur le Christ, et un concile l'a condamné. Mais ces lettres répondaient à un patriarche, sans rien définir pour toute l'Église. L'objection a poussé le concile à préciser ses conditions.</p>",
+  "apres": "Au VIIe siècle, le pape Honorius avait écrit des lettres dont les formules maladroites ont servi une erreur sur le Christ, et un concile l'a condamné. Comment définir, demandaient des évêques, qu'un pape ne peut pas se tromper ? La majorité leur répond que ces lettres s'adressaient à un patriarche, l'un des grands évêques d'Orient, sans rien définir pour toute l'Église. Honorius a manqué à son devoir ; il n'a pas imposé une erreur à tous les fidèles. L'objection a poussé le concile à préciser ses conditions.</p>",
+  "source": "cours 32/10, leçon 4 (Hefele et Honorius) et 32/04, leçon 8 (la réponse aux gallicans)"
+ }
+]

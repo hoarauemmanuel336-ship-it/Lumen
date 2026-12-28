@@ -1,0 +1,29 @@
+{
+ "amender": [
+  {
+   "i": 3,
+   "apres": "<p>L'Église catholique refuse elle aussi l'idée de deux sources. Les conciles de Lyon, en 1274, et de Florence ont défini que l'Esprit procède du Père et du Fils « comme d'un seul principe », c'est-à-dire d'une seule origine.</p>\n<p>Elle répond à Photius qu'il a oublié un cas. Entre ce qui est commun aux trois et ce qui est propre à un seul, il peut y avoir ce qui est commun à deux. Le Père et le Fils sont ensemble l'origine de l'Esprit. L'Esprit ne l'est pas avec eux, pour une raison simple : nul n'est l'origine de soi-même. L'orthodoxe objecte que l'Esprit serait alors inférieur, puisqu'il lui manquerait ce que les deux autres ont. L'Église catholique répond que les trois personnes ont une seule nature, une seule puissance et une seule volonté. Ce qui les distingue touche à l'origine : le Père ne vient de personne, le Fils est engendré, l'Esprit procède. Ne pas être à l'origine d'une autre personne n'ôte donc rien à la divinité de l'Esprit, qui est égal en tout au Père et au Fils.</p>\n<p>Le Père reste pourtant la source unique, car le Fils tient de lui tout ce qu'il a. En l'engendrant, le Père lui donne tout, sauf d'être le Père ; il lui donne donc aussi d'être avec lui l'origine de l'Esprit. Jésus dit, en parlant de l'Esprit : {Jean 16:15|Tout ce qu’a le Père est à moi ; voilà pourquoi je vous ai dit qu’il reçoit de ce qui est à moi et qu’il vous l’annoncera.} Le Fils reçoit ainsi du Père ce que le Père n'a reçu de personne.</p>",
+   "raison": "« Les personnes ne diffèrent que par leur origine » sonnait comme une définition, et « pour tout le reste, l'Esprit est égal » laissait entendre qu'il ne l'est pas en ce qui touche l'origine. Repris du principe commun donné par le cours 105/04, leçon 2 ; l'égalité « en tout » de l'original est rétablie."
+  },
+  {
+   "i": 7,
+   "apres": "<p>L'orthodoxe oppose d'abord un cas, celui du pape Honorius. Vers 634, il approuva une lettre du patriarche de Constantinople et écrivit que le Christ a « une seule volonté ». Prise à la lettre, la formule est une hérésie : le Christ, vrai Dieu et vrai homme, a une volonté divine et une volonté humaine. Beaucoup d'historiens pensent qu'Honorius voulait seulement dire que rien, dans l'humanité du Christ, ne s'oppose à la volonté de Dieu ; mais les hérétiques se servirent de sa phrase. Un concile œcuménique condamna leur doctrine en 681. Il nomma Honorius parmi les coupables, pour avoir suivi en tout la pensée de ce patriarche, et le pape Léon II confirma la condamnation.</p>\n<p>La faute est réelle, et le catholique la reconnaît. Mais l'infaillibilité ne porte que sur les définitions faites pour toute l'Église. Honorius répondait à une lettre et ne définissait rien. Léon II lui reproche d'avoir favorisé l'hérésie par sa négligence, non de l'avoir définie.</p>\n<p>Le même concile n'a d'ailleurs pas conclu que Rome avait perdu la foi. Il acclama la lettre d'un autre pape, Agathon, qui disait l'Église de Rome toujours fidèle à la tradition des Apôtres : « Pierre a parlé par Agathon. »</p>",
+   "raison": "L'erreur était prêtée sans réserve à Honorius ; le cours 105/04, leçon 4, et le cours 45/01 (crise monothélite) disent ce qu'il voulait sans doute dire et que la formule servit de caution."
+  },
+  {
+   "i": 9,
+   "apres": "<p>La prière d'Irina en dit plus qu'elle ne croit. L'Écriture loue Judas Maccabée, qui fit offrir un sacrifice pour les morts : {2 Maccabées 12:46|afin qu’ils soient délivrés de leur péché}. Pour qui prie-t-on ainsi ? Les saints sont dans la joie et n'ont besoin de rien. Les damnés sont perdus sans retour, et la prière ne peut plus les aider. Il y a donc d'autres défunts, sauvés, à qui il manque encore quelque chose. L'Église catholique appelle purgatoire leur purification.</p>\n<p>Un orthodoxe peut refuser ce partage en trois. Son Église prie aussi, à la Pentecôte, pour ceux qui sont retenus dans l'Hadès, le séjour des morts, et rien n'est achevé, dit-il, avant le jugement dernier. Ces défunts ne seraient donc ni sauvés ni perdus pour de bon. Le catholique croit que le salut ou la perte se décide à la mort (<i>Catéchisme</i>, n. 1021-1022) : un défunt que la prière peut délivrer est déjà sauvé.</p>\n<p>Un texte orthodoxe se rapproche beaucoup de cette foi. En 1672, la confession du patriarche Dosithée de Jérusalem enseigne que certains défunts repentis subissent une peine, et que les prières et l'eucharistie les en délivrent. Tous les orthodoxes ne la suivent pas sur ce point.</p>",
+   "raison": "« Le deuxième point » ne renvoyait à rien de numéroté."
+  }
+ ],
+ "retirer": [],
+ "ajouter": [
+  {
+   "ou": "leçon 6, partie 2, carte « L'Ukraine »",
+   "obstacle": "« Son droit d'appel » se lit à l'envers : on ne voit pas qui fait appel à qui, ni le rapport avec l'Ukraine.",
+   "avant": "Constantinople reconnaît une Église d'Ukraine indépendante, au nom de son droit d'appel. Moscou y voit",
+   "apres": "Constantinople reconnaît une Église d'Ukraine indépendante. Elle invoque des canons anciens qui lui permettraient de recevoir les appels d'évêques et de prêtres condamnés par d'autres Églises, et son droit d'accorder l'indépendance. Moscou y voit",
+   "source": "cours 105/05 (« Le territoire canonique et le droit d'appel »)"
+  }
+ ]
+}
