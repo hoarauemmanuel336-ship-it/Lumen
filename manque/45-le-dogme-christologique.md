@@ -21,3 +21,15 @@ Elle demande « enseignement commun, tenu pour certain » pour l'impossibilité 
 - La périchorèse, le genre majestatique et l'ubiquité du corps : débats entre écoles.
 - Les vertus du Christ une à une, les degrés d'appartenance à la tête : l'essentiel est donné.
 - L'histoire du Sacré-Cœur pape par pape, les douze promesses, les Plaies et le Précieux Sang, Bernardin de Sienne, la latrie relative.
+
+## Relecture
+Corrigé, le sens d'abord :
+- Nicée II (leçons 2 et 8) ne fait pas qu'« autoriser » les images : elles « doivent être placées » dans les églises (même faute que celle corrigée au cours 28). Rétablissement de 843 ajouté.
+- Honorius (leçon 2) : la question qu'il refuse de trancher est celle des manières d'agir ; ce que le concile lui reproche et ce que précise Léon II sont distingués.
+- 449 (leçon 2) : on réhabilite Eutychès, et non sa doctrine (corrections-par-cours/28.txt). 431 : le concile que l'Église a reçu est celui de Cyrille, confirmé par les légats. Flavien est présenté.
+- Accords de 1973 et 1994 : Chalcédoine reste un dogme pour l'Église catholique.
+- Gethsémani (leçon 5) : la troisième raison du Catéchisme, n. 612, manquait (l'humanité de l'Auteur de la vie) ; le poids du péché n'est plus attribué à ce numéro.
+Ajouté : Jésus reçoit l'adoration qu'il réserve à Dieu, le geste et l'adoration, dulie et hyperdulie (leçon 8) ; ce que montre l'image du Sacré-Cœur, la date de la fête, le premier vendredi et la crainte de communier, un exercice sur l'origine de la dévotion (leçon 9) ; la sainteté de Jésus avant tout acte, dans l'exercice 1 de la leçon 7.
+Retiré : deux renvois à une autre leçon dans le corps du texte.
+« Proche de la foi », pour l'impossibilité de pécher, est partout conforme aux corrections 45 et 47. La note sur le cours 47/01 (`clair/…erreurs.md`) est déjà réglée par `corrections-par-cours/47.txt`.
+Reste à trancher : rien.

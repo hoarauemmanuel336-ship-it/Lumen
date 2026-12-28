@@ -18,6 +18,8 @@ L'initiation tenait en cinq leçons : deux maîtres par leçon, et quatre saints
 13. Faustine, Padre Pio, Escriva et Kolbe n'étaient que des cartes : l'image, le chapelet, l'heure ; la souffrance offerte et Colossiens 1:24 ; sanctifier le travail et l'unité de vie ; Auschwitz et le martyre. Leçon 9. Cours 16, leçons 3, 4, 5, 7 et 8.
 14. Bilan : deux exercices (prière et service ; expérience extraordinaire et jugement de l'Église).
 
+15. Vincent de Paul : ses deux expériences de 1617 distinguées (missions, service des malades).
+
 ## Laissé aux cours, volontairement
 - L'histoire détaillée des fondations (Compagnie, dix-sept carmels, Oratoire, séminaires), les procès, les éditions des manuscrits : biographie et histoire des textes.
 - Le Règne, l'application des sens, l'illumination du Cardoner, La Storta : ils se comprennent en faisant la retraite ou en lisant la vie.
