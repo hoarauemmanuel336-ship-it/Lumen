@@ -175,7 +175,6 @@ FINI : 102-l-apologetique
 FINI : 104-le-dialogue-interreligieux
 FINI : 104-les-temoins-de-jehovah
 FINI : 104-l-hindouisme-reunionnais
-posé : 105-la-synthese
 FINI : 105-ce-qu-est-la-controverse
 FINI : 105-face-aux-orthodoxes
 FINI : 105-face-a-l-islam
@@ -185,3 +184,4 @@ FINI : 40-l-homme-image-de-dieu
 FINI : 78-la-fin-de-l-homme
 posé : 105-face-a-l-atheisme
 FINI : 105-face-aux-protestants
+FINI : 105-la-synthese
