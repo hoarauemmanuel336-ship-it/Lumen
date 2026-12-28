@@ -106,7 +106,6 @@ FINI : 47-les-disciples-et-la-montee-vers-jerusalem
 FINI : 49-le-sacrifice-de-la-croix-et-le-salut
 FINI : 49-le-triple-office-du-christ-et-notre-participation-a-la-croix
 FINI : 50-la-resurrection-et-la-gloire
-posé : 51-l-esprit-dans-l-histoire-du-salut
 posé : 51-les-dons-les-fruits-et-les-charismes
 posé : 52-ce-qu-est-la-grace-et-ses-formes
 posé : 52-les-grandes-controverses
@@ -128,3 +127,4 @@ FINI : 18-marc
 FINI : 43-jesus-dans-l-histoire-et-ses-titres
 FINI : 46-les-mysteres-de-l-enfance-et-de-la-vie-cachee
 FINI : 48-la-passion
+FINI : 51-l-esprit-dans-l-histoire-du-salut
