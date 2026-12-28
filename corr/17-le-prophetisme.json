@@ -1,0 +1,245 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Les révélations privées », l. 314",
+  "avant": "L'Église a ainsi reconnu ce qui s'est passé à Lourdes. On parle de révélations privées. Elles n'ajoutent rien",
+  "apres": "On parle de révélations privées. L'Église en a reconnu certaines, comme celles de Lourdes. Même alors, elles ne font pas partie de la foi : un catholique peut s'en aider, il n'est pas obligé d'y croire. Elles n'ajoutent rien",
+  "raison": "Condition perdue : une révélation privée, même reconnue, n'appartient pas au dépôt de la foi et n'oblige personne. Sans elle, le novice croit devoir adhérer à Lourdes comme au Credo.",
+  "source": "CEC 67 ; cours 20/05.txt l. 261 et 300 ; Dicastère pour la doctrine de la foi, Normes du 17 mai 2024, n. 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, définition, l. 313",
+  "avant": "ce que Dieu a fait connaître à tous les hommes pour leur salut, et qui trouve sa plénitude dans le Christ.</definition>",
+  "apres": "ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. L'Église le transmet par l'Écriture et la Tradition, et y répond par la foi.</definition>",
+  "raison": "« A fait connaître à tous les hommes » laisse entendre que tous la connaissent déjà : elle est destinée à tous. Il manque aussi ce qui la sépare d'une révélation privée, la foi qu'elle demande et l'Écriture et la Tradition qui la portent.",
+  "source": "CEC 65-67, 74-82, 142-143 ; Congrégation pour la doctrine de la foi, Le message de Fatima (2000), commentaire théologique",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés, l. 328",
+  "avant": "Ce que Dieu a fait connaître à tous les hommes pour leur salut, et qui trouve sa plénitude dans le Christ. Aucune autre",
+  "apres": "Ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. L'Église le transmet par l'Écriture et la Tradition. Aucune autre",
+  "raison": "Même correction que dans la définition.",
+  "source": "CEC 65-67, 74-82",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, mots clés, l. 329",
+  "avant": "Révélation reçue par une personne après celle du Christ. Elle n'y ajoute rien, et l'Église ne l'accueille que si elle aide à en vivre.",
+  "apres": "Révélation reçue par une ou plusieurs personnes après celle du Christ. Elle n'y ajoute rien et personne n'est obligé d'y croire ; l'Église ne l'accueille que si elle aide à vivre l'Évangile.",
+  "raison": "Même condition perdue.",
+  "source": "CEC 67 ; Normes du 17 mai 2024, n. 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel, l. 323",
+  "avant": "n'ajoutent rien à la révélation du Christ ; elles peuvent aider à en vivre.",
+  "apres": "n'ajoutent rien à la révélation du Christ ; elles peuvent aider à en vivre, et personne n'est obligé d'y croire.",
+  "raison": "Même condition perdue.",
+  "source": "CEC 67 ; Normes du 17 mai 2024, n. 12",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3, l. 339",
+  "avant": "Quant à la date, un prophète ne parle pas pour satisfaire la curiosité.",
+  "apres": "Quant à la date de la fin, Jésus a dit que personne ne la connaît, pas même les anges.",
+  "raison": "La réponse décisive manquait : dater la fin du monde contredit une parole de Jésus. La curiosité n'est qu'un argument second.",
+  "source": "Matthieu 24:36",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Jérémie devant Hananya », l. 169",
+  "avant": "<p>Jérémie s'en va sans répliquer, et attend",
+  "apres": "<p>C'est alors qu'Hananya brise le joug. Jérémie s'en va sans répliquer, et attend",
+  "raison": "Le texte dit « Jérémie répond », puis « s'en va sans répliquer » : contradiction. Le silence de Jérémie vient après le joug brisé, qui suit sa réponse (l'ouverture de la leçon l'avait placé avant).",
+  "source": "Jérémie 28:5-12 ; cours 1, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3, l. 202",
+  "avant": "Mais il dit cela après avoir nommé la faute et appelé à revenir vers Dieu.",
+  "apres": "Mais il l'annonce pour plus tard, quand soixante-dix ans seront passés pour Babylone, et il appelle à chercher Dieu de tout son cœur.",
+  "raison": "Dans le passage cité, ce qui sépare cette promesse de celle d'Hananya est le délai (soixante-dix ans contre deux) et l'appel à chercher Dieu. Le lecteur qui touche la référence ne trouve pas de faute nommée juste avant.",
+  "source": "Jérémie 29:8-13",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 2, l. 198",
+  "avant": "Que disent de lui les deux critères du Deutéronome, et lequel l'emporte ?",
+  "apres": "Que disent de lui les deux critères du Deutéronome, quelles sont leurs limites, et lequel l'emporte ?",
+  "raison": "L'objectif et le « Je sais… » portent sur les critères « avec leurs limites », que la question ne demandait pas.",
+  "source": "CONSIGNE.md, un exercice par objectif",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2, l. 199",
+  "avant": "Mais il ne suffit jamais à reconnaître un vrai prophète. Le second tranche : cet homme détourne de ce que Dieu a révélé, et sa parole",
+  "apres": "Mais il ne joue qu'après coup, ne vaut pas pour les annonces conditionnelles, et ne suffit jamais à reconnaître un vrai prophète. Le second suppose que l'on connaisse ce que Dieu a révélé, et il tranche : cet homme en détourne, et sa parole",
+  "raison": "Le corrigé répond à la question complétée.",
+  "source": "Cours 1, leçon 11, tableau des deux critères (01.txt l. 1018-1020)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, ouverture, l. 292",
+  "avant": "|jusqu’à ce que se lève un prophète digne de foi}. Puis Jean",
+  "apres": "|jusqu’à ce que se lève un prophète digne de foi}. Pendant ce temps se développe un autre genre, l'apocalypse, dont Daniel est le principal exemple dans l'Ancien Testament : des visions chargées de symboles y soutiennent les fidèles dans l'épreuve. Puis Jean",
+  "raison": "Le genre apocalyptique occupe la leçon 14 du cours et une section du diagramme ; l'abrégé n'en dit pas un mot. Une phrase suffit, l'abrégé de Daniel l'explique.",
+  "source": "Cours 1, leçon 14 ; diagramme, « Le temps sans prophète »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, sous le tableau, l. 246",
+  "avant": "Les Apôtres ont reconnu ces trois figures en Jésus, à la lumière",
+  "apres": "Les Apôtres ont reconnu en Jésus à la fois le roi, le serviteur et le Fils d'homme, à la lumière",
+  "raison": "« Ces trois figures » suit un tableau de six lignes et une phrase qui n'en nomme que deux.",
+  "source": "Cours 1, leçon 13 (01.txt l. 1221)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, l. 95",
+  "avant": "La gloire de Dieu, en exil à Babylone.",
+  "apres": "La gloire de Dieu, en exil, en Babylonie.",
+  "raison": "Ézéchiel vit au bord du Kebar, à Tel-Abib, non dans la ville de Babylone.",
+  "source": "Ézéchiel 1:1-3 et 3:15 ; diagramme (« au bord d'un canal de Babylonie »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 11, « Le discernement dans l'Église » (01.txt l. 1047)",
+  "avant": "elle n’accepte pas celles qui prétendent la dépasser ou la corriger (Catéchisme de l’Église catholique 67). C’est le critère du Deutéronome, appliqué au temps de l’Église.</p>",
+  "apres": "elle n’accepte pas celles qui prétendent la dépasser ou la corriger (Catéchisme de l’Église catholique 67). C’est le critère du Deutéronome, appliqué au temps de l’Église. Même reconnues, ces révélations n’appartiennent pas au dépôt de la foi : elles peuvent aider un fidèle, et personne n’est obligé d’y croire.</p>",
+  "raison": "Le cours ne dit pas que les révélations privées n'obligent pas, alors que le cours 5 du thème 20 dit qu'elles sont hors du dépôt de la foi.",
+  "source": "CEC 67 ; 20/05.txt l. 261 ; Normes du 17 mai 2024, n. 12",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 11, mots clés (01.txt l. 1066)",
+  "avant": "Révélation reçue par une personne après la révélation définitive du Christ ; elle n’y ajoute rien et l’Église ne la reçoit que si elle aide à vivre la foi.</mot>",
+  "apres": "Révélation reçue par une ou plusieurs personnes après la révélation définitive du Christ ; elle n’y ajoute rien, n’appartient pas au dépôt de la foi, et l’Église ne la reçoit que si elle aide à vivre la foi.</mot>",
+  "raison": "Même manque.",
+  "source": "CEC 67",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 15, « Plus qu'un prophète » (01.txt l. 1416)",
+  "avant": "Il en tire la conséquence qu’aucune nouvelle révélation publique n’est à attendre avant la manifestation glorieuse du Christ (Catéchisme de l’Église catholique 66).</p>\n<retenir>Dieu a parlé par les prophètes",
+  "apres": "Il en tire la conséquence qu’aucune nouvelle révélation publique n’est à attendre avant la manifestation glorieuse du Christ (Catéchisme de l’Église catholique 66).</p>\n<definition terme=\"Révélation publique\">ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ ; l’Église le transmet par l’Écriture et la Tradition, et y répond par la foi.</definition>\n<retenir>Dieu a parlé par les prophètes",
+  "raison": "Le terme est employé cinq fois dans la leçon sans être expliqué.",
+  "source": "CEC 65-67, 74-82 ; Le message de Fatima (2000), commentaire théologique",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 15, mots clés",
+  "avant": "<mot terme=\"Marcion\">Penseur chrétien du IIe siècle",
+  "apres": "<mot terme=\"Révélation publique\">Ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ ; aucune autre n’est à attendre avant sa manifestation glorieuse.</mot>\n<mot terme=\"Marcion\">Penseur chrétien du IIe siècle",
+  "raison": "Le terme défini dans la leçon entre dans ses mots clés.",
+  "source": "CEC 66",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 13, définition de l'Alliance nouvelle (01.txt l. 1231)",
+  "avant": "où sa loi sera écrite dans les cœurs, où tous le connaîtront",
+  "apres": "où sa Loi sera écrite dans les cœurs, où tous le connaîtront",
+  "raison": "Le verset résumé dit « ma Loi » ; erreur 1 du rédacteur, confirmée.",
+  "source": "Jérémie 31:33 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 13 (01.txt l. 1221)",
+  "avant": "le serviteur qui souffre et meurt pour la multitude. Ce sont les Apôtres",
+  "apres": "le serviteur qui souffre et meurt pour les multitudes. Ce sont les Apôtres",
+  "raison": "Mot de la Chérubin, employé dans la définition et le tableau de la même leçon.",
+  "source": "Isaïe 53:11-12 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 14 (01.txt l. 1309)",
+  "avant": "le frère de Judas, il le fait pour un temps : «",
+  "apres": "le frère de Judas, il laisse la décision ouverte au jugement d’un prophète à venir : «",
+  "raison": "Le verset cité aussitôt dit « pour toujours, jusqu'à ce que se lève un prophète » : « pour un temps » le contredit aux yeux du lecteur.",
+  "source": "1 Maccabées 14:41",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 14, question de vérification (01.txt l. 1313)",
+  "avant": "le pouvoir de Simon est accepté pour un temps, en attendant qu’un prophète vienne",
+  "apres": "le pouvoir de Simon est accepté en attendant qu’un prophète vienne",
+  "raison": "Même raison.",
+  "source": "1 Maccabées 14:41",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "tableau des trois notions, L'Alliance nouvelle",
+  "avant": "la loi écrite dans les cœurs",
+  "apres": "la Loi écrite dans les cœurs",
+  "raison": "Erreur 1 du rédacteur, confirmée.",
+  "source": "Jérémie 31:33 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "tableau des trois notions, Le serviteur souffrant",
+  "avant": "il meurt pour la multitude",
+  "apres": "il meurt pour les multitudes",
+  "raison": "Mot de la Chérubin.",
+  "source": "Isaïe 53:11-12 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication de l'espérance messianique",
+  "avant": "le serviteur qui souffre pour la multitude et le fils d’homme venu sur les nuées",
+  "apres": "le serviteur qui souffre pour les multitudes et le Fils d’homme venu sur les nuées",
+  "raison": "Mots de la Chérubin ; la majuscule est celle du verset que le diagramme cite lui-même.",
+  "source": "Isaïe 53:11-12 ; Daniel 7:13 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication du serviteur souffrant",
+  "avant": "souffre et meurt pour les fautes de la multitude",
+  "apres": "souffre et meurt pour les fautes des multitudes",
+  "raison": "Mot de la Chérubin.",
+  "source": "Isaïe 53:11-12 (Chérubin)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "tableau des trois notions, Le Fils d'homme",
+  "avant": "titre=\"Le fils d’homme\"><div class=\"fes-a\"><div class=\"fes-n\">Le fils d’homme</div>",
+  "apres": "titre=\"Le Fils d’homme\"><div class=\"fes-a\"><div class=\"fes-n\">Le Fils d’homme</div>",
+  "raison": "Majuscule du verset cité et du cours pour Daniel (minuscule gardée pour Ézéchiel).",
+  "source": "Daniel 7:13 (Chérubin) ; cours 1, leçon 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "explication du silence",
+  "avant": "il le fait pour un temps, <i>«",
+  "apres": "il laisse la décision ouverte : elle vaut <i>«",
+  "raison": "Le verset dit « pour toujours, jusqu'à ce que » : « pour un temps » le contredit.",
+  "source": "1 Maccabées 14:41",
+  "gravite": "léger"
+ }
+]

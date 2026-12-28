@@ -225,6 +225,33 @@
   "gravite": "important"
  },
  {
+  "cible": "abrege",
+  "ou": "leçon 6, encadré sur Mattathias, l. 359",
+  "avant": "Le livre loue le refus de Mattathias, et son zèle. L'Église n'en tire pas",
+  "apres": "Le livre loue le refus et le zèle de Mattathias, jusque dans ce geste, sans en faire une règle pour tous les temps. L'Église n'en tire pas",
+  "raison": "La coupe laisse croire que le livre loue le refus et passe le meurtre sous silence. Or il parle de « juste colère, selon le droit » (2:24) et compare Mattathias à Pinhas (2:26) : c'est là toute la difficulté, et l'exercice 3 la suppose.",
+  "source": "1 Maccabées 2:24-26 ; 12.txt, leçon 6",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 3, l. 397",
+  "avant": "et loue l'attachement de Mattathias à l'Alliance.",
+  "apres": "et loue le zèle de Mattathias pour l'Alliance.",
+  "raison": "Même raison : la réponse ne doit pas esquiver l'objection.",
+  "source": "1 Maccabées 2:26-27",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « La nuit dans la tente », l. 226",
+  "avant": "Judith prie encore, puis lui tranche la tête avec son propre sabre.",
+  "apres": "Judith prie encore, puis lui prend son sabre et lui tranche la tête.",
+  "raison": "« Son propre sabre » se lit d'abord comme celui de Judith.",
+  "source": "Judith 13:6-8",
+  "gravite": "léger"
+ },
+ {
   "cible": "diagramme",
   "ou": "livre de Tobie, étape « Tobie 12, Je suis Raphaël »",
   "avant": "<span class=\"tb-n\">« Je suis Raphaël »</span><span class=\"tb-l\">la prière, le jeûne et l’aumône</span>",

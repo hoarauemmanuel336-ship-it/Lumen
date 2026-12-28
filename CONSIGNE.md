@@ -49,3 +49,9 @@ Ne rien pousser sur GitHub, ne toucher à aucun fichier hors de `/home/claude/ab
 - Aucun texte récent du Magistère ne se cite dans l'abrégé s'il n'est pas dans les cours et si tu ne l'as lu qu'à travers un outil qui résume : signale-le dans le fichier d'erreurs, à part.
 - Range tes fichiers de travail dans `/tmp/<nom de la paire>/`, jamais à la racine de `/tmp` : plusieurs agents travaillent en même temps.
 - Ta réponse finale tient en huit lignes au plus : longueur, titres des leçons, points à regarder en relecture, doutes. Le détail va dans le fichier d'erreurs.
+
+## Pour les autres blocs (ajouté le 28 décembre 2026)
+- Les règles générales de la partie ci-dessus valent partout : plan de la paire seulement, nom de fichier du diagramme, degrés de certitude, « Abréger, c'est choisir », dossier de travail propre, réponse finale courte. Pour un thème de doctrine, le degré d'autorité (défini, enseigné, opinion commune, débattu) remplace le degré de certitude historique.
+- Le modèle est `86-le-cinquieme-commandement.source.html`. Une paire qui ne couvre qu'un cours donne un abrégé court.
+- Philosophie : partir d'un exemple de tous les jours, nommer la notion ensuite, revenir à l'exemple. Aucun mot technique sans une définition que comprend un lecteur qui n'a jamais ouvert un livre de philosophie. Montrer chaque fois à quoi la notion sert pour la foi. Un adversaire est présenté avec ses vraies raisons avant la réponse.
+- Histoire de l'Église et Pères : les fautes des chrétiens se disent sans les excuser ni les grossir ; les dates et les chiffres gardent leur degré de certitude.
