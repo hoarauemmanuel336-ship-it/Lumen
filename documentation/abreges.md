@@ -2,11 +2,17 @@
 
 Un abrégé est un cours court, au format des cours, qui donne l'essentiel de tous les cours que couvre une paire diagramme-vidéo (Emmanuel : « une version “abrégé” des cours, qui reprend les paires diagramme/vidéo »). Il y en a un par paire du catalogue `parcours/diagrammes.json`. Cette fiche se lit avant d'en écrire un, avec `cours.md`, dont les règles valent ici aussi.
 
+## Un travail est en cours : ils deviennent des « Initiations »
+
+Emmanuel a lu un abrégé et a buté (« je n'ai pas compris ») : la première version, écrite avec une longueur à viser, tassait les explications et laissait tomber des sujets. Les 173 sont repris : rendus clairs, complétés, relus, passés par humaniser, puis mis en ligne sous le nom d'« Initiation » (choix d'Emmanuel), avec son accord. Le mode d'emploi complet, les consignes des agents, les sources et l'état d'avancement sont sur la branche `travail/initiations` de ce dépôt : `REPRISE.md` se lit en premier. Elle ne se fusionne jamais dans `main`.
+
 ## Ce qu'est un abrégé
 
 - **Le format des cours, tel quel** (Emmanuel : « ça doit avoir le format des cours normal ») : la skill cours-html et son moteur, avec l'ouverture, les leçons, leurs encadrés, L'essentiel, les mots clés, les exercices corrigés, l'autoévaluation, le bilan, les fiches et le glossaire. Le sous-titre finit par « en abrégé ».
 - **Pas de figure sur mesure** : les cours n'en ont presque jamais. Un tableau, des cartes, une liste ou des repères suffisent ; une zone libre ne sert que si une idée ne se comprend pas autrement.
-- **La longueur que demande la paire**, sans nombre de mots ni de leçons fixé d'avance (Emmanuel : « ce n'est pas notre façon de faire »). Elle reste nettement plus courte que les cours couverts : c'est le choix du contenu qui abrège. S'il ressemble à un cours, il y reste trop de détails.
+- **Aucune limite de longueur**, ni nombre de mots, ni nombre de leçons ou d'exercices (Emmanuel, deux fois : « ce n'est pas notre façon de faire »). La matière décide : une paire qui couvre dix cours peut demander dix leçons. Il traite moins de sujets que les cours, mais il explique chacun aussi bien.
+- **On comprend du premier coup**, sans rien savoir du sujet : une idée par phrase, chaque maillon du raisonnement, on sait toujours qui parle, chaque mot technique et chaque nom est présenté, chaque verset dit ce qu'il montre. Dans une controverse : la position et sa raison, ce qu'on accorde, la distinction, le texte qui la porte. Le ton est celui des cours (Emmanuel : « il faut garder le ton et le style des cours normaux »).
+- **Rien d'important ne manque** : ce que montre le diagramme de la paire et l'enseignement central de chacun de ses cours s'y trouvent.
 - **Ce qu'il garde** : les grandes lignes, les définitions, les versets clés, ce qui relie les idées, les difficultés que tout lecteur rencontre. **Ce qu'il laisse aux cours** : l'histoire détaillée d'une question, les débats de spécialistes, les cas secondaires.
 - **Les leçons suivent la matière de la paire**, et non la liste des cours : plusieurs cours se fondent en une leçon.
 - **Trois objectifs par leçon en général, et un exercice pour chacun**, puis quelques exercices de bilan qui croisent les leçons.
