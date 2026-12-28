@@ -1,0 +1,443 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, les indulgences (l. 324)",
+  "avant": "Celui qui a volé et qui est pardonné doit encore rendre l'argent et guérir de son avidité. L'indulgence porte sur ce reste.",
+  "apres": "Celui qui a volé et qui est pardonné garde en lui l'avidité qui l'a fait voler. L'indulgence porte sur ce reste, et ne dispense jamais de rendre l'argent.",
+  "raison": "Tel quel, l'indulgence dispenserait de rendre ce qu'on a volé. Elle remet la peine temporelle devant Dieu ; la restitution est une dette de justice envers le prochain. L'abrégé 71 le dit : « Aucune prière ne remplace cette justice. »",
+  "source": "Catéchisme 1459, 1471, 2412 ; abrégé 71, leçon « Réparer ». L'erreur vient du cours 6, leçon 9.",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, définition de l'indulgence (l. 323)",
+  "avant": "de la peine due pour des péchés déjà pardonnés, c'est-à-dire de ce qu'ils laissent à réparer et à guérir. L'Église",
+  "apres": "de la peine due pour des péchés déjà pardonnés, c'est-à-dire de la purification qu'ils demandent encore. L'Église",
+  "raison": "« À réparer » mène à la même confusion avec la restitution. Le mot « purification » est celui de l'abrégé 71.",
+  "source": "Catéchisme 1472 ; abrégé 71, définition de la peine temporelle.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Les guérisons » (l. 385)",
+  "avant": "L'Église prie pour les malades, leur donne l'onction, et ne reproche pas sa foi à celui qui reste malade.",
+  "apres": "L'Église prie pour les malades, leur donne l'onction, et n'accuse pas celui qui reste malade de manquer de foi. Elle demande aussi qu'on se soigne : même après une prière ou un témoignage de guérison, on n'arrête pas un traitement sans l'avis de son médecin.",
+  "raison": "Conseil de sécurité absent, alors que la leçon parle d'annonces de guérison et de maladies graves. Le cours rapporte le cas d'une malade qui retira son corset sur l'estrade et dont la colonne céda le lendemain. De plus, « reprocher sa foi » dit le contraire de ce qu'on veut dire.",
+  "source": "Catéchisme 2288 ; cours 9, leçon 9 (09.txt, enquête de Nolen) et leçon 11 (la doctrine « peut retarder les soins »).",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2 (l. 411)",
+  "avant": "On peut lui proposer de prier ensemble pour votre mère.",
+  "apres": "On peut lui proposer de prier ensemble pour votre mère, qui garde son traitement.",
+  "raison": "Même raison.",
+  "source": "Catéchisme 2288.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel (l. 397)",
+  "avant": "<li>L'Église croit aux miracles et les vérifie avant de les reconnaître.</li>",
+  "apres": "<li>L'Église croit aux miracles et les vérifie avant de les reconnaître ; la prière ne remplace pas les soins.</li>",
+  "raison": "Même raison.",
+  "source": "Catéchisme 2288.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, la Déclaration commune (l. 175)",
+  "avant": "que nous sommes acceptés par Dieu. Le texte nomme aussi",
+  "apres": "que nous sommes acceptés par Dieu et que nous recevons l'Esprit Saint, qui renouvelle nos cœurs. Le texte nomme aussi",
+  "raison": "Phrase coupée avant sa seconde moitié : on n'en garde que ce qu'un luthérien dirait déjà seul. Le renouvellement du cœur est justement ce que l'Église tenait à y lire.",
+  "source": "Déclaration commune de 1999, n. 15 ; cours 8, dernière leçon (08.txt, l. 1171).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Couvrir ou rendre juste » (l. 178)",
+  "avant": "Le protestant répond qu'elle le couvre de la justice du Christ, et que sa sanctification, réelle, vient ensuite.",
+  "apres": "Le protestant répond qu'elle le couvre de la justice du Christ. Dieu le sanctifie aussi, par un second don, inséparable du premier, mais qui n'est pas ce qui le rend juste.",
+  "raison": "« Vient ensuite » n'est pas la doctrine de Calvin : la justification et la sanctification sont une « double grâce » reçue ensemble dans l'union au Christ, distinctes et inséparables. Un pasteur réformé corrigerait aussitôt.",
+  "source": "Cours 8, leçon 1 (08.txt, « Calvin : la double grâce ») ; diagramme ; abrégé 53, leçon 1.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau des quatre affirmations (l. 101)",
+  "avant": "<td>Elle est assez claire pour se passer d'un interprète qui fasse autorité.</td>",
+  "apres": "<td>Dans ce qui touche au salut, elle est assez claire pour se passer d'un interprète qui fasse autorité.</td>",
+  "raison": "Condition perdue. Westminster dit que tout n'est pas également clair, et ne tient pour clair que le nécessaire au salut.",
+  "source": "Westminster 1.7 ; diagramme, affirmation 03 ; cours 7, leçons 1 et 8 ; abrégé 02, « Clarté de l'Écriture ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Une Parole transmise » (l. 111)",
+  "avant": "gardez les traditions que vous avez apprises de nous, de vive voix ou par lettre.}</p>",
+  "apres": "gardez les traditions que vous avez apprises de nous, de vive voix ou par lettre.} Un protestant répond que cette prédication a été ensuite mise tout entière par écrit. Aucun verset ne le dit.</p>",
+  "raison": "La réponse protestante la plus forte à ce verset manque ; le cours et le diagramme la donnent.",
+  "source": "Cours 7, leçon 4 ; diagramme, « tradition orale » ; abrégé 02, leçon « Par l'Écriture seule ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, Marc 7 (l. 113)",
+  "avant": "Le jeûne du Carême ou le chapelet n'en contredisent aucun. L'Église ne les confond d'ailleurs pas avec la Tradition des Apôtres : l'un est une loi qu'elle peut changer, l'autre une dévotion libre.",
+  "apres": "Le jeûne du Carême ou le chapelet n'en contredisent aucun, et l'Église ne les confond pas avec la Tradition des Apôtres. Le chapelet est une dévotion libre. Le jeûne est une loi, qu'elle peut changer. De quel droit oblige-t-elle, dira un réformé, là où Dieu laisse libre ? Elle fixe la manière d'accomplir un devoir déjà posé par Dieu, et le Christ a donné à ses Apôtres le pouvoir de lier et de délier.",
+  "raison": "Le cours nomme « lier les consciences » le reproche le plus sérieux, celui de Calvin et de Westminster. L'abrégé ne répond qu'au plus faible.",
+  "source": "Cours 6, leçon 1 (06.txt, l. 20 et suivantes, « Les règles qui lient la conscience »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, encadré sur le canon (l. 115)",
+  "avant": "Le concile de Trente n'a pas ajouté de livres à la Bible au XVIe siècle. Ceux que les protestants n'ont pas, comme Tobie, les Maccabées ou la Sagesse, figuraient déjà dans la liste du concile de Florence, en 1442. On ne prouve pourtant rien",
+  "apres": "Tobie, les Maccabées ou la Sagesse manquent dans les Bibles protestantes, qui suivent la liste de la Bible hébraïque, celle que préférait saint Jérôme. Le concile de Trente ne les a pas ajoutés au XVIe siècle : des conciles d'Afrique les recevaient dès la fin du IVe siècle, et celui de Florence en 1442. On ne prouve pourtant rien",
+  "raison": "La raison protestante (la Bible hébraïque, saint Jérôme) n'est dite nulle part, et 1442 seul laisse croire à une décision tardive.",
+  "source": "Cours 6, leçon 2 (Hippone 393, Carthage 397, Florence 1442, saint Jérôme) ; diagramme.",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, l'infaillibilité (l. 121)",
+  "avant": "donnés à toute l'Église comme définitifs, dans des conditions précises. Le jugement contre Galilée n'en était pas un.",
+  "apres": "donnés à toute l'Église comme définitifs : une définition du pape ou d'un concile œcuménique, qui réunit les évêques du monde entier, ou l'accord de tous ces évêques, unis au pape, sur une doctrine à tenir définitivement.",
+  "raison": "« Des conditions précises » n'apprend rien, et l'infaillibilité du pape, que tout protestant objecte, n'est nommée nulle part, pas même dans la leçon sur le pape. Galilée, jamais présenté, peut s'enlever.",
+  "source": "Lumen gentium 25 ; Catéchisme 891 ; diagramme (Galilée et Honorius).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Un seul médiateur » (l. 244)",
+  "avant": "Le sacerdoce de tous n'exclut pas la charge de quelques-uns.",
+  "apres": "Le sacerdoce de tous n'exclut donc pas celui de quelques-uns, qui en diffère par nature et non par le seul degré (concile Vatican II, <i>Lumen gentium</i> 10).",
+  "raison": "Nuance de doctrine perdue. « Charge » donne raison à Luther, pour qui le ministre n'a qu'une fonction.",
+  "source": "Lumen gentium 10 ; cours 6, leçon 4, « Une différence de nature ».",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, la confession (l. 246)",
+  "avant": "On peut et l'on doit aussi demander pardon à Dieu dans son cœur ; le sacrement est le moyen que le Christ a donné pour les péchés graves.",
+  "apres": "On doit aussi demander pardon à Dieu dans son cœur. Un regret né de l'amour de Dieu obtient même le pardon des péchés graves, s'il comprend le désir de se confesser dès que possible.",
+  "raison": "Tel quel, un péché grave ne serait jamais pardonné hors du sacrement. Le cours donne la condition exacte, qui répond aussi au fond de l'objection.",
+  "source": "Catéchisme 1452 ; cours 6, leçon 7 (« Dieu seul pardonne »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Ceci est mon corps » (l. 256)",
+  "avant": "Mais personne n'est parti quand il l'a dit.",
+  "apres": "Mais là, personne n'a pris l'image à la lettre.",
+  "raison": "Argument fragile : en Jean 10, juste après ces paroles, une division éclate et beaucoup refusent d'écouter Jésus. Un évangélique ouvrira le chapitre. La phrase proposée est celle du cours.",
+  "source": "Jean 10:19-21 ; cours 6, leçon 6 (06.txt, l. 718).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, l'intercession des saints (l. 309)",
+  "avant": "Elle ne l'impose pas pour être exaucé, et tout passe par le Christ.</p>",
+  "apres": "Elle ne l'impose pas pour être exaucé, et tout passe par le Christ. La Loi interdit d'interroger les morts, dira un évangélique. Mais on n'attend d'un saint aucune révélation : on lui demande de prier. Et c'est Dieu qui lui fait connaître nos demandes, non un pouvoir à lui.</p>",
+  "raison": "Les deux objections les plus courantes chez les évangéliques manquent : l'évocation des morts et « comment vous entendent-ils ? ».",
+  "source": "Deutéronome 18:11 ; Catéchisme 2116 et 956 ; cours 6, leçon 13 (« Comment les saints nous entendent-ils ? »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, le culte de Marie (l. 307)",
+  "avant": "<p>L'Église tient Marie pour une créature, sauvée par son Fils.",
+  "apres": "<p>On cite une vieille prière, qui appelle Marie « notre espérance ». La suite dit ce qu'on attend d'elle : « montrez-nous Jésus ». L'Église tient Marie pour une créature, sauvée par son Fils.",
+  "raison": "L'accusation est écartée sans qu'on dise sur quoi elle s'appuie. Le cours insiste : elle part de prières et de titres réels.",
+  "source": "Cours 6, leçon 10 (Salve Regina, 06.txt, l. 1170-1171).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Les guérisons » (l. 384)",
+  "avant": "Pour cette raison même, il ne veut pas en proclamer de faux. Un chirurgien américain, William Nolen, a suivi vingt-trois personnes déclarées guéries lors d'un grand service, en 1973 : il n'a trouvé aucune guérison d'une maladie organique. Dieu peut pourtant exaucer un malade dans ces assemblées, par bonté, sans approuver tout ce qu'on y enseigne.",
+  "apres": "Pour cette raison même, il ne veut pas en proclamer de faux. La plupart des pentecôtistes prient d'ailleurs pour leurs malades humblement, sans estrade, et jugent eux-mêmes les excès des grands prédicateurs. Dieu peut exaucer un malade dans ces assemblées, par bonté, sans approuver tout ce qu'on y enseigne.",
+  "raison": "Le cours demande de ne pas confondre la prière pentecôtiste et les grands services de guérison ; la nuance s'est perdue, et un pentecôtiste se sentirait caricaturé. L'enquête de 1973 sur un seul service peut rester au cours : la règle « un témoignage sur une estrade ne suffit pas » tient sans elle.",
+  "source": "Cours 9, leçon 9 (« La forme la plus forte » et L'essentiel).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Naître de nouveau » (l. 373)",
+  "avant": "et le baptême en témoigne ensuite. Ils ont vu trop de baptisés sans foi, et ils ont raison",
+  "apres": "et le baptême en témoigne ensuite. Ils tiennent cette naissance pour l'œuvre de Dieu seul, et citent Paul : {Romains 10:9|Si, de ta bouche, tu confesses que Jésus est Seigneur, et si, dans ton cœur, tu crois que Dieu l’a ressuscité des morts, tu seras sauvé.} Ils ont vu trop de baptisés sans foi, et ils ont raison",
+  "raison": "La position évangélique est donnée sans un seul verset, alors que la réponse catholique en a trois. Le cours prévient aussi qu'il est faux de leur prêter l'idée que l'homme se sauve par sa décision.",
+  "source": "Cours 9, leçon 1 (09.txt, « la doctrine évangélique » et « Les textes invoqués »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Es-tu sûr d'aller au ciel ? » (l. 190)",
+  "avant": "{Philippiens 2:12|travaillez à votre salut avec crainte et tremblement}. Le concile",
+  "apres": "{Philippiens 2:12|travaillez à votre salut avec crainte et tremblement}, car c'est Dieu, ajoute-t-il, qui opère en eux le vouloir et le faire. Le concile",
+  "raison": "Le verset suivant est celui qu'un réformé citera aussitôt ; le passer sous silence fait lire un salut par l'effort.",
+  "source": "Philippiens 2:13.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, Luther (l. 169)",
+  "avant": "Tout ce qu'il enseigne repose sur cet article.",
+  "apres": "Luther en fait l'article principal, sur lequel rien ne se cède.",
+  "raison": "« Il » se lit comme Paul, dernier auteur cité.",
+  "source": "Cours 8, leçon 1 ; Articles de Smalkalde ; diagramme.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, sous-titre (l. 316)",
+  "avant": "<h4>Deux dogmes récents</h4>",
+  "apres": "<h4>Deux dogmes définis récemment</h4>",
+  "raison": "« Dogmes récents » donne raison à l'objection de la nouveauté ; seule la définition est récente, comme le dit la fin de la partie.",
+  "source": "Cours 6, leçon 12.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés (l. 60)",
+  "avant": "les pentecôtistes en sont proches et y ajoutent les dons de l'Esprit.",
+  "apres": "les pentecôtistes partagent cette foi et y insistent sur les dons de l'Esprit.",
+  "raison": "Le tableau dit qu'ils ont « la foi évangélique », et le diagramme les range parmi les évangéliques.",
+  "source": "Diagramme, « Le mot évangélique » ; tableau de la leçon 1.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, troisième objectif (l. 12)",
+  "avant": "<li>Reconnaître les mauvaises répliques et mener un échange loyal.</li>\n",
+  "apres": "",
+  "raison": "Coupe. La façon de discuter est l'objet de l'abrégé « Ce qu'est la controverse » ; la leçon garde le paragraphe, la définition et la phrase à retenir. Les quatre corrections suivantes vont avec celle-ci.",
+  "source": "Abrégé 105-ce-qu-est-la-controverse (« Pèche fortement » y est déjà expliqué, l. 55).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Discuter loyalement », encadré (l. 48)",
+  "avant": "<attention><p>Quelques répliques sont à bannir. Le chiffre de « 33 000 dénominations protestantes » compte une même Église une fois par pays, et il inclut l'Église catholique. « Pèche fortement », écrit par Luther à un ami scrupuleux, voulait dire que le pardon du Christ est plus grand que nos fautes. L'Église ne traite pas de « sectes » les communautés évangéliques. Et quand on nous rappelle nos fautes passées, « vous aussi » n'est pas une réponse : on les reconnaît, puis on revient au sujet.</p></attention>\n",
+  "apres": "",
+  "raison": "Coupe. Va avec la précédente ; la phrase sur nos fautes passées est gardée dans le paragraphe.",
+  "source": "Même source.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Discuter loyalement » (l. 46)",
+  "avant": "Devant une vidéo qui accuse, on demande la source et on la vérifie.",
+  "apres": "Devant une vidéo qui accuse, on demande la source et on la vérifie. Quand on nous rappelle nos fautes passées, on les reconnaît, puis on revient au sujet.",
+  "raison": "Garde l'essentiel de l'encadré supprimé.",
+  "source": "Texte actuel, l. 48.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3 (l. 70-72)",
+  "avant": "<exercice nom=\"Refaire une réplique\" niveau=\"2\">Un catholique répond à son voisin baptiste : « Vous êtes une secte de 33 000 morceaux, et votre Luther disait de pécher fortement ! » Relevez les fautes, et proposez mieux.\n<corrige><p>Le mot « secte » insulte. Le chiffre est faux, puisqu'il compte aussi les catholiques, et par pays. La phrase de Luther est détournée de son sens, et ce voisin n'est même pas luthérien. On pourrait dire : « Vous et les luthériens lisez la même Bible, et vous ne baptisez pas les mêmes personnes. Comment savoir qui la lit bien ? »</p></corrige>\n</exercice>\n",
+  "apres": "",
+  "raison": "Coupe. Va avec l'objectif supprimé.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, autoévaluation (l. 77)",
+  "avant": "<je-sais exercices=\"3\">Je sais reconnaître les mauvaises répliques et mener un échange loyal.</je-sais>\n",
+  "apres": "",
+  "raison": "Coupe. Va avec l'objectif supprimé.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Des familles différentes » (l. 31)",
+  "avant": "<p>Une même objection est donc souvent rejetée par d'autres protestants.</p>\n",
+  "apres": "",
+  "raison": "Coupe. Redit l'ouverture de la leçon et le tableau.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, L'essentiel (l. 55)",
+  "avant": "<li>Un argument qui prouve trop condamnerait aussi ce que son auteur admet.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Troisième fois que la définition est donnée, avec l'encadré et les mots clés.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 3 (l. 146)",
+  "avant": " Le lecteur seul, lui, peut revenir demain sur sa lecture d'hier.",
+  "apres": "",
+  "raison": "Coupe. Pique inutile, qui retombe dans l'Écriture « solitaire » que la leçon écarte.",
+  "source": "Cours 7, leçon 1.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « La foi, la charité, les œuvres » (l. 183)",
+  "avant": "En traduisant la phrase de Paul en allemand, Luther a écrit « par la foi seule ». Il a défendu cet ajout ouvertement, comme conforme au sens. L'expression ne se lit",
+  "apres": "L'expression « la foi seule » ne se lit",
+  "raison": "Coupe. Déjà dans l'abrégé 53, avec saint Hilaire et saint Thomas, sans lesquels le trait paraît accuser Luther.",
+  "source": "Abrégé 53, l. 181.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 (l. 215)",
+  "avant": " On peut ajouter que les luthériens, eux aussi, enseignent qu'on peut perdre la grâce.",
+  "apres": "",
+  "raison": "Coupe. Redit la leçon (l. 189).",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, la transsubstantiation (l. 257)",
+  "avant": "Le mot « transsubstantiation », qui dit que le pain devient le corps du Christ sous l'apparence du pain, entre dans un texte de concile en 1215, mais la foi qu'il précise est bien plus ancienne. Le concile de Trente a défini, en 1551, la présence réelle et la transsubstantiation.",
+  "apres": "Le concile de Trente a défini, en 1551, la présence réelle et la transsubstantiation : le pain et le vin sont changés au corps et au sang du Christ, et leurs apparences demeurent.",
+  "raison": "Coupe. L'histoire du mot est dans l'abrégé 70, et la phrase actuelle oublie le vin.",
+  "source": "Trente, session XIII, canon 2 ; abrégé 70.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, la prospérité (l. 389)",
+  "avant": " Quand Simon le magicien offre de l'argent pour avoir le pouvoir de donner l'Esprit, Pierre lui répond : {Actes 8:20|Périsse ton argent, et toi avec lui, puisque tu as cru acheter le don de Dieu à prix d’argent !}",
+  "apres": "",
+  "raison": "Coupe. Les deux versets qui précèdent suffisent.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, les malédictions (l. 390)",
+  "avant": "Le même passage promet un amour fidèle jusqu'à mille générations, et Ézéchiel tranche :",
+  "apres": "Mais Ézéchiel tranche :",
+  "raison": "Coupe. Un verset net suffit.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, mots clés (l. 401)",
+  "avant": "<mot terme=\"Prière du pécheur\">Courte prière par laquelle, dans beaucoup de milieux évangéliques, une personne reconnaît son péché et demande au Christ d'entrer dans sa vie.</mot>\n",
+  "apres": "",
+  "raison": "Coupe. Expliquée dans la leçon, où elle ne sert qu'une fois.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Tu es Pierre » (l. 240)",
+  "avant": " Une maison faite pour durer garde un intendant.",
+  "apres": "",
+  "raison": "Coupe. Redit la phrase d'avant.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, L'essentiel (l. 263)",
+  "avant": "<li>Les clés données à Pierre sont le signe d'une charge faite pour durer.</li>\n",
+  "apres": "",
+  "raison": "Coupe. Le corrigé 1 le redit déjà.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, Lourdes (l. 384)",
+  "avant": " ; soixante-douze miracles y étaient reconnus en avril 2025",
+  "apres": "",
+  "raison": "Coupe. Chiffre daté, qui vieillira.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 1 (l. 209)",
+  "avant": " Tous deux font donc tout commencer par un don gratuit.",
+  "apres": "",
+  "raison": "Coupe. Chute qui répète.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 6, leçon 9, « Les fondements de la doctrine » (06.txt, l. 1041)",
+  "avant": "Celui qui a volé et se repent est pardonné ; il doit encore rendre ce qu’il a pris, et son cœur garde l’attache qui l’a poussé à voler. L’indulgence porte sur ce reste.",
+  "apres": "Celui qui a volé et se repent est pardonné ; son cœur garde l’attache qui l’a poussé à voler. L’indulgence porte sur ce reste. Elle ne dispense jamais de rendre ce qu’il a pris : c’est une dette de justice envers le prochain.",
+  "raison": "L'indulgence paraît dispenser de restituer.",
+  "source": "Catéchisme 1459, 1471 et 2412 ; abrégé 71.",
+  "gravite": "grave"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 9, leçon 9, encadré après l'enquête de Nolen",
+  "avant": "Dieu est libre d’exaucer la prière de qui il veut, et le catholique n’a pas à le nier. Elles montrent seulement qu’un témoignage sur une estrade ne suffit pas à établir un miracle",
+  "apres": "Dieu est libre d’exaucer la prière de qui il veut, et le catholique n’a pas à le nier. Elles montrent aussi qu’on n’arrête jamais un traitement sur la foi d’une annonce de guérison, sans l’avis de son médecin. Et elles montrent qu’un témoignage sur une estrade ne suffit pas à établir un miracle",
+  "raison": "Le conseil manque, alors que la leçon rapporte la mort d'une malade qui avait retiré son corset sur l'estrade.",
+  "source": "Catéchisme 2288.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 6, leçon 13, « Comment les saints nous entendent-ils ? »",
+  "avant": "(Apocalypse 5:8 ; 8:3-4). Comment exactement, l’Église ne l’a pas défini.",
+  "apres": "(Apocalypse 5:8 ; 8:3-4). Comment exactement, l’Église ne l’a pas défini. La Loi, elle, défend d’interroger les morts pour en tirer des révélations (Deutéronome 18:11), et l’Église le défend aussi. Celui qui invoque un saint ne cherche aucune révélation : il demande une prière.",
+  "raison": "L'objection tirée de Deutéronome 18:11 est annoncée dans la leçon (06.txt, l. 1502) et ne reçoit jamais de réponse.",
+  "source": "Deutéronome 18:11 ; Catéchisme 2116.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 7, leçon 6 (07.txt, l. 529)",
+  "avant": "avec des évêques « capables d’enseigner » (1 Timothée 3:2)",
+  "apres": "avec un évêque « capable d’enseigner » (1 Timothée 3:2)",
+  "raison": "Les mots entre guillemets ne sont pas ceux du verset, qui est au singulier (relevé par le rédacteur, confirmé).",
+  "source": "1 Timothée 3:2, Chérubin.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 7, leçon 8 (07.txt, l. 716)",
+  "avant": "(Psaumes 19:8)",
+  "apres": "(Psaume 19:8)",
+  "raison": "Un seul psaume se cite au singulier (relevé par le rédacteur, confirmé).",
+  "source": "Consigne des abrégés.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 8, leçon 4 (08.txt, l. 314)",
+  "avant": "il a commandé, et cela exista » (Psaumes 33:9)",
+  "apres": "il a commandé, et cela exista » (Psaume 33:9)",
+  "raison": "Même raison, confirmé.",
+  "source": "Consigne des abrégés.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 8, leçon 4, corrigé",
+  "avant": "comme à la création (Psaumes 33:9, Isaïe 55:11)",
+  "apres": "comme à la création (Psaume 33:9, Isaïe 55:11)",
+  "raison": "Même raison ; second endroit, que le rédacteur n'avait pas relevé.",
+  "source": "Consigne des abrégés.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:105",
+  "ou": "cours 7, leçon 1, tableau (07.txt, l. 51)",
+  "avant": "<td>Westminster 1.7 et 1.9</td><td>Rejetée</td>",
+  "apres": "<td>Westminster 1.7 et 1.9</td><td>Rejetée pour ce qui divise les chrétiens ; le cœur de la foi s’y lit clairement</td>",
+  "raison": "« Rejetée » sans plus contredit la leçon 8 du même cours et le diagramme (relevé par le rédacteur, confirmé).",
+  "source": "Cours 7, leçon 8 ; diagramme, affirmation 03.",
+  "gravite": "léger"
+ }
+]
