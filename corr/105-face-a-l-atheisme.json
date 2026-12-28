@@ -1,0 +1,371 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « La théière de Russell »",
+  "avant": "Russell n'en tirait pas davantage. En toute rigueur, disait-il en 1947, il était agnostique, faute d'argument concluant contre Dieu.",
+  "apres": "Elle ne prouve pas que Dieu n'existe pas, et Russell le savait : en toute rigueur, disait-il en 1947, il était agnostique. Devant l'homme de la rue il se disait pourtant athée, car il ne croyait pas plus au Dieu chrétien qu'aux dieux de l'Olympe.",
+  "raison": "La phrase est fausse et un athée instruit la relèvera : Russell pensait bien que l'image vaut pour Dieu, et il l'a écrit en 1958 (il juge le Dieu chrétien aussi peu probable que la théière). Le cours donne les deux moitiés de l'aveu de 1947, l'abrégé n'en garde que celle qui arrange.",
+  "source": "Cours 20, leçon 8, 20.txt l. 681 et 734 ; diagramme (« agnostique devant des philosophes et athée devant l'homme de la rue ») ; lettre de 1958, article « Russell's teapot » de Wikipédia (en)",
+  "gravite": "grave"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le Dieu caché », encadré Attention",
+  "avant": "« d'une façon que Dieu connaît », d'être associés au mystère du Christ (<i>Gaudium et spes</i> 22)",
+  "apres": "« d'une façon que Dieu connaît », la possibilité d'être associés au mystère pascal, la mort et la résurrection du Christ (<i>Gaudium et spes</i> 22)",
+  "raison": "Le concile dit « la possibilité » et « mystère pascal ». Sans « la possibilité », l'offre peut passer pour un salut acquis.",
+  "source": "Gaudium et spes 22, § 5 ; cours 01, 05.txt l. 679 et 704",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, définition du nouvel athéisme",
+  "avant": "L'athéisme ancien disait que Dieu n'existe pas ; celui-ci ajoute que la religion est nuisible et qu'il faut la combattre.",
+  "apres": "Il ne dit pas seulement que Dieu n'existe pas : il juge la religion nuisible et veut la combattre, par les livres et les débats.",
+  "raison": "Inexact : bien des athées anciens tenaient déjà la religion pour nuisible, et la même leçon cite Lénine. Et « combattre » se précise, puisque la suite parle de persécutions.",
+  "source": "Leçon 5 elle-même (« Des États sans Dieu ») ; cours 19, 19.txt l. 1324 ; cours 20, 20.txt l. 21 et 39",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Le goût de l'orange »",
+  "avant": "Si oui, tout savoir de la matière n'est pas tout savoir.</p>",
+  "apres": "Si oui, tout savoir de la matière n'est pas tout savoir. L'argument reste discuté : Jackson lui-même l'a abandonné plus tard, en jugeant que Marie acquiert une capacité, et non une vérité nouvelle.</p>",
+  "raison": "L'auteur de l'argument est revenu au matérialisme à la fin des années 1990. Un athée instruit le sait ; le citer sans le dire serait le prendre pour un allié qu'il n'est plus.",
+  "source": "Internet Encyclopedia of Philosophy, « The Knowledge Argument Against Physicalism » ; le cours 19 (leçon 7, l. 638) ne le dit pas",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Ton cerveau a décidé avant toi »",
+  "avant": "Sapolsky y voit un progrès : on cesserait de haïr les criminels.</p>",
+  "apres": "D'autres athées, comme Dennett, gardent le mot de liberté : serait libre celui qui agit selon ses propres raisons, même si tout est fixé d'avance. La foi demande davantage : pouvoir choisir autrement.</p>",
+  "raison": "La réponse athée la plus répandue chez les philosophes manque : l'abrégé ne montre que ceux qui nient toute liberté. Le cours lui donne une partie entière. Le détail sur les criminels lui laisse la place.",
+  "source": "Cours 19, leçon 9, « Le compatibilisme de Dennett » ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, titre de la partie",
+  "avant": "<partie titre=\"Trois réponses\">",
+  "apres": "<partie titre=\"Quatre réponses\">",
+  "raison": "Suite de l'ajout d'une ligne au tableau.",
+  "source": "Cours 20, leçon 5",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau des réponses",
+  "avant": "<tr><td>Le bien existe par lui-même, comme les vérités mathématiques, sans Dieu.",
+  "apres": "<tr><td>Le bien, c'est ce qui augmente le bien-être des êtres conscients, et la science peut le mesurer. C'est l'idée de Harris.</td><td>Elle part d'une chose que chacun éprouve : souffrir est un mal.</td><td>La science dit ce qui augmente le bien-être. Elle ne dit pas pourquoi je dois chercher celui des autres autant que le mien.</td></tr>\n<tr><td>Le bien existe par lui-même, comme les vérités mathématiques, sans Dieu.",
+  "raison": "Il manque la réponse que Claire donnerait sans doute elle-même : le mal, c'est faire souffrir. Sans elle, les raisons athées ne sont pas dites dans leur forme la plus courante. Les deux cours et le diagramme la traitent.",
+  "source": "Cours 20, leçon 5, 20.txt l. 436-437 ; cours 19, l. 966 ; diagramme (The Moral Landscape)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, tableau, ligne de Wielenberg",
+  "avant": "À qui doit-on quelque chose, si ce devoir n'est envers personne ? Et comment",
+  "apres": "D'où vient qu'une vérité qui n'a pas d'auteur me commande ? Et comment",
+  "raison": "L'objection porte à faux : l'athée répond aussitôt que le devoir est envers la victime. La vraie difficulté est l'autorité d'une vérité que personne n'adresse.",
+  "source": "Raisonnement ; cours 19, l. 957 (« une loi sans législateur »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, objectif 2",
+  "avant": "<li>Examiner trois manières athées de fonder la morale, et répondre au dilemme d'Euthyphron.</li>",
+  "apres": "<li>Examiner les réponses athées sur la morale, et répondre au dilemme d'Euthyphron.</li>",
+  "raison": "La réponse de Mackie ne fonde pas la morale, elle nie les valeurs ; et le tableau a quatre lignes. L'objectif rejoint ainsi son « Je sais… ».",
+  "source": "Leçon 4 elle-même",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, exercice 2",
+  "avant": "À laquelle des trois réponses athées demanderiez-vous enfin",
+  "apres": "À laquelle des quatre réponses athées demanderiez-vous enfin",
+  "raison": "Accord avec le tableau.",
+  "source": "Leçon 4 elle-même",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Elle a raison »",
+  "avant": "On peut lire une lettre sans savoir qui l'a écrite ; il a bien fallu que quelqu'un l'écrive. On demande donc à Claire",
+  "apres": "On demande à Claire",
+  "raison": "L'image suppose ce qui est en question : une lettre a toujours un auteur. Un athée y verra une pétition de principe, avant même le début de l'examen.",
+  "source": "Raisonnement ; absente du cours 19, leçon 10",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le dilemme d'Euthyphron »",
+  "avant": "Les créatures sont bonnes parce qu'elles ont reçu quelque chose de lui.",
+  "apres": "L'athée peut insister : sa nature est-elle bonne parce qu'elle est la sienne ? On répond que la source de tout bien ne se mesure pas à un bien plus haut : elle est la mesure.",
+  "raison": "C'est la relance que fait tout athée qui connaît le dilemme ; sans elle, la réponse paraît avoir seulement déplacé la question.",
+  "source": "Cours 19, leçon 10, l. 961 ; saint Thomas, Somme de théologie, I, q. 6, a. 2-3 (Dieu bon par son essence)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, commencer",
+  "avant": "Les athées la reprochent souvent aux croyants, à juste titre.",
+  "apres": "Les athées reprochent souvent cette phrase aux croyants, à juste titre.",
+  "raison": "« La » ne renvoie à aucun mot de la phrase.",
+  "source": "Langue",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Il est là, c'est tout »",
+  "avant": "rien en lui ne dit pourquoi il existe. Le croyant remonte",
+  "apres": "rien en lui ne dit pourquoi il existe. Un athée peut supposer que le fond de l'univers existe nécessairement. Il doit alors dire d'où cette nécessité viendrait à une réalité faite de parties et qui change. Le croyant remonte",
+  "raison": "L'abrégé n'expose qu'une des deux issues du naturaliste, et la plus faible. Des philosophes athées tiennent l'autre.",
+  "source": "Cours 19, leçon 3, « Première issue : un univers nécessaire ? » ; diagramme",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau, Big Bang",
+  "avant": "en expansion ne peut pas être éternel dans le passé.</td>",
+  "apres": "en expansion ne peut pas être éternel dans le passé. L'un de ses auteurs, Alan Guth, juge pourtant possible un univers éternel d'une autre forme.</td>",
+  "raison": "Nuance du cours perdue en abrégeant, et le premier contre-exemple qu'un physicien donnera.",
+  "source": "Cours 19, leçon 4, 19.txt l. 350",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Et lui, qui l'a fait ? », troisième remarque",
+  "avant": "Même réussi, il montrerait que Dieu explique mal l'ordre du monde. Il n'aurait pas montré que Dieu n'existe pas.",
+  "apres": "Même réussi, il n'atteindrait qu'une raison de croire, celle que l'on tire de l'ordre du monde. Les autres resteraient.",
+  "raison": "Dawkins ne prétend pas montrer que Dieu n'existe pas : il dit « presque certainement pas », comme l'abrégé vient de l'écrire. La remarque répondait à côté.",
+  "source": "Cours 20, leçon 2, « Une conclusion qui ne suit pas »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, tableau, émergence",
+  "avant": "La liquidité se comprend quand on connaît les molécules. Rien de tel ici.",
+  "apres": "La liquidité se déduit de ce que l'on sait des molécules. Personne n'a pu, jusqu'ici, en faire autant pour le goût d'une orange.",
+  "raison": "« Rien de tel ici » tranche ce qui est l'objet du débat.",
+  "source": "Cours 19, leçon 7 ; diagramme",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Que croyez-vous ? », témoignage",
+  "avant": "Presque tout ce que nous savons nous vient d'ailleurs de témoins, à commencer par la distance de la Lune.",
+  "apres": "Nous nous fions d'ailleurs tous à des témoins, pour l'histoire comme pour tant de choses que nous n'avons pas vérifiées nous-mêmes.",
+  "raison": "La distance de la Lune peut se remesurer : l'athée le dira aussitôt, et l'exemple se retournera.",
+  "source": "Cours 20, leçon 5 ; diagramme (« Foi »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Que croyez-vous ? », terroristes",
+  "avant": "Les terroristes croyaient devoir tuer ;",
+  "apres": "Les terroristes croyaient devoir tuer, ce que la plupart des musulmans rejettent ;",
+  "raison": "La leçon part du 11 septembre et conclut qu'une foi se juge à ce qu'elle enseigne : sans un mot, le lecteur en tirerait un jugement sur l'islam entier, et un musulman en serait blessé.",
+  "source": "Cours 20, leçon 1 (« juger toutes les religions par leur forme la plus violente ») ; Nostra aetate 3 pour l'estime due aux musulmans",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Que croyez-vous ? », Luc 9",
+  "avant": "Un chrétien qui tue pour sa foi désobéit à son maître.</p>",
+  "apres": "Un chrétien qui tue pour sa foi désobéit à son maître. On vous citera les guerres de Canaan : ces pages sont difficiles, et l'Église les lit à la lumière du Christ.</p>",
+  "raison": "Dire « la question est ce que l'on croit » appelle aussitôt cette objection, que Dawkins fait lui-même. Le cours demande de ne pas l'esquiver.",
+  "source": "Cours 20, leçon 2, « Le Dieu de l'Ancien Testament » ; Dei Verbum 15-16",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Des États sans Dieu », réplique",
+  "avant": "C'est vrai en un sens : ne pas croire en Dieu ne commande aucun crime, et la plupart des athées sont étrangers à ces violences ; beaucoup les ont combattues.",
+  "apres": "C'est vrai en un sens : ne pas croire en Dieu ne commande aucun crime, le goût du pouvoir s'en mêlait, comme aux croisades, et la plupart des athées sont étrangers à ces violences ; beaucoup les ont combattues.",
+  "raison": "La partie forte de la réplique (parti, doctrine, culte du chef) n'était pas dite. La même mesure s'applique des deux côtés.",
+  "source": "Cours 19, leçon 14, 19.txt l. 1321 et 1392",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le faon dans l'incendie », deuxième réponse",
+  "avant": "verra dans le faon une énigme, là où Rowe voit une preuve contre lui.",
+  "apres": "verra dans le faon une énigme. Rowe admettait lui-même qu'un tel croyant peut être raisonnable.",
+  "raison": "Rowe n'y voit pas une preuve, mais un indice : l'abrégé vient de dire « improbable ». Son athéisme « amical » mérite d'être dit.",
+  "source": "Cours 42, 42/01.txt (« un athéisme “amical” »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le Dieu caché », Mère Teresa",
+  "avant": "sans sentir la présence de Dieu.</p>",
+  "apres": "sans sentir la présence de Dieu. Eux croyaient encore ; Schellenberg pense à ceux qui n'y arrivent pas.</p>",
+  "raison": "Le prophète, le psaume et Mère Teresa sont des croyants : ces exemples ne touchent pas l'argument, qui parle d'incroyants sincères. L'honnêteté demande de le dire.",
+  "source": "Cours 102, leçon 10, 102/03.txt (les trois formes du silence, distinguées)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le Dieu caché », réponse, Pascal",
+  "avant": "plutôt que pour lui. Pascal disait qu'il y a assez de lumière pour ceux qui ne désirent que de voir, et assez d'obscurité pour ceux qui ont une disposition contraire.</p>",
+  "apres": "plutôt que pour lui. Schellenberg réplique que cette liberté peut grandir dans une amitié avec Dieu déjà commencée. Le débat reste ouvert.</p>",
+  "raison": "La réplique de l'adversaire et le degré de force manquaient (le cours dit « l'argument reste discuté entre philosophes »). La phrase de Pascal suppose que celui qui ne voit pas est mal disposé ; l'encadré devait aussitôt la corriger. Pascal est déjà dans l'abrégé 102.",
+  "source": "Stanford Encyclopedia of Philosophy, « Hiddenness of God » ; cours 102, 102/03.txt l. 1097",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Le Dieu caché », encadré Attention, début",
+  "avant": "Cette phrase ne permet pas de dire à Claire",
+  "apres": "Rien de cela ne permet de dire à Claire",
+  "raison": "Accord avec la correction précédente.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exemple de Flew",
+  "avant": "a déclaré en 2004 qu'il croyait à un Dieu créateur. Il disait avoir suivi l'argument où il mène. Il n'est jamais devenu chrétien.",
+  "apres": "a déclaré en 2004 qu'il croyait à un Dieu créateur, sans devenir chrétien.",
+  "raison": "Coupe.",
+  "source": "Cours 20, leçon 13",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, exemple de Flew, fin",
+  "avant": "Son nom ne prouve rien. Son chemin montre que la raison peut mener au seuil de la foi, que Dieu seul fait franchir.",
+  "apres": "Son nom ne prouve rien, et l'une de ses raisons était fragile : la science n'explique pas encore l'origine de la vie. Son chemin rappelle que la question reste ouverte.",
+  "raison": "On ne peut pas dire que son nom ne prouve rien et que son chemin « montre » quelque chose. Et la leçon 2 interdit l'argument dont Flew s'est servi : il faut le dire.",
+  "source": "Cours 20, leçon 13, 20.txt l. 1171 ; diagramme (« la plus fragile de ses raisons »)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Ce que chacun affirme »",
+  "avant": "un nourrisson est athée, et une pierre aussi : le mot",
+  "apres": "un nourrisson est athée : le mot",
+  "raison": "Flew parle de personnes : la pierre est une caricature, et l'abrégé vient d'écrire « quiconque ».",
+  "source": "Leçon 1 elle-même",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, encadré sur l'origine de la vie (coupe)",
+  "avant": " Si l'on découvre un jour comment la vie est née de la matière, la question demeurera : d'où viennent une matière et des lois capables de cela ?</p></attention>",
+  "apres": "</p></attention>",
+  "raison": "Coupe : la même question est dans les abrégés 09 et 102, et le corrigé 3 dit déjà que la foi n'a rien à perdre.",
+  "source": "Abrégé 09, l. 154 ; abrégé 102, l. 173-177",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Peut-on se fier à sa raison ? », Darwin (coupe)",
+  "avant": " Darwin avouait en 1881 un doute de ce genre.</p>",
+  "apres": "</p>",
+  "raison": "Coupe. Dans cette lettre, Darwin doute de sa propre conviction que l'univers n'est pas l'effet du hasard : l'exemple se retourne contre celui qui le cite.",
+  "source": "Lettre à William Graham, 3 juillet 1881 ; le cours 19 (l. 749) ne donne pas ce contexte",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, encadré Attention, Anscombe (coupe)",
+  "avant": " Lewis l'avait d'abord mal formulé ; une philosophe catholique, Elizabeth Anscombe, l'a critiqué en 1948, et il a récrit son chapitre.</p></attention>",
+  "apres": "</p></attention>",
+  "raison": "Coupe : histoire d'un livre, que le cours raconte.",
+  "source": "Cours 19, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 2 (coupe)",
+  "avant": "une pensée peut avoir une cause naturelle et être vraie ; c'est ce qu'Anscombe a fait voir à Lewis. Ensuite",
+  "apres": "une pensée peut avoir une cause naturelle et être vraie. Ensuite",
+  "raison": "Suite de la coupe précédente.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, liberté, physique quantique (coupe)",
+  "avant": "<p>On n'invoque pas ici la physique quantique : un choix au hasard n'est pas plus libre qu'un choix forcé. Pour la foi,",
+  "apres": "<p>Pour la foi,",
+  "raison": "Coupe : le paragraphe sur Harris vient de dire que le hasard ne rend pas libre.",
+  "source": "Leçon 3 elle-même",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le sens d'une vie » (coupe)",
+  "avant": " Mais il ajoute que Dieu a mis dans le cœur des hommes {Ecclésiaste 3:11|le sens de l’éternité}. La foi reçoit",
+  "apres": " La foi reçoit",
+  "raison": "Coupe : second verset du même livre ; le premier suffit.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Que croyez-vous ? », la phrase de Harris (coupe)",
+  "avant": "<p>Harris a écrit qu'il peut être moral de tuer des gens à cause de certaines croyances. Il pensait à des fanatiques prêts à passer à l'acte, et il a protesté contre les lectures abusives de sa phrase. Même ainsi comprise, elle est dangereuse : on arrête un homme pour ce qu'il fait ou s'apprête à faire. Dès qu'un pouvoir trie les croyances, il refait ce que Harris reproche à l'Inquisition. L'Église, dont les tribunaux l'avaient fait, enseigne",
+  "apres": "<p>Harris a raison aussi de vouloir que toute croyance puisse être critiquée. Mais on arrête un homme pour ce qu'il fait ou s'apprête à faire, et non pour ce qu'il croit. L'Église, dont les tribunaux avaient jugé des croyances, enseigne",
+  "raison": "Coupe de soixante mots. Une phrase isolée, que son auteur dit mal lue, demande un paragraphe de précautions et ferait croire à un athée qu'on cherche à le salir. L'enseignement du concile reste.",
+  "source": "Cours 20, leçon 5 (garde le détail) ; Dignitatis humanae 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, L'essentiel (coupe)",
+  "avant": "<li>Le sophisme du vrai Écossais exclut d'un groupe tous ceux qui dérangent la thèse.</li>\n",
+  "apres": "",
+  "raison": "Coupe : même définition cinq lignes plus bas, dans les mots clés.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, corrigé 1 (coupe)",
+  "avant": " L'arrêt de l'étudiante suspend, à cet endroit, la recherche des raisons dont elle vit au laboratoire. C'est un choix de philosophie, que la physique n'impose pas.",
+  "apres": " Son choix est une philosophie, que la physique n'impose pas.",
+  "raison": "Coupe : redit la partie.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Des États sans Dieu », encadré (coupe)",
+  "avant": "Répondre au bûcher par le Goulag n'excuse rien, et faire d'un athée",
+  "apres": "Faire d'un athée",
+  "raison": "Coupe : redit la phrase précédente ; l'exercice 3 y revient.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, commencer (coupe)",
+  "avant": "écrit le philosophe athée André Comte-Sponville. Il avait été catholique jusque vers dix-huit ans.",
+  "apres": "écrit André Comte-Sponville, catholique jusque vers dix-huit ans.",
+  "raison": "Coupe : il est présenté à la leçon 1.",
+  "source": "Cours 20, l. 942",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Une soirée avec Claire » (coupe)",
+  "avant": "On concède ensuite ce qui est vrai, et ce n'est pas peu. Puis on choisit",
+  "apres": "On concède ensuite ce qui est vrai. Puis on choisit",
+  "raison": "Coupe.",
+  "source": "",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 2 (coupe)",
+  "avant": " S'il veut discuter, on ajoute que l'amour peut avoir des motifs d'attendre, et que Dieu peut agir dans une vie sans y être encore reconnu. Mieux vaut souvent lui demander d'abord de raconter.",
+  "apres": " S'il veut discuter, on ajoute que l'amour peut avoir des motifs d'attendre. Mieux vaut souvent lui demander d'abord de raconter.",
+  "raison": "Coupe.",
+  "source": "",
+  "gravite": "léger"
+ }
+]
