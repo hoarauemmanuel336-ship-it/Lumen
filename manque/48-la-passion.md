@@ -20,3 +20,10 @@ Entre parenthèses, le cours et la leçon. La matière demande dix leçons : la 
 - La localisation du Golgotha, la troisième et la sixième heure en détail, Thallus et Phlégon, les reliques (tunique, colonne, couronne).
 - L'histoire de la dévotion aux sept paroles, Haydn, l'histoire du chemin de croix station par station.
 - Le détail des votes et des rédactions de Nostra aetate, l'oraison de 2008, le plan des Notes de 1985.
+
+## Relecture
+- Aucune faute de sens. Points signalés (Trente, transsubstantiation, sacerdoce, deux volontés, cri d'abandon, descente aux enfers, Nostra aetate, Vendredi saint, degrés de faute selon saint Thomas, dates de l'antijudaïsme) comparés aux cours : justes.
+- Éclairci : leçon 2, le « malheur » de la nuit de la Pâque est nommé (la mort des premiers-nés, Exode 12) ; leçon 8, « bon larron » est présenté dans le texte avant l'adage et le mot clé.
+- Ajouté : l'encadré « à retenir » qui manquait aux leçons 3 et 6.
+- Corrections des cours (48.txt) : « Sanhédrin » et « Apôtres » partout, aucune erreur revenue.
+- À trancher : rien.

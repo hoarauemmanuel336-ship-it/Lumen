@@ -26,3 +26,11 @@
 - Lévirat, structure des catéchèses, récits sacerdotal et yahviste : exégèse.
 - Détail des procédures de Vos estis lux mundi, juges et avocats devant le divorce, dubia et diocèses un par un : cas particuliers.
 - Détail des méthodes de régulation des naissances : une initiation dit qu'elles existent, comment elles raisonnent et ce qu'elles demandent.
+
+## Relecture
+- Corrigé : leçon 6, ce que saint Augustin tenait pour une faute légère est dit exactement (88/06, leçon 7), au lieu de « plus sévère que l'Église ne l'est aujourd'hui ».
+- Ajouté : leçon 6, les trois biens du mariage (enfants, fidélité, sacrement), que le diagramme montre et que l'on entend partout (88/06, leçon 8), avec le mot clé.
+- Points signalés, comparés aux cours : changement de sexe et réponse de 2023, Humanae vitae, césariennes, abus et loi de 2019, séminaire, Fiducia supplicans, divorcés remariés. Rien à reprendre.
+- Corrections des cours (88.txt) : aucune erreur revenue.
+- Leçon 6 : la note Una caro (2025) est citée alors que les cours du thème 88 n'en parlent pas ; vérifiée dans relecture-88.md, laissée.
+- À trancher : rien.

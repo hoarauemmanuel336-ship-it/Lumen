@@ -23,3 +23,22 @@ La paire couvre trois cours (5, 6 et 7 du thème 65), trente-cinq leçons, et te
 - La lettre *Paschalis sollemnitatis* (cours 5, l. 10) : ses règles sont dites à leur place, le document lui-même intéresse ceux qui préparent.
 - Les usages byzantins ; les prières latines de la Vigile et leurs traductions ; le texte entier de la séquence.
 - La communion des saints, l'initiation et la confirmation pour elles-mêmes : d'autres initiations en traitent.
+
+## Ajouté à la reprise (second agent)
+- Leçon 1 : pourquoi la nuit de Pâques avait glissé au matin (cours 7, l. 2) ; la date des orthodoxes (cours 8, l. 4) ; la réponse à la question d'ouverture.
+- Leçon 2 : « synoptiques » expliqué dans le texte, le rouge, pas de baptême du lundi au jeudi (cours 5, l. 2, 4, 5).
+- Leçon 3 : où chacun reçoit le chrême (cours 5, l. 8).
+- Leçon 4 : « les aima jusqu'au bout » (cours 6, l. 4), crécelles (cours 7, l. 8), croix voilées (cours 5, l. 2 ; 6, l. 5).
+- Leçon 5 : l'écart entre Jean et les trois autres sur la date de la Cène (thème 13, cours 11), les funérailles, le mal qu'a fait la lecture antijuive des reproches (cours 6, l. 6, 10).
+- Leçon 6 : le viatique, 1 Pierre 3:19 (cours 6, l. 12).
+- Leçon 7 : le cierge aux baptêmes et aux funérailles, le péché « nécessaire », le mot lucifer, l'obligation (cours 7, l. 1, 4, 6).
+- Leçon 8 : appel décisif, scrutins, octave (cours 7, l. 10, 12).
+- Bilan : « Relire un programme », qui fait entrer la leçon 9.
+
+## Relecture
+Lue en entier et comparée aux cours 65/05, 06, 07 (et 04 pour le jeûne, 08 pour la date de Pâques), au diagramme et au plan : citations liturgiques et conciliaires, dates (416, 1955, 1959, 1969, 1970, 2001, 2008, 2016), usages des huiles, règles du vendredi, du samedi et de la Vigile, prière pour les Juifs. Aucune erreur de corrections-par-cours/65.txt n'est revenue.
+Corrigé :
+- L7 : l'Exsultet est cité mot pour mot (« qui a mérité d'avoir un tel et si grand Rédempteur »).
+- L7 : la phrase sur l'obligation laissait croire que l'on n'est tenu à aucune messe à Pâques. Elle dit maintenant que la messe de la nuit est celle de Pâques, et que celui qui ne peut veiller vient à la messe le lendemain.
+Points signalés, vérifiés et laissés : 1 Pierre 3:19 (cours 6, l. 12), péché « nécessaire » et lucifer (cours 7, l. 6), histoire de la prière pour les Juifs (cours 6, l. 8), Directoire de 2001 (cours 5, l. 11), âges du jeûne (cours 4). L'écart entre Jean et les synoptiques sur la date de la Cène vient du thème 13, cours 11 : il s'accorde avec le thème 49, cours 1, leçon 6.
+À trancher : rien.

@@ -36,3 +36,11 @@ La paire couvre six cours (77 leçons) ; l'initiation les tenait en six leçons.
 - Le plan de la Montée du Carmel et de la Nuit obscure, les six sortes de biens, le Cantique spirituel et la Vive Flamme strophe par strophe : lecture suivie des œuvres.
 - Le recueillement infus, le vol de l'esprit et les autres grâces des sixièmes demeures une par une ; le nom de chacune n'aide pas à entrer dans le livre.
 - Les dossiers de lévitation, d'inédie et de bilocation, les six conclusions des Normes de 2024 une par une, et le cas de sainte Faustine.
+
+## Relecture
+
+- Aucune faute de sens trouvée ; toutes les citations comparées mot pour mot aux cours ; aucune erreur connue des cours (pas de fichier 96, thèmes voisins 95 et 97 vérifiés).
+- Ajouté : la blessure d'amour et la conclusion des fiançailles (l. 9, sixièmes demeures), l'oubli de soi (l. 9, septièmes demeures), les dons au nombre de sept (l. 3).
+- Mots clés qui n'étaient pas nommés dans le corps, maintenant enseignés : vertus théologales et union transformante (l. 7), Château intérieur (l. 8), discernement et révélation privée (l. 11).
+- L'essentiel de la l. 4 redisait deux fois la définition de la contemplation : repris.
+- Rien à trancher.

@@ -20,3 +20,10 @@ De 6 leçons à 12. Les textes clairs de l'ancienne version sont repris, déplac
 - Vies détaillées de Syméon, Palamas, Païssi ; kollyvades ; messalianisme face à Syméon : histoire détaillée.
 - Sept repères du désert (Isaïe et Jean le Baptiste à peine ou pas nommés), miracles de Benoît, Colomban, coutumiers, copatrons de l'Europe.
 - Histoire des ordres (branches, réformes, docteurs), instituts séculiers, critères de Christifideles laici cités un à un.
+
+## Relecture
+Comparé aux cours 97/01 à 05, au diagramme, au plan de la paire et à `corrections-par-cours/97.txt` (aucune erreur revenue : Macaire évêque et Nicodème moine, « Synclétique »).
+- Corrigé : L10, ermites du Carmel « au début du XIIIe siècle » (la date de leur règle) alors que L12 dit « fin du XIIe » (installation) : fin du XIIe partout. L9, Scholastique : le refus de Benoît était inexplicable, le motif et le lieu sont dits. L10, horaire et psautier donnés comme actuels : attribués à la Règle, avec la répartition d'aujourd'hui ; « un verset de psaume » à la profession. L11, Élisée demande une double part.
+- Ajouté : L1, le mot « moine » (grec monachos). L5, ce qu'est la chasteté.
+- Exercices qui n'éprouvaient pas tout leur objectif : L2 (le démon), L7 (formation de la prière de Jésus), L9 (le monastère, école), L10 (diffusion de la Règle).
+- À trancher : rien.

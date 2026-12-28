@@ -49,3 +49,13 @@ Ajouté :
 - Exercices : leçon 4, ex. 2 (la réaction de Constantinople) ; leçon 8, ex. 3 (les causes du déclin), pour que chaque objectif soit éprouvé.
 Laissé : le sac de Rome en 410 ouvre le diagramme, mais il est raconté dans l'autre initiation du thème (la conversion des peuples et l'islam).
 À trancher : rien.
+
+## Relecture (reprise en entier)
+Tout relu contre les cours 01 (leçons 3, 10 à 12), 05 à 08, 30/01, le plan, le diagramme et les corrections : aucune erreur corrigée n'est revenue ; citations conformes.
+Fautes de sens corrigées :
+- Leçon 2 : la rupture avec Byzance était attribuée au seul abandon de l'Italie ; les historiens combinent cette cause et la querelle des images.
+- Leçon 8 : « tous » les moines de la famille étaient dits moines de Cluny (vrai des prieurés) ; « chacun » des abbés préparait son successeur (c'est un usage qui s'établit) ; Pierre le Vénérable a écrit un traité contre l'islam, ce que le texte taisait.
+- Leçon 9 : la confirmation réservée à l'évêque était dite au présent ; le reproche des missionnaires visait la confirmation, non tous les sacrements ; le concile de 869-870 n'est compté œcuménique que depuis la fin du XIe siècle.
+Ajouté : le roi que servait Valla (leçon 3) ; la mort de Benoît, patron de l'Europe (leçon 6) ; ce que veut dire l'infaillibilité (leçons 7 et 9) ; les Églises d'Orient unies à Rome disent le Credo sans l'ajout (leçon 10).
+Exercices complétés pour éprouver tout l'objectif : leçon 6, ex. 2 (l'abbé) ; leçon 10, ex. 2 (la réponse de l'Église) ; leçon 11, ex. 2 (le reproche fait aux prêtres mariés).
+À trancher : rien.

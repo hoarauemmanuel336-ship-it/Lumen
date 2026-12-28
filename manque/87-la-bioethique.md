@@ -31,3 +31,17 @@ Sept leçons au départ, douze maintenant. Tout ce qui est listé plus haut est 
 - La répartition des greffes par pays, les traités, Istanbul, les lois française et anglaise : droit.
 - La Charte des personnels de santé et les quatre sens de la dignité dans Dignitas infinita : détail des documents.
 - La note Antiqua et nova sur l'intelligence artificielle : hors du sujet de la paire.
+
+## Relecture
+Corrigé :
+- Leçon 4 : l'exemple de l'enfant né d'un viol est retiré (texte et corrigé). À sa place, des époux que la guerre a réunis : leurs enfants sont un bien, la guerre reste un mal. Le vrai argument, le droit de l'enfant à une origine digne, est maintenant dit en clair. L'exemple du viol n'est plus nulle part.
+- Leçon 4 : la femme atteinte d'un cancer. *Dignitas personae* ne traite pas son cas (cours 2, leçon 9) ; la nuance manquait.
+- Leçon 5 : la loi française de 2021 vaut pour les enfants conçus depuis ; le pape François a « souhaité » l'interdiction universelle de la GPA.
+- Leçon 10 : informer les proches d'une décision prise n'est pas obtenir leur accord (cours 6, leçon 3).
+- Leçon 11 : « L'Église connaît ces objections » n'était pas dans le cours ; retiré.
+- Leçon 12 : la demande de mort est « le plus souvent » (et non « presque toujours ») un appel à l'aide.
+- `corrections-par-cours/87.txt` : aucune des erreurs corrigées n'est revenue.
+Ajouté :
+- Leçon 2 : l'âme des jumeaux. Leçon 12 : le suicide assisté, « l'aide médicale à mourir », l'acharnement thérapeutique.
+- Exercices pour des objectifs qui n'étaient pas vérifiés : l'annonce d'un handicap (leçon 6), le clonage « thérapeutique » (leçon 9), le choix du sexe (dans l'exercice 3 de la leçon 7).
+À trancher : la phrase du pape Léon XIV du 9 janvier 2026 (leçon 5) n'est dans aucun cours ; confirmée par la presse, pas relue sur vatican.va.

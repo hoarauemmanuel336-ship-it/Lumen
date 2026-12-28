@@ -22,3 +22,11 @@
 - Les trois formes de justice, les structures de péché, l'histoire de la doctrine sociale.
 - Les strophes des Impropères, le Tashlikh, le Targum, les différences mot à mot entre Michée et Matthieu.
 - La querelle de la courge et du lierre, les marbres et mosaïques de Jonas, la comparaison avec Élie.
+
+## Relecture
+
+- Faute de sens corrigée (l. 3) : la lecture de la Croix comme jugement porté par le Christ était attribuée aux Pères. Les Pères rapprochent seulement les ténèbres de midi (Irénée, cours 11, leçon 8) ; le reste est la lecture de l'Église, et le cours dit « librement et par amour », que le texte et le corrigé avaient perdu.
+- Attribution corrigée (l. 5) : Benoît XVI voit dans Osée 11 une annonce voilée de la Croix ; « Dieu prend sur lui ce que méritait le péché » est du cours, et non du pape (cours 12, leçon 8).
+- Ajouté (l. 6) : la date discutée des chapitres 4 à 7 de Michée (cours 13, leçon 3). Ajouté (l. 3) : un exercice propre à la hutte de David, qui partageait celui du jour du Seigneur.
+- Aucune des erreurs de `corrections-par-cours/17.txt` n'est revenue ; citations comparées aux cours.
+- Rien à trancher.

@@ -26,3 +26,12 @@ Six leçons au départ, onze maintenant. L'ancienne leçon 1 (tout le cours 1 en
 - Le jubilé de 1343, les deux bulles Unigenitus, la réforme de Paul VI : histoire des indulgences.
 - Les cinq propositions de Jansénius une à une, Quesnel, Valence et Tusey, Bèze, Westminster, Amyraut : histoire détaillée. La double prédestination chez Calvin : sa pensée sur l'étendue de la croix est discutée, le cours l'explique.
 - Union hypostatique et union de Gaudium et spes 22, Rahner, volontés antécédente et conséquente : l'idée est dite sans les mots.
+
+## Relecture
+Lue en entier et comparée aux cours 49/01 à 49/05, au diagramme et au plan : citations mot pour mot, dates (529, 853, 1098, 1547, 1562, 1607, 1653, 1690, 543 et 553), numéros du Catéchisme, degrés d'autorité, présentation de Calvin, de Luther et de Balthasar. Aucune erreur de corrections-par-cours/49.txt n'est revenue. Aucune faute de sens trouvée.
+Corrigé :
+- L3 : la position propre de Luther sur la messe (une promesse reçue dans la foi) est dite avant l'objection tirée des Hébreux (cours 1, l. 12).
+- L9 : une indulgence est partielle ou plénière (cours 4, l. 8).
+- Bilan : « Dire la croix à un ami » renvoie aussi à la leçon 6, dont le corrigé reprend la réparation.
+Les deux exemples sans source (le collègue calomnié, le grand-père) sont justes et restent.
+À trancher : rien.

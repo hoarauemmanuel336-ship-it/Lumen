@@ -30,3 +30,15 @@ Texte approuvé par Emmanuel : ses passages restent mot pour mot, les ajouts s'i
 - La profession de foi des vaudois, le Catéchisme romain, Pie XII, les auteurs du débat de 2018 : le débat lui-même est déjà dans le texte approuvé.
 - Vitoria, Suárez, la Paix de Dieu ; la lettre des évêques sur la dissuasion ; l'eugénisme, l'histoire de la recherche médicale.
 - Les distinctions fines du scandale (direct, indirect, diabolique), Jéroboam, Antioche.
+
+## Relecture
+Corrigé :
+- Leçon 4 : le prêtre tué par les donatistes est « un prêtre catholique » (cours 8.3), et non un prêtre de saint Augustin ; la troisième lecture du mot « inadmissible », celle des théologiens qui tiennent le principe pour irréformable, manquait (8.12).
+- Leçon 9 : on ne peut pas seulement refuser une guerre injuste, nul ne peut prendre part à celle qui l'est manifestement (9.14) ; Hiroshima : « à des fins de guerre » (9.13).
+- Leçon 6 : le prêtre reste près du malade qui demande la mort, mais n'assiste pas à l'acte (4.11).
+- Leçon 5 : après un viol, les évêques refusent le produit qui viserait l'implantation (3.2) ; l'excommunication touche aussi ceux qui pratiquent l'avortement et les complices nécessaires (3.9) ; l'enseignement est définitif (3.8).
+- Leçon 8 : conditions de la petite part de cendres (6.13) ; quand le scandale est grave (7.2) ; le consentement ne suffit pas (6.7) ; l'ivresse habituelle est une faute « grave » (6.4).
+Ajouté : grossesse extra-utérine (3.10), parents après une fausse couche (3.1), don d'un rein (6.11), commerce des armes (9.13).
+Exercices : leçon 9, le deuxième vérifie aussi la position des derniers papes ; leçon 3, le cas de l'accident est nommé.
+Liste des corrections du cours 86 : aucune des erreurs n'est revenue.
+À trancher par Emmanuel : le passage de 5 à 9 leçons du texte qu'il avait approuvé. Deux mots de ce texte ont changé (leçon 5, « ont refusé l'avortement » ; leçon 3, corrigé du premier exercice).

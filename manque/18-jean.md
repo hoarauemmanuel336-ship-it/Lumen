@@ -29,3 +29,11 @@ Tout vient du cours 18/06 (29 leçons). Entre parenthèses, la leçon du cours.
 - L'argument du psaume 82, le verset 4 du chapitre 5, le lieu de 7:53-8:11 dans les manuscrits, « il le fit asseoir » : points de détail.
 - Les 153 poissons selon Jérôme et Augustin : le sens d'ensemble est gardé.
 - Les trois Marie, la fête de Marie Madeleine, l'histoire des fêtes et des hymnes.
+
+## Relecture
+Lu en entier, avec le diagramme ; ajouts, citations (Irénée, Clément, Augustin, Léon, Jérôme, Cyprien), dates et degrés de certitude comparés au cours 18/06. Aucune des erreurs de `corrections-par-cours/18.txt` n'est revenue (début de Marc, foi et communion, « signe suprême » réservé à la mort et à la Résurrection, « le Père est plus grand que moi »).
+Aucune faute de sens trouvée. Ajouté :
+- Leçon 10 : Jean 5:14, « Ne pèche plus, pour qu'il ne t'arrive rien de pire », qui semble contredire « Ni lui ni ses parents n'ont péché » (cours, leçon 15).
+- Leçon 12 : le parfum de Béthanie et l'entrée à Jérusalem, entre Lazare et les Grecs ; le récit sautait du conseil de Caïphe à l'arrivée des Grecs (Jean 12:1-15, lu dans la Chérubin ; cours, leçon 5).
+- Leçon 16 : Vatican I s'appuie sur « Fais paître mes brebis » et la charge passe aux successeurs de Pierre (cours, leçon 24) ; Marie Madeleine n'est pas dite la pécheresse de Luc ni Marie de Béthanie (cours, leçon 23).
+Rien à trancher. L'erreur légère du cours, leçon 23 (« presque la première parole de Jésus »), reste notée dans `clair/18-jean.erreurs.md`.

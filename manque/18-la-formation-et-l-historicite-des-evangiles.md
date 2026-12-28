@@ -23,3 +23,10 @@ Trois cours (18/01, quinze leçons ; 18/02, quinze ; 18/07, douze) tenaient en c
 - Le classement des formes de Dibelius et de Bultmann, Heidegger en détail, la troisième quête et ses auteurs : histoire de la recherche.
 - La crise romaine de 1960-1962 et le détail des réponses de 1911 : histoire de l'exégèse ; le sens et l'autorité des réponses sont dits.
 - Les grands papyrus et codex un à un, la barque du lac, Caïphe, la maison de Capharnaüm, le puits de Jacob : exemples en plus d'un point déjà montré.
+
+## Relecture
+Comparé aux cours 18/01, 02 et 07, au plan, au diagramme et à `corrections-par-cours/18.txt` (aucune erreur revenue : trois places possibles pour Marc, manuscrit de Tacite « plus de sept siècles », Marc qui commence au Baptiste). Les citations de Sérapion et de Josèphe sont celles du cours.
+- Aucune faute de sens trouvée dans les ajouts.
+- Ajouté : L9, « Jacques, frère de Jésus » (Josèphe) arrivait sans explication ; le sens large de « frère » et la virginité de Marie sont dits.
+- Exercices qui n'éprouvaient pas tout leur objectif : L4 (la part de l'Esprit Saint), L10 (la réponse à Bultmann) ; L3, le « Je sais » sur la date et le genre renvoie aussi à l'exercice 3.
+- À trancher : rien.

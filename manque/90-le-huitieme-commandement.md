@@ -25,3 +25,12 @@ La paire couvre tout le thème : six cours, soixante-huit leçons. L'initiation 
 - L'histoire des textes romains sur les médias (Vigilanti cura, Miranda prorsus, Aetatis novae), le plan pastoral, les thèmes annuels des Journées mondiales.
 - Les transcendantaux, la définition grecque de l'art, l'histoire de l'art chrétien, les encadrements juridiques de l'art sacré.
 - L'histoire des martyrologes, la critique hagiographique, l'offrande de la vie.
+
+## Relecture
+Lu en entier ; ajouts, citations (Polycarpe, Blandine, Paul VI, Claudel, Augustin, Firmus), dates et numéros du Catéchisme comparés aux six cours ; l'erreur de `corrections-par-cours/90.txt` (for interne) est absente, l'exception est dite justement en leçon 8.
+Aucune faute de sens trouvée. Ajouté :
+- Leçon 1 : la duplicité, que le Catéchisme (n. 2468) et le diagramme nomment (cours 1, leçon 4).
+- Leçon 5 : la diffamation, mot que tout le monde entend, distinguée de la médisance et de la calomnie (cours 5, leçon 3 ; n. 2497).
+- Leçon 12 : « La beauté sauvera le monde », avec le sens que lui donne Jean-Paul II (cours 6, leçon 9).
+Vérifié sans rien changer : le mensonge qui sauverait un innocent (leçon 4), la demande de pardon de Paul VI (« Pardonnez-nous ! », cours 6, leçon 8), l'exercice du sacristain (leçon 8).
+Rien à trancher.

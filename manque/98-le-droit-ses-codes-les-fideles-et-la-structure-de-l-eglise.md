@@ -28,3 +28,14 @@ Six leçons au départ pour huit cours ; dix maintenant. Plan :
 - Vœux solennels et simples, transfert d'un institut à l'autre, procédure complète du renvoi, administration des biens : la leçon 10 dit ce qui protège la personne et laisse la procédure.
 
 Aucune erreur de fond trouvée dans les cours.
+
+## Relecture
+Comparée aux cours 98/01 à 98/08 : citations mot pour mot, canons, dates, conditions. Aucune erreur de corrections-par-cours/98.txt n'est revenue, sauf la majuscule d'« Apôtres » (visite ad limina), remise.
+Corrigé :
+- L3 : la Didachè prévoit une autre eau avant l'eau versée ; le recueil de Grégoire IX est le premier grand recueil officiel, et non le premier recueil des papes ; Elvire ne refuse la communion au mourant que pour certaines fautes graves ; ce que l'acte formel changeait (2009) dit précisément ; fondement de la primauté ajouté ; l'exercice 1 éprouve toute la chaîne, de la Didachè au Code.
+- L4 : l'exercice 2 fait définir l'Église de droit propre.
+- L6 : l'homélie a sa raison propre (liturgie, canon 767), elle n'entrait pas dans la règle donnée ; ordination des femmes : ce que dit le Code et ce que l'Église enseigne sur le sacerdoce sont distingués ; même précision en L7 pour la lettre de 1994.
+- L8 : siège vacant : le collège des consulteurs élit l'administrateur même quand un auxiliaire gouverne.
+- L9 : ajout sur les biens en France (associations diocésaines, communes) ; l'exercice 2 éprouve la charge du curé.
+- L10 : sainte Louise de Marillac nommée avec saint Vincent de Paul.
+À trancher : rien. Faits datés à surveiller : conseil pastoral diocésain (demande de 2024), dicastères, statuts de l'Opus Dei.

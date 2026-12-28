@@ -30,3 +30,15 @@ Une image d'un mot est-elle une parabole ? Les explications viennent-elles de J�
 - La répartition du cent, du soixante et du trente selon les Pères (07), les heures de la vigne selon les Pères (08) : applications spirituelles, non un sens imposé.
 - La parabole des mines (09), la lecture des nombres des corbeilles (11) : variantes et hypothèse.
 - Les fouilles de Bethzatha et le verset de l'ange (12) : archéologie et critique du texte.
+
+## Relecture
+Corrigé :
+- Leçon 12 : l'onction des malades donne le pardon des péchés si le malade n'a pas pu le recevoir dans la confession ; la condition manquait dans les mots clés.
+- Leçon 2 : la limite de Jülicher (« on ne crucifie pas un homme pour des maximes ») dite en clair.
+- Leçon 15 : le nom divin « je suis », expliqué deux fois en deux leçons, ne l'est plus qu'à la leçon 14.
+- `corrections-par-cours/47.txt` : aucune des erreurs n'est revenue (« royaume des Cieux » partout ; l'impeccabilité du Christ, le divorce et Luc 6 ne sont pas dans cette paire).
+Ajouté :
+- Leçon 14 : l'homme de Gérasa envoyé aux siens, premier messager de Jésus chez les païens (cours 11, leçon 8, et diagramme).
+- Leçon 13 : le cri de Bartimée gardé dans le Kyrie eleison. Leçon 9 : « au soir de notre vie, nous serons jugés sur l'amour » (Catéchisme 1022) et le mot clé Enfer.
+- Exercices : le prodige trompeur (leçon 10) et le degré d'autorité (leçon 9), que les objectifs annonçaient sans qu'on les vérifie.
+À trancher : rien. Le chiffre de Lourdes (72 en 2025) est à tenir à jour.

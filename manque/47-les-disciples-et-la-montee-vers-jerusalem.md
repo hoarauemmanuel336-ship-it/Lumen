@@ -26,3 +26,14 @@
 - L'essence et les énergies en détail, Benedictus Deus : débat de théologiens, tenu en trois paragraphes.
 - Les quatre récits de l'entrée comparés, l'histoire de la procession, de l'hymne et du Sanctus : histoire détaillée.
 - Le discours de Matthieu 10 en entier et son verset 23 : une difficulté de spécialiste.
+
+## Relecture
+Corrigé :
+- Leçon 4 : la règle juive de l'envoyé (« comme lui-même ») garde son degré de certitude ; le cours dit que l'on discute de ce qui en existait au temps de Jésus (14.7).
+Ajouté :
+- Leçon 3 : l'appel après la pêche de Luc 5, « je suis un homme pécheur » (14.2) ; les trois moments où Jésus prend à part Pierre, Jacques et Jean (14.5) ; l'exercice 2 vérifie aussi les cercles autour de Jésus, que l'objectif demandait.
+- Leçon 9 : Pierre, premier des Douze à voir le Ressuscité, Luc 24:34 (15.2, 16.6).
+- Leçon 12 : pourquoi l'on dit « monter » à Jérusalem, et les chants des montées (18.1).
+Points signalés, comparés aux cours : Nicodème et le n. 1257, l'ordination, les « frères » de Jésus, Judas, les clés, l'infaillibilité, Palamas, les Juifs et le procès : justes. L'objection orthodoxe (l. 8) s'accorde avec les cours 103 et 105.
+Liste des corrections du cours 47 : aucune des erreurs n'est revenue.
+À trancher : le sous-titre finit encore par « en abrégé », comme celui du cinquième commandement.

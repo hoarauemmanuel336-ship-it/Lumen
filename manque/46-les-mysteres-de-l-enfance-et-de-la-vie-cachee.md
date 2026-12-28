@@ -25,3 +25,10 @@ Bilan : deux exercices de plus, numéros corrigés.
 - Les hypothèses astronomiques une à une, Macrobe, les itinéraires coptes étape par étape, les fouilles de Nazareth et Sepphoris.
 - La construction en miroir de Luc 2 et la liste entière des correspondances avec Pâques : la principale est donnée.
 - L'encyclique Laborem exercens en détail, la vie de Charles de Foucauld.
+
+## Relecture
+
+- Aucune faute de sens ; aucune des erreurs de `corrections-par-cours/46.txt` n'est revenue (indépendance de Matthieu et de Luc dite « la plupart des spécialistes », date du 25 décembre pesée, Osée et Matthieu 2:15 justes) ; citations comparées aux cours.
+- Ajouté : le nouvel Adam (l. 1), la réponse de Marie et la nouvelle Ève selon saint Irénée (l. 2, cours 1, leçon 5), les vingt mystères du Rosaire en quatre séries (l. 11).
+- Mots clés qui n'étaient pas nommés dans le corps : genre littéraire (l. 4), Sainte Famille (l. 9), Recouvrement au Temple et conscience filiale (l. 10).
+- Rien à trancher.

@@ -25,3 +25,12 @@ Cinq cours, soixante-trois leçons, serrés en six leçons. Le Sermon sur la mon
 - Weiss, Dodd, Jeremias, Reimarus, Kant, Ritschl, Harnack, théologies de la libération : histoire du débat ; l'initiation garde l'objection et la réponse.
 - Les écoles rabbiniques en détail, casuistique du serment, privilège paulin, canons ; correspondances d'Augustin entre Béatitudes, dons et demandes.
 - Les mots grecs et hébreux qui ne servent pas à comprendre.
+
+## Relecture
+Lu : l'initiation entière, le plan de la paire, le diagramme et les corrections du thème. Les cours eux-mêmes (01 à 05) ont été consultés par recherche, point par point (faits, citations, attributions, points de `relire.txt`), et non relus d'un bout à l'autre. Aucune erreur corrigée n'est revenue ; l'impossibilité de pécher est bien « proche de la foi » partout ; « royaume des Cieux » est bien écrit.
+Corrigé :
+- Leçon 14 : la lecture de l'« idéal impossible » était donnée comme celle de la tradition luthérienne sans dire que Luther lui-même lisait le Sermon comme une règle pour tout chrétien (cours 05, leçon 14).
+Ajouté :
+- Leçon 5 : le Christ est le Royaume en personne sans prendre la place du Père. Leçon 8 : les Béatitudes et le désir de bonheur (Catéchisme 1718). Leçon 10 : la géhenne. Leçon 14 : les œuvres, fruits de l'union au Christ, et leur mérite (cours 05, leçon 11).
+Exercices complétés pour éprouver tout l'objectif : leçon 1, ex. 1 (qui est Jean) ; leçon 8, ex. 1 (à qui parle le Sermon) ; leçon 10, ex. 1 (la réconciliation).
+Pas dans les cours 47 : le numéro 3919 (leçon 11), présent dès la mise en ligne ; laissé, à vérifier une fois.

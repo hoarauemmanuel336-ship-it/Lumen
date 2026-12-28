@@ -21,3 +21,9 @@ L'initiation tient en six leçons quarante-quatre leçons de cours : beaucoup de
 - Les biographes de François et leur critique, la bataille de Collestrada, les réformes de l'ordre et la querelle de la pauvreté sous Jean XXII, les règles successives du Tiers-Ordre : histoire détaillée.
 - Les écrits de François en liste, les autres livres d'Hildegarde, les manuscrits de Mechtilde, l'ordre de Vadstena.
 - La querelle de l'auteur de l'Imitation, ses éditions et ses traductions : la conclusion suffit.
+
+## Relecture
+- Corrigé : leçon 2 (essentiel et corrigé), sans la grâce l'homme ne parvient plus à vouloir le bien « comme il le doit » : la phrase disait qu'il ne pouvait plus le vouloir du tout. Leçon 9, ce qu'Angèle ne sait départager (être délivrée, ou que le Christ ait été crucifié pour elle), d'après 97/08. Bilan, exercice 1 : la leçon 12 manquait.
+- Ajouté, parce que le diagramme les montre et qu'on les entend partout : le docteur melliflu (leçon 4), Laudato si' et les Fioretti (leçon 7), le docteur séraphique (leçon 8), Brigitte et Catherine copatronnes de l'Europe (leçon 9).
+- Corrections des cours (97.txt) : aucune erreur revenue (aqueduc, Marguerite Porete).
+- À trancher : rien.

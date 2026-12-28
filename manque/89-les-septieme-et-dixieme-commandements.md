@@ -29,3 +29,9 @@ Introduction, prérequis et bilan refaits en conséquence.
 - Taparelli et ses « sociétés hypotactiques », Hayek : une phrase suffit.
 - La prescription, la compensation et les cas de coopération au tort : nommés, sans leurs cas particuliers.
 - La règle des trois R, les ordres rédempteurs, les saints des malades : nommés en passant ou laissés.
+
+## Relecture
+Comparé aux six cours, au plan, au diagramme et à `corrections-par-cours/89.txt`.
+- Corrigé : L15, « un seul commandement n'était pas dans la liste » de Jésus au jeune homme riche (faux : les premiers n'y sont pas non plus ; il a laissé de côté le dernier de ceux qui regardent le prochain, cours 6, l. 8). L7, la restitution de l'impôt fraudé donnée comme certaine : le cours 3, l. 3 en fait « l'opinion la plus sûre » (texte et corrigé). L3, L'essentiel bornait la nécessité extrême à la vie : « ou un bien aussi essentiel » (erreur de la liste des corrections, revenue à demi).
+- Ajouté : L4, celui à qui l'on extorque un billet pour obtenir son dû n'est pas un corrupteur (cours 2, l. 5).
+- À trancher : *Dilexi te* n. 5 et n. 115 (L11) était déjà en ligne ; le cours 91/05 porte le n. 5 et la défense de l'aumône, mais pas la phrase sur le travail attribuée au n. 115. À vérifier sur le texte du pape.

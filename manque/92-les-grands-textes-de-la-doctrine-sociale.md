@@ -29,3 +29,15 @@ L'initiation couvre dix cours (112 leçons) en six leçons. Plusieurs textes que
 - Mariage et culture dans Gaudium et spes : traités pour eux-mêmes ailleurs.
 - Trois justices de saint Thomas, justice sociale et légale : débat de théologiens.
 - Détail de Laudate Deum et des conférences sur le climat ; chapitres du Compendium un par un.
+
+## Relecture
+Lu en entier ; ajouts, citations, numéros, dates comparés aux dix cours ; erreurs de `corrections-par-cours/92.txt` (et 33, 86, 91, 93) absentes.
+Corrigé :
+- Leçon 9 : les trois causes de 1989 disent maintenant laquelle est « le facteur décisif » (droits du travail) et laquelle est « la cause véritable » (vide spirituel), comme Centesimus annus 23-24 (cours 7, leçon 10).
+- Leçon 9 : l'exemple ajouté sur les biens qui ne se vendent pas est remplacé par les mots de l'encyclique (n. 40).
+- Leçon 2 : Graves de communi re exclut tout sens politique de « démocratie chrétienne », et pas seulement un parti.
+- Leçon 5 : « signes des temps » : Matthieu 16:3 est cité et présenté, au lieu de la référence seule.
+- Leçon 7 : ce sont des stocks de nourriture que l'on détruit (cours 5, leçon 5), et non des récoltes.
+- Leçon 10 : « culture du déchet », expression que l'on entend partout, est nommée. Leçon 11 : les principes se tiennent ensemble (cours 10, leçon 5).
+- Leçon 8 et bilan : « adversaire », « glisse facilement vers un totalitarisme », au plus près des textes.
+Rien à trancher.
