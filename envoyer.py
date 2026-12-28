@@ -3,7 +3,7 @@
 import sys,os,glob,json,shutil,subprocess
 D='/home/claude/abreges/'; L='/home/claude/lumen'; nom=sys.argv[1]; W='/home/claude/env-'+nom
 sh=lambda *a,**k:subprocess.run(a,check=True,**k)
-sh('git','-C',L,'worktree','add','--detach','-f',W,'abreges'); E=[]
+sh('git','-C',L,'worktree','add','--detach','-f',W,'site-initiations'); E=[]
 SRC={'abrege':('abreges',lambda n:D+n),'cours':('cours',lambda n:D+'poses/cours/'+n),'diagramme':('diagrammes',lambda n:D+'poses/diagrammes/'+n)}
 LISTE=json.load(open(D+'envois.json'))
 for x in sys.argv[2:]:

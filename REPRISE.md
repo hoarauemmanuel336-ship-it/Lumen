@@ -15,7 +15,7 @@ Ce qu'Emmanuel a dit, et qui commande tout :
 - 32 agents au plus en même temps ; **rien sur le site ni au coffre sans son accord** (« dépose-le »).
 
 ## Les étapes, et où l'on en est
-**Au 28 déc. au soir (compte 2) : étapes 1 à 5 FAITES pour les 173 ; étape 6 faite (dossier `corr6/` : 58 corrections posées, relues, et ajouts aux cours Matthieu et Marc) ; étape 7 prête (branche `site-initiations` du compte 2, copie dans `corr6/site.patch`), captures à montrer à Emmanuel. Rien n'est au coffre ni sur `main` : on attend son « dépose-le », puis étape 8.**
+**Au 28 déc. 2026, 23 h 50 (compte 2) : étapes 1 à 8 FAITES. Les 173 initiations, 41 fichiers de cours et 5 diagrammes corrigés sont au coffre (repris et comparés : identiques), le site est déposé sur `main` et regardé en ligne. Reste l'étape 9 (textes récents de Rome) et les points à décider : `documentation/cours-a-corriger.md` du dépôt Lumen, main.**
 `python3 file.py etat` dit l'état de chaque initiation.
 1. **Clarté** (`CLARTE.md`, puis `VERIFCLAIR.md`) : lire comme un débutant, réécrire ce qui ne se comprend pas, faire vérifier. FAIT pour les 173 et posé dans les `.source.html` (détail dans `clair/`).
 2. **Compléter** (`MANQUE.md`) : comparer au diagramme et au plan des cours, remettre ce qui manque, jusqu'à des leçons entières. États `ouvert` → `completer…` → `complete`.
