@@ -68,3 +68,4 @@ posé : 23-l-afrique-et-alexandrie
 posé : 24-athanase-eusebe-cyrille-de-jerusalem-et-ephrem
 posé : 24-jean-chrysostome-et-cyrille-d-alexandrie
 posé : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
+posé : 25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue
