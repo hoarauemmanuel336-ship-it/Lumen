@@ -2,8 +2,7 @@
 # installer.sh : prépare /home/claude/abreges sur un nouvel espace de travail (voir REPRISE.md)
 set -e; A=/home/claude/abreges; cd $A; R=hoarauemmanuel336-ship-it/Lumen
 if [ ! -f cours/86/plan.txt ]; then
-  curl -fL -o /tmp/textes-des-cours.tar.xz https://github.com/$R/releases/download/donnees-initiations/textes-des-cours.tar.xz || gh release download donnees-initiations -R $R -p textes-des-cours.tar.xz -D /tmp --clobber
-  tar xJf /tmp/textes-des-cours.tar.xz
+  tar xJf textes-des-cours.tar.xz
 fi
 for s in cours-html humaniser bible; do
   if ! ls -d /root/.claude/skills/synced/*/$s >/dev/null 2>&1; then

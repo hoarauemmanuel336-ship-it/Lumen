@@ -35,9 +35,9 @@ git clone https://github.com/hoarauemmanuel336-ship-it/Lumen /home/claude/lumen
 git clone -b travail/initiations https://github.com/hoarauemmanuel336-ship-it/Lumen /home/claude/abreges
 bash /home/claude/abreges/installer.sh
 ```
-`installer.sh` télécharge les textes des cours et des diagrammes (version « donnees-initiations » du dépôt Lumen), retrouve les trois skills (cours-html, humaniser, bible) sur le compte ou dans relais-images (`ia/skills/`, à cloner dans `/home/claude/relais-images`), et vérifie que l'outil d'assemblage marche. Tous les chemins sont écrits pour `/home/claude/abreges`.
+`installer.sh` déplie les textes des cours et des diagrammes, corrigés (`textes-des-cours.tar.xz`, dans cette branche), retrouve les trois skills (cours-html, humaniser, bible) sur le compte ou dans relais-images (`ia/skills/`, à cloner dans `/home/claude/relais-images`), et vérifie que l'outil d'assemblage marche. Tous les chemins sont écrits pour `/home/claude/abreges`.
 
-Si la version « donnees-initiations » manque, les textes se refont : reprendre au coffre les cours et les diagrammes (`demander.sh`), puis `matiere.py` sur chaque fichier reçu et `planpaire.py` (la répartition des cours entre les paires est dans `parcours/diagrammes.json` et `documentation/diagrammes-videos.md`).
+Si cette archive manque, les textes se refont : reprendre au coffre les cours et les diagrammes (`demander.sh`), puis `matiere.py` sur chaque fichier reçu et `planpaire.py` (la répartition des cours entre les paires est dans `parcours/diagrammes.json` et `documentation/diagrammes-videos.md`).
 
 ## Sauvegarder
 `bash sauver-tout.sh` pousse tout le travail sur la branche `travail/initiations` (elle ne se fusionne jamais dans `main` et ne reconstruit pas le site). À faire souvent.
@@ -48,4 +48,4 @@ Si la version « donnees-initiations » manque, les textes se refont : reprendre
 - `manque/` : ce qui manquait, ce qui a été ajouté ou laissé aux cours ; `file.json`, la file.
 - `corr/`, `corrections-par-cours/` : les 1 300 corrections déjà faites aux cours et aux diagrammes, en ligne.
 - `CONSIGNE.md`, `RELECTURE.md`, `MISSION.md`, `CONTROLE.md` : les consignes de la première version. `SUIVI.md` : le journal.
-- L'étiquette `initiations-avant` marque la version en ligne aujourd'hui : `git diff initiations-avant -- NOM.source.html` montre tout ce qui a changé.
+- Le dépôt local `70a468b` marque la version en ligne aujourd'hui : `git diff 70a468b -- NOM.source.html` montre tout ce qui a changé.
