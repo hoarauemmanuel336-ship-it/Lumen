@@ -1,0 +1,236 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, le poids de la doctrine (l. 253)",
+  "avant": "<p>Aucun concile n'en a fait l'objet d'une définition à part. L'Église l'enseigne de manière constante et la tient pour une vérité de foi.</p>",
+  "apres": "<p>La virginité perpétuelle est donc un dogme : l'Église l'enseigne de manière constante comme révélée par Dieu. Aucun concile de toute l'Église n'en a pourtant fait l'objet d'une définition à part.</p>",
+  "raison": "L'abrégé définit le dogme comme « vérité que l'Église propose comme révélée par Dieu », puis évite le mot ici, ce qui laisse croire à un rang inférieur. Les abrégés 25 et 61 disent « dogme ». « Aucun concile » est aussi trop large : le Latran de 649, qui n'est pas œcuménique, y consacre un canon sous peine d'anathème.",
+  "source": "Cours 4, leçon 1 (« Le degré d'autorité ») et leçon 9 ; cours 61/05, l. 64 et 75 (« le dernier des quatre dogmes sur Marie ») ; abrégés 25 et 61 ; Catéchisme 88 et 499-501",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, définition (l. 246)",
+  "avant": "la vérité de foi selon laquelle Marie est restée vierge toute sa vie : avant,",
+  "apres": "le dogme selon lequel Marie est restée réellement vierge toute sa vie : avant,",
+  "raison": "Même accord. « Réellement » garde ce que disent le cours et le Catéchisme (n. 499) : un fait, qui touche aussi le corps, et non une image.",
+  "source": "Cours 4, leçon 1 (« Le degré d'autorité ») et leçon 9 ; cours 61/05, l. 64 et 75 (« le dernier des quatre dogmes sur Marie ») ; abrégés 25 et 61 ; Catéchisme 88 et 499-501",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, essentiel (l. 278)",
+  "avant": "La virginité perpétuelle de Marie est une vérité de foi : elle est restée",
+  "apres": "La virginité perpétuelle de Marie est un dogme : elle est restée",
+  "raison": "Même accord.",
+  "source": "Cours 4, leçon 1 (« Le degré d'autorité ») et leçon 9 ; cours 61/05, l. 64 et 75 (« le dernier des quatre dogmes sur Marie ») ; abrégés 25 et 61 ; Catéchisme 88 et 499-501",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, mots clés (l. 285)",
+  "avant": "<mot terme=\"Virginité perpétuelle\">Vérité de foi : Marie",
+  "apres": "<mot terme=\"Virginité perpétuelle\">Dogme : Marie",
+  "raison": "Même accord.",
+  "source": "Cours 4, leçon 1 (« Le degré d'autorité ») et leçon 9 ; cours 61/05, l. 64 et 75 (« le dernier des quatre dogmes sur Marie ») ; abrégés 25 et 61 ; Catéchisme 88 et 499-501",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, carte « Dans la naissance » (l. 249)",
+  "avant": "Marie a vraiment mis son fils au monde, et cette naissance a consacré sa virginité au lieu de l'enlever (",
+  "apres": "Marie a vraiment mis son fils au monde sans perdre son intégrité virginale : cette naissance l'a consacrée (",
+  "raison": "Le concile et le cours parlent de l'intégrité virginale. Sans ces mots, la phrase peut se réduire à « elle est restée donnée à Dieu », ce que le cours écarte.",
+  "source": "Lumen gentium 57 ; cours 4, leçons 3 et 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, les témoins (l. 252)",
+  "avant": "Des écrits chrétiens en témoignent dès le IIe siècle.",
+  "apres": "Dès le IIe siècle, des écrits chrétiens qui ne sont pas dans la Bible montrent que cette conviction existait déjà.",
+  "raison": "Ces écrits sont surtout le Protévangile de Jacques, dont la leçon 1 dit qu'il ne fonde aucune vérité de foi. Il faut dire à quel titre on l'invoque : témoin d'une conviction, non fondement.",
+  "source": "Cours 4, leçon 1 ; diagramme, « Les premiers témoins »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Jésus et sa mère (l. 39)",
+  "avant": "<p>Deux scènes étonnent. À Cana",
+  "apres": "<p>Trois scènes étonnent. À Cana",
+  "raison": "Accord avec la scène ajoutée ci-dessous.",
+  "source": "Luc 8:21",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, Jésus et sa mère (l. 40)",
+  "avant": "<p>Une autre fois, une femme bénit le sein qui a porté Jésus.",
+  "apres": "<p>Un jour, on annonce à Jésus que sa mère et ses frères l'attendent dehors. Il répond : {Luc 8:21|Ma mère et mes frères, ce sont ceux qui écoutent la parole de Dieu et la mettent en pratique.} Une autre fois, une femme bénit le sein qui l'a porté.",
+  "raison": "L'objectif 3 et le « Je sais… » portent sur « les paroles de Jésus sur sa vraie famille », et la leçon ne les cite jamais. C'est pourtant la parole que l'on oppose le plus souvent à la dévotion mariale.",
+  "source": "Cours 1, leçon 11 ; diagramme, « La vraie parenté »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 3 (l. 66)",
+  "avant": "« Quand on loue sa mère, Jésus corrige : heureux plutôt ceux qui écoutent Dieu. Il ne voulait pas qu'on honore Marie. »",
+  "apres": "« Jésus dit que sa mère et ses frères sont ceux qui écoutent la parole de Dieu. Et quand on loue Marie, il corrige : heureux plutôt ceux qui la gardent. Il ne voulait pas qu'on l'honore. »",
+  "raison": "L'exercice doit éprouver l'objectif, « les paroles de Jésus sur sa vraie famille ». Le corrigé actuel répond aux deux paroles sans changement.",
+  "source": "Luc 8:21 ; Luc 11:28",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, trois explications (l. 343)",
+  "avant": "La deuxième s'appuie sur un récit du IIe siècle qui n'est pas dans la Bible ; la troisième,",
+  "apres": "La deuxième s'appuie sur un récit du IIe siècle qui n'est pas dans la Bible, et elle s'accorde mal avec Jacques et José, fils d'une autre Marie ; la troisième,",
+  "raison": "La leçon vient d'établir que Jacques et José sont très probablement fils d'une autre Marie, puis présente l'hypothèse d'un premier mariage de Joseph sans dire qu'elle s'y heurte. Le lecteur voit la contradiction.",
+  "source": "Cours 5, leçon 9, « Ses faiblesses »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 1 (l. 361)",
+  "avant": "Abraham appelle Lot son frère, et Lot est son neveu. Et regarde Jacques et José : Marc nomme leur mère au pied de la croix, et c'est une autre Marie. »",
+  "apres": "En hébreu, Abraham appelle Lot son frère, et Lot est son neveu. Et regarde Jacques et José : Marc nomme leur mère parmi les femmes présentes à la mort de Jésus, et c'est une autre Marie. »",
+  "raison": "La Chérubin écrit « parents » en Genèse 13:8 : sans « en hébreu », l'amie ne trouvera pas le mot. Et chez Marc ces femmes « regardaient de loin » : elles ne sont pas au pied de la croix.",
+  "source": "Genèse 13:8 ; Marc 15:40",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, une vie en peu de lignes (l. 23)",
+  "avant": "Elle parle peu. Luc écrit :",
+  "apres": "Elle parle peu ; sa plus longue parole est le Magnificat, le chant où elle loue Dieu chez sa parente Élisabeth. Luc écrit :",
+  "raison": "La seule grande parole de Marie dans l'Écriture est absente d'une leçon qui s'appelle « Marie dans l'Écriture », alors que le cours et le diagramme lui font une place. Une ligne suffit.",
+  "source": "Luc 1:46-55 ; cours 1, leçon 8",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, almah (l. 30)",
+  "avant": "il ne dit pas à lui seul la virginité. Des traducteurs",
+  "apres": "il ne dit pas à lui seul la virginité, mais la Bible ne l'emploie jamais clairement pour une femme mariée. Des traducteurs",
+  "raison": "Moitié de la définition du cours perdue ; l'abrégé 44 la donne.",
+  "source": "Cours 1, leçon 3, définition de ‘almah ; abrégé 44, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, encadré (l. 32)",
+  "avant": "La foi en la conception virginale de Jésus ne repose pas",
+  "apres": "La foi en la conception virginale de Jésus, conçu sans père humain, ne repose pas",
+  "raison": "Premier emploi du terme, sans explication avant la leçon 4.",
+  "source": "CONSIGNE, terme présenté à son premier emploi",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, corrigé 2 (l. 64)",
+  "avant": "Et la foi en la naissance virginale ne sort pas",
+  "apres": "Et la foi en la conception virginale ne sort pas",
+  "raison": "Il s'agit de la conception. La leçon 4 distingue la conception de la naissance : le mot doit être juste dès ici.",
+  "source": "Matthieu 1:18-20 ; Luc 1:35",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, fille de Sion (l. 35)",
+  "avant": "Le concile Vatican II l'appelle donc « la fille de Sion par excellence » (<i>Lumen gentium</i> 55).",
+  "apres": "Dans <i>Lumen gentium</i>, son grand texte sur l'Église, le concile Vatican II l'appelle donc « la fille de Sion par excellence » (n. 55).",
+  "raison": "Premier emploi d'un titre latin que rien ne présente, et qui revient trois fois.",
+  "source": "CONSIGNE ; Lumen gentium 55",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, ce que le titre protège (l. 193)",
+  "avant": "(<i>Redemptoris Mater</i> 4)",
+  "apres": "(encyclique <i>Redemptoris Mater</i>, n. 4)",
+  "raison": "Titre latin non présenté.",
+  "source": "CONSIGNE",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, dogme (l. 190)",
+  "avant": "La maternité divine de Marie est depuis lors un dogme, une vérité que",
+  "apres": "La maternité divine de Marie, que le concile a confirmée, est un dogme : une vérité que",
+  "raison": "« Depuis lors » laisse croire que cette vérité est née en 431, alors que la même leçon montre un titre déjà prié et tenu pour règle de la foi.",
+  "source": "Cours 3, leçons 1, 3 et 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, exercice 1 (l. 378)",
+  "avant": "si elle est une lecture ou une opinion que l'on peut discuter,",
+  "apres": "si elle est une tradition, une lecture ou une opinion sur laquelle on reste libre,",
+  "raison": "Le corrigé range Joachim et Anne parmi les traditions, case que la question n'offrait pas.",
+  "source": "Corrigé du même exercice",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 1, leçon 3, « Un signe pour un roi qui a peur »",
+  "avant": "L’oracle se situe vers 735 avant",
+  "apres": "L’oracle se situe vers 734 avant",
+  "raison": "Accorder avec les cours 11, 13 et 17, les abrégés 12, 13, 17-isaie, 21 et 44, et la correction déjà préparée pour le thème 44. La date reste approchée.",
+  "source": "cours 13/06, l. 768 et 801 ; cours 17/02, l. 72 ; corr/44-l-incarnation.json",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 1, leçon 3, L'essentiel",
+  "avant": "à la maison de David, vers 735 avant",
+  "apres": "à la maison de David, vers 734 avant",
+  "raison": "Accorder avec les cours 11, 13 et 17, les abrégés 12, 13, 17-isaie, 21 et 44, et la correction déjà préparée pour le thème 44. La date reste approchée.",
+  "source": "cours 13/06, l. 768 et 801 ; cours 17/02, l. 72 ; corr/44-l-incarnation.json",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 1, leçon 3, corrigé",
+  "avant": "<corrige><p>Vers 735 avant le Christ, les rois",
+  "apres": "<corrige><p>Vers 734 avant le Christ, les rois",
+  "raison": "Accorder avec les cours 11, 13 et 17, les abrégés 12, 13, 17-isaie, 21 et 44, et la correction déjà préparée pour le thème 44. La date reste approchée.",
+  "source": "cours 13/06, l. 768 et 801 ; cours 17/02, l. 72 ; corr/44-l-incarnation.json",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« La Vierge et l’Emmanuel »",
+  "avant": "<p>Vers 735 avant le Christ, le roi Achaz",
+  "apres": "<p>Vers 734 avant le Christ, le roi Achaz",
+  "raison": "Accorder avec les cours 11, 13 et 17, les abrégés 12, 13, 17-isaie, 21 et 44, et la correction déjà préparée pour le thème 44. La date reste approchée.",
+  "source": "cours 13/06, l. 768 et 801 ; cours 17/02, l. 72 ; corr/44-l-incarnation.json",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 2, leçon 5, titre de la partie",
+  "avant": "<partie titre=\"Le seul autre emploi : Éphésiens 1:6\">",
+  "apres": "<partie titre=\"Le seul autre emploi dans le Nouveau Testament : Éphésiens 1:6\">",
+  "raison": "La Bible grecque emploie aussi ce verbe en Siracide 18:17.",
+  "source": "Septante, Siracide 18:17 ; même leçon, objectif et corps",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 2, leçon 5, L'essentiel",
+  "avant": "Le seul autre emploi du verbe, en Éphésiens 1:6,",
+  "apres": "Le seul autre emploi du verbe dans le Nouveau Testament, en Éphésiens 1:6,",
+  "raison": "Même précision, perdue dans la phrase à retenir.",
+  "source": "Septante, Siracide 18:17 ; même leçon, objectif et corps",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:60",
+  "ou": "cours 4, leçon 1, « Le degré d'autorité »",
+  "avant": "et les manuels de théologie la classent comme vérité de foi. Ce qui reste ouvert",
+  "apres": "et les manuels de théologie la classent comme vérité de foi. C’est donc un dogme, l’un des quatre dogmes sur Marie, même sans définition à part. Ce qui reste ouvert",
+  "raison": "Le cours donne toutes les raisons sans dire le mot, que le cours sur l'Assomption (thème 61) emploie.",
+  "source": "Cours 61/05, l. 64 et 75 ; Catéchisme 88",
+  "gravite": "léger"
+ }
+]

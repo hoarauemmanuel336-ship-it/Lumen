@@ -1,0 +1,128 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, corrigé 1 (ligne 440)",
+  "avant": "<p>« Par la grâce seule » dit que le premier pas vient de Dieu, comme Trente l'enseigne, et n'exclut pas le oui que la grâce fait naître en l'homme.",
+  "apres": "<p>« Par la grâce seule » dit que rien, dans notre justification, ne vient de nos seules forces. Trente l'enseigne aussi, et ces mots n'excluent pas le oui que la grâce fait naître en l'homme.",
+  "raison": "La formule ne porte pas sur le seul premier pas : toute la justification est grâce, le oui de l'homme compris. Réduite au commencement, elle laisse entendre que la suite viendrait de nous.",
+  "source": "Cours 7, leçon 3 (07.txt, ligne 294) ; Déclaration commune, 15 et 19-20 ; Trente, session VI, chapitres 5 et 8 ; diagramme, explication de la formule centrale",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, encadré sur le canon 11 (ligne 46)",
+  "avant": "Il ne nie ni le pardon, ni que Dieu compte au croyant les mérites du Christ.",
+  "apres": "Il ne nie ni le pardon ni la faveur de Dieu : il nie qu'ils soient toute la justification.",
+  "raison": "Ni le concile ni les cours ne disent que Dieu « compte » au croyant les mérites du Christ : ils disent que ces mérites lui sont communiqués, et le canon 10 refuse que nous soyons formellement justes par la justice même du Christ. Le novice croirait que Trente admet les deux justices, la comptée et la donnée.",
+  "source": "Trente, session VI, chapitres 3 et 7, canons 10 et 11 ; cours 1, leçons 7, 9 et 11 ; diagramme, explication du canon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Le retour », l'attrition (ligne 262)",
+  "avant": "Si elle rejette vraiment le péché et espère le pardon, elle suffit pour le recevoir dans le sacrement.",
+  "apres": "Si elle rejette vraiment le péché et espère le pardon, elle est un don de Dieu, qui dispose à recevoir ce pardon dans le sacrement.",
+  "raison": "Le concile dit que l'attrition « dispose ». Qu'elle suffise est l'enseignement commun, et l'Église laisse discuter si elle doit déjà contenir un commencement d'amour. L'abrégé affirme sans degré.",
+  "source": "Trente, session XIV, chapitre 4 ; Catéchisme 1453 ; cours 2, leçon 8 (02.txt, lignes 783, 794, 813 et 816)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Sûr de Dieu, humble sur soi » (ligne 267)",
+  "avant": "qu'il a reçu la grâce, à moins d'une révélation particulière (chapitre 9).",
+  "apres": "qu'il a reçu la grâce (chapitre 9), à moins d'une révélation particulière.",
+  "raison": "Le chapitre 9 ne parle pas de révélation : l'exception vient de la théologie, et le concile la nomme au chapitre 12 et au canon 16, pour l'élection et la persévérance.",
+  "source": "Trente, session VI, chapitres 9 et 12, canon 16 ; cours 7, leçon 6 (07.txt, ligne 502)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Dieu couronne ses propres dons » (ligne 325)",
+  "avant": "les bonnes œuvres du justifié sont des dons de Dieu et aussi ses propres mérites (canon 32).",
+  "apres": "les bonnes œuvres du juste sont à la fois des dons de Dieu et des mérites du juste (canon 32).",
+  "raison": "« Ses propres mérites » peut se lire comme les mérites de Dieu.",
+  "source": "Trente, session VI, canon 32 ; diagramme, « Trente, chapitre 16 et canon 32 »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un oui vraiment libre » (ligne 104)",
+  "avant": "<p>Luther allait plus loin : en matière de salut, la volonté humaine est esclave et ne choisit rien.",
+  "apres": "<p>Au XVIe siècle, Luther soutient qu'en matière de salut la volonté humaine est esclave et ne choisit rien.",
+  "raison": "Le paragraphe précédent parle de Pélage et des semi-pélagiens : « allait plus loin » peut faire croire que Luther prolonge leur erreur, alors qu'il tient la thèse opposée.",
+  "source": "Cours 2, leçon 2 (02.txt, lignes 147 et 153)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, définition de la justice infuse (ligne 43)",
+  "avant": "Elle y demeure tant qu'un péché mortel ne la détruit pas.</definition>",
+  "apres": "Elle y demeure tant qu'un péché mortel, une faute grave et pleinement voulue, ne la détruit pas.</definition>",
+  "raison": "Le terme paraît ici pour la première fois et n'est défini qu'à la leçon 4.",
+  "source": "CONSIGNE.md (tout terme technique est défini là où il paraît) ; Catéchisme 1857",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Une justice qui grandit » (ligne 247)",
+  "avant": "De même, on est en état de grâce ou on ne l'est pas,",
+  "apres": "De même, on est en état de grâce, c'est-à-dire dans l'amitié de Dieu, ou on ne l'est pas,",
+  "raison": "Premier emploi de l'expression, qui revient souvent ensuite sans être expliquée.",
+  "source": "CONSIGNE.md ; cours 1, leçon 6",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Une justice qui peut se perdre » (ligne 254)",
+  "avant": "Calvin enseignait que les élus",
+  "apres": "Jean Calvin, l'autre grand réformateur, enseignait que les élus",
+  "raison": "Calvin n'est présenté nulle part ; il ne revient qu'à la leçon 6.",
+  "source": "CONSIGNE.md (tout nom propre est présenté à son premier emploi)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Par la foi seule » (ligne 181)",
+  "avant": "Saint Hilaire et saint Thomas d'Aquin avaient d'ailleurs parlé de « la foi seule » avant lui.",
+  "apres": "Saint Hilaire, au IVe siècle, et saint Thomas d'Aquin, au XIIIe, avaient d'ailleurs parlé de « la foi seule » avant lui.",
+  "raison": "Les deux noms ne sont pas situés, et leur date fait toute la force de l'argument.",
+  "source": "Cours 4, leçon 1 (04.txt, ligne 40)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bloc de la Déclaration, explication de la formule centrale",
+  "avant": "La formule dit « dans la foi » et non « par la foi seule », expression qui avait divisé.",
+  "apres": "La formule dit « au moyen de la foi » et non « par la foi seule », expression qui avait divisé.",
+  "raison": "Le paragraphe 15, en français, porte « au moyen de la foi » ; le diagramme lui-même le donne ainsi dans la carte et deux phrases plus haut.",
+  "source": "Déclaration commune, 15, texte français (wcrc.eu, JDDJ-Francais.pdf) ; cours 7, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "bloc de la Déclaration, explication du consensus différencié",
+  "avant": "où catholiques et protestants avaient signé une formule que chacun lisait à sa façon",
+  "apres": "où catholiques et protestants avaient accepté une formule que chacun lisait à sa façon",
+  "raison": "L'article 5 a été accepté par les théologiens du colloque. Le cours ne parle d'aucune signature, et le diagramme dit ailleurs « s'accordent ».",
+  "source": "Cours 3, leçon 5 (03.txt, lignes 400 et 407)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:53",
+  "ou": "leçon 11, partie « La justice de Dieu, non celle par laquelle il est juste lui-même »",
+  "avant": "Quelques années après le concile, un théologien luthérien, Andreas Osiander,",
+  "apres": "Quelques années après ce décret, un théologien luthérien, Andreas Osiander,",
+  "raison": "Osiander soutient sa thèse le 24 octobre 1550. Le décret est de 1547, mais le concile ne s'achève qu'en décembre 1563.",
+  "source": "Cours 3, leçon 3 (03.txt, ligne 213) ; cours 1, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:53",
+  "ou": "leçon 11, corrigé sur les deux moitiés de la phrase",
+  "avant": "comme le soutiendra Osiander quelques années après le concile :",
+  "apres": "comme le soutiendra Osiander quelques années après ce décret :",
+  "raison": "Même erreur, répétée dans le corrigé.",
+  "source": "Cours 3, leçon 3 (03.txt, ligne 213)",
+  "gravite": "léger"
+ }
+]

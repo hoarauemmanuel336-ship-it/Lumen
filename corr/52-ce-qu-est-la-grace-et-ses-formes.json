@@ -1,0 +1,264 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, attention sur le ressenti (l. 338)",
+  "avant": "À l'inverse, on peut être ému sans être converti.</p></attention>",
+  "apres": "À l'inverse, on peut être ému sans être converti. On ne peut pas non plus conclure de ses œuvres que l'on est sauvé ; mais les bienfaits de Dieu dans une vie offrent une garantie que sa grâce y travaille (<i>Catéchisme</i>, n. 2005).</p></attention>",
+  "raison": "La leçon donne « les fruits de la vie » pour signe de l'état de grâce sans la limite que pose le Catéchisme : ni les sentiments ni les œuvres ne permettent d'en déduire qu'on est justifié et sauvé.",
+  "source": "Catéchisme 2005 ; cours 10, leçon 5, 10.txt ligne 486",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, avant la communion (l. 339)",
+  "avant": "Celui qui s'examine honnêtement et n'en trouve aucun qu'il n'ait confessé peut s'avancer en paix.</p>",
+  "apres": "Celui qui s'examine honnêtement et n'en trouve aucun qu'il n'ait confessé peut s'avancer en paix. Un doute qui porte sur un fait précis s'examine, et se confie au besoin au confesseur ; un doute sans raison précise se laisse de côté.</p>",
+  "raison": "Le cours distingue deux sortes de doutes. L'abrégé ne gardait que la seconde, si bien qu'un lecteur pouvait écarter comme un scrupule un doute sérieux.",
+  "source": "Cours 10, leçon 5, 10.txt lignes 491 et 534",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Retrouvée » (l. 196)",
+  "avant": "Un regret sincère y suffit, même imparfait, avec la volonté de ne plus pécher.",
+  "apres": "Un regret sincère y suffit, même imparfait, né par exemple de la laideur du péché ou de la crainte de ses suites, avec la volonté de ne plus pécher.",
+  "raison": "« Imparfait » n'est pas expliqué, alors que la contrition parfaite l'est juste après.",
+  "source": "Catéchisme 1453 ; cours 10, leçon 5, 10.txt ligne 482",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Retrouvée » (l. 196)",
+  "avant": "à condition de vouloir se confesser dès que possible. Et l'on ne repart pas de zéro",
+  "apres": "à condition d'être résolu à se confesser dès que possible. Pour communier, il faut pourtant s'être d'abord confessé, sauf raison grave et impossibilité de le faire. Et l'on ne repart pas de zéro",
+  "raison": "Condition du cours perdue : un lecteur qui apprend qu'il a retrouvé la grâce peut croire qu'il peut communier sans confession.",
+  "source": "Cours 3, leçon 10, 03.txt ligne 974 ; Catéchisme 1385 et 1457 ; Code de droit canonique, canon 916",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, corrigé 3 (l. 223)",
+  "avant": "S'il regrette par amour de Dieu par-dessus tout et qu'il est résolu à se confesser, il peut déjà être pardonné ; il ira ensuite recevoir le sacrement de pénitence.",
+  "apres": "Son chemin passe par le sacrement de pénitence, où un regret sincère suffit, même imparfait. S'il regrette par amour de Dieu par-dessus tout et qu'il est résolu à se confesser, il peut être pardonné dès maintenant ; il se confessera avant de communier.",
+  "raison": "L'énoncé dit seulement « un regret sincère » : le corrigé ne montrait que le cas de la contrition parfaite et laissait sans réponse le cas ordinaire.",
+  "source": "Catéchisme 1452-1453 et 1457 ; cours 3, leçon 10 ; cours 10, leçon 5, ligne 482",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, les non-croyants (l. 250)",
+  "avant": "même s'ils ne suffisent pas à ouvrir la vie éternelle.",
+  "apres": "même s'ils ne suffisent pas à ouvrir la vie éternelle. Mais la nature de l'homme est blessée : sans la grâce qui guérit, il ne peut faire tout le bien ni s'y tenir durablement.",
+  "raison": "Nuance perdue, que le cours et le diagramme gardent. Sans elle, on peut croire que la nature suffit à toute la vie morale.",
+  "source": "Cours 1, leçon 11 (01.txt, tableau « Domaine ») ; cours 2, leçon 2, essentiel ; Somme théologique I-II, q. 109, a. 2 et 8",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, les non-croyants (l. 250)",
+  "avant": "la grâce déborde ses limites visibles",
+  "apres": "la grâce déborde les limites visibles de l'Église",
+  "raison": "« Ses » peut se lire comme les limites de la grâce.",
+  "source": "Cours 4, leçon 8, 04.txt ligne 708",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, après l'exemple du voilier (l. 174)",
+  "avant": "alors que la grâce fait agir quelqu'un de libre.</p></exemple>",
+  "apres": "alors que la grâce fait agir quelqu'un de libre.</p></exemple>\n<p>D'autres noms se rencontrent. La <b>grâce sacramentelle</b> est la grâce avec l'effet propre à chaque sacrement, comme nourrir dans l'Eucharistie ou guérir dans la pénitence. Les <b>grâces d'état</b> aident à porter les responsabilités de la vie chrétienne et les ministères de l'Église (<i>Catéchisme</i>, n. 2003-2004).</p>",
+  "raison": "Le tableau à trois lignes paraît complet. Le Catéchisme nomme aussi ces deux grâces, le cours les définit, et le diagramme montre la première ; un époux ou un prêtre entendra parler de « grâce d'état ».",
+  "source": "Catéchisme 2003-2004 ; cours 1, leçon 9, 01.txt lignes 883 et 926, et leçon 10 ; diagramme, l'arbre des grâces",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3 (l. 408)",
+  "avant": "et même le désir de croire vient de Dieu. Nous ajoutons deux choses. Quand Dieu donne sa grâce, il nous change vraiment, et il guérit une nature blessée qui n'a pas perdu sa liberté. Alors l'homme agit pour de bon",
+  "apres": "et même le désir de croire vient de Dieu. En 1999, catholiques et luthériens ont affirmé ensemble que le salut est un don gratuit. Vous croyez aussi que Dieu renouvelle la vie du croyant. Pour nous, ce changement fait partie du don qui nous rend justes, et il guérit une nature blessée qui n'a pas perdu sa liberté. Alors l'homme agit pour de bon",
+  "raison": "« Nous ajoutons : il nous change vraiment » laisse entendre que les protestants le nient, ce que la leçon 1 dit autrement (l. 43). L'amie ne s'y reconnaîtrait pas. L'accord de 1999, que le cours rappelle, manquait.",
+  "source": "Cours 2, leçon 10, 02.txt lignes 890 et 892 ; Déclaration commune sur la doctrine de la justification, 1999",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 2 (l. 405)",
+  "avant": "il est inutile de la redire : le doute qui reste n'a pas de raison précise, et c'est la confiance qui lui manque.</p>",
+  "apres": "il est inutile de la redire : elle est pardonnée. Il a besoin d'apprendre à se fier à ce pardon, et un confesseur stable peut l'y aider.</p>",
+  "raison": "« C'est la confiance qui lui manque » sonne comme un reproche à quelqu'un qui souffre, et ne lui ouvre aucun chemin.",
+  "source": "Cours 10, leçon 10, 10.txt lignes 1053 à 1064 et 1104",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, conseils au scrupuleux (l. 356)",
+  "avant": "Voici ce que conseillent les maîtres spirituels.</p>",
+  "apres": "Voici ce que les maîtres spirituels conseillent au scrupuleux.</p>",
+  "raison": "Ces règles, la troisième surtout, sont faites pour une conscience troublée ; une conscience ordinaire examine un doute sérieux.",
+  "source": "Cours 10, leçon 5, 10.txt ligne 534, et leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, conseils au scrupuleux (l. 358)",
+  "avant": "<li>Choisir un seul confesseur et suivre ce qu'il dit, même quand l'angoisse proteste.</li>",
+  "apres": "<li>Choisir un seul confesseur et suivre ce qu'il dit, y compris pour communier, même quand l'angoisse proteste.</li>",
+  "raison": "Le scrupuleux s'abstient souvent de communier ; le cours en fait un conseil à part, que l'abrégé avait perdu.",
+  "source": "Cours 10, leçon 10, 10.txt ligne 1060",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (l. 390)",
+  "avant": "L'un se fiait à lui-même, l'autre ne cessait de s'examiner.",
+  "apres": "L'un se croyait en sûreté, l'autre ne cessait de s'examiner.",
+  "raison": "La présomption a deux formes, et celui qui compte sur un pardon sans conversion ne se fie pas à lui-même.",
+  "source": "Catéchisme 2092 ; cours 10, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3 (l. 301)",
+  "avant": "cette persévérance est un don, et elle s'obtient par la prière.</p>",
+  "apres": "cette persévérance est un don, et un don se demande.</p>",
+  "raison": "« S'obtient » promet au père un effet certain. Le cours le dit de celui qui prie pour lui-même ; pour un autre, sa liberté peut refuser.",
+  "source": "Cours 4, leçon 7 (04.txt ligne 623) et leçon 8, « Consentir ou refuser, et prier pour les autres »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, réponse de Trente (l. 101)",
+  "avant": "que les œuvres faites avant de recevoir la grâce ne sont pas toutes des péchés",
+  "apres": "que les œuvres faites avant que Dieu nous rende justes ne sont pas toutes des péchés",
+  "raison": "Le canon parle des œuvres d'avant la justification, qui peuvent déjà être portées par une grâce actuelle.",
+  "source": "Concile de Trente, session VI, canon 7 ; cours 2, leçon 10, 02.txt ligne 876",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, carte « Des temples » (l. 185)",
+  "avant": "Il habite le juste comme un ami que l'on connaît et que l'on aime.",
+  "apres": "La Trinité entière habite le juste, comme un ami que l'on connaît et que l'on aime.",
+  "raison": "Le verset ne nomme que l'Esprit Saint ; le cours tient que cette présence est celle des trois Personnes, attribuée à l'Esprit.",
+  "source": "Cours 3, leçon 7",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, le miracle (l. 31)",
+  "avant": "<p>Le miracle est plus visible, et pourtant moins grand. Une guérison miraculeuse rend la santé à un corps qui mourra un jour ; la grâce donne une vie qui ne finit pas.</p>\n",
+  "apres": "",
+  "raison": "Coupe, pour compenser les conditions ajoutées : la comparaison ne sert ni à un objectif ni à un exercice, et reste dans le cours et le diagramme.",
+  "source": "Cours 1, leçon 3",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« Une nature blessée », la formule de Bède (l. 689)",
+  "avant": "Une formule de saint Bède, que saint Thomas reprend, le résume",
+  "apres": "Une formule que saint Thomas attribue à saint Bède le résume",
+  "raison": "Le cours dit que saint Thomas la lui attribue ; il ne l'affirme pas à son compte.",
+  "source": "Cours 2, leçon 2, 02.txt ligne 118",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "« La grâce sanctifiante », les trois noms (l. 858)",
+  "avant": "tant que l’homme ne la perd pas par un péché grave.",
+  "apres": "tant que l’homme ne la perd pas par un péché mortel.",
+  "raison": "Une matière grave ne suffit pas : il faut les trois conditions, que la même carte donne plus loin.",
+  "source": "Concile de Trente, session VI, chapitre 15 ; Catéchisme 1857 ; cours 3, leçon 11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, leçon 5, description",
+  "avant": "et comment l’Esprit en est déjà le gage.",
+  "apres": "et comment l’Esprit en est déjà l’acompte.",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, leçon 5, objectif et « Je sais »",
+  "avant": "comment l’Esprit Saint est déjà le gage de l’héritage",
+  "apres": "comment l’Esprit Saint est déjà l’acompte de l’héritage",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, leçon 5, titre de partie",
+  "avant": "Déjà et pas encore : le gage de l’Esprit",
+  "apres": "Déjà et pas encore : l’acompte de l’Esprit",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, leçon 5, définition",
+  "avant": "<definition terme=\"Gage de l’Esprit\">",
+  "apres": "<definition terme=\"Acompte de l’Esprit\">",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, leçon 5, à retenir",
+  "avant": "est déjà le gage, les arrhes, de cet héritage.",
+  "apres": "est déjà l’acompte, les arrhes, de cet héritage.",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, leçon 5, mot clé",
+  "avant": "<mot terme=\"Gage de l’Esprit\">",
+  "apres": "<mot terme=\"Acompte de l’Esprit\">",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, leçon 9, rappels",
+  "avant": "qui est Dieu lui-même, et le gage de l’Esprit (",
+  "apres": "qui est Dieu lui-même, et l’acompte de l’Esprit (",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, bilan, énoncé",
+  "avant": "en employant les mots gage, semence et intensité",
+  "apres": "en employant les mots acompte, semence et intensité",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, bilan, corrigé",
+  "avant": "en est déjà le gage, les arrhes, une part du tout",
+  "apres": "en est déjà l’acompte, les arrhes, une part du tout",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:52",
+  "ou": "cours 3, bilan, corrigé",
+  "avant": "Le gage et la semence disent tous deux",
+  "apres": "L’acompte et la semence disent tous deux",
+  "raison": "La Chérubin traduit arrabôn par « acompte », et la leçon le dit elle-même ; « gage » est l'exemple même de la famille 1.",
+  "source": "documentation/etude-accord-bibles.md, famille 1 ; Éphésiens 1:14, 2 Corinthiens 1:22 et 5:5 dans la Chérubin",
+  "gravite": "léger"
+ }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau des inclinations et génuflexions",
+  "avant": "<tr><td>L'autel, signe du Christ</td><td>Inclination profonde, du corps entier</td></tr>",
+  "apres": "<tr><td>L'autel, signe du Christ, quand le tabernacle est ailleurs</td><td>Inclination profonde, du corps entier</td></tr>",
+  "raison": "Condition perdue. Quand le Saint-Sacrement est dans le chœur, derrière l'autel, on fait la génuflexion en arrivant. Sans la condition, le lecteur s'inclinerait devant le tabernacle.",
+  "source": "cours 6, leçon 8, tableau du geste juste ; Présentation générale du Missel romain 274",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un seul corps en prière »",
+  "avant": "demandait de prier debout le dimanche et pendant le temps pascal. On se lève",
+  "apres": "demandait de prier debout le dimanche et pendant le temps pascal. À la consécration, l'Église latine s'agenouille pourtant même ces jours-là, pour adorer le Christ qui s'y rend présent. On se lève",
+  "raison": "Le tableau fait s'agenouiller chaque dimanche, le paragraphe cite un concile qui demande de rester debout ce jour-là : la contradiction reste sans réponse.",
+  "source": "cours 6, leçon 4, encadré « Attention »",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Un seul corps en prière »",
+  "avant": "Là où l'on a coutume de rester à genoux pendant toute la prière eucharistique, la grande prière qui contient la consécration, il est bon de garder cette coutume. Un visiteur suit l'usage du lieu. Celui que la santé, l'âge ou le manque de place empêche de s'agenouiller à la consécration s'incline profondément quand le prêtre fait la génuflexion.",
+  "apres": "Là où l'on a coutume de rester à genoux depuis la fin du « Saint, saint, saint » jusqu'à la fin de la prière eucharistique, la grande prière qui contient la consécration, il est bon de garder cette coutume. Un visiteur suit l'usage du lieu, mais s'agenouiller à la consécration reste la règle pour tous. Celui que la santé, le manque de place, le grand nombre ou une autre juste raison en empêche s'incline profondément quand le prêtre fait la génuflexion.",
+  "raison": "La préface, début de la prière eucharistique (leçon 3), s'écoute debout. Et « suit l'usage du lieu » a perdu sa limite : le cours excepte la consécration.",
+  "source": "Présentation générale du Missel romain 43 (texte français du Saint-Siège, relu) ; cours 6, leçon 2",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, tableau des inclinations et génuflexions",
+  "avant": "<tr><td>Le nom des trois Personnes divines dites ensemble, de Jésus, de Marie, du saint que l'on fête à cette messe</td>",
+  "apres": "<tr><td>Les trois Personnes divines nommées ensemble ; le nom de Jésus, de Marie, du saint que l'on fête à cette messe</td>",
+  "raison": "« Le nom des trois Personnes divines dites ensemble » est incorrect et obscur.",
+  "source": "Présentation générale du Missel romain 275",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, « Lire les grands signes »",
+  "avant": "sert au baptême, à la confirmation et à l'ordination.</p>",
+  "apres": "sert au baptême, à la confirmation et à l'ordination des prêtres et des évêques.</p>",
+  "raison": "La leçon 6 range le diacre parmi les ordonnés, or il ne reçoit pas l'onction du saint chrême.",
+  "source": "cours 5, leçon 6, corrigé ; Catéchisme 1574",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, mots clés, « Saint chrême »",
+  "avant": "employée au baptême, à la confirmation et à l'ordination, signe",
+  "apres": "employée au baptême, à la confirmation et à l'ordination des prêtres et des évêques, signe",
+  "raison": "Même raison.",
+  "source": "cours 5, leçon 6, corrigé ; Catéchisme 1574",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, tableau des époques",
+  "avant": "<td>L'église romane, sa voûte et ses murs épais</td>",
+  "apres": "<td>L'église romane, souvent voûtée de pierre, aux murs épais</td>",
+  "raison": "Le cours et le diagramme disent « souvent » : bien des églises romanes ont gardé une charpente.",
+  "source": "cours 9, leçon 4, L'essentiel",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3",
+  "avant": "Quand je prie devant une statue de Marie, l'honneur va à elle, et je lui demande de prier Dieu avec moi.",
+  "apres": "Quand je me mets à genoux devant une statue de Marie, c'est pour prier : l'honneur va à elle, et je lui demande de prier Dieu avec moi.",
+  "raison": "L'ami parle de l'agenouillement, le corrigé ne lui répond pas ; or la leçon 2 a lié le genou fléchi à l'adoration.",
+  "source": "énoncé du même exercice ; cours 9, leçon 11",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Quatre linges, une croix et des cierges »",
+  "avant": "deux au moins, davantage les jours de fête",
+  "apres": "deux au moins, davantage le dimanche et les jours de fête",
+  "raison": "Le dimanche est le premier cas nommé.",
+  "source": "Présentation générale du Missel romain 117 ; cours 10, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "bilan, corrigé 3",
+  "avant": "Le prêtre sans chasuble laisse voir sa personne, là où l'on doit voir le Christ.",
+  "apres": "Le prêtre qui préside doit porter la chasuble : sans elle, on voit sa personne, là où l'on doit voir le Christ.",
+  "raison": "Le corrigé laisse croire à une question de goût. Seuls les concélébrants peuvent parfois s'en passer.",
+  "source": "cours 11, leçon 5 ; Redemptionis sacramentum 123-126",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 5, leçon 1, « Le symbole, objet partagé »",
+  "avant": "s’ils s’ajustaient, l’Alliance était prouvée",
+  "apres": "s’ils s’ajustaient, l’alliance était prouvée",
+  "raison": "Pacte entre deux hommes : minuscule.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 5, leçon 1, corrigé",
+  "avant": "Les deux à la fois : l’Alliance, dont le cercle",
+  "apres": "Les deux à la fois : l’alliance, dont le cercle",
+  "raison": "Anneau des époux : minuscule.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 5, leçon 1, corrigé",
+  "avant": "à l’autre moitié, l’Alliance était attestée",
+  "apres": "à l’autre moitié, l’alliance était attestée",
+  "raison": "Pacte entre deux hommes : minuscule.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 9, leçon 9, « Des réussites et des excès »",
+  "avant": "à une nouvelle Alliance entre l’Église et l’art",
+  "apres": "à une nouvelle alliance entre l’Église et l’art",
+  "raison": "La majuscule en ferait la nouvelle Alliance dans le Christ.",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 9, leçon 1, L'essentiel",
+  "avant": "le paralytique et les femmes au tombeau, est le plus ancien",
+  "apres": "le paralytique et des femmes en marche, sans doute vers le tombeau, est le plus ancien",
+  "raison": "L'identification est probable, non certaine : la leçon le dit elle-même plus haut.",
+  "source": "même leçon, carte « Les femmes en marche » (les femmes au tombeau « ou les vierges sages ») et « selon la lecture la plus courante »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 9, leçon 1, corrigé « Décrire Doura-Europos »",
+  "avant": "la procession des femmes vers le tombeau",
+  "apres": "la procession des femmes, sans doute vers le tombeau",
+  "raison": "L'identification est probable, non certaine : la leçon le dit elle-même plus haut.",
+  "source": "même leçon, carte « Les femmes en marche » (les femmes au tombeau « ou les vierges sages ») et « selon la lecture la plus courante »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 9, leçon 1, corrigé « Un programme peint »",
+  "avant": "Les femmes qui vont au tombeau annoncent la résurrection",
+  "apres": "Les femmes, qui vont sans doute au tombeau, annoncent la résurrection",
+  "raison": "L'identification est probable, non certaine : la leçon le dit elle-même plus haut.",
+  "source": "même leçon, carte « Les femmes en marche » (les femmes au tombeau « ou les vierges sages ») et « selon la lecture la plus courante »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 9, leçon 1, corrigé « Des images dès l'origine »",
+  "avant": "Pierre sur les eaux, les femmes au tombeau, et elles enseignent",
+  "apres": "Pierre sur les eaux, sans doute les femmes au tombeau, et elles enseignent",
+  "raison": "L'identification est probable, non certaine : la leçon le dit elle-même plus haut.",
+  "source": "même leçon, carte « Les femmes en marche » (les femmes au tombeau « ou les vierges sages ») et « selon la lecture la plus courante »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 10, leçon 2, « Les parties du calice »",
+  "avant": "si le métal n’est pas l’or, elle est dorée à l’intérieur",
+  "apres": "si le métal n’est pas l’or, elle est d’ordinaire dorée à l’intérieur",
+  "raison": "Le Missel dit « ordinairement » : c'est la règle habituelle, non une condition absolue. Le diagramme a déjà la nuance.",
+  "source": "Présentation générale du Missel romain 328 ; diagramme, « le calice »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 10, leçon 2, L'essentiel",
+  "avant": "si elle n’est pas d’or, elle est dorée à l’intérieur",
+  "apres": "si elle n’est pas d’or, elle est d’ordinaire dorée à l’intérieur",
+  "raison": "Le Missel dit « ordinairement » : c'est la règle habituelle, non une condition absolue. Le diagramme a déjà la nuance.",
+  "source": "Présentation générale du Missel romain 328 ; diagramme, « le calice »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:63",
+  "ou": "cours 10, leçon 2, corrigé",
+  "avant": "elle est non poreuse et dorée à l’intérieur si elle n’est pas d’or",
+  "apres": "elle est non poreuse et, d’ordinaire, dorée à l’intérieur si elle n’est pas d’or",
+  "raison": "Le Missel dit « ordinairement » : c'est la règle habituelle, non une condition absolue. Le diagramme a déjà la nuance.",
+  "source": "Présentation générale du Missel romain 328 ; diagramme, « le calice »",
+  "gravite": "léger"
+ }
+]
