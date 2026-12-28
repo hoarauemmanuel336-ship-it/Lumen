@@ -36,7 +36,6 @@ FINI : 19-les-thessaloniciens-et-les-pastorales
 FINI : 20-hebreux
 FINI : 11-le-texte-les-langues-et-les-versions
 FINI : 13-des-deux-royaumes-au-temps-de-jesus
-posé : 21-le-dessein-de-dieu
 posé : 21-la-parole-et-l-unite-des-deux-testaments
 posé : 21-le-culte
 NOTE : cours 19/2 leçon 6 « près de dix ans » en Syrie et à Tarse -> les dates du cours (37 à 45) font environ huit ans : à corriger dans le cours.
@@ -72,3 +71,4 @@ FINI : 17-les-petits-prophetes-du-temps-assyrien
 FINI : 18-matthieu
 FINI : 19-les-epitres-aux-corinthiens
 FINI : 19-la-theologie-de-paul
+FINI : 21-le-dessein-de-dieu
