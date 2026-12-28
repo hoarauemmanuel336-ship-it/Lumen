@@ -1,0 +1,668 @@
+[
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, corrigé 3 (la mère)",
+  "avant": "<corrige><p>On l'écoute d'abord, et on lui dit que Dieu ne lui fait pas payer une faute par la maladie de son enfant. Les Lamentations racontent un peuple qui avoue sa propre infidélité, et elles montrent aussi des enfants qui souffrent sans avoir rien fait. Jésus refuse de chercher un coupable derrière une infirmité. Ce que ce livre peut lui donner, c'est le droit de pleurer et de se plaindre à Dieu, avec des mots que des croyants ont dits avant elle.</p></corrige>",
+  "apres": "<corrige><p>On l'écoute d'abord, longuement, sans chercher à expliquer. Puis on lui dit simplement que Dieu ne lui fait pas payer une faute par la maladie de son enfant : devant un aveugle de naissance, Jésus a refusé de chercher un coupable, chez lui ou chez ses parents. Si elle a lu que Dieu a frappé Jérusalem, on lui répond que c'est tout un peuple qui avoue là son infidélité, après de longs avertissements, et que cela ne dit rien d'elle ni de son enfant. Ce livre lui donne plutôt le droit de pleurer et de se plaindre à Dieu, avec des mots que des croyants ont dits avant elle. On peut lui proposer de prier avec elle, et l'on reste à ses côtés.</p></corrige>",
+  "raison": "Parler à cette mère d'enfants « qui souffrent sans avoir rien fait » la renvoie aux enfants morts de faim du livre : cela peut la blesser. Et le corrigé laissait sans réponse ce qui l'inquiéterait en ouvrant les Lamentations, où Dieu frappe un peuple coupable. L'infirmité de Jean 9 était nommée sans dire que Jésus écarte aussi la faute des parents, ce qui la concerne au premier chef.",
+  "source": "Jean 9:3 ; cours 6, leçon 10 ; cours 7, leçon 5 (l'exil, événement singulier annoncé d'avance)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un livre toujours chanté »",
+  "avant": "L'Église enseigne que la mort de Jésus ne peut être imputée ni indistinctement à tous les Juifs de son temps, ni à ceux d'aujourd'hui (<i>Catéchisme</i>, n. 597), et que les pécheurs, nous tous, en sont les auteurs (n. 598).",
+  "apres": "On a parfois vu dans la ruine du second Temple une punition des Juifs pour la mort de Jésus. L'Église l'a rejeté : cette mort ne peut être imputée ni indistinctement à tous les Juifs de son temps, ni à ceux d'aujourd'hui (<i>Catéchisme</i>, n. 597), et ce sont les pécheurs, nous tous, qui en sont les auteurs (n. 598).",
+  "raison": "Le chaînon du cours manquait : le lecteur ne voyait pas pourquoi on passe des Lamentations à la responsabilité de la mort de Jésus.",
+  "source": "Cours 6, leçon 12, encadré Attention ; Catéchisme 597-598",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, corrigé 3",
+  "avant": "Ce qui s'achève, ce sont les sacrifices du Temple, parce que celui du Christ les accomplit.",
+  "apres": "Ce qui s'achève, c'est le culte qui annonçait le Christ, avec le sacerdoce et les sacrifices du Temple, parce que lui-même l'accomplit.",
+  "raison": "La phrase fermait la liste : les sacrifices seuls. Le cours parle du sacerdoce lévitique, des sacrifices et du sanctuaire, « les ombres et les figures ». Sans cela, « la Loi reste la même » se comprend mal.",
+  "source": "Cours 5, leçon 21 (sur Hébreux 8:13)",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Le rouleau brûlé et le livre »",
+  "avant": "est plus courte d'environ un septième à un huitième et place",
+  "apres": "est plus courte d'environ un septième et place",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, L'essentiel",
+  "avant": "l'autre plus courte d'environ un septième à un huitième, et l'Église",
+  "apres": "l'autre plus courte d'environ un septième, et l'Église",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Reconnaître le vrai prophète »",
+  "avant": "Un autre prophète, Hananya, brise ce joug et promet, avec les mêmes formules, la délivrance dans deux ans.",
+  "apres": "Un autre prophète, Hananya, promet, avec les mêmes formules, la délivrance dans deux ans.",
+  "raison": "Ordre du récit renversé : Hananya promet, Jérémie répond « Amen ! » et donne la règle, et c'est alors seulement qu'Hananya brise le joug.",
+  "source": "Jérémie 28:2-10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Reconnaître le vrai prophète »",
+  "avant": "Hananya meurt la même année, comme Jérémie l'avait annoncé.",
+  "apres": "Hananya brise alors le joug. Il meurt la même année, comme Jérémie l'avait annoncé.",
+  "raison": "Suite de la correction précédente.",
+  "source": "Jérémie 28:10 et 28:16-17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 2, « Reconnaître le vrai prophète »",
+  "avant": "Jérémie écrit que l'exil durera soixante-dix ans, le temps d'une vie.",
+  "apres": "Jérémie écrit que l'exil durera soixante-dix ans. C'est un chiffre rond, le temps d'une vie, et les calculs qui cherchent deux dates précises ne tombent pas juste à l'année.",
+  "raison": "Difficulté que tout lecteur rencontre : de 597 ou 587 à 538, il ne trouve pas soixante-dix ans. Le cours distingue le texte et les calculs.",
+  "source": "Cours 5, leçon 12, « Les soixante-dix ans »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 4, « Bâtir et planter »",
+  "avant": "<p>Dieu promet aussi un roi à la famille abattue de David : {",
+  "apres": "<p>La Consolation reprend aussi une promesse du chapitre 23, celle d'un roi pour la famille abattue de David : {",
+  "raison": "Le verset cité (23:5) n'est pas dans les chapitres 30 à 33 dont parle la partie, et L'essentiel range le roi juste dans la Consolation. Il y est, mais en 33:15.",
+  "source": "Jérémie 23:5 et 33:14-16 ; cours 5, leçon 22",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, « Une figure du Christ »",
+  "avant": "<p>Quand Jésus demande ce que l'on dit de lui, certains répondent qu'il est Jérémie. Le rapprochement se comprend.</p>",
+  "apres": "<p>Quand Jésus demande ce que l'on dit de lui, ses disciples répondent que certains le prennent pour Jérémie. Le rapprochement se comprend.</p>",
+  "raison": "Ce sont les disciples qui répondent, en rapportant l'opinion des gens.",
+  "source": "Matthieu 16:13-14",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, ouverture",
+  "avant": "Cinq poèmes racontent la faim et la mort des enfants sans rien adoucir. Aucun ne dit que tout va s'arranger, et c'est pourtant là",
+  "apres": "Cinq poèmes pleurent ce désastre sans rien adoucir, jusqu'à la mort des enfants. Le livre se termine sur une question, et c'est pourtant là",
+  "raison": "« Aucun » est contredit par le tableau de la même leçon : le quatrième poème donne « une première parole de fin » (« Ta peine est finie, fille de Sion : il ne te déportera plus »).",
+  "source": "Lamentations 4:22",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 5, « Un livre toujours chanté »",
+  "avant": "Ce soir-là, la synagogue chante",
+  "apres": "Le soir où le jeûne commence, la synagogue chante",
+  "raison": "Le jour juif commence au coucher du soleil : le livre est lu au début du jeûne. « Ce soir-là », après « le neuvième jour », fait croire à la fin.",
+  "source": "Cours 6, leçon 12 (« Le soir du 9 Av, quand le jeûne commence »)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, L'essentiel",
+  "avant": "<li>La plupart des exégètes le datent du deuxième siècle avant Jésus-Christ, et",
+  "apres": "<li>La plupart des exégètes le datent de l'époque grecque, sans doute du deuxième siècle avant Jésus-Christ, et",
+  "raison": "Le degré de certitude du cours et de la leçon elle-même était perdu.",
+  "source": "Cours 7, leçon 2",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 6, « Un livre reçu en grec »",
+  "avant": "En 1546, le concile de Trente a défini la liste des livres saints",
+  "apres": "Le concile de Florence nomme Baruch parmi les livres saints dès 1442. En 1546, le concile de Trente a défini leur liste",
+  "raison": "Sans Florence, le lecteur peut croire que Baruch a été ajouté à Trente, ce que le cours écarte expressément.",
+  "source": "Cours 7, leçon 10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 1, exercice 2",
+  "avant": "Dieu donne à Jérémie une mission en six verbes. Combien parlent de détruire, combien de construire, et que disent leur nombre et leur ordre ?\n<corrige><p>Quatre verbes",
+  "apres": "Résumez l'appel de Jérémie en une phrase. Sa mission tient ensuite en six verbes : combien parlent de détruire, combien de construire, et que disent leur nombre et leur ordre ?\n<corrige><p>Dieu l'a connu et consacré avant sa naissance, il écarte son objection et met ses paroles dans sa bouche. Quatre verbes",
+  "raison": "L'objectif et le « Je sais… » portent sur l'appel et sur les six verbes ; l'exercice n'éprouvait que les verbes.",
+  "source": "CONSIGNE.md ; Jérémie 1:5-10",
+  "gravite": "léger"
+ },
+ {
+  "cible": "abrege",
+  "ou": "leçon 3, exercice 1",
+  "avant": "Jérémie demande à Dieu s'il est un ruisseau trompeur. Dieu le console-t-il ? Expliquez sa réponse.\n<corrige><p>Il commence par le corriger",
+  "apres": "Dites ce qu'on appelle une confession de Jérémie. Dans l'une d'elles, il demande à Dieu s'il est un ruisseau trompeur. Dieu le console-t-il ?\n<corrige><p>C'est une prière où le prophète dit à Dieu la souffrance de sa mission, et non un aveu de ses péchés. Dieu commence par le corriger",
+  "raison": "L'objectif et le « Je sais… » demandent ce que sont les confessions ; l'exercice n'éprouvait que la réponse de Dieu.",
+  "source": "CONSIGNE.md ; cours 5, leçon 9",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 6, « Un livre plus court »",
+  "avant": "est plus courte que l’hébreu d’environ un septième à un huitième : il lui manque quelque deux mille sept cents mots.",
+  "apres": "est plus courte que l’hébreu d’environ un septième : il lui manque quelque trois mille mots.",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose. Les « deux mille sept cents mots » sont ceux de l'ancien compte : ils changent avec la fraction.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 6, tableau",
+  "avant": "<td>Environ un septième à un huitième plus court</td>",
+  "apres": "<td>Environ un septième plus court</td>",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 6, À retenir",
+  "avant": "et la Septante, plus courte d’un septième à un huitième et autrement",
+  "apres": "et la Septante, plus courte d’environ un septième et autrement",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 6, L'essentiel",
+  "avant": "<li>La Septante est plus courte d’environ un septième à un huitième et place",
+  "apres": "<li>La Septante est plus courte d’environ un septième et place",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 6, corrigé 1",
+  "avant": "<p>La Septante est plus courte d’environ un septième à un huitième. Elle place",
+  "apres": "<p>La Septante est plus courte d’environ un septième. Elle place",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "La Septante, repère",
+  "avant": "repere=\"plus courte d’un septième à un huitième\"",
+  "apres": "repere=\"plus courte d’environ un septième\"",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "La Septante, explication",
+  "avant": "un Jérémie plus court d’environ un septième à un huitième, où",
+  "apres": "un Jérémie plus court d’environ un septième, où",
+  "raison": "Deux estimations fondues en une. « Un huitième » vient d'un compte ancien fait à la main ; le compte fait par ordinateur donne un septième. Tout le site doit dire la même chose.",
+  "source": "Young-Jin Min, « The Two Different Books of Jeremiah » (3 097 mots en moins, compte fait par ordinateur) ; relecture de la paire 11-le-texte-les-langues-et-les-versions, point 4",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 11, À retenir",
+  "avant": "Hananya brise ce joug et annonce la fin de l’exil dans deux ans. Jérémie répond par le critère de l’accomplissement, puis par l’oracle du joug de fer ;",
+  "apres": "Hananya annonce la fin de l’exil dans deux ans. Jérémie répond par le critère de l’accomplissement ; Hananya brise alors le joug, et Dieu répond par l’oracle du joug de fer ;",
+  "raison": "Ordre du récit renversé : Hananya promet, Jérémie répond, et c'est alors qu'Hananya brise le joug. Le corps de la leçon et son corrigé le disent bien.",
+  "source": "Jérémie 28:2-14",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 11, L'essentiel",
+  "avant": "<li>Le prophète Hananya brise ce joug au Temple et annonce, avec les mêmes formules que Jérémie, la fin du joug babylonien dans deux ans.</li>",
+  "apres": "<li>Le prophète Hananya annonce au Temple, avec les mêmes formules que Jérémie, la fin du joug babylonien dans deux ans, puis il brise le joug que porte Jérémie.</li>",
+  "raison": "Ordre du récit renversé : Hananya promet, Jérémie répond, et c'est alors qu'Hananya brise le joug. Le corps de la leçon et son corrigé le disent bien.",
+  "source": "Jérémie 28:2-11",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Le joug et Hananya",
+  "avant": "Le prophète Hananya brise ce joug et promet la délivrance dans deux ans. Jérémie répond qu’un prophète de paix se reconnaît quand sa parole s’accomplit ; Hananya meurt la même année.",
+  "apres": "Le prophète Hananya promet la délivrance dans deux ans. Jérémie répond qu’un prophète de paix se reconnaît quand sa parole s’accomplit ; Hananya brise alors le joug, et il meurt la même année.",
+  "raison": "Ordre du récit renversé : Hananya promet, Jérémie répond, et c'est alors qu'Hananya brise le joug. Le corps de la leçon et son corrigé le disent bien.",
+  "source": "Jérémie 28:2-17",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "Rejeté par les siens",
+  "avant": "Quand Jésus demande ce qu’on dit de lui, certains répondent d’ailleurs qu’il est Jérémie.",
+  "apres": "Quand Jésus demande ce qu’on dit de lui, ses disciples répondent d’ailleurs que certains le prennent pour Jérémie.",
+  "raison": "Ce sont les disciples qui répondent, en rapportant l'opinion des gens.",
+  "source": "Matthieu 16:13-14",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 6, leçon 4, « Le regard du narrateur »",
+  "avant": "ce qui était caché, les Alliances adultères, les idoles,",
+  "apres": "ce qui était caché, les alliances adultères, les idoles,",
+  "raison": "Pactes de Juda avec ses voisins, et non l'Alliance de Dieu (erreur 1 du rédacteur, confirmée).",
+  "source": "documentation/cours.md, « Les mots écrits comme dans la Chérubin »",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 6, leçon 4, L'essentiel",
+  "avant": "seule, autrefois reine et maintenant soumise.",
+  "apres": "seule, autrefois princesse et maintenant réduite à la corvée.",
+  "raison": "Reste d'une ancienne traduction (erreur 2 du rédacteur, confirmée).",
+  "source": "Lamentations 1:1 dans la Chérubin",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8830",
+  "avant": "contraste, la loi sur le cœur,",
+  "apres": "contraste, la Loi sur le cœur,",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8858",
+  "avant": "<partie titre=\"La loi écrite sur le",
+  "apres": "<partie titre=\"La Loi écrite sur le",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8861",
+  "avant": "contenu de la loi reste le même ;",
+  "apres": "contenu de la Loi reste le même ;",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8861",
+  "avant": "Au Sinaï, la loi était écrite",
+  "apres": "Au Sinaï, la Loi était écrite",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8867",
+  "avant": "conséquences de cette loi intérieure :",
+  "apres": "conséquences de cette Loi intérieure :",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8870",
+  "avant": "lui-même, parce que la loi sera écrite dans",
+  "apres": "lui-même, parce que la Loi sera écrite dans",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8880",
+  "avant": "loi</td><td>La loi de Dieu</td><td>La même loi,",
+  "apres": "Loi</td><td>La Loi de Dieu</td><td>La même Loi,",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8886",
+  "avant": "Dieu, sur sa loi et sur le but",
+  "apres": "Dieu, sur sa Loi et sur le but",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8900",
+  "avant": "Dieu écrira sa loi, la même, sur",
+  "apres": "Dieu écrira sa Loi, la même, sur",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8906",
+  "avant": "écrira sa loi, la même loi, non plus",
+  "apres": "écrira sa Loi, la même Loi, non plus",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8918",
+  "avant": "Dieu mettra sa loi au fond d’eux-mêmes",
+  "apres": "Dieu mettra sa Loi au fond d’eux-mêmes",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8921",
+  "avant": "pas, c’est la loi elle-même : Dieu",
+  "apres": "pas, c’est la Loi elle-même : Dieu",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8924",
+  "avant": "accès, parce que la loi sera écrite dans",
+  "apres": "accès, parce que la Loi sera écrite dans",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8927",
+  "avant": "qu’il observe sa loi : Jérémie parle",
+  "apres": "qu’il observe sa Loi : Jérémie parle",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8927",
+  "avant": "Dieu écrira sa loi dans le cœur :",
+  "apres": "Dieu écrira sa Loi dans le cœur :",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8930",
+  "avant": "trois points : la loi est écrite sur",
+  "apres": "trois points : la Loi est écrite sur",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance, loi écrite sur le cœur (Jérémie 31:31-34) », ligne 8930",
+  "avant": "c’est toujours sa loi, et le but reste",
+  "apres": "c’est toujours sa Loi, et le but reste",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La religion du cœur et la circoncision du cœur (Jérémie 4:4) », ligne 9448",
+  "avant": "promet d’écrire sa loi « sur leur cœur ».",
+  "apres": "promet d’écrire sa Loi « sur leur cœur ».",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La religion du cœur et la circoncision du cœur (Jérémie 4:4) », ligne 9448",
+  "avant": "l’inscription de la loi de Dieu. Dieu",
+  "apres": "l’inscription de la Loi de Dieu. Dieu",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La religion du cœur et la circoncision du cœur (Jérémie 4:4) », ligne 9467",
+  "avant": "il écrira sa loi. Paul voit cette",
+  "apres": "il écrira sa Loi. Paul voit cette",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La religion du cœur et la circoncision du cœur (Jérémie 4:4) », ligne 9474",
+  "avant": "connaître et y écrira sa loi.</li>",
+  "apres": "connaître et y écrira sa Loi.</li>",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La religion du cœur et la circoncision du cœur (Jérémie 4:4) », ligne 9491",
+  "avant": "Dieu écrira sa loi « sur leur cœur ».",
+  "apres": "Dieu écrira sa Loi « sur leur cœur ».",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La religion du cœur et la circoncision du cœur (Jérémie 4:4) », ligne 9491",
+  "avant": "péché, puis la loi de Dieu. Le rapprochement",
+  "apres": "péché, puis la Loi de Dieu. Le rapprochement",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La religion du cœur et la circoncision du cœur (Jérémie 4:4) », ligne 9491",
+  "avant": "inscrivant sa loi. L’Alliance nouvelle",
+  "apres": "inscrivant sa Loi. L’Alliance nouvelle",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance dans le Nouveau Testament », ligne 9635",
+  "avant": "Dire comment la loi écrite sur le cœur",
+  "apres": "Dire comment la Loi écrite sur le cœur",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance dans le Nouveau Testament », ligne 9686",
+  "avant": "<partie titre=\"La loi écrite par l’Esprit\">",
+  "apres": "<partie titre=\"La Loi écrite par l’Esprit\">",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance dans le Nouveau Testament », ligne 9687",
+  "avant": "Dieu écrirait sa loi sur le cœur.",
+  "apres": "Dieu écrirait sa Loi sur le cœur.",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance dans le Nouveau Testament », ligne 9690",
+  "avant": "<p>La loi écrite sur le cœur,",
+  "apres": "<p>La Loi écrite sur le cœur,",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance dans le Nouveau Testament », ligne 9691",
+  "avant": "et il écrit sa loi dans les cœurs.",
+  "apres": "et il écrit sa Loi dans les cœurs.",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance dans le Nouveau Testament », ligne 9711",
+  "avant": "<li>La loi écrite sur le cœur",
+  "apres": "<li>La Loi écrite sur le cœur",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « La nouvelle Alliance dans le Nouveau Testament », ligne 9741",
+  "avant": "dire comment la loi écrite sur le cœur",
+  "apres": "dire comment la Loi écrite sur le cœur",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « Le Germe juste suscité à David (Jérémie 23:5-6 ; 33:14-16) », ligne 9874",
+  "avant": "endurci à la loi sur le cœur\"",
+  "apres": "endurci à la Loi sur le cœur\"",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « Le Germe juste suscité à David (Jérémie 23:5-6 ; 33:14-16) », ligne 9875",
+  "avant": "et écrira sa loi sur le cœur dans",
+  "apres": "et écrira sa Loi sur le cœur dans",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:17",
+  "ou": "cours 5, « Le Germe juste suscité à David (Jérémie 23:5-6 ; 33:14-16) », ligne 9881",
+  "avant": "Dieu écrirait sa loi dans le cœur",
+  "apres": "Dieu écrirait sa Loi dans le cœur",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 859",
+  "avant": "nouvelle où sa loi sera écrite dans",
+  "apres": "nouvelle où sa Loi sera écrite dans",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 873",
+  "avant": "faute là où la loi de Dieu aurait",
+  "apres": "faute là où la Loi de Dieu aurait",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 931",
+  "avant": "rompue : la même loi y sera écrite",
+  "apres": "rompue : la même Loi y sera écrite",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 972",
+  "avant": "class=\"al-t al-k\">où la loi est écrite</div>",
+  "apres": "class=\"al-t al-k\">où la Loi est écrite</div>",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 975",
+  "avant": "loi, enfin accomplie\"><div class=\"al-k\">la même loi",
+  "apres": "Loi, enfin accomplie\"><div class=\"al-k\">la même Loi",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 988",
+  "avant": "il y écrira sa loi, se fera connaître",
+  "apres": "il y écrira sa Loi, se fera connaître",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 991",
+  "avant": "31:33</b> La loi ne restera pas",
+  "apres": "31:33</b> La Loi ne restera pas",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 991",
+  "avant": "gravé, Dieu grave sa loi.</p>",
+  "apres": "gravé, Dieu grave sa Loi.</p>",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 992",
+  "avant": "<volet titre=\"La loi écrite par l’Esprit\">",
+  "apres": "<volet titre=\"La Loi écrite par l’Esprit\">",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 993",
+  "avant": "reconnaît dans cette loi écrite sur le",
+  "apres": "reconnaît dans cette Loi écrite sur le",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme",
+  "ou": "ligne 1003",
+  "avant": "l’abolir. La loi reste celle de",
+  "apres": "l’abolir. La Loi reste celle de",
+  "raison": "Il s'agit de la Loi de Moïse, que Dieu appelle « ma Loi » : majuscule. La minuscule reste dans « une loi écrite sur le cœur », « une autre loi » et la définition de la Loi nouvelle.",
+  "source": "Jérémie 31:33 dans la Chérubin ; documentation/bibles-lexique.md (tôrâ : « la Loi », avec majuscule partout où il s'agit de la Loi de Moïse)",
+  "gravite": "léger"
+ }
+]
