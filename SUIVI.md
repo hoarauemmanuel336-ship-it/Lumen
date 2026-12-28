@@ -165,7 +165,6 @@ FINI : 92-les-grands-textes-de-la-doctrine-sociale
 FINI : 93-la-famille-le-travail-l-economie-et-les-ideologies
 FINI : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
 FINI : 83-le-peche
-posé : 105-face-aux-protestants
 FINI : 93-la-communaute-politique-la-culture-et-la-paix
 FINI : 95-l-ascese-et-le-combat-spirituel
 FINI : 96-les-etapes-de-la-vie-spirituelle
@@ -184,3 +183,4 @@ FINI : 105-face-a-l-hindouisme
 FINI : 09-dieu-connu-par-la-raison
 FINI : 40-l-homme-image-de-dieu
 FINI : 78-la-fin-de-l-homme
+FINI : 105-face-aux-protestants
