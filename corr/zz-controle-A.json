@@ -1,0 +1,380 @@
+[
+ {
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 1, tableau des Alliances",
+  "avant": "<td>Une loi écrite dans les cœurs, l'Esprit, le pardon</td>",
+  "apres": "<td>La Loi écrite dans les cœurs, l'Esprit, le pardon</td>",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 8, tableau des deux Alliances",
+  "avant": "<td>Où est la loi</td>",
+  "apres": "<td>Où est la Loi</td>",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 5, leçon 2, « Pourquoi le Verbe doit être Dieu »",
+  "avant": "confessa le Fils « de même nature que le Père ».",
+  "apres": "confessa le Fils « consubstantiel au Père ».",
+  "raison": "« De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 5, leçon 2, mots clés, Homoousios",
+  "avant": "« de même substance » : le Fils est de même nature que le Père.",
+  "apres": "« de même substance » : le Fils est, avec le Père, un seul Dieu.",
+  "raison": "« De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:01",
+  "ou": "cours 8, leçon 6, l'analogie de la foi",
+  "avant": "confesse le Fils « de même nature que le Père » au concile de Nicée",
+  "apres": "confesse le Fils « consubstantiel au Père » depuis le concile de Nicée",
+  "raison": "« De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:02",
+  "ou": "cours 7, leçon 2, corrigé « Jérémie et saint Jean »",
+  "avant": "où Dieu écrira sa loi dans le cœur de son peuple",
+  "apres": "où Dieu écrira sa Loi dans le cœur de son peuple",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:02",
+  "ou": "cours 7, leçon 2, même corrigé",
+  "avant": "est cette loi écrite dans les cœurs",
+  "apres": "est cette Loi écrite dans les cœurs",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:02",
+  "ou": "cours 1, leçon 4, question du début",
+  "avant": "entre l'an 50 et la fin du premier siècle, naissent vingt-sept écrits",
+  "apres": "entre l'an 50 environ et la fin du premier siècle, ou le tout début du deuxième, naissent vingt-sept écrits",
+  "raison": "Accord avec la datation posée dans le thème 11 (cours 4 et 6).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:04",
+  "ou": "cours 5, leçon 3, Exode 3:14",
+  "avant": "“Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”",
+  "apres": "“Voici ce que tu diras aux fils d'Israël : ‘Je Suis’ m'a envoyé vers vous.”",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:09",
+  "ou": "Exode 3:14, cours 3 leçon 4, cours 4 leçon 8, cours 5 leçons 1 et 7",
+  "avant": "“Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”",
+  "apres": "“Voici ce que tu diras aux fils d'Israël : ‘Je Suis’ m'a envoyé vers vous.”",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger",
+  "n": 4
+ },
+ {
+  "cible": "cours:09",
+  "ou": "cours 1, leçon 5, Actes 17:23",
+  "avant": "portant cette inscription : « Au dieu inconnu. »",
+  "apres": "portant cette inscription : ‘Au dieu inconnu.’",
+  "raison": "Même règle : guillemets du troisième niveau.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, Exode 3:13",
+  "avant": "je leur dirai : « Le Dieu de vos pères m'a envoyé vers vous. » S'ils me demandent : « Quel est son nom ? », que",
+  "apres": "je leur dirai : ‘Le Dieu de vos pères m'a envoyé vers vous.’ S'ils me demandent : ‘Quel est son nom ?’, que",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, Exode 3:14",
+  "avant": "“Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”",
+  "apres": "“Voici ce que tu diras aux fils d'Israël : ‘Je Suis’ m'a envoyé vers vous.”",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, Exode 3:15",
+  "avant": "“Tu parleras ainsi aux fils d'Israël : « Le Seigneur, le Dieu de vos pères, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob, m'a envoyé vers vous. »",
+  "apres": "“Tu parleras ainsi aux fils d'Israël : ‘Le Seigneur, le Dieu de vos pères, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob, m'a envoyé vers vous.’",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 7, leçon 1, Matthieu 17:20",
+  "avant": "à cette montagne : « Passe d'ici à là-bas », et elle passera",
+  "apres": "à cette montagne : ‘Passe d'ici à là-bas’, et elle passera",
+  "raison": "Même règle : guillemets du troisième niveau.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, « L'odorat », premier paragraphe",
+  "avant": "Des recherches récentes montrent pourtant que notre odorat vaut bien mieux qu'on ne l'a cru. Aristote en tire une conséquence sur le langage : nous n'avons presque pas de mots propres pour les odeurs. Nous les nommons d'après leur source (une odeur de rose, de brûlé) ou d'après les saveurs (une odeur douce, une odeur âcre). Faute de mots pour elles, nous les désignons par ce qui leur ressemble.</p>",
+  "apres": "Aristote rattache à cette faiblesse la pauvreté de notre langage : nous n'avons presque pas de mots propres pour les odeurs. Nous les nommons d'après leur source (une odeur de rose, de brûlé) ou d'après les saveurs (une odeur douce, une odeur âcre). Faute de mots pour elles, nous les désignons par ce qui leur ressemble. Des recherches récentes montrent pourtant que notre odorat vaut bien mieux qu'on ne l'a cru.</p>",
+  "raison": "Raccord perdu par la correction : « en tire » renvoyait aux recherches récentes, insérées juste avant, au lieu de la remarque d'Aristote. La phrase sur les recherches passe à la fin du paragraphe.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, « Sa finesse chez l'homme »",
+  "avant": " L'idée vaut pour la main de l'homme, que guide son intelligence.</p>",
+  "apres": "</p>",
+  "raison": "Redite avec le paragraphe suivant, qui porte tout entier sur la main.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, paragraphe suivant",
+  "avant": "<p>La main en est le signe le plus clair. Aristote l'appelle",
+  "apres": "<p>La main montre le mieux ce lien entre le toucher et l'intelligence. Aristote l'appelle",
+  "raison": "Après l'ajout sur la taupe, « en » ne renvoyait plus à rien de clair.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 7, leçon 10, définition de la vertu",
+  "avant": "elle tient le milieu entre deux excès, ce milieu",
+  "apres": "elle tient le milieu entre deux vices, l'un par excès, l'autre par défaut, ce milieu",
+  "raison": "Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:06",
+  "ou": "cours 2, leçon 5, nom de l'exercice",
+  "avant": "nom=\"Un milieu entre deux excès\"",
+  "apres": "nom=\"Un milieu entre deux vices\"",
+  "raison": "Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts. Le corrigé dit lui-même « par excès » et « par défaut ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:08",
+  "ou": "cours 6, leçon 8, la vertu de force",
+  "avant": "au milieu, entre deux excès : la lâcheté",
+  "apres": "au milieu, entre deux vices : la lâcheté",
+  "raison": "Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:09",
+  "ou": "cours 6, leçon 5, question du début",
+  "avant": "Pour l'Apôtre, c'est de Dieu que toute paternité tient son nom, et non l'inverse.",
+  "apres": "Pour l'Apôtre, c'est de Dieu le Père que toute famille tient son nom, et non l'inverse.",
+  "raison": "Accord avec la Chérubin et avec les corrections déjà posées dans la même leçon : la phrase prête le mot « paternité » à saint Paul, qui écrit « famille ». La leçon explique plus bas la traduction de la Vulgate.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:09",
+  "ou": "cours 6, leçon 5, réponse à la question du début",
+  "avant": "c'est du Père que toute paternité « tient son nom ».",
+  "apres": "c'est du Père que toute famille « tient son nom ».",
+  "raison": "Accord avec la Chérubin et avec les corrections déjà posées dans la même leçon : la phrase prête le mot « paternité » à saint Paul, qui écrit « famille ». La leçon explique plus bas la traduction de la Vulgate.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:09",
+  "ou": "cours 1, leçon 9, les « Chrétiens allemands » et le régime nazi",
+  "avant": "Pour justifier cette Alliance, il s'appuie",
+  "apres": "Pour justifier cette alliance, il s'appuie",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 1, leçon 3, Platon et les pythagoriciens",
+  "avant": "beaucoup de cette Alliance entre science et salut",
+  "apres": "beaucoup de cette alliance entre science et salut",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 10, leçon 4, corrigé sur Vitoria",
+  "avant": "de l'Alliance de la fidélité au maître",
+  "apres": "de l'alliance de la fidélité au maître",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 10, leçon 5, corrigé sur Cano",
+  "avant": "il en garde l'Alliance de la <i>Somme</i>",
+  "apres": "il en garde l'alliance de la <i>Somme</i>",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 7, leçon 8, description de la leçon",
+  "avant": "et l'Alliance de la foi et de la raison.\">",
+  "apres": "et l'alliance de la foi et de la raison.\">",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 7, leçon 8, corrigé",
+  "avant": "la forme exégétique de l'Alliance entre foi et raison",
+  "apres": "la forme exégétique de l'alliance entre foi et raison",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 1, leçon 6, la « métaphysique de l'Exode »",
+  "avant": "Cette lecture est discutée par les exégètes, qui entendent d'abord le nom divin",
+  "apres": "Cette lecture est discutée par les exégètes, dont beaucoup entendent d'abord le nom divin",
+  "raison": "Même correction que dans le thème 07 : beaucoup d'exégètes lisent ainsi le Nom, d'autres y voient un refus de livrer un nom.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:10",
+  "ou": "cours 1, leçon 6, corrigé",
+  "avant": "Il faut ajouter que les exégètes lisent d'abord ce nom",
+  "apres": "Il faut ajouter que beaucoup d'exégètes lisent d'abord ce nom",
+  "raison": "Même correction que dans le thème 07 : beaucoup d'exégètes lisent ainsi le Nom, d'autres y voient un refus de livrer un nom.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 7, leçon 4, prérequis",
+  "avant": "a été écrit en grec dans la seconde moitié du Ier siècle.",
+  "apres": "a été écrit en grec, pour l'essentiel dans la seconde moitié du Ier siècle.",
+  "raison": "Accord avec la datation posée dans le cours 6 (« ou tout début du deuxième ») et avec le diagramme, qui dit « pour l'essentiel ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 7, leçon 9, tableau des auteurs classiques",
+  "avant": "<td>Nouveau Testament</td><td>Seconde moitié du Ier siècle</td>",
+  "apres": "<td>Nouveau Testament</td><td>Pour l'essentiel, seconde moitié du Ier siècle</td>",
+  "raison": "Même raison.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 7, leçon 9, réponse à la question de départ",
+  "avant": "et ses livres complets de deux cent cinquante à trois cents ans",
+  "apres": "et ses codex complets de deux cent cinquante à trois cents ans",
+  "raison": "Le tableau de la leçon parle des codex complets du IVe siècle ; des livres entiers sont copiés bien plus tôt.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 2, les points-voyelles",
+  "avant": "À partir du VIIe siècle environ, des savants juifs, les massorètes, à l'œuvre du VIe au Xe siècle, ont ajouté",
+  "apres": "À partir du VIIe siècle environ, les massorètes, des savants juifs à l'œuvre du VIe au Xe siècle, ont ajouté",
+  "raison": "Phrase alourdie par la correction : deux appositions de suite.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, question du début",
+  "avant": "Pourquoi presque toutes les Bibles catholiques écrivent-elles",
+  "apres": "Pourquoi la plupart des Bibles catholiques écrivent-elles",
+  "raison": "Accord avec les six corrections de la même leçon (« la plupart »).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 9, corrigé 1",
+  "avant": "L'araméen, parlé en Palestine et vers l'Orient, n'aurait pas été compris dans ces villes.",
+  "apres": "L'araméen, parlé en Palestine et vers l'Orient, n'aurait pas été compris à Corinthe ou à Rome.",
+  "raison": "La phrase d'avant nomme Antioche, en Syrie, où l'on comprenait aussi l'araméen : « dans ces villes » est faux.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 10, réponse à la question de départ",
+  "avant": "l'amour, un nom rare que la Septante avait rendu courant, l'assemblée de la cité,",
+  "apres": "l'amour (<i>agapè</i>, un nom rare que la Septante avait rendu courant), l'assemblée de la cité,",
+  "raison": "L'apposition au milieu de la liste se lisait comme un élément de plus.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 1, leçon 5, mots clés, Saint Jérôme",
+  "avant": "docteur de l'Église (vers 347-420), qui apprit",
+  "apres": "docteur de l'Église (né vers 347, mort en 419 ou 420), qui apprit",
+  "raison": "Même correction que dans les thèmes 11 et 12 : « 419 ou 420 ». Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 9, leçon 5, première partie",
+  "avant": "Saint Jérôme est mort à Bethléem le 30 septembre 420. Pour le quinzième",
+  "apres": "Saint Jérôme est mort à Bethléem le 30 septembre 419 ou 420, et l'Église retient la seconde date. Pour le quinzième",
+  "raison": "Même correction que dans les thèmes 11 et 12 : « 419 ou 420 ». Endroit oublié. La suite explique le centenaire de 1920.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 9, leçon 5, repère",
+  "avant": "<repere titre=\"30 septembre 420\">",
+  "apres": "<repere titre=\"30 septembre 419 ou 420\">",
+  "raison": "Même correction que dans les thèmes 11 et 12 : « 419 ou 420 ». Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 9, leçon 5, corrigé",
+  "avant": "30 septembre 420 : il meurt à Bethléem.",
+  "apres": "30 septembre 419 ou 420 : il meurt à Bethléem.",
+  "raison": "Même correction que dans les thèmes 11 et 12 : « 419 ou 420 ». Endroit oublié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 1, leçon 8, question du début",
+  "avant": "<p>Vers 735 avant le Christ, le prophète Isaïe",
+  "apres": "<p>Vers 734 avant le Christ, le prophète Isaïe",
+  "raison": "Même correction que dans le cours 4, leçon 6 : la crise d'Achaz est placée vers 734 partout ailleurs.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 1, leçon 11, 2 Corinthiens 3:6, texte et corrigé",
+  "avant": "qui inscrit la loi dans les cœurs",
+  "apres": "qui inscrit la Loi dans les cœurs",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "cible": "cours:12",
+  "ou": "cours 3, leçon 10, exercice « Une déesse ? »",
+  "avant": "Faire de Marie une arche d'alliance ou un buisson ardent",
+  "apres": "Faire de Marie une arche de l'Alliance ou un buisson ardent",
+  "raison": "Même correction que dans le diagramme du thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:03-l-autorite-de-l-enseignement",
+  "ou": "bulle de l'excommunication",
+  "avant": "on ne peut refuser de la lever à celui qui renonce à son obstination",
+  "apres": "on ne peut en refuser la levée à celui qui renonce à son obstination",
+  "raison": "Construction : on lève une peine, on ne la « lève » pas « à » quelqu'un.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:10-le-moyen-age",
+  "ou": "les deux chemins, Tolède et Sicile",
+  "avant": "Averroès et Maïmonide suivent au XIIIe.",
+  "apres": "Averroès et Maïmonide suivent au siècle suivant.",
+  "raison": "« Au XIIIe » reste en suspens à la fin de la phrase.",
+  "gravite": "léger"
+ }
+]

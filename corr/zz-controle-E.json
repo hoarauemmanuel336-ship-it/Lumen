@@ -1,0 +1,522 @@
+[
+ {
+  "cible": "cours:24",
+  "ou": "cours 6, leçon 12, attention",
+  "avant": "La lettre, imprimée dans les actes du Saint-Siège, est du 28 juillet 1882, et Benoît XVI, en 2007, donne cette année pour les deux Cyrille.",
+  "apres": "Les actes du Saint-Siège datent la lettre du 28 juillet 1882, et Benoît XVI, en 2007, donne cette année pour les deux Cyrille.",
+  "raison": "Acta Sanctae Sedis 15 (1882) date le bref du 28 juillet 1882 en donnant l'office et la messe ; que la lettre entière y soit imprimée n'est pas vérifié.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 2, leçon 1",
+  "avant": "Il meurt vers 253-254, à Tyr, des suites des tortures subies pendant la persécution de Dèce.",
+  "apres": "Il meurt vers 253-254, à Tyr, peut-être des suites des tortures subies pendant la persécution de Dèce.",
+  "raison": "Le cours 23 dit sa mort par les tortures seulement probable : même correction que dans l'introduction d'Origène.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 4, leçon 8",
+  "avant": "il meurt quelques années plus tard, vers 253-254, des suites de ces tortures.",
+  "apres": "il meurt quelques années plus tard, vers 253-254, peut-être des suites de ces tortures.",
+  "raison": "Le cours 23 dit sa mort par les tortures seulement probable : même correction que dans l'introduction d'Origène.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 4, sous-titre",
+  "avant": "L'évêque qui avait écouté l'apôtre Jean, sa lettre aux Philippiens",
+  "apres": "L'évêque qui avait écouté Jean, sa lettre aux Philippiens",
+  "raison": "Accord avec l'introduction corrigée et la leçon 2 : que ce Jean soit l'apôtre est la position de la tradition.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 4, bilan, corrigé",
+  "avant": "Dans sa jeunesse, il avait écouté l'apôtre Jean et d'autres témoins du Seigneur",
+  "apres": "Dans sa jeunesse, il avait écouté Jean, l'apôtre selon la tradition, et d'autres témoins du Seigneur",
+  "raison": "Accord avec l'introduction corrigée et la leçon 2 : que ce Jean soit l'apôtre est la position de la tradition.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:22",
+  "ou": "cours 6, leçon 1",
+  "avant": "Hiérapolis gardait aussi le tombeau de l'apôtre Philippe et de ses filles.",
+  "apres": "Hiérapolis gardait aussi le tombeau de Philippe et de ses filles.",
+  "raison": "La suite du paragraphe dit que Polycrate confond sans doute l'apôtre avec Philippe l'évangéliste ; même correction que dans le diagramme des Pères apostoliques.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:22",
+  "ou": "cours 6, leçon 1, corrigé",
+  "avant": "elle gardait aussi le tombeau de l'apôtre Philippe.",
+  "apres": "elle gardait aussi le tombeau de Philippe, que Polycrate tient pour l'apôtre.",
+  "raison": "Même raison.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:22",
+  "ou": "cours 6, leçon 4, exercice « Un écrivain sorti de l'Église »",
+  "avant": "Tertullien a fini hors de la communion de l'Église.",
+  "apres": "Tertullien a fini, selon saint Jérôme, hors de la communion de l'Église.",
+  "raison": "Accord avec l'encadré corrigé de la même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2",
+  "avant": "Le deuxième rappelle Ninive, la ville que le prophète Jonas",
+  "apres": "La deuxième rappelle Ninive, la ville que le prophète Jonas",
+  "raison": "Accord oublié : il s'agit de la deuxième hymne.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 13, leçon 12, tableau",
+  "avant": "Le refus de toute Alliance avec la philosophie",
+  "apres": "Le refus de toute alliance avec la philosophie",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 15, leçon 10, définition",
+  "avant": "avec les avantages et les risques de cette Alliance.</definition>",
+  "apres": "avec les avantages et les risques de cette alliance.</definition>",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:23",
+  "ou": "cours 15, leçon 10, à retenir",
+  "avant": "un critère pour juger l'Alliance de l'Église et du pouvoir",
+  "apres": "un critère pour juger l'alliance de l'Église et du pouvoir",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:23-l-afrique-et-alexandrie",
+  "ou": "Lactance, ère constantinienne",
+  "avant": "avec les avantages et les risques de cette Alliance.",
+  "apres": "avec les avantages et les risques de cette alliance.",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 8, leçon 5, corrigé",
+  "avant": "Leur Alliance a permis le synode du Chêne",
+  "apres": "Leur alliance a permis le synode du Chêne",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "cours 4, leçon « Foi et intelligence », description",
+  "avant": "et l'héritage de cette Alliance dans l'Église.",
+  "apres": "et l'héritage de cette alliance dans l'Église.",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "même leçon, l'essentiel",
+  "avant": "ont reçu cette Alliance de la foi et de la raison.",
+  "apres": "ont reçu cette alliance de la foi et de la raison.",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "cours 4, leçon « Augustin et le platonisme », description",
+  "avant": "et le jugement de l'Église sur cette Alliance.",
+  "apres": "et le jugement de l'Église sur cette alliance.",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 3, leçon 6",
+  "avant": "Le schisme d'Antioche empêchait l'Alliance entre les nicéens",
+  "apres": "Le schisme d'Antioche empêchait l'alliance entre les nicéens",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:26",
+  "ou": "cours 5, leçon 12, corrigé",
+  "avant": "« Mais ce sont eux qui, par eux-mêmes, se sont rendus mauvais »",
+  "apres": "« Mais ce sont eux qui, d'eux-mêmes, se sont rendus mauvais »",
+  "raison": "La leçon cite le concile avec « d'eux-mêmes » : même citation, mêmes mots.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 10, leçon 3, « Deux travaux à finir »",
+  "avant": "Les savants discutent si Bède les traduisait aussi en anglais. Il donne la raison de ce travail :",
+  "apres": "On discute encore pour savoir s'il les traduisait aussi en anglais. Bède donne la raison de ce travail :",
+  "raison": "Tournure plus naturelle ; « il » se rapportait mal après « les savants ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 8, leçon 3, « Le Registre »",
+  "avant": "sans leur accorder plus que la loi romaine.",
+  "apres": "sans leur accorder plus que ce que permet la loi romaine.",
+  "raison": "La phrase se lisait « plus que la loi romaine » ne leur est accordé : sens obscur.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 8, leçon 5, repère 597",
+  "avant": "Arrivée dans le Kent ; baptême du roi Æthelberht ; à Noël, plus de dix mille baptêmes.",
+  "apres": "Arrivée dans le Kent ; à Noël, plus de dix mille baptêmes. Le roi Æthelberht est baptisé sans doute dès cette année.",
+  "raison": "La leçon dit que la date du baptême est discutée ; même point que dans le diagramme corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:25",
+  "ou": "cours 8, leçon 5, corrigé",
+  "avant": "où le roi Æthelberht les accueille et reçoit le baptême.",
+  "apres": "où le roi Æthelberht les accueille ; il reçoit le baptême, sans doute dès cette année.",
+  "raison": "La leçon dit que la date du baptême est discutée ; même point que dans le diagramme corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 2",
+  "avant": "Il exhorte Eutychès à se soumettre à ce que le pape de Rome écrira, parce que",
+  "apres": "Il exhorte Eutychès à recevoir avec obéissance ce qu'a écrit le pape de la ville de Rome, parce que",
+  "raison": "La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 2",
+  "avant": "Un évêque d'Occident dit ainsi, avant même que Léon se prononce, où se trouve",
+  "apres": "Un évêque d'Occident dit ainsi, avant même que le concile se réunisse, où se trouve",
+  "raison": "Suite de la correction précédente : la lettre renvoie à un écrit du pape.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 2, exercice",
+  "avant": "qui l'exhorte à se soumettre à ce que le pape écrira.",
+  "apres": "qui l'exhorte à recevoir avec obéissance ce qu'a écrit le pape.",
+  "raison": "La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 2, corrigé",
+  "avant": "elle s'exprime ici spontanément, avant que Léon se prononce, et elle annonce",
+  "apres": "elle s'exprime ici spontanément, avant que le concile se réunisse, et elle annonce",
+  "raison": "Même raison.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, bilan, corrigé",
+  "avant": "et Pierre Chrysologue l'invite à se soumettre à ce que le pape écrira",
+  "apres": "et Pierre Chrysologue l'exhorte à recevoir avec obéissance ce qu'a écrit le pape",
+  "raison": "La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, repère 730",
+  "avant": "Déposition du patriarche Germain, qui refuse de suivre l'empereur.",
+  "apres": "Départ forcé du patriarche Germain, qui refuse de suivre l'empereur.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, attention",
+  "avant": "que le patriarche Germain est déposé pour avoir refusé de suivre l'empereur, et que Jean",
+  "apres": "que le patriarche Germain perd sa charge pour avoir refusé de suivre l'empereur, et que Jean",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, vérification",
+  "avant": "Germain est déposé et remplacé par Anastase.",
+  "apres": "Germain doit quitter sa charge, et Anastase le remplace.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, l'essentiel",
+  "avant": "prend position contre les images vers 726-730 et dépose en 730 le patriarche Germain, qui lui résiste.</li>",
+  "apres": "prend position contre les images vers 726-730 et écarte en 730 le patriarche Germain, qui lui résiste.</li>",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, exercice « Les étapes de la crise »",
+  "avant": "le concile de Nicée II ; la déposition du patriarche Germain ;",
+  "apres": "le concile de Nicée II ; le départ forcé du patriarche Germain ;",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, corrigé « Les étapes de la crise »",
+  "avant": "Déposition du patriarche Germain : 730.",
+  "apres": "Départ forcé du patriarche Germain : 730.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, corrigé",
+  "avant": "Germain paie ce refus de sa déposition.",
+  "apres": "Germain paie ce refus de la perte de sa charge.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, corrigé",
+  "avant": "le patriarche Germain est déposé en 730 pour avoir refusé de suivre l'empereur ;",
+  "apres": "le patriarche Germain perd sa charge en 730 pour avoir refusé de suivre l'empereur ;",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 8",
+  "avant": "et parle de la déposition du patriarche Germain, peu après 730",
+  "apres": "et parle du départ forcé du patriarche Germain, peu après 730",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 8, corrigé",
+  "avant": "le deuxième, qui mentionne la déposition de Germain, de peu après 730",
+  "apres": "le deuxième, qui mentionne le départ forcé de Germain, de peu après 730",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, bilan, corrigé",
+  "avant": "premières mesures de Léon III contre les images et déposition du patriarche Germain,",
+  "apres": "premières mesures de Léon III contre les images et départ forcé du patriarche Germain,",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 12, bilan, corrigé",
+  "avant": "sans risquer la déposition ou l'exil qui frappent le patriarche Germain",
+  "apres": "sans risquer le sort du patriarche Germain, forcé de quitter sa charge",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene",
+  "ou": "frise de l'iconoclasme",
+  "avant": "contre les images ; Germain déposé",
+  "apres": "contre les images ; Germain écarté",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene",
+  "ou": "explication de Léon III",
+  "avant": "et dépose en 730 le patriarche Germain, qui lui résiste.",
+  "apres": "et écarte en 730 le patriarche Germain, qui lui résiste.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 8, leçon 2, corrigé « Le sûr et le douteux »",
+  "avant": "la démission de Germain et son refus sont bien attestés.",
+  "apres": "le refus de Germain et son départ sont bien attestés.",
+  "raison": "Accord avec l'encadré corrigé de la même leçon.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 8, leçon 8, exercice",
+  "avant": "quelles images elle autorise, où, quel honneur leur rendre",
+  "apres": "quelles images elle veut, où, quel honneur leur rendre",
+  "raison": "Le concile veut que ces images soient placées : accord avec les corrections de la même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:28-de-constantinople-ii-a-nicee-ii",
+  "ou": "explication « Quelles images, et où »",
+  "avant": "Les saintes images, comme la figure de la croix, peuvent être faites en peinture, en mosaïque ou en toute matière convenable, et placées dans les églises",
+  "apres": "Les saintes images, comme la figure de la croix, faites en peinture, en mosaïque ou en toute matière convenable, doivent être placées dans les églises",
+  "raison": "Le concile veut que ces images soient placées : accord avec les corrections de la même leçon.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 11, leçon 2",
+  "avant": "dans une formule que l'empereur a déjà essayée en Arménie dès 622 :",
+  "apres": "dans une formule que l'empereur a déjà essayée en Arménie en 622 :",
+  "raison": "« Déjà » et « dès » se répétaient.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 11, description",
+  "avant": "veut refaire l'unité en taisant Chalcédoine :",
+  "apres": "veut refaire l'unité en taisant la définition de Chalcédoine :",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 5, bilan, corrigé",
+  "avant": "qui tait Chalcédoine pour refaire l'unité",
+  "apres": "qui tait la définition de Chalcédoine pour refaire l'unité",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:28",
+  "ou": "cours 6, leçon 1, corrigé",
+  "avant": "condamne Nestorius et Eutychès et se tait sur Chalcédoine.",
+  "apres": "condamne Nestorius et Eutychès et passe sous silence la définition de Chalcédoine.",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:28-de-constantinople-ii-a-nicee-ii",
+  "ou": "frise, l'Hénotique",
+  "avant": "un « acte d'union » qui tait Chalcédoine",
+  "apres": "un « acte d'union » qui tait la définition de Chalcédoine",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:24",
+  "ou": "cours 10, leçon 3",
+  "avant": "qui cherchait la paix en faisant silence sur Chalcédoine,",
+  "apres": "qui cherchait la paix en faisant silence sur la définition de Chalcédoine,",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:29",
+  "ou": "cours 1, leçon 4, mot clé",
+  "avant": "pour réconcilier les adversaires de Chalcédoine en passant ce concile sous silence ;",
+  "apres": "pour réconcilier les adversaires de Chalcédoine en passant sous silence la définition de ce concile ;",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:29",
+  "ou": "cours 1, leçon 4, corrigé",
+  "avant": "qui passe Chalcédoine sous silence, et le pape",
+  "apres": "qui passe sous silence la définition de Chalcédoine, et le pape",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:29",
+  "ou": "cours 1, leçon 10, corrigé",
+  "avant": "qui passait Chalcédoine sous silence ;",
+  "apres": "qui passait sous silence la définition de Chalcédoine ;",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:29",
+  "ou": "cours 8, leçon 2",
+  "avant": "les adversaires du concile de Chalcédoine en évitant d'en parler.",
+  "apres": "les adversaires du concile de Chalcédoine sans reconnaître sa définition.",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:27",
+  "ou": "cours 5, leçon 5",
+  "avant": "interroge douze chrétiens venus de Scilli, une petite ville d'Afrique,",
+  "apres": "interroge douze chrétiens venus de Scilli, une localité d'Afrique dont on ignore l'emplacement,",
+  "raison": "Accord avec le cours 3 et le diagramme corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 10, leçon 8",
+  "avant": "la pénitence publique, accordée une seule fois dans la vie,",
+  "apres": "la pénitence publique, accordée rarement et, dans certaines régions, une seule fois dans la vie,",
+  "raison": "Le Catéchisme dit « dans certaines régions » ; même correction que dans le cours 29.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 13, leçon 7, définition",
+  "avant": "en 1394, les cardinaux d'Avignon s'engagent à travailler",
+  "apres": "en 1394, presque tous les cardinaux d'Avignon s'engagent à travailler",
+  "raison": "Dix-huit des vingt et un cardinaux ont signé ; accord avec la phrase corrigée de la même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 13, leçon 7, l'essentiel",
+  "avant": "les cardinaux d'Avignon s'étaient engagés à travailler à l'unité",
+  "apres": "presque tous les cardinaux d'Avignon s'étaient engagés à travailler à l'unité",
+  "raison": "Dix-huit des vingt et un cardinaux ont signé ; accord avec la phrase corrigée de la même leçon.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2",
+  "avant": "attribuées aux béguines et aux bégards et blâme leur état de vie ; ses décrets sont publiés en 1317.",
+  "apres": "attribuées aux béguines et aux bégards et interdit leur état de vie sans règle approuvée ; ses décrets sont publiés en 1317.",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2, l'essentiel",
+  "avant": "valent à leur état de vie le blâme du concile de Vienne, publié en 1317, qui admet pourtant que des femmes fidèles vivent en communauté dans la pénitence.",
+  "apres": "conduisent le concile de Vienne à interdire leur état de vie, par un décret publié en 1317, qui admet pourtant que des femmes fidèles vivent en communauté dans la pénitence.",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours. La phrase corrigée se lisait mal (« leur vie sans règle vaut à leur état de vie… »).",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2, corrigé",
+  "avant": "attribuées aux béguines et aux bégards et blâme leur état de vie, décrets publiés en 1317.",
+  "apres": "attribuées aux béguines et aux bégards et interdit leur état de vie, sauf pour les femmes fidèles qui vivent dans la pénitence ; ses décrets sont publiés en 1317.",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2, corrigé",
+  "avant": "et blâmé une vie consacrée sans règle ; mais Jean XXII a précisé ensuite",
+  "apres": "et interdit leur état de vie sans règle approuvée ; mais il a excepté les femmes fidèles qui vivent dans la pénitence, et Jean XXII a précisé ensuite",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme:30-le-renouveau-religieux",
+  "ou": "carte « Les béguines », volet « Admirées et soupçonnées »",
+  "avant": "condamne des erreurs attribuées à certaines d'entre elles et blâme leur état de vie, par des décrets publiés en 1317.",
+  "apres": "condamne des erreurs attribuées à certaines d'entre elles et interdit leur état de vie, par des décrets publiés en 1317.",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.",
+  "gravite": "important"
+ },
+ {
+  "cible": "diagramme:30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vienne",
+  "ou": "ouverture de la section des croisades",
+  "avant": "quatre-vingt-huit ans, puis une quinzaine d'années, avec une brève interruption, à la suite d'un traité, avant de perdre",
+  "apres": "quatre-vingt-huit ans, puis, grâce à un traité, une quinzaine d'années presque sans interruption, avant de perdre",
+  "raison": "Phrase hachée par trois incises ; même sens.",
+  "gravite": "léger"
+ }
+]

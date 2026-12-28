@@ -253,24 +253,6 @@
   "gravite": "léger"
  },
  {
-  "cible": "cours:56",
-  "ou": "cours 4, leçon 2, le cas d'Écône",
-  "avant": "et que les problèmes à traiter étaient « de nature essentiellement doctrinale ».</p>",
-  "apres": "et que les problèmes à traiter étaient « de nature essentiellement doctrinale ». Le 1er juillet 2026, deux de ces évêques en ont ordonné quatre autres à Écône, de nouveau sans mandat du pape ; le lendemain, le Dicastère pour la doctrine de la foi a déclaré les six excommuniés pour un acte de nature schismatique.</p>",
-  "raison": "Le récit s'arrêtait à la levée des excommunications, en 2009.",
-  "source": "Vatican News, 2 juillet 2026 (vaticannews.va, « Holy See decrees excommunication ») ; Aleteia, 2 et 6 juillet 2026. Pages lues par un outil qui résume ; le décret lui-même n'a pas été lu",
-  "gravite": "important"
- },
- {
-  "cible": "cours:56",
-  "ou": "cours 5, leçon 2, encadré Attention",
-  "avant": "Benoît XVI a levé en 2009 l'excommunication des quatre évêques ainsi ordonnés.",
-  "apres": "Benoît XVI a levé en 2009 l'excommunication des quatre évêques ainsi ordonnés. Le 1er juillet 2026, deux d'entre eux ont à leur tour ordonné quatre évêques sans mandat du pape, et le Saint-Siège a déclaré les six excommuniés.",
-  "raison": "Même mise à jour.",
-  "source": "Vatican News, 2 juillet 2026",
-  "gravite": "important"
- },
- {
   "cible": "diagramme",
   "ou": "frise « des Douze à Vatican II », vers 110",
   "avant": "Toutes supposent la même forme : dans chaque Église, un seul évêque",

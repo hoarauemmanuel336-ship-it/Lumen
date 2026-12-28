@@ -97,5 +97,14 @@
   "raison": "L'origine de la date est discutée : le calcul est une explication, non un fait établi.",
   "gravite": "léger",
   "n": 1
+ },
+ {
+  "cible": "diagramme:82-les-vertus-cardinales-et-leurs-annexes",
+  "ou": "jeûne",
+  "avant": "Élie a marché quarante jours vers l'Horeb avec la force d'un seul repas,",
+  "apres": "Élie a marché quarante jours vers l'Horeb, fortifié par la nourriture de l'ange,",
+  "raison": "Élie mange deux fois avant de partir (1 Rois 19:6-8).",
+  "gravite": "léger",
+  "n": 1
  }
 ]

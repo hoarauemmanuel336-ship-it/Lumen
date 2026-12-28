@@ -1,0 +1,235 @@
+[
+ {
+  "cible": "cours:18",
+  "ou": "cours 4, leçon 4, après Marc 6:3",
+  "avant": "<b>Marc 6:3</b>.</li>\n</ul>\n<p>Les « frères » nommés ici sont de proches parents de Jésus : le mot a ce sens large dans la langue de la Bible, et l'Église enseigne que Marie est restée toujours vierge (Catéchisme de l'Église catholique 499-500).</p>",
+  "apres": "<b>Marc 6:3</b>. Ces « frères » sont de proches parents de Jésus : le mot a ce sens large dans la langue de la Bible, et l'Église enseigne que Marie est restée toujours vierge (Catéchisme de l'Église catholique 499-500).</li>\n</ul>",
+  "raison": "L'ajout, juste sur le fond, coupait le fil : « La réponse de Pierre est juste » suivait un paragraphe sur les frères de Jésus. Il passe dans la ligne du verset.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 4, leçon 17, « Le visage humain de Jésus »",
+  "avant": "unie à la Sagesse de Dieu dans la personne du Fils, la connaissance humaine du Christ savait pleinement ce qu'il était venu révéler ;",
+  "apres": "par son union à la Sagesse de Dieu dans la personne du Fils, l'intelligence humaine du Christ connaissait pleinement ce qu'il était venu révéler ;",
+  "raison": "Une « connaissance » ne « sait » pas : phrase mal construite dans la correction posée.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 4, leçon 17, corrigé « Vraiment homme »",
+  "avant": "le Catéchisme (474) explique que ce qu'il reconnaît ignorer",
+  "apres": "le Catéchisme (474) explique que l'intelligence humaine du Christ, unie à la Sagesse de Dieu, connaissait pleinement ce qu'il était venu révéler, et que ce qu'il reconnaît ignorer",
+  "raison": "Le corrigé garde l'omission corrigée dans la leçon : seule la seconde moitié du numéro y est donnée.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:18",
+  "ou": "cours 4, leçon 18, L'essentiel",
+  "avant": "<li>Marc commence au baptême de Jésus, où le Père",
+  "apres": "<li>Marc place dès ses premières lignes le baptême de Jésus, où le Père",
+  "raison": "Même erreur que dans le cours sur Jean, déjà corrigée : Marc commence à la prédication de Jean-Baptiste.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:18-marc",
+  "ou": "la famille de Jésus et les scribes (Marc 3:22)",
+  "avant": "par le prince des démons",
+  "apres": "par le chef des démons",
+  "raison": "Mot de la Chérubin (Marc 3:22), comme dans le diagramme de Matthieu, déjà corrigé.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:18-marc",
+  "ou": "les cinq controverses, étiquette de la main desséchée",
+  "avant": "« sauver une vie ou tuer ? »",
+  "apres": "« De sauver une vie ou de tuer ? »",
+  "raison": "Mots de Jésus entre guillemets, inexacts (Marc 3:4).",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 5, 7, 8, 9 et 10 : séjour à Éphèse, onze endroits",
+  "avant": "52-55",
+  "apres": "53-56",
+  "raison": "Les corrections posées se contredisent : deux passages (cours 4 et 5) ont été mis à 53-56, comme le cours sur la vie de Paul, et un autre (cours 9) ramené à 52-55. La leçon 3 du cours 5 donnait les deux dates.",
+  "gravite": "important",
+  "n": 11
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 4, leçon 2, l'arrivée à Éphèse",
+  "avant": "Vers 52, il arrive à Éphèse",
+  "apres": "Vers 53, il arrive à Éphèse",
+  "raison": "La même leçon place maintenant le séjour de 53 à 56.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 4, leçon 2, repères",
+  "avant": "<repere titre=\"Vers 52\">Arrivée de Paul à Éphèse",
+  "apres": "<repere titre=\"Vers 53\">Arrivée de Paul à Éphèse",
+  "raison": "Même raison.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 15, repères",
+  "avant": "<repere titre=\"Vers 50-52\">Séjour de Paul à Corinthe, un an",
+  "apres": "<repere titre=\"Vers 50-51\">Séjour de Paul à Corinthe, un an",
+  "raison": "Le séjour de dix-huit mois est daté de 50-51 dans les cours 2 et 4 et, depuis la correction posée, dans le diagramme de la vie de Paul.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 20, corrigé des dix étapes",
+  "avant": "le séjour à Corinthe, vers 50-52, daté",
+  "apres": "le séjour à Corinthe, vers 50-51, daté",
+  "raison": "Le séjour de dix-huit mois est daté de 50-51 dans les cours 2 et 4 et, depuis la correction posée, dans le diagramme de la vie de Paul.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 3, leçon 1, repères",
+  "avant": "<repere titre=\"Vers 50-52\">Premier séjour de Paul à Corinthe",
+  "apres": "<repere titre=\"Vers 50-51\">Premier séjour de Paul à Corinthe",
+  "raison": "Le séjour de dix-huit mois est daté de 50-51 dans les cours 2 et 4 et, depuis la correction posée, dans le diagramme de la vie de Paul.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 5, leçon 1, repères",
+  "avant": "<repere titre=\"Vers 50-52\">Fondation de l'Église de Corinthe ;",
+  "apres": "<repere titre=\"Vers 50-51\">Fondation de l'Église de Corinthe ;",
+  "raison": "Le séjour de dix-huit mois est daté de 50-51 dans les cours 2 et 4 et, depuis la correction posée, dans le diagramme de la vie de Paul.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:19-la-vie-et-les-voyages-de-paul",
+  "ou": "« Les années silencieuses », description",
+  "avant": "Près de dix ans en Syrie et en Cilicie.",
+  "apres": "Environ huit ans en Syrie et en Cilicie.",
+  "raison": "Le cours dit maintenant « environ huit ans », d'après ses propres dates (37 à 45) ; le diagramme avait gardé dix.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:19-la-vie-et-les-voyages-de-paul",
+  "ou": "« Les années silencieuses », explication",
+  "avant": "Commencent près de dix ans dont nous ne savons",
+  "apres": "Commencent environ huit ans dont nous ne savons",
+  "raison": "Le cours dit maintenant « environ huit ans », d'après ses propres dates (37 à 45) ; le diagramme avait gardé dix.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 20, ce que les dates apprennent",
+  "avant": "la lettre aux Romains, écrite peu après et dans le calme,",
+  "apres": "la lettre aux Romains, écrite après elle et dans le calme,",
+  "raison": "Même raison que pour la leçon 1 du cours 3 : « peu après » ne vaut que pour l'une des trois datations de Galates.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 4, corrigé",
+  "avant": "à Jacques et à tous les Apôtres, avec le même verbe",
+  "apres": "à Jacques et à tous les apôtres, avec le même verbe",
+  "raison": "1 Corinthiens 15:7, déjà corrigé dans le cours 4 : un groupe plus large que les Douze.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 6, leçon 10",
+  "avant": "d'accueillir son esclave fugitif « comme",
+  "apres": "d'accueillir son esclave Onésime « comme",
+  "raison": "Même raison que dans le cours 7, leçon 13 : le billet ne parle pas de fuite.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 8, leçon 7",
+  "avant": "et un citoyen romain ne pouvait y être condamné.",
+  "apres": "et un citoyen romain, en principe, n'y était pas condamné.",
+  "raison": "Même erreur que dans le cours 2 : des citoyens ont été crucifiés contre le droit.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 7, leçon 7",
+  "avant": "originelles dans lequel naît tout homme ; Éphésiens 2:3",
+  "apres": "originelles dans lequel naissent les descendants d'Adam, la Vierge Marie en ayant été préservée ; Éphésiens 2:3",
+  "raison": "« Tout homme » sans exception, comme dans la leçon 9 du cours 13, déjà corrigée ; même tournure que dans le cours 3, leçon 10.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 13, leçon 9, L'essentiel",
+  "avant": "de la sainteté originelle dans lequel naît tout homme ; il est contracté",
+  "apres": "de la sainteté originelle dans lequel naissent les descendants d'Adam, la Vierge Marie en ayant été préservée ; il est contracté",
+  "raison": "« Tout homme » sans exception, comme dans la leçon 9 du cours 13, déjà corrigée ; même tournure que dans le cours 3, leçon 10.",
+  "gravite": "important"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 12, leçon 14, tableau",
+  "avant": "<td>Un évêque unique dans chaque Église, avec",
+  "apres": "<td>Un évêque unique dans chacune des Églises d'Asie Mineure à qui il écrit, avec",
+  "raison": "Le reste de la leçon dit déjà que le témoignage d'Ignace porte sur les Églises d'Asie Mineure à qui il écrit.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:19",
+  "ou": "cours 12, leçon 14, corrigé",
+  "avant": "Ignace d'Antioche atteste un évêque unique dans chaque Église, avec",
+  "apres": "Ignace d'Antioche atteste, dans les Églises d'Asie Mineure à qui il écrit, un évêque unique, avec",
+  "raison": "Le reste de la leçon dit déjà que le témoignage d'Ignace porte sur les Églises d'Asie Mineure à qui il écrit.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:19-les-actes",
+  "ou": "section sur les voyages de Paul, présentation",
+  "avant": "Partout, Paul commence par la synagogue, puis",
+  "apres": "Presque partout, Paul commence par la synagogue, puis",
+  "raison": "Correction faite dans le cours et non dans le diagramme, qui se contredisait : son explication dit « Presque partout ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:19-les-actes",
+  "ou": "« Aux Juifs d'abord », description",
+  "avant": "desc=\"Partout, Paul commence",
+  "apres": "desc=\"Presque partout, Paul commence",
+  "raison": "Correction faite dans le cours et non dans le diagramme, qui se contredisait : son explication dit « Presque partout ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:19-la-theologie-de-paul",
+  "ou": "« Un mot qui dit faveur et don », description",
+  "avant": "Le grec charis, au début et à la fin de chaque lettre.",
+  "apres": "Le grec charis, qui ouvre chacune de ses lettres.",
+  "raison": "La description contredit l'explication corrigée : toutes les lettres ne se ferment pas sur la grâce.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:19-la-theologie-de-paul",
+  "ou": "le « pas encore », explication",
+  "avant": "nous attendons la délivrance de notre corps",
+  "apres": "nous attendons la rédemption de notre corps",
+  "raison": "Romains 8:23, mot de la Chérubin, déjà corrigé dans le diagramme sur Romains et Galates.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:19-romains-et-galates",
+  "ou": "« Phœbé, de Cenchrées », description",
+  "avant": "La femme qui porte la lettre à Rome.",
+  "apres": "La femme qui porte sans doute la lettre à Rome.",
+  "raison": "Même nuance que partout ailleurs ; l'explication de la carte dit déjà « sans doute ».",
+  "gravite": "léger"
+ },
+ {
+  "cible": "diagramme:19-les-lettres-de-captivite",
+  "ou": "« Un ferment lent »",
+  "avant": "Mais il venait du principe que le billet avait posé.",
+  "apres": "Ce changement venait pourtant du principe que le billet avait posé.",
+  "raison": "Raccord : depuis l'ajout, « il » renvoyait à Léon XIV.",
+  "gravite": "léger"
+ }
+]

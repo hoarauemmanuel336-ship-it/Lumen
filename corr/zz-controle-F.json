@@ -17,7 +17,7 @@
  },
  {
   "cible": "cours:32",
-  "ou": "cours 3, leçon 12, corrigé sur le jugement de l'Église",
+  "ou": "cours 3, bilan, corrigé sur le jugement de l'Église",
   "avant": "la liberté réduite à l'absence de contrainte, le salut réservé aux élus, et le refus de son jugement",
   "apres": "la liberté réduite à l'absence de contrainte, l'idée que le Christ n'est mort que pour les élus, et le refus de son jugement",
   "raison": "Même contresens que dans la leçon 2, resté ici : l'Église n'a pas condamné l'idée que seuls les élus sont sauvés, mais celle que le Christ n'est mort que pour eux (cinquième proposition, 1653).",
@@ -25,7 +25,7 @@
  },
  {
   "cible": "cours:32",
-  "ou": "cours 3, leçon 12, corrigé qui résume le cours",
+  "ou": "cours 3, bilan, corrigé qui résume le cours",
   "avant": "si bien que la grâce efficace est irrésistible et le salut réservé aux élus (",
   "apres": "si bien que la grâce efficace est irrésistible, et il restreint aux élus la portée de la mort du Christ (",
   "raison": "Même raison ; ce sont les mots du corrigé de la leçon 2.",
@@ -113,7 +113,7 @@
  },
  {
   "cible": "cours:44",
-  "ou": "cours 1, L'essentiel sur Jean 1:1",
+  "ou": "cours 1, leçon 5, L'essentiel",
   "avant": "Traduire « le Verbe était un dieu » méconnaît",
   "apres": "Traduire « la Parole était un dieu » méconnaît",
   "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
@@ -121,7 +121,7 @@
  },
  {
   "cible": "cours:44",
-  "ou": "cours 1, exercice « Un dieu ? »",
+  "ou": "cours 1, leçon 5, exercice « Un dieu ? »",
   "avant": "une traduction qui porte « le Verbe était un dieu »",
   "apres": "une traduction qui porte « la Parole était un dieu »",
   "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
@@ -129,7 +129,7 @@
  },
  {
   "cible": "cours:35",
-  "ou": "exercice « L'article de Jean 1:1 »",
+  "ou": "cours 3, leçon 12, exercice « L'article de Jean 1:1 »",
   "avant": "traduit Jean 1:1 par « et le Verbe était un dieu »",
   "apres": "traduit Jean 1:1 par « et la Parole était un dieu »",
   "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
@@ -137,7 +137,7 @@
  },
  {
   "cible": "cours:35",
-  "ou": "cours 4, objectifs de la leçon sur Jean 1:1",
+  "ou": "cours 4, leçon 4, objectifs",
   "avant": "réfuter la traduction « le Verbe était un dieu »",
   "apres": "réfuter la traduction « la Parole était un dieu »",
   "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
@@ -145,7 +145,7 @@
  },
  {
   "cible": "cours:35",
-  "ou": "cours 4, L'essentiel de la leçon sur Jean 1:1",
+  "ou": "cours 4, leçon 4, L'essentiel",
   "avant": "Traduire « le Verbe était un dieu » contredit",
   "apres": "Traduire « la Parole était un dieu » contredit",
   "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",

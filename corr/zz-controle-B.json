@@ -129,6 +129,22 @@
   "gravite": "léger"
  },
  {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 19, exercice « Prier un psaume qui ne me ressemble pas », énoncé",
+  "avant": "« Ce matin je suis heureux ; je ne peux pas dire honnêtement le Psaume 88",
+  "apres": "« Ce soir je suis heureux ; je ne peux pas dire honnêtement le Psaume 88",
+  "raison": "Le Psaume 88 se dit aux complies du vendredi, comme le dit maintenant l'exemple de la même leçon : l'exercice le plaçait encore au matin.",
+  "gravite": "léger"
+ },
+ {
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 19, même exercice, corrigé",
+  "avant": "qui, ce matin même, sont dans la nuit",
+  "apres": "qui, ce soir même, sont dans la nuit",
+  "raison": "Le Psaume 88 se dit aux complies du vendredi, comme le dit maintenant l'exemple de la même leçon : l'exercice le plaçait encore au matin.",
+  "gravite": "léger"
+ },
+ {
   "cible": "cours:20",
   "ou": "cours 7, leçon 19, corrigé",
   "avant": "a pouvoir sur le quart de la terre (6:8), les trompettes le tiers (8:7-12), les coupes le tout (16:3)",

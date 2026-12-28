@@ -187,3 +187,4 @@ FINI : 77-la-fin-des-temps
 FINI : 80-la-loi
 FINI : 89-les-septieme-et-dixieme-commandements
 FINI : 82-les-vertus-cardinales-et-leurs-annexes
+EN LIGNE le 28 déc. 2026 (8a49313) : abrégés, cours et diagrammes ; vérifiés au coffre et sur le site. Versions d'avant : branches demande/abreges-*. Reste : passe sur les textes récents de Rome (accord d'Emmanuel)

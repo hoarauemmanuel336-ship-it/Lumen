@@ -2100,6 +2100,66 @@
   "n": 1
  },
  {
+  "paire": "105-face-aux-temoins-de-jehovah",
+  "cible": "diagramme",
+  "ou": "première présentation",
+  "avant": "dont l’identité a changé quatre fois",
+  "apres": "dont l’identité a changé trois fois",
+  "raison": "Quatre lectures (les fidèles, Russell, les oints, le Collège central) font trois changements.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-temoins-de-jehovah",
+  "cible": "diagramme",
+  "ou": "Sodome",
+  "avant": "affirmée en 1965, exclue en 1988.",
+  "apres": "affirmée en 1965, exclue en 1988, et laissée incertaine depuis 2024.",
+  "raison": "La règle a encore changé.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-temoins-de-jehovah",
+  "cible": "cours:105",
+  "ou": "cours 17, leçon 9, tableau",
+  "avant": "affirmée en 1965 ; exclue de nouveau en 1988.</td>",
+  "apres": "affirmée en 1965 ; exclue de nouveau en 1988 ; laissée incertaine depuis mai 2024.</td>",
+  "raison": "La règle a encore changé.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-temoins-de-jehovah",
+  "cible": "cours:105",
+  "ou": "cours 17, leçon 9, corrigé",
+  "avant": "Sodome : résurrection exclue en 1952, affirmée en 1965, exclue en 1988.",
+  "apres": "Sodome : résurrection exclue en 1952, affirmée en 1965, exclue en 1988, laissée incertaine depuis 2024.",
+  "raison": "Même raison.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-temoins-de-jehovah",
+  "cible": "cours:105",
+  "ou": "cours 17, leçon 11, essentiel",
+  "avant": "celui qui quitte l’organisation, même sans faute morale, est évité comme un exclu.",
+  "apres": "celui qui déclare quitter l’organisation, même sans faute morale, est évité comme un exclu.",
+  "raison": "Celui qui cesse seulement de venir n'est pas évité.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "105-face-aux-temoins-de-jehovah",
+  "cible": "cours:104",
+  "ou": "cours 8, leçon 6, Jean 8:58",
+  "avant": "avec la formule même du buisson ardent, « Je suis celui qui suis », que la Septante rend par <i>egô eimi ho ôn</i> (Exode 3:14).",
+  "apres": "avec des mots qui font entendre le buisson ardent, « Je suis celui qui suis », en grec <i>egô eimi ho ôn</i> (Exode 3:14), et plus directement encore les « Je suis » de Dieu dans Isaïe, en grec <i>egô eimi</i> (Isaïe 43:10).",
+  "raison": "En Exode 3:14, le nom grec est « Celui qui est » : « la formule même » est inexact, et le cours 105/18 le reconnaît.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
   "paire": "105-la-synthese",
   "cible": "cours:106",
   "ou": "cours 5, leçon 8, « Une Personne divine »",
@@ -10511,26 +10571,6 @@
  },
  {
   "paire": "56-la-constitution-hierarchique-de-l-eglise",
-  "cible": "cours:56",
-  "ou": "cours 4, leçon 2, le cas d'Écône",
-  "avant": "et que les problèmes à traiter étaient « de nature essentiellement doctrinale ».</p>",
-  "apres": "et que les problèmes à traiter étaient « de nature essentiellement doctrinale ». Le 1er juillet 2026, deux de ces évêques en ont ordonné quatre autres à Écône, de nouveau sans mandat du pape ; le lendemain, le Dicastère pour la doctrine de la foi a déclaré les six excommuniés pour un acte de nature schismatique.</p>",
-  "raison": "Le récit s'arrêtait à la levée des excommunications, en 2009.",
-  "gravite": "important",
-  "n": 1
- },
- {
-  "paire": "56-la-constitution-hierarchique-de-l-eglise",
-  "cible": "cours:56",
-  "ou": "cours 5, leçon 2, encadré Attention",
-  "avant": "Benoît XVI a levé en 2009 l'excommunication des quatre évêques ainsi ordonnés.",
-  "apres": "Benoît XVI a levé en 2009 l'excommunication des quatre évêques ainsi ordonnés. Le 1er juillet 2026, deux d'entre eux ont à leur tour ordonné quatre évêques sans mandat du pape, et le Saint-Siège a déclaré les six excommuniés.",
-  "raison": "Même mise à jour.",
-  "gravite": "important",
-  "n": 1
- },
- {
-  "paire": "56-la-constitution-hierarchique-de-l-eglise",
   "cible": "diagramme",
   "ou": "frise « des Douze à Vatican II », vers 110",
   "avant": "Toutes supposent la même forme : dans chaque Église, un seul évêque",
@@ -13107,6 +13147,2976 @@
   "apres": "On l'explique souvent aujourd'hui par un calcul :",
   "raison": "L'origine de la date est discutée : le calcul est une explication, non un fait établi.",
   "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-accords",
+  "cible": "diagramme:82-les-vertus-cardinales-et-leurs-annexes",
+  "ou": "jeûne",
+  "avant": "Élie a marché quarante jours vers l'Horeb avec la force d'un seul repas,",
+  "apres": "Élie a marché quarante jours vers l'Horeb, fortifié par la nourriture de l'ange,",
+  "raison": "Élie mange deux fois avant de partir (1 Rois 19:6-8).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 1, tableau des Alliances",
+  "avant": "<td>Une loi écrite dans les cœurs, l'Esprit, le pardon</td>",
+  "apres": "<td>La Loi écrite dans les cœurs, l'Esprit, le pardon</td>",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:01",
+  "ou": "cours 4, leçon 8, tableau des deux Alliances",
+  "avant": "<td>Où est la loi</td>",
+  "apres": "<td>Où est la Loi</td>",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:01",
+  "ou": "cours 5, leçon 2, « Pourquoi le Verbe doit être Dieu »",
+  "avant": "confessa le Fils « de même nature que le Père ».",
+  "apres": "confessa le Fils « consubstantiel au Père ».",
+  "raison": "« De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:01",
+  "ou": "cours 5, leçon 2, mots clés, Homoousios",
+  "avant": "« de même substance » : le Fils est de même nature que le Père.",
+  "apres": "« de même substance » : le Fils est, avec le Père, un seul Dieu.",
+  "raison": "« De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:01",
+  "ou": "cours 8, leçon 6, l'analogie de la foi",
+  "avant": "confesse le Fils « de même nature que le Père » au concile de Nicée",
+  "apres": "confesse le Fils « consubstantiel au Père » depuis le concile de Nicée",
+  "raison": "« De même nature » est la traduction française abandonnée en 2021, jugée trop faible dans les thèmes 02 et 05 ; prêtée ici au concile lui-même, elle contredit la phrase voisine sur « homoousios ». Même correction que dans les thèmes 02 et 05.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:02",
+  "ou": "cours 7, leçon 2, corrigé « Jérémie et saint Jean »",
+  "avant": "où Dieu écrira sa loi dans le cœur de son peuple",
+  "apres": "où Dieu écrira sa Loi dans le cœur de son peuple",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:02",
+  "ou": "cours 7, leçon 2, même corrigé",
+  "avant": "est cette loi écrite dans les cœurs",
+  "apres": "est cette Loi écrite dans les cœurs",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:02",
+  "ou": "cours 1, leçon 4, question du début",
+  "avant": "entre l'an 50 et la fin du premier siècle, naissent vingt-sept écrits",
+  "apres": "entre l'an 50 environ et la fin du premier siècle, ou le tout début du deuxième, naissent vingt-sept écrits",
+  "raison": "Accord avec la datation posée dans le thème 11 (cours 4 et 6).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:04",
+  "ou": "cours 5, leçon 3, Exode 3:14",
+  "avant": "“Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”",
+  "apres": "“Voici ce que tu diras aux fils d'Israël : ‘Je Suis’ m'a envoyé vers vous.”",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:09",
+  "ou": "Exode 3:14, cours 3 leçon 4, cours 4 leçon 8, cours 5 leçons 1 et 7",
+  "avant": "“Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”",
+  "apres": "“Voici ce que tu diras aux fils d'Israël : ‘Je Suis’ m'a envoyé vers vous.”",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger",
+  "n": 4
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:09",
+  "ou": "cours 1, leçon 5, Actes 17:23",
+  "avant": "portant cette inscription : « Au dieu inconnu. »",
+  "apres": "portant cette inscription : ‘Au dieu inconnu.’",
+  "raison": "Même règle : guillemets du troisième niveau.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, Exode 3:13",
+  "avant": "je leur dirai : « Le Dieu de vos pères m'a envoyé vers vous. » S'ils me demandent : « Quel est son nom ? », que",
+  "apres": "je leur dirai : ‘Le Dieu de vos pères m'a envoyé vers vous.’ S'ils me demandent : ‘Quel est son nom ?’, que",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, Exode 3:14",
+  "avant": "“Voici ce que tu diras aux fils d'Israël : « Je Suis » m'a envoyé vers vous.”",
+  "apres": "“Voici ce que tu diras aux fils d'Israël : ‘Je Suis’ m'a envoyé vers vous.”",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, Exode 3:15",
+  "avant": "“Tu parleras ainsi aux fils d'Israël : « Le Seigneur, le Dieu de vos pères, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob, m'a envoyé vers vous. »",
+  "apres": "“Tu parleras ainsi aux fils d'Israël : ‘Le Seigneur, le Dieu de vos pères, le Dieu d'Abraham, le Dieu d'Isaac et le Dieu de Jacob, m'a envoyé vers vous.’",
+  "raison": "Guillemets du troisième niveau : les thèmes 01, 06, 07 et 10 écrivent ‘Je Suis’ dans ce verset. Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 7, leçon 1, Matthieu 17:20",
+  "avant": "à cette montagne : « Passe d'ici à là-bas », et elle passera",
+  "apres": "à cette montagne : ‘Passe d'ici à là-bas’, et elle passera",
+  "raison": "Même règle : guillemets du troisième niveau.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, « L'odorat », premier paragraphe",
+  "avant": "Des recherches récentes montrent pourtant que notre odorat vaut bien mieux qu'on ne l'a cru. Aristote en tire une conséquence sur le langage : nous n'avons presque pas de mots propres pour les odeurs. Nous les nommons d'après leur source (une odeur de rose, de brûlé) ou d'après les saveurs (une odeur douce, une odeur âcre). Faute de mots pour elles, nous les désignons par ce qui leur ressemble.</p>",
+  "apres": "Aristote rattache à cette faiblesse la pauvreté de notre langage : nous n'avons presque pas de mots propres pour les odeurs. Nous les nommons d'après leur source (une odeur de rose, de brûlé) ou d'après les saveurs (une odeur douce, une odeur âcre). Faute de mots pour elles, nous les désignons par ce qui leur ressemble. Des recherches récentes montrent pourtant que notre odorat vaut bien mieux qu'on ne l'a cru.</p>",
+  "raison": "Raccord perdu par la correction : « en tire » renvoyait aux recherches récentes, insérées juste avant, au lieu de la remarque d'Aristote. La phrase sur les recherches passe à la fin du paragraphe.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, « Sa finesse chez l'homme »",
+  "avant": " L'idée vaut pour la main de l'homme, que guide son intelligence.</p>",
+  "apres": "</p>",
+  "raison": "Redite avec le paragraphe suivant, qui porte tout entier sur la main.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:06",
+  "ou": "cours 3, leçon 4, paragraphe suivant",
+  "avant": "<p>La main en est le signe le plus clair. Aristote l'appelle",
+  "apres": "<p>La main montre le mieux ce lien entre le toucher et l'intelligence. Aristote l'appelle",
+  "raison": "Après l'ajout sur la taupe, « en » ne renvoyait plus à rien de clair.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:06",
+  "ou": "cours 7, leçon 10, définition de la vertu",
+  "avant": "elle tient le milieu entre deux excès, ce milieu",
+  "apres": "elle tient le milieu entre deux vices, l'un par excès, l'autre par défaut, ce milieu",
+  "raison": "Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:06",
+  "ou": "cours 2, leçon 5, nom de l'exercice",
+  "avant": "nom=\"Un milieu entre deux excès\"",
+  "apres": "nom=\"Un milieu entre deux vices\"",
+  "raison": "Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts. Le corrigé dit lui-même « par excès » et « par défaut ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:08",
+  "ou": "cours 6, leçon 8, la vertu de force",
+  "avant": "au milieu, entre deux excès : la lâcheté",
+  "apres": "au milieu, entre deux vices : la lâcheté",
+  "raison": "Même erreur que dans le thème 10 : le milieu se tient entre deux vices, l'un par excès, l'autre par défaut (Éthique à Nicomaque II, 6) ; la lâcheté et la fausse modestie sont des défauts.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:09",
+  "ou": "cours 6, leçon 5, question du début",
+  "avant": "Pour l'Apôtre, c'est de Dieu que toute paternité tient son nom, et non l'inverse.",
+  "apres": "Pour l'Apôtre, c'est de Dieu le Père que toute famille tient son nom, et non l'inverse.",
+  "raison": "Accord avec la Chérubin et avec les corrections déjà posées dans la même leçon : la phrase prête le mot « paternité » à saint Paul, qui écrit « famille ». La leçon explique plus bas la traduction de la Vulgate.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:09",
+  "ou": "cours 6, leçon 5, réponse à la question du début",
+  "avant": "c'est du Père que toute paternité « tient son nom ».",
+  "apres": "c'est du Père que toute famille « tient son nom ».",
+  "raison": "Accord avec la Chérubin et avec les corrections déjà posées dans la même leçon : la phrase prête le mot « paternité » à saint Paul, qui écrit « famille ». La leçon explique plus bas la traduction de la Vulgate.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:09",
+  "ou": "cours 1, leçon 9, les « Chrétiens allemands » et le régime nazi",
+  "avant": "Pour justifier cette Alliance, il s'appuie",
+  "apres": "Pour justifier cette alliance, il s'appuie",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:10",
+  "ou": "cours 1, leçon 3, Platon et les pythagoriciens",
+  "avant": "beaucoup de cette Alliance entre science et salut",
+  "apres": "beaucoup de cette alliance entre science et salut",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:10",
+  "ou": "cours 10, leçon 4, corrigé sur Vitoria",
+  "avant": "de l'Alliance de la fidélité au maître",
+  "apres": "de l'alliance de la fidélité au maître",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:10",
+  "ou": "cours 10, leçon 5, corrigé sur Cano",
+  "avant": "il en garde l'Alliance de la <i>Somme</i>",
+  "apres": "il en garde l'alliance de la <i>Somme</i>",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 7, leçon 8, description de la leçon",
+  "avant": "et l'Alliance de la foi et de la raison.\">",
+  "apres": "et l'alliance de la foi et de la raison.\">",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 7, leçon 8, corrigé",
+  "avant": "la forme exégétique de l'Alliance entre foi et raison",
+  "apres": "la forme exégétique de l'alliance entre foi et raison",
+  "raison": "« Alliance » avec majuscule est réservé à l'Alliance que Dieu conclut. Même correction que dans les thèmes 04 et 12 ; endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:10",
+  "ou": "cours 1, leçon 6, la « métaphysique de l'Exode »",
+  "avant": "Cette lecture est discutée par les exégètes, qui entendent d'abord le nom divin",
+  "apres": "Cette lecture est discutée par les exégètes, dont beaucoup entendent d'abord le nom divin",
+  "raison": "Même correction que dans le thème 07 : beaucoup d'exégètes lisent ainsi le Nom, d'autres y voient un refus de livrer un nom.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:10",
+  "ou": "cours 1, leçon 6, corrigé",
+  "avant": "Il faut ajouter que les exégètes lisent d'abord ce nom",
+  "apres": "Il faut ajouter que beaucoup d'exégètes lisent d'abord ce nom",
+  "raison": "Même correction que dans le thème 07 : beaucoup d'exégètes lisent ainsi le Nom, d'autres y voient un refus de livrer un nom.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 7, leçon 4, prérequis",
+  "avant": "a été écrit en grec dans la seconde moitié du Ier siècle.",
+  "apres": "a été écrit en grec, pour l'essentiel dans la seconde moitié du Ier siècle.",
+  "raison": "Accord avec la datation posée dans le cours 6 (« ou tout début du deuxième ») et avec le diagramme, qui dit « pour l'essentiel ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 7, leçon 9, tableau des auteurs classiques",
+  "avant": "<td>Nouveau Testament</td><td>Seconde moitié du Ier siècle</td>",
+  "apres": "<td>Nouveau Testament</td><td>Pour l'essentiel, seconde moitié du Ier siècle</td>",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 7, leçon 9, réponse à la question de départ",
+  "avant": "et ses livres complets de deux cent cinquante à trois cents ans",
+  "apres": "et ses codex complets de deux cent cinquante à trois cents ans",
+  "raison": "Le tableau de la leçon parle des codex complets du IVe siècle ; des livres entiers sont copiés bien plus tôt.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 2, les points-voyelles",
+  "avant": "À partir du VIIe siècle environ, des savants juifs, les massorètes, à l'œuvre du VIe au Xe siècle, ont ajouté",
+  "apres": "À partir du VIIe siècle environ, les massorètes, des savants juifs à l'œuvre du VIe au Xe siècle, ont ajouté",
+  "raison": "Phrase alourdie par la correction : deux appositions de suite.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 5, question du début",
+  "avant": "Pourquoi presque toutes les Bibles catholiques écrivent-elles",
+  "apres": "Pourquoi la plupart des Bibles catholiques écrivent-elles",
+  "raison": "Accord avec les six corrections de la même leçon (« la plupart »).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 9, corrigé 1",
+  "avant": "L'araméen, parlé en Palestine et vers l'Orient, n'aurait pas été compris dans ces villes.",
+  "apres": "L'araméen, parlé en Palestine et vers l'Orient, n'aurait pas été compris à Corinthe ou à Rome.",
+  "raison": "La phrase d'avant nomme Antioche, en Syrie, où l'on comprenait aussi l'araméen : « dans ces villes » est faux.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:11",
+  "ou": "cours 9, leçon 10, réponse à la question de départ",
+  "avant": "l'amour, un nom rare que la Septante avait rendu courant, l'assemblée de la cité,",
+  "apres": "l'amour (<i>agapè</i>, un nom rare que la Septante avait rendu courant), l'assemblée de la cité,",
+  "raison": "L'apposition au milieu de la liste se lisait comme un élément de plus.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 1, leçon 5, mots clés, Saint Jérôme",
+  "avant": "docteur de l'Église (vers 347-420), qui apprit",
+  "apres": "docteur de l'Église (né vers 347, mort en 419 ou 420), qui apprit",
+  "raison": "Même correction que dans les thèmes 11 et 12 : « 419 ou 420 ». Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 9, leçon 5, première partie",
+  "avant": "Saint Jérôme est mort à Bethléem le 30 septembre 420. Pour le quinzième",
+  "apres": "Saint Jérôme est mort à Bethléem le 30 septembre 419 ou 420, et l'Église retient la seconde date. Pour le quinzième",
+  "raison": "Même correction que dans les thèmes 11 et 12 : « 419 ou 420 ». Endroit oublié. La suite explique le centenaire de 1920.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 9, leçon 5, repère",
+  "avant": "<repere titre=\"30 septembre 420\">",
+  "apres": "<repere titre=\"30 septembre 419 ou 420\">",
+  "raison": "Même correction que dans les thèmes 11 et 12 : « 419 ou 420 ». Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 9, leçon 5, corrigé",
+  "avant": "30 septembre 420 : il meurt à Bethléem.",
+  "apres": "30 septembre 419 ou 420 : il meurt à Bethléem.",
+  "raison": "Même correction que dans les thèmes 11 et 12 : « 419 ou 420 ». Endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 1, leçon 8, question du début",
+  "avant": "<p>Vers 735 avant le Christ, le prophète Isaïe",
+  "apres": "<p>Vers 734 avant le Christ, le prophète Isaïe",
+  "raison": "Même correction que dans le cours 4, leçon 6 : la crise d'Achaz est placée vers 734 partout ailleurs.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 1, leçon 11, 2 Corinthiens 3:6, texte et corrigé",
+  "avant": "qui inscrit la loi dans les cœurs",
+  "apres": "qui inscrit la Loi dans les cœurs",
+  "raison": "Même correction que dans le thème 01 et dans le reste du site : la Loi de Jérémie 31:33 prend la majuscule dans la Chérubin. Endroit oublié.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "cours:12",
+  "ou": "cours 3, leçon 10, exercice « Une déesse ? »",
+  "avant": "Faire de Marie une arche d'alliance ou un buisson ardent",
+  "apres": "Faire de Marie une arche de l'Alliance ou un buisson ardent",
+  "raison": "Même correction que dans le diagramme du thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "diagramme:03-l-autorite-de-l-enseignement",
+  "ou": "bulle de l'excommunication",
+  "avant": "on ne peut refuser de la lever à celui qui renonce à son obstination",
+  "apres": "on ne peut en refuser la levée à celui qui renonce à son obstination",
+  "raison": "Construction : on lève une peine, on ne la « lève » pas « à » quelqu'un.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-A",
+  "cible": "diagramme:10-le-moyen-age",
+  "ou": "les deux chemins, Tolède et Sicile",
+  "avant": "Averroès et Maïmonide suivent au XIIIe.",
+  "apres": "Averroès et Maïmonide suivent au siècle suivant.",
+  "raison": "« Au XIIIe » reste en suspens à la fin de la phrase.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:13",
+  "ou": "cours 9, leçon 7, corrigé sur la liste de Mattathias",
+  "avant": "rejoint d'ailleurs le livre de Daniel, écrit pour soutenir les fidèles dans la même crise.",
+  "apres": "rejoint d'ailleurs le livre de Daniel, qui a sans doute reçu sa forme définitive dans la même crise, pour soutenir les fidèles.",
+  "raison": "La date de Daniel, nuancée dans le texte de la leçon, restait donnée pour certaine dans ce corrigé.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:13",
+  "ou": "cours 5, leçon 3, corrigé sur Saül et David",
+  "avant": "mais en s'expliquant par sa peur du peuple.",
+  "apres": "mais en expliquant sa faute par la peur du peuple.",
+  "raison": "Retouche de langue de la correction posée : on ne « s'explique » pas par une peur.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:13",
+  "ou": "cours 5, leçon 8, texte et énoncé (révolte de Shéba)",
+  "avant": "l'Alliance d'Hébron",
+  "apres": "l'alliance d'Hébron",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 12, description",
+  "avant": "l'Alliance devant le Seigneur, la fidélité jusque dans la descendance",
+  "apres": "l'alliance devant le Seigneur, la fidélité jusque dans la descendance",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 15, objectif",
+  "avant": "le sens de l'Alliance conclue à Hébron",
+  "apres": "le sens de l'alliance conclue à Hébron",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 15, exercice « Un roi par alliance »",
+  "avant": "le sens de l'Alliance que David conclut avec les anciens",
+  "apres": "le sens de l'alliance que David conclut avec les anciens",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:15",
+  "ou": "cours 5, leçon 15, autoévaluation",
+  "avant": "le sens de l'Alliance d'Hébron",
+  "apres": "le sens de l'alliance d'Hébron",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:15",
+  "ou": "cours 7, leçon 8, description",
+  "avant": "l'Alliance malheureuse avec Achab",
+  "apres": "l'alliance malheureuse avec Achab",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:15",
+  "ou": "cours 12, leçon 11 (l'alliance avec Rome), objectif",
+  "avant": "Juger cette Alliance à la lumière",
+  "apres": "Juger cette alliance à la lumière",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:15",
+  "ou": "cours 12, leçon 11 (l'alliance avec Rome), autoévaluation",
+  "avant": "Je sais juger cette Alliance à la lumière",
+  "apres": "Je sais juger cette alliance à la lumière",
+  "raison": "Pacte entre hommes : la majuscule est réservée à l'Alliance que Dieu conclut, et la Chérubin écrit « alliance » dans ces récits. Même correction qu'ailleurs dans le thème, oubliée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:15",
+  "ou": "cours 9 (Tobie), leçon 12, description",
+  "avant": "les enseignements de l'ange sur la prière, le jeûne et l'aumône",
+  "apres": "les enseignements de l'ange sur la prière et l'aumône",
+  "raison": "L'ange ne parle pas du jeûne en Tobie 12:8-9, comme la leçon le dit elle-même. Même correction que dans le diagramme.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:16",
+  "ou": "cours 1, leçon 3, objectif",
+  "avant": "et ses rapports avec Proverbes 22:17-24:22.",
+  "apres": "et ses rapports avec Proverbes 22:17-23:11.",
+  "raison": "La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:16",
+  "ou": "cours 1, leçon 3, à retenir",
+  "avant": "Un passage des Proverbes, du chapitre 22 au chapitre 24, s'inspire de",
+  "apres": "Un passage des Proverbes (22:17-23:11) s'inspire de",
+  "raison": "La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:16",
+  "ou": "cours 1, leçon 3, corrigé de « Fiche d'identité »",
+  "avant": "est Proverbes 22:17-24:22, surtout sa première partie : l'invitation",
+  "apres": "est Proverbes 22:17-23:11, la première partie des « paroles des sages » : l'invitation",
+  "raison": "La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:16",
+  "ou": "cours 1, leçon 3, autoévaluation",
+  "avant": "ressemble à Proverbes 22:17-24:22 et comment",
+  "apres": "ressemble à Proverbes 22:17-23:11 et comment",
+  "raison": "La parenté étroite s'arrête à 23:11, comme le disent maintenant l'essentiel et les mots clés de la leçon, et le cours 5.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:16",
+  "ou": "cours 4, introduction",
+  "avant": "les psaumes des montées, que chantaient les pèlerins en marche vers cette ville",
+  "apres": "les psaumes des montées, que chantaient sans doute les pèlerins en marche vers cette ville",
+  "raison": "La leçon 10 du même cours présente cet usage comme l'explication la plus répandue, non comme un fait. Même nuance qu'au cours 3.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 19, exercice « Prier un psaume qui ne me ressemble pas », énoncé",
+  "avant": "« Ce matin je suis heureux ; je ne peux pas dire honnêtement le Psaume 88",
+  "apres": "« Ce soir je suis heureux ; je ne peux pas dire honnêtement le Psaume 88",
+  "raison": "Le Psaume 88 se dit aux complies du vendredi, comme le dit maintenant l'exemple de la même leçon : l'exercice le plaçait encore au matin.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:16",
+  "ou": "cours 3, leçon 19, même exercice, corrigé",
+  "avant": "qui, ce matin même, sont dans la nuit",
+  "apres": "qui, ce soir même, sont dans la nuit",
+  "raison": "Le Psaume 88 se dit aux complies du vendredi, comme le dit maintenant l'exemple de la même leçon : l'exercice le plaçait encore au matin.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:20",
+  "ou": "cours 7, leçon 19, corrigé",
+  "avant": "a pouvoir sur le quart de la terre (6:8), les trompettes le tiers (8:7-12), les coupes le tout (16:3)",
+  "apres": "a pouvoir sur le quart de la terre (6:8), les trompettes frappent le tiers (8:7-12), les coupes le tout (16:3)",
+  "raison": "La correction posée laissait « les trompettes le tiers » sans verbe.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:21",
+  "ou": "cours 8, leçon 3, « Une voix du milieu du feu »",
+  "avant": "Ces dix paroles ont ainsi un rang à part dans toute la Loi",
+  "apres": "Ces dix paroles ont un rang à part dans toute la Loi",
+  "raison": "Après l'ajout sur Moïse médiateur, « ainsi » ne se rattache plus à ce qui précède.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:21",
+  "ou": "cours 8, leçon 3, L'essentiel",
+  "avant": "Les dix paroles sont adressées directement à tout le peuple, alors que le reste de la Loi passe par Moïse.",
+  "apres": "Dieu fait entendre les dix paroles à tout le peuple, alors que le reste de la Loi passe par Moïse.",
+  "raison": "« Directement » efface la nuance que la leçon donne maintenant avec Deutéronome 5:5 ; même formule que dans le diagramme corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:21",
+  "ou": "cours 3, leçon 13, sur Loisy",
+  "avant": "a été rejetée par le magistère dans le décret",
+  "apres": "a été rejetée par le Magistère dans le décret",
+  "raison": "Même majuscule que dans le cours 8 corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:21",
+  "ou": "cours 3, leçon 14, sur autobasileia",
+  "avant": "plus de dix-sept siècles plus tard par le magistère",
+  "apres": "plus de dix-sept siècles plus tard par le Magistère",
+  "raison": "Même majuscule que dans le cours 8 corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-B",
+  "cible": "cours:21",
+  "ou": "cours 2, leçon 5",
+  "avant": "conduira un nouvel exode",
+  "apres": "conduira un nouvel Exode",
+  "raison": "Seul endroit du thème avec la minuscule ; le thème 20 vient d'être accordé de la même façon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 10",
+  "avant": "est plus courte d'environ un huitième que le texte hébreu",
+  "apres": "est plus courte d'environ un septième que le texte hébreu",
+  "raison": "Le cours 5 et le diagramme de Jérémie disent maintenant « un septième » (compte de Min, 3 097 mots) : l'ancien compte restait ici.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 5, leçon 11, À retenir",
+  "avant": "Hananya brise alors le joug, et Dieu répond par l'oracle du joug de fer ; Hananya meurt deux mois plus tard.",
+  "apres": "Hananya brise alors le joug. Dieu annonce un joug de fer, et Hananya meurt deux mois plus tard.",
+  "raison": "La correction posée répétait « répond » et alignait trois points-virgules.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "diagramme:17-le-prophetisme",
+  "ou": "explication de l'espérance messianique",
+  "avant": "le Fils d'homme venu sur les nuées, qui",
+  "apres": "le Fils d'homme venu avec les nuées, qui",
+  "raison": "Daniel 7:13 dit « avec les nuées » dans la Chérubin ; le diagramme de Daniel et la figure de ce même diagramme le disent ainsi.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "diagramme:17-le-prophetisme",
+  "ou": "explication du Fils d'homme",
+  "avant": "Le livre de Daniel voit venir, sur les nuées du ciel,",
+  "apres": "Le livre de Daniel voit venir, avec les nuées du ciel,",
+  "raison": "Même raison, à côté de la référence Daniel 7:13.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 1, leçon 15, Emmaüs",
+  "avant": "le Fils de l'homme sur les nuées, l'Alliance nouvelle écrite dans les cœurs",
+  "apres": "le Fils d'homme venu avec les nuées, l'Alliance nouvelle écrite dans les cœurs",
+  "raison": "Liste des annonces de l'Ancien Testament : Daniel 7:13 dit « avec les nuées » et « comme un Fils d'homme ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 9, leçon 23, description",
+  "avant": "celui qui siégera à la droite de Dieu et viendra sur les nuées.\"",
+  "apres": "celui qui siégera à la droite de Dieu et viendra avec les nuées.\"",
+  "raison": "Le titre de la leçon renvoie à Marc 14:62, où la Chérubin dit « avec les nuées du ciel ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 2, leçon 1, Ézékias",
+  "avant": "Isaïe l'assiste dans le siège et dans la maladie.",
+  "apres": "Isaïe l'assiste dans la maladie et dans le siège.",
+  "raison": "Même ordre que dans le diagramme corrigé et dans le corrigé de la leçon : la maladie précède la délivrance de 701 (leçon 5).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 3, leçon 7, exemple",
+  "avant": "le livre de la Consolation lui en donne la raison ultime : il n'y en a pas d'autre.",
+  "apres": "le livre de la Consolation lui en redit la raison plus clairement que jamais : il n'y en a pas d'autre.",
+  "raison": "Même durcissement que celui corrigé dans le diagramme : deux paragraphes plus haut, le cours cite Deutéronome 4:35, qui donne déjà cette raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 12, leçon 5, corrigé sur Osée 4",
+  "avant": "oublié la loi de Dieu (4:6)",
+  "apres": "oublié la Loi de Dieu (4:6)",
+  "raison": "Osée 4:6 dit « la Loi de ton Dieu » dans la Chérubin.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 11, leçon 4, titre",
+  "avant": "<partie titre=\"Juda : la loi rejetée\">",
+  "apres": "<partie titre=\"Juda : la Loi rejetée\">",
+  "raison": "Amos 2:4, cité juste dessous, dit « la Loi du Seigneur ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 16, leçon 5",
+  "avant": "Il est fidèle à la loi de Dieu, il respecte",
+  "apres": "Il est fidèle à la Loi de Dieu, il respecte",
+  "raison": "Loi de l'Alliance, comme dans le reste du cours corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 3, leçon 10, objectif 1",
+  "avant": "qui était le go'el dans la loi et la vie d'Israël",
+  "apres": "qui était le go'el dans la Loi et la vie d'Israël",
+  "raison": "Le reste de la leçon écrit « la Loi d'Israël ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 21, leçon 9, titre",
+  "avant": "<partie titre=\"Judas et le champ du potier\">",
+  "apres": "<partie titre=\"Judas et le champ du Potier\">",
+  "raison": "Nom de lieu, écrit « Potier » partout ailleurs dans la leçon et corrigé dans le diagramme.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 16, leçon 1, L'essentiel",
+  "avant": "<li>Habacuc parle vers la fin du VIIe siècle, sous le roi Joïaqim,",
+  "apres": "<li>Habacuc parle sans doute vers la fin du VIIe siècle, sous le roi Joïaqim,",
+  "raison": "Le diagramme dit maintenant « sans doute », et l'encadré de la leçon rappelle que cette date est une conclusion des savants : le livre ne nomme aucun roi.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-C",
+  "cible": "cours:17",
+  "ou": "cours 16, leçon 1, réponse à la question de départ",
+  "avant": "C'est un prophète de Juda, qui parle vers la fin du VIIe siècle,",
+  "apres": "C'est un prophète de Juda, qui parle sans doute vers la fin du VIIe siècle,",
+  "raison": "Le diagramme dit maintenant « sans doute », et l'encadré de la leçon rappelle que cette date est une conclusion des savants : le livre ne nomme aucun roi.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:18",
+  "ou": "cours 4, leçon 4, après Marc 6:3",
+  "avant": "<b>Marc 6:3</b>.</li>\n</ul>\n<p>Les « frères » nommés ici sont de proches parents de Jésus : le mot a ce sens large dans la langue de la Bible, et l'Église enseigne que Marie est restée toujours vierge (Catéchisme de l'Église catholique 499-500).</p>",
+  "apres": "<b>Marc 6:3</b>. Ces « frères » sont de proches parents de Jésus : le mot a ce sens large dans la langue de la Bible, et l'Église enseigne que Marie est restée toujours vierge (Catéchisme de l'Église catholique 499-500).</li>\n</ul>",
+  "raison": "L'ajout, juste sur le fond, coupait le fil : « La réponse de Pierre est juste » suivait un paragraphe sur les frères de Jésus. Il passe dans la ligne du verset.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:18",
+  "ou": "cours 4, leçon 17, « Le visage humain de Jésus »",
+  "avant": "unie à la Sagesse de Dieu dans la personne du Fils, la connaissance humaine du Christ savait pleinement ce qu'il était venu révéler ;",
+  "apres": "par son union à la Sagesse de Dieu dans la personne du Fils, l'intelligence humaine du Christ connaissait pleinement ce qu'il était venu révéler ;",
+  "raison": "Une « connaissance » ne « sait » pas : phrase mal construite dans la correction posée.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:18",
+  "ou": "cours 4, leçon 17, corrigé « Vraiment homme »",
+  "avant": "le Catéchisme (474) explique que ce qu'il reconnaît ignorer",
+  "apres": "le Catéchisme (474) explique que l'intelligence humaine du Christ, unie à la Sagesse de Dieu, connaissait pleinement ce qu'il était venu révéler, et que ce qu'il reconnaît ignorer",
+  "raison": "Le corrigé garde l'omission corrigée dans la leçon : seule la seconde moitié du numéro y est donnée.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:18",
+  "ou": "cours 4, leçon 18, L'essentiel",
+  "avant": "<li>Marc commence au baptême de Jésus, où le Père",
+  "apres": "<li>Marc place dès ses premières lignes le baptême de Jésus, où le Père",
+  "raison": "Même erreur que dans le cours sur Jean, déjà corrigée : Marc commence à la prédication de Jean-Baptiste.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:18-marc",
+  "ou": "la famille de Jésus et les scribes (Marc 3:22)",
+  "avant": "par le prince des démons",
+  "apres": "par le chef des démons",
+  "raison": "Mot de la Chérubin (Marc 3:22), comme dans le diagramme de Matthieu, déjà corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:18-marc",
+  "ou": "les cinq controverses, étiquette de la main desséchée",
+  "avant": "« sauver une vie ou tuer ? »",
+  "apres": "« De sauver une vie ou de tuer ? »",
+  "raison": "Mots de Jésus entre guillemets, inexacts (Marc 3:4).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 5, 7, 8, 9 et 10 : séjour à Éphèse, onze endroits",
+  "avant": "52-55",
+  "apres": "53-56",
+  "raison": "Les corrections posées se contredisent : deux passages (cours 4 et 5) ont été mis à 53-56, comme le cours sur la vie de Paul, et un autre (cours 9) ramené à 52-55. La leçon 3 du cours 5 donnait les deux dates.",
+  "gravite": "important",
+  "n": 11
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 4, leçon 2, l'arrivée à Éphèse",
+  "avant": "Vers 52, il arrive à Éphèse",
+  "apres": "Vers 53, il arrive à Éphèse",
+  "raison": "La même leçon place maintenant le séjour de 53 à 56.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 4, leçon 2, repères",
+  "avant": "<repere titre=\"Vers 52\">Arrivée de Paul à Éphèse",
+  "apres": "<repere titre=\"Vers 53\">Arrivée de Paul à Éphèse",
+  "raison": "Même raison.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 15, repères",
+  "avant": "<repere titre=\"Vers 50-52\">Séjour de Paul à Corinthe, un an",
+  "apres": "<repere titre=\"Vers 50-51\">Séjour de Paul à Corinthe, un an",
+  "raison": "Le séjour de dix-huit mois est daté de 50-51 dans les cours 2 et 4 et, depuis la correction posée, dans le diagramme de la vie de Paul.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 1, leçon 20, corrigé des dix étapes",
+  "avant": "le séjour à Corinthe, vers 50-52, daté",
+  "apres": "le séjour à Corinthe, vers 50-51, daté",
+  "raison": "Le séjour de dix-huit mois est daté de 50-51 dans les cours 2 et 4 et, depuis la correction posée, dans le diagramme de la vie de Paul.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 3, leçon 1, repères",
+  "avant": "<repere titre=\"Vers 50-52\">Premier séjour de Paul à Corinthe",
+  "apres": "<repere titre=\"Vers 50-51\">Premier séjour de Paul à Corinthe",
+  "raison": "Le séjour de dix-huit mois est daté de 50-51 dans les cours 2 et 4 et, depuis la correction posée, dans le diagramme de la vie de Paul.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 5, leçon 1, repères",
+  "avant": "<repere titre=\"Vers 50-52\">Fondation de l'Église de Corinthe ;",
+  "apres": "<repere titre=\"Vers 50-51\">Fondation de l'Église de Corinthe ;",
+  "raison": "Le séjour de dix-huit mois est daté de 50-51 dans les cours 2 et 4 et, depuis la correction posée, dans le diagramme de la vie de Paul.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:19-la-vie-et-les-voyages-de-paul",
+  "ou": "« Les années silencieuses », description",
+  "avant": "Près de dix ans en Syrie et en Cilicie.",
+  "apres": "Environ huit ans en Syrie et en Cilicie.",
+  "raison": "Le cours dit maintenant « environ huit ans », d'après ses propres dates (37 à 45) ; le diagramme avait gardé dix.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:19-la-vie-et-les-voyages-de-paul",
+  "ou": "« Les années silencieuses », explication",
+  "avant": "Commencent près de dix ans dont nous ne savons",
+  "apres": "Commencent environ huit ans dont nous ne savons",
+  "raison": "Le cours dit maintenant « environ huit ans », d'après ses propres dates (37 à 45) ; le diagramme avait gardé dix.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 20, ce que les dates apprennent",
+  "avant": "la lettre aux Romains, écrite peu après et dans le calme,",
+  "apres": "la lettre aux Romains, écrite après elle et dans le calme,",
+  "raison": "Même raison que pour la leçon 1 du cours 3 : « peu après » ne vaut que pour l'une des trois datations de Galates.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 2, leçon 4, corrigé",
+  "avant": "à Jacques et à tous les Apôtres, avec le même verbe",
+  "apres": "à Jacques et à tous les apôtres, avec le même verbe",
+  "raison": "1 Corinthiens 15:7, déjà corrigé dans le cours 4 : un groupe plus large que les Douze.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 6, leçon 10",
+  "avant": "d'accueillir son esclave fugitif « comme",
+  "apres": "d'accueillir son esclave Onésime « comme",
+  "raison": "Même raison que dans le cours 7, leçon 13 : le billet ne parle pas de fuite.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 8, leçon 7",
+  "avant": "et un citoyen romain ne pouvait y être condamné.",
+  "apres": "et un citoyen romain, en principe, n'y était pas condamné.",
+  "raison": "Même erreur que dans le cours 2 : des citoyens ont été crucifiés contre le droit.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 7, leçon 7",
+  "avant": "originelles dans lequel naît tout homme ; Éphésiens 2:3",
+  "apres": "originelles dans lequel naissent les descendants d'Adam, la Vierge Marie en ayant été préservée ; Éphésiens 2:3",
+  "raison": "« Tout homme » sans exception, comme dans la leçon 9 du cours 13, déjà corrigée ; même tournure que dans le cours 3, leçon 10.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 13, leçon 9, L'essentiel",
+  "avant": "de la sainteté originelle dans lequel naît tout homme ; il est contracté",
+  "apres": "de la sainteté originelle dans lequel naissent les descendants d'Adam, la Vierge Marie en ayant été préservée ; il est contracté",
+  "raison": "« Tout homme » sans exception, comme dans la leçon 9 du cours 13, déjà corrigée ; même tournure que dans le cours 3, leçon 10.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 12, leçon 14, tableau",
+  "avant": "<td>Un évêque unique dans chaque Église, avec",
+  "apres": "<td>Un évêque unique dans chacune des Églises d'Asie Mineure à qui il écrit, avec",
+  "raison": "Le reste de la leçon dit déjà que le témoignage d'Ignace porte sur les Églises d'Asie Mineure à qui il écrit.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "cours:19",
+  "ou": "cours 12, leçon 14, corrigé",
+  "avant": "Ignace d'Antioche atteste un évêque unique dans chaque Église, avec",
+  "apres": "Ignace d'Antioche atteste, dans les Églises d'Asie Mineure à qui il écrit, un évêque unique, avec",
+  "raison": "Le reste de la leçon dit déjà que le témoignage d'Ignace porte sur les Églises d'Asie Mineure à qui il écrit.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:19-les-actes",
+  "ou": "section sur les voyages de Paul, présentation",
+  "avant": "Partout, Paul commence par la synagogue, puis",
+  "apres": "Presque partout, Paul commence par la synagogue, puis",
+  "raison": "Correction faite dans le cours et non dans le diagramme, qui se contredisait : son explication dit « Presque partout ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:19-les-actes",
+  "ou": "« Aux Juifs d'abord », description",
+  "avant": "desc=\"Partout, Paul commence",
+  "apres": "desc=\"Presque partout, Paul commence",
+  "raison": "Correction faite dans le cours et non dans le diagramme, qui se contredisait : son explication dit « Presque partout ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:19-la-theologie-de-paul",
+  "ou": "« Un mot qui dit faveur et don », description",
+  "avant": "Le grec charis, au début et à la fin de chaque lettre.",
+  "apres": "Le grec charis, qui ouvre chacune de ses lettres.",
+  "raison": "La description contredit l'explication corrigée : toutes les lettres ne se ferment pas sur la grâce.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:19-la-theologie-de-paul",
+  "ou": "le « pas encore », explication",
+  "avant": "nous attendons la délivrance de notre corps",
+  "apres": "nous attendons la rédemption de notre corps",
+  "raison": "Romains 8:23, mot de la Chérubin, déjà corrigé dans le diagramme sur Romains et Galates.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:19-romains-et-galates",
+  "ou": "« Phœbé, de Cenchrées », description",
+  "avant": "La femme qui porte la lettre à Rome.",
+  "apres": "La femme qui porte sans doute la lettre à Rome.",
+  "raison": "Même nuance que partout ailleurs ; l'explication de la carte dit déjà « sans doute ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-D",
+  "cible": "diagramme:19-les-lettres-de-captivite",
+  "ou": "« Un ferment lent »",
+  "avant": "Mais il venait du principe que le billet avait posé.",
+  "apres": "Ce changement venait pourtant du principe que le billet avait posé.",
+  "raison": "Raccord : depuis l'ajout, « il » renvoyait à Léon XIV.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 6, leçon 12, attention",
+  "avant": "La lettre, imprimée dans les actes du Saint-Siège, est du 28 juillet 1882, et Benoît XVI, en 2007, donne cette année pour les deux Cyrille.",
+  "apres": "Les actes du Saint-Siège datent la lettre du 28 juillet 1882, et Benoît XVI, en 2007, donne cette année pour les deux Cyrille.",
+  "raison": "Acta Sanctae Sedis 15 (1882) date le bref du 28 juillet 1882 en donnant l'office et la messe ; que la lettre entière y soit imprimée n'est pas vérifié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 2, leçon 1",
+  "avant": "Il meurt vers 253-254, à Tyr, des suites des tortures subies pendant la persécution de Dèce.",
+  "apres": "Il meurt vers 253-254, à Tyr, peut-être des suites des tortures subies pendant la persécution de Dèce.",
+  "raison": "Le cours 23 dit sa mort par les tortures seulement probable : même correction que dans l'introduction d'Origène.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:27",
+  "ou": "cours 4, leçon 8",
+  "avant": "il meurt quelques années plus tard, vers 253-254, des suites de ces tortures.",
+  "apres": "il meurt quelques années plus tard, vers 253-254, peut-être des suites de ces tortures.",
+  "raison": "Le cours 23 dit sa mort par les tortures seulement probable : même correction que dans l'introduction d'Origène.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:23",
+  "ou": "cours 4, sous-titre",
+  "avant": "L'évêque qui avait écouté l'apôtre Jean, sa lettre aux Philippiens",
+  "apres": "L'évêque qui avait écouté Jean, sa lettre aux Philippiens",
+  "raison": "Accord avec l'introduction corrigée et la leçon 2 : que ce Jean soit l'apôtre est la position de la tradition.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:23",
+  "ou": "cours 4, bilan, corrigé",
+  "avant": "Dans sa jeunesse, il avait écouté l'apôtre Jean et d'autres témoins du Seigneur",
+  "apres": "Dans sa jeunesse, il avait écouté Jean, l'apôtre selon la tradition, et d'autres témoins du Seigneur",
+  "raison": "Accord avec l'introduction corrigée et la leçon 2 : que ce Jean soit l'apôtre est la position de la tradition.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:22",
+  "ou": "cours 6, leçon 1",
+  "avant": "Hiérapolis gardait aussi le tombeau de l'apôtre Philippe et de ses filles.",
+  "apres": "Hiérapolis gardait aussi le tombeau de Philippe et de ses filles.",
+  "raison": "La suite du paragraphe dit que Polycrate confond sans doute l'apôtre avec Philippe l'évangéliste ; même correction que dans le diagramme des Pères apostoliques.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:22",
+  "ou": "cours 6, leçon 1, corrigé",
+  "avant": "elle gardait aussi le tombeau de l'apôtre Philippe.",
+  "apres": "elle gardait aussi le tombeau de Philippe, que Polycrate tient pour l'apôtre.",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:22",
+  "ou": "cours 6, leçon 4, exercice « Un écrivain sorti de l'Église »",
+  "avant": "Tertullien a fini hors de la communion de l'Église.",
+  "apres": "Tertullien a fini, selon saint Jérôme, hors de la communion de l'Église.",
+  "raison": "Accord avec l'encadré corrigé de la même leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 7, leçon 2",
+  "avant": "Le deuxième rappelle Ninive, la ville que le prophète Jonas",
+  "apres": "La deuxième rappelle Ninive, la ville que le prophète Jonas",
+  "raison": "Accord oublié : il s'agit de la deuxième hymne.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:23",
+  "ou": "cours 13, leçon 12, tableau",
+  "avant": "Le refus de toute Alliance avec la philosophie",
+  "apres": "Le refus de toute alliance avec la philosophie",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:23",
+  "ou": "cours 15, leçon 10, définition",
+  "avant": "avec les avantages et les risques de cette Alliance.</definition>",
+  "apres": "avec les avantages et les risques de cette alliance.</definition>",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:23",
+  "ou": "cours 15, leçon 10, à retenir",
+  "avant": "un critère pour juger l'Alliance de l'Église et du pouvoir",
+  "apres": "un critère pour juger l'alliance de l'Église et du pouvoir",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "diagramme:23-l-afrique-et-alexandrie",
+  "ou": "Lactance, ère constantinienne",
+  "avant": "avec les avantages et les risques de cette Alliance.",
+  "apres": "avec les avantages et les risques de cette alliance.",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 8, leçon 5, corrigé",
+  "avant": "Leur Alliance a permis le synode du Chêne",
+  "apres": "Leur alliance a permis le synode du Chêne",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:26",
+  "ou": "cours 4, leçon « Foi et intelligence », description",
+  "avant": "et l'héritage de cette Alliance dans l'Église.",
+  "apres": "et l'héritage de cette alliance dans l'Église.",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:26",
+  "ou": "même leçon, l'essentiel",
+  "avant": "ont reçu cette Alliance de la foi et de la raison.",
+  "apres": "ont reçu cette alliance de la foi et de la raison.",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:26",
+  "ou": "cours 4, leçon « Augustin et le platonisme », description",
+  "avant": "et le jugement de l'Église sur cette Alliance.",
+  "apres": "et le jugement de l'Église sur cette alliance.",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 3, leçon 6",
+  "avant": "Le schisme d'Antioche empêchait l'Alliance entre les nicéens",
+  "apres": "Le schisme d'Antioche empêchait l'alliance entre les nicéens",
+  "raison": "Alliance humaine : la majuscule est réservée à l'Alliance que Dieu conclut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:26",
+  "ou": "cours 5, leçon 12, corrigé",
+  "avant": "« Mais ce sont eux qui, par eux-mêmes, se sont rendus mauvais »",
+  "apres": "« Mais ce sont eux qui, d'eux-mêmes, se sont rendus mauvais »",
+  "raison": "La leçon cite le concile avec « d'eux-mêmes » : même citation, mêmes mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:25",
+  "ou": "cours 10, leçon 3, « Deux travaux à finir »",
+  "avant": "Les savants discutent si Bède les traduisait aussi en anglais. Il donne la raison de ce travail :",
+  "apres": "On discute encore pour savoir s'il les traduisait aussi en anglais. Bède donne la raison de ce travail :",
+  "raison": "Tournure plus naturelle ; « il » se rapportait mal après « les savants ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:25",
+  "ou": "cours 8, leçon 3, « Le Registre »",
+  "avant": "sans leur accorder plus que la loi romaine.",
+  "apres": "sans leur accorder plus que ce que permet la loi romaine.",
+  "raison": "La phrase se lisait « plus que la loi romaine » ne leur est accordé : sens obscur.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:25",
+  "ou": "cours 8, leçon 5, repère 597",
+  "avant": "Arrivée dans le Kent ; baptême du roi Æthelberht ; à Noël, plus de dix mille baptêmes.",
+  "apres": "Arrivée dans le Kent ; à Noël, plus de dix mille baptêmes. Le roi Æthelberht est baptisé sans doute dès cette année.",
+  "raison": "La leçon dit que la date du baptême est discutée ; même point que dans le diagramme corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:25",
+  "ou": "cours 8, leçon 5, corrigé",
+  "avant": "où le roi Æthelberht les accueille et reçoit le baptême.",
+  "apres": "où le roi Æthelberht les accueille ; il reçoit le baptême, sans doute dès cette année.",
+  "raison": "La leçon dit que la date du baptême est discutée ; même point que dans le diagramme corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 2",
+  "avant": "Il exhorte Eutychès à se soumettre à ce que le pape de Rome écrira, parce que",
+  "apres": "Il exhorte Eutychès à recevoir avec obéissance ce qu'a écrit le pape de la ville de Rome, parce que",
+  "raison": "La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 2",
+  "avant": "Un évêque d'Occident dit ainsi, avant même que Léon se prononce, où se trouve",
+  "apres": "Un évêque d'Occident dit ainsi, avant même que le concile se réunisse, où se trouve",
+  "raison": "Suite de la correction précédente : la lettre renvoie à un écrit du pape.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 2, exercice",
+  "avant": "qui l'exhorte à se soumettre à ce que le pape écrira.",
+  "apres": "qui l'exhorte à recevoir avec obéissance ce qu'a écrit le pape.",
+  "raison": "La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 2, corrigé",
+  "avant": "elle s'exprime ici spontanément, avant que Léon se prononce, et elle annonce",
+  "apres": "elle s'exprime ici spontanément, avant que le concile se réunisse, et elle annonce",
+  "raison": "Même raison.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 5, bilan, corrigé",
+  "avant": "et Pierre Chrysologue l'invite à se soumettre à ce que le pape écrira",
+  "apres": "et Pierre Chrysologue l'exhorte à recevoir avec obéissance ce qu'a écrit le pape",
+  "raison": "La lettre dit « ce qu'a écrit » le pape, et non ce qu'il écrira : la même erreur est corrigée dans le cours 25.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, repère 730",
+  "avant": "Déposition du patriarche Germain, qui refuse de suivre l'empereur.",
+  "apres": "Départ forcé du patriarche Germain, qui refuse de suivre l'empereur.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, attention",
+  "avant": "que le patriarche Germain est déposé pour avoir refusé de suivre l'empereur, et que Jean",
+  "apres": "que le patriarche Germain perd sa charge pour avoir refusé de suivre l'empereur, et que Jean",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, vérification",
+  "avant": "Germain est déposé et remplacé par Anastase.",
+  "apres": "Germain doit quitter sa charge, et Anastase le remplace.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, l'essentiel",
+  "avant": "prend position contre les images vers 726-730 et dépose en 730 le patriarche Germain, qui lui résiste.</li>",
+  "apres": "prend position contre les images vers 726-730 et écarte en 730 le patriarche Germain, qui lui résiste.</li>",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, exercice « Les étapes de la crise »",
+  "avant": "le concile de Nicée II ; la déposition du patriarche Germain ;",
+  "apres": "le concile de Nicée II ; le départ forcé du patriarche Germain ;",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, corrigé « Les étapes de la crise »",
+  "avant": "Déposition du patriarche Germain : 730.",
+  "apres": "Départ forcé du patriarche Germain : 730.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, corrigé",
+  "avant": "Germain paie ce refus de sa déposition.",
+  "apres": "Germain paie ce refus de la perte de sa charge.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 7, corrigé",
+  "avant": "le patriarche Germain est déposé en 730 pour avoir refusé de suivre l'empereur ;",
+  "apres": "le patriarche Germain perd sa charge en 730 pour avoir refusé de suivre l'empereur ;",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 8",
+  "avant": "et parle de la déposition du patriarche Germain, peu après 730",
+  "apres": "et parle du départ forcé du patriarche Germain, peu après 730",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, leçon 8, corrigé",
+  "avant": "le deuxième, qui mentionne la déposition de Germain, de peu après 730",
+  "apres": "le deuxième, qui mentionne le départ forcé de Germain, de peu après 730",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, bilan, corrigé",
+  "avant": "premières mesures de Léon III contre les images et déposition du patriarche Germain,",
+  "apres": "premières mesures de Léon III contre les images et départ forcé du patriarche Germain,",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 12, bilan, corrigé",
+  "avant": "sans risquer la déposition ou l'exil qui frappent le patriarche Germain",
+  "apres": "sans risquer le sort du patriarche Germain, forcé de quitter sa charge",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "diagramme:24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene",
+  "ou": "frise de l'iconoclasme",
+  "avant": "contre les images ; Germain déposé",
+  "apres": "contre les images ; Germain écarté",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "diagramme:24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene",
+  "ou": "explication de Léon III",
+  "avant": "et dépose en 730 le patriarche Germain, qui lui résiste.",
+  "apres": "et écarte en 730 le patriarche Germain, qui lui résiste.",
+  "raison": "Accord avec la correction de la même leçon et du cours 28 : les sources disent Germain tantôt déposé, tantôt démissionnaire ; son départ forcé est sûr, sa forme ne l'est pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 8, leçon 2, corrigé « Le sûr et le douteux »",
+  "avant": "la démission de Germain et son refus sont bien attestés.",
+  "apres": "le refus de Germain et son départ sont bien attestés.",
+  "raison": "Accord avec l'encadré corrigé de la même leçon.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 8, leçon 8, exercice",
+  "avant": "quelles images elle autorise, où, quel honneur leur rendre",
+  "apres": "quelles images elle veut, où, quel honneur leur rendre",
+  "raison": "Le concile veut que ces images soient placées : accord avec les corrections de la même leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "diagramme:28-de-constantinople-ii-a-nicee-ii",
+  "ou": "explication « Quelles images, et où »",
+  "avant": "Les saintes images, comme la figure de la croix, peuvent être faites en peinture, en mosaïque ou en toute matière convenable, et placées dans les églises",
+  "apres": "Les saintes images, comme la figure de la croix, faites en peinture, en mosaïque ou en toute matière convenable, doivent être placées dans les églises",
+  "raison": "Le concile veut que ces images soient placées : accord avec les corrections de la même leçon.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 11, leçon 2",
+  "avant": "dans une formule que l'empereur a déjà essayée en Arménie dès 622 :",
+  "apres": "dans une formule que l'empereur a déjà essayée en Arménie en 622 :",
+  "raison": "« Déjà » et « dès » se répétaient.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 5, leçon 11, description",
+  "avant": "veut refaire l'unité en taisant Chalcédoine :",
+  "apres": "veut refaire l'unité en taisant la définition de Chalcédoine :",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 5, bilan, corrigé",
+  "avant": "qui tait Chalcédoine pour refaire l'unité",
+  "apres": "qui tait la définition de Chalcédoine pour refaire l'unité",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:28",
+  "ou": "cours 6, leçon 1, corrigé",
+  "avant": "condamne Nestorius et Eutychès et se tait sur Chalcédoine.",
+  "apres": "condamne Nestorius et Eutychès et passe sous silence la définition de Chalcédoine.",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "diagramme:28-de-constantinople-ii-a-nicee-ii",
+  "ou": "frise, l'Hénotique",
+  "avant": "un « acte d'union » qui tait Chalcédoine",
+  "apres": "un « acte d'union » qui tait la définition de Chalcédoine",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:24",
+  "ou": "cours 10, leçon 3",
+  "avant": "qui cherchait la paix en faisant silence sur Chalcédoine,",
+  "apres": "qui cherchait la paix en faisant silence sur la définition de Chalcédoine,",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:29",
+  "ou": "cours 1, leçon 4, mot clé",
+  "avant": "pour réconcilier les adversaires de Chalcédoine en passant ce concile sous silence ;",
+  "apres": "pour réconcilier les adversaires de Chalcédoine en passant sous silence la définition de ce concile ;",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:29",
+  "ou": "cours 1, leçon 4, corrigé",
+  "avant": "qui passe Chalcédoine sous silence, et le pape",
+  "apres": "qui passe sous silence la définition de Chalcédoine, et le pape",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:29",
+  "ou": "cours 1, leçon 10, corrigé",
+  "avant": "qui passait Chalcédoine sous silence ;",
+  "apres": "qui passait sous silence la définition de Chalcédoine ;",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:29",
+  "ou": "cours 8, leçon 2",
+  "avant": "les adversaires du concile de Chalcédoine en évitant d'en parler.",
+  "apres": "les adversaires du concile de Chalcédoine sans reconnaître sa définition.",
+  "raison": "L'édit nomme Chalcédoine une fois : ce qu'il tait est la définition. Accord avec les corrections du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:27",
+  "ou": "cours 5, leçon 5",
+  "avant": "interroge douze chrétiens venus de Scilli, une petite ville d'Afrique,",
+  "apres": "interroge douze chrétiens venus de Scilli, une localité d'Afrique dont on ignore l'emplacement,",
+  "raison": "Accord avec le cours 3 et le diagramme corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:30",
+  "ou": "cours 10, leçon 8",
+  "avant": "la pénitence publique, accordée une seule fois dans la vie,",
+  "apres": "la pénitence publique, accordée rarement et, dans certaines régions, une seule fois dans la vie,",
+  "raison": "Le Catéchisme dit « dans certaines régions » ; même correction que dans le cours 29.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:30",
+  "ou": "cours 13, leçon 7, définition",
+  "avant": "en 1394, les cardinaux d'Avignon s'engagent à travailler",
+  "apres": "en 1394, presque tous les cardinaux d'Avignon s'engagent à travailler",
+  "raison": "Dix-huit des vingt et un cardinaux ont signé ; accord avec la phrase corrigée de la même leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:30",
+  "ou": "cours 13, leçon 7, l'essentiel",
+  "avant": "les cardinaux d'Avignon s'étaient engagés à travailler à l'unité",
+  "apres": "presque tous les cardinaux d'Avignon s'étaient engagés à travailler à l'unité",
+  "raison": "Dix-huit des vingt et un cardinaux ont signé ; accord avec la phrase corrigée de la même leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2",
+  "avant": "attribuées aux béguines et aux bégards et blâme leur état de vie ; ses décrets sont publiés en 1317.",
+  "apres": "attribuées aux béguines et aux bégards et interdit leur état de vie sans règle approuvée ; ses décrets sont publiés en 1317.",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2, l'essentiel",
+  "avant": "valent à leur état de vie le blâme du concile de Vienne, publié en 1317, qui admet pourtant que des femmes fidèles vivent en communauté dans la pénitence.",
+  "apres": "conduisent le concile de Vienne à interdire leur état de vie, par un décret publié en 1317, qui admet pourtant que des femmes fidèles vivent en communauté dans la pénitence.",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours. La phrase corrigée se lisait mal (« leur vie sans règle vaut à leur état de vie… »).",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2, corrigé",
+  "avant": "attribuées aux béguines et aux bégards et blâme leur état de vie, décrets publiés en 1317.",
+  "apres": "attribuées aux béguines et aux bégards et interdit leur état de vie, sauf pour les femmes fidèles qui vivent dans la pénitence ; ses décrets sont publiés en 1317.",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "cours:30",
+  "ou": "cours 8, leçon 2, corrigé",
+  "avant": "et blâmé une vie consacrée sans règle ; mais Jean XXII a précisé ensuite",
+  "apres": "et interdit leur état de vie sans règle approuvée ; mais il a excepté les femmes fidèles qui vivent dans la pénitence, et Jean XXII a précisé ensuite",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "diagramme:30-le-renouveau-religieux",
+  "ou": "carte « Les béguines », volet « Admirées et soupçonnées »",
+  "avant": "condamne des erreurs attribuées à certaines d'entre elles et blâme leur état de vie, par des décrets publiés en 1317.",
+  "apres": "condamne des erreurs attribuées à certaines d'entre elles et interdit leur état de vie, par des décrets publiés en 1317.",
+  "raison": "Le décret Cum de quibusdam mulieribus interdit pour toujours cet état de vie, comme le dit le cours 11 du même thème (leçon sur les béguines) ; « blâmer » est trop faible et contredit ce cours.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-E",
+  "cible": "diagramme:30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vienne",
+  "ou": "ouverture de la section des croisades",
+  "avant": "quatre-vingt-huit ans, puis une quinzaine d'années, avec une brève interruption, à la suite d'un traité, avant de perdre",
+  "apres": "quatre-vingt-huit ans, puis, grâce à un traité, une quinzaine d'années presque sans interruption, avant de perdre",
+  "raison": "Phrase hachée par trois incises ; même sens.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:41",
+  "ou": "cours 2, leçon 10, « Une faute commise par un premier père »",
+  "avant": "se trouve en chacun comme lui étant propre. Ce n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré.",
+  "apres": "se trouve en chacun comme lui étant propre. Le refus du polygénisme n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré.",
+  "raison": "La correction posée se rattachait à la phrase d'avant, qui parle du péché originel transmis à tous : le lecteur pouvait comprendre que cette transmission n'est pas de foi, alors que le concile de Trente l'a définie.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "diagramme:38-la-creation",
+  "ou": "« Humani generis » et le polygénisme",
+  "avant": "transmis à tous. Ce n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré.",
+  "apres": "transmis à tous. Cette interdiction n'est pas une définition de foi, mais un enseignement ferme, qui n'a pas été retiré.",
+  "raison": "Même équivoque : « ce » peut désigner le péché originel transmis à tous, qui est de foi.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:32",
+  "ou": "cours 3, bilan, corrigé sur le jugement de l'Église",
+  "avant": "la liberté réduite à l'absence de contrainte, le salut réservé aux élus, et le refus de son jugement",
+  "apres": "la liberté réduite à l'absence de contrainte, l'idée que le Christ n'est mort que pour les élus, et le refus de son jugement",
+  "raison": "Même contresens que dans la leçon 2, resté ici : l'Église n'a pas condamné l'idée que seuls les élus sont sauvés, mais celle que le Christ n'est mort que pour eux (cinquième proposition, 1653).",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:32",
+  "ou": "cours 3, bilan, corrigé qui résume le cours",
+  "avant": "si bien que la grâce efficace est irrésistible et le salut réservé aux élus (",
+  "apres": "si bien que la grâce efficace est irrésistible, et il restreint aux élus la portée de la mort du Christ (",
+  "raison": "Même raison ; ce sont les mots du corrigé de la leçon 2.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:43",
+  "ou": "cours 3, leçon 2, « Un repère donné par les Évangiles »",
+  "avant": "Les deux Évangiles qui racontent l'enfance de Jésus sont indépendants l'un de l'autre : ils ne racontent pas les mêmes épisodes, et aucun ne copie l'autre. Ils s'accordent",
+  "apres": "Les deux Évangiles qui racontent l'enfance de Jésus ne rapportent pas les mêmes épisodes, et la plupart des spécialistes pensent qu'aucun des deux n'a copié l'autre. Ils s'accordent",
+  "raison": "La nuance posée dans les cours 44 et 46 manquait ici : l'indépendance de Matthieu et de Luc est l'avis de la plupart des spécialistes. Le cours 5, leçon 4, du même thème dit que certains pensent que Luc a connu Matthieu.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:43",
+  "ou": "cours 3, leçon 2, corrigé « Le bon Hérode »",
+  "avant": "Les deux récits de l'enfance, indépendants l'un de l'autre, s'accordent",
+  "apres": "Les deux récits de l'enfance, très différents l'un de l'autre, s'accordent",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:46",
+  "ou": "cours 3, leçon 1, « Ce que les deux récits disent ensemble »",
+  "avant": "Ils puisent donc à deux traditions distinctes.",
+  "apres": "Ils puisent donc sans doute à deux traditions distinctes.",
+  "raison": "La phrase d'avant est maintenant nuancée ; la conclusion doit l'être aussi, comme dans le corrigé de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:46",
+  "ou": "cours 7, leçon 1, corrigé des trois scènes",
+  "avant": "« D'Égypte, j'ai appelé mon fils » (Matthieu 2:15).",
+  "apres": "« D'Égypte, j'ai appelé mon fils » (Osée 11:1, cité en Matthieu 2:15).",
+  "raison": "L'exercice demande la parole des prophètes : la correction posée avait fait disparaître Osée du corrigé, alors que la scène suivante renvoie à Jérémie 31:15.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "diagramme:46-les-mysteres-de-l-enfance-et-de-la-vie-cachee",
+  "ou": "carte « Joseph, époux de Marie et père selon la loi »",
+  "avant": "Joseph, homme juste, décide de la renvoyer en secret, jusqu'à ce que l'ange lui parle.",
+  "apres": "Joseph, homme juste, décide de la renvoyer en secret ; averti en songe par l'ange, il la prend chez lui.",
+  "raison": "« Décide… jusqu'à ce que » ne s'accorde pas : avec le verbe de la Chérubin, la fin de la phrase devait changer.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "diagramme:43-jesus-dans-l-histoire-et-ses-titres",
+  "ou": "carte « Le 25 décembre »",
+  "avant": "On l'explique souvent aujourd'hui par un calcul :",
+  "apres": "On explique souvent aujourd'hui la date romaine par un calcul :",
+  "raison": "Après « l'Orient fêtait la naissance le 6 janvier », « l' » semblait désigner la naissance ou le 6 janvier.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "diagramme:37-la-trinite-a-l-oeuvre",
+  "ou": "explication de l'oraison",
+  "avant": "et se conclut en passant par le Christ. La première, la collecte, le fait ainsi : «",
+  "apres": "et se conclut en passant par le Christ. La première oraison de la messe, la collecte, se termine ainsi : «",
+  "raison": "« La première » n'avait pas d'antécédent : le texte ne parle que de « l'oraison », au singulier.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:45",
+  "ou": "cours 7, leçon 4, corrigé de « L'échelle d'Augustin »",
+  "avant": "elle est une doctrine proche de la foi, que l'Église a toujours tenue, tandis que",
+  "apres": "elle est proche de la foi, et l'Église l'a toujours tenue, tandis que",
+  "raison": "Le sujet est déjà « cette doctrine » : « cette doctrine… est une doctrine ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:42",
+  "ou": "cours 5, leçon 1, « Ce que la parole de Joseph apprend »",
+  "avant": "Joseph a mis plus de vingt ans à pouvoir dire sa phrase.",
+  "apres": "Joseph a mis près de quarante ans à pouvoir dire sa phrase.",
+  "raison": "Même erreur, restée dans la leçon : « sa phrase » est Genèse 50:20, dite après la mort de Jacob.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:38",
+  "ou": "cours 8, leçon 8, « Pour commencer »",
+  "avant": "Son catéchisme lui dit que Dieu a façonné l'homme avec la poussière de l'humus et lui a insufflé",
+  "apres": "Son catéchisme lui dit que Dieu a façonné l'homme avec la poussière du sol et lui a insufflé",
+  "raison": "Correction inutile, retirée : la phrase rapporte ce que dit le catéchisme d'un étudiant de 1950, non le verset de la Chérubin, cité plus bas dans la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:44",
+  "ou": "cours 1, leçon 5, L'essentiel",
+  "avant": "Traduire « le Verbe était un dieu » méconnaît",
+  "apres": "Traduire « la Parole était un dieu » méconnaît",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:44",
+  "ou": "cours 1, leçon 5, exercice « Un dieu ? »",
+  "avant": "une traduction qui porte « le Verbe était un dieu »",
+  "apres": "une traduction qui porte « la Parole était un dieu »",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:35",
+  "ou": "cours 3, leçon 12, exercice « L'article de Jean 1:1 »",
+  "avant": "traduit Jean 1:1 par « et le Verbe était un dieu »",
+  "apres": "traduit Jean 1:1 par « et la Parole était un dieu »",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:35",
+  "ou": "cours 4, leçon 4, objectifs",
+  "avant": "réfuter la traduction « le Verbe était un dieu »",
+  "apres": "réfuter la traduction « la Parole était un dieu »",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:35",
+  "ou": "cours 4, leçon 4, L'essentiel",
+  "avant": "Traduire « le Verbe était un dieu » contredit",
+  "apres": "Traduire « la Parole était un dieu » contredit",
+  "raison": "La correction du diagramme 44 vaut aussi ici : la traduction diffusée par les Témoins de Jéhovah écrit « la Parole », comme le disent déjà d'autres passages du même thème.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:41",
+  "ou": "cours 1, présentation",
+  "avant": "comment l'homme, créé dans l'amitié de Dieu, l'a perdue",
+  "apres": "comment l'homme, établi dans l'amitié de Dieu, l'a perdue",
+  "raison": "Accord avec les corrections du thème 40 : le concile de Trente dit « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée, et le cours 40 auquel ce passage renvoie l'explique.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:41",
+  "ou": "cours 2, leçon 1, prérequis",
+  "avant": "Savoir que l'homme fut créé dans la sainteté et la justice originelles",
+  "apres": "Savoir que l'homme fut établi dans la sainteté et la justice originelles",
+  "raison": "Accord avec les corrections du thème 40 : le concile de Trente dit « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée, et le cours 40 auquel ce passage renvoie l'explique.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-F",
+  "cible": "cours:41",
+  "ou": "cours 4, leçon 5",
+  "avant": "Le premier homme avait été créé dans l'amitié de Dieu",
+  "apres": "Le premier homme avait été établi dans l'amitié de Dieu",
+  "raison": "Accord avec les corrections du thème 40 : le concile de Trente dit « établi » (constitutus) pour ne pas trancher le moment où la grâce fut donnée, et le cours 40 auquel ce passage renvoie l'explique.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, L'essentiel",
+  "avant": "Il est de foi que le Christ n'a jamais péché ; qu'il ne pouvait pas pécher est une doctrine proche de la foi, parce que ses actes sont ceux du Fils de Dieu.",
+  "apres": "Il est de foi que le Christ n'a jamais péché. Il ne pouvait pas non plus pécher, parce que ses actes sont ceux du Fils de Dieu : cette doctrine est proche de la foi.",
+  "raison": "Raccord : le « parce que » expliquait le degré d'autorité au lieu de l'impossibilité de pécher.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:47",
+  "ou": "cours 2, leçon 3, mot clé « Impeccabilité »",
+  "avant": "que le Christ, Fils de Dieu en personne, ne pouvait pas pécher est une doctrine proche de la foi.",
+  "apres": "celle du Christ, Fils de Dieu en personne, est une doctrine proche de la foi.",
+  "raison": "Phrase lourde ; tournure du cours 45.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "diagramme:47-les-debuts-et-le-royaume",
+  "ou": "les tentations, explication de la tentation du Christ",
+  "avant": "Il est de foi que le Christ n’a jamais péché ; qu’il ne pouvait pas pécher est une doctrine proche de la foi, que l’Église a toujours tenue, parce que ses actes humains sont ceux du Fils de Dieu.",
+  "apres": "Il est de foi que le Christ n’a jamais péché. Il ne pouvait pas non plus pécher, parce que ses actes humains sont ceux du Fils de Dieu : cette doctrine, que l’Église a toujours tenue, est proche de la foi.",
+  "raison": "Raccord : le « parce que » expliquait le degré d'autorité au lieu de l'impossibilité de pécher.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:47",
+  "ou": "cours 5, leçon 12, « Vérifiez »",
+  "avant": "toutes deux promettent le royaume des cieux.",
+  "apres": "toutes deux promettent le royaume des Cieux.",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:51",
+  "ou": "cours 6, leçon 5, « Vérifiez »",
+  "avant": "(le royaume des cieux, la consolation,",
+  "apres": "(le royaume des Cieux, la consolation,",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:53",
+  "ou": "cours 6, leçon 2",
+  "avant": "Les Béatitudes elles-mêmes répondent : le Royaume des cieux,",
+  "apres": "Les Béatitudes elles-mêmes répondent : le royaume des Cieux,",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:54",
+  "ou": "cours 6, leçon 4",
+  "avant": "Jésus compare le royaume des cieux à un champ",
+  "apres": "Jésus compare le royaume des Cieux à un champ",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:56",
+  "ou": "cours 2, leçon 11, texte et corrigé (deux endroits)",
+  "avant": "établi portier du royaume des cieux,",
+  "apres": "établi portier du royaume des Cieux,",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 2
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:57",
+  "ou": "cours 1, leçon 8, « Vérifiez »",
+  "avant": "renoncer au mariage à cause du royaume des cieux.",
+  "apres": "renoncer au mariage à cause du royaume des Cieux.",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:57",
+  "ou": "cours 4, leçon 5, description",
+  "avant": "Le célibat embrassé à cause du royaume des cieux :",
+  "apres": "Le célibat embrassé à cause du royaume des Cieux :",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:57",
+  "ou": "cours 4, leçon 5, « Vérifiez »",
+  "avant": "rendus tels eux-mêmes à cause du royaume des cieux.",
+  "apres": "rendus tels eux-mêmes à cause du royaume des Cieux.",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:57",
+  "ou": "cours 4, leçon 5, définition",
+  "avant": "le consacré, à cause du royaume des cieux, renonce",
+  "apres": "le consacré, à cause du royaume des Cieux, renonce",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:57",
+  "ou": "cours 4, leçon 5, mot clé",
+  "avant": "renonce au mariage, à cause du royaume des cieux, et",
+  "apres": "renonce au mariage, à cause du royaume des Cieux, et",
+  "raison": "Même graphie de la Chérubin (« royaume des Cieux ») que dans les corrections du thème 47, là où le cours reprend l'Évangile avec ses propres mots.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "diagramme:50-la-resurrection-et-la-gloire",
+  "ou": "figure des quatre hypothèses, phrase d'ouverture",
+  "avant": "Dès le premier siècle, et surtout depuis deux cents ans, on cherche à expliquer",
+  "apres": "Dès le premier siècle, et surtout depuis deux cents ans, on a cherché à expliquer",
+  "raison": "Accord du temps : « dès… on cherche » ne se dit pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "diagramme:50-la-resurrection-et-la-gloire",
+  "ou": "« Pâques », fête annuelle",
+  "avant": "célèbrent le même dimanche ; la règle qui s’est imposée ensuite retient celui qui suit",
+  "apres": "célèbrent le même dimanche, et la règle qui s’est imposée ensuite retient celui qui suit",
+  "raison": "Deux points-virgules de suite dans la même phrase.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:52",
+  "ou": "cours 1, leçon 10, « La grâce sanctifiante »",
+  "avant": "tant que l'homme ne la perd pas par le péché grave.",
+  "apres": "tant que l'homme ne la perd pas par le péché mortel.",
+  "raison": "Même erreur que celle corrigée dans le diagramme du thème : ce qui fait perdre la grâce est le péché mortel, avec ses trois conditions ; le cours 10 le dit lui-même.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:52",
+  "ou": "cours 1, leçon 5, « Vérifiez »",
+  "avant": "s'il a perdu la grâce par le péché grave,",
+  "apres": "s'il a perdu la grâce par le péché mortel,",
+  "raison": "Même erreur que celle corrigée dans le diagramme du thème : ce qui fait perdre la grâce est le péché mortel, avec ses trois conditions ; le cours 10 le dit lui-même.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:55",
+  "ou": "cours 3, leçon 7, L'essentiel",
+  "avant": "elle vise la conversion du pécheur, qui reste un frère à regagner, et la protection de la communauté.",
+  "apres": "elle vise la protection de la communauté et la conversion du pécheur, qui reste un frère à regagner.",
+  "raison": "Raccord : « à regagner, et la protection » se lisait comme un second complément de « regagner ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "diagramme:55-les-notes-de-l-eglise",
+  "ou": "« La sainteté vient du Christ »",
+  "avant": "elle est médicinale, et vise la conversion du pécheur, qui reste un frère à regagner, et la protection de la communauté.",
+  "apres": "elle est médicinale, et vise la protection de la communauté et la conversion du pécheur, qui reste un frère à regagner.",
+  "raison": "Même raccord.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "diagramme:55-les-notes-de-l-eglise",
+  "ou": "« L'erreur du groupe séparé »",
+  "avant": "Saint Augustin lui répond que sa preuve ne tient pas au sens d’un mot : ce sont les promesses de Dieu dans l’Écriture qui montrent l’Église répandue parmi toutes les nations.",
+  "apres": "Saint Augustin lui répond qu’il n’appuie pas sa preuve sur le sens d’un mot : ce sont les promesses de Dieu dans l’Écriture qui montrent l’Église répandue parmi toutes les nations.",
+  "raison": "« Sa preuve » pouvait se lire comme celle de Vincentius ; le cours dit que c'est celle d'Augustin (Lettre 93, 7, 23).",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "diagramme:58-l-eglise-et-le-salut",
+  "ou": "figure des cercles, volet « De corps, non de cœur »",
+  "avant": "mais il a perdu la charité. L’est-il encore « pleinement » ? Les théologiens en discutent, et le concile n’a pas tranché ce mot.",
+  "apres": "mais il a perdu la charité. Les théologiens discutent pour savoir s’il l’est encore « pleinement », et le concile n’a pas tranché.",
+  "raison": "Raccord : « L'est-il » suivait « il a perdu la charité » et se comprenait mal ; « trancher ce mot » est obscur.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:59",
+  "ou": "cours 1, leçon 11, corrigé sur les Maccabées",
+  "avant": "Tertullien, Cyrille de Jérusalem, Augustin en témoignent.",
+  "apres": "Tertullien, les catéchèses attribuées à Cyrille de Jérusalem et Augustin en témoignent.",
+  "raison": "Même attribution discutée que dans le repère et l'autre corrigé de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:59",
+  "ou": "cours 5, leçon 6, ouverture",
+  "avant": "les évêques de l'Empire qui protestent risquent la déposition ou l'exil, comme le patriarche Germain.",
+  "apres": "les évêques de l'Empire qui protestent risquent l'exil ou la perte de leur charge, comme le patriarche Germain.",
+  "raison": "Accord avec la leçon 5 corrigée, où Germain « doit quitter sa charge ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:60",
+  "ou": "cours 1, leçon 10, « Vérifiez »",
+  "avant": "Combien de fois la mère de Jésus paraît-elle dans l'évangile selon Jean,",
+  "apres": "Combien de fois la mère de Jésus intervient-elle dans l'évangile selon Jean,",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:60",
+  "ou": "cours 1, leçon 10, L'essentiel",
+  "avant": "la mère de Jésus paraît deux fois, à Cana et à la croix, et n'est jamais nommée autrement.",
+  "apres": "la mère de Jésus n'intervient que deux fois, à Cana et à la croix, et Jean ne l'appelle jamais Marie.",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon. « Jamais nommée autrement » était faux : Jean dit aussi « sa mère ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "diagramme:60-marie-mere-de-dieu",
+  "ou": "Cana et la croix",
+  "avant": "la mère de Jésus paraît deux fois, au premier signe de Cana et à la croix,",
+  "apres": "la mère de Jésus n’intervient que deux fois, au premier signe de Cana et à la croix,",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:62",
+  "ou": "cours 3, leçon 1, exercice « Cana et la croix », énoncé",
+  "avant": "où paraît la mère de Jésus ont en commun",
+  "apres": "où intervient la mère de Jésus ont en commun",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:62",
+  "ou": "cours 3, leçon 1, exercice « Cana et la croix », corrigé",
+  "avant": "Marie ne paraît dans l'évangile de Jean qu'à Cana et au pied de la croix.",
+  "apres": "Marie n'intervient dans l'évangile de Jean qu'à Cana et au pied de la croix.",
+  "raison": "Jean montre encore la mère de Jésus à Capharnaüm (2:12, cité dans la même leçon) : elle y paraît sans intervenir. Même erreur que celle corrigée dans le corrigé « Cana et la croix » ; mot déjà employé par le corps de la leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:60",
+  "ou": "cours 4, leçon 1, « Le degré d'autorité »",
+  "avant": "C'est donc un dogme, l'un des quatre dogmes sur Marie, même sans définition à part.",
+  "apres": "La virginité perpétuelle est donc l'un des quatre dogmes sur Marie, même si elle n'a pas reçu de définition à part.",
+  "raison": "Le dogme est la virginité perpétuelle, alors que « c' » renvoyait aux seuls deux derniers moments ; « dogme » était répété.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:62",
+  "ou": "cours 1, leçon 9",
+  "avant": "Préservée de tout péché dès sa conception, sans aucun péché personnel,",
+  "apres": "Préservée du péché originel dès sa conception, sans aucun péché personnel,",
+  "raison": "Même erreur que celle corrigée dans le diagramme du thème : le dogme de 1854 porte sur le péché originel.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:62",
+  "ou": "cours 4, leçon 7, corrigé sur les deux solennités",
+  "avant": "a préservée de tout péché dès le premier instant.",
+  "apres": "a préservée du péché originel dès le premier instant.",
+  "raison": "Même erreur que celle corrigée dans le diagramme du thème : le dogme de 1854 porte sur le péché originel.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-G",
+  "cible": "cours:63",
+  "ou": "cours 10, leçon 4, le ciboire",
+  "avant": "Son intérieur est doré, comme celui du calice,",
+  "apres": "Son intérieur est d'ordinaire doré, comme celui du calice,",
+  "raison": "Même nuance que pour le calice (Présentation générale du Missel romain, n. 328 : « ordinairement »).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:65",
+  "ou": "cours 4, leçon 1, le jeûne du Carême",
+  "avant": "en qui s'accomplissent ceux de Moïse et d'Élie",
+  "apres": "en qui s'accomplissent les quarante jours de Moïse et d'Élie",
+  "raison": "Élie marche quarante jours, nourri par l'ange ; le texte ne parle pas de jeûne. Même correction que dans le thème 82.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:65",
+  "ou": "cours 4, leçon 6, corrigé",
+  "avant": "sont précisément ceux dont le jeûne de quarante jours est lié à une rencontre avec Dieu sur la montagne",
+  "apres": "sont précisément ceux dont les quarante jours sont liés à une rencontre avec Dieu sur la montagne",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:66",
+  "ou": "cours 3, leçon 7, L'essentiel",
+  "avant": "dont le patriarche porte le titre de Bagdad des Chaldéens et réside dans cette ville",
+  "apres": "dont le patriarche porte le titre de « patriarche de Bagdad des Chaldéens » et réside dans cette ville",
+  "raison": "« Le titre de Bagdad » ne se dit pas : le titre est « patriarche de Bagdad des Chaldéens », comme à la leçon 4.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:67",
+  "ou": "cours 3, leçon 5, corrigé",
+  "avant": "là où les apôtres envoyés par Jésus",
+  "apres": "là où les Apôtres envoyés par Jésus",
+  "raison": "Ce sont les Douze (Marc 6:7-13).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:71",
+  "ou": "cours 4, leçon 1, corrigé",
+  "avant": "il a donné à ses apôtres le pouvoir",
+  "apres": "il a donné à ses Apôtres le pouvoir",
+  "raison": "Ce sont les Douze ; même règle que dans les thèmes 68, 73 et 80.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "diagramme:70-l-eucharistie",
+  "ou": "« Les sacrifices de l'ancienne Alliance »",
+  "avant": "Les sacrifices de l’Ancienne Alliance</span>",
+  "apres": "Les sacrifices de l’ancienne Alliance</span>",
+  "raison": "Graphie du site, corrigée dans le thème 73 et restée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:74",
+  "ou": "cours 2, leçon 1, Cana",
+  "avant": "L'Ancienne Alliance est ainsi accomplie",
+  "apres": "L'ancienne Alliance est ainsi accomplie",
+  "raison": "Même raison ; le même paragraphe écrit « l'ancienne Alliance » deux phrases plus haut.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "diagramme:71-la-penitence",
+  "ou": "le secret, martyrs du sceau",
+  "avant": "selon une tradition ancienne dont les historiens discutent la part, et saint Jean Sarkander",
+  "apres": "selon une tradition ancienne que les historiens discutent, et saint Jean Sarkander",
+  "raison": "« Dont les historiens discutent la part » n'a pas de sens hors du cours, qui dit la part de quoi.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:79",
+  "ou": "cours 6, leçon 10, « L'enseignement de l'Église »",
+  "avant": "<p>En 2018, la Congrégation a complété cette réponse. Quand les médecins sont certains, autant que la médecine peut l'être, que l'utérus ne pourra plus jamais porter un enfant jusqu'à ce qu'il soit viable, il est permis de le retirer : la procréation n'étant plus possible, ce n'est pas une stérilisation. Un risque, même grave, ne suffit pas. Les époux restent libres de choisir une autre voie, comme de s'unir seulement dans les périodes infertiles.</p>",
+  "apres": "<p>En 2018, la Congrégation a complété cette réponse, qui garde toute sa valeur, pour un cas différent. L'état de l'utérus est irréversible, et les médecins ont acquis la certitude la plus haute que la médecine puisse donner : toute grossesse finirait par une fausse couche avant que l'enfant soit viable. Il est alors permis de retirer l'utérus : la procréation n'étant plus possible, ce n'est pas une stérilisation. Un risque pour une future grossesse, petit ou grand, ne suffit pas. La Congrégation ne dit pas que cette opération soit toujours la meilleure décision. Les époux, en parlant avec les médecins et leur guide spirituel, peuvent choisir une autre voie, comme de s'unir seulement dans les périodes infertiles ou de garder la continence complète.</p>",
+  "raison": "Texte de la réponse du 10 décembre 2018 et de sa note lu en entier sur le site du Saint-Siège : le fond était juste ; manquaient l'état irréversible, la fausse couche certaine, la continence et le conseil du guide spirituel, et « un risque, même grave » pouvait se lire contre le danger grave et présent, que la réponse de 1993 admet.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:79",
+  "ou": "cours 6, leçon 10, frise",
+  "avant": "La Congrégation pour la doctrine de la foi admet l'ablation d'un utérus qui ne pourra plus jamais mener une grossesse jusqu'à la viabilité de l'enfant.",
+  "apres": "La Congrégation pour la doctrine de la foi admet l'ablation d'un utérus quand les médecins ont la certitude qu'il ne pourra plus jamais porter un enfant jusqu'à ce qu'il soit viable.",
+  "raison": "La certitude des médecins est la condition même de la réponse.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:80",
+  "ou": "cours 5, leçon 7, Attention",
+  "avant": "« la loi ancienne est imparfaite »",
+  "apres": "« la Loi ancienne est imparfaite »",
+  "raison": "Même majuscule que partout ailleurs dans le cours.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:81",
+  "ou": "cours 2, leçon 12",
+  "avant": "et, si l'on n'est pas responsable de son erreur, l'on ne pèche pas, car",
+  "apres": "et, si l'on n'est pas responsable de son erreur, on ne pèche pas, car",
+  "raison": "« L'on » deux fois dans la même proposition.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 2, première forme",
+  "avant": "et rien de ce qu'on leur avait appris ne leur faisait soupçonner leurs mains",
+  "apres": "et rien, dans ce qu'on leur avait appris, ne faisait soupçonner leurs mains",
+  "raison": "Trois « leur » dans la même proposition.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 2, corrigé",
+  "avant": "comme pour les médecins de Vienne avant 1847, qui ne pouvaient pas soupçonner la contagion par les mains",
+  "apres": "comme pour les médecins de Vienne avant 1847, à qui rien, dans l'enseignement reçu, ne faisait soupçonner la contagion par les mains",
+  "raison": "La correction faite dans la leçon et dans le dernier Vérifiez manquait dans le corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, description",
+  "avant": "et pourquoi cette source d'erreur rassemble toutes les autres.",
+  "apres": "et comment cette source d'erreur nourrit souvent les autres.",
+  "raison": "L'affirmation que la leçon et L'essentiel nuancent restait dans la description.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, objectif",
+  "avant": "Montrer pourquoi on peut voir dans cette source d'erreur la plus profonde, et",
+  "apres": "Montrer pourquoi on peut tenir cette source d'erreur pour la plus profonde, et",
+  "raison": "La phrase se lisait de travers.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, Je sais",
+  "avant": "Je sais montrer pourquoi on peut voir dans cette source d'erreur la plus profonde, et",
+  "apres": "Je sais montrer pourquoi on peut tenir cette source d'erreur pour la plus profonde, et",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, Vérifiez",
+  "avant": "Dans toutes, il y a un cœur qui ne se tourne pas vers Dieu et n'aime pas assez.",
+  "apres": "Dans tous ces cas, il y a un cœur qui ne se tourne pas vers Dieu et n'aime pas assez.",
+  "raison": "« Dans toutes » contredisait l'exception que la correction vient d'ajouter.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:81",
+  "ou": "cours 3, leçon 11, corrigé « La racine commune »",
+  "avant": "Dans tous les cas, la source d'erreur a une racine dans un cœur",
+  "apres": "Dans chacun de ces cas, la source d'erreur a une racine dans un cœur",
+  "raison": "Même exception : celui qui ne pouvait pas savoir.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:82",
+  "ou": "cours 9, leçon 7, L'essentiel",
+  "avant": "et Élie a marché quarante jours vers l'Horeb avec la force d'un seul repas ;",
+  "apres": "et Élie a marché quarante jours vers l'Horeb, fortifié par la nourriture de l'ange ;",
+  "raison": "Élie mange deux fois avant de partir (1 Rois 19:6-8).",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "diagramme:83-le-peche",
+  "ou": "figure des trois conditions, case du péché véniel",
+  "avant": "il blesse la charité sans la détruire ; ou aucune faute, si la connaissance ou la liberté manque tout à fait",
+  "apres": "il blesse la charité sans la détruire ; si la connaissance ou la liberté manque tout à fait, il n’y a pas de faute",
+  "raison": "« Il blesse… ou aucune faute » ne se construit pas.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, Les causes dans la société",
+  "avant": "le sens de Dieu s'efface, et le sens du péché avec lui, sans qu'ils disparaissent jamais tout à fait : le péché",
+  "apres": "le sens de Dieu s'affaiblit, et le sens du péché avec lui, sans que ni l'un ni l'autre disparaisse tout à fait : le péché",
+  "raison": "« S'efface… sans disparaître » se contredit ; le diagramme dit « s'affaiblit ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, description",
+  "avant": "Ce que Pie XII appelait en 1946 le plus grand péché du monde moderne, les causes",
+  "apres": "Pourquoi Pie XII y voyait, en 1946, peut-être le plus grand péché du monde moderne, les causes",
+  "raison": "Le « peut-être » de Pie XII manquait encore ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, La parole de Pie XII",
+  "avant": "Pie XII y voit un péché, et le plus grand.",
+  "apres": "Pie XII y voit un péché, et peut-être le plus grand.",
+  "raison": "Même raison.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-H",
+  "cible": "cours:83",
+  "ou": "cours 1, leçon 10, mot clé",
+  "avant": "Pie XII y voyait en 1946 le plus grand péché du monde moderne.</mot>",
+  "apres": "Pie XII y voyait, en 1946, peut-être le plus grand péché du monde moderne.</mot>",
+  "raison": "Même raison ; la définition de la leçon le dit déjà.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, objectif et autoévaluation",
+  "avant": "pourquoi des divergences de détail sont la marque de témoins indépendants.",
+  "apres": "pourquoi des divergences de détail parlent pour la sincérité des témoins.",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, titre de partie",
+  "avant": "Des témoins indépendants ne parlent jamais d’une seule voix",
+  "apres": "Des témoins sincères ne parlent jamais d'une seule voix",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, Des témoins sincères",
+  "avant": "Les Évangiles présentent exactement ce profil.",
+  "apres": "Les Évangiles présentent un profil semblable.",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants. « Exactement » contredit la réserve ajoutée deux paragraphes plus bas.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 3, vérification et essentiel",
+  "avant": "Des témoins indépendants et sincères s’accordent sur l’essentiel et divergent sur les détails",
+  "apres": "Des témoins sincères s'accordent sur l'essentiel et divergent sur les détails",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:102",
+  "ou": "cours 4, leçon 11, corrigé",
+  "avant": "des témoins indépendants divergent sur les détails et s’accordent sur l’essentiel",
+  "apres": "des témoins sincères divergent sur les détails et s'accordent sur l'essentiel",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "diagramme:102-l-apologetique",
+  "ou": "carte « Les contradictions entre les Évangiles », sous-titre",
+  "avant": "Des témoins indépendants s’accordent sur l’essentiel et divergent sur les détails.",
+  "apres": "Des témoins sincères s'accordent sur l'essentiel et divergent sur les détails.",
+  "raison": "Suite de la correction de la même leçon : Matthieu et Luc ont probablement utilisé Marc, les quatre récits ne sont donc pas présentés comme indépendants.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:105",
+  "ou": "cours 11, leçon 3, corrigé sur les quatre Évangiles",
+  "avant": "Or plusieurs témoins indépendants qui racontent le même événement",
+  "apres": "Or plusieurs témoins qui racontent le même événement",
+  "raison": "Même affirmation sans réserve sur les quatre Évangiles, corrigée dans le thème 102.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:102",
+  "ou": "cours 3, leçon 8",
+  "avant": "signé à Abou Dabi le 4 février 2019",
+  "apres": "signé à Abou Dhabi le 4 février 2019",
+  "raison": "Graphie retenue dans le thème 104 et presque partout ailleurs.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:93",
+  "ou": "cours 8, leçon 7",
+  "avant": "lue dans toutes les églises d’Allemagne, dénonce",
+  "apres": "lue dans presque toutes les églises catholiques d'Allemagne, dénonce",
+  "raison": "Même erreur que dans les thèmes 92 et 33, restée ici.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:93",
+  "ou": "cours 4, leçon 9, L'essentiel",
+  "avant": "est morte à Auschwitz, victime de cette idole.</li>",
+  "apres": "est morte à Auschwitz, victime de l'idole de la race.</li>",
+  "raison": "La correction précédente a retiré « l'idole de la race » du début de la phrase : « cette idole » ne renvoyait plus à rien.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:97",
+  "ou": "cours 16, leçon 1, question d'ouverture",
+  "avant": "sans un disciple et presque sans baptême : sa vie est-elle un échec ?",
+  "apres": "sans un disciple, après n'avoir baptisé presque personne : sa vie est-elle un échec ?",
+  "raison": "« Presque sans baptême » se lit comme s'il s'agissait de son propre baptême.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:97",
+  "ou": "cours 6, leçon 14, À retenir",
+  "avant": "que nous ayons tout par Marie, qui l’a donné au monde et qui prie pour nous.",
+  "apres": "que nous ayons tout par Marie, qui a mis le Christ au monde et qui prie pour nous.",
+  "raison": "« L'a donné » semblait renvoyer à « tout ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:97",
+  "ou": "cours 8, leçon 8, corrigé « Prophétesses et obéissantes »",
+  "avant": "Marguerite Porete, au contraire, décrit une âme qui n’aurait plus besoin",
+  "apres": "Marguerite Porete, au contraire, telle que ses juges l'ont comprise, décrit une âme qui n'aurait plus besoin",
+  "raison": "Même nuance que dans la leçon 3 du même cours : cette lecture est discutée.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:98",
+  "ou": "cours 2, leçon 1, titre de la Didachè",
+  "avant": "aux nations par les douze apôtres</i>",
+  "apres": "aux nations par les douze Apôtres</i>",
+  "raison": "Même règle que dans le thème 94 : majuscule aux Apôtres.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:98",
+  "ou": "cours 2, leçon 1, définition",
+  "avant": "« Enseignement des douze apôtres »",
+  "apres": "« Enseignement des douze Apôtres »",
+  "raison": "Même règle.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:98",
+  "ou": "cours 12, leçon 11, corrigé sur 1988",
+  "avant": "aux consécrateurs et aux consacrés ;",
+  "apres": "à Mgr Lefebvre et aux quatre évêques consacrés ;",
+  "raison": "Accord avec le cours 9, leçon 2, corrigé, et le cours 13 : l'évêque assistant a été visé au titre du schisme, et non de la consécration sans mandat.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:100",
+  "ou": "cours 7, leçon 11, L'essentiel",
+  "avant": "secret sur la relation et parole au nom de Dieu en sont les signes.</li>",
+  "apres": "secret sur la relation et parole au nom de Dieu en sont les signes, et un geste qui franchit les limites du corps suffit à lui seul pour partir et alerter.</li>",
+  "raison": "La correction de la leçon n'était pas passée dans la phrase à apprendre, qui omettait ce signe.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:103",
+  "ou": "cours 3, leçon 12, corrigé",
+  "avant": "vingt et un martyrs coptes ont été inscrits au Martyrologe romain en 2023",
+  "apres": "les vingt et un martyrs de Libye, vingt coptes et un Ghanéen, ont été inscrits au Martyrologe romain en 2023",
+  "raison": "L'un des vingt et un n'était pas copte ; endroit oublié.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:104",
+  "ou": "cours 5, leçon 2, « La vie sur l'habitation »",
+  "avant": "Le contrat durait d’ordinaire cinq ans, puis trois ans après les réformes de 1881. Il prévoyait",
+  "apres": "Le contrat durait d'ordinaire cinq ans ; après les réformes de 1881, il fut ramené à trois ans. Il prévoyait",
+  "raison": "La phrase corrigée pouvait se lire « trois ans après les réformes de 1881 ».",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:105",
+  "ou": "cours 4, leçon 1, corrigé",
+  "avant": "étaient représentés et dont les évêques grecs ont signé le décret, a déclaré",
+  "apres": "étaient représentés et dont presque tous les évêques grecs présents ont signé le décret, a déclaré",
+  "raison": "Marc d'Éphèse a refusé ; endroit oublié dans la même leçon.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:105",
+  "ou": "cours 16, leçon 8, exercice « Trois temps », corrigé b",
+  "avant": "Concession : c’est vrai ; beaucoup d’engagés et de leurs descendants ont été pressés ou contraints de recevoir le baptême,",
+  "apres": "Concession : beaucoup d'engagés et de leurs descendants ont été pressés, parfois contraints, de recevoir le baptême,",
+  "raison": "Le tableau de la même leçon a été corrigé, non ce corrigé, qui accordait encore que tous ces baptêmes avaient été forcés.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:105",
+  "ou": "cours 9, leçon 9, encadré après l'enquête de Nolen",
+  "avant": "Elles montrent aussi qu’on n’arrête jamais un traitement sur la foi d’une annonce de guérison, sans l’avis de son médecin. Et elles montrent qu’un témoignage sur une estrade ne suffit pas à établir un miracle : la charge de la preuve revient à celui qui l’affirme.",
+  "apres": "Elles montrent seulement qu'un témoignage sur une estrade ne suffit pas à établir un miracle : la charge de la preuve revient à celui qui l'affirme. Et personne ne doit arrêter un traitement sur la foi d'une annonce de guérison, sans l'avis de son médecin.",
+  "raison": "Le conseil, juste, coupait le raisonnement en deux et répétait « elles montrent ».",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "diagramme:105-face-a-l-atheisme",
+  "ou": "« Marie »",
+  "avant": "Jackson y a lui-même renoncé plus tard.",
+  "apres": "Jackson a lui-même renoncé plus tard à cet argument.",
+  "raison": "« Y » ne renvoyait à aucun mot de la phrase.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:94",
+  "ou": "cours 1, leçon 17, Récits d'un pèlerin russe",
+  "avant": "ayant entendu à l’église la parole « Priez sans cesse »",
+  "apres": "ayant entendu à l'église la parole « Priez sans relâche »",
+  "raison": "Mot d'une autre traduction donné comme parole de l'Écriture ; la Chérubin dit « Priez sans relâche » (1 Thessaloniciens 5:17), comme le diagramme 97 corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-controle-I",
+  "cible": "cours:94",
+  "ou": "cours 7, leçon 13, Récits d'un pèlerin russe",
+  "avant": "ayant entendu le verset « Priez sans cesse »",
+  "apres": "ayant entendu le verset « Priez sans relâche »",
+  "raison": "Mot d'une autre traduction donné comme parole de l'Écriture ; la Chérubin dit « Priez sans relâche » (1 Thessaloniciens 5:17), comme le diagramme 97 corrigé.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:56",
+  "ou": "cours 4, leçon 2, le cas d'Écône",
+  "avant": "et que les problèmes à traiter étaient « de nature essentiellement doctrinale ».</p>",
+  "apres": "et que les problèmes à traiter étaient « de nature essentiellement doctrinale ». Le 1er juillet 2026, deux des quatre évêques de 1988 en ont ordonné quatre autres à Écône, de nouveau sans mandat du pape ; le lendemain, le Dicastère pour la doctrine de la foi a déclaré les six excommuniés pour un acte de nature schismatique (canons 1387 et 1364 § 1). Il tient aussi pour schismatiques les prêtres de la Fraternité et les laïcs qui y adhèrent formellement ; les confessions qu'entendent ces prêtres et les mariages auxquels ils assistent sont invalides. La déclaration <i>Gravis vulneris</i>, approuvée par Léon XIV, l'a confirmé le 1er décembre 2026.</p>",
+  "raison": "Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:56",
+  "ou": "cours 5, leçon 2, encadré Attention",
+  "avant": "Benoît XVI a levé en 2009 l'excommunication des quatre évêques ainsi ordonnés.",
+  "apres": "Benoît XVI a levé en 2009 l'excommunication des quatre évêques ainsi ordonnés. Le 1er juillet 2026, deux d'entre eux ont à leur tour ordonné quatre évêques sans mandat du pape, et le Saint-Siège a déclaré les six excommuniés.",
+  "raison": "Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:19",
+  "ou": "esclavage",
+  "avant": "En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "apres": "En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.",
+  "gravite": "important",
+  "n": 2
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:32",
+  "ou": "esclavage",
+  "avant": "En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "apres": "En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "diagramme:32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme",
+  "ou": "esclavage",
+  "avant": "En 2026, Léon XIV a reconnu ce long retard, y compris celui du Saint-Siège, et en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "apres": "En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:101",
+  "ou": "esclavage",
+  "avant": "En 2026, dans l'encyclique <i>Magnifica humanitas</i> (n. 176), Léon XIV a reconnu le long retard de l'Église, Saint-Siège compris, à condamner l'esclavage, et il en a demandé pardon au nom de l'Église.",
+  "apres": "En 2026, Léon XIV a reconnu que l'Église avait condamné l'esclavage avec un long retard, et que le Saint-Siège lui-même, à la demande de souverains, avait réglementé et légitimé l'asservissement d'« infidèles ». Il en a demandé pardon au nom de l'Église (<i>Magnifica humanitas</i> 176).",
+  "raison": "Texte français de Magnifica humanitas 176 lu sur vatican.va : le Saint-Siège n'a pas seulement tardé, il a réglementé et légitimé des formes d'asservissement.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:33",
+  "ou": "Fraternité Saint-Pie-X",
+  "avant": "les évêques en cause ont encouru l'excommunication, les fidèles sont avertis que l'adhésion au schisme les exposerait à la même peine, et les facultés accordées depuis 2015 pour les confessions et les mariages ne s'appliquent plus.</p>",
+  "apres": "les évêques en cause ont encouru l'excommunication, et les clercs et les fidèles sont avertis que l'adhésion au schisme les exposerait à la même peine. Une note explicative ajoute que les ministres de la Fraternité sont dans le schisme, et que les confessions qu'ils entendent et les mariages auxquels ils assistent sont invalides. La déclaration <i>Gravis vulneris</i>, approuvée par Léon XIV et publiée le 1er décembre 2026, le confirme : les facultés accordées depuis 2015 ne sont plus en vigueur.</p>",
+  "raison": "Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "diagramme:33-vatican-ii-et-apres",
+  "ou": "Fraternité Saint-Pie-X",
+  "avant": "les évêques en cause ont encouru l'excommunication, et les facultés accordées depuis 2015 pour les confessions et les mariages prennent fin.</p>",
+  "apres": "les évêques en cause ont encouru l'excommunication. Une note jointe déclare invalides les confessions entendues par les prêtres de la Fraternité et les mariages auxquels ils assistent.</p>",
+  "raison": "Décret et note du 2 juillet 2026, déclaration Gravis vulneris du 1er décembre 2026, lus sur vatican.va ; les cours 64 et 98 le disent déjà.",
+  "gravite": "important",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "diagramme:24-jean-chrysostome-et-cyrille-d-alexandrie",
+  "ou": "frise",
+  "avant": "<div class=\"kx-y\">années 410</div>",
+  "apres": "<div class=\"kx-y\" style=\"white-space:normal\">années 410</div>",
+  "raison": "L'étiquette dépassait sa colonne.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "diagramme:97-le-moyen-age",
+  "ou": "frise",
+  "avant": "<div class=\"fmy-d\" style=\"left:calc(64.24% + 8px)\">1256-1301 ou 1302</div>",
+  "apres": "<div class=\"fmy-d\" style=\"left:calc(64.24% + 8px)\">1256-vers 1302</div>",
+  "raison": "L'étiquette dépassait sur téléphone.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:82",
+  "ou": "cours 1, introduction",
+  "avant": "Il évoque une dame raide qui pince les lèvres, une morale de privations, une liste de choses à ne pas faire.",
+  "apres": "On y entend une morale sévère, une liste de choses à ne pas faire.",
+  "raison": "Image gratuite, que tu as relevée dès la première ligne du cours.",
+  "gravite": "léger",
+  "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:99",
+  "ou": "cours 7, leçon 9",
+  "avant": "à exercer son autorité comme un service et jamais comme une emprise.</p>",
+  "apres": "à exercer son autorité comme un service et jamais comme une emprise. Si un enfant révèle une violence, le catéchiste l'écoute et le croit. Il ne lui promet pas le secret, note ses mots et alerte sans attendre : en France, il appelle le 119, ou le 17 si le danger est immédiat.</p>",
+  "raison": "Aucun cours de ce thème ne disait quoi faire ; ajout accepté par Emmanuel.",
+  "gravite": "important",
   "n": 1
  }
 ]

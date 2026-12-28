@@ -11,7 +11,7 @@ for f in glob.glob('/root/.claude/skills/synced/*/bible/cherubin/*.txt'):
 def norm(s):  # les guillemets changent de niveau à l'intérieur d'une citation (« » devient “ ”) : on compare sans eux
     s=re.sub(r'[«»“”‘]','',s.replace("'", '’').replace('\u00a0',' ').replace('\u202f',' ')); s=re.sub(r'’(?![A-Za-zÀ-ÿŒœ])','',s)
     return re.sub(r' ([.,])',r'\1',re.sub(r'\s+',' ',s)).strip()
-s=open(nom+'.source.html',encoding='utf8').read(); err=[]; n=0
+s=open(os.environ.get('SRC') or nom+'.source.html',encoding='utf8').read(); err=[]; n=0
 def texte(r):
     m=re.match(r'(.+ \d+:)(\d+)(?:-(\d+))?$',r); 
     if not m: return None
@@ -32,6 +32,7 @@ for i,l in enumerate(re.findall(r'<lecon .*?</lecon>',out,flags=re.S),1):
 if '—' in out or '–' in out: err.append('tiret long dans le texte')
 if '<libre' in out: err.append('zone libre : à éviter')
 if err: print('\n'.join(err)); sys.exit(1)
+if os.environ.get('VERIF'): print(n,'versets justes, structure bonne'); sys.exit(0)
 tmp='/tmp/'+nom+'.contenu.html'; open(tmp,'w',encoding='utf8').write(out)
 r=subprocess.run(['python3',S+'/moteur/assembler.py',tmp,nom+'.html'],capture_output=True,text=True); print(r.stdout,r.stderr)
 corps=' '.join(re.findall(r'<partie.*?</partie>',out,flags=re.S)); print(n,'versets justes ;',len(re.sub('<[^>]+>',' ',corps).split()),'mots de corps ;',len(re.sub('<[^>]+>',' ',out).split()),'en tout'); sys.exit(r.returncode)
