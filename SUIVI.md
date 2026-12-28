@@ -142,7 +142,6 @@ FINI : 72-l-onction-des-malades
 FINI : 73-l-ordre
 FINI : 74-le-mariage
 FINI : 75-la-mort-et-le-jugement-particulier
-posé : 83-le-peche
 NOTE 79 : les deux corrections du cours 79/6 (réponse du 10 déc. 2018 sur l'hystérectomie) à relire à la source avant pose définitive
 NOTE : formes différentes de la phrase d'Augustin « notre cœur est sans repos » dans 08, 09, 26, 40, 78 (à unifier)
 NOTE 98 : cours 13, co-consécrateur (juillet 2026) : canon à vérifier ; 83 : regarder la case « péché véniel » du diagramme en capture ; Macaire de Corinthe « moine »/archevêque (97)
@@ -182,3 +181,4 @@ FINI : 91-les-principes-de-la-doctrine-sociale
 FINI : 92-les-grands-textes-de-la-doctrine-sociale
 FINI : 93-la-famille-le-travail-l-economie-et-les-ideologies
 FINI : 98-les-sacrements-le-mariage-les-sanctions-et-les-proces
+FINI : 83-le-peche
