@@ -126,7 +126,6 @@ FINI : 61-immaculee-conception-et-assomption
 FINI : 62-marie-dans-l-eglise
 FINI : 63-le-mystere-celebre
 FINI : 63-les-signes-de-la-celebration
-FINI : 64-la-messe
 FINI : 65-l-annee-liturgique
 posé : 66-les-rites-les-sacramentaux-et-la-piete
 posé : 67-les-sacrements-en-general
@@ -134,3 +133,5 @@ posé : 68-le-bapteme
 posé : 69-la-confirmation
 posé : 70-l-eucharistie
 posé : 72-l-onction-des-malades
+ENVOI (mise en garde d'Emmanuel, 28 déc.) : un audio avait déjà pris la place d'un diagramme du même nom. Les abrégés portent le nom des diagrammes : vérifier avant/après l'envoi que chaque espèce va dans son dossier et que rien ne disparaît.
+FINI : 64-la-messe
