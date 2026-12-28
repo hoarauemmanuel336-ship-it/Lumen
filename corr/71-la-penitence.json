@@ -14,7 +14,7 @@
   "avant": "si elle refuse de réparer alors qu'elle le peut, ou de pardonner. Le prêtre",
   "apres": "si elle refuse de réparer alors qu'elle le peut, ou si elle garde une haine qu'elle ne veut pas abandonner. Souffrir encore du mal qu'on a subi, ou demander justice, n'est pas refuser de pardonner. Le prêtre",
   "raison": "La précision du cours (« il garde une haine qu'il ne veut pas abandonner ») est perdue. Sans elle, une victime qui souffre encore ou qui a porté plainte se croit privée d'absolution.",
-  "source": "cours 6, leçon 11 (familles de refus) ; Catéchisme 2843",
+  "source": "cours 6, leçon 10 (familles de refus) ; Catéchisme 2843",
   "gravite": "grave"
  },
  {
@@ -93,7 +93,7 @@
   "cible": "abrege",
   "ou": "leçon 5, corrigé 1",
   "avant": "Pour l'acte de contrition, une phrase suffit. »",
-  "apres": "Il te donnera une pénitence à faire ensuite, tu diras ton regret à Dieu, une phrase suffit, et il prononcera l'absolution. »",
+  "apres": "Il te donnera une pénitence à faire ensuite. Tu diras ton regret à Dieu, en une phrase si tu veux, et il prononcera l'absolution. »",
   "raison": "Le corrigé s'arrêtait avant la pénitence et l'absolution.",
   "source": "leçon 5, « Le déroulement »",
   "gravite": "important"
@@ -131,7 +131,7 @@
   "avant": "garder le même confesseur et lui obéir, même quand il demande",
   "apres": "garder le même confesseur et s'en remettre à lui sur ce point, même quand il demande",
   "raison": "L'obéissance conseillée porte sur le scrupule seul ; dite sans limite, elle peut couvrir une emprise.",
-  "source": "cours 3, leçon 10 ; cours 7, leçon 7",
+  "source": "cours 3, leçon 10 ; cours 7, leçon 6",
   "gravite": "important"
  },
  {
@@ -140,7 +140,7 @@
   "avant": "ne plus revenir sur le passé ; lui obéir fait partie du remède.",
   "apres": "ne plus revenir sur le passé ; lui faire confiance sur ce point fait partie du remède.",
   "raison": "même raison",
-  "source": "cours 7, leçon 7",
+  "source": "cours 7, leçon 6",
   "gravite": "léger"
  },
  {
@@ -167,7 +167,7 @@
   "avant": "Ses confessions n'ont rien remis depuis qu'il cache cette faute, mais rien n'est perdu.",
   "apres": "Tant qu'il taisait exprès cette faute, ses confessions n'ont rien remis, mais rien n'est perdu.",
   "raison": "C'est le silence voulu qui rend la confession nulle.",
-  "source": "cours 4, leçon 7",
+  "source": "cours 4, leçon 5",
   "gravite": "léger"
  },
  {
@@ -212,7 +212,7 @@
   "avant": "celui qui refuse de quitter un péché grave, de réparer ou de pardonner ne peut pas être absous.",
   "apres": "celui qui refuse de quitter un péché grave ou de réparer, ou qui garde une haine qu’il ne veut pas abandonner, ne peut pas être absous.",
   "raison": "même perte de nuance que dans l'abrégé",
-  "source": "cours 6, leçon 11",
+  "source": "cours 6, leçon 10",
   "gravite": "important"
  },
  {
@@ -226,7 +226,7 @@
  },
  {
   "cible": "cours:71",
-  "ou": "cours 6, leçon 11, familles de refus",
+  "ou": "cours 6, leçon 10, familles de refus",
   "avant": "<b>Matthieu 6:15</b></li>\n</ul>\n<definition terme=\"Occasion prochaine de péché\">",
   "apres": "<b>Matthieu 6:15</b> Souffrir encore du mal qu’on a subi, ou demander justice, n’est pas refuser de pardonner.</li>\n</ul>\n<definition terme=\"Occasion prochaine de péché\">",
   "raison": "Une victime peut se croire visée ; le Catéchisme dit qu'il n'est pas en notre pouvoir de ne plus sentir l'offense.",
