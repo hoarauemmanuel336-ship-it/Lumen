@@ -117,3 +117,4 @@ posé : 52-les-grandes-controverses
 posé : 53-la-justification-et-le-merite
 posé : 54-le-mystere-de-l-eglise
 posé : 55-les-notes-de-l-eglise
+posé : 56-la-constitution-hierarchique-de-l-eglise
