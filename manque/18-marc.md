@@ -29,3 +29,8 @@ Tout vient du cours 18/04, sauf mention. Entre parenthèses, la leçon du cours.
 
 ## Fait
 De 4 à 10 leçons. Neuves : 2, 8 ; presque neuves : 4, 5, 7, 10. Relue en entier après l'assemblage, corrections de détail posées. Aucune erreur de fond trouvée dans le cours.
+
+## Relecture
+Corrigé : « Il s'ouvre sur le baptême de Jésus » (l. 10), erreur déjà corrigée dans les cours, qui était revenue : Marc commence à la prédication du Baptiste. Blasphème contre l'Esprit (l. 4) : la condition « tant qu'il le refuse » (83/05) manquait. CEC 474 (l. 8) : l'intelligence humaine unie à la Sagesse de Dieu. « Avant la croix, aucun homme… » limité à Marc (l. 1), et la réponse de Pierre chez Matthieu, « le Fils du Dieu vivant », donnée (l. 6). Irénée cite un verset de la finale, non les douze (l. 10). La foi du centurion n'écarte pas Israël (l. 9, d'après 18/04 leçon 14).
+Ajouté : la question sur le fils de David (l. 8, essentiel et exercice ; 18/03 leçon 16, Marc 12:35-37) ; la fuite, le jeune homme au drap, Simon de Cyrène, le sens de Golgotha (l. 9 ; 18/04 leçons 1, 2, 12) ; les signes promis (l. 10 ; 18/04 leçon 16). Hérode, exorcisme, Syro-Phénicienne, Géraséniens présentés à leur premier emploi. Objectifs et « Je sais » accordés (l. 5, 6), exercice du semeur : la parabole se raconte.
+Reste à trancher : Marc 10:1-31 (mariage, homme riche) n'est traité ni par le cours sur Marc ni ici.

@@ -28,5 +28,6 @@ Trois cours (18/01, quinze leçons ; 18/02, quinze ; 18/07, douze) tenaient en c
 Comparé aux cours 18/01, 02 et 07, au plan, au diagramme et à `corrections-par-cours/18.txt` (aucune erreur revenue : trois places possibles pour Marc, manuscrit de Tacite « plus de sept siècles », Marc qui commence au Baptiste). Les citations de Sérapion et de Josèphe sont celles du cours.
 - Aucune faute de sens trouvée dans les ajouts.
 - Ajouté : L9, « Jacques, frère de Jésus » (Josèphe) arrivait sans explication ; le sens large de « frère » et la virginité de Marie sont dits.
+- Ajouté : L8, l'encouragement de Pie XII aux exégètes en 1943 (02, l. 12), que le diagramme montre et que l'initiation sautait entre 1912 et 1955.
 - Exercices qui n'éprouvaient pas tout leur objectif : L4 (la part de l'Esprit Saint), L10 (la réponse à Bultmann) ; L3, le « Je sais » sur la date et le genre renvoie aussi à l'exercice 3.
 - À trancher : rien.

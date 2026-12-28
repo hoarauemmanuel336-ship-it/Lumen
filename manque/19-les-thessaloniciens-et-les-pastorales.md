@@ -32,3 +32,13 @@ L'initiation tenait trente-quatre leçons de cours en six : chaque leçon portai
 - Le détail des arguments linguistiques sur les pastorales et l'histoire de la critique, les voies moyennes.
 - Les défenseurs de chaque lecture de « ce qui retient » ; le millénarisme.
 - L'ordre des veuves après le Nouveau Testament, les messaliens, la Règle de saint Benoît, l'encyclique sur le travail.
+
+## Relecture
+Lue en entier, comparée aux leçons des cours 19/11 et 19/12 (exercices exceptés), au diagramme, au plan et à corrections-par-cours/19.txt : aucune des erreurs listées n'est revenue.
+Corrigé :
+- Leçon 7 : l'Église aurait refusé la prédestination à la damnation « dès » Quierzy (853) ; le concile d'Orange l'avait condamnée en 529 (autres cours du site). Le cours 19/12, leçon 5, ne dit « dès » que du rappel du salut voulu pour tous.
+- Leçon 9 : « toute l'économie reposait sur l'esclavage » n'est dans aucun cours ; remplacé par la raison donnée en 19/07 (minorité sans pouvoir, révolte massacrée). Corrigé d'exercice : Léon XIV reconnaît aussi que le Saint-Siège a légitimé des asservissements, pas seulement tardé. Homélie : évêques ajoutés. Veuves : condition « un seul mari » rétablie.
+- Leçon 5 : c'est par la Tradition que l'Église a reconnu les livres.
+- Leçon 12 : la « prétendue connaissance » (1 Timothée 6:20), que l'exercice 3 supposait, est maintenant enseignée.
+Ajouté : modèle pour toute la Grèce (1) ; rejeter l'enseignement, c'est rejeter Dieu, et responsables de la communauté (2) ; « Réconfortez-vous » (3) ; argument des fausses doctrines et sa réponse (6) ; Eusèbe sur Timothée et Tite, diacres mariés d'aujourd'hui (8) ; « à temps et à contretemps », l'homme de Dieu, le martyre de Paul (11).
+À trancher : rien.

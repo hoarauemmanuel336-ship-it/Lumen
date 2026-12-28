@@ -28,3 +28,14 @@ Tout vient du cours 18/05 (29 leçons). Entre parenthèses, la leçon du cours. 
 - Le tableau complet de la lecture allégorique du bon Samaritain, la parabole des mines, l'intendant habile en détail.
 - L'histoire des icônes attribuées à Luc, les encycliques et l'art : repris d'un mot seulement.
 - Les manuscrits où manquent Luc 22:43-44 et 23:34a : cas de spécialistes, qui ne change pas ce que l'Église reçoit.
+
+## Relecture
+Corrigé :
+- Leçon 14 : « affermis tes frères » est une annonce de la mission de Pierre, comme le dit le cours, et non une « reconnaissance ».
+- Leçon 1 : la leçon et l'exercice s'accordent sur quatre grandes parties, avec une courte préparation (le tableau en montrait cinq).
+- Leçon 4 : « La Chérubin traduit » devient « Le texte dit », car le nom de la Bible n'est expliqué nulle part.
+- `corrections-par-cours/18.txt` : aucune des erreurs n'est revenue.
+Ajouté :
+- Leçon 9 : l'arrivée du voyage, Jésus qui pleure sur Jérusalem (Luc 19:41-44 ; cours 05, partie « L'arrivée », et diagramme).
+Vérifié : la contrition parfaite garde sa condition (n. 1452), Israël n'est pas remplacé (Nostra aetate 4), les leçons nommées dans les six exercices du bilan servent toutes.
+À trancher : rien.

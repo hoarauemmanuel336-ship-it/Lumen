@@ -23,3 +23,7 @@ Introduction et bilan refaits, renvois et numéros des leçons décalées corrig
 - Humani generis, norme normée : l'image du mètre en donne le sens.
 - Le Rambler et la querelle de 1859, l'opinion publique dans l'Église : détail.
 - Érasme et Luther, la Formule de Concorde, Westminster : la doctrine est donnée, ses textes restent au cours.
+
+## Relecture
+Dix leçons au lieu de sept. Relue en entier après le dernier assemblage important ; corrigé surtout des renvois de pronoms, l'épisode de Leipzig (Luther est rapproché de Jean Hus, et c'est lui qui conclut qu'un concile peut se tromper) et la place du Latran de 1215 avant la Fête-Dieu de 1264. La réponse à la question d'ouverture du Magistère (« le pape pourrait-il changer un article du Credo ? ») n'était que dans un corrigé : elle est maintenant dans la leçon. Les notes de Newman sont passées de la leçon 7 à la leçon 8, qui leur est consacrée.
+Aucune erreur de fond trouvée dans les cours lus pour ces ajouts.

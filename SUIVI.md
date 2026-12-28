@@ -194,3 +194,7 @@ Lettre de Léon XIV du 30 nov. 2026 sur Amoris laetitia (cours 74, 88, 100 ; ini
 
 ## Points qui attendent Emmanuel
 « Psaume/Psaumes » dans les références ; Barac/Barak et Natan/Nathan dans la Bible ; encadré Jean 14:28 (cours 18/6) ; Hippolyte dans le diagramme 23-apologistes ; lettres de Grégoire sur les idolâtres (cours 25) ; cours 55/3 muet sur les abus ; règles propres du diocèse de La Réunion ; « la/les multitude(s) » d'Isaïe 53. L'onglet « Lire » des audios est resté de côté (branche travail/abreges, outils/onglet-lire.patch).
+
+## Reprise du 28 déc. au soir (compte 2)
+À vérifier à la source : Dilexi te n. 115 (le travail), cité dans l'initiation 89, leçon 11, absent des cours.
+À dire à Emmanuel : l'initiation 86, qu'il avait approuvée, passe de 5 à 9 leçons.

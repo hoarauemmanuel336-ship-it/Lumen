@@ -29,3 +29,8 @@ Paul s'est-il fabriqué son propre Évangile ? Jésus avait-il des frères ? Peu
 - La lecture de Galates comme une plaidoirie (6.4), « la foi du Christ » (3.8, 6.8), <i>eph' hô</i> (3.10), le médiateur de Galates 3:20 (6.10), la « nouvelle perspective » (6.16) : questions de savants.
 - Karl Barth, le rationalisme et le fidéisme (3.7) ; Jérôme et Clément d'Alexandrie sur Antioche (6.7) ; Philon (6.12).
 - La vie entière d'Augustin et celle de Luther (3.19, 3.20), les seize chapitres et les cinq causes du décret de Trente (3.21) : seul ce qui touche la lecture de Paul est gardé.
+
+## Relecture
+Aucune erreur de sens trouvée ; aucune des erreurs de corrections-par-cours/19.txt n'est revenue. Deux accords fautifs corrigés (l. 15).
+Ajouté : le judaïsme n'est pas une religion où l'on achète son salut, avec le degré de certitude de la « nouvelle perspective » (l. 5 ; 19/06 leçon 16 et diagramme) ; ce qu'il y a de vrai dans « Jésus a payé à notre place » (corrigé, l. 5 ; 19/03 leçon 8, Thomas d'Aquin) ; la nuit avancée de Romains 13:12, troisième raison du choc d'Augustin (l. 14 ; 19/03 leçon 19).
+Rien à trancher.
