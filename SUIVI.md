@@ -123,3 +123,4 @@ posé : 58-l-eglise-et-le-salut
 posé : 59-la-communion-des-saints-et-le-culte-des-saints
 posé : 60-marie-mere-de-dieu
 posé : 61-immaculee-conception-et-assomption
+posé : 62-marie-dans-l-eglise
