@@ -23,3 +23,10 @@ Bilan : deux exercices nouveaux (la chaîne d'un vêtement, une vieille erreur s
 - Le détail des conventions internationales du travail, des formes de cogestion, des statistiques.
 - Le génie féminin, la spiritualité du travail geste par geste, les saints du travail.
 - Les étapes de la naissance du fascisme et du nazisme : l'histoire de l'Église et le cours les traitent.
+
+## Relecture
+Lue en entier et comparée au cours (cours 1 à 4) ; toutes les citations sont identiques à celles des cours ; aucune des erreurs de `corrections-par-cours/93.txt` n'est revenue.
+- **Ajouté** : leçon 2, partie « Avoir de quoi vivre » (cours 1, leçon 6 : le droit des familles à des conditions de vie dignes, dans le diagramme, manquait), avec objectif, essentiel, exercice « Aumône ou justice » et « Je sais » ; leçon 4, le salaire retenu qui crie vers Dieu (Jacques 5:4, Catéchisme 1867) ; leçon 5, les trois millions de morts du travail par an.
+- **Corrigé sur le fond** : leçon 9, « tous ces régimes ont persécuté l'Église » devient « s'en sont pris à l'Église » (mot du cours, juste aussi pour le fascisme) et le racisme est nommé et expliqué ; leçon 10, la condition mise par Jean XXIII à une action commune (fidélité à la doctrine sociale, indications de l'autorité de l'Église) avait disparu.
+- **Clarté** : leçon 4, exercice 1 (on ne savait pas qui était « elle ») ; leçon 8, « cette doctrine » ambigu ; répétition dans l'introduction ; leçons du troisième exercice du bilan.
+- **À trancher** : rien.

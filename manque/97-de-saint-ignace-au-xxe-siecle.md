@@ -28,3 +28,9 @@ L'initiation tenait en cinq leçons : deux maîtres par leçon, et quatre saints
 - Les Controverses de François de Sales, la complaisance et la bienveillance, le patronage des journalistes.
 - Les cinq actes du sacrifice de Condren (analyse d'école), la prière « Ô Jésus vivant en Marie » phrase par phrase, l'origine du nom d'école française.
 - Le statut juridique de l'Opus Dei, l'histoire médicale des stigmates, la carrière de presse de Kolbe et le Japon.
+
+## Relecture
+Relue en entier avec le diagramme et le plan des sept cours ; aucune des erreurs de `corrections-par-cours/97.txt` n'est revenue (Foucauld, Ignace et le péché, Padre Pio, l'aqueduc). Les points signalés dans `.relire.txt` ont été comparés aux cours, 95/05 compris : justes.
+- Corrigé : la prédestination selon Calvin (leçon 5) : c'est la décision de Dieu qui ne dépend pas des actes, Calvin disant par ailleurs que les réprouvés sont condamnés pour leurs fautes (cours 103/05) ; les sept ans de Trappe de Charles de Foucauld, sautés par « il vit d'abord trois ans à Nazareth » (leçon 8) ; « dix minutes suffisent » pour l'examen, retiré, que rien ne portait dans les cours (leçon 2).
+- Ajouté : la devise des jésuites en latin (leçon 2) ; « C'est la confiance et rien que la confiance… » et la pluie de roses, donnée comme une parole rapportée (leçon 7).
+- À trancher : rien.

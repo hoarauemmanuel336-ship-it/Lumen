@@ -32,3 +32,20 @@ Bilan : exercices sur Gélase, sur les faux et la critique, sur Benoît et Cluny
 - Le « synode du cadavre », les Crescentius, Tusculum : ils appartiennent au cours sur la réforme.
 - Les abbés de Cluny un par un, la crise de Pons, l'économie, la commende.
 - Le schisme d'Acace et la formule d'Hormisdas, les canons de 869-870, le « second schisme » de Photius, les listes d'erreurs entières.
+
+## Relecture
+Comparée aux cours 01 (leçons 3, 10 à 12), 05, 06, 07, 08, au cours 30/01 pour la papauté du Xe siècle, au plan, au diagramme et à `corrections-par-cours/29.txt` et `30.txt`. Aucune des erreurs corrigées n'était revenue.
+Corrigé :
+- Bilan : Jean-Paul II a demandé pardon « à Dieu » (correction du thème 30). Dans le même bilan, la phrase « l'effet dure tant que ses abbés sont à la hauteur » n'était pas dans les cours, qui disent le contraire de Pierre le Vénérable : remplacée.
+- Leçon 8 : Pierre le Vénérable écrit au roi qu'il ne faut pas tuer les juifs, avant de conseiller de prendre leurs biens ; la première moitié manquait.
+- Leçon 9 : conditions posées par Jean VIII à Photius, et annulation du concile de 869-870 par le synode de 879-880.
+- Leçon 10 : l'Église ancienne vivait en paix avec « de telles différences » (le pain azyme n'est attesté sûrement en Occident qu'au IXe siècle).
+- Leçon 11 : la fin des pouvoirs des légats à la mort du pape est discutée par les canonistes.
+Ajouté :
+- Leçon 1 : la fin du schisme en 519. Leçon 2 : les Églises de Sicile, de Calabre et des Balkans retirées au pape ; Nicée II. Leçon 4 : le nom d'Église impériale (mot clé absent du texte).
+- Leçon 7 : le décret de 1059 sur l'élection du pape ; l'issue du conflit de l'exemption (1063). Leçon 8 : Cluny et la réforme des papes.
+- Leçon 9 : les deux sens du titre « œcuménique » ; pourquoi Boris se tourne vers Rome.
+- Leçon 10 : l'argument grec tiré du concile d'Éphèse ; l'Esprit procède « principalement » du Père (Augustin).
+- Exercices : leçon 4, ex. 2 (la réaction de Constantinople) ; leçon 8, ex. 3 (les causes du déclin), pour que chaque objectif soit éprouvé.
+Laissé : le sac de Rome en 410 ouvre le diagramme, mais il est raconté dans l'autre initiation du thème (la conversion des peuples et l'islam).
+À trancher : rien.
