@@ -977,7 +977,7 @@ function tout(ev){var b=ev.target.closest&&ev.target.closest('#w .glb');if(!b)re
 /* la flèche pointe vers le haut quand un bloc de l'onglet affiché est ouvert */
 function fleche(){var g=document.querySelector('#w .glb');if(!g)return;var O=MODE==='vues'?OUVV:MODE==='essais'?OUVE:OUV;g.classList.toggle('up',Object.keys(O).some(function(k){return O[k];}));}
 /* le moteur du parcours ne reçoit pas les touchers qui déplieraient un thème ou la bannière : seul le bouton du cours (ou la caméra) agit dans l'en-tête d'un thème */
-document.addEventListener('click',function(ev){var t=ev.target;if(t&&t.nodeType!==1)t=t.parentElement;if(!t||!t.closest||t.closest('.lv-cours'))return;
+document.addEventListener('click',function(ev){var t=ev.target;if(t&&t.nodeType!==1)t=t.parentElement;if(!t||!t.closest||t.closest('.lv-cours,.lv-q'))return;
 if(t.closest('#w .th-h')||t.closest('#w>.bnr')){ev.stopPropagation();ev.preventDefault();}},true);
 document.addEventListener('click',tout,true);document.addEventListener('keydown',tout,true);
 /* un lien interne vers un thème ou un sujet ouvre d'abord son bloc */
@@ -998,7 +998,7 @@ var IC_CAM='<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="
 var cssV='html:is(.lv-vues,.lv-essais) #w>:is(.bh,.th,.xw,.lv-env,.lv-fin,.lv-dv){display:none!important}'
 +'#w>.lv-vv{display:none}html.lv-vues #w>.lv-vv:not(.lv-es),html.lv-essais #w>.lv-es{display:block}'
 /* une question se touche sur toute sa ligne, et son chevron le dit */
-+'#w .lv-vv .lv-q{cursor:pointer;-webkit-tap-highlight-color:transparent}#w .lv-vv .lv-q .th-t{transition:color .2s}@media (hover:hover){#w .lv-vv .lv-q:hover .th-t{color:#e6d0a0}}'
++'#w .lv-vv .lv-q,#w .lv-vv .lv-q .th-h{cursor:pointer;-webkit-tap-highlight-color:transparent}#w .lv-vv .lv-q .th-t{transition:color .2s}@media (hover:hover){#w .lv-vv .lv-q:hover .th-t{color:#e6d0a0}}'
 +'#w .lv-q .lv-qv{flex:none;margin-left:auto;padding:0 12px 0 14px;font:400 22px/1 var(--fe);color:rgba(255,255,255,.5)}'
 +'#w .lv-vv .lv-cam{cursor:pointer}'
 +'#w .lv-vv .th:not(.lv-q) .th-h{cursor:default}';
