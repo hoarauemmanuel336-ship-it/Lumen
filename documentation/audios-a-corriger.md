@@ -1,12 +1,31 @@
 # Corrections des audios d'Étude à faire
 
-La relecture des cours, terminée le 26 décembre 2026, a relevé 52 phrases à reprendre dans les audios des vues d'ensemble ; deux autres viennent des audios des thèmes 11 et 12, comparés le même jour aux cours corrigés. Elles attendent qu'Emmanuel décide de s'occuper des voix : rien ne se génère dans ElevenLabs avant son accord.
+La relecture des cours, terminée le 26 décembre 2026, a relevé 52 phrases à reprendre dans les audios des vues d'ensemble ; deux autres viennent des audios des thèmes 11 et 12, comparés le même jour aux cours corrigés, et quatre de l'audio « La conquête et les Juges », relu avec son abrégé le 28 décembre. Elles attendent qu'Emmanuel décide de s'occuper des voix : rien ne se génère dans ElevenLabs avant son accord.
 
 Chaque phrase « Aujourd'hui » se trouve telle quelle dans `contenu/audios-textes/`. Une phrase de la première liste se corrige dans le texte **et** dans la voix (`documentation/diagrammes-videos.md`, « Un passage régénéré ») ; une phrase de la seconde se dit pareil et ne se corrige que dans le texte affiché. Une ligne se coche quand le texte et, s'il le faut, la voix sont en ligne ; le fichier disparaît quand tout est coché.
 
 Au même moment, les textes des audios s'accordent à la règle de `documentation/cours.md`, « Les mots écrits comme dans la Chérubin » (l'Alliance, la Loi, les Apôtres) : la voix n'y change rien.
 
-## À corriger dans le texte et dans la voix (43)
+## À corriger dans le texte et dans la voix (47)
+
+### `15-la-conquete-et-les-juges.txt`
+
+- [ ] Aujourd'hui : On prie encore le Seigneur, qui a fait sortir d’Égypte, et l’on se met à honorer aussi celui qui paraît faire pousser le blé.
+  - Corrigé : On oublie le Seigneur, qui a fait sortir d’Égypte, et l’on se tourne vers celui qui paraît faire pousser le blé.
+  - Raison : Juges 2:12-13 et 3:7 disent « abandonnèrent » et « oublièrent », et l’audio dit lui-même un peu plus loin que le peuple abandonne le Seigneur.
+
+- [ ] Aujourd'hui : Un ange annonce à une femme stérile qu’elle aura un fils
+  - Corrigé : L’Ange du Seigneur annonce à une femme stérile qu’elle aura un fils
+  - Raison : La Chérubin dit « l’Ange du Seigneur » (Juges 13:3), et le diagramme aussi.
+
+- [ ] Aujourd'hui : Il avait prié pour que Dieu l’abrite sous ses ailes.
+  - Corrigé : Il avait prié pour que Dieu la récompense, elle qui était venue s’abriter sous ses ailes.
+  - Raison : En Ruth 2:12, Boaz demande pour elle une récompense ; l’abri, Ruth l’a déjà trouvé. Le cours et le diagramme sont corrigés dans ce sens.
+
+- [ ] Aujourd'hui : La naissance de Samson, annoncée par un ange à une mère stérile,
+  - Corrigé : La naissance de Samson, annoncée par l’Ange du Seigneur à une mère stérile,
+  - Raison : Même raison que plus haut (Juges 13:3).
+
 
 ### `11-le-texte-les-langues-et-les-versions.txt`
 

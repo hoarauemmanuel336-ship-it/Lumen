@@ -11,6 +11,10 @@ Un abrégé est un cours court, au format des cours, qui donne l'essentiel de to
 - **Les leçons suivent la matière de la paire**, et non la liste des cours : plusieurs cours se fondent en une leçon.
 - **Trois objectifs par leçon en général, et un exercice pour chacun**, puis quelques exercices de bilan qui croisent les leçons.
 
+## Où ils vivent
+
+Le fichier assemblé vit dans le coffre, dans `abreges/`, et se sert à `/parcours/abreges/` ; le catalogue `parcours/diagrammes.json` le nomme à sa paire (`"abrege": "<fichier>.html"`). Il s'envoie et se reprend par le robot, espèce « abrege » (`donnees.md`). Dans Étude, il s'ouvre par le premier bouton de la page des vues d'un thème (« Abrégé », « Diagramme », « Vidéo », « Audio »), en plein écran comme un cours, à l'adresse `#ab/<fichier>`, avec sa propre mémoire de lecture ; un petit livre, dans l'onglet « Vues d'ensemble », dit quels blocs et quels thèmes en ont un.
+
 ## La méthode
 
 1. Lire le plan de tous les cours de la paire (connecteur Lumen, `plan_cours`), puis le texte entier des leçons sur les points délicats (`lire_lecons`). L'abrégé dit la même chose que les cours.
@@ -66,7 +70,7 @@ Une case se coche quand l'abrégé est relu, passé par humaniser et en ligne.
 - [ ] 13.2 Des deux royaumes au temps de Jésus
 - [ ] 14.1 La Genèse
 - [ ] 14.2 De l’Exode au Deutéronome, avec la formation du Pentateuque
-- [ ] 15.1 La conquête et les Juges (essai lu et approuvé par Emmanuel ; relecture et humaniser à faire)
+- [ ] 15.1 La conquête et les Juges (relu, passé par humaniser ; attend le dépôt)
 - [ ] 15.2 La royauté
 - [ ] 15.3 Après l’exil
 - [ ] 16.1 Les Psaumes
@@ -217,13 +221,13 @@ Une case se coche quand l'abrégé est relu, passé par humaniser et en ligne.
 
 ### La morale appliquée (7)
 
-- [ ] 84.1 Le Décalogue et les commandements envers Dieu
-- [ ] 85.1 Le quatrième commandement
-- [ ] 86.1 Le cinquième commandement : la vie humaine (essai lu et approuvé par Emmanuel ; relecture et humaniser à faire)
-- [ ] 87.1 La bioéthique
-- [ ] 88.1 Les sixième et neuvième commandements
-- [ ] 89.1 Les septième et dixième commandements
-- [ ] 90.1 Le huitième commandement
+- [ ] 84.1 Le Décalogue et les commandements envers Dieu (relu, passé par humaniser ; attend le dépôt)
+- [ ] 85.1 Le quatrième commandement (relu, passé par humaniser ; attend le dépôt)
+- [ ] 86.1 Le cinquième commandement : la vie humaine (relu, passé par humaniser ; attend le dépôt)
+- [ ] 87.1 La bioéthique (relu, passé par humaniser ; attend le dépôt)
+- [ ] 88.1 Les sixième et neuvième commandements (relu, passé par humaniser ; attend le dépôt)
+- [ ] 89.1 Les septième et dixième commandements (relu, passé par humaniser ; attend le dépôt)
+- [ ] 90.1 Le huitième commandement (relu, passé par humaniser ; attend le dépôt)
 
 ### La doctrine sociale de l’Église (4)
 
