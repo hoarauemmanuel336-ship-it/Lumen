@@ -9,7 +9,6 @@ posé : 13-des-deux-royaumes-au-temps-de-jesus
 FINI : 14-de-l-exode-au-deuteronome
 posé : 17-daniel
 FINI : 14-la-genese
-posé : 17-le-prophetisme
 NOTES à appliquer : Hébreux, mot clé « Révélation publique » → « Ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. » ; Jérémie (cours 17/5) « Dieu écrira sa loi » → « sa Loi ».
 À DÉCIDER PAR EMMANUEL : phrase sur les normes de mai 2024 dans le cours 17/1 leçon 11 (relecture-17-le-prophetisme.md) ; Barac/Barak (Hébreux 11:32) dans la Bible.
 posé : 16-les-psaumes
@@ -36,3 +35,4 @@ posé : 20-hebreux
 posé : 19-les-thessaloniciens-et-les-pastorales
 FINI : 20-l-apocalypse
 FINI : 17-ezechiel
+FINI : 17-le-prophetisme
