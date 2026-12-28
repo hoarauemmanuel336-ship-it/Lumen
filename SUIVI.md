@@ -69,7 +69,6 @@ FINI : 25-boece-cassiodore-gregoire-le-grand-isidore-et-bede
 FINI : 26-la-vie-les-confessions-et-le-philosophe
 FINI : 24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene
 FINI : 26-les-combats-et-les-grandes-oeuvres
-posé : 40-l-homme-image-de-dieu
 posé : 41-le-peche-originel
 posé : 42-le-mystere-du-mal
 posé : 43-jesus-dans-l-histoire-et-ses-titres
@@ -102,3 +101,4 @@ FINI : 36-les-processions-les-relations-et-les-personnes
 FINI : 37-la-trinite-a-l-oeuvre
 FINI : 38-la-creation
 FINI : 39-les-anges-et-les-demons
+FINI : 40-l-homme-image-de-dieu
