@@ -38,6 +38,21 @@ Emmanuel reçoit, avec chaque bloc, la liste de ces corrections en avant et apr�
 
 Sur le suicide, l'avortement et les sujets douloureux, l'abrégé dit l'enseignement de l'Église, puis la miséricorde et l'espérance ; la partie sur le suicide s'ouvre sur un mot pour le lecteur en détresse et ne nomme aucun moyen.
 
+## Les envoyer au coffre sans rien écraser
+
+Un abrégé porte le même nom de fichier que le diagramme de sa paire, et parfois que son audio (Emmanuel : « fais attention à quand tu upload que ça ne fasse rien supprimer »). Le robot range chaque espèce dans son propre dossier ; l'envoi suit pourtant ces étapes :
+
+1. reprendre au coffre et mettre de côté la version en ligne de chaque cours et de chaque diagramme que l'envoi remplace ;
+2. ranger les fichiers par espèce dans la branche d'envoi (`envoi/abreges/`, `envoi/cours/`, `envoi/diagrammes/`) ;
+3. envoyer d'abord un seul abrégé, puis vérifier par une branche `demande/…` que son diagramme et son audio du même nom sont intacts ;
+4. envoyer le reste, puis revérifier.
+
+Un cours corrigé garde le moteur du fichier en ligne : seul son contenu change (la partie `<template id="contenu">`), et les clés de ses affirmations restent les mêmes, si bien que les coches des lecteurs ne bougent pas.
+
+## Lire une source à la lettre
+
+L'outil de recherche résume les pages : une citation ne s'appuie jamais sur lui seul. Le navigateur en ligne de Claude lit les pages entières de vatican.va, de press.vatican.va et de jw.org, que l'espace de travail ne joint pas : tout texte récent du Magistère et toute parole prêtée à un autre se contrôlent là avant d'entrer dans un abrégé ou un cours.
+
 ## Où ils en sont
 
 Une case se coche quand l'abrégé est relu, passé par humaniser et en ligne.

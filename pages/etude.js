@@ -2036,6 +2036,14 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
          comme dans le code du cours ; et le code du cours ne parle plus de
          la couleur de chaque leçon, puisque les cours sont en crème (voir
          LES COURS EN NOIR ET CRÈME) */
+      /* un cours assemblé par le moteur récent de la skill cours-html (les
+         abrégés, par exemple) porte déjà, à la fin de son script, le même
+         sommaire qui se replie, la même arrivée sur un bloc et la même barre
+         qui se range que ceux qu'Étude ajoute ici. Les deux répondraient au
+         même toucher (un chevron se déplierait et se replierait aussitôt) :
+         Étude ôte ceux du fichier et garde les siens, les mêmes pour tous
+         les cours. */
+      doc=doc.replace(/\/\* ═{20,}\n\s+LE COURS COMME SUR LE SITE LUMEN\n[\s\S]*?(?=<\/script>)/,'');
       doc=doc.replace("etiquette('Vérifie','○')","etiquette('Vérifiez','○')").replace('du cours, dans la couleur de sa leçon. Le cadre','du cours. Le cadre');
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
