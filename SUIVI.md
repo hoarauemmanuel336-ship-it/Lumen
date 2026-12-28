@@ -85,3 +85,4 @@ posé : 31-les-reformes-protestantes
 posé : 31-trente-et-la-reforme-catholique
 posé : 32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme
 posé : 32-des-lumieres-a-vatican-i
+posé : 33-de-leon-xiii-a-pie-xii
