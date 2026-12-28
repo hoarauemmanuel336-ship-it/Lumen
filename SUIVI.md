@@ -4,7 +4,6 @@ Emmanuel (28 déc., 17:23) : « lance en 32, ne t'arrête que quand tu as fini t
 posé, reste humaniser : 13-des-patriarches…
 Les corrections de cible cours:, diagramme et audio se posent à la fin du bloc, dans contenus/ puis corr final.
 FINI : 14-de-l-exode-au-deuteronome
-FINI : 14-la-genese
 NOTES à appliquer : Hébreux, mot clé « Révélation publique » → « Ce que Dieu a révélé pour le salut de tous les hommes, par les prophètes, puis pleinement dans le Christ. » ; Jérémie (cours 17/5) « Dieu écrira sa loi » → « sa Loi ».
 À DÉCIDER PAR EMMANUEL : phrase sur les normes de mai 2024 dans le cours 17/1 leçon 11 (relecture-17-le-prophetisme.md) ; Barac/Barak (Hébreux 11:32) dans la Bible.
 À DÉCIDER : encadré sur Jean 14:28 dans le cours 18/6 leçon 19 et le diagramme (relecture-18-jean.md)
@@ -100,3 +99,4 @@ posé : 42-le-mystere-du-mal
 posé : 43-jesus-dans-l-histoire-et-ses-titres
 posé : 44-l-incarnation
 posé : 45-le-dogme-christologique
+FINI : 14-la-genese
