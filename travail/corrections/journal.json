@@ -16108,5 +16108,15 @@
   "raison": "Image gratuite, que tu as relevée dès la première ligne du cours.",
   "gravite": "léger",
   "n": 1
+ },
+ {
+  "paire": "zz-verif",
+  "cible": "cours:99",
+  "ou": "cours 7, leçon 9",
+  "avant": "à exercer son autorité comme un service et jamais comme une emprise.</p>",
+  "apres": "à exercer son autorité comme un service et jamais comme une emprise. Si un enfant révèle une violence, le catéchiste l'écoute et le croit. Il ne lui promet pas le secret, note ses mots et alerte sans attendre : en France, il appelle le 119, ou le 17 si le danger est immédiat.</p>",
+  "raison": "Aucun cours de ce thème ne disait quoi faire ; ajout accepté par Emmanuel.",
+  "gravite": "important",
+  "n": 1
  }
 ]
