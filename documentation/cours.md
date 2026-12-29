@@ -50,6 +50,8 @@ Une citation entre guillemets (Bible, Catéchisme, concile, Père) garde l’éc
 
 Chaque bloc écrit reçoit sa section dans `contenu/memoriser.json` : une catégorie par thème, avec seulement les versets qui valent d'être sus par cœur, chacun avec sa note « pourquoi l'apprendre », passée par la skill humaniser. Pas de nombre fixe par thème ; ce qui sert surtout à comprendre reste dans les cours. Un même verset peut revenir dans plusieurs blocs.
 
+Les versets viennent des cours et des essais (`contenu/essais/`), rangés ensemble, sans distinction : le même choix, la même coupe, les mêmes notes. Un verset cité par un essai va dans le thème du bloc dont il éclaire le mieux le sujet ; le nombre d'essais qui le citent n'est qu'un indice, et la plupart restent dans l'essai. Les noms de livres se comparent avec soin : Mémoriser écrit « Actes », les essais « Actes des Apôtres » et « Psaume ».
+
 ### Où commence et où finit un verset à apprendre
 
 Un verset de Mémoriser se dit à voix haute, seul, sans ce qui l'entoure dans la Bible. Il commence et finit donc là où la parole tient debout à l'oreille, ce qui ne coïncide pas toujours avec les numéros de la Bible (Emmanuel : « ils sont faits pour être dits à voix haute »). Le verset entier est le point de départ ; il se recoupe quand l'écoute le demande.

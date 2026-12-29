@@ -18,7 +18,7 @@ La deuxième marque parle d’un enseignement fidèle dans son ensemble, ce qui 
 
 ## II. Un témoin isolé, un accord de témoins
 
-Notre foi a été donnée dans le Christ et confiée aux Apôtres, puis elle passe de main en main, sans que chaque siècle ait à l’améliorer comme une découverte. Paul demande à Timothée d’organiser ce passage : *« Ce que tu as entendu de moi devant de nombreux témoins, confie-le à des hommes sûrs, capables à leur tour d’en instruire d’autres. »* **2 Timothée 2:2**. Les Pères sont les premiers de ces hommes sûrs. Saint Irénée, évêque de Lyon vers 180, raconte avoir écouté dans sa jeunesse saint Polycarpe de Smyrne, qui avait lui-même écouté l’apôtre Jean. Entre lui et Jésus, il y a deux personnes.
+Notre foi a été donnée dans le Christ et confiée aux Apôtres, puis elle passe de main en main, sans que chaque siècle ait à l’améliorer comme une découverte. Paul demande à Timothée d’organiser ce passage : *« Ce que tu as entendu de moi devant de nombreux témoins, confie-le à des hommes sûrs, capables à leur tour d’en instruire d’autres. »* **2 Timothée 2:2**. Les plus anciens des Pères comptent parmi ces hommes sûrs. Saint Irénée, évêque de Lyon vers 180, raconte avoir écouté dans sa jeunesse saint Polycarpe de Smyrne, qui avait lui-même écouté l’apôtre Jean. Entre lui et Jésus, il y a deux personnes.
 
 Ce que l’Église demande aux Pères est donc précis : dire ce qu’ils ont reçu. Eux-mêmes ne revendiquaient rien d’autre. Accusé d’avoir inventé la doctrine du péché originel, saint Augustin cite les évêques qui l’ont précédé et résume leur mérite : « ce qu’ils ont reçu des pères, ils l’ont transmis aux fils » (Contre Julien II, 10, 34).
 

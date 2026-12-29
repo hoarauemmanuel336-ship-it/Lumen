@@ -104,7 +104,7 @@ La skill humaniser, ouverte et appliquée, passe en tout dernier. Elle ne touche
 5. Lancer `node fabrication/essais/controle.js --corrige CHEMIN` : il compare les versets à la Chérubin, remet la typographie et signale la longueur, la forme, les renvois et une ouverture déjà prise. Il vaut pour un brouillon comme pour un fichier du site.
 6. Faire relire et corriger par un agent.
 7. Passer par humaniser, puis relancer le contrôle.
-8. Ranger l'essai dans son bloc, fabriquer le site (`node fabrication/build-bi.js`), montrer le texte à Emmanuel et attendre son accord pour le déposer.
+8. Ranger l'essai dans son bloc, fabriquer le site (`node fabrication/build-bi.js`), montrer le texte à Emmanuel et attendre son accord pour le déposer. Un grand verset qu'il cite et que Mémoriser n'a pas encore s'y ajoute dans le même travail (`cours.md`, « Les versets de base de Mémoriser »).
 
 **Pour une série**, les étapes 2 à 7 se répartissent entre des agents, par lots de trois essais, chaque étape étant confiée à un autre agent que la précédente. Chacun reçoit cette fiche et, pour chaque essai, sa question, ses cours et les questions voisines du même bloc, afin que les sujets ne se recouvrent pas. Un journal commun note les scènes et les exemples déjà pris. Chaque agent garde ses brouillons dans un dossier à lui. L'IA principale tranche les répétitions entre essais et lit l'ensemble avant de le montrer.
 
