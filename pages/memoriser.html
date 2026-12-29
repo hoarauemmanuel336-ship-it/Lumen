@@ -1213,8 +1213,10 @@ const GROUPE_DE=id=>{const l=levelOf(id);return l==='a'?'j':l;};
    verset de la fenêtre quitte le rouge (pastille jaune ou verte) : le rouge
    suivant entre aussitôt. Pour entrer, les rouges déjà travaillés passent
    avant les neufs, le plus récemment vu d'abord, pour reprendre d'une séance
-   à l'autre ceux qu'on était en train d'apprendre ; les neufs entrent dans
-   l'ordre de la liste. Un verset posé rouge pendant la séance rejoint la
+   à l'autre ceux qu'on était en train d'apprendre ; les neufs entrent au
+   hasard parmi tous ceux de la série, un thème lancé seul compris (Emmanuel) :
+   dans l'ordre de la liste, les derniers thèmes attendraient très longtemps et
+   une mémoire réinitialisée ramènerait toujours les mêmes versets. Un verset posé rouge pendant la séance rejoint la
    fenêtre sur-le-champ, même pleine : il doit revenir. */
 const FENETRE_ROUGE=5;
 function fenetreRouge(items,grpDe){
@@ -1225,6 +1227,7 @@ function fenetreRouge(items,grpDe){
     const vus=[], neufs=[];
     items.forEach(i=>{ if(!rouges[i.id]||dedans[i.id])return; (enJeu(i.id)?vus:neufs).push(i.id); });
     vus.sort((a,b)=>(vuLe(b)-vuLe(a))||(vuesOf(b)-vuesOf(a)));
+    for(let n=neufs.length-1;n>0;n--){const h=0|Math.random()*(n+1);[neufs[n],neufs[h]]=[neufs[h],neufs[n]];}
     vus.concat(neufs).slice(0,FENETRE_ROUGE-S.fenR.length).forEach(id=>S.fenR.push(id));
   }
   const fen={}; S.fenR.forEach(id=>fen[id]=1);
