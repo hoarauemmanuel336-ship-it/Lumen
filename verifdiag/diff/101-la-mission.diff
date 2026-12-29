@@ -1,0 +1,58 @@
+--- verifdiag/avant/101-la-mission.source.html	2026-12-29 05:36:11.259879108 +0400
++++ 101-la-mission.source.html	2026-12-29 05:59:20.361201543 +0400
+@@ -26,0 +27 @@
++<p>Puis il souffle sur eux et leur dit : {Jean 20:22-23|Recevez l’Esprit Saint. Ceux à qui vous remettrez les péchés, ils leur seront remis ; ceux à qui vous les retiendrez, ils leur seront retenus.} Le Fils est venu délivrer le monde du péché, qui le sépare de Dieu. Ses envoyés ont part à cette œuvre, et il leur faut pour cela l'Esprit Saint, car leurs propres forces n'y suffiraient pas. L'Église reconnaît dans ces paroles l'institution du sacrement de pénitence, la confession, que donnent les évêques et les prêtres. Le pouvoir de « retenir » les péchés ne les autorise pas à refuser le pardon par caprice : ils doivent s'assurer que celui qui le demande se repent. Toute l'Église sert cette réconciliation, en annonçant le pardon de Dieu et en appelant à la conversion.</p>
+@@ -27,0 +29 @@
++<p>Cette communion doit pouvoir se voir. La veille de sa mort, Jésus prie son Père pour ses disciples : {Jean 17:21|que tous soient un, comme toi, Père, tu es en moi et moi en toi ; qu’eux aussi soient en nous, pour que le monde croie que tu m’as envoyé.} Personne ne voit la Trinité, mais chacun peut voir des croyants unis, ou des croyants qui se combattent. Le concile avertit que la division des chrétiens « nuit à la cause très sacrée de l'annonce de l'Évangile », et que « pour beaucoup elle ferme l'accès à la foi » (<i>Ad gentes</i> 6). La recherche de l'unité entre les chrétiens séparés s'appelle l'œcuménisme. Il se distingue de la mission, qui va vers ceux qui ne croient pas au Christ, et il la sert directement.</p>
+@@ -37,3 +39,3 @@
+-<repere titre="Les prophètes">Isaïe annonce un Serviteur de Dieu que les chrétiens reconnaissent en Jésus : {Isaïe 49:6|je fais de toi la lumière des nations, pour que tu sois mon salut jusqu’aux extrémités de la terre}. Les « nations » sont les peuples autres qu'Israël.</repere>
+-<repere titre="Jésus">Pendant sa vie, il envoie ses disciples vers Israël, le peuple des promesses. Ils partent pauvres, offrent la paix et laissent libres ceux qui les refusent.</repere>
+-<repere titre="Le Ressuscité">Il les envoie vers toutes les nations, avec la force de l'Esprit.</repere>
++<repere titre="Les prophètes">Isaïe annonce un Serviteur de Dieu que les chrétiens reconnaissent en Jésus : {Isaïe 49:6|je fais de toi la lumière des nations, pour que tu sois mon salut jusqu’aux extrémités de la terre}. Les « nations » sont les peuples autres qu'Israël. Isaïe les voit aussi monter vers Sion, la colline de Jérusalem : {Isaïe 2:3|Venez, montons à la montagne du Seigneur, à la maison du Dieu de Jacob ! Il nous enseignera ses chemins, et nous suivrons ses sentiers.} L'Ancien Testament montre surtout ce mouvement : les nations viennent, et Israël, par sa fidélité, doit les attirer.</repere>
++<repere titre="Jésus">Pendant sa vie, il envoie les douze Apôtres vers Israël, le peuple des promesses, par qui le salut commence. Il envoie ensuite soixante-douze autres disciples, deux par deux, dans les villes où il doit passer. Tous reçoivent à peu près les mêmes consignes. Ils partent pauvres et ne font rien payer : {Matthieu 10:8|Vous avez reçu gratuitement : donnez gratuitement.} Ils offrent la paix et laissent libres ceux qui les refusent.</repere>
++<repere titre="Le Ressuscité">Il les envoie vers toutes les nations, avec la force de l'Esprit. Le mouvement que voyaient les prophètes s'inverse : les envoyés partent de Jérusalem et vont vers les peuples.</repere>
+@@ -49,0 +52,2 @@
++<li>L'unité des disciples aide le monde à croire, et leurs divisions l'en empêchent.</li>
++<li>Avec l'envoi, le Ressuscité donne l'Esprit Saint et le pouvoir de remettre les péchés, car la mission réconcilie les hommes avec Dieu.</li>
+@@ -56,0 +61 @@
++<mot terme="Œcuménisme">Recherche de l'unité entre les chrétiens séparés. Leur division nuit à l'annonce de l'Évangile.</mot>
+@@ -67,0 +73,3 @@
++<exercice nom="Annoncer en étant divisés" niveau="2">Dans une paroisse, deux groupes ne se parlent plus depuis des années. On veut y lancer une grande campagne d'évangélisation dans le quartier. Que conseilleriez-vous au curé ?
++<corrige><p>Le projet est bon, et l'on n'attend pas d'être parfait pour annoncer l'Évangile. Mais la mission conduit à une communion, et Jésus demande que ses disciples soient un « pour que le monde croie ». Une paroisse qui invite à la communion en montrant sa division se contredit, et les voisins le verront. Le curé peut donc faire de la réconciliation une part de la campagne : la préparer ensemble, prier ensemble pour le quartier, envoyer des équipes où les deux groupes sont mêlés.</p></corrige>
++</exercice>
+@@ -70 +78 @@
+-<je-sais exercices="1">Je sais dire d'où vient la mission de l'Église et où elle conduit.</je-sais>
++<je-sais exercices="1 4">Je sais dire d'où vient la mission de l'Église et où elle conduit.</je-sais>
+@@ -100 +108 @@
+-<p>Un jour que cette communauté prie et jeûne, {Actes 13:2|l’Esprit Saint dit : “Mettez-moi à part Barnabé et Saul pour l’œuvre à laquelle je les ai appelés.”} On leur impose les mains, et ils partent. Saul est celui que nous appelons Paul, l'ancien persécuteur, que le Christ ressuscité avait saisi sur la route de Damas. Pour la première fois, une Église choisit des hommes et les envoie.</p>
++<p>Un jour que cette communauté prie et jeûne, {Actes 13:2|l’Esprit Saint dit : “Mettez-moi à part Barnabé et Saul pour l’œuvre à laquelle je les ai appelés.”} On leur impose les mains, et ils partent. Saul est celui que nous appelons Paul, l'ancien persécuteur, que le Christ ressuscité avait saisi sur la route de Damas. Jusque-là, l'Évangile avait surtout avancé au gré des événements. Cette fois, à l'appel de l'Esprit, une communauté née de la mission envoie elle-même des hommes au loin.</p>
+@@ -213 +221 @@
+-<lecon titre="Proposer sans imposer" desc="Le témoignage, le cœur de l'annonce, la liberté, le dialogue et le prosélytisme.">
++<lecon titre="Proposer sans imposer" desc="Le témoignage, le cœur de l'annonce et ses chemins, la liberté, le dialogue et le prosélytisme.">
+@@ -216,0 +225 @@
++<li>Reconnaître les chemins par lesquels l'Évangile parvient aux gens.</li>
+@@ -236,0 +246,12 @@
++<partie titre="Par quels chemins l'Évangile arrive">
++<p>Des chrétiens adultes racontent comment ils sont venus à la foi. L'un parle d'une grand-mère qui priait, un autre d'un prêtre dont les paroles l'ont frappé, un autre d'un pèlerinage ou d'un collègue. Paul VI a décrit ces chemins (<i>Evangelii nuntiandi</i> 40-48). Le premier est le témoignage de la vie, que rien ne remplace. En voici d'autres, qui se complètent.</p>
++<cartes>
++<carte titre="La conversation" tag="de personne à personne">Jésus parlait ainsi avec une femme de Samarie, près d'un puits, ou avec Zachée, un riche chef des collecteurs d'impôts. Une conversation laisse le temps d'écouter quelqu'un, de répondre à ses questions et de lui dire ce que la foi a changé dans une vie. Les moyens techniques ne la remplacent pas.</carte>
++<carte titre="L'homélie" tag="pendant la messe">Le prêtre ou le diacre y explique les lectures qu'on vient d'entendre. Pour beaucoup de fidèles, c'est le seul enseignement de la foi qu'ils reçoivent dans la semaine.</carte>
++<carte titre="Les sacrements" tag="la vie reçue">L'évangélisation « ne s'épuise pas dans la prédication et l'enseignement d'une doctrine » (n. 47). Elle conduit aux sacrements, qui demandent la foi et où l'on reçoit la vie que la parole annonce.</carte>
++<carte titre="La catéchèse" tag="l'enseignement suivi">Elle fait grandir la foi née de la première annonce, en l'instruisant de façon organisée. Elle s'adresse aux enfants, aux jeunes et aux adultes.</carte>
++<carte titre="La piété populaire" tag="la foi du peuple">Ce sont les pèlerinages, les processions, les dévotions, les gestes reçus des anciens. La superstition peut s'y glisser. Bien orientée, cette piété est « riche de valeurs » et traduit « une soif de Dieu » (n. 48).</carte>
++<carte titre="Les médias" tag="vers les foules">L'Église « se sentirait coupable » de ne pas s'en servir (n. 45). Ils atteignent des foules, mais la foi est la réponse d'une personne : il faut donc qu'une rencontre suive.</carte>
++</cartes>
++<verifie>Celui qui croit depuis longtemps a-t-il encore besoin du kérygme ?<reponse>Oui. Le pape François l'appelle première annonce parce qu'elle est la principale, celle qu'il faut réentendre à toutes les étapes (<i>Evangelii gaudium</i> 164). La catéchèse l'approfondit et déploie tout le Credo, sans jamais la laisser derrière elle.</reponse></verifie>
++</partie>
+@@ -252,0 +274 @@
++<li>L'Évangile passe par le témoignage et la conversation, et aussi par l'homélie, les sacrements, la catéchèse, la piété populaire et les médias.</li>
+@@ -258,0 +281,3 @@
++<mot terme="Catéchèse">Enseignement organisé de la foi, qui fait grandir la foi née de la première annonce.</mot>
++<mot terme="Homélie">Explication de la Parole de Dieu par le prêtre ou le diacre au cours de la liturgie, surtout de la messe.</mot>
++<mot terme="Piété populaire">Expressions de la foi propres à un peuple et vécues par les gens simples : pèlerinages, processions, dévotions.</mot>
+@@ -276,0 +302,3 @@
++<exercice nom="Accueillir des pèlerins" niveau="2">Dans un sanctuaire, beaucoup de gens allument un cierge, persuadés que ce geste leur assure la réussite d'un examen. Le recteur, le prêtre qui en a la charge, se demande s'il doit l'interdire ou laisser faire. Que lui conseillez-vous, et quels autres chemins peut-il ouvrir à ces visiteurs ?
++<corrige><p>Ni l'un ni l'autre. Croire qu'un cierge produit à coup sûr un résultat est une superstition : on traite le geste comme une technique qui obligerait Dieu. Mais ces gens sont venus, et leur geste peut exprimer une vraie confiance. Le recteur garde donc le cierge et en dit le sens, une prière confiée à Dieu et non une garantie. Puis il ouvre d'autres chemins : quelqu'un accueille et écoute chaque visiteur, l'homélie du jour annonce le Christ, on propose la confession et la messe. Celui qui veut aller plus loin peut être invité à une catéchèse pour adultes.</p></corrige>
++</exercice>
+@@ -280,0 +309 @@
++<je-sais exercices="5">Je sais reconnaître les chemins par lesquels l'Évangile parvient aux gens.</je-sais>

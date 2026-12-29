@@ -1,0 +1,57 @@
+--- verifdiag/avant/31-les-reformes-protestantes.source.html	2026-12-29 05:36:11.979879151 +0400
++++ 31-les-reformes-protestantes.source.html	2026-12-29 05:59:13.521212086 +0400
+@@ -553 +553,2 @@
+-<p>Les abus existaient, et le concile de Trente a demandé aux évêques de les supprimer, tout en gardant les images.</p>
++<p>La question avait déjà été jugée. Au VIIIe siècle, des empereurs d'Orient avaient fait détruire les images au nom du même commandement. En 787, le deuxième concile de Nicée a défini qu'on peut les placer dans les églises et les honorer, sans les adorer.</p>
++<p>Au temps de Zwingli, les abus existaient, et le concile de Trente a demandé aux évêques de les supprimer, tout en gardant les images.</p>
+@@ -567,0 +569 @@
++<p>Reste l'argument du corps monté au ciel. Luther répond que la droite de Dieu n'est pas un lieu : c'est sa puissance, présente partout. L'humanité du Christ, unie à sa divinité, peut donc être présente partout où Dieu le veut. Le concile de Trente répond autrement. Le Christ demeure au ciel selon sa manière naturelle d'exister, et il est présent dans le sacrement d'une autre manière. Il n'y occupe pas un lieu, comme le fait un corps ordinaire. La raison ne saisit pas cette présence ; la foi la reçoit.</p>
+@@ -603,0 +606,3 @@
++<exercice nom="Répondre sur l'Ascension" niveau="3">Un ami réformé vous dit : « Le corps du Christ est monté au ciel. Il ne peut pas être aussi sur des milliers d'autels. » Que lui répondez-vous ?
++<corrige><p>Je crois comme toi que le Christ est monté au ciel avec son vrai corps, et qu'il y demeure. Ton argument suppose qu'un corps ne peut être présent que d'une seule manière, en occupant un lieu. À la messe, le Christ est présent autrement, sous les apparences du pain, et il ne quitte pas le ciel pour autant. Le concile de Trente enseigne que les deux ne se contredisent pas. Je ne sais pas t'expliquer comment cela se fait. Je le crois sur la parole de Jésus : « ceci est mon corps ».</p></corrige>
++</exercice>
+@@ -608 +613 @@
+-<je-sais exercices="1">Je sais comparer quatre manières de comprendre la présence du Christ dans la Cène.</je-sais>
++<je-sais exercices="1 5">Je sais comparer quatre manières de comprendre la présence du Christ dans la Cène.</je-sais>
+@@ -615 +620 @@
+-<li>Dire qui sont les anabaptistes, ce qu'ils veulent et pourquoi on les a mis à mort.</li>
++<li>Dire ce qu'est la Réforme radicale, qui sont les anabaptistes et pourquoi on les a mis à mort.</li>
+@@ -631,0 +637,4 @@
++<p>D'autres groupes ont jugé, comme eux, que les réformateurs s'étaient arrêtés en chemin. Les historiens les réunissent sous un même nom.</p>
++<definition terme="Réforme radicale">l'ensemble des mouvements du XVIe siècle qui jugent insuffisante la réforme de Luther, de Zwingli et de Calvin, et qui veulent restaurer l'Église des Apôtres, le plus souvent sans l'appui du pouvoir civil. « Radical » vient du mot latin qui veut dire « racine ».</definition>
++<p>La réforme de Luther, de Zwingli et de Calvin est appelée, elle, Réforme magistérielle, parce qu'elle s'est faite avec le « magistrat », c'est-à-dire l'autorité publique : un prince ou le conseil d'une ville.</p>
++<p>La Réforme radicale compte trois familles. Les anabaptistes sont la première. Les spiritualistes placent la vraie Église dans le cœur, où l'Esprit parle, et tiennent pour secondaires les sacrements et les Églises visibles. Les antitrinitaires rejettent la Trinité. Ces familles n'ont pas de doctrine commune, et elles se sont souvent combattues.</p>
+@@ -634 +643 @@
+-<p>Leur geste paraît menacer toute la société. Une ville tient par le serment de ses citoyens, et par une foi commune. Une vieille loi de l'Empire romain punissait de mort celui qui rebaptise. En 1529, la même assemblée où naît le nom de protestants décide de l'appliquer, et là, catholiques et luthériens votent ensemble. À Zurich, la peine est la noyade. De deux mille à plusieurs milliers d'anabaptistes sont mis à mort au XVIe siècle, en terre catholique surtout, et aussi en terre protestante.</p>
++<p>Le geste des anabaptistes paraît menacer toute la société, car une ville tient par le serment de ses citoyens et par une foi commune. Une vieille loi de l'Empire romain punissait de mort celui qui rebaptise. En 1529, la même assemblée où naît le nom de protestants décide de l'appliquer, et sur ce point catholiques et luthériens votent ensemble. À Zurich, la peine est la noyade. Au XVIe siècle, deux mille anabaptistes au moins, peut-être plusieurs milliers, sont mis à mort, en terre catholique surtout, et aussi en terre protestante.</p>
+@@ -638,2 +647,2 @@
+-<p>Une minorité prend un tout autre chemin. Dès 1524, un prêtre passé à la Réforme, Thomas Müntzer, annonce que Dieu parle directement au cœur des élus, et que l'heure est venue de séparer les bons des méchants. Il demande aux princes de le faire par l'épée, puis appelle les paysans à frapper. Il est exécuté en 1525.</p>
+-<p>Dix ans plus tard, à Münster, en Allemagne, des anabaptistes persuadés que la fin approche prennent le pouvoir. Ils chassent ceux qui refusent leur baptême, brûlent tous les livres sauf la Bible et veulent bâtir la Jérusalem nouvelle. Un tailleur de vingt-cinq ans, Jean de Leyde, se fait proclamer roi et impose la polygamie. L'évêque assiège la ville avec l'aide de princes protestants. En 1535, elle tombe dans le sang, et les chefs sont mis à mort dans de cruels supplices.</p>
++<p>Certains prennent un tout autre chemin, celui des armes. Dès 1524, un prêtre passé à la Réforme, Thomas Müntzer, proche des spiritualistes, annonce que Dieu parle directement au cœur des élus, et que l'heure est venue de séparer les bons des méchants. Il demande aux princes de le faire par l'épée, puis appelle les paysans à frapper. Il est exécuté en 1525. Lui-même n'avait rebaptisé personne.</p>
++<p>Dix ans plus tard, à Münster, en Allemagne, une minorité d'anabaptistes, persuadés que la fin approche, prend le pouvoir. Ils chassent ceux qui refusent leur baptême, brûlent tous les livres sauf la Bible et veulent bâtir la Jérusalem nouvelle. Un tailleur de vingt-cinq ans, Jean de Leyde, se fait proclamer roi et impose la polygamie. L'évêque assiège la ville avec l'aide de princes protestants. En 1535, elle tombe dans le sang, et les chefs sont mis à mort dans de cruels supplices.</p>
+@@ -641,0 +651 @@
++<p>À ceux qui invoquent une parole intérieure, elle répond que la Révélation s'est achevée avec les Apôtres. L'Esprit Saint aide l'Église à mieux comprendre ce que Dieu a révélé ; il ne donne pas à quelques élus une parole nouvelle qui jugerait l'Église et l'Écriture.</p>
+@@ -660,2 +670,2 @@
+-<p>Quelques savants vont encore plus loin. Les mots « Trinité », « personne » ou « consubstantiel » ne se trouvent pas dans l'Écriture : ils viennent des conciles des premiers siècles. Si l'Écriture seule fait foi, disent-ils, il faut les rejeter. Pour eux, seul le Père est vraiment Dieu. Fauste Socin, un Italien réfugié en Pologne, donne à cette doctrine sa forme la plus complète : Jésus est un homme que Dieu a élevé, et il nous sauve par son enseignement et son exemple.</p>
+-<p>Les grands réformateurs condamnent cette doctrine, car ils gardent la foi des premiers conciles. Ces hommes, qu'on nomme antitrinitaires, fondent des Églises en Pologne et en Transylvanie, dans l'actuelle Roumanie. Les unitariens en gardent l'héritage.</p>
++<p>Quelques savants vont encore plus loin : ce sont les antitrinitaires. Les mots « Trinité », « personne » ou « consubstantiel » ne se trouvent pas dans l'Écriture : ils viennent des conciles des premiers siècles. Si l'Écriture seule fait foi, disent-ils, il faut les rejeter. Pour eux, seul le Père est vraiment Dieu. Fauste Socin, un Italien réfugié en Pologne, donne à cette doctrine sa forme la plus complète : Jésus est un homme que Dieu a élevé, et il nous sauve par son enseignement et son exemple, sans que sa mort répare l'offense du péché. Socin prend la raison pour guide : ce qui la contredit, dit-il, ne peut pas être dans l'Écriture.</p>
++<p>Les grands réformateurs condamnent cette doctrine, car ils gardent la foi des premiers conciles. Les antitrinitaires fondent des Églises en Pologne et en Transylvanie, dans l'actuelle Roumanie. Les unitariens en gardent l'héritage.</p>
+@@ -663 +673,3 @@
+-<p>Leur cas éclaire la querelle sur l'Écriture seule. Les réformateurs défendaient la Trinité avec l'Écriture, et aussi, de fait, avec l'autorité des anciens conciles. Ceux qui refusaient toute autorité hors du texte y lisaient autre chose. Pour l'Église, l'Écriture demande d'être lue avec ceux qui l'ont transmise.</p>
++<p>Sur la raison, l'Église accorde que la foi ne peut pas la contredire, puisque toutes deux viennent de Dieu. Mais un mystère peut dépasser la raison sans la contredire. L'homme n'aurait pas découvert la Trinité par lui-même : il la connaît parce que Dieu l'a révélée.</p>
++<p>Sur le salut, elle croit que le Christ, par sa passion, a réparé l'offense du péché. Socin objectait que, si le Christ a payé la dette du péché, Dieu ne la remet pas gratuitement, alors que l'Évangile parle d'un pardon gratuit. L'Église répond que le pardon reste gratuit pour nous, car c'est Dieu qui donne son Fils, et le Fils qui s'offre par amour.</p>
++<p>Le cas des antitrinitaires éclaire la querelle sur l'Écriture seule. Les réformateurs défendaient la Trinité avec l'Écriture, et aussi, de fait, avec l'autorité des anciens conciles. Ceux qui refusaient toute autorité hors du texte y lisaient autre chose. Pour l'Église, l'Écriture demande à être lue avec ceux qui l'ont transmise.</p>
+@@ -666,0 +679 @@
++<li>La Réforme radicale réunit ceux qui veulent aller plus loin que Luther, Zwingli et Calvin : anabaptistes, spiritualistes et antitrinitaires.</li>
+@@ -674,0 +688,2 @@
++<mot terme="Réforme radicale">Mouvements du XVIe siècle qui veulent aller plus loin que Luther, Zwingli et Calvin, le plus souvent sans l'appui du pouvoir civil.</mot>
++<mot terme="Réforme magistérielle">Réforme de Luther, de Zwingli et de Calvin, faite avec l'appui des princes et des conseils de ville.</mot>
+@@ -677,0 +693 @@
++<mot terme="Spiritualistes">Ceux qui placent la vraie Église dans le cœur, où l'Esprit parle, et tiennent pour secondaires les sacrements et les Églises visibles.</mot>
+@@ -692,0 +709,3 @@
++<exercice nom="Trouver la famille" niveau="1">Trois hommes du XVIe siècle parlent. Le premier : « Je me suis fait baptiser à trente ans, quand j'ai cru. » Le deuxième : « Peu m'importent les sacrements, l'Esprit me parle au cœur. » Le troisième : « Seul le Père est vraiment Dieu. » À quelle famille de la Réforme radicale appartient chacun ? Qu'est-ce qui les distingue tous trois de Luther et de Zwingli ?
++<corrige><p>Le premier est anabaptiste, le deuxième spiritualiste, le troisième antitrinitaire. Tous trois jugent que les réformateurs se sont arrêtés trop tôt. Luther et Zwingli gardent le baptême des petits enfants, les sacrements du baptême et de la Cène et la foi en la Trinité, et ils font leur réforme avec un prince ou un conseil de ville, ce que la Réforme radicale refuse le plus souvent.</p></corrige>
++</exercice>
+@@ -695 +714 @@
+-<je-sais exercices="1">Je sais dire qui sont les anabaptistes, ce qu'ils veulent et pourquoi on les a mis à mort.</je-sais>
++<je-sais exercices="1 5">Je sais dire ce qu'est la Réforme radicale, qui sont les anabaptistes et pourquoi on les a mis à mort.</je-sais>

@@ -1,0 +1,24 @@
+--- verifdiag/avant/98-les-sacrements-le-mariage-les-sanctions-et-les-proces.source.html	2026-12-29 05:36:13.319879230 +0400
++++ 98-les-sacrements-le-mariage-les-sanctions-et-les-proces.source.html	2026-12-29 05:59:16.137629223 +0400
+@@ -387,0 +388,2 @@
++<p>Le mariage des non-catholiques crée lui aussi un lien. Thomas, catholique, veut épouser Sarah, une protestante divorcée d'un premier mari protestant. Elle pense que son divorce l'a libérée. Mais l'Église tient ce premier mariage pour valide tant que le contraire n'est pas prouvé, et le lien du mariage, qui vient de Dieu, engage tous les époux, catholiques ou non. À ses yeux, Sarah est donc encore mariée. Tant que vit son premier mari, Thomas ne pourra l'épouser que si un tribunal de l'Église établit que le premier mariage de Sarah était nul.</p>
++<p>La règle est la même pour deux personnes non baptisées qui se sont mariées à la mairie. Elles n'étaient pas tenues à la forme de l'Église : leur mariage civil est donc tenu pour un vrai mariage, que le divorce ne rompt pas. Le mariage de deux baptisés, une fois consommé par l'union des époux, ne peut plus être dissous. Celui de deux non-baptisés peut l'être dans quelques cas, par exemple quand l'un des deux reçoit le baptême et que l'autre refuse de vivre en paix avec lui.</p>
+@@ -408,0 +411 @@
++<li>Le mariage de deux protestants ou de deux personnes non baptisées est tenu pour valide, et leur divorce ne les rend pas libres d'épouser un catholique.</li>
+@@ -422,2 +425,2 @@
+-<exercice nom="Peut-on dispenser ?" niveau="2">Deux cousins germains veulent se marier. Un homme marié, séparé depuis vingt ans, voudrait en épouser une autre. Une catholique veut épouser un homme qui n'est pas baptisé. L'Église peut-elle dispenser ?
+-<corrige><p>Pour les cousins, oui : la règle vient de l'Église, et l'évêque peut en dispenser pour une cause juste. Pour l'homme séparé, non : le lien de son mariage vient de Dieu, et vingt ans de séparation ne le défont pas. Seule une déclaration de nullité ou, dans quelques cas, une dissolution lui rendrait sa liberté. Pour la catholique, oui : la disparité de culte est une loi de l'Église. L'évêque dispense quand elle a fait ses promesses et que tous deux acceptent un vrai mariage.</p></corrige>
++<exercice nom="Peut-on dispenser ?" niveau="2">Deux cousins germains veulent se marier. Un homme marié, séparé depuis vingt ans, voudrait en épouser une autre. Une catholique veut épouser un homme qui n'est pas baptisé. Une autre veut épouser un homme non baptisé lui aussi, mais divorcé d'une femme non baptisée qu'il avait épousée à la mairie. L'Église peut-elle dispenser ?
++<corrige><p>Pour les cousins, oui : la règle vient de l'Église, et l'évêque peut en dispenser pour une cause juste. Pour l'homme séparé, non : le lien de son mariage vient de Dieu, et vingt ans de séparation ne le défont pas. Seule une déclaration de nullité ou, dans quelques cas, une dissolution lui rendrait sa liberté. Pour la catholique, oui : la disparité de culte est une loi de l'Église. L'évêque dispense quand elle a fait ses promesses et que tous deux acceptent un vrai mariage.</p><p>Pour la dernière, cette dispense ne suffirait pas. L'homme et sa première femme n'étaient pas tenus à la forme de l'Église : leur mariage civil est tenu pour un vrai mariage, et le divorce ne l'a pas rompu. Il faudrait d'abord que la nullité en soit établie, ou qu'il soit dissous dans l'un des cas que le droit prévoit.</p></corrige>
+@@ -686 +689 @@
+-<tr><th>Le délit réservé à Rome</th><th>Ce que la loi protège</th></tr>
++<tr><th>Le délit dont Rome se réserve de lever la peine</th><th>Ce que la loi protège</th></tr>
+@@ -694 +697 @@
+-<p>Les deux autres ne sont pas réservés à Rome.</p>
++<p>Pour les deux autres, la levée de la peine n'est pas réservée à Rome.</p>
+@@ -700,0 +704 @@
++<p>Le mot « réservé » a ainsi deux sens. Pour les six délits du tableau, Rome se réserve de lever la peine, et la question se pose surtout en confession. Elle se réserve aussi de juger certains délits, et la question se pose alors au procès. La profanation de l'eucharistie et la violation directe du secret de la confession relèvent des deux réserves, la violence contre le pape de la première seulement. L'abus d'un mineur par un clerc ne relève que de la seconde : que son auteur ne soit pas excommunié d'office ne veut pas dire que l'Église tient ce crime pour moins grave.</p>
+@@ -705,0 +710 @@
++<p>Pourquoi le meurtre d'un adulte, crime tout aussi grave, n'entraîne-t-il pas la même peine ? Il est puni, mais par une sentence. Cette différence ne mesure pas la valeur des vies : elle tient à la situation de l'enfant à naître, qui ne peut pas se défendre et que la loi civile de beaucoup de pays ne défend pas.</p>
+@@ -725,0 +731 @@
++<mot terme="Délit réservé">Délit que juge le Dicastère pour la doctrine de la foi, à Rome ou sous son autorité, comme l'abus sexuel d'un mineur par un clerc.</mot>
