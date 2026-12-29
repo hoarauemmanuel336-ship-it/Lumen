@@ -61,4 +61,4 @@ Si cette archive manque, les textes se refont : reprendre au coffre les cours et
 
 
 ## 29 déc. 2026 (compte 2) : les 40 initiations sans trace de comparaison avec leur diagramme
-Comparées (`verifdiag/<NOM>.md`), 192 petits ajouts, relus par d'autres agents, passés par humaniser, assemblés, mesurés à l'écran. `verifdiag/liste.txt` donne les 40. Avec elles, 11 diagrammes et 5 cours corrigés (`corr7/journal.json`, fichiers dans `corr7/poses.tar.xz`, faits à partir des versions en ligne du 29 au matin). **Rien n'est envoyé : on attend le « dépose-le » d'Emmanuel.** Ensuite : essai, envoi au coffre, comparaison, sommaire des cours et nouveautés sur `main`.
+Comparées (`verifdiag/<NOM>.md`), 192 petits ajouts, relus par d'autres agents, passés par humaniser, assemblés, mesurés à l'écran. `verifdiag/liste.txt` donne les 40. Avec elles, 11 diagrammes et 5 cours corrigés (`corr7/journal.json`, fichiers dans `corr7/poses.tar.xz`, faits à partir des versions en ligne du 29 au matin). **En ligne depuis le 29 déc. 2026 au matin (envoyées, reprises et comparées : identiques ; sommaire sur `main`).**
