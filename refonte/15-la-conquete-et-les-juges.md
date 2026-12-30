@@ -1,0 +1,8 @@
+# 15-la-conquete-et-les-juges : refonte
+
+## Diagnostic (les cinq leçons d'avant)
+- Leçon 1, « Trois livres, une même histoire ». Genre : texte et histoire du livre. Idée : une histoire théologique raconte des faits pour en dire le sens devant Dieu. Ce qui manque : tout ce dont elle parle ; le lecteur reçoit la place des livres dans deux Bibles, leur date et leurs rédacteurs avant d'avoir rencontré Josué, un juge ou Ruth. **Refaire** et déplacer après les récits.
+- Leçon 2, « Josué : la terre reçue ». Genre : récit, puis doctrine. Idée : la terre se prend parce que Dieu la donne. Ce qui manque : l'histoire d'avant (la promesse, l'Égypte, les explorateurs, le désert), Rahab racontée dans un encadré, Akan réduit à une phrase, la mort de Josué ; cinq grandes questions en une seule leçon. **Refaire** en cinq leçons.
+- Leçon 3, « Les Juges : la terre oubliée ». Genre : récit. Idée : un peuple qui oublie Dieu descend, et Dieu a pitié. Ce qui manque : pourquoi Baal attire, un tour du cycle raconté avant sa définition, l'autel renversé par Gédéon, la bataille, la fin d'Abimélek, la fille de Jephté (dans un encadré), les ruses de Dalila, Mika et Guibéa. **Refaire** en quatre leçons.
+- Leçon 4, « Ruth : la fidélité ». Genre : récit, puis texte. Idée : Dieu agit par la bonté de gens ordinaires. Ce qui manque : la scène du champ, la raison de chaque geste sur l'aire et à la porte, l'ordre du récit coupé par les définitions. **Refaire** en deux leçons.
+- Leçon 5, « Dans la lumière du Christ ». Genre : doctrine. Idée : une figure annonce le Christ sans se confondre avec lui. Ce qui manque : l'idée de figure montrée avant d'être définie, les scènes de l'Évangile, le psaume de la lettre aux Hébreux ; cinq objectifs pour une leçon. **Refaire** en deux leçons.

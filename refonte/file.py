@@ -19,6 +19,7 @@ if a=='rouvrir': d[x]='ouvert'
 if a=='rerelire': d[x]='fait'
 if a=='pose': d[x]='posé'
 if a=='etat':
+    import signal; signal.signal(signal.SIGPIPE,signal.SIG_DFL)
     print(dict(Counter(d.values())))
     for e in('en cours','en relecture'): print(e,':',' '.join(k for k in d if d[k]==e))
 json.dump(d,open(F+'.n','w'),ensure_ascii=False,indent=0); os.replace(F+'.n',F)
