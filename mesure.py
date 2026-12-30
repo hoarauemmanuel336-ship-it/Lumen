@@ -1,5 +1,6 @@
-import json,urllib.request
-t=urllib.request.urlopen(urllib.request.Request('https://lumenveritatis.net/memoriser.html',headers={'User-Agent':'Mozilla/5.0'})).read().decode()
-n=json.load(open('notes.json',encoding='utf-8'))
-ok=sum(1 for x in n if x in t or json.dumps(x,ensure_ascii=False)[1:-1] in t)
-print('NOTES EN LIGNE :',ok,'/',len(n),'poids',len(t))
+import urllib.request
+for n,x in (('07','Pendant la célébration du baptême'),('13','tant qu’il ne se repose en Toi'),('14','Saint Jean Chrysostome la développe')):
+    try:
+        t=urllib.request.urlopen(urllib.request.Request(f'https://lumenveritatis.net/parcours/essais/essais-{n}.html',headers={'User-Agent':'Mozilla/5.0'})).read().decode()
+        print('ESSAI',n,x in t,len(t))
+    except Exception as e: print('ESSAI',n,e)
