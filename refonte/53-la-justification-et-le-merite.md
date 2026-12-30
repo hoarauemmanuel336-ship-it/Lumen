@@ -1,3 +1,3 @@
 # 53-la-justification-et-le-merite (en cours)
 Plan retenu (17 leçons) : 1 Deux hommes montent au Temple ; 2 Ce que le Christ a obtenu ; 3 La question de Luther ; 4 Dieu rend vraiment juste ; 5 Enfants de Dieu ; 6 Dieu fait le premier pas ; 7 Le chemin de l'adulte ; 8 Un don gratuit (adulte, tout-petit) ; 9 Paul et Jacques ; 10 « Par la foi seule » ; 11 Une justice qui grandit ; 12 Le combat de chaque jour (concupiscence, péchés véniels) ; 13 Tomber et revenir (mortel, retour, peine) ; 14 Sûr de Dieu, humble sur soi (avec Calvin) ; 15 Le mérite, don de Dieu ; 16 Ce qui se mérite, ce qui se demande ; 17 La Déclaration de 1999.
-Morceaux et assemblage : /tmp/53-la-justification-et-le-merite/p/ et asm.py. Leçons 1 à 8 écrites.
+Morceaux et assemblage : /tmp/53-la-justification-et-le-merite/p/ et asm.py. Leçons 1 à 10 écrites.

@@ -65,3 +65,56 @@ Corps : 14 227 mots avant, environ 21 900 après (x 1,54). Leçons : 14 avant, 1
 
 ## Erreurs trouvées
 Aucune dans les cours 28/06, 07 et 08 ni dans le diagramme.
+
+## Relecture
+
+### Redite de chaque leçon
+1. Nestorius fait du Christ deux êtres, Eutychès dissout l'homme en lui ; Chalcédoine répond en 451 : une personne, deux natures. L'Égypte et la Syrie refusent, parce que « nature » voulait dire chez Cyrille un être concret. Chacun a condamné chez l'autre une erreur que l'autre ne professait pas.
+2. L'empereur a besoin d'un Empire uni et se croit chargé de la foi. Zénon se tait et perd Rome, Justin contraint et durcit l'Orient, Théodora contourne et le pape Agapet arrête tout ; Jacques Baradée donne aux opposants leurs évêques. Une loi, même juste, ne définit pas la foi.
+3. « Crucifié pour nous » est vrai du Christ et faux de la Trinité, d'où une émeute. Des moines proposent « un de la Trinité a souffert dans la chair », que Jean II approuve. La première moitié dit qui, la seconde selon quoi : Dieu le Fils est mort, la divinité ne meurt pas.
+4. Pour laver Chalcédoine du soupçon, Justinien condamne Théodore, des écrits de Théodoret et une lettre d'Ibas. L'Occident y voit une attaque contre le concile. On juge un enseignement, on laisse le salut de l'homme à Dieu.
+5. Vigile, enlevé, condamne, se rétracte, jure en secret, refuse de siéger, puis approuve. Il a varié sur des hommes et des textes, jamais sur la foi au Christ. Son approbation fait du concile de 553 un concile œcuménique.
+6. L'unique personne du Christ est le Verbe, et non quelqu'un de nouveau né d'une rencontre. Marie est donc Mère de Dieu, et c'est le même qui guérit et qui souffre. Son humanité est complète et existe dans la personne du Verbe.
+7. Des moines ont fait un système des « peut-être » d'Origène ; l'Église rejette la préexistence des âmes et le retour forcé de tous, et l'on discute de la part du concile. L'unité n'est pas revenue. Le dialogue du XXe siècle a reconnu la même foi sous d'autres mots.
+8. Pour garder l'Égypte et la Syrie, Serge propose une seule opération ; Sophrone répond qu'une humanité qui ne fait rien n'en est plus une. On passe alors à une seule volonté, imposée en 638. Rome refuse, et les provinces sont perdues.
+9. Le *Type* interdit de parler ; Martin et Maxime refusent, parce que la question touche la foi. On les juge pour trahison afin de ne pas discuter de la foi. L'un meurt en exil, l'autre a la langue et la main coupées.
+10. À Gethsémani, Jésus dit « non pas comme je veux ». La Trinité montre que la volonté va avec la nature : le Christ en a donc deux, sans être deux. Sa volonté d'homme recule devant la mort, puis se donne, sans l'hésitation de celui qui ne voit pas le bien.
+11. Un empereur qui ne force personne, un pape qui consulte, un concile qui compare les manuscrits. Il définit deux volontés sans division ni confusion, Léon II confirme. Le Christ a obéi en homme là où Adam avait désobéi.
+12. Honorius a écrit « une seule volonté » en pensant à l'absence de lutte intérieure ; un concile et un pape l'ont condamné. La faute est réelle. Il n'a rien défini pour toute l'Église, et l'infaillibilité ne porte que sur cela.
+13. En 692, l'Orient se donne des règles qui condamnent des usages de Rome ; le pape refuse, et l'armée le protège. La foi est une, la discipline peut varier. D'où les prêtres mariés d'Orient, ordonnés après leur mariage et jamais mariés après leur ordination.
+14. Les images ornent, puis on les vénère, avec des excès. Léon III craint la colère de Dieu, Germain refuse de changer la foi sans concile, Rome condamne. Les causes se discutent, et les iconoclastes gardaient la croix et la prière aux saints.
+15. L'interdit de l'Exode vaut pour qui n'a rien vu ; depuis l'Incarnation, on a vu un visage. Constantin V demande quelle nature on peint. On peint quelqu'un, le Fils de Dieu dans sa chair.
+16. Hiéreia avait le nombre et l'empereur, sans le pape, les patriarches ni la foi reçue. Nicée II, dispersé puis réuni, rétablit les images et reçoit les repentis. Il faut attendre 843 pour que la décision soit vécue.
+17. Un même geste honore ou adore selon ce qu'il vise. L'honneur rendu à l'image passe à la personne ; s'arrêter à l'objet est l'abus. Les Francs ont rejeté une adoration que le concile n'avait jamais demandée, sur la foi d'une mauvaise traduction.
+
+### Ce qui m'avait arrêté
+- Introduction : les leçons 3 à 7 « mènent au » concile de 553, alors que la leçon 7 en raconte les suites.
+- 2 : « Il meurt sur place » après « son successeur » : on ne savait plus qui.
+- 6 : « L'Église doit en tenir compte » disait moins que l'ancienne version et le diagramme, qui écrivent que ces anathèmes « obligent l'Église ».
+- 8 : la lettre d'Honorius sans date, alors que l'exercice la donne ; son intention était expliquée ici, puis toute la leçon 12 y revenait. L'essai de 622, dans l'ancienne version et le diagramme, avait disparu. Un exercice faisait refuser par les papes l'accord de 633, que la leçon ne dit refusé que par Sophrone.
+- 11 : la leçon 5 enseigne que l'accord du pape fait le concile œcuménique, et la leçon 11 ne le mentionnait pas pour 681.
+- 12 : « quand il engage toute l'Église sur la foi » était plus vague que la définition donnée juste au-dessus.
+- 17 : « le corps fait la même chose dans les trois scènes », alors que Jésus ne se prosterne pas dans la troisième.
+
+### Corrigé
+- Chacun des points ci-dessus. En 11, la confirmation par Léon II en 682 entre dans le texte et dans l'essentiel (cours 28/07, lignes 711 et 873).
+- 6 : Léonce de Byzance « dans les années 540 » et non « vers 540 » (28/06, ligne 834).
+- 9 : « Maxime, un Grec » devient « un moine de langue grecque » : le cours dit que son origine est débattue, une partie des historiens le tenant pour palestinien (28/07, lignes 387-388).
+- 16 : « des fonctionnaires viennent le consulter » devient « il attire des disciples jusque parmi les fonctionnaires » (28/08, ligne 394).
+- Humaniser : quelques mises en scène retirées (2, 5, 8, 10, 17). Le reste se lisait bien et n'a pas été touché.
+
+### Points « À relire de près » tranchés
+- Images du professeur (restaurant, carrefour, partition, associés, gant, remède, bras cassé) : gardées. Elles se présentent comme des comparaisons, ne sont prêtées à aucun auteur, et celles qui pouvaient tromper disent leur limite.
+- 1, la goutte de miel : gardée, le texte dit « on a souvent résumé » (45/01, ligne 710).
+- 5, l'assemblée d'une région qui devient la voix de tous : gardé, c'est le cas même de 553.
+- 7, « notre oui » : gardé, l'argument suit ce que la leçon dit de la liberté.
+- 10, la volonté gnomique : conforme au cours (28/07, ligne 409). Luc 22:42 est utile, il porte le mot « volonté ».
+- 13, l'interdit du sang ; 15, l'iconoclaste qui parle : gardés, ses arguments sont tous dans le cours et la mise en scène est annoncée.
+
+### Découpage
+Dix-sept leçons gardées. Aucune n'est petite (1 100 à 1 650 mots), et les trois partages faits séparent de vraies questions : la phrase de 451 et la politique des empereurs ; la formule sur la Passion et le dogme de 553 ; l'argument de Maxime et le concile de 681. Réunir 10 et 11 donnerait une leçon de 2 400 mots. La longueur (environ 1,54 fois l'ancienne) suffit : rien ne manque pour comprendre.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus exigeantes restent la 6 (l'hypostase et l'enhypostasie, un vocabulaire qu'il comprendra sans forcément le retenir) et la 4 (trois auteurs, trois cas), que son tableau aide à garder en tête. La 7 porte deux questions, Origène et l'unité manquée ; elle les annonce dès l'ouverture et se suit.
+
+Aucune erreur trouvée dans les passages des cours et du diagramme que j'ai consultés. Je n'ai pas relu les cours en entier : j'ai cherché dans les cours 28/04 à 28/08 et 45/01 la source des faits nouveaux (dates, scènes, chiffres, paroles), sans vérifier de la même façon ceux que l'ancienne version portait déjà.
