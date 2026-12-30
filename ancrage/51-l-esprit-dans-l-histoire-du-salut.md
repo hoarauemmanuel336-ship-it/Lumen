@@ -278,3 +278,15 @@ Source : Matthieu 19:16-22 ; cours 51/10, ligne 368
 Aucune.
 
 DOUTE : le cours 51 ne définit pas les pharisiens ; la courte présentation ajoutée à la leçon 5 s'appuie seulement sur Actes 26:5.
+
+## Relecture
+
+Les 27 corrections ont été relues dans leur leçon ; 21 restent telles quelles. Corrigé :
+- Leçon 1, Actes 13:2 : « deux missionnaires [...] le futur saint Paul » laissait croire que Saul n'était pas encore converti, et qu'ils étaient déjà en mission. Après : « il appelle en mission Barnabé et Saul, qui est saint Paul » (Actes 13:2-9).
+- Leçon 2, le sceau : le paragraphe remonté ne disait plus le rapport avec l'Esprit. Ajout : « L'Esprit marque de même ceux qui sont à Dieu. » (cours 51/02, leçon sur le sceau ; Éphésiens 4:30).
+- Leçon 2, la colombe : « Jésus » répété. Après : « l'Esprit descend sur lui ».
+- Leçon 4, Ézéchiel : « Il » pouvait désigner Israël, et le retour sur la terre était dit deux fois (la phrase d'après le donne). Après : « Dieu promet d'ouvrir les tombeaux de son peuple et de l'en faire remonter » (Ézéchiel 37:12).
+- Leçon 7, « les Douze » : le nom avait disparu, alors que la leçon 8 l'emploie sans l'expliquer. Après : « au nom des douze Apôtres, qu'on appelle aussi les Douze ».
+- Leçon 8, partage des biens : « des moines et des religieuses » laissait de côté les religieux qui ne sont pas moines. Après : « La vie des religieux et des religieuses » (cours 51/05, ligne 443).
+
+DOUTE tranché : la présentation des pharisiens est gardée. Actes 26:5 (« le parti le plus strict de notre religion ») la porte entièrement.

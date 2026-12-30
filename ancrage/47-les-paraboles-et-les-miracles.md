@@ -191,3 +191,9 @@ CORRECTIONS : 28
 
 ## Erreurs trouvées dans les cours
 Aucune parmi les passages consultés (cours ouverts par recherche, sans lecture intégrale).
+
+## Relecture
+- Leçon 1, exercice 1 : la question ajoutée appelait la graine « cette image », or « l'image » est l'une des quatre formes du tableau et la bonne réponse est « une comparaison ». L'énoncé soufflait une mauvaise réponse. Il dit maintenant « cette parabole ».
+- Leçon 8, saint Basile : « où étaient ses vrais greniers » se lisait des greniers de Basile. Devient « les vrais greniers de cet homme » (cours 47/09, ligne 384).
+- Leçon 9, tableau : la case sur la fournaise est allégée, sans rien perdre.
+- Le reste est juste et utile, versets et récits vérifiés dans la Chérubin. Aucun doute n'était signalé.

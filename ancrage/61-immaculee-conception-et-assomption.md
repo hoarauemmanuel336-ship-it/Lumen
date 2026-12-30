@@ -140,3 +140,11 @@ Source : cours 61/05, leçon 1.
 
 ## Erreurs trouvées dans les cours
 Aucune. L'erreur de jour de la correction 12 ne se trouve que dans l'initiation : le cours 61/04, leçon 9, dit bien « Le dimanche de Pâques ».
+
+## Relecture
+Les 14 corrections ont été relues dans leur leçon ; faits, dates et versets contrôlés dans les cours 61/01 à 61/06, le cours 01/05 et la Chérubin. Aucun `DOUTE` à trancher. Quatre retouches, dix corrections gardées telles quelles.
+
+- Correction 4 (leçon 3, corrigé) : la question était devenue « peut-on imposer une doctrine que l'Écriture ne dit pas en toutes lettres ? ». L'objection protestante exposée dans la leçon est autre : une doctrine que l'Écriture ne contient pas. Texte nouveau : « Dieu transmet-il sa parole par l'Écriture seule, ou par l'Écriture et la Tradition ensemble ? » (leçon 3, « Les objections protestantes »).
+- Correction 11 (leçon 6, Abraham) : la phrase ne parlait plus que d'Abraham et ne disait plus que Marie avait cru une promesse que tout démentait. La phrase d'origine est remise, suivie de l'explication : « Comme Abraham, elle a cru une promesse que tout semblait démentir. À cet ancêtre du peuple d'Israël, Dieu avait annoncé une descendance nombreuse, alors qu'il était vieux et que sa femme Sara était stérile. » (cours 61/04, leçon 7).
+- Correction 1 (leçon 1, Cana) : « son heure » restait sans explication ni lien avec la croix. Ajouté : « Au Calvaire, cette heure est là, celle de sa mort et de sa gloire, et il reprend le même mot. » (cours 61/01, leçon 8). La phrase suivante devient « L'Église y entend un rappel de la Genèse ».
+- Correction 7 (leçon 5) : « un évêque de Constantinople mort en 407 » devient « évêque de Constantinople mort en 407 ».

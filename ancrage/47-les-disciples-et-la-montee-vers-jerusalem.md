@@ -141,3 +141,14 @@ Source : Exode 3:2-6.
 Aucune.
 
 DOUTE : leçon 14, exemple de Thomas More (« était chancelier d'Angleterre et servait loyalement son roi […] Quand le roi exigea un serment ») : la phrase laisse croire qu'il était encore chancelier au moment du serment, alors qu'il avait, de mémoire, quitté sa charge avant. Le cours (47/13.txt, ligne 533) ne le précise pas ; je n'ai rien changé, faute de source dans les cours.
+
+## Relecture
+- Leçon 1 : « comme ceux du Décalogue, les dix commandements, demeurent » devient « comme les dix commandements, demeurent ». Le mot « Décalogue » ne sert nulle part ailleurs, et la glose alourdissait la phrase.
+- Leçon 4 : après le verset ajouté (Luc 22:36), « L'Église n'en a pas fait une loi » semblait porter sur la nouvelle consigne. La phrase nomme maintenant le départ sans argent.
+- Leçon 5, Jacques : la date (43 ou 44) était attribuée aux Actes, qui ne la donnent pas (Actes 12:1-2). Elle est sortie de ce que « racontent » les Actes.
+- Leçon 5, la Cène : « le dernier repas pris avec les Apôtres » devient « le dernier repas de Jésus avec les Apôtres », on ne savait pas qui le prenait.
+- Leçon 13 : « Jésus » répété dans la même phrase, remplacé par « il ».
+- DOUTE de la leçon 14 (Thomas More), tranché : le doute était fondé. More rend sa charge le 16 mai 1532 et refuse le serment le 13 avril 1534 (cours 31/06, lignes 224, 305 et 324 ; cours 80/09, ligne 300). L'exemple le dit maintenant.
+- Le reste est juste et utile, versets vérifiés dans la Chérubin.
+
+COURS : 47/13, ligne 533, « Saint Thomas More, chancelier d'Angleterre, servit loyalement son roi […] Quand le roi exigea de lui un serment » laisse croire qu'il était encore chancelier. Il avait quitté sa charge le 16 mai 1532, et le serment est du 13 avril 1534 (cours 31/06, lignes 224 et 305).

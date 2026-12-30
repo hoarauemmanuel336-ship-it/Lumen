@@ -103,3 +103,13 @@ Source : cours 52/04.txt, lignes 706, 712, 730 et 759.
 
 ## Erreurs trouvées dans les cours
 Aucune erreur de doctrine. Un désaccord de degré dans le cours 52/04 : la leçon (lignes 706 et 712), l'encadré à retenir (ligne 730) et un corrigé (ligne 759) disent « enseignement le plus commun » pour le pécheur endurci, alors que L'essentiel (ligne 737) range les deux cas ensemble sous « l'enseignement commun » : « Selon l'enseignement commun, Dieu donne au pécheur croyant au moins la grâce de prier, et n'abandonne entièrement aucun endurci en cette vie. » Le cours n'a pas été touché.
+
+## Relecture
+
+Les corrections ont été relues dans leur leçon. Corrigé :
+- Leçon 3, tableau : « un péché grave et pleinement voulu, dit mortel » oubliait la connaissance, l'une des trois conditions. Après : « un péché mortel, c'est-à-dire grave, conscient et voulu » (cours 52/03, lignes 1009-1016).
+- Leçon 3, Apollos : la phrase avait perdu « de son travail d'apôtre », et « avait enseigné » restait sans objet. Après : « Paul le dit de son travail d'apôtre à Corinthe, où un autre prédicateur, Apollos, était venu après lui » (Actes 18:27 à 19:1 ; 1 Corinthiens 3:5-6).
+- Leçon 5, Pierre : « on demande à Pierre s'il est des siens » ne suit pas saint Luc, dont le verset est cité : on l'affirme de lui. Après : « on reconnaît en Pierre un de ses disciples, et par trois fois il le nie » (Luc 22:56-60).
+- Leçon 5, la Cène : « son dernier repas avant sa mort » devient « le dernier repas avant sa mort », plus simple.
+
+COURS : 52/04, ligne 737 (L'essentiel), range le pécheur endurci sous « l'enseignement commun », alors que les lignes 706, 712, 730 et 759 disent « l'enseignement le plus commun des théologiens ». Écart de degré d'autorité, sans erreur de doctrine.

@@ -111,3 +111,9 @@ Source : cours 53/07.txt, définition de « Méthodisme ».
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages du cours 53 consultés pour ces corrections (le cours n'a pas été relu en entier).
+
+## Relecture
+Seize corrections relues dans leur leçon ; versets et faits conformes aux cours et à la Chérubin. Trois retouches :
+- Leçon 2, encadré sur le canon 11 : « la grâce qui justifie est seulement la faveur de Dieu », et non toute grâce ; c'est ce que dit le canon (cours 53/01, ligne 645).
+- Leçon 2, la Réforme : « D'autres que lui rompent aussi avec elle » était lourd et le pronom loin de son nom ; devenu « D'autres rompent à leur tour avec Rome. »
+- Leçon 10, les méthodistes : la phrase sur l'origine du méthodisme coupait « D'autres chrétiens ont suivi » de sa suite ; elle est maintenant rattachée au Conseil méthodiste mondial (cours 53/07, lignes 766-776).

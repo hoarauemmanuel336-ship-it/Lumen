@@ -76,3 +76,8 @@ Source : Luc 15:11-22 ; cours 52/03.txt, ligne 1037, et 52/08.txt, ligne 676.
 
 ## Erreurs dans les cours
 Aucune trouvée sur les points vérifiés.
+
+## Relecture
+Dix corrections relues dans leur leçon ; versets et faits conformes aux cours et à la Chérubin. Deux retouches :
+- Leçon 3, « Paul renversé, Zachée qui grimpe » : la correction affirmait que Zachée « a cherché de lui-même », alors que le cours (52/07, lignes 615-617) et l'ancien texte disent « semblent », et que l'Église enseigne le contraire deux lignes plus bas. Le « semblent » est rétabli : « Zachée et le bon larron semblent être venus d'eux-mêmes. L'un cherchait à voir Jésus ; l'autre, un malfaiteur crucifié avec lui, l'a prié : {Luc 23:42|…}. »
+- Leçon 11, exemple du fils prodigue : le retour du fils manquait, et l'on ne voyait pas de quoi son motif est le motif. Ajouté : « Il prend le chemin du retour. » (Luc 15:20).

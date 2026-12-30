@@ -150,3 +150,8 @@ Source : cours 17/13 (« pendant que les fidèles s'avancent pour vénérer la c
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+- Leçon 7, la tentation : « Au début de sa mission, le diable avait déjà tenté Jésus » donnait la mission au diable, et « jette-toi en bas » ne se comprenait pas au désert. La phrase a Jésus pour sujet et nomme le sommet du Temple (Matthieu 4:5-6). Le corrigé de l'exercice 2 reste d'accord avec elle.
+- Leçon 8, « Voici ta mère » : après l'ajout sur l'heure, « Le mot rappelle aussi la première femme » ne disait plus de quel mot il s'agit. Devient « Le mot « Femme » rappelle aussi ».
+- Le reste est juste et utile, versets et faits vérifiés dans la Chérubin et les cours. Aucun doute n'était signalé.

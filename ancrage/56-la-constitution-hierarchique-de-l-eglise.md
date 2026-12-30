@@ -219,3 +219,10 @@ Source : Marc 10:44
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 22 changements ont été lus dans leur leçon. Quatre sont repris, les autres restent. Aucun doute à trancher.
+- Leçon 13, « Comme celui qui sert » : « Le premier d'entre eux sera l'esclave de tous » changeait le verset, qui parle de « celui qui veut être le premier » (Marc 10:44). Corrigé.
+- Leçon 7, exemple d'Écône : la phrase sur la Fraternité séparait « ces ordinations » des ordinations de 1988. Elle passe en tête de l'exemple.
+- Leçon 2, tableau : « née de la séparation de l'Église d'Angleterre » ne disait pas de qui elle s'était séparée. Ajout de Rome.
+- Leçon 3, Pierre devant les chefs du peuple : phrase mal construite (« Arrêté avec Jean…, c'est lui qui répond »), redressée.

@@ -68,3 +68,8 @@ Source : cours 51/08.txt, ligne 743 ; 39/06.txt, ligne 1192 ; 39/01.txt, ligne 1
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+
+Les 9 corrections ont été relues dans leur leçon ; 8 restent telles quelles. Corrigé :
+- Leçon 2, corrigé « Suivre une vie » : dans « on ne les reçoit qu'une fois », « les » pouvait désigner les sept dons, dont parle tout le corrigé, ce qui aurait été faux puisque le pardon les rend. Après : « ces deux sacrements ne se reçoivent qu'une fois » (cours 56/07, ligne 226).

@@ -126,3 +126,11 @@ Source : leçon 10 de cette initiation.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Dix-huit corrections relues dans leur leçon ; versets et faits conformes aux cours et à la Chérubin. Cinq passages retouchés :
+- Leçon 10, les donatistes : après la parabole, « Il ajoute que le sacrement… » désignait le maître du champ ou Jésus, et rien ne disait ce que le champ montre de l'Église. Ajouté : « Il en va de même de l'Église, dit Augustin : justes et pécheurs y sont mêlés jusqu'au jugement. » (cours 54/06, lignes 289-291).
+- Leçon 8, « Des degrés » : la succession des Apôtres était définie comme une charge ; elle est la transmission de cette charge (cours 02/01, ligne 415). Et « que le Christ a voulue » se lisait mal après « le pape, évêque de Rome » : « communion que le Christ a voulue ».
+- Leçon 6, les deux Credo : « Or » et « pour cette raison » brisaient le raisonnement ; le « C'est pourquoi » d'origine est rétabli, avec la présentation du Symbole des Apôtres.
+- Leçon 9, le cardinal Ratzinger : phrase allégée, « signataire de cette lettre et futur pape Benoît XVI ».
+- Leçon 10, la bulle : « un acte solennel, la bulle Unam sanctam », sans définition glissée au milieu du récit.

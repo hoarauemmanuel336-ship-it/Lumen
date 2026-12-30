@@ -129,3 +129,12 @@ Source : Actes 2:34 ; cours 50/08.txt, ligne 127 (« Psaume de David »).
 
 ## Erreurs trouvées dans les cours
 Aucune parmi les passages consultés (les cours n'ont été ouverts que par recherche, sur les points à vérifier).
+
+## Relecture
+Les dix-neuf corrections ont été lues dans leur leçon ; faits et versets contrôlés dans les cours et dans la Chérubin, humaniser passée sur les lignes nouvelles.
+- Leçon 2, Calvin : la phrase empilait six compléments. Coupée en deux : « Ils auraient commencé à Gethsémani, où Jésus pria dans l'angoisse la nuit de son arrestation, et duré jusqu'à la croix. » Source : cours 50/02.txt, lignes 826 et 836.
+- Leçon 4, buisson ardent : « le buisson ardent, un buisson en feu qui ne se consume pas » devient « le buisson ardent, qui brûle sans se consumer ».
+- Leçon 4, envoi des Onze : dans « Il les charge aussi de leur enseigner », « leur » semblait désigner les Onze. Devient « Il les charge aussi d'enseigner tout ce qu'il leur a commandé » (Matthieu 28:20).
+- Leçon 6, Agneau : « L'agneau était offert » ne disait pas où, et « sacrifice » revenait deux fois. Devient « En Israël, on offrait des agneaux à Dieu en sacrifice, et « immolé » veut dire « mis à mort » pour cette offrande. »
+- Leçon 9, quarante jours : « Luc donne aussi ce nombre comme une durée réelle » devient « Pour Luc, c'est aussi une durée réelle » : l'« aussi » porte de nouveau sur la durée, comme dans le texte d'origine.
+- Le reste : rien à corriger.

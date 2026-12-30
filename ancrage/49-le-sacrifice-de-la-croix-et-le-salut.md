@@ -101,3 +101,15 @@ Source : leçon 4 de l'initiation, « À qui la rançon est-elle payée ? ».
 ## Erreurs trouvées dans les cours (non touchés)
 - cours 49/01.txt, lignes 541, 545 et 597 : la mort de Jésus chez saint Jean est placée « la veille du repas pascal ». Preuve : l'agneau est immolé au crépuscule du quatorzième jour et mangé « cette nuit-là » (Exode 12:6-8) ; le matin de la condamnation, les accusateurs veulent encore « pouvoir manger la Pâque » (Jean 18:28). Jésus meurt donc l'après-midi qui précède ce repas, le même jour pour un lecteur d'aujourd'hui.
 - cours 49/03.txt, exercice « Une pénitence de trois Je vous salue Marie » (vers la ligne 97) : l'amie dit « Le prêtre m'a pardonné, puis m'a demandé de dire trois Je vous salue Marie ». L'ordre est inversé : la pénitence est donnée avant l'absolution (cours 99/06.txt, ligne 653 ; 99/01.txt, ligne 933) et accomplie après.
+
+## Relecture
+Les treize corrections ont été lues dans leur leçon ; faits et versets contrôlés dans les cours et dans la Chérubin, humaniser passée sur les lignes nouvelles.
+- Leçon 1, Jean 13:1 : l'enchaînement « De Jésus, saint Jean écrit » sautait du Père à Jésus sans lien. Devient « Jésus aussi les aime. Saint Jean écrit de lui, en ouvrant le récit de la Cène : ».
+- Leçon 1, à retenir, et bilan, « Suivre l'amour » : « l'amour de Jésus jusqu'au bout » était maladroit. La phrase d'origine revient, avec les mots du verset désormais cité : l'amour « jusqu'au bout ».
+- Leçon 8, péché originel : « où naît tout homme », juste après avoir dit que Marie en a été préservée, se contredisait. Devient « Depuis la faute d'Adam, les hommes naissent privés de la grâce : c'est le péché originel. Marie en a été préservée dès sa conception, en vue des mérites de son Fils. »
+- Leçon 9, absolution : la définition coupait l'image de la main et du bâton. Devient « L'eau du baptême n'aurait pas cette force par elle-même, ni l'absolution, la parole par laquelle le prêtre remet les péchés dans la confession. »
+- Leçon 9, Cana : « elle tourne les serviteurs vers lui » devient « elle demande aux serviteurs de s'en remettre à lui ».
+- Leçon 11, Romains 14 : « sans égard pour ceux que cela trouble parce qu'ils croient » était embrouillé et durcissait le texte. Devient « au risque de troubler des frères qui croient certains aliments défendus » ; le mot « frère » est celui du verset et du corrigé.
+- Le reste : rien à corriger.
+COURS : 49/01.txt, lignes 541, 545 et 597 : Jésus y meurt « la veille du repas pascal » selon saint Jean. Le repas se prend le soir même de l'immolation (Exode 12:6-8 ; Jean 18:28 et 19:14) : écrire « l'après-midi qui précède ce repas ». Le même cours dit d'ailleurs qu'il meurt pendant que l'on immole les agneaux.
+COURS : 49/03.txt, exercice « Une pénitence de trois Je vous salue Marie » : l'amie dit avoir été pardonnée, puis avoir reçu sa pénitence. L'ordre du sacrement est inverse : le prêtre propose la pénitence, puis donne l'absolution (cours 99/06.txt, ligne 653 ; 99/01.txt, ligne 933) ; la pénitence s'accomplit ensuite.

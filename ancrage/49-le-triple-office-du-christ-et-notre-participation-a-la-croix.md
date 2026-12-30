@@ -128,3 +128,9 @@ Source : cours 49/10.txt, ligne 929.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les dix-neuf corrections ont été lues dans leur leçon ; faits et versets contrôlés dans les cours et dans la Chérubin, humaniser passée sur les lignes nouvelles.
+- Leçon 5, laïcs : « ni évêques, prêtres ou diacres, ni religieux ou religieuses » était lourd. Devient « ni évêques, ni prêtres, ni diacres, ni religieux ».
+- Leçon 6, Immaculée Conception : « préservée du péché originel » ne disait pas depuis quand, ce qui est l'objet même du dogme, et le péché originel n'est expliqué nulle part dans l'initiation. Devient « préservée dès le premier instant de sa vie du péché originel, hérité d'Adam (1854) ». Source : cours 49/04.txt, ligne 252.
+- Le reste : rien à corriger.

@@ -74,3 +74,11 @@ Source : cours 59/07.txt, l. 943 ; 83/07.txt, l. 908 ; 03/08.txt, l. 39 (les hum
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (recherches ciblées ; les cours n'ont pas été relus en entier).
+
+
+## Relecture
+- Leçon 6, encadré « vérifie » : « en son temps » pouvait se rapporter à l'Église ou à 1854. Devenu « L'Église l'a défini en 1854 ; au temps de saint Thomas, la question était encore libre. »
+- Leçon 7, réformés : phrase allégée (« Les réformés, protestants héritiers de Calvin, »).
+- Leçon 9, Articles de Smalkalde : Luther les a rédigés fin 1536, en vue du concile convoqué par Paul III, et ils ont été présentés en 1537 aux princes (cours 59/07, lignes 75 à 77). « que Luther écrivit pour une assemblée » devient « rédigés par Luther et présentés en 1537 à une assemblée de princes protestants ».
+- Leçon 9, Érasme : « L'humaniste » retiré, c'était un nouveau mot non expliqué ; « un savant resté catholique » suffit.
+- Les six autres corrections : justes et utiles, rien à corriger. Aucun DOUTE à trancher.

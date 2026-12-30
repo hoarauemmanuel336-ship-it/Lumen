@@ -317,3 +317,13 @@ Source : cours 55/02, ligne 1034 ; cours 105/08, ligne 63 (définition commune a
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+Les 21 changements ont été lus dans leur leçon. Six sont repris, les autres restent. Aucun doute à trancher.
+- Leçon 3, les marques de la Réforme : « les luthériens et les réformés, héritiers de Calvin » pouvait faire des luthériens des héritiers de Calvin. La précision passe entre parenthèses, « chacun » rend le désaccord entre luthériens et réformés, que l'ancien texte disait, et « Tradition » prend la majuscule, comme dans le cours (55/01, ligne 522).
+- Leçon 6, exemple de 1801 : la correction avait perdu « unis à Pie VII ». C'est pourtant ce qui fait le schisme, défini juste au-dessus comme le refus de la communion avec ceux qui sont soumis au pape. Rétabli : « pourtant unis au pape » (55/02, ligne 857).
+- Leçon 6, carte « La Réforme » : « un bien spirituel » est rétabli, et la peine devient celle « qui reste due », pour qu'on ne croie pas le pardon annulé (53/01 : peine temporelle, faute déjà pardonnée).
+- Leçon 9, « Attention » : le texte plaçait les lois et l'approbation d'Augustin après la conférence de 411. Or Augustin explique son changement d'avis dès 408, devant l'effet des lois impériales. L'ordre des faits est corrigé.
+- Leçon 10, ouverture : « descend sur eux » précédait le mot « disciples » ; phrase remise dans l'ordre.
+- Leçon 18, justification : « Ils » ne renvoyait plus à rien de proche ; remplacé par « Les signataires ».
+COURS : 55/03, « La fin du schisme et la question de la contrainte » : la conférence de 411, puis « des lois impériales les frappent », puis Augustin « a fini par approuver » : l'ordre laisse croire que l'approbation vient après 411. La lettre 93 d'Augustin, datée de 408, dit déjà (sections 16 et 17) qu'il a changé d'avis en voyant l'effet des lois impériales (newadvent.org/fathers/1102093.htm).

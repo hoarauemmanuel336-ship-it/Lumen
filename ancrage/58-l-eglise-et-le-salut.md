@@ -92,3 +92,11 @@ Source : cours 101/03.txt, ligne 650
 Aucune trouvée dans les passages ouverts.
 
 Note : pendant les recherches, j'ai arrêté par leur nom des commandes `ugrep` restées bloquées ; si un autre agent cherchait au même moment avec `ugrep`, sa recherche a pu être coupée et serait à relancer.
+
+
+## Relecture
+- Leçon 2, Cana : la correction avait fait disparaître l'intercession de Marie, qui est ce dont elle est le modèle ici, et disait « dit » deux fois. Rétabli : « Marie intercède auprès de son Fils : » suivi de Jean 2:3, qui expose le besoin.
+- Leçon 2, indulgences : l'explication, glissée entre virgules, se confondait avec l'énumération qui suit. Mise entre parenthèses, avec « par l'Église » et « la peine qui reste due » (cours 105/06, ligne 1026 ; Catéchisme, n. 1471).
+- Leçon 3, « communautés protestantes, nées de la Réforme » : la formule d'origine couvrait toutes les communautés nées de la Réforme, celle-ci semblait n'en garder que les protestants. Devenu « Les communautés nées de la Réforme protestante, au XVIe siècle ».
+- Leçon 7, Pentecôte : « sa parole » pouvait renvoyer à Jésus ou à Dieu. Devenu « cette annonce ».
+- Les neuf autres corrections : justes et utiles, rien à corriger. Aucun DOUTE à trancher.

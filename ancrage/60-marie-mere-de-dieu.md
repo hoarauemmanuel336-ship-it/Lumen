@@ -136,3 +136,8 @@ Source : Matthieu 27:56 et 28:1 ; Marc 15:40 ; cours 60/05.txt, l. 23 et 317.
 
 ## Erreurs trouvées dans les cours
 Aucune, dans les passages des cours consultés pour ces points (les cours n'ont pas été relus en entier).
+
+
+## Relecture
+- Leçon 1, encadré sur les figures, Esther : « une fois sauvés » était faux. Le massacre a lieu le jour même où les Juifs devaient être exterminés, et l'édit du roi les autorise à défendre leur vie (Esther 8:11 ; 9:1-2 ; 9:5 ; 9:16). Devenu « où les Juifs, que le roi autorise à se défendre, massacrent ceux qui voulaient leur perte ».
+- Les dix-neuf autres corrections : justes et utiles, rien à corriger. Aucun DOUTE à trancher.

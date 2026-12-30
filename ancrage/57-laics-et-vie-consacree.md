@@ -228,3 +228,11 @@ Source : cours 57/06 (« Leur prière est d'abord l'oraison personnelle »)
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages consultés (le cours 57 n'a pas été relu en entier).
+
+## Relecture
+Les 23 changements ont été lus dans leur leçon. Cinq sont repris, les autres restent. Aucun doute à trancher.
+- Leçon 14, mère Teresa : « le pain consacré où le Christ est présent » pouvait faire croire que le pain demeure après la consécration. Remplacé par « devant le Christ présent dans l'hostie consacrée » (57/06, ligne 1219 ; 94/03, ligne 306).
+- Leçon 12, Cantique des cantiques : « les premiers auteurs chrétiens » disait trop ; le cours parle des Pères (12/08, ligne 866). Remplacé par « les auteurs chrétiens des premiers siècles ».
+- Leçon 14, patrimoine d'un institut : la phrase coupait les deux mouvements demandés par le Concile du charisme qui leur sert de critère. Déplacée à la fin du paragraphe, après les exemples, sans changement de texte.
+- Leçon 2, carte « Les ministres ordonnés » : l'explication de « moniales » se lisait comme un troisième élément de la liste. Mise entre parenthèses.
+- Leçon 14, Légionnaires du Christ : tournure allégée (« l'institut des Légionnaires du Christ »).
