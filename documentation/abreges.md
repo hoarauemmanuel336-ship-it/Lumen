@@ -8,13 +8,35 @@ Elles se sont d'abord appelées « abrégés » ; le nom d'« Initiation » est 
 
 - **Le format des cours, tel quel** (Emmanuel : « ça doit avoir le format des cours normal ») : la skill cours-html et son moteur, avec l'ouverture, les leçons, leurs encadrés, L'essentiel, les mots clés, les exercices corrigés, l'autoévaluation, le bilan, les fiches et le glossaire.
 - **Pas de figure sur mesure** : les cours n'en ont presque jamais. Un tableau, des cartes, une liste ou des repères suffisent ; une zone libre ne sert que si une idée ne se comprend pas autrement.
-- **Aucune limite de longueur**, ni nombre de mots, ni nombre de leçons ou d'exercices (Emmanuel, deux fois : « ce n'est pas notre façon de faire »). La matière décide. Une initiation traite moins de sujets que les cours, mais elle explique chacun aussi bien.
+- **Aucune limite de longueur**, ni nombre de mots, ni nombre de leçons ou d'exercices (Emmanuel, deux fois : « ce n'est pas notre façon de faire »). La matière décide. Une initiation traite moins de sujets que les cours, mais elle explique chacun aussi bien. Un repère pour la refonte commencée le 30 décembre 2026, et non un compte : autour du double de la première version, les récits et les idées centrales gardant toute leur place (choix d'Emmanuel, devant neuf modèles jugés trop longs pour une vue d'ensemble).
 - **On comprend du premier coup**, sans rien savoir du sujet : une idée par phrase, chaque maillon du raisonnement, on sait toujours qui parle, chaque mot technique et chaque nom est présenté, chaque verset dit ce qu'il montre. Dans une controverse : la position et sa raison, ce qu'on accorde, la distinction, le texte qui la porte. Le ton est celui des cours (Emmanuel : « il faut garder le ton et le style des cours normaux »).
 - **Rien d'important ne manque** : ce que montre le diagramme de la paire et l'enseignement central de chacun de ses cours s'y trouvent.
 - **Ce qu'elle garde** : les grandes lignes, les définitions, les versets clés, ce qui relie les idées, les difficultés que tout lecteur rencontre. **Ce qu'elle laisse aux cours** : l'histoire détaillée d'une question, les débats de spécialistes, les cas secondaires.
 - **Les leçons suivent la matière de la paire**, et non la liste des cours : plusieurs cours se fondent en une leçon.
 - **Chaque objectif a son exercice et son « Je sais… »**, puis quelques exercices de bilan croisent les leçons.
-- **Un encadré, un exemple ou un exercice s'appuie sur ce que la leçon a déjà raconté** (Emmanuel, devant un encadré sur les nourrissons des Amalécites : « je crois que le texte n'en parle pas »). Le récit, le personnage, le mot ou l'objection dont il parle est présenté avant lui, ou par lui. En tirant une initiation des cours, on reprend aussi ce qui préparait l'encadré. Le relecteur lit comme quelqu'un qui ne connaît que ce qui précède.
+
+## Écrire pour celui qui ne sait rien : les trous
+
+Emmanuel, en lisant l'initiation « La royauté » : « on s'y perd si on n'a pas déjà lu la Bible, il y a des trous […] même si ça reste un peu désagréable à lire ». Le défaut vaut pour tous les genres : en tirant une initiation des cours, on garde les conclusions et on perd le chemin. Le lecteur reçoit le commentaire d'une chose qu'on ne lui a pas montrée. La mesure est simple : quelqu'un qui n'a jamais ouvert la Bible lit la leçon une fois, et **peut la redire à un autre avec ses mots**.
+
+- **Montrer la chose avant de l'expliquer** : le récit avant sa leçon, le texte avant son commentaire, le geste avant son sens, la question avant la réponse, le cas avant la règle.
+- **L'idée centrale reçoit toute la place qu'il lui faut**, pas à pas ; une leçon trop chargée se partage.
+- **Le fil tient** : une personne entre avec qui elle est, un lieu avec où il se trouve, un mot nouveau avec son sens ; ce qui est annoncé trouve sa suite, ce qui est raconté a un début et une fin.
+- **Une prose liée, qui se lit avec plaisir**, sans rien inventer ; un cas imaginé s'annonce comme tel.
+- **Pour rester court, on retire des choses entières** (second exemple, épisode sans suite, débat de spécialistes), et l'on recoud. On ne tasse jamais les phrases. Une condition de doctrine, un degré de certitude, ce que montre le diagramme et une parole qui protège une personne blessée restent.
+
+Chaque genre a son modèle, car on ne raconte pas comme on raisonne (Emmanuel : « ce n'est pas les mêmes genres de cours ») : raconter une histoire, faire lire un texte de la Bible, rencontrer un Père de l'Église, comprendre une vérité de foi, suivre un raisonnement, juger un acte, assister à une célébration, comprendre une règle de l'Église, répondre à une objection. Les neuf leçons modèles et leurs principes sont sur la branche `travail/initiations` (`modeles/`), avec la consigne d'écriture (`REFONTE.md`) et celle de relecture (`RELIREREFONTE.md`).
+
+## Les encadrés, les exemples et les exercices
+
+Emmanuel, devant un encadré « Attention » sur l'ordre de tuer les nourrissons amalécites, que la leçon n'avait pas raconté : « je crois que le texte n'en parle pas ».
+
+- **Un encadré, un exemple ou un exercice s'appuie sur ce que la leçon a déjà raconté**, ou présente lui-même ce dont il parle, assez pour qu'on sache d'où cela vient. En tirant une initiation des cours, on reprend aussi ce qui préparait l'encadré.
+- **« Attention »** prévient d'une méprise que le lecteur risque de faire à cet endroit, juste après le passage qui peut la causer : la méprise, ce qui est vrai, pourquoi. S'il faut une page, c'est une partie de la leçon.
+- **« Exemple »** illustre l'idée qui le précède. **« Définition »** vient au premier emploi du mot. **« Vérifiez »** porte sur ce qui vient d'être lu, et sa réponse montre le chemin. **« À retenir »** dit une fois l'idée de la leçon.
+- Un encadré attend la fin d'une étape : il ne coupe ni un récit ni un raisonnement. Il ne répète pas le paragraphe voisin, et ne dit rien de plus dur ni de plus vague que lui.
+- Tout ce qu'il faut pour répondre à un exercice a été enseigné, et le corrigé explique.
+- Le relecteur lit comme quelqu'un qui ne connaît que ce qui précède.
 
 ## Où elles vivent
 
@@ -60,4 +82,4 @@ L'outil de recherche résume les pages : une citation ne s'appuie jamais sur lui
 
 ## Où elles en sont
 
-Les 173 initiations du parcours sont écrites, relues et passées par humaniser. Une paire nouvelle demande la sienne. Les corrections des cours et des diagrammes trouvées en les écrivant, et les textes récents de Rome qui restent à y faire entrer, sont dans `cours-a-corriger.md`.
+Les 173 initiations du parcours sont en ligne, relues et passées par humaniser. Leur refonte pour le lecteur qui ne sait rien est en cours depuis le 30 décembre 2026 sur la branche `travail/initiations`, dont `REPRISE.md` dit l'avancement et comment finir ; tout partira en ligne en une fois, sur l'accord d'Emmanuel. Une paire nouvelle demande la sienne. Les corrections des cours et des diagrammes trouvées en les écrivant, et les textes récents de Rome qui restent à y faire entrer, sont dans `cours-a-corriger.md`.
