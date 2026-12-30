@@ -53,3 +53,54 @@ Corps des leçons : 13 545 mots en 11 leçons, 20 510 mots en 16 leçons (x 1,51
 
 ## Erreurs trouvées
 Aucune relevée dans les cours ni dans le diagramme. Les cours ont été lus pour les passages dont la refonte se sert, et non contrôlés phrase par phrase.
+
+## Relecture
+
+### Ma redite de chaque leçon
+1. Est saint ce qui appartient à Dieu, et le baptême nous fait lui appartenir. « Parfait » veut dire arrivé à son but : aimer sans exclure personne. La mère et la carmélite ont le même appel ; les vœux aident à aimer, et la sainteté se mesure à l'amour.
+2. La vie reçue se nourrit, se blesse et se guérit ; Dieu fait le premier pas, et nous agissons avec lui. Le pharisien compte ses efforts, le collecteur d'impôts s'appuie sur la pitié de Dieu. Ni la volonté seule, ni le savoir, ni l'élite : un saint se reconnaît à l'amour des petits.
+3. Ignace, blessé, lit des vies de saints et se demande pourquoi il ne ferait pas comme eux. L'Église reconnaît un saint, elle ne le fabrique pas. Lui demander de prier pour nous n'ôte rien au Christ, seul médiateur.
+4. Claire se convertit, retombe, perd ses douceurs, apprend à aimer comme le Christ, puis veut ce que Dieu veut. Pierre passe de la confiance en lui-même à la confiance en Jésus. La carte aide à comprendre une épreuve, et sert mal à se classer.
+5. La prière va des mots à la réflexion, puis à un regard, comme entre vieux amis. Jusque-là on rame ; ensuite le vent se lève, et lui seul vient de Dieu. En l'attendant, on continue de prier.
+6. Une technique donne un état, la prière attend quelqu'un. Moïse voit de moins en moins en s'approchant, parce que la lumière est trop forte. À Milan, Augustin monte seul et retombe ; à Ostie, avec sa mère, il reçoit.
+7. Jésus reprend l'agitation de Marthe, et non son service. Il faut être la vasque qui déborde, et non le canal. Tous sont appelés à l'union avec le Christ ; la place de la contemplation infuse est discutée.
+8. Jean s'évade de nuit et en fait un poème d'amour. Il fait nuit parce qu'on quitte, parce qu'on croit sans voir, parce que Dieu éblouit. L'âme renonce à l'attachement et garde la chose ; Dieu fait le reste.
+9. Une mère sèvre son enfant pour qu'il marche : Dieu retire les douceurs, et nourrit mieux. Trois signes réunis écartent les autres causes. On continue de prier, simplement, avec un guide.
+10. On s'appuyait sur ses idées, ses souvenirs, ses projets ; la foi, l'espérance et la charité en libèrent. Le feu noircit la bûche, puis l'embrase. Au bout, la vitre laisse passer tout le soleil, et reste une vitre.
+11. Marie est sans doute malade, et « tiens bon » est un conseil dangereux. Dans la nuit la peine porte sur Dieu, dans la dépression sur toute la vie. Dieu nourrit Élie avant de lui parler ; devant une pensée de mort, on agit tout de suite.
+12. L'âme est un château, Dieu est au centre, on entre en priant. On se connaît en regardant Dieu, on combat, on met sa vie en ordre. Il reste à se donner sans compter.
+13. Un bassin se remplit par des conduits, l'autre par la source. Le ver tisse, Dieu fait le papillon. L'union à la volonté de Dieu est offerte à tous, et se voit à l'amour du prochain.
+14. Les cierges se séparent, la pluie reste dans la rivière. Au sommet, l'âme a la paix au fond et le travail à la surface. Marthe et Marie vont ensemble.
+15. Caïphe prophétise en faisant condamner Jésus : un prodige ne prouve pas la sainteté. Il y a trois façons de voir, et une vraie parole de Dieu laisse la paix. On ne désire pas ces grâces, on ne les méprise pas.
+16. On cherche l'homme, puis le démon, puis Dieu. Bernadette refuse l'argent, n'ajoute rien, et les fruits durent. « Rien ne s'y oppose » ne dit pas que la Vierge est apparue, et personne n'est obligé d'y croire.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « apôtre » et « Évangile » arrivaient sans explication. Pierre, Paul, Matthieu et Luc sont maintenant présentés.
+- 2 : le sacrement de pénitence rendait la grâce à qui avoue ; le regret, qui en est une condition, manquait.
+- 3 : François d'Assise est situé (Italie, début du XIIIe siècle).
+- 4 et 6 : deux parties s'ouvraient sur « Elle l'était » et « Il y en a une », qui répondaient à une phrase placée avant le titre. Les phrases tiennent seules.
+- 5 : le diagramme donne à chaque voie sa prière, et l'ancien tableau aussi ; cela avait disparu. Trois phrases le disent, après l'oraison de simplicité.
+- 8 : « il descend le long du mur » pouvait se rapporter aux frères de Jean.
+- 9 : le titre « Le sevrage » ne disait rien dans le sommaire. Il redevient « La nuit des sens », en regard de « La nuit de l'esprit ».
+- 9 et 10 : le bilan demande de rapprocher les nuits et les trois voies, ce que les leçons n'enseignaient plus. Chacune dit maintenant quel passage elle fait franchir ; la leçon 4 entre dans les prérequis de la 9.
+- 10 : « L'amour a grandi en elle au point que le sien lui paraît misérable » se comprenait mal. Les trois facultés sont nommées avant d'être reprises une à une.
+- 12 : l'état de grâce des premières demeures est remis (ancienne version et diagramme). Le corrigé disait que Thérèse « ne discuterait pas ses raisons » : la leçon l'enseigne maintenant (cours 96/05, ligne 526).
+- 15 : « prophétiser » est expliqué au premier emploi.
+- 16 : la Vierge Marie est présentée ; le titre de promoteur de la foi, que montre le diagramme, est remis.
+
+### Points « À relire de près », tranchés
+- Leçon 11, « poser la question ne donne pas l'idée » : gardé. Le document de prévention de l'université de Montpellier, relu, dit exactement cela, et donne le 3114 ouvert jour et nuit.
+- Leçon 11, Thérèse et la mélancolie : elle demande la bonté « mais aussi » la fermeté (cours 96/06, ligne 1199). Je laisse la bonté seule : la fermeté, sans le contexte de ses couvents, pourrait blesser un lecteur malade, et la phrase reste vraie.
+- Leçon 16, la phrase sur la victime d'abus : gardée.
+- Leçon 3, Ignace : le cours (96/01, ligne 1229) donne Pampelune, les romans demandés et les livres trouvés au château. Que ce soit celui de sa famille n'est pas dans le cours ; je ne l'ai pas revérifié.
+- Leçon 4, la Pentecôte : gardée, attribuée à Garrigou-Lagrange comme dans le diagramme.
+- Leçon 7, Grégoire : fidèle au cours (96/03, lignes 353, 356 et 398).
+- Leçon 14, les volets : gardés, l'image n'est pas prêtée à Thérèse.
+- Seize leçons : gardées. Elles se lisent en cinq groupes (la sainteté, les trois voies et la prière, les nuits, le château, les phénomènes). J'ai pesé la réunion de 13 et 14, et celle de 8 et 9 : chacune ferait une leçon de plus de 2 000 mots avec deux vraies questions.
+- Longueur : 1,5 fois l'ancienne. Rien ne m'a manqué qui demanderait davantage.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux restent plus difficiles : la 10, parce que les trois vertus et les trois facultés demandent une seconde lecture avant la bûche ; et la 4, la plus longue, où Claire, Pierre et les Apôtres se succèdent, même si Claire tient le fil. Dans la 7, le désaccord entre les deux théologiens est la partie la moins facile à redire ; la réponse donnée à la femme inquiète suffit au lecteur pressé.
+
+### Erreurs dans les cours et le diagramme
+Aucune trouvée. Les cours ont été consultés pour les faits nouveaux de la refonte, sans être relus en entier ; le diagramme a été lu en entier.
