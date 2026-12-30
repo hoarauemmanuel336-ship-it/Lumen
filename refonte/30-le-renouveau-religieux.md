@@ -89,3 +89,77 @@ leçons 14 -> 29 ; corps 19992 -> 34575 mots (x 1.73)
 
 ## Erreurs trouvées
 Aucune erreur relevée dans les cours ni dans le diagramme.
+
+## Relecture
+Lue d'abord seule, dans l'ordre, puis comparée à l'ancienne version, au diagramme entier et aux cours (recherche des faits nouveaux dans `cours/30/01` à `15`).
+
+### Ma redite de chaque leçon
+1. Des moines quittent des abbayes où l'on prie bien, parce qu'on y est riche. Robert fonde Cîteaux, Bruno la Chartreuse, Norbert Prémontré. Ils demandent la permission, et Robert revient quand on le lui ordonne.
+2. À Cîteaux, on cultive soi-même, on prie dans des églises nues, et une charte unit les abbayes sans argent. Ce travail finit par les enrichir. L'ordre revit chaque fois qu'il revient à son début.
+3. Bernard entraîne trente hommes à Cîteaux et enseigne qu'on aime Dieu sans mesure. En 1130, deux papes sont élus, et il rallie l'Europe à l'un d'eux. Il rappelle ensuite à un autre pape que commander est servir.
+4. Bernard admire les Templiers et pose une limite à la violence, avec des mots dangereux. Il sauve des Juifs à Mayence, après avoir usé d'un préjugé contre Anaclet. Un saint a aimé, il n'a pas eu raison en tout.
+5. François, fils de marchand, change auprès des lépreux et rend tout à son père. Il veut vivre l'Évangile à la lettre et demande l'accord du pape. Sa Règle est confirmée en 1223.
+6. Si personne ne donne rien, le moine a ses champs et le frère n'a rien. Claire veut cette vie pour des femmes cloîtrées. Elle l'obtient à force de la demander.
+7. Dominique convainc un cathare en une nuit, et comprend qu'il faut prêcher à pied. Son ordre étudie pour savoir répondre. Il contemple, puis il transmet.
+8. On reproche aux frères de mendier, et ils répondent que prêcher est un travail. Les franciscains se divisent : se servir sans posséder, est-ce être pauvre ? Le pape condamne la désobéissance et une thèse sur le Christ, et garde la pauvreté.
+9. Quatre ordres mendiants demeurent. Un marchand marié entre dans le tiers-ordre et garde sa famille. La même sainteté est demandée à tous.
+10. Abélard apprend à accorder des textes opposés. Bernard craint qu'on fasse de la foi une opinion, et des phrases sont condamnées à Sens. L'Église garde la méthode et l'avertissement.
+11. L'université est une corporation, et le pape la protège. On lit, on questionne, on dispute. Thomas commence par l'objection, car la foi et la raison viennent du même Dieu.
+12. Aristote arrive avec trois idées contraires à la foi. Paris l'interdit, puis le trie. Thomas répond par la raison : c'est cet homme-ci qui pense.
+13. Des maîtres démontrent le contraire de ce qu'ils croient. Thomas répond qu'une chose ne peut être vraie et fausse à la fois. Un évêque condamne en 1277, un concile définit en 1513.
+14. Thomas laisse sa Somme, qui lui paraît de la paille. Bonaventure dit que savoir sans aimer manque le but. Duns Scot montre que Marie a été sauvée en étant préservée.
+15. Les cathares demandent d'où vient le mal, et répondent que le monde visible n'est pas de Dieu. Tout en découle : le corps, le mariage, le Christ sans chair. On les suit parce que leur vie est pauvre.
+16. Dieu a trouvé sa création bonne, et son Fils a pris un corps. Le mal est un manque, comme un trou dans un mur. Dieu est venu le combattre dans notre chair.
+17. Valdès donne tout, prêche, et refuse de se taire. L'Église demande que celui qui parle en son nom soit envoyé. Les uns reviennent, les autres deviennent protestants.
+18. Joachim attend un troisième âge, celui de l'Esprit. Des disciples annoncent un nouvel Évangile. En Jésus, Dieu a tout dit, et l'Esprit est déjà donné.
+19. Après soixante ans de parole, un légat est tué et le pape appelle à la guerre. Béziers est massacrée, le pays conquis, Montségur brûle. Le courage ne prouve pas la doctrine, et l'erreur ne justifie pas le feu.
+20. L'Église n'avait d'abord que l'avertissement et l'exclusion. Amende, exil, foule, loi de l'empereur : on arrive au bûcher par petits pas. Martin, Ambroise et Wazon disaient non.
+21. Le juge cherche lui-même la vérité, ce qui est un progrès. Mais l'accusée ignore qui l'accuse et peut être torturée. Elle porte des croix jaunes ; l'obstiné et le relaps vont au feu.
+22. Les Anglais font juger Jeanne par un évêque de leur parti. Elle abjure, reprend l'habit d'homme, et on la brûle. Un autre tribunal d'Église annule tout vingt-cinq ans après.
+23. Il y a trois Inquisitions. Il n'y a eu ni des millions de morts, ni quelques dizaines. L'Église garde la foi et a demandé pardon pour la force.
+24. Les béguines se donnent à Dieu en ville, sans vœux. La mystique est l'union à Dieu, offerte à tous. Hadewijch dit qu'on y va par la vie humaine et la croix du Christ.
+25. Marguerite écrit que l'âme prend congé des Vertus ; la phrase a deux sens. On brûle le livre, puis la femme. L'amour accomplit la Loi, il n'en dispense pas.
+26. Eckhart veut qu'on aime Dieu pour lui-même, sans tenir à rien, pas même à son idée de Dieu. Le détachement sert à servir. Marthe et la soupe du malade le montrent.
+27. Le Christ veut naître en nous. Il est Fils par nature, nous le devenons par grâce. Le pape condamne vingt-huit phrases, non l'homme.
+28. Tauler dit la même chose par deux abîmes, et l'offre au cordonnier. Suso défend son maître et passe par la croix. La piété de la croix a eu ses excès pendant la peste.
+29. Ruusbroec suit un seul mouvement en trois vies, et l'âme y reste une créature. Le vrai repos se reconnaît à ses fruits. L'Imitation met tout cela à la portée de chacun.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : l'encadré « Vérifiez » demandait si saint Bernard a fondé Cîteaux « d'après ce que vous venez de lire », alors que Bernard n'avait pas paru. Il passe en 3, juste après la fondation de Clairvaux.
+- 2 : Bernard, abbé en 1125, redevenait sans prévenir un jeune homme en 1113. Raccord ajouté.
+- 4 : « massacré des centaines de foyers juifs » devient « des bandes de croisés avaient tué des centaines de familles juives » (cours 30/03, l. 216).
+- 5 : « ses dernières années » commençait en 1219, avant la Règle de 1223 qu'on venait de lire. Raccord ajouté.
+- 6 : l'ouverture donnait à la lettre de 1253 le contenu du privilège de 1228. Elle approuve la règle de Claire. « Elle meurt peu après » remplace « deux jours après », qui est l'écart entre la date de la bulle et la mort.
+- 8 : les conventuels sont nommés (diagramme).
+- 10 : remis la condamnation de Soissons, en 1121, et l'image des nains sur les épaules de géants (diagramme, ancienne version).
+- 14 : la date de la mort de Thomas est dite, au lieu de « cette même année 1274 » que rien n'annonçait.
+- 15 : la scène du début s'annonce comme imaginée ; l'origine bulgare de la doctrine est remise en deux phrases (diagramme).
+- 16 : « Personne n'a péché pour qu'il tombe malade. Le Catéchisme le reconnaît » prêtait au n. 310 une phrase qu'il ne dit pas. Il répond sur les maux que personne n'a commis.
+- 18 : « Il ne savait pas qu'il l'avait déjà » prêtait une ignorance à Joachim. Récrit.
+- 19 : « L'histoire n'en garde rien » était faux pour le trésor : des témoins en parlent, sans doute l'argent de la communauté (cours 30/07, l. 653). Précisé.
+- 21, 23 : les numéros 2297 et 2298 du Catéchisme et le nom de la déclaration du concile sont remis.
+- 22 : « une martyre les gênerait plus qu'une vivante » est un motif que le cours ne donne pas. Remplacé par celui qu'il donne.
+- 25 : « Personne ne l'a écoutée assez longtemps » était un jugement. Remplacé par les faits ; ajouté que, dans le livre, les Vertus obéissent désormais à l'Âme (cours 30/08, l. 233), ce qui appuie la lecture juste.
+- 28 : le <i>Stabat Mater</i> est nommé, et Suso est dit bienheureux.
+- 29 : la leçon 24 s'ajoute aux prérequis.
+- Humaniser : huit retouches (injonctions au lecteur, chutes, phrases hachées).
+
+### Découpage et mesure
+**29 leçons, gardées.** Paires pesées : 3 et 4, 12 et 13, 21 et 22, 26 et 27. Chacune porte deux vraies questions, et une réunion donnerait 2 050 à 2 400 mots de corps, quand la plus longue leçon en a 1 700. L'introduction range les leçons en six groupes, ce qui aide à embrasser le sommaire. S'il fallait réduire, 26 et 27 (Eckhart) se réuniraient le plus facilement. Longueur : x 1.74.
+
+### Points « À relire de près », tranchés
+- 3 : l'acceptation paisible est donnée comme enseignement commun : gardé.
+- 8 : la condamnation de 1323 suit le cours et le diagramme : gardé.
+- 14 : l'Immaculée Conception est dite avec ses conditions : gardé.
+- 16 : corrigé, voir plus haut ; la mort entrée par le péché est gardée.
+- 20 et 21 : la limite d'Augustin et la part de l'Église sont dites sans excuse ni excès : gardé.
+- 25 : l'exception de Marie est limitée « aux hommes et aux femmes », le Christ n'étant pas en cause : gardé.
+- 27 : les bornes de l'adoption et « telles qu'elles sonnent » sont justes : gardé.
+- 29 : la distinction entre l'amour et l'être est tenue partout : gardé.
+- Les images ajoutées servent toutes et ne trompent pas ; les cas imaginés sont annoncés.
+
+### Erreurs dans les cours ou le diagramme
+Aucune.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : elles partent d'une scène, et la question du début reçoit sa réponse. Restent plus difficiles la 8 (deux querelles et quatre papes ; on retient mieux le livre de bibliothèque que la thèse de 1323), la 14 (trois maîtres, dont on retient surtout la paille et le trou), et la 29 (cinq noms, et les trois vies se redisent moins bien que le vrai et le faux repos). La 12 demande de l'attention pour l'intelligence unique, mais la réponse de Thomas se redit.
