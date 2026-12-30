@@ -1,12 +1,12 @@
 # Corrections des audios d'Étude à faire
 
-La relecture des cours, terminée le 26 décembre 2026, a relevé 52 phrases à reprendre dans les audios des vues d'ensemble ; deux autres viennent des audios des thèmes 11 et 12, comparés le même jour aux cours corrigés, et quatre de l'audio « La conquête et les Juges », relu avec son initiation le 28 décembre, et soixante-quatre autres ont été relevées en écrivant et en relisant toutes les initiations, et une dernière le 28 décembre au soir. Elles attendent qu'Emmanuel décide de s'occuper des voix : rien ne se génère dans ElevenLabs avant son accord.
+La relecture des cours, terminée le 26 décembre 2026, a relevé 52 phrases à reprendre dans les audios des vues d'ensemble ; deux autres viennent des audios des thèmes 11 et 12, comparés le même jour aux cours corrigés, et quatre de l'audio « La conquête et les Juges », relu avec son initiation le 28 décembre, et soixante-quatre autres ont été relevées en écrivant et en relisant toutes les initiations, une dernière le 28 décembre au soir, et deux pendant la refonte des initiations, le 30 décembre. Elles attendent qu'Emmanuel décide de s'occuper des voix : rien ne se génère dans ElevenLabs avant son accord.
 
 Chaque phrase « Aujourd'hui » se trouve telle quelle dans `contenu/audios-textes/`. Une phrase de la première liste se corrige dans le texte **et** dans la voix (`documentation/diagrammes-videos.md`, « Un passage régénéré ») ; une phrase de la seconde se dit pareil et ne se corrige que dans le texte affiché. Une ligne se coche quand le texte et, s'il le faut, la voix sont en ligne ; le fichier disparaît quand tout est coché.
 
 Au même moment, les textes des audios s'accordent à la règle de `documentation/cours.md`, « Les mots écrits comme dans la Chérubin » (l'Alliance, la Loi, les Apôtres) : la voix n'y change rien.
 
-## À corriger dans le texte et dans la voix (68)
+## À corriger dans le texte et dans la voix (70)
 
 ### `15-la-conquete-et-les-juges.txt`
 
@@ -70,6 +70,10 @@ Au même moment, les textes des audios s'accordent à la règle de `documentatio
   - Raison : Les évangiles disent que les femmes trouvent le tombeau déjà ouvert à l’aube, non que Jésus ressuscite à cette heure. Personne n’a vu ce moment, et l’Église dit que cette nuit seule en a connu l’heure.
 
 ### `19-les-epitres-aux-corinthiens.txt`
+
+- [ ] Aujourd'hui : et il en revient humilié : quelqu’un de la communauté l’a offensé.
+  - Corrigé : et il en revient humilié. Au cours de cette crise, quelqu’un de la communauté l’offense gravement, lui ou l’un de ses envoyés.
+  - Raison : Le cours dit « Paul, ou l’un de ses envoyés », et le récit ne place pas l’offense pendant la visite. Le diagramme est corrigé.
 
 - [ ] Aujourd'hui : n’auront pas en héritage le Royaume de Dieu ;
   - Corrigé : n’auront pas en héritage le règne de Dieu ;
@@ -154,6 +158,10 @@ Au même moment, les textes des audios s'accordent à la règle de `documentatio
   - Raison : Même point.
 
 ### `47-les-paraboles-et-les-miracles.txt`
+
+- [ ] Aujourd'hui : devant sa porte un pauvre, nommé Lazare, meurt de faim.
+  - Corrigé : devant sa porte gît un pauvre, nommé Lazare, affamé et couvert de plaies.
+  - Raison : Luc 16:20-22 dit sa faim, puis sa mort, sans donner l’une pour cause de l’autre. Le diagramme est corrigé.
 
 - [ ] Aujourd'hui : Et le mort sort, car il est vraiment Dieu.
   - Corrigé : Et le mort sort, car Jésus est vraiment Dieu.

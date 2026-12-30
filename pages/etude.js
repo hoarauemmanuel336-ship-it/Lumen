@@ -1821,7 +1821,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     const fichier=fichierDuLien(), diag=fichier?'':diagrammeDuLien(), abr=fichier||diag?'':abregeDuLien();
     const o=fichier?{id:'c_'+fichier.replace(/\.html$/,''),genre:'cours',essai:!!blocEssais(fichier),fichier,adresse:(blocEssais(fichier)?'/parcours/essais/':'/parcours/cours/')+encodeURIComponent(fichier)}
            :diag?{id:'d_'+diag.replace(/\.html$/,''),genre:'diagramme',fichier:diag,adresse:'/parcours/diagrammes/'+encodeURIComponent(diag)}
-           :abr?{id:'ab_'+abr.replace(/\.html$/,''),genre:'cours',abrege:true,fichier:abr,adresse:'/parcours/abreges/'+encodeURIComponent(abr)}
+           :abr?{id:'in_'+abr.replace(/\.html$/,''),genre:'cours',abrege:true,fichier:abr,adresse:'/parcours/abreges/'+encodeURIComponent(abr)}
                    :{id:'parcours',genre:'parcours',adresse:PARCOURS};
     if(fichier){
       o.lettres=lettresDe(fichier);
@@ -2486,8 +2486,11 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      coffre gardent le premier nom, « abrégé », pour que les liens et la
      place des lecteurs restent bons. Elle s'ouvre comme un cours, avec la
      même présentation, sa page, sa place et ses « Je sais… » gardés sous son
-     propre nom (« ab_<fichier> »), à part du cours de base, dont elle porte
-     souvent le nom de fichier. Elle n'a qu'un cours, sans morceaux ni leçon
+     propre nom (« in_<fichier> »), à part du cours de base, dont elle porte
+     souvent le nom de fichier. Une coche se range sous le numéro de sa leçon :
+     « ab_<fichier> » est la mémoire des premières initiations, dont les leçons
+     n'étaient pas les mêmes, et elle ne se relit pas, pour qu'une ancienne
+     coche ne se pose jamais sur une affirmation nouvelle. Elle n'a qu'un cours, sans morceaux ni leçon
      d'arrivée à part, ne compte pas dans l'état des sujets, et devient la
      dernière vue ouverte (« Reprendre » des vues d'ensemble). Ouverte pour la
      première fois, elle commence à sa leçon 1, comme un cours ; si la place
@@ -2496,7 +2499,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
   function ouvreAbrege(f){
     if(!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(f))return;
     history.pushState(pas('abrege'),'','#ab/'+encodeURIComponent(f));
-    montre(litJson('etat','ab_'+f.replace(/\.html$/,''))?'':'l1');
+    montre(litJson('etat','in_'+f.replace(/\.html$/,''))?'':'l1');
   }
   /* ── LES VIDÉOS ──
      Une vidéo est une page qui porte son film, sa voix et son propre
