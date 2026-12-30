@@ -58,3 +58,49 @@ Corps : 10 569 mots avant, environ 19 200 après (x 1,82). Leçons : 10 avant, 1
 
 ## Erreurs trouvées
 Aucune erreur relevée dans les cours 23 ni dans le diagramme. Les cours 23/01 à 23/08 n'ont pas été lus en entier : seulement les leçons qui portent sur les sujets de l'initiation.
+
+## Relecture
+### Redite de chaque leçon, sans la regarder
+1. Un petit manuel perdu, retrouvé en 1873, dit comment on devenait chrétien vers l'an 100. On apprend à choisir le chemin de la vie, puis on est baptisé dans l'eau au nom du Père, du Fils et du Saint-Esprit. Ensuite on jeûne le mercredi et le vendredi, et l'on dit trois fois par jour le Notre Père : l'usage est juif, le contenu vient du Christ.
+2. Un prédicateur de passage se juge à ce qu'il enseigne et à sa façon de vivre. Le dimanche, la communauté rompt le pain, après s'être réconciliée, et appelle cela un sacrifice. Elle se choisit des responsables sur place et attend le retour du Seigneur.
+3. À Corinthe, on a chassé des presbytres sans reproche. L'Église de Rome écrit : la jalousie a tué Abel, puis Pierre et Paul, mais on peut changer, et le Christ montre l'humilité. Elle demande aux meneurs de partir d'eux-mêmes et prie pour tous.
+4. Dieu envoie le Christ, le Christ les Apôtres, les Apôtres établissent des responsables, et d'autres leur succèdent. La communauté approuve ses pasteurs, mais leur charge ne vient pas d'elle. Rome intervient avec autorité et en sœur : un premier exercice de sa primauté, dont la lettre ne donne pas la doctrine.
+5. Ignace, évêque d'Antioche, est conduit enchaîné à Rome pour être livré aux bêtes et écrit sept lettres en chemin. Il demande qu'on n'empêche pas sa mort, parce qu'il veut suivre le Christ jusqu'au bout, comme un blé moulu qui devient du pain. Il n'a pas cherché son arrestation, et il a peur de faiblir.
+6. Les docètes disaient que Jésus n'avait qu'un semblant de corps, pour ne pas abaisser Dieu. Ignace répond « vraiment », et ses propres chaînes n'auraient pas de sens sans cela. Il appelle aussi Jésus « notre Dieu », deux siècles avant Nicée.
+7. Les docètes quittent l'eucharistie parce qu'elle est la chair du Christ ; d'autres la célèbrent à part. Ignace répond qu'il n'y a qu'une chair, un autel, un évêque. Il est le premier à montrer nettement l'évêque, les prêtres et les diacres.
+8. Jésus, Jean, Polycarpe, Irénée : la foi passe par des gens que l'on peut nommer, à la différence de l'enseignement secret des gnostiques. Polycarpe refuse Marcion, qui touche à la foi, et reste en paix avec Anicet, qui fête Pâques un autre jour. Sa lettre montre qu'on suivait déjà les écrits des Apôtres.
+9. Polycarpe se cache, est pris, refuse l'encens à l'empereur et refuse d'insulter le Christ qu'il sert depuis quatre-vingt-six ans. Sur le bûcher, il prie comme à l'autel. Les siens gardent ses os et fêtent sa mort comme une naissance : on adore le Christ, on aime les martyrs.
+10. Papias interrogeait ceux qui avaient suivi les disciples et nous dit d'où viennent les Évangiles de Marc et de Matthieu. Il attendait aussi un règne de mille ans avec des vignes géantes, et là il se trompait. Un Père seul peut se tromper ; leur accord sur la foi reçue des Apôtres engage.
+11. Hermas voit l'Église en vieille femme qui rajeunit et en tour dont le chantier s'arrête pour attendre les pécheurs. L'ange lui dit que le baptisé tombé peut revenir, une fois. Le pardon appartient à la foi ; « une seule fois » était une règle, et elle a changé.
+12. L'ange demande à un commerçant de dire vrai, de donner sans calcul et de juger ses pensées à ce qu'elles font naître. Le danger est l'âme partagée, qui croit et se méfie. Il faut un seul cœur, au travail comme à la prière.
+13. Un auteur inconnu lit la Loi de Moïse comme une annonce du Christ : le bouc chargé des péchés, le huitième jour. Il se trompe quand il dit qu'Israël a perdu l'Alliance avec les tables brisées, car Dieu en a donné de nouvelles. L'Église tient que l'ancienne Alliance n'a jamais été révoquée.
+14. À un païen curieux, un chrétien répond que les siens vivent comme tout le monde et se reconnaissent à leur conduite. Ils sont dans le monde ce que l'âme est dans le corps. Ils n'ont pas le droit de déserter.
+15. Dieu a envoyé son Fils pour persuader, parce que la violence ne lui convient pas. Il a laissé les hommes découvrir qu'ils ne se sauveraient pas seuls. Le Fils a pris leurs péchés et donné sa justice : c'est le doux échange.
+16. Huit écrits de villes différentes s'accordent sur le dimanche, l'eucharistie, le baptême, le pardon. On les lit dans des copies, parfois sauvées de justesse. Ils ne sont pas dans la Bible, faute de lien assuré avec les Apôtres, d'accord complet avec la foi ou d'usage partout.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 1 : phrase tordue sur les deux commandements, redressée.
+- Leçon 2 : « le lendemain du sabbat, le jour de repos des Juifs » laissait croire que le jour de repos était le lendemain ; le sabbat est dit d'abord.
+- Leçon 3 : « agréée », « ministre du culte », « sédition » et « schismes » (dans la citation) n'étaient pas expliqués.
+- Leçon 4 : « une longue chaîne » ne convient pas à l'an 96 ; la charge vient de Dieu, par le Christ et les Apôtres.
+- Leçon 5 : la question et la conclusion parlaient de « ses amis », alors qu'Ignace n'avait jamais vu les chrétiens de Rome (cours 23/03.txt, l. 127). L'Asie Mineure et l'Asie, employées ensuite partout, sont situées ici.
+- Leçon 6 : « les docètes » arrivait sans avoir été dit ; le nom est donné après la définition.
+- Leçon 7 : le cri de Philadelphie n'était pas tout à fait celui que rapporte la lettre. Le cri est « Attachez-vous à l'évêque… » ; « Ne faites rien sans l'évêque » est la parole qu'Ignace attribue à l'Esprit (cours 23/03.txt, l. 610-611). La fin de la leçon et le passage sur « l'Église catholique » étaient lourds.
+- Leçon 9 : Quintus « fait tout ce qu'on lui demande » restait vague : il renie et sacrifie. La comparaison avec Jésus, qui attendit d'être livré, était dans l'ancienne version et avait disparu ; elle est remise avec les mots de la lettre (cours 23/04.txt, l. 653). « Quelques mois » devient « dans l'année qui suit », comme le cours.
+- Leçon 10 : « chacun les interpréta » n'était pas expliqué (traduire ou expliquer, d'après le diagramme).
+- Leçon 11 : « nous qui savons que l'on peut se confesser souvent » supposait un lecteur catholique ; la confession est dite en une phrase, et « remettre » un péché est expliqué.
+- Leçon 13 : la circoncision et le grand prêtre sont expliqués au premier emploi.
+- Leçon 14 : le couple de l'âme immortelle dans un corps mortel, que montre le diagramme, est remis dans la liste.
+- Leçon 15 : « Dieu aurait pu les haïr » disait de Dieu plus que la lettre ; remplacé par la crainte qu'il les abandonne. La réaction prêtée à Diognète est dite comme possible.
+
+### Contrôle
+- Citations : les passages entre guillemets ont été recomparés aux textes des cours 23 ; il n'y manque que des paroles d'exercice, un équivalent et une citation coupée par « conclut Clément ». Les 19 versets sont justes.
+- Faits nouveaux recherchés un à un dans les cours : retrouvés, dont la demi-heure de lecture, les filles et les enfants malformés, les mille kilomètres, l'âge des envoyés, la règle de Trajan, le bois des ateliers et des bains, le ruban et le manteau écarlates, l'étranger domicilié, le métier de cordonnier. Je n'ai pas relu les cours 23 en entier.
+- Points « À relire de près » : la mort de Jésus vers l'an 30 et la guerre de 1870 sont exactes (le siège de Strasbourg appartient à cette guerre). La primauté, l'institution divine, le pardon et l'Alliance suivent les cours, avec leurs conditions. « Dieu, dans sa nature, ne souffre pas » est juste et placé où il faut. Les comparaisons du professeur se reconnaissent comme telles ; elles restent.
+- Découpage : gardé à seize. Le sommaire se lit auteur par auteur, et deux leçons voisines du même auteur répondent à deux questions distinctes. Le seul rapprochement possible était celui des leçons 11 et 12 (revenir, puis vivre droit) : réunies, elles feraient la plus longue leçon de l'initiation, avec deux idées à redire.
+- Skill humaniser passée en dernier sur l'ensemble.
+
+### Jugement
+Un débutant peut redire chaque leçon. La plus difficile reste la leçon 6, dans sa partie « Engendré et inengendré » : elle demande de l'attention, mais elle répond à une vraie contradiction avec le Credo et on peut la perdre sans perdre la leçon. La leçon 4 demande aussi de tenir deux choses à la fois (Rome parle avec autorité, sans doctrine de la primauté), et la leçon 16 est la moins vivante, parce qu'elle compare.
+
+Aucune erreur trouvée dans les cours ni dans le diagramme.
