@@ -74,3 +74,68 @@ Corps : 13 856 mots avant, 25 731 après (x 1,86). Leçons : 10 avant, 27 après
 
 ## Erreurs trouvées
 Aucune, dans les cours lus ni dans le diagramme.
+
+## Relecture
+Relue d'abord sans aucune source, puis comparée à l'ancienne version, au diagramme (en entier), à `ancrage/` et aux cours 82/11 à 15, consultés passage par passage pour les faits, les récits et les citations nouveaux (je n'ai pas relu ces cinq cours de bout en bout). Jeanne d'Arc est contrôlée sur le cours 30/09.
+
+**Vingt-cinq leçons au lieu de vingt-sept.** Deux réunions, là où une objection avait sa leçon à elle et prolongeait la réponse d'à côté. Les numéros des parties « Fait » et « À relire de près » ci-dessus sont ceux d'avant.
+- 8 et 9 deviennent la leçon 8, « Refuser la foi, la perdre, y revenir » : l'homme de la lettre revient, ou ne revient pas, et peut-on alors l'y forcer ? L'encadré « toutes les croyances se valent » y passe en prose. L'exercice « Un oui arraché » est retiré.
+- 15 et 16 deviennent la leçon 14, « Une amitié avec Dieu » : ce que la charité fait du désir suit ce qu'elle est.
+- Restent séparées : 5 et 6 (ce qui fait vivre la foi, ce qui l'endort), 10 et 11 d'avant (elles feraient neuf parties), 26 et 27 d'avant (le mérite, puis la perfection et la liberté), 21 et 22 d'avant (réunies, elles redeviendraient une liste de vices).
+- Introduction, liens, prérequis et bilan suivent.
+
+### Ma redite de chaque leçon
+1. Un médecin honnête a de vraies vertus, qu'il a acquises. La foi, l'espérance et la charité portent sur Dieu, agissent à cause de lui et se reçoivent de lui. On n'en a jamais trop, et elles ne dispensent pas des autres.
+2. Une fiancée connaît, attend et aime un absent : ce sont nos trois liens avec Dieu. Ils nous unissent au Père, au Fils et à l'Esprit, un seul Dieu. Il vient même habiter chez celui qui l'aime.
+3. On n'attend ni n'aime ce que l'on ignore : la foi naît donc la première. La charité vaut plus, parce qu'elle s'attache à Dieu pour lui-même. Au ciel on voit et on possède ; l'amour reste.
+4. Croire, c'est dire oui à ce que l'on ne voit pas, sur la parole de Dieu. Ce oui est un don, et il est libre. Le croyant endormi garde la foi, comme le pianiste son art.
+5. Une femme croit tout et hait sa sœur : sa foi est morte, elle peut encore la ramener. Celle des démons leur est arrachée. Une foi vivante change ce que l'on craint et ce que l'on désire.
+6. Dans la barque, les disciples ont tout vu et n'ont rien compris. Le regard s'émousse, ou se ferme exprès. L'Esprit le rouvre : un don fait pénétrer ce que l'on croit, un autre fait juger droitement du monde.
+7. Pierre renie par peur, puis parle devant le même tribunal. On doit dire sa foi quand se taire priverait Dieu de son honneur ou le prochain d'un bien. On peut être discret, jamais renier.
+8. Ignorer sans faute, trier, tout rejeter, souffrir dans la nuit : quatre situations différentes. Le baptême reste, et la porte est ouverte depuis Cyprien. Forcer est interdit : on l'a pourtant fait aux hérétiques, et l'Église a demandé pardon.
+9. L'enfant n'atteint la confiture que si son père est là. L'espérance compte sur Dieu, même quand l'optimisme n'a plus rien. Elle attend Dieu lui-même, pour soi et pour les autres.
+10. Marx a raison contre celui qui se sert du ciel pour ne rien faire. L'espérance reprend les espoirs de la terre et les purifie. Celui qui espère un monde juste ne s'accommode pas de l'injustice.
+11. Jeanne n'affirme rien d'elle-même et s'en remet à Dieu. L'enfant sur les épaules de son père est sûr de son père. L'ancre tient, la petite fille avance.
+12. Judas et Pierre regrettent tous deux ; l'un reste seul, l'autre va au Christ. Le désespoir juge la faute plus grande que le pardon. Ni la tristesse ni la dépression ne sont ce péché.
+13. On espère de travers quand on compte sur soi, ou sur un pardon sans conversion. La peur du châtiment est l'aiguille, l'amour est le fil. La crainte qui reste est celle de peiner celui qu'on aime.
+14. Dieu franchit la distance et nous appelle ses amis. On aime le prochain à cause de lui, comme le fils d'un ami disparu. Le désir n'est pas rejeté : on en ôte ce qui se sert de l'autre.
+15. Le prochain est celui dont je m'approche. L'amour a un ordre : Dieu, le vrai bien pour soi, le prochain, son corps. Les proches sont aimés plus fort, et l'urgence passe devant.
+16. Je dois aimer mon ennemi comme homme, sans l'exclure de ma prière, et l'aider s'il est en danger. Je n'ai pas à approuver, ni à renoncer à la justice. Pardonner n'est pas encore se réconcilier.
+17. Paul écrit son portrait de l'amour à des gens fâchés, avec des verbes. La joie de la charité peut pleurer. La paix est l'ordre, et non le silence.
+18. Le père court : la miséricorde fait des gestes, sept pour le corps, sept pour l'âme. Le superflu se doit. Reprendre un ami, seul à seul, peut être une façon de l'aimer.
+19. L'envie s'attriste du bien d'un autre, comme les ouvriers de l'aube. L'acédie s'ennuie de Dieu et l'accepte. Job crie, et il ne hait pas.
+20. Paul et Barnabé se quittent sans pécher contre la charité. La paix se rompt quand on veut l'emporter, ou qu'on se sépare d'un bien par orgueil. Le scandale est ce qui fait tomber.
+21. L'amour s'enracine peu à peu, et fait voir juste. Le péché mortel ferme le volet d'un coup. Dieu le rouvre d'un coup, et le bien d'avant revit ; réparer peut être long.
+22. Cent euros donnés de deux cœurs différents font deux actes. La charité tourne vers Dieu les actes des autres vertus. Elle ne fait pas leur travail.
+23. Regulus a de vraies vertus, imparfaites. Augustin était sévère à cause des pélagiens. L'Église a refusé que tout soit péché chez les incroyants.
+24. La veuve a mis plus, parce que Dieu pèse l'amour. Mériter repose sur sa promesse, comme le cadeau acheté avec l'argent du père. Une journée offerte compte en entier.
+25. Être parfait, c'est aimer comme le Père, et tous y sont appelés. « Aime et fais ce que tu veux » : le premier mot commande. Celui qui aime vraiment veut ce que Dieu veut.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « Catéchisme » et « sacrement » n'étaient expliqués nulle part. Une phrase pour chacun.
+- 3 et 6 : « l'Évangile » et « l'Évangile de Marc » non plus.
+- 5 : « Sa haine ne porte pas contre ce qu'elle croit » était obscur. Dit simplement.
+- 6 : l'histoire de Suzanne s'arrêtait sur l'accusation. Sa fin est dite. « Après sa résurrection, saint Luc raconte » se lisait de travers.
+- 8 : le titre annonce 251, que le texte ne disait pas. « Il y passera après Pierre » laissait croire que Pierre avait reçu le sacrement de pénitence.
+- 11 : on laissait Jeanne devant ses juges. Sa mort, l'annulation de 1456 et 1920 sont dites. « Elle n'a pas l'air inquiète » lui prêtait un sentiment : on parle maintenant de sa réponse.
+- 12 : le Temple est présenté dès sa première apparition.
+- 13 : « de la deuxième à la troisième » visait le tableau, alors que la prose compte dans un autre ordre.
+- 14 : ma réunion donne « parle si souvent d'agapè », le Nouveau Testament ayant aussi d'autres mots.
+- 15 : le faux témoignage de l'étudiant ne se comprenait pas. Remis d'après le cours 82/14.
+- 19 : Dieu donnait raison à Job sans réserve ; il lui montre d'abord ce qui le dépasse (Job 38 à 42).
+- 20 et 25 : Barnabé est présenté ; le « deux premiers » de « livrer » changeait de sujet en route.
+- La skill humaniser a été passée en dernier. La prose était déjà saine ; les retouches tombent surtout sur les deux leçons réunies.
+
+### Points « À relire de près », tranchés
+- Cas imaginés : tous annoncés, ou évidents. Gardés. La femme qui hait sa sœur, la femme volée et la victime de violences ne sont pas accablées. Gardées.
+- L'Inquisition et saint Thomas : conforme au cours, le ton est juste. Gardé.
+- Van Thuan, Godwin, Heine (« on prête »), Jean-Paul II en prison, les raisons de Paul et de Barnabé : conformes aux cours.
+- Vincent de Paul et les enfants abandonnés : fait connu, gardé, sans être allé le vérifier ailleurs. Le 3114 : gardé, non revérifié.
+- « Jésus avait-il la foi ? » : le diagramme le montre, je le laisse au cours, comme l'ancienne version. Une thèse d'école que l'Église n'a pas définie, qui demande la vision béatifique.
+- Longueur : 1,86 fois l'ancienne. Rien d'autre à retirer.
+
+### Jugement
+Un débutant peut redire chaque leçon. La plus chargée est la 8 : quatre situations, des mots techniques et une page d'histoire ; elle se suit grâce à l'homme de la lettre, mais demandera une relecture. La 22 reste la plus abstraite (matière et forme, but dernier), et la 20 porte beaucoup de noms de fautes pour sa longueur. La 1 et la 14 sont longues, sans être difficiles.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée dans ce que j'ai lu.

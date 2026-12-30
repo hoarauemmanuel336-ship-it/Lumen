@@ -62,3 +62,48 @@ Leçons : 15 -> 21. Corps : 19 385 -> 29 100 mots environ (x 1,50), de 950 à 1 
 
 ## Erreurs trouvées
 Aucune dans le cours ni dans le diagramme.
+
+## Relecture
+**Jugement.** Un débutant peut redire chaque leçon. L'écriture est bonne et le chemin est complet : presque partout, la scène ou le cas vient avant l'idée. Trois leçons demandent plus d'attention que les autres : la 4 (Ockham et « nature humaine », puis cinq siècles d'histoire), la 10 (la dernière partie, le désir de Dieu qui ne donne pas de droit) et la 16 (cinq Béatitudes et deux paraboles). Elles se suivent, mais on les relira.
+
+**Comment j'ai lu.** Le texte entier une fois, dans l'ordre, sans source. Puis l'ancienne version (le corps des leçons), le diagramme en entier et les corrections d'ancrage. Le cours a été interrogé fait par fait, il n'a pas été relu en entier ; les versets sont contrôlés par `verifier.py`. Les redites ci-dessous ont été mises par écrit après la lecture de l'ensemble.
+
+**Redite**
+1. Un homme jeune et riche demande à Jésus comment avoir la vraie vie. Jésus lui montre Dieu, les commandements, puis lui-même. L'homme s'en va triste à cause de ses biens, et Jésus dit que Dieu donne la force.
+2. Dieu libère Israël avant de lui donner des commandements. Vivre bien est donc répondre à quelqu'un qui a aimé le premier. La raison connaît déjà le bien ; la foi dit vers quoi l'on va et qui aide.
+3. Les anciens demandaient d'abord ce qui rend heureux. Augustin répond Dieu, et Thomas commence par le but, comme l'architecte par la maison. Le devoir est la route.
+4. Le bien ne dépend pas d'un caprice de Dieu, puisque Dieu est le Bien. Ockham l'a pensé, et la morale s'est peu à peu réduite aux obligations, surtout dans les manuels des confesseurs. Vatican II l'a rendue à l'appel.
+5. Le pianiste est plus libre que le débutant : la liberté est de pouvoir faire le bien, et elle s'apprend. Elle ne décide pas où est le nord. Certains actes restent toujours mauvais, et Suzanne a préféré mourir.
+6. Un homme veut cesser de boire et retombe. La règle montre le bien et lui apprend qu'il a besoin d'aide ; la grâce donne la force. Pélage croyait que l'on pouvait seul, et l'Église a suivi Augustin.
+7. Chaque « pour quoi ? » renvoie à un autre, et il faut un dernier but voulu pour lui-même. L'homme le vise comme un archer. Il n'en a qu'un, qui range tous les autres.
+8. Personne n'a choisi de vouloir être heureux ; on choisit où l'on cherche. Augustin a tout essayé avant de trouver Dieu. Ce n'est pas égoïste, car la joie vient à celui qui aime l'autre pour lui-même.
+9. Le bonheur parfait est de voir Dieu, qui en donne la capacité. On ne s'en lasse pas et on ne le perd pas. Il commence dès maintenant, comme l'aube.
+10. Les ouvriers de la dernière heure reçoivent autant : le ciel est donné. Nos œuvres comptent, et c'est Dieu qui les rend possibles. On peut désirer une amitié de tout son cœur sans y avoir droit.
+11. Boèce a tout perdu et cherche ce que cela valait. Argent, honneurs, gloire et pouvoir sont bons, comme un panneau sur la route, et ils ne sont pas l'arrivée.
+12. La santé est le bon état du navire, le plaisir suit le bien, le savoir et la vertu mènent plus loin qu'eux-mêmes. Rien de limité ne remplit un désir sans limite.
+13. Élise n'a rien à abandonner : elle cherche Dieu d'abord, et le reste trouve sa place. Le péché met un bien à la place de Dieu. On peut revenir tant que l'on vit.
+14. « Heureux » dit que la situation de quelqu'un est bonne, parce que Dieu a promis. Les Béatitudes ne sont pas des ordres. Jésus pleure sur les riches qui n'attendent plus rien, et prend le parti des pauvres.
+15. Le pauvre de cœur tend la main vers Dieu, celui qui pleure se tourne vers lui, le doux retient sa force. Tous trois laissent à Dieu la place d'agir.
+16. Justice et miséricorde ont besoin l'une de l'autre. Le cœur pur n'est pas partagé, l'artisan de paix répare, le persécuté souffre pour une bonne cause. Les huit font une seule vie.
+17. Les Béatitudes sont le portrait de Jésus. On les vit comme une branche attachée à la vigne. Elles écartent des bonheurs trop petits.
+18. Des pêcheurs suivent quelqu'un avant d'apprendre des règles. On imite le Christ sans copier sa vie. « Comme je vous ai aimés » donne une mesure et une source.
+19. Les deux fils se croyaient ouvriers, et leur père les voulait fils. Le baptême fait de nous des enfants de Dieu, et l'Esprit porte comme le vent porte un voilier. Celui qui tombe peut revenir.
+20. Se renier, c'est cesser d'être le centre, comme le grain mis en terre. La croix est ce que coûte l'amour. On ne la cherche pas, et on ne l'impose à personne.
+21. Être saint, c'est aimer jusqu'au bout, et tous y sont appelés. Les saints montrent que c'est possible dans toutes sortes de vies. Ils ont fait ce que le jeune homme riche n'avait pas fait.
+
+**Ce qui m'avait arrêté, et corrigé**
+- Mots ou personnes sans présentation : « Israël » et « la même Loi » (1), le peuple en Égypte (2), Jean « un autre disciple », après Paul (2), les « questions » de la Somme (3), Babylone (5), la résurrection des corps (9), le second homme du Temple (12), David (16), « le Christ de Dieu » (20), « le dernier soir » (17).
+- 2 : Cicéron « un siècle avant Jésus-Christ » → « au Ier siècle avant » (cours 01, ligne 21).
+- 5 : « s'il ne pouvait plus mentir, il n'aurait aucun mérite » disait trop : le Christ a mérité sans pouvoir pécher. La phrase dit maintenant pourquoi on félicite cet homme ou lui reproche un mensonge.
+- 9 : « Dieu » et « l'état heureux » se confondaient dans un « il ». « Selon ce que Dieu a couronné dans sa vie » ne se comprenait pas avant la leçon sur le mérite : remplacé par la charité que la grâce fait grandir (cours 02, ligne 635).
+- 16 : « s'il répond non » n'avait pas de question à laquelle répondre.
+- 17 : « François n'a pas gouverné » : il a fondé et conduit un ordre. Reformulé.
+- Humaniser : quelques passages hachés recousus (1, 13, 14, 15, 16).
+
+**Remis depuis l'ancienne version ou le diagramme** : le bonheur selon Aristote, une activité que la mort interrompt, sans amitié avec Dieu (9) ; l'homme créé à l'image de Dieu dans le plan du Catéchisme (4) ; l'artisan de paix qui commence par lui-même (16).
+
+**Points « À relire de près », tranchés.** Caprice en Dieu, nécessité extrême, actes toujours mauvais, mérite, désir de voir Dieu, péché mortel et enfer, Béatitude et péché, peines unies au Christ : justes, avec leurs conditions. Les paroles qui protègent sont toutes là. Les cas imaginés sont annoncés, ou se reconnaissent comme tels. L'ascenseur « dans les maisons des riches » (21) : l'image est au Manuscrit C, 2v-3r, références données par l'exhortation *C'est la confiance*, n. 16 ; le détail des riches s'y trouve de mémoire (« chez les riches, un ascenseur… »), mais je n'ai pas pu en rouvrir le texte en ligne.
+
+**Découpage : 21 leçons gardées.** J'ai pesé 1 et 2, 3 et 4, 7 et 8. Les deux dernières paires sont les plus proches ; réunies, elles feraient 2 250 à 2 500 mots et redeviendraient les leçons trop chargées d'où l'on est parti. L'introduction range les vingt et une en cinq étapes. S'il fallait réduire, 7 et 8 d'abord. Longueur : × 1,5, suffisante.
+
+Aucune erreur trouvée dans le cours ni dans le diagramme.
