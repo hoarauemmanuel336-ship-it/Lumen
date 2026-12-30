@@ -64,3 +64,62 @@ Corps : 11 269 mots avant, 20 500 après (x 1,82). Leçons : 11 avant, 16 après
 
 ## Erreurs trouvées
 Aucune dans le cours 17/01 ni dans le diagramme, lus en entier.
+
+## Relecture
+Numéros définitifs : 16 leçons (inchangés). Corps : 20 700 mots environ, x 1,84.
+
+### Redite de chaque leçon, sans la regarder
+1. Jonas fuit, parce qu'il sait que Dieu pardonnera à Ninive si elle change ; elle change, et il se fâche. Le prophète est la bouche de Dieu, comme Aaron celle de Moïse, alors que le devin cherche lui-même un secret. Une menace dit ce qui arrivera si rien ne bouge.
+2. Dieu appelle Moïse au buisson et conclut l'Alliance avec les esclaves libérés. Quand ils adorent le veau d'or, Moïse les accuse, puis demande leur pardon. Il promet un prophète comme lui, et personne ne l'égale : on attend.
+3. Samuel apprend à écouter, puis verse l'huile sur Saül, qui désobéit, et sur David. Natan promet à David une maison pour toujours. Il lui fait ensuite juger sa propre faute avec l'histoire de la brebis, et l'aveu amène le pardon.
+4. Au Carmel, Baal se tait et le feu du Seigneur tombe. Élie, découragé, trouve Dieu dans un murmure et apprend qu'il n'était pas seul ; il défend aussi Naboth. Élisée continue son œuvre, et Naaman guérit dans le Jourdain.
+5. On connaît Élie ou Houlda par les récits, faute de livre à leur nom. Ni l'extase ni une école ne fait le prophète : Amos était berger. Miriam chante, Débora juge et envoie au combat, Houlda reconnaît la parole de Dieu dans le livre retrouvé.
+6. Isaïe voit le Dieu saint et reçoit la braise, Jérémie se croit trop jeune, Ézéchiel mange un rouleau en exil. Leur appel est leur seul titre. Jérémie voudrait se taire et n'y arrive pas ; le prophète avertit comme une sentinelle.
+7. Le messager d'un roi dit « je » à la place du roi, et le prophète à la place de Dieu. La cruche annonce la ruine, le champ annonce le retour, le mariage d'Osée montre un amour trahi. Ce n'est pas de la magie : Dieu commande et le prophète explique.
+8. Amos fait condamner sept peuples, puis Israël avec la même règle. Dieu nomme la faute avant la sentence, et plaide comme un ami blessé. Après la ruine, il dit « ne crains pas » et relève les ossements, parce qu'il est Dieu.
+9. Le roi brûle le rouleau, Jérémie le redicte plus long. Des disciples gardent, écrivent et complètent, et le livre entier est inspiré. Les prophètes sont à la fin de nos Bibles, tournés vers le Christ, et l'exil partage leurs époques.
+10. Michée fils de Yimla a raison seul contre quatre cents. Une parole qui échoue n'est pas de Dieu, sauf menace conditionnelle, et celle qui détourne de Dieu est fausse même avec un prodige. Jérémie dit « Amen » à Hananya, attend la parole de Dieu, puis le démasque.
+11. Dieu n'écoute pas des mains pleines de sang. Osée met la miséricorde avant le sacrifice, sans supprimer le culte ; le Temple n'est pas une cachette. Connaître Dieu, c'est défendre le faible, et Jésus dit que le faible, c'est lui.
+12. Le nom de l'enfant d'Isaïe menace et promet. Le jour du Seigneur juge aussi ceux qui l'attendaient contre les autres. Dieu écrira sa Loi dans les cœurs, et Jésus conclut cette Alliance dans son sang.
+13. Achaz refuse un signe et reçoit l'Emmanuel. Les prophètes dessinent un roi humble, un serviteur qui meurt pour les autres, un Fils d'homme venu du ciel. La Croix et la Résurrection montrent que c'est un seul.
+14. On garde les pierres de l'autel pour un prophète à venir. Daniel dévoile aux persécutés que les empires passent et que les morts se lèveront. Jean vient avec l'esprit d'Élie et montre l'Agneau présent.
+15. À Naïm, la foule dit vrai : Jésus est un prophète. Il dit pourtant « moi, je vous dis », car il est la Parole. Accomplir, c'est aller plus loin que la promesse sans effacer son premier sens, et le même Dieu parle dans les deux Testaments.
+16. À la Pentecôte, l'Esprit est donné à tous. Chaque baptisé témoigne, quelques-uns ont un don que les pasteurs jugent. Dieu a tout dit dans son Fils : un message privé peut aider, et il ne complète rien.
+
+### Le découpage
+Laissé à 16. Paires pesées : 7 et 8 (comment lire un oracle ; ce que Dieu y dit), 12 et 13 (ce que Dieu fera ; celui qu'il enverra), 15 et 16 (qui est Jésus ; que faire d'un message aujourd'hui). Chacune porte deux vraies questions, et les réunir donnerait des leçons de 2 250 mots. Les titres du sommaire suivent l'histoire, puis le message, puis le Christ.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **6** : le tableau des appels plaçait la mission en dernier, et le diagramme, le cours et le corrigé du même exercice la placent en deuxième. Tableau et prose suivent maintenant le diagramme, et une phrase dit que l'ordre varie. Remis aussi : l'appel annonce le message du livre (ancienne version, cours et diagramme).
+- **2** : le corrigé de la leçon 6 donne le signe reçu par Moïse (le peuple adorera sur la même montagne), que rien n'avait raconté ; ajouté (Exode 3:12).
+- **13** : « On ne dit pas son nom » était inexact, puisque Dieu appelle une fois le serviteur « Israël » (Isaïe 49:3 ; cours 17/03, « Le prophète ne dit jamais clairement qui est le Serviteur. Il lui donne une fois le nom d'Israël »). La langue de Daniel 7 est nommée : l'araméen. Les noms de l'enfant royal, que montre le diagramme, sont rappelés.
+- **14** : « Précurseur » était un mot clé jamais employé dans la leçon, et le messager de Malachie, dont le corrigé se sert, n'était pas présenté ; ajoutés (Malachie 3:1 ; Luc 7:27). « On attendait surtout » Élie n'avait pas de source.
+- **10** : « discernement » était un mot clé sans emploi dans le texte ; il y entre. La citation d'Hananya ouvrait un guillemet qui ne se fermait pas. « L'attend dans le Temple » n'est pas dans Jérémie 28:1.
+- **8** : « oracle de salut » est nommé dans le texte, l'exercice le demande. Deux « il commence » de suite.
+- **3** : « Personne ne dit rien », après la mort d'Urie, était inventé ; c'est maintenant 2 Samuel 11:27 (Dieu désapprouve). « Il a désobéi par intérêt » devient le reproche exact de Samuel (1 Samuel 15:19). Dans un corrigé, Samuel « choisissait » David, alors que c'est Dieu qui choisit.
+- **4** : l'eau versée « pour que personne ne puisse parler de ruse » prêtait un motif à Élie ; la phrase dit seulement l'effet. Le « peuple ennemi » de Naaman n'est plus mis dans la bouche de Jésus.
+- **5** : « l'on vient de loin » consulter Débora n'est pas dans Juges 4:5. La dernière phrase sur Houlda répétait la scène ; à la place, le peuple s'engage (2 Rois 23:3).
+- **15** : la phrase sur l'Esprit et les prophètes est dans la plus longue des deux formes du Credo. L'ânon de Jésus est rattaché à Zacharie sans supposer que « chacun » y pensait.
+- **1, 2, 6, 9, 14, 16** : quelques phrases hachées ou trop mises en scène (skill humaniser).
+
+### Points « À relire de près », tranchés
+- Cas imaginés : tous annoncés, gardés.
+- 1, colère de Jonas : c'est lui qui le dit (Jonas 4:2). Gardé.
+- 2, le « livre » : explication courante, prudente. Gardé.
+- 3, Amalec : juste, avec *Dei Verbum*, n. 15 ; l'encadré suit ce que la leçon a raconté.
+- 5, « prophétiser » : cours 17/01, « une louange enthousiaste ». Gardé.
+- 6, Isaïe 6:9-10 : c'est le sens du cours, qui donne aussi la raison (« pour qu'il ne se décourage pas »). Gardé.
+- 8, Michée entendu : Jérémie 26:18-19. Gardé.
+- 13, Isaïe 7:14 : sens premier laissé ouvert, plein accomplissement affirmé. Gardé.
+- 14, « vers l'an 28 » : Luc 3:1 et le cours 43/03 (entre l'automne 27 et l'été 29). Gardé.
+- 15, Matthieu 5:22 : juste. Gardé.
+- 16 : Catéchisme, n. 65-67, et *Lumen gentium*, n. 12, conformes au cours ; Lourdes, jugement du 18 janvier 1862 « après plus de trois années d'enquête » (cours 02). Gardé.
+
+### Comparaison avec l'ancienne version
+Les dix-huit corrections d'`ancrage` restent acquises. Rien d'important ne manque, une fois remis ce qui est dit plus haut ; la liste « Laissé au cours complet » est juste.
+
+### Erreurs dans les cours et le diagramme
+Aucune trouvée. Le diagramme est lu en entier ; du cours 17/01, les leçons 3, 6, 7, 9, 13, 14 et 15 sont lues dans leur plus grande part, le reste seulement aux passages vérifiés.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus chargées sont la 4 (cinq scènes, mais elles se suivent), la 9 (le récit du rouleau se redit tout seul, le tableau des époques se consulte plus qu'il ne se redit) et la 14 (Daniel, Élie et Jean en une leçon, tenus par l'attente). Aucune décision humaine n'est nécessaire.

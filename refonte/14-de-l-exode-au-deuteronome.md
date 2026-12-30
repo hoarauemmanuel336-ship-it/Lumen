@@ -84,3 +84,76 @@ Corps : 22 996 mots avant, environ 37 400 après (× 1,63). Leçons : 24 avant, 
 
 ## Erreurs trouvées
 - Aucune erreur relevée dans les leçons du cours ni dans les parties du diagramme consultées.
+
+## Relecture
+**Redite, leçon par leçon**
+1. Dieu promet à Abraham une descendance, une terre, une bénédiction pour tous, et s'engage le premier. Sa famille devient un peuple en Égypte. Il est libéré, puis il reçoit la Loi, au Sinaï.
+2. Pharaon veut tuer les garçons des Hébreux ; des femmes lui résistent, et l'enfant du Nil est élevé par sa fille. Adulte, Moïse frappe, échoue et fuit. Dieu entend les esclaves et va tenir sa promesse.
+3. Dieu parle dans un feu qui ne détruit pas et envoie Moïse. À « Qui suis-je ? », il répond « Je serai avec toi ». Son nom dit qu'il est mystère, présence, et qu'il ne reçoit l'être de personne.
+4. Pharaon demande qui est le Seigneur, et dix signes lui répondent. Il se ferme lui-même, puis reste pris dans son refus. Dieu ne l'a pas poussé au mal.
+5. Un agneau, du sang sur la porte, un repas de voyageurs : la mort passe, le peuple sort. Chaque année, on reçoit cette nuit comme la sienne. Jésus meurt à cette fête, et la messe rend présent son don.
+6. Coincé entre l'armée et la mer, Israël n'a pas à se battre, mais il doit avancer. La mer s'ouvre, et il chante. La date, le lieu et les nombres se discutent ; l'événement est réel pour l'Église.
+7. Au désert, la manne apprend à partager, à ne pas amasser, à se reposer. La plainte parle à Dieu, le murmure parle contre lui. Moïse apprend à se faire aider.
+8. Dieu rappelle ce qu'il a fait, propose, et le peuple dit oui. Il est choisi comme un prêtre, pour les autres. La terreur fait fuir ; la crainte de Dieu garde du mal.
+9. Les dix paroles commencent par une libération et gardent chacune un bien. Dieu est jaloux comme un époux. Le sabbat a deux raisons, la création et l'Égypte.
+10. Des lois pratiques, proches de celles des voisins, avec un souvenir pour raison. « Œil pour œil » limite la vengeance ; l'esclavage est borné, pas aboli. Le même sang unit Dieu et le peuple.
+11. Moïse tarde, on fond un veau, il brise les tables. Il prie en rappelant à Dieu qui il est, et refuse une terre sans lui. Dieu pardonne et se dit plein de tendresse.
+12. Le peuple pardonné donne son or pour une tente. On y avance du bronze à l'or, jusqu'à un espace vide au-dessus des tables. La gloire y descend : Dieu est au milieu d'eux.
+13. Comment vivre près d'un Dieu saint ? Trois hommes donnent, remercient, réparent. Le sang porte la vie, Dieu l'a donné pour l'autel, et c'est lui qui pardonne.
+14. Être impur, c'est devoir attendre avant d'approcher, sans avoir péché. Ces règles rappellent que Dieu est saint et qu'Israël est à lui. Jésus touche le lépreux, et la pureté passe de lui au malade.
+15. Une fois par an, le grand prêtre passe derrière le voile, puis un bouc emporte les fautes avouées. Il est pécheur et doit recommencer. Le Christ entre une fois pour toutes ; les Juifs gardent ce jour par le jeûne.
+16. La sainteté est donnée, puis vécue au champ, au marché, au tribunal. Elle se voit surtout quand la victime ne peut rien dire. « Tu aimeras ton prochain » vient de là, et l'étranger y est compris.
+17. L'année d'Israël suit les récoltes et rappelle ce que Dieu a fait. Le Christ ressuscite au temps de la première gerbe, l'Esprit vient cinquante jours après, à la fête de la moisson.
+18. La terre est à Dieu : elle se repose tous les sept ans, et le jubilé rend champ et liberté. Jésus dit accomplir cette année de grâce. Les malédictions parlent d'un peuple, jamais d'un malheureux.
+19. Dieu est au centre du camp. Se plaindre reste permis à Moïse, qui parle à Dieu ; regretter l'Égypte après l'Alliance, c'est rejeter Dieu. L'Esprit est partagé entre soixante-dix.
+20. Douze hommes voient le même pays, dix oublient Dieu, et le peuple refuse d'entrer. Dieu pardonne, et la génération n'entrera pas : le lien tient, les suites restent.
+21. Coré a raison de dire que tous sont saints, et tort d'en conclure que Dieu ne choisit personne. Moïse se met devant Dieu au rocher, et n'entrera pas. Le serpent guérit parce que Dieu l'a donné.
+22. Balaam ne peut que bénir, et annonce un roi. Israël se perd alors tout seul à Péor. Cinq sœurs réclament leur part d'une terre où personne n'est entré, et Josué reçoit la charge.
+23. Moïse redit la Loi aux enfants, comme s'ils avaient tout vécu. Le livre a la forme d'un traité, mais Dieu commande pour leur bonheur. Aimer, c'est s'attacher, et cela se promet.
+24. Israël n'est ni fort ni meilleur : il est aimé. La faim lui a appris de qui il vit, et l'abondance le lui fera oublier. L'interdit vise les idoles et ne donne aucun droit de tuer.
+25. Un seul lieu dit un seul Dieu. On ouvre la main parce qu'on a été esclave. Le roi lit la Loi, le prophète remplace le devin, le paysan dit « nous ».
+26. « Choisis la vie », et cette vie est Dieu lui-même. Dieu changera le cœur, et c'est l'homme qui aimera. Moïse meurt devant le pays, et la Torah s'arrête là.
+27. Le texte garde des traces de plusieurs mains : ce sont des faits. Les quatre documents sont une hypothèse, largement abandonnée. Le livre s'est formé longtemps.
+28. L'autorité vient de Dieu, qui a conduit toutes les mains. 1906 disait la prudence, 1948 ouvre la recherche. Jésus appelle « Moïse » le livre lui-même.
+29. Jésus mène la Loi à sa plénitude. La morale demeure, le culte est accompli, les peines tombent. Pierre comprend que la nappe parlait des hommes.
+30. Une figure a existé et annonce plus grand qu'elle. Jésus refait la route d'Israël sans tomber, et sa Pâque est le nouvel Exode. Les fautes du désert nous avertissent.
+31. La Loi éclaire et ne donne pas la force. Jérémie promet une Alliance dans les cœurs, Jésus la conclut dans son sang, l'Esprit l'écrit à la Pentecôte.
+32. Marcion voulait jeter ces livres, et l'Église les garde. Le peuple juif a tout perdu sauf la Torah, et il en vit. Dieu ne reprend pas ses dons.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- 4 : la nuance de l'ancienne version sur la dixième plaie, que les phénomènes naturels éclairent le moins, était perdue ; elle est remise (cours 14/04, ligne 503).
+- 5 : « sans avoir l'air d'y toucher », qui prête une ruse à saint Jean, devient « à demi-mot ».
+- 8 : « la terreur, qui fait fuir Dieu » se lisait à l'envers ; dans l'essentiel, « librement » portait sur Dieu et non sur le peuple. « La scène la plus surprenante de tout le livre » retirée.
+- 10 : « Il représente Dieu » pouvait désigner Moïse ; l'autel est nommé. « Avec un seul changement : “mon” » était faux, Jésus ajoute aussi « versé pour la multitude » ; corrigé. « La Cène » n'était pas expliquée avant l'essentiel.
+- 11 : les quarante jours n'étaient dits que dans le chapeau et un corrigé ; ils sont dans le récit. « Dieu fait ce qu'il peut faire » laissait croire à une limite en Dieu ; c'est l'homme qui ne peut supporter davantage.
+- 12 : l'Israélite s'arrêtait à l'entrée de la cour, alors que la leçon 13 le montre égorgeant la bête près de l'autel, et la leçon 15 le place dans la cour. Il entre dans le parvis et n'entre pas dans la tente (Lévitique 1:3-5 ; cours 14/05, ligne 484). Corrigé d'exercice accordé.
+- 13 : « voilà les mots qui changent tout » retiré.
+- 15 : « une tunique de lin » : Lévitique 16:4 donne quatre vêtements.
+- 17 : les Sonneries n'étaient nommées que dans le tableau ; « le quatorzième jour » n'avait pas de mois.
+- 18 : la phrase qui dit toute l'Alliance n'était plus signalée, et la leçon 31 la supposait connue.
+- 19 : la chute sur la mémoire qui « oublie les coups » était déjà celle de la leçon 7 ; retirée.
+- 21 : le lieu de la faute de Moïse n'était jamais nommé, alors que l'essentiel et les leçons 22, 23 et 26 disent « Meriba ».
+- 23 : « Vous n'étiez pas nés » contredisait la phrase sur les plus âgés, enfants au Sinaï.
+- 24 : « les peuples », puis « avec elles » dans le verset : ce sont « les nations ».
+- 25 : remis, Jésus plus grand que le prophète promis, puisqu'il est lui-même la Parole de Dieu.
+- 27 : « les patriarches » n'était pas expliqué (correction déjà faite ailleurs dans l'ancrage).
+- 31 : le maillon entre Jérémie et la Pentecôte manquait ; l'Alliance nouvelle conclue dans le sang du Christ est remise, avec Luc 22:20 (diagramme, cours 14/04, ligne 1181).
+- Humaniser passée sur l'ensemble : quelques annonces et chutes retirées (8, 13, 14, 19, 21).
+
+**Découpage : 32 leçons, gardées.** Paires pesées : 14 et 15, 17 et 18, 20 et 21, 27 et 28, 31 et 32. Aucune ne porte une seule question. Les réunir donnerait des leçons de 1 700 à 2 200 mots et referait les leçons doubles de l'ancienne version. 27 et 28 ont le même début de titre, mais la première demande ce que montre le texte, la seconde ce que croit l'Église. Le nom du livre en tête des titres et l'introduction rangent l'ensemble en groupes.
+
+**Mesure.** × 1,63. L'ancienne version était déjà la plus fournie, et chaque maillon que j'ai trouvé manquant a été remis. Rien n'est à allonger pour le nombre.
+
+**Points « À relire de près » tranchés**
+- 5 : l'argument « ce père et ses enfants le seraient aussi » est bien dans la Haggada (« Avadim hayinu », texte lu en ligne). Il reste.
+- 12 : la lampe devant le tabernacle : canon 940, sur le site du Vatican. Elle reste.
+- Doctrine (4, 10, 11, 18, 21, 22, 24, 26, 29, 32) : conforme à l'ancienne version, déjà vérifiée ; l'endurcissement, les trois mille morts, l'interdit et la réponse de 1906 comparés aussi aux passages des cours. La main guérie (26) convient : Dieu agit, et c'est l'homme qui serre la main.
+- 21 : les traits de la faute à Meriba sont donnés comme des lectures, et le texte dit qu'il ne la détaille pas. Bien.
+- 22 : le cours affirme que le peuple « ne sait rien » de Balaam (14/06, ligne 841) ; la leçon dit plus justement que le texte n'en parle pas. Gardé.
+- 30 : le tableau des figures aide, car chacune a été racontée.
+
+**Cours et diagramme** (consultés par passages, le diagramme lu en entier)
+COURS : 14/04, ligne 1257, « Les prêtres pour le service ; les Israélites jusqu'à l'entrée, pour y apporter leurs offrandes ». À préciser : « les Israélites y entrent pour apporter leurs offrandes ». Preuve : Lévitique 1:3-5, où celui qui offre égorge lui-même la bête devant le Seigneur, à l'autel qui est dans le parvis ; et 14/05, ligne 484, « Entrer au parvis ».
+DIAGRAMME : même point, « Les Israélites s'avancent jusqu'à l'entrée pour apporter leurs offrandes », alors que le même diagramme dit de l'Israélite pur : « il peut entrer au parvis ». À préciser de la même façon.
+
+**Jugement.** Un débutant peut redire presque toutes les leçons : les récits portent l'idée, et la question du début reçoit sa réponse. Restent plus exigeantes la 27 (quatre documents, trois savants, trois degrés de solidité : on redit la différence entre fait et hypothèse, moins le détail), la 29 (trois sortes de lois, puis quatre cas) et la 19, qui enchaîne six scènes. Les trente-deux leçons font un long parcours, justifié par quatre livres.

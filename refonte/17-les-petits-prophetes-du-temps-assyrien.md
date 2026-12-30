@@ -55,3 +55,45 @@ Corps : 13 480 mots avant, 19 339 après (x 1,43). Leçons : 10 avant, 13 après
 ## Erreurs trouvées
 Une seule, une imprécision historique, que le cours évite lui-même ailleurs. Rien d'autre relevé dans les leçons lues des cours 10, 11, 12, 13 et 19 (sans leurs exercices), ni dans le diagramme.
 - `cours/17/19.txt`, ligne 19, « dans les rues de Ninive, capitale de l'Assyrie » ; ligne 119, « La conversion de toute la capitale de l'Assyrie, roi compris » ; `cours/17/13.txt`, ligne 287, « Ninive, la capitale assyrienne » ; `cours/17/10.txt`, ligne 667, « il pardonne à la capitale ennemie ». Correction : « la grande ville de l'Assyrie », comme le texte biblique. Preuve : Ninive ne devient capitale que sous Sennachérib (704-681), donc après le temps de Jonas (Metropolitan Museum, essai « Nineveh ») ; `cours/17/10.txt`, ligne 554, écrit déjà « Ninive, future capitale de l'Assyrie », et le diagramme « la grande ville de l'Assyrie ». Défendable si l'on parle du point de vue de l'auteur tardif du récit.
+
+## Relecture
+**Redite, leçon par leçon (après la première lecture, sans source)**
+1. Le peuple libéré d'Égypte s'est coupé en deux royaumes ; le Nord s'enrichit puis tombe sous l'Assyrie en 722, Juda est envahi en 701. Des prophètes l'annoncent au nom de Dieu pour que l'on revienne. On a gardé leurs paroles, et douze livres courts tiennent sur un seul rouleau.
+2. Un éleveur de Juda voit au Nord des paysans ruinés dans les règles. Il fait condamner sept voisins, puis le huitième nom est Israël. Avoir été choisi rend plus responsable.
+3. Celui qui profite sans vouloir savoir a sa part dans l'injustice. Dieu refuse des fêtes payées par le tort fait aux pauvres, comme un père refuserait un cadeau volé. Le pauvre est à lui.
+4. Le jour attendu sera ténèbres pour un peuple injuste. Amos prie pour lui deux fois, puis on le chasse de Béthel, et le royaume tombera. Dieu relèvera pourtant la cabane de David, et Jacques y voit l'entrée des autres peuples.
+5. Osée épouse une femme infidèle, et leurs enfants portent des noms de rupture. Dieu, trahi pour Baal, dit trois fois « C'est pourquoi », et la troisième fois il va la courtiser. L'Alliance est un mariage, et l'amour fidèle peut recommencer.
+6. Le peuple s'appuie sur des statues, des alliés, des armées. Il chante un retour sans aveu ; Dieu refuse de détruire son enfant, puis lui souffle les vrais mots.
+7. Jésus cite Osée pour défendre sa table et ses disciples. Il est le Fils fidèle appelé d'Égypte, et l'époux qui donne sa vie. Les noms des enfants sont retournés pour tous les peuples.
+8. Michée voit des champs volés en règle et des prophètes payés. Il annonce que Jérusalem sera labourée ; Ézékias l'écoute, et ce souvenir sauve Jérémie. La ville tombe quand on n'écoute plus.
+9. La montagne ruinée devient une école où les peuples apprennent la paix, commencée et pas encore entière. Un nouveau David sortira de Bethléem. L'Église y lit la double origine du Christ.
+10. Dieu ouvre un procès en demandant ce qu'il a fait de mal. Un homme veut payer, et Dieu demande le droit, la bonté et la marche avec lui. Il jette les péchés à la mer.
+11. Jonas fuit, les marins païens adorent, le poisson le sauve. Ninive change et vit, et Jonas est furieux. Dieu lui répond par un ricin et une question.
+12. Le prophète est ancien, le livre sans doute bien plus récent ; récit pour enseigner ou histoire arrivée, l'Église n'a pas tranché. Israël est choisi pour tous. Jésus fait de Jonas le signe de sa mort et de sa résurrection.
+13. Dieu s'est dit lent à la colère après le veau d'or. Ce qui suit une menace dépend de la réponse. C'est le même Dieu que celui de Jésus.
+
+**Ce qui m'avait arrêté**
+- 1 : « une trentaine d'années » entre 760 et 722 ; « celui de Béthel » (sanctuaire ou veau ?) ; « le Christ » et « les orthodoxes » employés sans un mot. 2 : on ne savait pas où sont Gaza et Tyr, alors que le texte dit qu'on entoure Israël ; « apôtre » jamais expliqué.
+- 4 : quelles épreuves avaient déjà averti le peuple ; « Évangiles » expliqués seulement en leçon 7 ; « ce vendredi » sans que l'on ait dit que Jésus est mort un vendredi ; « tels qu'ils sont », qui pouvait faire croire que rien n'est demandé aux païens.
+- 6 : « sabbat » expliqué seulement en leçon 7. 8 : le Temple « rebâti après l'exil » sans que l'exil soit raconté. 9 : le passage brusque de la ruine à la montagne restait sans explication. 11 : la raison de saint Jérôme était trop courte pour être comprise. 12 : pourquoi l'on cite « Simon, fils de Jonas ».
+- 13 : « On peut toujours revenir », alors que le bilan dit que le refus a un terme.
+
+**Corrigé**
+- Tous les points ci-dessus, à leur place.
+- Remis du diagramme et de l'ancienne version : les trois parties de Michée, de la menace à la promesse, et la date discutée des chapitres 4 à 7 (9) ; la ruine de Samarie annoncée par Michée (8) ; le nom de Jonas, « colombe », et celui de son père (11) ; le mouvement du livre d'Osée (5) ; « rétablissez le droit à la porte », Amos 5:15 (3) ; la plainte d'Amos, « vous n'êtes pas revenus » (13). Les lignes « Laissé au cours complet » et « À relire de près » qui en parlent sont donc dépassées.
+- Skill humaniser passée sur l'ensemble : sept phrases trop appuyées ou hachées reprises (2, 3, 5, 6, 7, 9, 11).
+- Découpage gardé, treize leçons. Trois pour Amos, trois pour Osée, trois pour Michée, deux pour Jonas : le sommaire se lit d'un coup d'œil, et chaque leçon porte sa question. Aucune paire voisine ne pose la même.
+- Mesure : le corps est à 1,45 fois l'ancien. C'est sous le double, et je n'ai rien trouvé qui manque encore pour comprendre.
+
+**Points « À relire de près », tranchés**
+- Cas imaginés : tous annoncés, ils restent. L'approbation de la foule de Béthel est dite imaginée, comme dans le cours.
+- 4 : saint Thomas, conforme au cours (`cours/17/11.txt`, ligne 878). « Le Fils prend sur lui le jugement », librement et par amour : c'est la phrase de l'ancienne version, gardée. La hutte de David, les deux opinions : conforme au cours.
+- 7 : le titre d'époux et le sens de « s'accomplir » : conformes au cours (`12.txt`).
+- 9 : double origine du Christ : conforme (`13.txt`), le premier sens est dit d'abord. 10 : Impropères et responsabilité de la Passion : justes. 12 : le genre de Jonas : l'Église n'a pas tranché, c'est bien dit.
+
+**Erreurs présentes aussi dans les cours**
+COURS : `cours/17/19.txt`, ligne 19, « dans les rues de Ninive, capitale de l'Assyrie » ; ligne 119, « La conversion de toute la capitale de l'Assyrie » ; `cours/17/13.txt`, ligne 287, « Ninive, la capitale assyrienne » ; `cours/17/10.txt`, ligne 667, « il pardonne à la capitale ennemie ». Correction : « la grande ville de l'Assyrie » (« la grande ville ennemie » pour la dernière). Preuve : `cours/17/10.txt`, ligne 554, écrit « Ninive, future capitale de l'Assyrie », et le diagramme « la grande ville de l'Assyrie ». Relevé par l'auteur de la refonte ; imprécision légère.
+Rien relevé dans le diagramme.
+
+**Jugement**
+Un débutant peut redire chaque leçon. Deux demandent plus d'attention : la 1, parce qu'elle présente d'un coup le peuple, l'empire, les prophètes et le rouleau, et la 4, qui suit Amos à travers cinq scènes avant d'arriver à l'assemblée de Jérusalem ; le récit de Béthel y tient bien le fil. Les plus réussies sont la 2, la 5 et la 11. Aucune décision humaine n'est nécessaire.

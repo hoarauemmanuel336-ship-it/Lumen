@@ -64,3 +64,64 @@ Corps : 16 841 mots en 16 leçons, environ 28 500 en 25 leçons (x 1,69). L'anci
 
 ## Erreurs trouvées
 Aucune trouvée dans les parties lues du cours ni dans le diagramme.
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. Quatre livres racontent Jésus. Le quatrième vient d'un disciple qui tait son nom et se dit aimé. Il a choisi quelques signes pour que le lecteur croie et qu'il ait la vie.
+2. Avant le monde, le Verbe est là, distinct du Père et Dieu comme lui ; Arius disait le contraire, Nicée a répondu. Il est une lumière que l'on refuse ou que l'on accueille. Il s'est fait homme, comme Dieu demeurait autrefois sous une tente, et il fait connaître le Père.
+3. Le Baptiste n'est que la voix. Il montre l'Agneau, qui rappelle la nuit d'Égypte, le Serviteur et Isaac. Deux disciples viennent voir, et la nouvelle passe de l'un à l'autre.
+4. Le vin manque, Marie le dit, Jésus change l'eau des jarres. L'heure dont il parle est celle de la croix. Un signe est un fait qui en montre plus, comme la fumée montre le feu ; ici, l'Époux.
+5. Jésus chasse les marchands de la maison de son Père. Le sanctuaire qu'il relèvera en trois jours est son corps. Les disciples ne l'ont compris qu'après la Résurrection.
+6. Nicodème doit naître d'en haut, de l'eau et de l'Esprit, et l'Église y lit le baptême. Comme le serpent de bronze, Jésus sera élevé, parce que Dieu aime le monde. Chacun se juge en ouvrant ou en fermant à la lumière.
+7. Jésus demande à boire à une étrangère et lui promet l'eau vive. Il lui dit sa vie sans la condamner, et se fait connaître comme le Messie. Son village croit, puis un père part sur une simple parole.
+8. Un malade guéri le sabbat : « Mon Père est à l'œuvre, et moi aussi. » On comprend qu'il se fait l'égal de Dieu. Le Fils reçoit tout du Père et fait tout ce qu'il fait.
+9. Cinq pains nourrissent une foule qui veut un roi. Jésus dit qu'il est le pain, puis que ce pain est sa chair ; l'Église y lit l'Eucharistie. Beaucoup partent, Pierre reste parce qu'il se fie à lui.
+10. À la fête de l'eau et des lampes, Jésus se dit la source, qui est l'Esprit, et la lumière. Il ne condamne pas la femme et lui demande de ne plus pécher.
+11. Le péché rend esclave, le Fils rend libre. « Avant qu'Abraham fût, Je suis » reprend le Nom du buisson, et l'on ramasse des pierres. « Les Juifs » veut souvent dire les autorités, jamais un peuple condamné.
+12. La cécité n'est pas une punition. Plus on interroge le guéri, mieux il voit qui est Jésus ; ceux qui disent voir se ferment. Le bain fait penser au baptême.
+13. Jésus est la porte et le berger que Dieu avait promis d'être. Il donne sa vie librement. Le Père et lui sont deux et un seul Dieu, et les fêtes trouvent en lui ce qu'elles attendaient.
+14. Jésus attend, Lazare meurt. Il pleure comme un homme et l'appelle comme Dieu. Lazare mourra encore, Jésus non ; et ce signe décide sa mort, que Caïphe explique sans le savoir.
+15. Sept signes, et l'on peut voir sans croire. Il faut se fier à celui qui parle. La vie éternelle est une amitié avec Dieu qui commence maintenant et s'achèvera à la résurrection.
+16. Un parfum, un âne, des Grecs : l'heure est venue. Le grain meurt et porte du fruit. La croix est une gloire à cause de l'amour qu'on y voit, non de la souffrance.
+17. Jésus lave les pieds : il va donner sa vie, et nous devons servir. Il tend une bouchée à Judas, qui sort dans la nuit. Aimer « comme je vous ai aimés », voilà le nouveau.
+18. Jésus est le chemin ; qui l'a vu a vu le Père. « Plus grand que moi » se dit selon son humanité. Il est la vigne, et la dernière de sept images.
+19. Il part pour que l'Esprit vienne, qui défend et rappelle. La douleur sera celle d'une naissance. Il prie pour lui, pour les siens et pour nous, que nous soyons un.
+20. Jésus se livre, Pierre renie près d'un feu. Pilate sait Jésus innocent et cède. Chacun se juge devant un roi couronné d'épines, à l'heure des agneaux.
+21. Jésus donne sa mère au disciple, dit que tout est accompli, remet l'esprit. Du côté ouvert sortent le sang et l'eau : l'Esprit, le baptême, l'Eucharistie, l'Église. Nicodème vient au grand jour.
+22. Le disciple croit devant des linges, Marie à l'appel de son nom, Thomas devant les plaies. Le soir, Jésus donne la paix, l'Esprit et le pouvoir de pardonner. Heureux ceux qui n'ont pas vu.
+23. Une nuit sans poisson, puis cent cinquante-trois. Trois questions près d'un feu relèvent Pierre, qui reçoit les brebis. Chacun a son chemin.
+24. Irénée tenait de Polycarpe que ce disciple est Jean. On discute de qui a tenu la plume, et l'Église laisse la question ouverte. Le livre date de 90 à 100 environ, et un papyrus écarte une date tardive.
+25. Même histoire, autres lieux, autre durée, longs entretiens. Jean aime le malentendu, le double sens et l'ironie. « Spirituel » veut dire que l'Esprit fait voir le sens de faits réels.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « presque la moitié » pour les chapitres 13 à 20 (ils en font moins de 40 %) : « plus du tiers » ; « oint » expliqué dans le mot clé.
+- 2 : Nicée répondait « par un seul mot » qui ne venait qu'ensuite ; « lui et ses compagnons » ne disait pas qui.
+- 3 : la conclusion mettait Philippe et Nathanaël dans la maison du premier jour et disait que chacun avait été amené par un autre. Faux pour Philippe, que Jésus appelle lui-même (Jean 1:43). Texte et essentiel refaits ; « ricane » : « se moque ».
+- 4 : le serpent de la Genèse arrivait sans son histoire. 5 : la leçon 2 manquait aux prérequis ; deux phrases en « donc » fondues.
+- 7 : « l'Empire » n'avait pas été présenté. 8 : « on arrête le miraculé » se lisait comme une arrestation ; « Moïse, qu'ils aiment tant » : le texte dit « en qui vous avez mis votre espérance » (Jean 5:45).
+- 9 : « il n'a fait que parler » oubliait la nuit sur le lac ; le rapprochement des gestes (les pains, le dernier repas), présent dans l'ancienne version, est revenu.
+- 10 : « la femme […] l'a su avant les autres » : inventé, et contraire à l'ordre du récit. Retiré.
+- 12 : « Trois interrogatoires », alors que le lecteur en compte quatre avec les parents : nouveau titre.
+- 16 : Judas n'avait plus paru depuis la leçon 9 : il est représenté. 17 : « lui tourne le dos » était ambigu.
+- 19 : « Le livre que vous lisez » (c'est l'initiation) ; « Dieu chez quelqu'un », phrase hachée ; les disciples « qu'il va laisser seuls » contredisait Jean 14:18.
+- 20 : la proposition de libérer Jésus se suivait mal. 21 : les quatre soldats, puis la soif, mieux amenés ; la leçon 5 ajoutée aux prérequis.
+- 23 : « personne n'a encore parlé » du reniement : nous savons seulement que le livre n'en dit rien.
+- 24 : un « troisième indice » sans premier ni deuxième clairs : le premier dit maintenant ce qu'il prouve. 25 : la définition des synoptiques tombait avant toute phrase.
+- Skill humaniser passée sur l'ensemble : quelques phrases courtes liées, le reste gardé.
+
+### Découpage et mesure
+Vingt-cinq leçons gardées. J'ai pesé 4 et 5, 6 et 7, 12 et 13, 18 et 19, 22 et 23, 24 et 25 : aucune paire ne porte une seule question, et réunies elles feraient 1 900 à 2 500 mots, comme les leçons chargées dont on est parti. L'introduction les range en groupes. S'il fallait réduire, 4 et 5 se réuniraient le plus facilement. Longueur : x 1,69, suffisant ; rien à ajouter.
+
+### « À relire de près », tranché
+- « Docètes », du grec *dokein*, « paraître » : confirmé par d'autres cours du parcours.
+- Saint Jérôme et le vieil apôtre : le détail (porté à l'assemblée, la réponse) est dans un autre cours, avec sa référence (Commentaire sur l'épître aux Galates, sur 6:10).
+- La parole intérieure de saint Augustin (2) : je ne l'ai pas retrouvée dans les cours fouillés ; elle est, de mémoire, dans La Trinité, livre XV. Gardée, avec sa limite dite.
+- Cas imaginés : tous se reconnaissent comme tels. Points de doctrine (baptême, Eucharistie, « plus grand que moi », Marie, pardon des péchés, charge de Pierre, auteur, date de la Pâque) : comparés au cours 18/06, conditions et degrés d'autorité présents.
+- Lu en entier pour cette relecture : la prose du cours 18/06 sans ses exercices, l'ancienne version sans ses exercices, le diagramme. Bible : vérificateur, et relecture des passages corrigés.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les récits (3 à 7, 9, 12, 14, 17, 20 à 23) se suivent sans avoir ouvert la Bible. Trois demandent plus d'attention : la 2, où l'on redit mieux la tente que la réponse sur l'article grec ; la 18, qui porte quatre sujets ; la 24, dont on retient la chaîne des témoins et le papyrus, moins bien Papias et les réponses de 1907 et 1955.

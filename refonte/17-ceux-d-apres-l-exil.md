@@ -13,6 +13,7 @@
 - 10, Le messager et Élie (texte et récit) : Dieu vient, précédé d'un messager. Manque : Élie au Carmel, Jean-Baptiste raconté, la dîme et la sixième dispute à leur place. **Refaire**, en deux leçons.
 
 ## Fait (vingt-deux leçons)
+(Numéros d'avant la relecture, qui a réuni 2 avec 3 et 15 avec 16 : voir « Relecture ». Il y a maintenant vingt leçons.)
 1. Joël : le pays dévoré : les insectes, l'autel vide, l'armée et son chef.
 2. Joël : « Déchirez vos cœurs » : l'appel, le « qui sait », la prière des prêtres, les années rendues.
 3. Joël au mercredi des Cendres : la messe du jour, Joël et Matthieu 6, la pénitence.
@@ -61,3 +62,58 @@ Corps : 12 170 mots en 10 leçons, 22 519 en 22 leçons (x 1,85). La plus longue
 
 ## Erreurs trouvées
 Aucune nouvelle. Les deux déjà notées dans `erreurs-17-ceux-d-apres-l-exil.md` (cours 22, « témoin de l'Alliance trahie » ; diagramme, « bâtira le temple du Seigneur ») sont déjà corrigées dans les textes que j'ai lus.
+
+## Relecture
+**Découpage : 20 leçons au lieu de 22.** Joël 1-4, Aggée 5-7, Zacharie 8-15, Malachie 16-20.
+- 2 et 3 (« Déchirez vos cœurs », le mercredi des Cendres) portaient au fond une seule question, le cœur et le geste. Réunies en 2. La seconde partie est resserrée ; les conditions restent (cendres non sacramentelles, Catéchisme 1430, 1431, 1432, 1434).
+- 15 et 16 (le transpercé, le berger frappé) racontaient chacune la moitié de la même Passion et posaient une même énigme : un homme tué, si proche de Dieu. Réunies en 14. Les deux énigmes de Zacharie viennent d'abord, puis l'Évangile dans l'ordre des jours : le mont des Oliviers, la lance, la source, le rassemblement.
+- « Qui a écrit ces chapitres ? » passe en tête de la 13, là où le lecteur voit le livre changer d'allure, avec son exercice.
+- Les autres restent séparées. La plus courte, la 11 (la couronne), a sa propre question. Les réunir ferait des leçons de deux questions.
+Introduction, prérequis, bilan et numéros accordés.
+
+**Ma redite, leçon par leçon**
+1. Des insectes ont tout mangé, et l'autel n'a plus rien à offrir. Joël y entend venir le jour de Dieu, qui conduit lui-même cette armée. Il n'accuse pas les victimes, il les envoie crier vers Dieu.
+2. Dieu appelle encore à revenir, le cœur avant le vêtement, parce qu'il est bon. Il rend les années perdues. L'Église lit cette page le jour des cendres, qui sont un signe et non un sacrement.
+3. Dieu promet son Esprit à tous, jusqu'aux esclaves. À la Pentecôte, Pierre dit que c'est fait, par Jésus. Le grand jour, lui, est encore attendu.
+4. Dieu juge les nations pour des enfants vendus. Sa vengeance est la justice rendue à ceux que personne n'a défendus. Le livre n'a pas de date sûre.
+5. Le Temple brûlé en 587 n'est pas rebâti en 520 : « ce n'est pas le moment ». Aggée demande pourquoi c'est le moment pour leurs maisons. Dieu réveille leur courage, ils se mettent au travail.
+6. L'impureté se transmet, pas la sainteté : être près de l'autel ne suffit pas. Les sacrements agissent par le Christ, mais on peut les recevoir mal. Jésus touche le lépreux et le rend pur.
+7. Ce pauvre Temple aura une plus grande gloire : le Fils de Dieu y entrera. Zorobabel sera comme un sceau, il ne règne pas, et la promesse passe par lui jusqu'à Jésus.
+8. Rentrés chez eux, il leur reste à revenir à Dieu. Trois visions : Dieu n'a pas oublié, il brise les puissants, il sera le rempart.
+9. Le grand prêtre en habits sales est accusé ; Dieu fait taire l'Accusateur et le rhabille. Zorobabel finira le Temple par l'Esprit de Dieu.
+10. Le rouleau juge chaque coupable, le boisseau emporte le mal, les chars referment la nuit. Ces images ne sont pas un code.
+11. On pose une couronne sur un prêtre, puis on la range au Temple : elle attend le Germe, roi et prêtre, le Christ.
+12. Faut-il encore jeûner ? Pour qui jeûniez-vous ? Défendez la veuve. Les jeûnes deviendront des fêtes, et l'on jeûne encore en attendant l'époux.
+13. Un roi vient sur un âne, un bon berger est payé trente pièces. Jésus entre sur un ânon, Judas le vend trente pièces.
+14. Dieu dit « moi » d'un homme transpercé et fait frapper son compagnon. Sur la croix, le Fils de Dieu fait homme est percé. Ses meurtriers restent coupables, et le Père en tire le salut de tous.
+15. Jérusalem tombe, Dieu vient, la lumière et l'eau ne finissent plus, les ennemis reviennent en pèlerins. On l'espère sans calculer.
+16. « En quoi nous as-tu aimés ? » Dieu montre Jacob choisi sans mérite, et un peuple toujours là. « Haïr » veut dire ici ne pas choisir.
+17. Des prêtres offrent des bêtes malades. Dieu annonce une offrande pure partout : la messe, que le mauvais prêtre ne peut pas gâter.
+18. Des maris renvoient leur femme et pleurent à l'autel. Dieu était témoin. Jésus retire la permission de Moïse.
+19. Où est la justice ? Dieu vient, comme un feu qui purifie. La dîme n'est pas un marché. Il se souvient de ceux qui le servent.
+20. Élie reviendra ramener les cœurs. C'est Jean-Baptiste, par sa mission. Et « devant toi » met Jésus à la place de Dieu.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé** (numéros nouveaux)
+- 3 : la Pâque juive n'était pas présentée. « Dieu l'a fait Seigneur » ne disait pas que c'est le nom que la Bible donne à Dieu, dont dépend toute la suite.
+- 5 : « cela a suffi pour qu'ils l'entendent » contredisait le corrigé (le discours seul n'aurait pas suffi).
+- 6 : la fondation posée en décembre 520 surprenait, après celle du retour (leçon 5). Une phrase le dit, sans trancher entre les explications du cours 17/20, ligne 138.
+- 7 : le récit revenait d'octobre après décembre sans le dire ; les deux dates sont situées.
+- 8 : le texte donnait les trois « peurs » comme un fait. Il dit maintenant que le prophète ne les nomme pas et qu'on les devine.
+- 10 : « apaisent l'esprit de Dieu » restait obscur. Les deux lectures du cours 17/21, ligne 470, sont données.
+- 11 : « un siècle plus tôt » pour Jérémie devient « moins d'un siècle ». L'argument contre Zorobabel était faible ; il s'appuie maintenant sur Zacharie 3:8 (« je vais faire venir »), que montre le diagramme et qui manquait.
+- 13 : le prophète perd patience lui aussi (Zacharie 11:8), et le second bâton n'était jamais brisé alors que la suite disait « ses bâtons ». « On le paie pour qu'il s'en aille » était inexact : c'est lui qui part et demande son salaire. « Pasteur » est expliqué.
+- 14 : « des hommes ont tué un envoyé de Dieu », donné pour certain, dépassait le texte : devenu « cet homme a été tué par les siens ». « Une foule avait crié » : on dit quoi. Le mot « Passion » est présenté.
+- 15 : les deux mers sont nommées (cours 17/21, ligne 1162).
+- Humaniser passée sur l'ensemble, à la lecture : peu à reprendre, la prose était déjà liée.
+
+**« À relire de près », tranché**
+- Vingt leçons : gardées. Dates, « vers l'an 30 » et neuf heures : justes (cours 17/18, lignes 730 et 786).
+- Cas imaginés : tous reconnaissables comme tels ou dans un exercice ; gardés.
+- Doctrine : contrôlée aux cours pour les points délicats (sacrements et dispositions, 17/20 ligne 536 ; dessein du Père et faute des hommes, 17/21 ligne 1069 ; Trente, 17/22 ligne 462 ; Élie à la fin des temps, non défini). Rien à changer.
+- Leçon 18, les personnes divorcées membres de l'Église : gardé, déjà vérifié dans l'ancienne version, et cela protège des lecteurs blessés.
+
+**Longueurs** : corps de 12 170 à environ 22 450 mots (x 1,85), de 10 à 20 leçons. Les plus longues sont la 2 et la 14, près de 1 700 mots ; la plus courte est la 11.
+
+**Erreurs dans le cours ou le diagramme** : aucune nouvelle.
+
+**Jugement.** Un débutant peut redire presque toutes les leçons : chacune part d'une scène, et la question du début y trouve sa réponse. Deux restent difficiles. La 14, par son sujet et sa longueur : on redit bien les deux énigmes et la Passion, moins facilement pourquoi Dieu peut dire « moi ». La 7 : elle tient deux promesses et une question de traduction, et l'on risque d'oublier le Désiré des nations. La 10 demande d'avoir les huit visions en tête ; le tableau y aide.
