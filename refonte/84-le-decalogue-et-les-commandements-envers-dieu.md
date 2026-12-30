@@ -46,11 +46,14 @@ Corps : 11 643 mots avant, 20 061 après (x 1,72). Leçons : 8 avant, 17 après.
 - Cas imaginés, annoncés comme tels ou évidents : époux réconciliés, nageur, haine silencieuse, mère qui s'emporte, femme du malade, médecin de garde, entreprise aux comptes faux, mère en deuil, trois hommes à table, lettres sans réponse, promeneur, ville sans jour commun.
 - Leçon 1 : les tables brisées comme signe de l'Alliance rompue (« La colère n'explique pas tout ») est une lecture, non le texte même.
 - Leçon 3 (nul ne peut dispenser d'un commandement) et leçon 17 (le curé peut dispenser de la messe) : une phrase de la leçon 17 explique la différence ; à relire.
-- Leçon 7 : l'encadré sur la détresse et sur celui qui s'est donné la mort n'était pas dans l'ancienne version. Il protège une personne blessée ; sa dernière phrase suit le Catéchisme, n. 2283, cité de mémoire, sans vérification.
+- Leçon 7 : l'encadré sur la détresse et sur celui qui s'est donné la mort n'était pas dans l'ancienne version. Il protège une personne blessée ; sa dernière phrase suit le Catéchisme, n. 2283, vérifié sur vatican.va (FRA0013/_P7U.HTM).
 - Leçon 8 : le devoir des sociétés et *Dignitatis humanae*, repris de l'ancienne version, dans un ordre nouveau.
-- Leçon 13 : l'image des lettres laissées sans réponse, et celle de l'auteur connu par son livre, sont de moi. La sainteté reconnue de Charles de Foucauld (2022) et les dates de Marx ne viennent pas du cours et n'ont pas été vérifiées en ligne.
+- Leçon 13 : l'image des lettres laissées sans réponse, et celle de l'auteur connu par son livre, sont de moi. La canonisation de Charles de Foucauld (15 mai 2022) n'est pas dans le cours ; vérifiée en ligne (titres de presse et homélie du Saint-Siège). « Karl Marx, au XIXe siècle » est un ajout de culture générale, non vérifié en ligne.
 - Leçon 14 : « lui crier sa révolte, sans pécher », avec la condition de s'adresser encore à Dieu avec foi.
-- Aucune recherche en ligne n'a été faite : les faits viennent des cours, de l'ancienne version et de la Bible, sauf ceux signalés ici.
+- Hors ces deux vérifications, les faits viennent des cours, de l'ancienne version et de la Bible, sauf ceux signalés ici.
 
 ## Erreurs trouvées
 Aucune relevée. Les cours n'ont pas été relus en entier dans ce but.
+
+## À savoir
+`file.py prendre` et `file.py fini` lancent d'eux-mêmes `sauver-tout.sh`, qui pousse le dossier sur la branche GitHub `travail/initiations`. Je n'ai rien poussé autrement. Cette fiche a été retouchée après le dernier passage de `fini`.
