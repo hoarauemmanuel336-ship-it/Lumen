@@ -58,3 +58,54 @@ Par leçon : 1 : 1 621 ; 2 : 1 471 ; 3 : 1 379 ; 4 : 1 212 ; 5 : 1 470 ; 6 : 1 3
 
 ## Erreurs trouvées
 Aucune relevée dans le cours ni dans le diagramme.
+
+## Relecture
+**Redite de chaque leçon**
+1. Les rois d'Espagne et de Portugal prennent la mer pour l'or, les épices et la foi. Le pape trace une ligne en 1493, mais le partage durable vient d'un traité entre les deux rois, et les papes leur confient l'Église d'outre-mer. La mission y gagne des navires et y perd sa liberté, pendant que les Indiens meurent des épidémies, de la guerre et du travail forcé.
+2. Des dominicains accusent les colons en 1511. Las Casas lit dans la Bible que l'offrande prise aux pauvres est un meurtre, rend ses Indiens et les défend cinquante ans. En 1537, Paul III déclare tout peuple maître de sa liberté et de ses biens, mais le roi empêche les peines d'être appliquées.
+3. Vitoria montre qu'aucune des raisons données pour prendre l'Amérique ne tient, car elle avait des maîtres. À Valladolid, Sepúlveda veut soumettre avant de prêcher, Las Casas répond que la foi se propose. L'assemblée ne tranche pas, et la loi de 1573 met la prédication avant la force.
+4. Douze franciscains apprennent la langue des Aztèques, enseignent, et brûlent aussi leurs livres. La foi vient avec les vainqueurs, mais elle dure. Guadalupe la rend mexicaine, sans que personne soit obligé de croire à l'apparition.
+5. Turibe fait parler l'Église en quechua. Les réductions protègent les Guaranis jusqu'à ce que des rois les ruinent, et elles n'ont pas formé de prêtres guaranis. Au Canada, huit missionnaires meurent dans une guerre où leur foi a eu part.
+6. Le Kongo demande le baptême, puis la traite l'emporte malgré les lettres de son roi. On demandait si un captif était bien acquis, presque jamais si un homme peut appartenir à un autre. L'Église condamne la traite en 1839, l'esclavage ensuite, et demande pardon en 2026 ; Pierre Claver, lui, soignait des frères.
+7. Xavier apprend à changer de mots et d'habit. L'Église du Japon survit deux siècles sans prêtres. Rome envoie alors des évêques sans diocèse, que nul roi ne choisit, pour former des prêtres du pays.
+8. Ricci devient lettré chinois et Nobili ascète indien : la manière change, la foi non. Un mot pour Dieu doit être compris sans tromper. La séparation d'avec les pariahs touche à l'unité des baptisés.
+9. Tous savaient que l'on n'adore que Dieu ; on se disputait sur le sens d'un geste. Rome interdit les rites quand elle les juge religieux, au prix de la mission, et les permet en 1939 quand ils sont devenus civils. La règle a changé, la foi non.
+10. Pour Jansénius, la volonté penche comme une balance, et Dieu ne donne la grâce victorieuse qu'à quelques-uns. L'Église répond que tout bien vient de Dieu, que l'homme peut refuser, et que le Christ est mort pour tous. Les cinq phrases condamnées sortent toutes de la balance.
+11. Angélique réforme Port-Royal, où l'on défend Jansénius. Arnauld accepte la condamnation des phrases et nie qu'elles soient dans le livre ; les religieuses refusent de le signer. L'Église avait raison sur le fond, et la fin de l'abbaye fut une injustice.
+12. La bulle condamne cent une phrases d'un livre de prières, au sens du livre. Des évêques en appellent au concile, et la querelle passe à une tombe, puis au chevet des mourants. On ne parle plus de grâce, on choisit son camp.
+13. Les uns excusaient tout, les autres exigeaient un cœur déjà guéri. Pascal a raison contre les premiers et il est injuste envers les jésuites pris tous ensemble. Les seconds ont répandu la peur de communier, que Pie X a corrigée : l'état de grâce et une intention droite suffisent.
+14. Le roi craint d'être déposé, les évêques se savent successeurs des Apôtres, les juges gardent les lois du royaume. Une affaire de revenus mène aux quatre articles. Le pape refuse d'instituer les évêques, et le roi renonce à imposer le texte.
+15. Un gallican donne trois faits exacts, qui ne prouvent pas ce qu'il croit. Vatican I définit que le pape ne se trompe pas quand il définit la foi pour toute l'Église, sans attendre l'accord des évêques, qui ne manque jamais. Les évêques tiennent pourtant leur charge du Christ.
+16. Febronius veut un pape sans pouvoir, avec l'aide des princes. Joseph II ouvre des paroisses, règle les cierges et ferme les couvents « inutiles ». L'Église réclame sa liberté et tient la prière pour la meilleure part.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- Titres 3 et 4 : seuls dans le sommaire, « De quel droit ? » et « La foi des vaincus » ne disaient pas de quoi l'on parle. Ils deviennent « De quel droit conquérir l'Amérique ? » et « Le Mexique : la foi des vaincus ».
+- 2 : « Ils s'attendent à un sermon sur Noël » était une pensée inventée, retirée. La présentation de Las Casas enchaînait cinq « Il ».
+- 3 : Charles Quint est nommé dès l'ouverture. « À eux seuls » se lisait de travers (les péchés, ou les princes ?).
+- 4 : « libre de penser ce qu'il veut » de Tepeyac disait trop. La phrase suit maintenant le cours, et la canonisation dit aussi que l'Église tient l'existence de Juan Diego pour établie.
+- 5 : « il reçoit tous les ordres » expliqué. Turibe était dit saint dans l'essentiel sans l'avoir été dans le récit.
+- 6 : « Il savait qui il soignait » prêtait une pensée à Pierre Claver, retirée. La liste des « justes titres » était faite de morceaux de phrases, et « plutôt que de le tuer » n'est pas dans le cours.
+- 7 : la chambre partagée avec Ignace n'est pas dans le cours, qui parle de Pierre Favre. Remplacé par leur rencontre à Paris. « Le Japon explique le premier » est développé.
+- 8 : « il n'y verrait que le supplice d'un inconnu » était mis dans la bouche des jésuites ; c'est maintenant une explication de la leçon.
+- 10 : la définition de la grâce efficace arrivait sans être annoncée ; deux phrases l'amènent. « L'amour ne se tire pas d'une balance » était obscur.
+- 11 : en 1602, le père d'Angélique n'avait pas encore ses vingt enfants.
+- 12 : « les philosophes » expliqués.
+- 13 : l'ordre de la confession (absolution, puis pénitence) est remis, comme dans l'ancienne version, car sans lui la demande d'Arnauld ne se comprend pas. « Janséniste » au sens d'austère : la première raison, une doctrine de la grâce, est remise.
+- 14 : « sacrés » expliqué, le roi d'Angleterre situé dans le temps.
+- 15 : « Vous savez déjà ce que Vatican I en a fait » renvoyait à une chose non dite pour le troisième article ; c'est dit. Constantinople situé.
+- 16 : Louvain est rattaché aux États de Joseph II. Une suite de phrases hachées est recousue.
+
+**Points « À relire de près », tranchés**
+- Cas imaginés : tous annoncés, gardés.
+- 10, équilibre avec les écoles catholiques : juste. La leçon exige le pouvoir de refuser, que les disciples de saint Thomas tiennent aussi, et ne condamne pas la grâce efficace.
+- 15, « Pierre savait et enseignait » : gardé. Galates 2:12 le montre mangeant d'abord avec eux, et Actes 10-11 et 15 le montre l'enseignant. Le premier article, avec le Syllabus de 1864 : conforme au cours.
+- 6, le retard de l'Église et Pierre Claver : conformes au cours.
+
+**Découpage** : seize leçons gardées. Aucune n'est petite (1 173 à 1 925 mots) et chacune a sa question. Réunir 2 et 3, 4 et 5 ou 11 et 12 ferait des leçons de 2 500 à 2 900 mots. S'il fallait réduire, 11 et 12 seraient les plus faciles.
+**Mesure** : 24 144 mots, x 1,58. Rien d'important ne manque par rapport à l'ancienne version ou au diagramme ; allonger n'aiderait pas.
+
+**Erreurs présentes aussi dans le cours ou le diagramme**
+COURS : cours/32/03.txt, ligne 817 (fin de Port-Royal), « Dans les mois qui suivent, les bâtiments sont abattus, et l'on exhume même les morts du cimetière. » Correction : « Dans les deux années qui suivent ». Preuve : le même cours, ligne 845, date la démolition de 1710 et 1711, et l'exhumation de la fin de 1711 et du début de 1712.
+DIAGRAMME : aucune relevée.
+
+**Jugement** : un débutant peut redire chaque leçon. Trois demandent plus d'attention : la 9, longue, à cause de la suite des décisions de Rome (l'idée, elle, se retient bien) ; la 13, qui mène ensemble la confession, Pascal et la communion ; la 15, à cause des mots « irréformable » et « ex cathedra ». Les cours ont été lus dans leurs leçons, sans leurs exercices ni leurs lexiques, les paragraphes les plus longs étant parfois coupés à l'affichage.
