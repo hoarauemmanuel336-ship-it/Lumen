@@ -87,3 +87,39 @@ Ce que je n'ai pas su redire à la première lecture : ce qu'est un sacrifice et
 ### Ce qui reste à surveiller
 
 La quatrième leçon est la plus chargée en noms et en événements. Elle se suit, mais c'est elle qu'un débutant redira le moins bien ; Nob et la deuxième fois où David épargne Saül sont les passages à alléger si Emmanuel la trouve longue.
+
+## Mesure
+
+Corps des leçons, du « commencer » à la fin des parties : environ 2 450 mots dans les deux leçons actuelles, 9 400 dans le modèle long, 6 700 dans la version retenue (références des versets comprises). Il y a toujours cinq leçons, la cinquième étant devenue une courte leçon à un seul objectif. Le modèle long est dans `longs/1-recit.lecon.html` ; les parties qui précèdent celle-ci décrivent sa fabrication.
+
+| Leçon | Avant | Après |
+|---|---|---|
+| Samuel : l'enfant qui écoute | 2 280 | 1 740 |
+| Un roi comme les autres nations | 2 060 | 1 590 |
+| Saül : obéir vaut mieux que sacrifier | 2 020 | 1 440 |
+| Saül : la jalousie et la nuit | 1 980 | 1 390 |
+| Ces histoires se sont-elles passées ainsi ? | 1 060 | 580 |
+
+### Ce que le lecteur doit avoir compris en fermant chaque leçon
+
+1. La présence de Dieu est un don : on l'écoute, on ne s'en sert pas.
+2. Vouloir un roi « comme toutes les nations », c'était chercher sa sécurité ailleurs qu'en Dieu ; Dieu en fait pourtant un don.
+3. Un sacrifice vaut par l'obéissance qu'il exprime ; Saül a mis sa volonté à la place de la parole de Dieu.
+4. Dieu choisit vraiment, et celui qu'il choisit reste libre : Saül se perd en cherchant ailleurs.
+5. Le livre, écrit longtemps après, raconte une histoire réelle à la manière de son temps.
+
+### Laissé au cours complet
+
+- Samuel : le premier avertissement donné à Éli par un messager, Ikabod, l'épreuve des vaches, Beth-Shémesh et Qiryath-Yéarim, la tournée du juge.
+- La royauté : le repas de fête, les rencontres sur la route et les prophètes, les moqueurs de Saül et son pardon, le roi annoncé à la fin du chant d'Anne (enseigné par la leçon actuelle, à reprendre si le diagramme le montre), « De qui ai-je pris le bœuf ? », l'orage des adieux, le tableau des deux rois (dit en trois phrases, puisque la scène avait déjà montré le roi qui prend).
+- Saül : les forgerons, Jonathan et le rayon de miel, le reproche supposé d'avoir pris la place des prêtres, la divination et l'idolâtrie, l'accomplissement en Hébreux 10, l'explication savante des formules de guerre.
+- La fin de Saül : les frères de David, Jonathan, Mikal, les noms des acteurs de Nob, le détail des deux fois où David épargne le roi, Çiqlag en flammes, le chant de deuil, la citation du Siracide. Les leçons sur David racontent sa jeunesse, Jonathan et les deux refus.
+- Le livre : la tradition juive sur l'auteur, la coupure en deux livres, la remarque sur Çiqlag, l'âge manquant de Saül, le tableau des certitudes, l'inspiration de plusieurs mains.
+
+Toutes les conditions de doctrine restent : l'ordre contre Amalec et sa lecture dans le Christ, « Dieu se repent », le mauvais esprit et ce qu'on ne peut en conclure sur les malades, les deux lectures de l'apparition, l'évocation des morts et la prière pour eux, l'espérance pour ceux qui se sont donné la mort, le degré de certitude des dates.
+
+### Comment on choisit ce qui reste
+
+1. On garde les scènes où quelque chose se décide, et on les raconte entières : ce qui était demandé, ce que le personnage voyait, ce qu'il a fait, ce qui en est sorti. Entre deux de ces scènes, une ou deux phrases simples disent ce qui s'est passé.
+2. Un personnage, un lieu ou un nom entre quand la suite s'en sert. Celui qui ne paraît qu'une fois se désigne par ce qu'il est. Une figure que des leçons suivantes racontent n'est montrée ici que dans son lien avec le personnage principal.
+3. Une seule scène suffit par idée, celle qui la montre le mieux ; chaque annonce gardée garde sa suite, et chaque geste sa raison.
