@@ -12,3 +12,45 @@ Le fond est juste. Le défaut général : on commente des scènes que le lecteur
 7. Le nom du Seigneur. Récit et morale. Un nom confié se respecte ; un serment l'engage. Deux sujets complets. **Refaire, partager en deux** (14 et 15).
 8. Le jour du Seigneur. Récit, doctrine, vie de l'Église. Le dimanche accomplit le sabbat. La manne et la résurrection en deux phrases, puis la règle, le repos et la société. **Refaire, partager en deux** (16 et 17).
 Bilan : **accorder**.
+
+## Fait (nouveaux numéros, 17 leçons)
+1. Dix paroles pour un peuple libre : le Sinaï raconté en entier, de l'Égypte aux secondes tables ; le don avant la demande à la fin.
+2. Réciter et compter les dix commandements : la liste d'abord, ce que garde un interdit, les comptes, puis l'accusation sur les images.
+3. Une Loi que le Christ accomplit : le jeune homme riche raconté, le Sermon sur la montagne, ce qui a passé et ce qui demeure (tableau après la prose), jusqu'où les commandements obligent.
+4. Dieu demande-t-il l'impossible ? : Paul, le cœur nouveau, la vigne, Pélage et les jansénistes, la rechute.
+5. Le plus grand commandement : la scène du Temple, les deux textes, un amour qui se commande, « comme toi-même ».
+6. Qui est mon prochain ? : la parabole entière, la question retournée, l'ordre de la charité, les deux amours.
+7. Croire, espérer, aimer : la tentation des royaumes, la jalousie de Dieu, le père de Marc 9, Judas et Pierre, la mère ; tableau en fin de leçon.
+8. Rendre un culte à Dieu, librement : le dessin d'enfant, les actes du culte, le devoir des sociétés, la liberté religieuse par Jean 6.
+9. Les images et les idoles : le serpent de bronze du début à la fin, Nicée, Polycarpe, reconnaître son idole.
+10. Le porte-bonheur, la voyante et le guérisseur : quatre cas (saint Christophe, la voyante, Firminus, l'amulette), chacun avant sa définition ou autour d'elle.
+11. Les morts, les énergies et le Dieu vivant : Ein-Dor, la prière pour les morts, le stage, la Samaritaine.
+12. Défier Dieu, profaner, acheter : le saut du Temple, le calice, Simon ; le tableau a disparu au profit des récits.
+13. « Je ne crois pas en Dieu » : trois voix entendues puis répondues, la faute et la personne, Charles de Foucauld.
+14. Le nom du Seigneur : le buisson, le nom de Jésus, le nom vidé, Job, le baptême et le signe de croix.
+15. Prendre Dieu à témoin : la bête sans témoin, trois hommes qui jurent, Hérode, Thomas More.
+16. Du sabbat au dimanche : la manne, les deux raisons, les épis, Pâques, les trois dates.
+17. Vivre le dimanche : le promeneur, le précepte, le repos, le bien commun.
+Bilan : renvois accordés aux nouveaux numéros. Introduction refaite.
+
+## Laissé au cours complet
+- Exode 32:26-28 (les morts après le veau d'or) : absent aussi des six cours ; le récit de la leçon 1 ne le dit pas.
+- Jacob et Ésaü (astrologie) : l'histoire de Firminus porte seule l'argument.
+- Allan Kardec, le tirage au sort, les prêtres réfractaires, Franz Jägerstätter, la détermination de l'heure de la messe anticipée, le détail des canons : absents de l'ancienne version ou secondaires.
+- Le <verifie> de l'ancienne leçon 7 (jurer devant un juge) : sa réponse est maintenant dans le texte de la leçon 15.
+
+## Longueurs
+Corps : 11 643 mots avant, 20 061 après (x 1,72). Leçons : 8 avant, 17 après.
+
+## À relire de près
+- Cas imaginés, annoncés comme tels ou évidents : époux réconciliés, nageur, haine silencieuse, mère qui s'emporte, femme du malade, médecin de garde, entreprise aux comptes faux, mère en deuil, trois hommes à table, lettres sans réponse, promeneur, ville sans jour commun.
+- Leçon 1 : les tables brisées comme signe de l'Alliance rompue (« La colère n'explique pas tout ») est une lecture, non le texte même.
+- Leçon 3 (nul ne peut dispenser d'un commandement) et leçon 17 (le curé peut dispenser de la messe) : une phrase de la leçon 17 explique la différence ; à relire.
+- Leçon 7 : l'encadré sur la détresse et sur celui qui s'est donné la mort n'était pas dans l'ancienne version. Il protège une personne blessée ; sa dernière phrase suit le Catéchisme, n. 2283, cité de mémoire, sans vérification.
+- Leçon 8 : le devoir des sociétés et *Dignitatis humanae*, repris de l'ancienne version, dans un ordre nouveau.
+- Leçon 13 : l'image des lettres laissées sans réponse, et celle de l'auteur connu par son livre, sont de moi. La sainteté reconnue de Charles de Foucauld (2022) et les dates de Marx ne viennent pas du cours et n'ont pas été vérifiées en ligne.
+- Leçon 14 : « lui crier sa révolte, sans pécher », avec la condition de s'adresser encore à Dieu avec foi.
+- Aucune recherche en ligne n'a été faite : les faits viennent des cours, de l'ancienne version et de la Bible, sauf ceux signalés ici.
+
+## Erreurs trouvées
+Aucune relevée. Les cours n'ont pas été relus en entier dans ce but.
