@@ -1,0 +1,9 @@
+name: Mesure
+on: {push: {branches: ['mesure/notes-memoriser']}}
+permissions: {contents: read}
+jobs:
+  mesure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 mesure.py
