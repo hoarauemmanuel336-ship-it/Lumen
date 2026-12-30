@@ -14,6 +14,7 @@ Elles se sont d'abord appelées « abrégés » ; le nom d'« Initiation » est 
 - **Ce qu'elle garde** : les grandes lignes, les définitions, les versets clés, ce qui relie les idées, les difficultés que tout lecteur rencontre. **Ce qu'elle laisse aux cours** : l'histoire détaillée d'une question, les débats de spécialistes, les cas secondaires.
 - **Les leçons suivent la matière de la paire**, et non la liste des cours : plusieurs cours se fondent en une leçon.
 - **Chaque objectif a son exercice et son « Je sais… »**, puis quelques exercices de bilan croisent les leçons.
+- **Un encadré, un exemple ou un exercice s'appuie sur ce que la leçon a déjà raconté** (Emmanuel, devant un encadré sur les nourrissons des Amalécites : « je crois que le texte n'en parle pas »). Le récit, le personnage, le mot ou l'objection dont il parle est présenté avant lui, ou par lui. En tirant une initiation des cours, on reprend aussi ce qui préparait l'encadré. Le relecteur lit comme quelqu'un qui ne connaît que ce qui précède.
 
 ## Où elles vivent
 
