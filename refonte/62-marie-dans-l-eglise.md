@@ -52,7 +52,7 @@ Introduction, prérequis et numéros du bilan : accordés aux dix-neuf leçons. 
 Corps : 13 179 mots avant, 21 639 après (x 1,64). Leçons : 10 avant, 19 après. `verifier.py` passe.
 
 ## À relire de près
-- Images qui ne viennent pas des cours, écrites comme des comparaisons du professeur : le trou où l'on retient quelqu'un (3) ; le père et l'armoire (4) ; l'enfant qui dit « tu es toute ma vie » (5 et 13) ; l'enfant qui a cassé un objet (6) ; le peintre et son tableau, la photo sur un meuble, l'échelle (8) ; l'enfant poursuivi par un chien (12) ; bercer un enfant (14) ; l'arbre dans un champ (17) ; la mère qui crie, la lettre et le messager (19). Vérifier au passage lesquelles sont du cours.
+- Images qui ne viennent pas des cours, écrites comme des comparaisons du professeur : le trou où l'on retient quelqu'un (3) ; le père et l'armoire (4) ; l'enfant qui dit « tu es toute ma vie » (5 et 13) ; le peintre et son tableau, la photo sur un meuble, l'échelle (8) ; bercer un enfant (14) ; l'arbre dans un champ (17) ; la mère qui crie, la lettre et le messager (19). L'enfant qui a cassé un objet (6) et l'enfant poursuivi par un chien (12) sont du cours.
 - Cas imaginés : le visiteur devant la statue couronnée (7), l'homme à genoux et le touriste (8), la jeune femme à la médaille (11), la petite fille (12), l'homme malade (16).
 - Leçon 4 : le consentement de Marie au Calvaire, et la phrase « Elle pourrait reprendre son oui ».
 - Leçon 5 : « Ce qu'ils veulent dire est donc vrai », à propos de ceux qui ont employé « Corédemptrice » dans un sens juste.
@@ -61,7 +61,7 @@ Corps : 13 179 mots avant, 21 639 après (x 1,64). Leçons : 10 avant, 19 après
 - Leçon 13 : la réponse à la mère dont l'enfant n'a pas guéri.
 - Leçon 16 : « Sans doute est-il à bout de forces » : l'Évangile ne donne pas la raison pour laquelle on arrête Simon.
 - Leçon 17 : soixante-douze miracles, chiffre du printemps 2025 ; à mettre à jour s'il change.
-- Aucune recherche sur internet n'a été faite : les faits viennent des cours 62, du diagramme et de la Chérubin. « À vingt-deux ans » (17) se déduit de 1866, date donnée par le cours, et de la naissance de Bernadette en janvier 1844, dite de mémoire.
+- Aucune recherche sur internet n'a été faite : les faits viennent des cours 62, du diagramme et de la Chérubin. « À vingt-deux ans » (17) se déduit des deux dates du cours : née en janvier 1844, entrée au couvent en 1866.
 - Dix-neuf leçons : si c'est trop, 15 et 16 sont les plus faciles à réunir.
 
 ## Erreurs trouvées
