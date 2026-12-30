@@ -50,3 +50,6 @@ Corps : 9 260 mots avant, environ 18 000 après (x 1,94). Leçons : 7 avant, 12 
 
 ## Erreurs trouvées
 - Aucune erreur nouvelle dans les leçons des cours lues ni dans le diagramme. Celle que signale `erreurs-42-le-mystere-du-mal.md` (diagramme, carte du Serviteur souffrant) était déjà corrigée dans le texte consulté.
+
+## Ce qui a été lu
+Leçons des cours 42 lues (en entier ou pour leurs parties utiles) : 1.1 à 1.6, 1.8, 1.11, 1.12 ; 2.1 à 2.3, 2.6, 2.8, 2.9 ; 3.1, 3.3, 3.5, 3.7 à 3.9 ; 4.1, 4.3, 4.5, 4.7, 4.11 ; 5.1, 5.2, 5.5 à 5.8, 5.10 ; 6.1 à 6.3, 6.5 à 6.8, 6.10, 6.11. Non rouvertes : 3.2, 3.4, 4.2, 4.4, 5.3, 5.9, 6.4, 6.9 (en partie) ; ce qui en vient reprend l'ancienne version, déjà vérifiée. Leçons modèles lues : texte, doctrine, philosophie ; des autres genres, les fiches seulement.
