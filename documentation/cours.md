@@ -67,6 +67,32 @@ Un verset de Mémoriser se dit à voix haute, seul, sans ce qui l'entoure dans l
 
 La coupe se juge en lisant chaque verset à voix haute avec sa note, puis se fait relire par un agent qui ne l'a pas décidée. Emmanuel reçoit un avant et un après en texte entier. Quand tous les versets se revoient, la lecture se partage entre plusieurs agents, un même verset reçoit la même coupe dans tous ses thèmes, et chaque extrait se compare mot à mot à la Chérubin avant le dépôt. Quand la Chérubin change, l'extrait reprend le nouveau texte en gardant sa coupe.
 
+### La note « pourquoi l'apprendre »
+
+La note dit ce que le verset apporte une fois su par cœur. Elle l'explique aussi, mais l'explication seule ne suffit pas (Emmanuel, devant une note qui ne donnait que le sens : « est-ce que ça dit vraiment pourquoi apprendre ? »).
+
+- **Le ton du site, sobre et factuel.** La note s'ouvre sur un fait : qui parle, à qui, ce que le verset affirme, ce que l'Église en tire. Elle ne s'ouvre jamais sur une scène de la vie du lecteur ou une généralité. Emmanuel a refusé « Il arrive qu'on… », « Quand une faute pèse, ce verset dit vers qui se tourner », « En lisant l'Exode, on juge vite ce peuple… » : « on comprend mieux pourquoi apprendre mais c'est trop vulgarisé », « c'est moins pro ».
+- **La raison d'apprendre, en une phrase ou une proposition**, le plus souvent à la fin. Elle est propre à ce verset et ne pourrait pas se coller sur un autre. Selon le verset, il sert à expliquer un point de foi, à répondre à une objection précise, à montrer d'où vient un dogme, une fête ou une pratique, à suivre la messe ou un office, à prier, à tenir dans l'épreuve, à reconnaître une image de l'Ancien Testament dans le Nouveau.
+- **La raison est vraie.** Elle découle du verset lu dans son passage et de ce que l'Église en dit. Un verset n'est pas dit « prouver » ce qu'il suggère seulement, et la note n'ajoute ni référence ni fait qui n'ait été vérifié.
+- **Les sources s'ouvrent en français.** Un numéro du Catéchisme, un concile, un Père de l'Église ou une encyclique se vérifie dans son texte français publié (vatican.va le plus souvent), et une phrase entre guillemets en reprend les mots exacts. Quand le français reste introuvable, la note dit l'idée sans guillemets (Emmanuel, à propos de textes contrôlés en anglais ou en italien : « il faudra corriger leur travail »).
+- **La note parle du verset, jamais au lecteur** : ni « vous » ni « tu », ni conseil spirituel. L'usage du verset se dit à la troisième personne (« cette prière convient avant une décision »).
+- **Les titres d'œuvres et de documents sont en italique**, entre astérisques (`*Dei Verbum*`, `*Confessions*`).
+- **Une note qui dit déjà pourquoi reste comme elle est** (Actes 8:30-31 : « La réponse sert à qui demande pourquoi la Bible seule ne suffit pas »). Les autres gardent l'essentiel de leur texte : on y ajoute la raison, et l'on retire ce qui répète le verset.
+- **Un verset présent dans plusieurs thèmes a dans chacun une raison propre au thème.**
+- **Deux à quatre phrases**, entre 35 et 80 mots environ.
+- **Les tournures varient.** « Le verset sert à », « permet de », « répond à qui » lassent dès qu'elles reviennent d'une note à l'autre : les notes d'un thème se relisent à la suite, et la raison s'y dit chaque fois autrement.
+- **Humaniser passe en dernier**, sur le texte définitif.
+
+Trois exemples validés par Emmanuel :
+
+> **Jean 10:17-18.** Judas a livré Jésus, Pilate l’a condamné, des soldats l’ont cloué, et leur faute est réelle. Jésus fait pourtant de cette mort un don, avec une souveraine liberté, par amour pour son Père et pour les hommes (Catéchisme 609). Le verset écarte ainsi l’idée qu’il l’aurait seulement subie, et il annonce déjà la Résurrection.
+
+> **Matthieu 26:39.** Maxime le Confesseur consacre un opuscule entier à cette prière de Gethsémani. Il y montre deux volontés dans le Christ, la divine et l’humaine, et la volonté humaine qui s’accorde librement à celle du Père ; le concile de Constantinople III l’a défini en 681. Connaître le verset permet d’expliquer ce dogme avec les mots mêmes de Jésus.
+
+> **Psaumes 70:2.** Jean Cassien recommande ce cri du psaume comme prière de toute heure, et la Liturgie des Heures ouvre encore la plupart de ses offices par lui. Il s’apprend d’abord pour être prié : il est assez bref pour se redire au travail, dans la fatigue ou dans la tentation.
+
+Quand beaucoup de notes se revoient, plusieurs agents se les partagent par thèmes entiers, avec cette règle et ces exemples ; d'autres, qui n'ont pas écrit, relisent le fond, puis contrôlent chaque citation dans son texte français ; l'IA principale relit ensuite toutes les notes à la suite pour que l'ensemble garde une seule voix.
+
 ## Mettre un cours en ligne
 
 Avant la mise en ligne, le cours est relu sur le fond. La relecture de fond se confie à des agents qui n'ont pas écrit le texte, découpée selon l'ampleur du travail : un agent par cours, par groupe de cours, par thème ou pour l'ensemble, selon ce qui est le plus juste ; l'IA principale corrige ensuite elle-même d'après leurs rapports (voir CLAUDE.md, « Façon de travailler avec Emmanuel »).
