@@ -67,3 +67,58 @@ Introduction réécrite d'après le nouveau sommaire ; bilan gardé, numéros re
 
 ## Erreurs trouvées
 Aucune relevée dans les cours ni dans le diagramme, parmi ce que j'en ai lu.
+
+## Relecture
+**Jugement.** Un débutant peut redire chaque leçon. Les plus exigeantes restent la 3 (la source du devoir, le dilemme d'Euthyphron) et la 14 (comment une grâce peut être une loi, qui agit de Dieu ou de l'homme) : le chemin y est entier, mais elles demandent une lecture lente. La 7 est la plus longue ; ses parties la rendent facile à parcourir.
+
+**Redite de chaque leçon**
+1. Une loi oblige quelqu'un de libre, elle ne pousse pas comme la pesanteur. Le puits du village montre ce qu'il lui faut : une raison, le bien de tous, quelqu'un qui en a la charge, être connue. Bien suivie, elle finit par rendre bon.
+2. Dieu conduit le monde selon un plan, la loi éternelle, et chaque être le suit selon sa nature. L'homme seul le connaît et peut le refuser. Dieu veille à tout, le plus souvent par nos mains, et peut tirer un bien du mal, comme avec Joseph.
+3. On rend le portefeuille même sans témoin. Ni l'autorité, ni l'accord, ni l'intérêt ne l'expliquent : le devoir vient de la sagesse de Dieu, que ma raison reçoit. En Dieu, vouloir et savoir ne font qu'un, donc son commandement n'est pas un caprice.
+4. Dans le jardin, tout est permis sauf décider soi-même du bien. Les interdits sans exception protègent le faible. La conscience est un messager : on l'écoute et on l'éclaire.
+5. Antigone enterre son frère au nom d'une loi plus haute que le roi. Paul dit que cette loi est inscrite dans le cœur de tous. Elle montre le bien, mais c'est la grâce du Christ qui sauve, même ceux qui l'ignorent sans faute.
+6. David condamne le riche de l'histoire et c'est lui. Les principes restent, les conclusions se voilent par la passion et la coutume. Dieu a donc redit cette loi, et l'Église la garde.
+7. Il faut faire le bien et éviter le mal ; même le voleur de poires cherchait un bien. La raison reconnaît quatre biens : la vie, la famille, la vérité, la société. De là viennent les droits de l'homme.
+8. Les peuples de Darius s'opposent sur la manière et s'accordent sur le respect des morts. D'un fait on ne tire pas un devoir, mais on part d'un premier devoir. On connaît le bien sans croire en Dieu ; on n'explique pas sans lui pourquoi il oblige.
+9. L'esclavage a toujours été un mal, on a mis des siècles à le voir, et l'Église en a demandé pardon. La loi n'a pas changé, nos yeux se sont ouverts. Dieu arrête la main d'Abraham, et nul ne peut tuer en son nom.
+10. Dieu promet à Abraham, libère les esclaves d'Égypte, puis donne sa Loi au Sinaï. On l'aime parce qu'elle vient de celui qui a libéré. Israël est choisi pour que tous soient bénis.
+11. Trois sortes de règles : le vol, le porc, la gerbe. La première demeure, la deuxième annonçait le Christ, la troisième organisait un peuple. « Œil pour œil » limite la peine.
+12. L'interdit montre l'envie, il ne la crée pas. La Loi est bonne, mais elle ne guérit pas ; elle conduit au Christ, comme le pédagogue conduit l'enfant au maître.
+13. Jésus mène la Loi à son but par sa vie, sa parole et sa mort. Les Apôtres décident de ne pas l'imposer aux païens. On lit encore l'Ancien Testament parce que ses images font comprendre le Christ.
+14. Jérémie promet une loi écrite dans les cœurs. C'est d'abord l'Esprit Saint, donné, qui fait aimer ce que Dieu commande. Dieu ne demande pas l'impossible, et sa grâce fait agir notre liberté.
+15. Jésus va jusqu'au cœur ; l'autre joue interdit la vengeance, non la vérité. Il faut aimer comme il a aimé. Les commandements obligent, les conseils sont proposés.
+16. Le Christ a donné à Pierre et aux Apôtres le pouvoir de lier. L'Église fixe la forme, sans toucher à la loi de Dieu. Une excuse, une dispense ou l'épikie peuvent en délier.
+17. Cinq préceptes : messe, confession, communion pascale, pénitence, soutien. Chacun protège quelque chose. C'est un garde-fou, pas le but du voyage.
+18. L'autorité vient de Dieu, non les crimes de celui qui l'exerce. La loi civile tire une conclusion ou fait un choix, et oblige en conscience. Elle peut tolérer un mal, pas en faire un droit.
+19. Une loi injuste est une fausse pièce. Avant de le dire, on s'informe. On peut céder son argent ; on ne livre pas un innocent.
+20. Les sages-femmes refusent de tuer, sans renverser Pharaon. Thomas More refuse un seul serment, sans mentir ni juger. D'autres oppositions vont plus loin, à des conditions plus strictes.
+21. L'Église respecte celui qui sert sans armes, et honore le soldat qui défend les siens. Personne ne doit prendre part à l'avortement ou à l'euthanasie. La sage-femme refuse l'acte et reste près de la femme.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- 8 : les Grecs et les Indiens « criaient » tous les deux ; dans Hérodote (cours 03, ligne 323), seuls les Indiens crient. Redit justement, aux deux endroits.
+- 10 : le corrigé disait qu'Israël n'avait reçu « aucun commandement » avant sa libération, alors que la leçon raconte l'ordre de l'agneau. Corrigé : il n'a pas encore reçu la Loi. « Debout » n'est pas dans Exode 12:11 : remplacé par ce que dit le texte (à la hâte, les sandales aux pieds).
+- 11 : le Temple et le sabbat venaient dans un exercice sans avoir été nommés. Ajoutés à leur place.
+- 12, 13, 14 : l'Esprit Saint, la synagogue et la résurrection n'étaient expliqués nulle part. Dits en quelques mots.
+- 15 : le jeune homme riche était « inquiet », ce que le texte ne dit pas. Retiré.
+- 16 : « La Réforme protestante commence dans cette ville » laissait croire que toute la Réforme est née à Zurich. Précisé (cours 07, ligne 129), et le mot est expliqué.
+- 18 : remis, la loi enseigne aussi à tous ce que la cité tient pour mal.
+- 19 : « ils savaient ce que valait cette autorité » pouvait se lire comme un mépris. Récrit.
+- 20 : Thomas More rend sa charge en 1532, avant le mariage du roi avec Anne Boleyn (1533) ; la leçon disait l'inverse. Ordre rétabli (cours 09, ligne 230). La résistance passive, que montre le diagramme, manquait : une phrase ajoutée.
+- 21 : Jägerstätter avait déjà été appelé en 1940 ; il est rappelé en 1943 (cours 09, ligne 672).
+- Bilan : le premier exercice renvoie à la leçon 6 (les dix commandements) plutôt qu'à la 5.
+
+**Découpage.** 21 leçons, gardées. Aucune n'est petite (945 mots pour la plus courte), et les voisines portent deux vraies questions : d'où vient le plan du monde et pourquoi je dois (2, 3), de quel droit et quoi (16, 17), qu'est-ce qu'une objection et que faire devant les armes ou l'avortement (20, 21). Les réunir ferait des leçons de plus de 2 000 mots. L'introduction les range en six groupes, ce qui aide à embrasser le sommaire.
+
+**Mesure.** Environ une fois et demie l'ancienne version, déjà longue. Rien à retirer, rien d'important ne manque.
+
+**Points « À relire de près », tranchés**
+- Joseph, l'Éden, David, Caïn, Abraham, l'Exode, le serpent de bronze, Actes 15 : contrôlés dans la Chérubin, exacts après les corrections ci-dessus.
+- Cas imaginés : annoncés, ou reconnaissables comme tels. Plusieurs viennent des cours (le capitaine, le fer, la boussole, le sentier, le fusil, la fiancée, le garde-fou).
+- Définitions de contexte : justes. « Bienheureux » est suffisant ici.
+- Salut de ceux qui ignorent l'Évangile, suicide, Dieu maître de la vie, Florence et l'Alliance non révoquée, communion sans confession possible, loi injuste que l'on peut suivre, parlementaire, sage-femme : les conditions de l'ancienne version et des cours y sont toutes.
+- Abstinence en France et repas de noces : conformes au cours 07 (lignes 951 et 1185).
+- Réponse aux protestants : leurs raisons sont dites loyalement, avec ce que l'Église leur accorde.
+
+**Limite.** Les cours ont été consultés aux passages qui portent les faits nouveaux, et non lus en entier. La skill humaniser a été appliquée : la prose était déjà naturelle, je n'ai retouché que les passages corrigés.
+
+Aucune erreur trouvée dans les cours ni dans le diagramme, parmi ce que j'en ai lu.
