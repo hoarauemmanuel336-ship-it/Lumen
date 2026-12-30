@@ -54,7 +54,7 @@ Leçons : 14 → 22. Corps : 18988 → 28458 mots (x 1.50). En dessous du double
 - Le fatalisme nommé comme une idée fausse de plus dans la leçon 20 : la leçon 2 y répond déjà (« Si Dieu veut du blé, il y en aura »).
 - Le reproche fait à Marthe, dans la leçon du combat : la scène est racontée une seule fois, en leçon 16.
 - Le tableau des cinq formes de la prière et celui de Jean 17 : mis en prose.
-- Le nouveau baptisé qui dit le Notre Père pour la première fois à la messe ; saint Cyprien (diagramme) : exemples de plus sur un point déjà éclairé.
+- Le nouveau baptisé qui dit le Notre Père pour la première fois à la messe : exemple de plus sur un point déjà éclairé.
 - La liste des mystères du chapelet et l'Angélus : pratiques à détailler dans le cours.
 
 ## À relire de près
@@ -64,3 +64,65 @@ Leçons : 14 → 22. Corps : 18988 → 28458 mots (x 1.50). En dessous du double
 
 ## Erreurs trouvées
 Aucune relevée dans les cours 94 ni dans le diagramme.
+
+## Relecture
+
+**Jugement.** Un débutant peut redire les 22 leçons. Chacune part d'une scène ou d'un texte, et la règle vient après. Les plus exigeantes restent la 2 (pourquoi demander à un Dieu qui ne change pas) et la 4 (« Dieu a-t-il changé d'avis ? ») : elles se suivent, mais demandent une lecture lente. La 14 réunit quatre sources et beaucoup de petites histoires ; on retient les quatre noms et moins bien les exemples. La 18 et la 19 sont longues, parce que le Notre Père l'est.
+
+**Ma redite, sans regarder**
+1. Au puits de Samarie, Jésus demande à boire le premier, parce qu'il veut donner. Prier, c'est répondre à Dieu qui nous cherche. On le fait du cœur, là où l'on décide, même sans rien sentir.
+2. Une étrangère demande tout sans avoir rien à offrir. Dieu ne change pas, mais il a voulu donner certaines choses par nos prières, comme le blé par les semailles. Il attend nos demandes pour que nous lui parlions.
+3. On va au Père, par Jésus, dans l'Esprit. On peut parler à chacun, car c'est un seul Dieu. « Au nom de Jésus » veut dire uni à lui, et non une formule.
+4. Abraham plaide six fois pour Sodome, Jacob ne lâche pas l'inconnu avant d'être béni, Moïse se met entre Dieu et le peuple du veau d'or. Dieu n'a pas changé : il voulait pardonner par cette prière.
+5. David avoue, Élie demande sans forcer, Jérémie se plaint. Dieu écoute celui qui vient tel qu'il est, et non celui qui veut continuer à écraser les autres.
+6. Cent cinquante prières où tout peut se dire. Le psaume 13 va de la plainte à la confiance sans que rien ait changé dehors. On peut les prier pour quelqu'un d'autre.
+7. Jésus prie la nuit, seul, avant ses décisions, et il dit « Père ». Il ne joue pas : il a un cœur d'homme. Il prie pour Pierre, qui tombe et revient.
+8. La dernière nuit, il prie pour les siens et pour nous, dit sa peur au jardin et s'en remet au Père. Sur la croix il pardonne, il crie avec un psaume, il se donne.
+9. Prier pour Dieu et non pour être vu, avec confiance, en insistant, humblement. Si un voisin grognon ouvre, le Père bien plus encore.
+10. Marie questionne, dit oui, puis chante. Les premiers chrétiens menacés demandent le courage. On demande à Marie de prier pour nous, on n'adore que Dieu.
+11. Une heure fixe, un coin, trois minutes : offrir le matin, remercier et demander pardon le soir, bénir à table.
+12. Répéter n'est pas rabâcher si l'on pense à quelqu'un. Le chapelet, les Heures, le dimanche et les fêtes prêtent à chacun les mots et le rythme de l'Église.
+13. Hélène, en six phrases, adore, demande, confie les autres, remercie et loue. Le pardon vient d'abord. On remercie dans l'épreuve, et non pour elle.
+14. Quand on n'a plus rien à dire, on va puiser : la Bible, la messe, la foi, l'espérance et la charité, et ce qui arrive aujourd'hui.
+15. Avec Bartimée : que dit le texte, que me dit-il, que lui répondre, se taire, agir.
+16. Méditer, c'est réfléchir devant Dieu. On entre dans la maison de Marthe et Marie, on parle à Jésus, on emporte un mot.
+17. Le paysan d'Ars : je le regarde, il me regarde. Un silence à deux, un temps que l'on tient, et des méthodes qui préparent sans remplacer.
+18. Le Notre Père contient toutes les prières. Son nom, son règne, sa volonté : Dieu ne veut jamais le mal, et « ta volonté » demande que la vie l'emporte.
+19. Le pain pour tous, le pardon reçu d'abord puis donné (Nadia), la force de ne pas céder, la délivrance d'un ennemi déjà vaincu.
+20. Moïse a besoin qu'on lui tienne les bras. Humilité, confiance, persévérance ; prendre le temps ; revenir quand l'esprit s'échappe.
+21. Clara est comme l'enfant sevré, toujours contre sa mère. L'acédie est autre chose, la dépression aussi, qui se soigne. On présente à Dieu la foi que l'on a.
+22. Devant un deuil on se tait. Monique et Paul ont reçu autrement ; Jésus a été exaucé par la résurrection. On prie comme on vit.
+
+**Ce qui m'avait arrêté, et qui est corrigé**
+- Mots arrivés sans explication : « Fils de David » (2), la résurrection et Pâques, « les trois Personnes » (3), « salut » et « baptême » (1), le livre d'où Moïse demande à être effacé (4), le sabbat (12), les sacrements (14), la confession (21), Carthage, qui n'était que dans le titre (22).
+- Une phrase étrange, « un ami qui prie avec vous le samedi matin peut faire le reste » (20) : récrite.
+
+**Faits nouveaux corrigés d'après la source**
+- 3, Étienne : il n'est pas arrêté pour avoir annoncé Jésus vivant. On l'accuse de blasphème, et c'est devant ses juges qu'il dit le voir (Actes 6:11-15 ; 7:55-58).
+- 4, Moïse : « Vous avez commis un grand péché » est dit le lendemain, juste avant qu'il remonte (Exode 32:30). La tente n'est plus placée avant le veau d'or : le récit la mentionne après (Exode 33:7-11).
+- 5, la femme de David : elle le méprise (2 Samuel 6:16), elle n'a pas « honte pour lui ». « En sortant » (les gens du temps d'Isaïe) était inventé.
+- 7 et 8 : « N'importe qui serait revenu » et « Il n'en trouve pas d'autres » prêtaient une pensée ou une certitude que le texte ne donne pas.
+- 10, Cana : rien ne dit que Marie s'aperçoit la première du manque de vin (Jean 2:3).
+- 11, Emmaüs : la route se fait dans la journée, le repas le soir (Luc 24:13.29).
+- 12, Abitène : l'interdiction ne date pas de 304 ; c'est l'arrestation qui est de 304.
+- 16, Ignace : il rêve d'imiter les saints, et non d'être présent dans la vie de Jésus (cours 95/05, ligne 423 ; 95/03, ligne 866).
+- 19, les dix mille talents : soixante millions de journées de travail (cours 18/03, ligne 1534), donc « mille vies » et non « plusieurs ».
+- 21, Teresa de Calcutta : « personne ne s'en doutait » était faux, ses directeurs spirituels le savaient ; ses sœurs l'ignoraient (vérifié sur ewtn.com, « The Light of Mother Teresa's Darkness »).
+
+**Rendu**
+- 18 : saint Cyprien, que montre le diagramme (cours 94/06, ligne 507 environ).
+- Bilan, « Bâtir une semaine » : la leçon 19, qui propose une demande du Notre Père par jour, manquait dans la liste.
+
+**Découpage.** 22 leçons gardées. J'ai regardé les paires 1-2, 7-8, 16-17 et 21-22 : chacune porte deux vraies questions, et réunies elles feraient des leçons de 2 300 à 2 700 mots. L'introduction les range en cinq groupes, ce qui aide à embrasser le sommaire.
+
+**Mesure.** 1,51 fois l'ancienne. L'ancienne était déjà claire ; rien d'important ne manque.
+
+**« À relire de près », tranché**
+- Cas imaginés : annoncés ou reconnaissables comme tels. Gardés.
+- La Cananéenne : le silence de Jésus est raconté sans lui prêter de motif ; la priorité d'Israël est dans le texte (Matthieu 15:24). Gardé.
+- Les prophètes de Baal mis à mort : dit, situé, sans être justifié. Gardé.
+- Psaumes de malédiction, deux volontés du Christ, cri de la croix : conformes aux cours, avec leurs conditions. Gardés.
+- « Dieu permet le mal », le démon, la dépression et l'acédie, l'enfant mort : justes et prudents ; le 3114 est là. Gardés.
+- Méthodes orientales : fidèle à *Orationis formas* telle que le cours la donne. Gardé.
+
+**Cours et diagramme.** Aucune erreur trouvée dans les passages consultés.
