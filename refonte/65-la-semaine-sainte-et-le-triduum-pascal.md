@@ -53,9 +53,9 @@ Corps : 12 059 mots avant, 19 476 après (× 1,62) ; 9 leçons avant, 15 après.
 - 8 : « il porte les nôtres par amour » suit le cours 06 (« substitution d'amour ») ; à ne pas entendre comme une punition du Père.
 - 10 : les enfers et l'enfer ; 11 : « heureuse faute » et péché « nécessaire » ; 13 : le baptême donné une fois.
 
-**Non pris dans les cours du thème 65** (connaissance commune ou Bible) : « vers l'an 30 » ; trois cents deniers, presque une année de salaire (5) ; « Je suis », nom de Dieu donné à Moïse (8) ; l'exemple des œufs « venus bien après » (exercice, 2).
+**Non pris dans les cours du thème 65** (connaissance commune ou Bible) : « vers l'an 30 » ; l'exemple des œufs « venus bien après » (exercice, 2). Les trois cents deniers (5) et « Je suis » (8) se trouvent dans d'autres cours, vérifiés.
 
-**Non lu en entier** : les leçons modèles 2, 3, 5, 6 et 9, dont j'ai lu les fiches ; la leçon modèle 1 n'a été lue que pour ses deux premières leçons, la 8 pour la première et le début de la seconde. Des cours 05, 06 et 07, les corps de toutes les leçons ont été lus, sans les exercices ; des morceaux de la fin de 06.9 à 06.12 sont possibles à revoir. *Refonte* des Cappadociens et de la Royauté : non lues, remplacées par le compte rendu du baptême et le début de l'année liturgique.
+**Non lu en entier** : les leçons modèles 2, 3, 5, 6 et 9, dont j'ai lu les fiches ; la leçon modèle 1 n'a été lue que pour ses deux premières leçons, la 8 pour la première et le début de la seconde. Des cours 05, 06 et 07, les corps de toutes les leçons ont été lus, sans les exercices ni les « Vérifiez ». Les refontes des Cappadociens et de la Royauté n'ont pas été lues ; j'ai regardé à la place le compte rendu du baptême et le début de l'année liturgique.
 
 ## Erreurs trouvées
 Aucune dans les cours ni dans le diagramme.
