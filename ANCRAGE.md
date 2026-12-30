@@ -12,6 +12,7 @@ Tous les encadrés (`attention`, `exemple`, `definition`, `verifie`, et tout aut
 - **La place.** Va-t-il avec ce qui l'entoure, ou répond-il à une question que cette leçon ne pose pas ? Un exemple illustre-t-il bien l'idée qui le précède ?
 - **L'accord.** Dit-il la même chose que le texte (faits, noms, nombres, ordre des événements, degré de certitude) ?
 - **Les exercices.** Tout ce qu'il faut pour répondre, et tout ce que le corrigé donne comme acquis, a-t-il été enseigné ? Un corrigé peut enseigner un peu plus, à condition de le dire clairement et de ne pas reprocher au lecteur de l'ignorer.
+- **Le texte suivi.** Si, en lisant, tu butes sur le même défaut dans le texte lui-même (un mot, un nom, un récit ou une image supposés connus, ou « au verset suivant » qui renvoie à un verset non cité), répare-le aussi.
 - **Le vrai.** Un fait, une citation, une date ou un verset qui te paraît douteux se vérifie dans le cours (`cours/NN/*.txt`, NN étant le numéro au début du nom, avec grep) et dans la Bible Chérubin (`/home/claude/relais-images/ia/skills/bible/cherubin`).
 
 ## Réparer
@@ -28,7 +29,7 @@ Une erreur de fond qui se trouve aussi dans le cours : corrige l'initiation et s
 2. `python3 /home/claude/abreges/assembler.py <NOM>` jusqu'à ce qu'il passe.
 3. Écris `ancrage/<NOM>.md`. Première ligne : `RIEN CHANGÉ` ou `CORRECTIONS : n`. Puis, par leçon, une ligne qui dit combien d'encadrés, d'exemples et d'exercices tu as contrôlés. Puis, pour chaque correction : la leçon, le défaut (ce que le lecteur ne pouvait pas savoir), le texte réel avant, le texte réel après, la source. Enfin les erreurs trouvées dans les cours, avec la preuve.
 
-Tu ne touches qu'à `<NOM>.source.html`, à ce que l'assembleur produit et à `ancrage/<NOM>.md`. Rien sur GitHub, aucune page web, aucun agent. Réponse finale : trois lignes au plus (nombre de corrections, la plus sérieuse, un doute s'il y en a).
+Tu ne touches qu'à `<NOM>.source.html`, à ce que l'assembleur produit et à `ancrage/<NOM>.md`. Rien sur GitHub, aucune page web, aucun agent. Un doute qui reste s'écrit dans `ancrage/<NOM>.md`, sur une ligne qui commence par `DOUTE :`. Réponse finale : une seule ligne (le nom, le nombre de corrections, la plus sérieuse en dix mots).
 
 ## La file
 Ton initiation : `python3 /home/claude/abreges/ancrage/file.py prendre` te donne son `<NOM>` (`RIEN` : tu t'arrêtes). Une seule par agent. Quand tout est fini : `python3 /home/claude/abreges/ancrage/file.py fini <NOM>`.
