@@ -89,3 +89,58 @@ Le rapport reste sous le double parce que six leçons surchargées ont été cou
 ## Erreurs trouvées
 - `cours/89/05.txt` (lignes 815, 824 et 857), une omission plutôt qu'une faute. Texte : les cendres ne doivent pas être « partagées entre les proches », d'après l'instruction de 2016 seule. À ajouter : le 9 décembre 2023, le Dicastère pour la doctrine de la foi, en réponse au cardinal Zuppi, a admis que l'autorité ecclésiastique puisse examiner la demande d'une famille de garder une part minime des cendres dans un lieu significatif, si tout malentendu panthéiste, naturaliste ou nihiliste est exclu et si le reste repose dans un lieu sacré ; il admet aussi un lieu sacré commun où des cendres sont mêlées, avec le nom de chaque défunt. Preuve : https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20231209_risposta-card-zuppi-ceneri_en.html, lue à travers un outil qui résume : à relire sur la page avant de corriger. La leçon 16 dit encore « on ne les partage pas » ; à nuancer en même temps que le cours.
 - Aucune autre erreur relevée dans les cours ni dans le diagramme. La relecture a porté sur ce que l'initiation reprend, pas sur les cours entiers.
+
+## Relecture
+**Redite de chaque leçon, sans la regarder**
+1. Dieu a donné la terre à tous et en reste le maître. La Loi garde la borne du propriétaire et laisse des épis au pauvre, comme Ruth chez Boaz. Le septième commandement règle les mains, le dixième le cœur.
+2. Naboth refuse sa vigne au roi et on le tue : la Bible prend son parti. Posséder est un droit naturel, pour la liberté, la sécurité, le soin et la paix. Je gère seul, et l'usage doit profiter aux autres.
+3. Le serviteur qui enterre l'argent est condamné. Celui qui possède est un intendant : il décide et rendra compte. Les siens d'abord, sauf besoin plus grave ailleurs.
+4. Basile parle des greniers, Chrysostome de Lazare : garder le superflu, c'est retenir le pain d'un autre. C'est une dette devant Dieu, qu'aucun juge ne réclame.
+5. Voler, c'est prendre, garder ou utiliser contre la volonté raisonnable du propriétaire. La gravité suit le tort fait. Celui qui va mourir peut prendre l'indispensable, à quatre conditions.
+6. La semaine de Marc : le livre, la monnaie, le téléphone, la voiture, la femme de ménage. Se taire peut tromper. On ne se paie pas soi-même en secret.
+7. L'enveloppe, l'impôt et le film piraté ont des victimes que l'on ne voit pas. Mon argent ne me permet pas de jouer le repas de mes enfants.
+8. Zachée donne aux pauvres et rend à ses victimes. Garder ce qu'on pourrait rendre, c'est voler encore. On rend au propriétaire, sans devoir se dénoncer.
+9. Une parole tient, sauf pour faire le mal. Le dépanneur ne peut pas vendre la peur de l'autre. Un oui arraché par la faim ne rend pas un salaire juste.
+10. Dix sacs prêtés, dix sacs rendus : le onzième ferait payer deux fois. On peut être dédommagé d'une perte, d'un gain manqué ou d'un risque. L'usure mord encore.
+11. Trois plaintes, trois justices. La société est juste quand chacun peut obtenir son dû, sans que tous aient la même chose. L'Église donne les principes, les citoyens discutent les mesures.
+12. L'esclavage vole une personne. Paul demande à Philémon de recevoir un frère. L'Église a condamné et composé, et elle en a demandé pardon ; la traite continue.
+13. Cultiver et garder. On prend les petits et on laisse partir la mère. L'eau empoisonnée manque aussi à ceux qui ne sont pas nés.
+14. La bête sent : elle n'est ni une chose ni une personne. On peut la manger et s'en servir pour soigner, sans la faire souffrir inutilement. François l'appelle sa sœur, car ils ont le même Créateur.
+15. Le Roi était dans l'affamé. On rend avant de donner. L'aumône n'achète pas le pardon, elle change le cœur.
+16. Sept gestes pour le corps : Martin donne la moitié de son manteau, Tobit enterre les morts. On y rencontre une personne.
+17. Écouter celui qui doute, parler seul à seul à celui qui se perd, s'asseoir près de celui qui pleure.
+18. Le serviteur pardonné ne pardonne pas. Pardonner n'est ni oublier, ni excuser, ni retirer sa plainte, ni revenir. On prie pour ceux que l'on ne peut plus aider, morts compris.
+19. Désirer est bon. Le désir se gâte par l'objet, la mesure ou l'intention. La faute commence quand on s'attarde et s'accomplit quand on consent.
+20. L'argent n'a pas de mesure, donc l'avare n'a jamais assez. L'envie souffre du bien de l'autre, l'émulation veut le même. L'argent commande quand on lui cède peu à peu.
+21. Le jeune homme riche s'en va triste, l'homme au trésor vend dans la joie : un désir plus grand libère. Ce désir est celui de Dieu.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- 3 : on ne savait pas qui était « jeté dehors ». La fin de l'homme au coffre disait deux fois la même chose.
+- 7 : « aux courses » se lisait comme les achats du ménage : « des courses de chevaux ».
+- 8 : le raisonnement sur le repentir semblait accuser l'homme de la leçon, qui n'a pas encore décidé : il parle maintenant d'un voleur qui ne rendrait rien.
+- 11 : « Deux positions seulement sortent de ce cadre » disait plus que le cours : « seulement » est retiré. « Jésuite » expliqué. Un « Elle » sans objet clair dans un corrigé.
+- 12 : l'ouverture disait l'esclave « en fuite » comme un fait sûr, la suite « sans doute en fuite » : accordé. Ajouté : Paul ne veut rien faire sans l'accord de Philémon (Philémon 1:14).
+- 13 : deux pronoms sans objet clair (« le lui dit », « Elle vaut encore »).
+- 15 : « Royaume » et « exhortation » expliqués.
+- 16 : la règle sur les cendres nuancée (voir COURS) ; « l'Esprit Saint » expliqué.
+- 17 : un exercice nommait ses personnages Paul, Marie et Luc, déjà portés par des personnages de la Bible : ils s'appellent Hugo, Sonia et Karim. « Celui du premier soir » ne renvoyait à rien de clair.
+- 18 : « Il refuse » pouvait désigner le compagnon ; « grâce » expliqué ; une phrase de corrigé illisible reprise.
+- 21 : la leçon disait que Jésus n'avait omis qu'un commandement. Il n'avait cité que ceux qui regardent le prochain, et parmi eux il manquait le dernier (l'ancienne version le disait). « Béatitude », employé dans un encadré, est expliqué avant.
+- Mots clés qui ne paraissaient pas dans leur leçon : travail dissimulé, accaparement, fraude fiscale, contrefaçon, recel, solidarité entre les générations, *Cantique des créatures*, suffrages y sont maintenant dits.
+- Humaniser : une dizaine de retouches (suites de phrases hachées, trois contrastes inutiles, une chute).
+
+**Points « À relire de près », tranchés**
+- Doctrine : les points délicats des leçons 5 à 8, 10 à 12, 14, 16, 18 et 19 sont gardés, avec leurs conditions. Les leçons 10 et 12 ont été comparées au cours 89/02 ; les autres à l'ancienne version, déjà vérifiée, et au diagramme.
+- Récits : Ruth, Naboth, les talents, les greniers, Lazare, Zachée, Hérode, le serviteur sans pitié, la vigne, Caïn, Job, Tobit, Judas Maccabée, le jeune homme riche et Philémon relus dans la Chérubin. Rien d'inventé. Pour le jeune homme riche, la course et le regard de Jésus viennent de Marc, le reste surtout de Matthieu : gardé.
+- *Les Misérables* : les détails sont exacts autant que je le sache ; pas recontrôlés dans le texte.
+- « C'est Paul qui l'a conduit à la foi » : gardé, c'est le sens reçu de Philémon 1:19.
+- Les deux phrases sans source (leçons 2 et 6) sont des conclusions tirées du récit : gardées.
+- Faits de Basile, de Bakhita, de Thérèse et du prêt à intérêt : conformes aux cours 01, 02 et 06. Mer d'Aral, dates de François et chiffre de 2022 : repris de l'ancienne version, non recontrôlés.
+
+**Découpage : vingt et une leçons gardées.** J'ai examiné 17 avec 18, 19 avec 20, 9 avec 10. Chaque leçon a sa question et sa réponse, et chaque réunion ferait plus de 2 100 mots. S'il fallait réduire : 19 et 20 d'abord. La mesure (× 1,61) suffit : je n'ai rien trouvé d'important qui manque.
+
+**Erreurs présentes dans le cours**
+COURS : `cours/89/05.txt`, lignes 815, 824 et 857. Texte : « Elles ne doivent pas être dispersées dans la nature, ni partagées entre les proches, ni transformées en bijoux ou en objets. » À ajouter après : « En 2023, Rome a précisé que l'autorité de l'Église peut examiner la demande d'une famille qui voudrait garder une part minime des cendres dans un lieu important pour l'histoire du défunt, si tout malentendu contraire à la foi est écarté et si le reste repose dans un lieu sacré. » Preuve : Dicastère pour la doctrine de la foi, réponse au cardinal Zuppi, 9 décembre 2023, point 4 b (page anglaise du Vatican, consultée par un outil qui la résume).
+Aucune erreur relevée dans le diagramme.
+
+**Jugement.** Un débutant peut redire presque toutes les leçons : chacune part d'une histoire ou d'un cas, et y revient. Deux restent plus difficiles. La 11 porte beaucoup : trois justices, la justice sociale, l'égalité, l'État, le débat ; on en retiendra les trois plaintes et la route dans le jardin. La 10 demande une vraie attention au moment où l'on passe du onzième sac aux trois dédommagements. La 16 est longue, mais facile à suivre, geste après geste.
