@@ -43,7 +43,7 @@ Introduction récrite, bilan renuméroté. Les quatorze corrections d'ancrage so
 - Seconds exemples : les certificats de sacrifice sous Dèce, l'affaire Tarasoff, Bernays, les procès de Moscou, Vladimir de Kiev, Mère Teresa.
 
 ## Longueurs
-Corps : 16826 → 23277 mots (× 1.38), 12 → 15 leçons.
+Corps : 16826 → 23501 mots (× 1.40) après relecture, 12 → 15 leçons.
 Par leçon : 1145, 1330, 1458, 2046, 1954, 1862, 1745, 1883, 1656, 1323, 1304, 1517, 1010, 1485, 1553.
 `verifier.py` passe.
 C'est moins que le double. Les leçons d'avant étaient déjà en prose suivie ; l'ajout porte sur les récits et les raisonnements manquants, et plusieurs tableaux, cartes et encadrés ont fondu dans le texte.
@@ -68,3 +68,55 @@ Relecture : corps des quinze leçons relu en entier après écriture. Les exerci
 
 ## Erreurs trouvées
 Aucune relevée. Les cours et le diagramme ont servi de sources ; ils n'ont pas été contrôlés pour eux-mêmes.
+
+## Relecture
+Première lecture sans source, puis comparaison avec l'initiation d'avant, le diagramme (lu en entier), les passages des cours qui portent les faits nouveaux, et la Chérubin pour Naboth, Éléazar, la Samaritaine, Natan, David à Nob, les sages-femmes, Rahab, Joseph et Marie.
+
+### Ma redite
+1. Un roi fait tuer Naboth avec deux menteurs, parce que la justice reposait sur la parole des témoins. Jésus a subi la même chose. Celui à qui je parle me croit aussi sur parole : le commandement vaut donc pour toute parole, et il demande de témoigner du vrai.
+2. Pilate demande ce qu'est la vérité et s'en va sans attendre. Une pensée est vraie quand elle s'accorde avec ce qui est, et ce qui est vient de Dieu. En Jésus la vérité a un visage, et elle délivre du péché.
+3. Je dois dire vrai même à un inconnu, sinon personne ne pourrait vivre avec personne. On ment aussi par un geste, ou en se disant plus ou moins qu'on n'est. Une promesse oblige, sauf si elle porte sur un mal ou si tout a gravement changé.
+4. Les Apôtres disent ce qu'ils ont vu, les autres ce qu'ils ont reçu et ce que cela change en eux. Éléazar refuse même de faire semblant, parce qu'un geste parle. Le martyr est tué, il ne tue pas, et l'Église garde les récits en les triant.
+5. Mentir, c'est dire le contraire de ce qu'on pense pour être cru. C'est toujours un mal, parce que la parole sert à montrer sa pensée, mais le poids change : amuser, rendre service, nuire. À la tante, on dit ce qui est vrai et affectueux.
+6. Ne pas mentir vaut toujours, révéler dépend de qui demande. On peut se taire, refuser, détourner, mais pas ajouter une précision dans sa tête. Devant l'assassin, on protège l'innocent sans mentir si l'on peut ; celui qui ment par peur commet une faute légère, et son acte de protection reste bon.
+7. La réputation de M. Renaud est à lui. On la lui prend en concluant sans preuve, en racontant une faute vraie sans raison, ou en inventant. Rire et écouter y prennent part.
+8. On ne flatte pas l'ami, on lui parle seul à seul, puis avec d'autres s'il refuse. Pour un enfant en danger, on signale tout de suite. Ce qu'on a dit se répare : une calomnie se dément, une médisance se compense sans mentir.
+9. Un secret appartient à quelqu'un, et il oblige de plus en plus selon qu'on l'a appris par hasard, promis ou reçu sous condition. Il cède quand se taire laisserait faire un mal très grave. La vie privée n'est pas une cachette.
+10. L'aveu est fait à Dieu, donc le prêtre n'en dispose pas. Avec une seule exception, le coupable ne viendrait plus et personne ne lui parlerait. Le sceau ne couvre que la confession : le reste se signale.
+11. Un journal peut tromper par ce qu'il choisit. Celui qui informe cherche, vérifie, puis publie. Persuader laisse libre, manipuler contourne, et le marchand de légumes peut retirer son affiche.
+12. Celui qui partage répond de ce qu'il transmet, vérifie, et corrige s'il s'est trompé. Les réseaux nous montrent ce qui nous donne raison ou nous fâche. Communiquer, c'est se rapprocher, comme le Samaritain et comme le Christ.
+13. La machine calcule le plus probable : elle peut dire le faux, elle ne ment pas. Celui qui s'en sert en répond, et on ne la fait pas passer pour quelqu'un.
+14. Une chose est belle quand sa vérité rayonne. La beauté est dans la chose, et le goût s'apprend. Elle peut mener à Dieu, ou servir d'appât quand elle est coupée du vrai.
+15. Claudel est touché, puis cherche quatre ans. On peut représenter Dieu parce qu'il s'est fait homme. L'art sacré est fait pour prier, l'évêque décide, et les papes ont redit aux artistes que l'Église a besoin d'eux.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 1 : les Évangiles n'étaient présentés nulle part, ils le sont. « On punit le mauvais homme » se lisait de travers, devient « un innocent ».
+- Leçon 2 : l'ouverture disait que Pilate avait posé « la question » (« à chacun sa vérité ? »), or il en pose une autre. Reformulé.
+- Leçon 3 : saint Paul, saint Jean et la synagogue arrivaient sans présentation. La duplicité, enseignée par l'initiation d'avant et montrée par le diagramme, avait disparu : remise dans le texte et dans les mots clés.
+- Leçon 4 : « il lui parle de Dieu comme personne ne l'avait fait » était inventé, remplacé par ce que dit Jean 4:23. Les Juifs évitaient les Samaritains, non la région (Jean 4:9). Éléazar est contraint et recrache (2 Maccabées 6:18-20) : « leur fait manger » devient « veut leur faire manger ». Idoles et confirmation expliquées.
+- Leçon 5 : « péché mortel » n'était pas expliqué, et sa condition du côté de la personne (le savoir, le vouloir pleinement ; cours 90/02.txt, ligne 810) manquait. « Salut » expliqué. Le long paragraphe sur David est coupé en deux.
+- Leçon 6 : la phrase laissait croire que l'Angleterre s'était séparée de Rome à la fin du XVIe siècle. Les Hébreux étaient dits « le peuple qu'on appellera Israël », alors que la leçon 1 parle déjà du peuple d'Israël esclave en Égypte.
+- Leçon 7 : ajout de la raison de saint Thomas pour l'interprétation favorable (cours 90/03.txt, ligne 216 ; diagramme), qui répond à l'objection « et si je me trompe ? ».
+- Leçon 8 : « Personne n'ose rien dire » (David) ne vient pas du texte, remplacé par « Dieu envoie » (2 Samuel 12:1). Pour Joseph, « ce qui semblait une faute certaine » tranchait une question que l'Évangile laisse ouverte : adouci.
+- Leçon 9 : les trois secrets sont annoncés du moins fort au plus fort. Le 3114 est donné, dans la formule des autres initiations (https://sante.gouv.fr/le-numero-national-de-prevention-du-suicide).
+- Leçon 10 : la confession était décrite sans le regret des fautes, ajouté dès le début, puisque la suite en dépend.
+- Leçon 15 : « à qui, et cela » était obscur. L'Incarnation est dite sans supposer connu ce qui s'est passé à Nazareth. Constantinople située. « Consacrée à Assy » prêtait à confusion.
+- Skill humaniser passée sur l'ensemble : peu de choses, la prose était déjà liée. Les « X, et non Y » restants portent tous une information.
+
+### Points « À relire de près », tranchés
+- Leçon 6 : gardé. La question est dite disputée, sans définition solennelle ; la position est donnée comme celle qui s'accorde le mieux avec le *Catéchisme*, comme dans le cours et le diagramme. La phrase sur ceux qui ont caché des Juifs reprend le fond de l'initiation d'avant.
+- Leçons 8 et 9, abus et ami suicidaire : gardés, conformes au cours et à l'initiation d'avant, et la parole aux victimes est intacte.
+- Leçon 10 : gardé (dénonciation jamais condition du pardon, repentir exigé, confession et accompagnement spirituel distingués).
+- Leçon 13, *Magnifica humanitas*, n. 132 : gardé, `relecture-90.md` (ligne 126) l'a lu dans le texte du Vatican. Je ne l'ai pas rouvert.
+- Cas et images imaginés : gardés, ils ne prêtent rien à une personne réelle.
+- Thomas More, « comme beaucoup l'ont fait » ; Blandine et sa maîtresse ; Perpétue et son père ; « Pardonnez-nous ! » ; Havel : retrouvés dans les cours.
+
+### Découpage et mesure
+Quinze leçons gardées. J'ai regardé trois réunions : 1 et 2 (le commandement, puis d'où vient la vérité), 12 et 13 (les réseaux, les machines), 14 et 15. Chacune porte une vraie question, et réunies elles feraient 2 500 à 3 000 mots, plus que la plus longue. La leçon 13 est la plus courte (1 000 mots), et la réunir avec la 12 referait la leçon trop chargée d'avant.
+Corps : 23 501 mots, × 1,40. Rien d'important ne manque après comparaison ; je n'ai pas allongé pour approcher du double.
+
+### Erreurs dans le cours ou le diagramme
+Aucune relevée dans ce que j'ai lu (le diagramme entier, des passages des six cours, non les cours entiers).
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux demandent plus d'attention : la 6, parce que la question du mensonge qui sauve est réellement discutée et que le raisonnement est serré ; la 4, qui se suit bien mais aligne beaucoup de personnages (Pierre, la Samaritaine, Éléazar, Polycarpe, Jean-Baptiste, More, Étienne, Blandine, Perpétue).
