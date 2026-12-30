@@ -78,3 +78,66 @@ Corps : 19 441 mots avant, environ 32 200 après (x 1,65). Le rapport reste sous
 
 ## Erreurs trouvées
 Aucune dans les passages du cours et du diagramme consultés. Tout le cours n'a pas été relu d'un bout à l'autre.
+
+## Relecture
+### Ma redite de chaque leçon
+1. Zeus resté seul serait encore un dieu né dans un monde plus vieux que lui. Le Dieu de la Bible a tout fait : rien ne peut l'égaler. Il délivre Israël, puis lui demande de n'aimer que lui.
+2. Des paysans gardent le Seigneur et ajoutent Baal pour la pluie. Au Carmel, Baal se tait, le feu tombe, la pluie revient. L'Église ne prend pas pour modèle la mise à mort des prophètes.
+3. Vaincu et déporté, Israël entend que le Seigneur est le seul Dieu qui existe. Trois preuves : il crée, il conduit l'histoire, il sauve. Les « dieux » des psaumes et les jarres du désert ne disent pas le contraire.
+4. Un homme brûle la moitié d'un arbre et prie l'autre. Une idole dépend de celui qui la prie, et l'on finit par lui ressembler. L'image du Christ honore quelqu'un, elle ne le remplace pas.
+5. Jésus répond au scribe par le Shema et y joint l'amour du prochain. Paul dit « un seul Dieu » du Père et « un seul Seigneur » de Jésus. Croire « en » Dieu, c'est se confier à lui.
+6. Le mal est un trou dans l'étoffe : il n'a pas de dieu. Pierre, Paul et Jean ont chacun leur humanité, les trois Personnes n'ont qu'une divinité. Ni trois dieux, ni un acteur à trois masques.
+7. Moïse, qui a fui, voit un feu qui ne détruit pas et demande un nom. « Je suis celui qui suis » dit que Dieu est par lui-même et qu'il sera avec les siens. Les deux lectures ont besoin l'une de l'autre.
+8. Le peuple fond un veau, Moïse intercède, et Dieu dit sa tendresse. La faute pèse sur les enfants sans les rendre coupables. Dieu sanctifie son Nom en changeant le cœur de ceux qui le portent.
+9. On ne dit plus les quatre lettres, on dit « le Seigneur ». Jésus dit « Je suis » sans rien ajouter, et on veut le lapider. L'appeler « Seigneur », c'est lui donner ce Nom.
+10. Savoir ce qu'est un dinosaure ne dit pas s'il existe. Des miroirs sans source n'éclairent rien : il faut quelqu'un qui donne l'existence sans l'avoir reçue. Il la donne à chaque instant, sans besoin.
+11. On affirme, on retire nos limites, on regarde plus haut. Dieu est sa bonté, il ne l'a pas. On le connaît sans en faire le tour, et on peut le prier.
+12. Il n'est fait en rien, rien ne lui manque, rien ne le borne. Il n'a pas d'âge : il a toute sa vie à la fois.
+13. Dieu n'a rien à gagner ni à perdre, donc il tient parole. Quand il « se repent », c'est Saül ou Ninive qui a changé. Il ne subit pas la souffrance, et son Fils a souffert dans son humanité.
+14. Jacob croyait Dieu resté derrière lui. Dieu est tout entier partout, parce qu'il donne d'exister. Il vient encore autrement : par la grâce, dans la gloire, et dans le Christ il s'est fait homme.
+15. L'horloger oublie que le monde reçoit l'existence, l'énergie n'est personne, le Dieu qui grandit aurait besoin de nous. Distinct ne veut pas dire séparé.
+16. Le psalmiste fuit un regard, puis comprend que c'est celui de son tisserand. Les choses existent parce que Dieu les connaît et les veut. Il connaît le mal comme le verrier voit son vitrail brisé.
+17. Je vois l'enfant sauter, je ne le pousse pas. « D'avance » ne vaut que pour nous. Molina et Báñez expliquent différemment deux vérités que les conciles enseignent.
+18. Dieu ne veut pas la faute, il la permet et sait en tirer un bien : Joseph, la Croix. On ne le dit pas à une mère en deuil comme une consolation. Le juge montre comment Dieu veut le salut de tous sans forcer personne.
+19. Le père du vélo n'a pas changé d'avis, et la demande a servi. Paul garde son écharde et reçoit la force. À Gethsémani, Jésus dit son désir, puis le confie.
+20. « Rien n'est impossible » se dit à Sara et à Marie. Une pierre trop lourde pour celui qui peut tout n'est rien. Le bien a sa source dans ce que Dieu est.
+21. Pouvoir empêcher et ne pas le faire n'est pas forcément méchant. Un Dieu sans puissance ne ressusciterait personne. Sa puissance se voit sur la Croix et dans le pardon.
+22. Isaïe se croit perdu, la braise le purifie. Dieu pardonne parce qu'il n'est pas un homme. Il demande d'être saint dans les salaires et les balances, et il en donne la force.
+23. Moïse demande la gloire, Dieu répond par sa bonté. Créer pour sa gloire, c'est donner. La beauté dit « regarde-moi » et « regarde plus haut ».
+24. Dieu est juste parce qu'il tient l'Alliance, et il rend juste. « Amen » : cela porte. Sa fidélité empêche de désespérer et de présumer.
+25. On garde ce que le mot vise, on laisse nos limites. Jaloux comme une mère qui défend son fils, en colère comme un médecin contre une tumeur. Jésus délivre de la colère en ôtant le péché.
+26. La pierre reçoit sa chaleur, le feu chauffe par ce qu'il est. Avant le monde, le Père aimait le Fils. Je suis aimable parce que je suis aimé.
+27. Israël est choisi parce qu'il est aimé, et pour les autres. Dieu est un père dont le cœur se retourne, un époux qui revient, plus sûr qu'une mère.
+28. En donnant son Fils, Dieu se donne, et à des pécheurs. Ni Père cruel, ni Fils forcé, ni compte de douleurs. Aristote disait l'amitié impossible ; Dieu a franchi la distance.
+29. Le fils veut être ouvrier, le père lui rend sa place. L'aîné compte. La miséricorde délivre, et elle commence avec l'existence, que personne ne méritait.
+30. Marcion voulait deux dieux. Donner deux cents pièces quand on en doit cent n'est pas injuste. Pardonné, on rend la montre, et on pardonne à son tour.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **Leçon 5** : Jésus entrait sans être présenté, à un lecteur qui n'a jamais ouvert la Bible. Un paragraphe dit qui il est, ce que sont les Évangiles et le Nouveau Testament. « Apôtre », saint Jean et la lettre de saint Jacques sont situés.
+- **Mots non expliqués** : la Loi (1), les Hébreux (7), le sabbat (15), le salut (18), la Terre promise (27) ; « païenne » dit autrement (13).
+- **Leçon 3** : le pluriel d'<i>Elohim</i> ne prouve pas la Trinité. L'ancienne version le disait, c'était perdu.
+- **Leçon 9** : l'hymne était dit chanté comme un fait ; le cours dit « peut-être » et « la plupart des exégètes ». Le verset de Jean 1:14 est rendu entier, avec son écho d'Exode 34, perdu lui aussi. La leçon 8 devient un prérequis.
+- **Détails que la source ne donne pas** : le buisson « reste vert » (7), les passants « dans la rue » (8), les chefs qui « passent devant » la croix, alors que ce sont les passants, Matthieu 27:39-41 (21), le trône « vide » à la mort d'Ozias (22). Mani n'est pas né « un siècle » avant Augustin mais en 216, au siècle précédent (6).
+- **Leçon 19** : « Lui n'agit pas » désignait mal Dieu. « Dieu a déjà commencé à répondre » pouvait passer pour une promesse de guérison : la phrase dit maintenant que Dieu est à l'œuvre dans celui qui prie, et que cela ne promet pas la guérison.
+- **Leçon 22** : « À retenir » tombait avant la fin et oubliait l'appel à la sainteté. Il est à la fin et le contient.
+- **Leçons 25 et 28** : la même objection sur la Croix recevait deux fois la même réponse. La 25 ne garde que ce qui touche la colère ; la réponse entière est en 28, avec le <i>Catéchisme</i>, n. 615 et 616.
+- **Leçon 30** : l'histoire du serviteur sans pitié n'avait pas de fin, et le devoir de pardonner s'était affaibli. Les deux sont remis (Matthieu 18:34-35).
+- **Leçon 10** : « touchez-la, vous verrez », à propos d'un fer brûlant, est retiré.
+- **Prose** (skill humaniser) : une vingtaine d'injonctions au lecteur (« regardez », « lisez bien », « pesez ») et des suites de phrases hachées sont récrites, surtout dans les leçons 7, 18, 19, 21, 22, 25, 26 et 29.
+
+### Points « À relire de près »
+- Les cas imaginés se reconnaissent comme tels, ou sont de simples comparaisons. Gardés.
+- 18 : juste. La mort du garçon vient d'une faute, que Dieu interdit et permet sans la vouloir (<i>Catéchisme</i>, n. 311).
+- 27 : la phrase à ceux que leurs parents ont abandonnés suit Isaïe 49:15 de près. Gardée.
+- 30 : les trois phrases protègent la victime et la personne scrupuleuse, sans rien ôter à la doctrine. Gardées.
+- Le « Laissé au cours complet » est fondé : le diagramme montre ces termes, et les idées y sont.
+
+### Découpage
+Trente leçons, gardées. J'ai pesé 22 et 23, 14 et 15, 16 et 17, 29 et 30. Chaque paire porte deux vraies questions, et ferait une leçon de 1 750 à 2 200 mots à deux raisonnements. L'introduction range les trente en quatre groupes. C'est beaucoup pour un coup d'œil : s'il faut réduire, 22 et 23 se réunissent le plus facilement, autour du chant « Saint, saint, saint », qui parle aussi de la gloire.
+Mesure : x 1,67. Rien d'important ne manque ; je n'ai pas allongé pour atteindre le double.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée. Le diagramme est lu en entier ; dans les cours, j'ai vérifié les passages qui portent les faits nouveaux, sans les relire d'un bout à l'autre.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : chacune part d'une scène ou d'une question simple et y répond. Restent plus difficiles la 6 (deux objections, dont la Trinité), la 11 (trois idées abstraites de suite), la 17 (la fin, avec Molina et Báñez) et la 24 (justice, vérité et fidélité dans une même leçon). La 18 est claire, mais son passage sur ceux qui se perdent demande une seconde lecture.
