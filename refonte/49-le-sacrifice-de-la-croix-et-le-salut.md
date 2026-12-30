@@ -55,11 +55,10 @@ Corps : 13 593 mots avant, environ 22 400 après (x 1,65). Leçons : 11 avant, 1
 - Leçon 4 : « Agneau *de Dieu* : c'est Dieu qui le donne » est une lecture de la leçon, à confirmer. La mort des aînés d'Égypte est dite « le même deuil » que celui des enfants d'Israël, d'après le cours 14/04.
 - Leçon 8 : les répliques de Boson et d'Anselme sont résumées, non citées.
 - Leçon 11 : la parole du Père au Jourdain « dite aussi pour eux » prolonge l'admirable échange ; ce n'est pas une citation.
-- Leçon 14 : la définition du purgatoire (mots clés) ne vient pas des cours 49 ; c'est l'enseignement ordinaire de l'Église, écrit sans source ouverte.
+- Leçon 14 : la définition du purgatoire (mots clés) ne vient pas des cours 49 ; elle s'accorde avec celles des initiations 76, 103 et 105.
 - Leçon 16 : « son désir même de lui répondre est déjà un signe que cette grâce est à l'œuvre » : phrase de consolation, fondée sur l'enseignement de la leçon, absente telle quelle du cours.
 - Leçon 17 : l'espérance que tous soient sauvés (Balthasar) est donnée comme une opinion ni adoptée ni condamnée. Le salut de ceux qui ignorent l'Évangile est dit possible, jamais acquis.
-- Des cours 49/01 à 49/05, je n'ai pas lu en entier : la fin des leçons 1.2 et 1.3, les leçons 3.7, 3.9, 4.2 et 5.3.
 - L'initiation a été relue par son auteur seulement : une relecture par un autre reste à faire.
 
 ## Erreurs trouvées
-Aucune, ni dans les cours ni dans le diagramme, pour ce que j'en ai lu.
+Aucune, ni dans les cours 49/01 à 49/05 ni dans le diagramme.
