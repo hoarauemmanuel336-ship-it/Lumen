@@ -1,0 +1,3 @@
+# 78-la-fin-de-l-homme (en cours)
+Plan retenu (21 leçons) : 1 Une question posée à Jésus ; 2 Une réponse à un appel ; 3 Le bonheur ou le devoir ? ; 4 Quand le devoir prend toute la place ; 5 Libre de faire le bien ; 6 « Donne ce que tu commandes » ; 7 Le but de toute la vie ; 8 Un cœur sans repos ; 9 Voir Dieu ; 10 Un bonheur que l'on reçoit ; 11 Les biens du dehors ; 12 Les biens du dedans ; 13 Chaque bien à sa place ; 14 « Heureux » ; 15 Les mains vides ; 16 Huit traits d'une même vie ; 17 Le visage du Christ ; 18 Suivre quelqu'un ; 19 Vivre en fils ; 20 La croix de chaque jour ; 21 Tous appelés à être saints.
+Morceaux : /tmp/78-la-fin-de-l-homme/p/NN.html. Leçons des cours sans exercices : /tmp/78-la-fin-de-l-homme/C.L.txt.
