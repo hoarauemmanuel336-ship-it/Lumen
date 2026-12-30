@@ -52,3 +52,52 @@ Corps : 11 831 mots avant, environ 17 900 après (x 1,51). Leçons : 7 avant, 13
 
 ## Erreurs trouvées
 Aucune, dans les passages lus des cours 76/01 à 76/04 et dans le diagramme.
+
+## Relecture
+### Redite de chaque leçon, sans la regarder
+1. Un condamné demande à Jésus de se souvenir de lui, et Jésus lui promet d'être le jour même avec lui au paradis : le ciel, c'est vivre avec Dieu, et non un endroit. Le Christ l'a ouvert, et cela commence déjà par la grâce. À la mort, tout dépend de l'état de l'âme : ciel, purgatoire qui y mène, ou enfer.
+2. Moïse ne peut pas voir Dieu, saint Paul promet le face à face : c'est Dieu qui en rend capable. Benoît XII a défini que les justes le voient aussitôt, directement. On ne s'ennuie pas, parce que Dieu ne s'épuise pas et que l'éternité n'est pas une file de jours.
+3. Dieu suffit, et les retrouvailles s'ajoutent, comme les invités à la joie des époux. Les saints prient pour nous. Le verre et le dé sont pleins tous les deux, et celui qui voit Dieu ne peut plus lui préférer autre chose.
+4. Un homme est pardonné par sa femme, et il a encore l'habitude de mentir : il reste à guérir. Le purgatoire est cette guérison après la mort ; on y souffre d'attendre Dieu, on s'y réjouit d'être sûr de le voir. Le feu peut être l'amour de Dieu, ou le regard du Christ.
+5. Judas Maccabée fait prier pour ses soldats morts avec des idoles sur eux ; Paul et Jésus laissent entendre une purification ; Monique demande qu'on se souvienne d'elle à l'autel. Le mot date du XIIe siècle, la foi est plus ancienne.
+6. L'orthodoxe prie pour ses morts, et refuse le feu et la dette. Le protestant craint que l'on diminue la croix. On répond que le purgatoire applique le fruit de la croix à un homme encore à guérir ; l'Église a défini peu de choses.
+7. Vivants et morts forment un seul corps, on peut donc les aider, par la messe d'abord. Justus et ses trois pièces d'or expliquent les trente messes, qui ne promettent rien d'automatique. Une indulgence pour un mort est une prière présentée à Dieu.
+8. Les enfers du Credo sont le séjour de tous les morts. Le riche et Lazare y ont déjà deux sorts séparés. Le Christ, vraiment mort, y vient chercher les justes qui l'attendaient.
+9. La géhenne est une vallée maudite. Jésus avertit, avec des images qui ne font pas un tableau et disent une même perte. Le Roi juge sur l'amour donné ou refusé aux plus petits.
+10. L'enfer est un refus gardé jusqu'à la mort, avec trois conditions. La grande peine est de perdre Dieu. Il est éternel parce que la volonté s'est fixée, et Dieu ne force personne à l'aimer.
+11. L'Église ne nomme aucun damné, pas même Judas. Dire que tous seront sauvés est condamné ; l'espérer se discute. À celui qui a peur, on répond que Dieu ne repousse personne.
+12. Deux nouveau-nés, un seul baptisé ; trois vérités qui se heurtent. Augustin répond durement contre les disciples de Pélage, le Moyen Âge adoucit : ce sont les limbes. La règle est sûre, on ne sait pas si elle s'applique à cet enfant.
+13. L'Église prie pour l'enfant mort sans baptême et l'espère sauvé, sans le savoir : Dieu veut sauver tous les hommes, le Christ est plus fort qu'Adam, Jésus aime les petits. Le texte de 2007 n'a rien aboli, et l'on baptise sans tarder.
+
+### Ce qui m'avait arrêté, et que j'ai corrigé
+- Mots supposés connus : le *Catéchisme* et ses « n. » (cité dès la leçon 1 sans qu'on dise ce que c'est ; phrase et mot clé ajoutés, rappel en leçon 13 qui se lit seule), l'eucharistie (1), les Apôtres (2), les martyrs (3), le livre des Psaumes et l'abbé (7), la Révélation (12), le Saint-Siège (13). Vienne : en France (2).
+- 2 : « Quelques années avant ce pape » : on ne savait plus lequel ; « Vingt-cinq ans avant le texte de Benoît XII » (1311-1312, puis 1336).
+- 3 : « un ancien grand prêtre, mort lui aussi » arrivait avant qu'un autre mort ait été nommé ; ordre rétabli, et Jérémie présenté.
+- 4 : les paroles de Catherine ont été publiées en 1551, et non à sa mort (cours 76/02, l. 632).
+- 5 : deux « mais » de suite autour de la citation de Paul.
+- 6 : le protestant disait « par la foi » ; c'est « par la foi seule », qui fait tout le désaccord et que l'essentiel nommait sans que la leçon l'ait dit.
+- 7 : Justus apparaît à « son frère », dans un récit où les « frères » sont les moines : c'est Copiosus, son propre frère (76/02, l. 307).
+- 8 : le geste du poignet était décrit sans son sens (76/04, l. 139) ; « avant que le Christ l'ouvre » n'avait plus de nom à reprendre.
+- 9 : « Eh bien, dit-il » prêtait à Jésus une phrase du professeur.
+- 11 : entrée sur Judas rendue plus nette ; pour la condamnation de 543, le lieu et l'accord du pape (76/03, l. 413).
+- 13 : « lié à lui » (à Adam) se lisait de travers ; Vatican II dit que l'Esprit offre à tous « la possibilité » d'être associés au Christ ; suite de « elle » sur les funérailles allégée.
+- Introduction : elle disait que l'ordre n'oblige à rien, alors que les leçons s'appuient les unes sur les autres ; elle le dit, et garde les trois passages lisibles à part.
+
+### Points « À relire de près », tranchés
+- Cas imaginés et comparaisons : annoncés ou reconnaissables, justes ; gardés.
+- Réponse à l'orthodoxe et raisons du protestant : fidèles au cours 2 ; gardées, avec « seule ».
+- 1 Pierre 3:19 : gardé, le cours et le diagramme l'emploient de même.
+- Mort de Judas (11) : gardée. Le passage sur ceux qui se sont donné la mort vient après un paragraphe entier, et le lecteur y arrive en sachant que l'Église n'a rien défini même pour Judas : cela protège plus que cela ne blesse.
+- Avortement (13) : l'adresse directe surprenait en plein deuil d'un enfant attendu ; « Certaines femmes portent le souvenir d'un avortement », sans viser la lectrice.
+- Degrés d'autorité : les quatre tableaux comparés à l'ancienne version, au diagramme et aux cours, inchangés.
+
+### Découpage et mesure
+Treize leçons, gardées : trois pour le ciel, quatre pour le purgatoire, une pour la descente aux enfers, trois pour l'enfer, deux pour les enfants. J'ai pesé la réunion des leçons 5 et 6 : elles portent deux questions (d'où vient cette foi, que répondre à ceux qui la refusent) et feraient près de 2 500 mots ensemble. Les leçons 12 et 13 restent séparées pour qu'un parent en deuil lise la 13 sans traverser l'histoire des limbes. Corps : 18 032 mots, x 1,52 ; rien ne manque qui demande d'allonger.
+Comparée à l'ancienne version et au diagramme : rien d'important de perdu.
+
+### Erreurs présentes aussi dans les cours ou le diagramme
+COURS : 76/01, leçon sur la vision de Dieu (l. 314), « Quand Moïse, sur la montagne, demande à voir sa gloire » : la demande (Exode 33:18) vient avant la montée, que Dieu commande ensuite (Exode 34:2) ; lire « Quand Moïse demande à voir sa gloire ». Point mineur.
+DIAGRAMME : aucune.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus exigeantes restent la 2 (cinq notions en une leçon : vision, définition de 1336, lumière de gloire, béatitude, éternité ; chacune a son image et l'ennui tient le fil) et la 12 (la règle et son application ; l'exemple du voyageur sans billet aide beaucoup). La 6 demande de suivre trois voix, et elles se distinguent bien.

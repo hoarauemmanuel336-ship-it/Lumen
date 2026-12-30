@@ -70,3 +70,46 @@ Introduction récrite, bilan renuméroté sur les leçons nouvelles.
 ## Erreurs trouvées
 
 Aucune dans les cours ni dans le diagramme.
+
+## Relecture
+
+**Ma redite, leçon par leçon**
+1. On met de l'huile parce qu'en Israël elle disait que Dieu prend quelqu'un et lui donne son Esprit : Samuel l'a versée sur David, le berger oublié. Les rois ont déçu. Les prophètes ont annoncé un Oint que l'Esprit ne quitterait pas, puis l'Esprit pour tous.
+2. Jésus est cet Oint, sans huile : l'Esprit descend sur lui au Jourdain, et il le dit à Nazareth. Il l'avait depuis toujours ; de même, le baptisé a déjà l'Esprit et le reçoit pour être envoyé. Il promet l'Esprit à ses amis, pour après sa mort et sa résurrection.
+3. À la Pentecôte, l'Esprit donne à Pierre l'audace de parler. À Samarie et à Éphèse, des Apôtres imposent les mains à des baptisés, et l'Esprit vient. La confirmation donne ce même don, sans le vent ni le feu.
+4. Luther ne voit pas de promesse, Calvin voit une injure au baptême. L'Église répond que la promesse est celle de l'Esprit, que les anciens témoins montrent le geste continué, et qu'achever n'est pas combler un manque. Trente a défini que le Christ est l'auteur du sacrement, sans dire comment.
+5. L'évêque consacre une huile parfumée avant Pâques, et elle sert toute l'année. Sur le front, elle donne un nom, un sceau, une mise à part et une bonne odeur. L'huile s'essuie, la marque reste.
+6. Camille est appelée, redit la foi de son baptême, on étend les mains sur le groupe, puis l'évêque trace la croix : c'est là qu'elle est confirmée. La paix et la communion suivent.
+7. Le baptême a déjà donné l'Esprit, et il est complet. La confirmation mène cette vie à sa plénitude, comme un arbre porte ses fruits : plus enfant de Dieu, plus uni au Christ, plus lié à l'Église.
+8. Les dons sont les voiles d'une barque : on les a depuis le baptême, la confirmation les déploie. On les reconnaît chez Nadia. Les charismes sont autre chose.
+9. L'âge adulte de la foi ne dépend pas des années (Kizito). Le baptême n'attendait pas de signature, et la confirmation n'est pas un diplôme.
+10. Pierre et Jean, menacés, demandent l'assurance et la reçoivent. Le confirmé reçoit cette force pour témoigner avec douceur, là où il vit, envoyé par le Seigneur.
+11. On ne reconfirme pas la femme revenue à la foi : la marque n'est pas partie. La grâce se perd et se retrouve par la confession.
+12. Le sacrement vient de l'évêque, successeur des Apôtres. Un prêtre le donne quand il en a reçu la faculté, avec le chrême d'un évêque, et c'est le même.
+13. Tout baptisé non confirmé peut l'être, même Théo, même Marc à quarante ans. L'âge varie. Ce n'est pas nécessaire au salut comme le baptême, mais c'est un devoir.
+14. On se prépare comme on retourne une terre. On choisit un parrain qui vit la foi, et l'on se confesse si l'on se sait en péché grave ; sinon l'on est confirmé, mais sans recevoir la grâce jusqu'à la conversion.
+15. Autrefois, tout se recevait en une nuit. Quand l'évêque n'a plus pu être partout, l'Orient a gardé les trois sacrements ensemble, l'Occident la main de l'évêque.
+16. Les tout-petits ont cessé de communier, puis 1910 a avancé la communion sans parler de la confirmation : l'ordre s'est renversé. Il est permis, à condition que l'eucharistie reste le sommet.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- Introduction : « la première », « la seconde » se rapportaient mal aux leçons 5 et 6.
+- 1 : « rien ne l'avait préparé à gouverner » et « feront pire » dépassaient la source ; adoucis.
+- 2 : on arrêtait Jésus et il mourait sans que l'on sache par qui ; dit en deux membres de phrase. « Rien n'en avait paru » pendant trente ans : « presque rien » (Luc 2, le Temple). « L'Esprit repose sur lui tant que… » laissait croire qu'il cesserait d'y reposer.
+- 3 : « Ceux-ci n'examinent pas ce que Philippe a fait » : le récit n'en dit rien ; retiré. « Simon se trompait sur le prix » laissait croire qu'il y avait un prix ; récrit.
+- 6 : le nom « rite essentiel », que montre le diagramme, avait disparu ; remis.
+- 8 : l'hôpital arrivait alors que Nadia semblait soigner son père à la maison.
+- 9 : Kizito meurt quelques jours après l'ordre du roi (3 juin et non 26 mai 1886, cours 101/10) ; l'image de l'ami qui sonne, éclaircie.
+- 10 et 12 : « diacre » et « religieux » n'étaient expliqués nulle part. En 12, le diacre ne confirme pas « même auprès d'un mourant » (ancienne version), remis.
+- 13 : « l'Église écrit tout » était excessif ; l'image de la maison sans toit, récrite.
+- 15 : « quelques années plus tard, en Gaule » : 439-441 après 416, donc une vingtaine d'années (cours 69/01, l. 35-42). « Une seule naissance » pour les trois sacrements : la naissance est le baptême ; « une seule entrée dans la vie chrétienne ».
+- 16 : « un même âge pour les deux sacrements » se lisait « communion et confirmation » ; il s'agit de la confession et de la communion. Titre de la partie sur 1910, rendu clair.
+- Les cas imaginés des leçons 1, 11, 12, 13, 14, 15 et 16 s'annoncent maintenant comme tels.
+- Skill humaniser passée en dernier : trois tournures reprises (9, 10, 14) et un titre (16).
+
+**Découpage.** Seize leçons gardées. Les voisines que j'ai pesées (7 et 8, 10 et 11, 13 et 14, 15 et 16) ont chacune leur question, et réunies elles feraient de 1 800 à 2 400 mots. L'introduction les range en cinq groupes. Longueur : × 1,4, suffisante ; rien d'important de l'ancienne ni du diagramme ne manque.
+
+**« À relire de près », tranché.** Trente et saint Thomas (4), effusion spéciale (7), reviviscence de la grâce « enseignement commun » et sacrilège (14), ministres (12), refus par mépris (13) : conformes au cours et au diagramme. Ézéchiel 9 et Apocalypse 7 (5) : c'est bien l'explication du cours (69/02, l. 334-342). Kizito (9) : juste, et sans dire qu'il fut confirmé. Les généralités non tirées du cours (Luther moine, Éphèse en Turquie, orthodoxes) sont exactes. Précision : l'image de la maison sans toit vient de l'ancienne initiation, je ne l'ai pas trouvée dans le cours.
+
+**Erreurs dans le cours ou le diagramme** : aucune trouvée. J'ai lu dans le cours les passages qui portent les faits nouveaux, et non ses cinq fichiers en entier.
+
+**Jugement.** Un débutant peut redire chaque leçon. Les plus exigeantes : la 4 (quatre objections et leurs réponses), la 7 (la plus abstraite, tenue par ses images) et la 12, dont les cas où le droit donne la faculté se consultent plus qu'ils ne se retiennent.
