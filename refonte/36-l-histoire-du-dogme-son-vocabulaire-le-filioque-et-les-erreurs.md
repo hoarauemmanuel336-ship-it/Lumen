@@ -34,7 +34,6 @@ Introduction, prérequis, bilan accordés aux quinze leçons. Les corrections de
 - Leçon 1 : la frise de 325 à 1968 (chaque date est maintenant dans sa leçon).
 - Leçon 2 : la remarque sur les auteurs d'avant Nicée dans l'encadré « Attention » (elle est dite en leçon 4).
 - Leçon 3 : rien d'autre que le détail de la succession.
-- Leçon 6 : le mot « consubstantiel » qu'un synode aurait rejeté à Antioche en 268 (raison des hésitants que le lecteur ne peut pas peser).
 - Leçon 7 : 2 Corinthiens 3:17 (« le Seigneur, c'est l'Esprit »).
 - Leçon 8 : les mots grecs *physis*, *prosôpon* et latins *essentia*, *natura* ; le mot « visage » est expliqué sans être donné en grec. Le diagramme les montre.
 - Leçon 9 : la définition de Richard et celle de saint Thomas dans leurs termes d'école (« existence incommunicable », « relation subsistante ») ; l'idée de chacune est expliquée. Le diagramme les montre.
@@ -46,7 +45,7 @@ Introduction, prérequis, bilan accordés aux quinze leçons. Les corrections de
 Corps : 11 883 mots avant, environ 19 400 après (x 1,63). Leçons : 7 avant, 15 après, de 1 100 à 1 500 mots. `verifier.py` passe. L'ancienne version était déjà la plus fournie en matière ; le chemin rendu tient sous le double, et aucune leçon n'a paru demander davantage.
 
 ## À relire de près
-- Cas et images qui ne viennent pas des cours : Julia (son prénom ; le cours dit « imaginez une femme de Rome »), le prince soldat et la source (4), la vallée au lever du jour (3), le triple saut (9), le filet et les quatre chaises (10), les deux chaises face à face, la source qui envoie son eau (11), la lumière sur un visage (15), les visiteurs du samedi (12). Aucune n'est attribuée à un auteur.
+- Cas et images qui ne viennent pas des cours : Julia (son prénom ; le cours dit « imaginez une femme de Rome »), le prince soldat et la source (4), la vallée au lever du jour (3), le triple saut (9), le filet et les quatre chaises (10), les deux chaises face à face, la source qui envoie son eau (11), la fenêtre qui laisse paraître la lumière (15), les visiteurs du samedi (12). Aucune n'est attribuée à un auteur.
 - Leçon 2 : « vers trente ans » vient de Luc 3:23, non cité.
 - Leçon 4 : la faille d'Arius est placée dans l'idée que venir d'un autre rend inférieur ; le cours la dit à plusieurs endroits (36/08, leçons 7 et 8), l'exemple de l'enfant est celui de la génération à Nicée.
 - Leçon 7 : la raison tirée de la grâce (si l'Esprit est une créature, on n'a pas reçu Dieu) vient du cours 36/08, leçon 10.
@@ -59,3 +58,47 @@ Corps : 11 883 mots avant, environ 19 400 après (x 1,63). Leçons : 7 avant, 15
 
 ## Erreurs trouvées
 Aucune.
+
+## Relecture
+### Ma redite, leçon par leçon
+1. Une chrétienne de l'an 200 est plongée trois fois dans l'eau au nom du Père, du Fils et de l'Esprit, prie le Père par le Fils dans l'Esprit, et apprend la règle de foi. Théophile puis Tertullien donnent un mot pour les trois. Le dogme est la grammaire d'une langue que l'on parlait déjà.
+2. Théodote croit que Dieu adopte Jésus au Jourdain ; la voix dit pourtant « est », et Jésus parle d'une gloire d'avant le monde. Paul de Samosate garde les mots et vide leur sens, jusqu'à ce que Malchion le fasse parler. Il faut tenir trois affirmations ensemble.
+3. Noët fait de Jésus le Père en personne. Le verset « nous sommes un » dit deux qui parlent et un seul être ; au baptême et à Gethsémani, ils sont bien plusieurs. Le Fils seul a souffert, dans son humanité.
+4. Denys, pour distinguer le Fils, le compare à une barque. Arius raisonne : être Dieu, c'est n'avoir pas d'origine, or le Fils en a une. Mais un enfant vient de ses parents sans être moins humain qu'eux.
+5. À Nicée, les amis d'Arius signent tous les mots de la Bible en leur donnant leur sens ; il faut un mot qu'ils ne puissent pas retourner. On fait une table, on engendre un fils. Constantin a convoqué le concile, puis changé de camp : la foi a tenu.
+6. Le mot fait peur aussi à de bons évêques, qui craignent Sabellius. Quatre réponses s'affrontent, de « dissemblable » à « de même substance ». Athanase tient, parce qu'on ne donne que ce que l'on a, et il parle en frère à ceux qui hésitent.
+7. On refuse de dire l'Esprit Dieu : deux Pères ou deux Fils. Grégoire répond qu'il procède. En 381, le Credo dit qu'on l'adore avec le Père et le Fils, donc qu'il est Dieu.
+8. « Quoi ? », un ; « qui ? », trois. Grecs et Latins traduisent mal le mot de l'autre et se croient hérétiques. Athanase demande à chacun ce qu'il veut dire.
+9. Un masque de théâtre est devenu « celui qui parle », puis quelqu'un. Les trois ont tout en commun, sauf de qui ils le tiennent. De là viennent quelques règles pour parler juste.
+10. Trois hommes ont trois humanités limitées ; une divinité sans limite ne peut être qu'une. Joachim en fait un peuple uni, et le Latran répond que la nature n'est pas à côté des Personnes. L'Esprit ne prend pas la suite du Christ.
+11. Ce que Dieu est se dit au singulier, ce qui dit l'origine se dit d'un seul. Être envoyé dit d'où l'on vient. Les vieilles formules gardent une vie, à laquelle nous sommes appelés.
+12. Les Témoins de Jéhovah sont proches d'Arius ; on lit avec eux Jean 1 en entier. Les unicitaires rejoignent Noët, les mormons comptent trois êtres divins. On répond avec douceur.
+13. « Et du Fils » sert en Espagne contre les ariens, passe chez les Francs, est refusé par Léon III, puis chanté à Rome en 1014. Trois questions : est-ce vrai, pouvait-on l'écrire, qui le pouvait ?
+14. L'Orient veut une seule source. L'Église catholique répond : un seul principe, et le Fils tient cela du Père. L'Occident demande ce qui distinguerait autrement l'Esprit du Fils.
+15. Florence rapproche « par » et « du » ; Marc d'Éphèse refuse. Le verbe grec et le verbe latin n'ont pas le même sens. Une vraie question demeure.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 3 : Noët disparaissait après sa réponse, et la question du début (« à qui parlait-il ? ») ne se rattachait pas à lui. Le lien est fait, son exclusion et celle de Sabellius par le pape Calliste sont dites (cours 36/08) ; Sabellius est situé au début du troisième siècle, vers 220 étant la date de son exclusion.
+- Leçon 4 : l'étoffe coupée était mise dans la bouche d'Arius ; image retirée.
+- Leçon 5 : le contrat de la voiture est annoncé comme imaginé.
+- Leçon 6 : le mot de Nicée rejeté, dit-on, en 268 contre Paul de Samosate est remis : le lecteur connaît Paul depuis la leçon 2, et le diagramme le montre.
+- Leçon 7 : « une troisième manière de venir du Père » était inexact (on en vient de deux manières ; la procession est la troisième manière d'être en Dieu, cours 36/08). Titre et essentiel corrigés. La condamnation des pneumatomaques et des anoméens en 381, perdue, est remise.
+- Leçon 8 : le mot grec du « visage », *prosôpon*, est donné (diagramme).
+- Leçon 9 : « relation subsistante » est nommée après avoir été expliquée (diagramme).
+- Leçon 10 : la fin de Philopon (condamné en 680-681) ; « quaternité » et « collective », mots clés qui n'étaient pas dans le texte, y sont.
+- Leçon 12 : le mot « autres » ajouté dans la lettre aux Colossiens par la Bible des Témoins, enseigné avant et perdu, est remis.
+- Leçon 13 : le récit de 1014 vient d'un seul témoin (Bernon de Reichenau, cours 36/07) ; le texte le dit maintenant.
+- Leçon 14 : l'objection de la nature commune était prêtée à « d'autres » ; elle est de Photius (cours 36/07). « Principe sans principe », mot clé perdu et montré par le diagramme, est remis.
+- Leçon 15 : les Latins ne « découvrent » pas les textes grecs, ils les montrent aux Grecs (cours 36/01, leçon 14). Florence est reliée à ce que la leçon 11 en disait. L'image de la lumière qui passe par un visage ne se comprenait pas ; elle devient une fenêtre.
+- Bilan 2 : renvoie aussi à la leçon 15, pour les catholiques d'Orient.
+
+### Points « À relire de près »
+- Images ajoutées : elles sont justes et aucune n'est prêtée à un auteur, sauf celle d'Arius, retirée.
+- La faille d'Arius (4), l'argument de la grâce (7), l'impossibilité de deux divinités (10), la date de l'ajout en Espagne (13) sont conformes aux cours.
+- « Jéhovah est une façon d'écrire le nom que la Bible donne au Dieu d'Israël » : exact, et assez vague pour le novice.
+- Découpage : quinze leçons, gardées. Les leçons 8 et 9 portent deux vraies questions (un malentendu entre deux langues ; ce qui distingue les Personnes) et chacune a son histoire ; réunies, elles feraient une leçon de 2 500 mots chargée de mots savants.
+
+### Jugement
+Un débutant peut redire les leçons 1 à 8, 10, 12 et 13. Restent difficiles : la 9 (Boèce, puis la relation qui est la Personne), la 11 (la réponse d'Augustin sur les noms, « trois éternels ») et la 14 (un seul principe). La difficulté vient du sujet, le chemin est complet ; il faudra sans doute les lire deux fois.
+
+Aucune erreur trouvée dans les cours ni dans le diagramme, pour les passages consultés (36/01, 02, 07 et 08 : faits vérifiés par recherche et lecture des passages concernés, sans relire ces cours en entier).

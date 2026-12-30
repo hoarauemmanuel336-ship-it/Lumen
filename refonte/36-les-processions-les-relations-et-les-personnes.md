@@ -53,3 +53,50 @@ Corps : 13 387 mots avant, 20 226 après (x 1,51). Leçons : 9 avant, 16 après.
 
 ## Erreurs trouvées
 Aucune erreur certaine relevée dans les cours ni dans le diagramme.
+
+## Relecture
+### Ma redite, leçon par leçon
+1. Le dernier soir, Jésus dit qu'il est sorti du Père et que l'Esprit procède du Père. Un envoi montre de qui l'on vient. On peut venir de quelqu'un sans le quitter, comme une idée vient de l'esprit.
+2. Arius disait : un fils commence, donc le Fils est une créature. Mais engendrer, c'est donner ce que l'on est, et Dieu ne devient pas Père : il l'est depuis toujours. Le Fils reçoit tout, il est donc égal.
+3. Aucune image ne prouve la Trinité. Quand nous comprenons, une parole se forme en nous. Le Père se dit tout entier dans une Parole qui a sa nature : c'est ce qui en fait un Fils.
+4. Ève vient d'Adam sans être sa fille : on peut venir d'un autre sans être son enfant. L'Esprit vient comme un élan d'amour. Il vient du Père et du Fils ; l'Orient dit « par le Fils ».
+5. « Père » et « Fils » sont des mots tournés vers un autre. Ces relations existent en Dieu même, et elles seules distinguent les Personnes.
+6. On n'additionne pas, car la divinité est une et chacun l'est tout entière. En Dieu rien ne s'ajoute : le Père n'a pas une relation, il est cette relation. Deux origines font quatre relations, dont trois seulement sont propres à une Personne.
+7. Le Père est premier comme une source, ni par l'âge ni par le rang. Il ne vient de personne. Tout vient d'un seul : il n'y a pas trois dieux.
+8. Le Père est Père de Jésus avant le monde ; ce nom ne vient pas de nos familles. À Pâques, son Père devient le nôtre, par adoption.
+9. Le Fils vient du Père et a sa nature. Il est la Parole qui était là au commencement, et l'Image du Dieu invisible. « Premier-né » dit un rang, comme pour David.
+10. L'enfant de Marie est le Fils éternel, né deux fois. Il obéit par sa volonté d'homme. Il convenait que le Fils vienne, pour faire de nous des fils.
+11. Au Jourdain, ils sont trois. L'Esprit parle, choisit, peut être attristé : il est quelqu'un. Le Credo dit trois fois qu'il est Dieu sans employer le mot.
+12. « Amour » a deux sens, dont l'un n'appartient qu'à l'Esprit. Il est le premier Don, et il ne s'achète pas (Simon).
+13. Les Trois font tout ensemble. On attribue à chacun ce qui lui ressemble. Être homme et mourir n'appartient qu'au Fils.
+14. Philippe veut voir le Père, qui est dans le Fils. Chacun est dans les autres parce que leur nature est une. Jésus demande que nous y ayons part.
+15. Dieu aimait avant le monde : le Père aime le Fils. Celui qui aime, celui qui est aimé, l'amour (Augustin) ; un amour parfait s'ouvre à un troisième (Richard).
+16. L'image de l'esprit garde l'unité, celle de la famille la distinction. Une image trompe par ce qui, en elle, ne ressemble pas à Dieu.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 3 : la raison de saint Thomas manquait, remplacée par la seule image de l'architecte. Remise : les trois Personnes ont créé le monde ensemble, d'une seule action (cours 36/09, leçon sur I, q. 32, a. 1).
+- Leçon 4 : « Adam la reconnaît à son réveil » n'est pas dans la Genèse ; Dieu la lui amène (Genèse 2:22).
+- Leçon 5 : le sculpteur, sa statue et son fils redisaient le menuisier de la leçon 2. Retiré ; l'argument tient en une phrase.
+- Leçon 6, la plus chargée : deux images pour une seule objection. Vénus retirée (elle faisait craindre deux noms d'un même être, et il fallait ensuite la corriger), la route gardée. L'objection est de saint Thomas « en termes plus savants », car la sienne porte sur la paternité et l'essence. « Venir de leur amour est quelqu'un » réécrit. L'idée finale (ce qui distingue le Père est ce qui le tourne vers le Fils), isolée en conclusion, rejoint le passage qui l'explique.
+- Leçon 7 : le grec était inexact. Les deux mots qui diffèrent d'une lettre sont « inengendré » et « incréé » (cours 36/05), et non « sans origine » et « sans commencement ». Le sens étroit de « procéder » est rappelé avant le tableau.
+- Leçon 9 : le paragraphe sur la voix qui s'éteint refaisait la parole intérieure de la leçon 3 et coupait le passage de la Parole au monde. Retiré. « Son père n'avait même pas pensé à l'appeler » prêtait une pensée à Jessé : remplacé par ce que raconte 1 Samuel 16:10-11.
+- Leçon 10 : l'accord de Marie manquait au récit de l'annonce. Ajouté (Luc 1:38).
+- Leçon 11 : « traduite de l'hébreu » remis (correction 7 de l'ancrage, perdue) ; Moïse situé ; Élie s'étend sur l'enfant et prie (1 Rois 17:21) ; « plusieurs années » pour Antioche.
+- Leçon 12 : « il croit voir un tour meilleur que les siens » était une pensée inventée. Remplacé par le baptême de Simon (Actes 8:13) et une comparaison. Les Apôtres sont présentés à leur première apparition.
+- Leçon 14 : le gâteau et le concile du Latran, placés loin de ce qu'ils éclairent, suivent maintenant le paragraphe sur trois hommes côte à côte. La question de la croix ne coupe plus le raisonnement.
+- Humaniser : prose déjà nette ; deux tournures répétées reprises (leçons 7 et 15).
+
+### Points « À relire de près », tranchés
+- Images du professeur : gardées, aucune n'est attribuée à un auteur.
+- Leçon 2 : « on ne donne que ce que l'on a » est fidèle au cours 36/01 ; « toujours né » est dit par la leçon, sans être prêté à Augustin. Gardé.
+- Leçon 5, « Créateur » : conforme au cours 36/04. Gardé.
+- Leçon 14, le cri de la croix : conforme au cours 36/06. Gardé.
+- Bilan, l'ami musulman : la réponse est juste et mesurée. Gardé.
+- Seize leçons : gardées. 15 et 16 portent deux vraies questions (Dieu était-il seul ? comment parler de lui ?), et réunies elles feraient plus de 2 200 mots. Le sommaire se lit par paires, comme l'annonce l'introduction.
+- Longueur (une fois et demie) : suffisante. Rien ne m'a manqué pour suivre.
+
+### Jugement
+Un débutant attentif peut redire quinze leçons sur seize. La 6 reste la plus difficile, à cause de la relation subsistante : on retient « chez nous, quelqu'un a une relation ; en Dieu, quelqu'un est une relation », mais on peut avoir besoin de la relire. Cela tient au sujet, et la leçon dit elle-même que l'explication est difficile et qu'elle n'est pas de foi. La 14 (les trois chemins de saint Thomas) demande aussi de l'attention.
+
+Aucune erreur trouvée dans les cours ni dans le diagramme, pour les passages consultés (recherches ciblées et leçons sur la monarchie, Basile, l'objection de l'identité et la lumière ; les cours n'ont pas été relus en entier).
+
