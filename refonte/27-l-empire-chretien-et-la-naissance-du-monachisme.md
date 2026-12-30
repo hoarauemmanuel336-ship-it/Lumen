@@ -46,7 +46,7 @@ Introduction et bilan récrits et accordés. Humaniser passée sur l'ensemble.
 
 ## Laissé au cours complet
 - Détails de savants : le staurogramme, les discours officiels de l'époque, la liste des empereurs de 337 à 395, la date et le texte de la loi du 30 juillet 381, les discussions sur les dates, les autres témoins de la découverte de la Croix.
-- Seconds exemples : Eusèbe de Verceil, les écrits de Cassien par leur titre, Paul de Thèbes, le nom de « Basiliade », la démission de Grégoire de Nazianze, la crise origéniste, le détail du procès de Priscillien.
+- Seconds exemples : Eusèbe de Verceil, les écrits de Cassien par leur titre, Paul de Thèbes, la démission de Grégoire de Nazianze, la crise origéniste, le détail du procès de Priscillien.
 - La parabole de l'ivraie n'est plus citée deux fois : son explication par Jean Chrysostome (leçon 16) est dite en français courant, le verset reste à la leçon 7.
 
 ## Longueurs
@@ -60,3 +60,62 @@ Corps : 15 898 mots avant, environ 26 200 après (x 1,65). Leçons : 12 avant, 2
 
 ## Erreurs trouvées
 Aucune dans les trois cours ni dans le diagramme.
+
+## Relecture
+
+### Redite, leçon par leçon
+1. Dioclétien croit l'Empire gardé par Jupiter, et le refus des chrétiens met tout le monde en danger. Il fait raser l'église de Nicomédie, puis persécute partout. Galère reconnaît l'échec en 311, pendant que les héritiers, dont Constantin, se battent.
+2. Constantin bat Maxence, qui se noie dans le Tibre. Lactance parle d'un songe, Eusèbe d'une croix en plein jour. À Milan, tous reçoivent la liberté de culte, et aucune religion ne devient celle de l'Empire.
+3. Ses lettres sont chrétiennes, ses monnaies parlent à des païens. Il croyait, et il a tué les siens. Il reçoit le baptême en mourant, comme beaucoup alors ; Sylvestre et la Donation sont des légendes.
+4. Les chrétiens ont fait du dimanche le jour du Seigneur, Constantin en a fait un jour chômé. L'évêque juge, le prêtre est dispensé de charges. Chaque faveur attire aussi des ennuis.
+5. Un temple loge une statue, une église loge une foule. Le Latran est l'église de l'évêque, Saint-Pierre celle de l'Apôtre. Constantinople est à mi-chemin des frontières.
+6. Hélène fait un pèlerinage, on vénère un bois de la Croix. Son nom n'y est lié que soixante-dix ans plus tard. L'honneur va au Christ.
+7. Un évêque est refusé parce que celui qui l'a ordonné aurait livré les livres. C'est le Christ qui baptise, donc le sacrement tient. Constantin essaie la force, puis renonce.
+8. Arius fait du Fils une créature. Les évêques répondent à Nicée qu'il est Dieu comme le Père. L'empereur change d'avis, et la foi reste.
+9. Constance II impose une formule vague et exile ceux qui refusent. Ossius lui répond : à toi l'Empire, à nous l'Église. Eusèbe voyait l'empereur comme image de Dieu, et l'Église n'a pas suivi.
+10. Julien, rescapé d'un massacre, revient aux dieux. Il écarte les chrétiens de l'école et copie leur charité. Il meurt au bout de vingt mois.
+11. Théodose fait de la foi de Nicée une loi. Les évêques la disent en concile, il signe après. La contrainte change de camp.
+12. L'État cesse de payer les dieux. Symmaque réclame l'autel au nom des chemins multiples, Ambroise répond que Dieu a parlé.
+13. Ambroise ferme l'autel deux fois : pour des incendiaires, à tort, puis pour des innocents massacrés, à raison. Théodose pleure comme n'importe quel fidèle.
+14. Trois lois interdisent le culte, jusque chez soi. Les foules font pire. Les campagnes gardent leurs sources, et les moyens des Apôtres restent la mesure.
+15. L'Église a gagné la liberté et des moyens, avec l'intérêt, l'ambition et la tentation de persécuter. Les moines, des évêques libres et Augustin répondent.
+16. On peut obtenir un geste, jamais une foi. Augustin accepte une pression, sans la mort. Le principe est constant, ce qu'il demande à l'État a mûri.
+17. Des ascètes vivaient déjà ainsi en ville. Quand le martyre cesse, certains partent tout donner au désert. Le mariage reste bon.
+18. Antoine prend l'Évangile au mot, s'enferme vingt ans et sort capable de consoler. Un livre le fait connaître jusqu'à Augustin.
+19. Le solitaire tresse, récite les psaumes, mange une fois par jour. Il combat ses pensées, dont l'acédie, pour avoir un cœur pur.
+20. On demande une parole à un ancien, et elle vaut pour celui qui la demande. Moïse et son sable, Joseph et ses doigts en feu, Siméon prêt à descendre.
+21. Pacôme, nourri par des inconnus, fonde la vie commune. Basile demande à qui l'on lavera les pieds quand on vit seul.
+22. Des femmes vivaient ensemble avant les moines célèbres. Macrine, Mélanie et Paule fondent, et guident Basile, Évagre et Jérôme.
+23. Des exilés, des livres et des pèlerins portent cette vie en Gaule. Martin, Lérins et Cassien l'y plantent.
+24. Le moine fuit l'évêque qui pourrait l'ordonner, puis l'Église vient le chercher. Après des désordres, Chalcédoine lui donne un cadre. Il part pour Dieu.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus chargées restent la 3 (l'homme, son baptême, le baptême de désir, la légende), la 11 (Théodose, l'édit, le concile, le rang de Constantinople), la 14 et la 15 : on en garde le fil, moins bien tous les noms. Les récits sont la force de l'ensemble (10, 13, 18, 21, 22).
+
+### Ce qui m'arrêtait, et ce que j'ai corrigé
+- 2 : on ne savait pas de qui la « demi-sœur » était la sœur.
+- 4 : la phrase sur les Apôtres et l'eucharistie se lisait mal ; coupée en deux et remise en ordre.
+- 8 : « ils sont » sans sujet clair. L'ordre des faits était inversé : Athanase aborde d'abord l'empereur dans la rue, et l'accusation sur le blé vient ensuite (cours 27/07, ligne 933). Il n'« arrête » pas le cheval.
+- 10 : « le calcul réussit mal » devient « échoue en partie », comme dans le cours.
+- 11 : un renvoi (« nous y reviendrons ») retiré.
+- 14 : la hache frappait la statue, et l'on n'apprenait jamais que le temple était abattu.
+- 15 : la religion devenue celle de l'État, sans que l'Église devienne un service de l'État, avait disparu ; remise en quelques phrases (ancienne leçon 7, diagramme). « Des chrétiens sont perdus » prêtait à confusion.
+- 16 : Lactance n'écrit pas avant Constantin, mais pendant la persécution.
+- 18 : la retraite près de la mer Rouge, vers 313, était racontée après 338. Remise à sa date.
+- 19 : « à perte de vue » n'était pas dans la source. 20 : la scène du jeune moine est annoncée comme imaginée ; deux phrases sans verbe reprises.
+- 21 : l'idée de Basile sur l'Évangile commun à tous les baptisés avait disparu ; remise. « Basiliade » était un mot clé que la leçon n'employait pas.
+- 23 : une phrase sans complément (« à vouloir la mener ») ; des moines à Marseille « vers l'an 400 », trop tôt ; l'habit et les repas d'Égypte qui « rendraient malade », ajout sans source ; le baptême de Martin, absent.
+- Titres : six précisés (7, 9, 13, 21, 22, 23), pour que le sommaire dise de quoi l'on parle.
+- Humaniser passée sur l'ensemble : peu à reprendre.
+
+### Découpage
+24 leçons gardées. J'ai pesé 5 et 6, 12 et 14, 21 et 22, 23 et 24. Chacune porte sa question ; réunies, elles donneraient des leçons de 1 800 à 2 200 mots de corps et referaient les leçons surchargées de départ. 12 et 14 sont d'ailleurs séparées dans le temps par la 13. S'il fallait réduire, 21 et 22 se réuniraient le plus facilement. L'introduction range les leçons en groupes.
+
+### Points « À relire de près », tranchés
+- Cas imaginés : annoncés, ou manifestement généraux ; gardés.
+- Baptême de désir, validité des sacrements, Callinicum, liberté religieuse, premier pas vers Dieu, reliques : conformes aux cours, avec leurs conditions.
+- Matière prise à `cours/27/04.txt` : vérifiée (Nicomédie, Abitinae, Félix de Thibiuca, édit de Galère).
+- Dates discutées : bien données comme telles.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée. Les cours 7, 8 et 9 ont été lus presque en entier ; la seconde moitié du diagramme (à partir de la ligne 341) n'a été contrôlée que par ses titres et étiquettes, sans ses explications.
