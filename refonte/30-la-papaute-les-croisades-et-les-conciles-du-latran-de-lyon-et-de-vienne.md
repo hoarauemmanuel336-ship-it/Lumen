@@ -59,3 +59,56 @@ Douze leçons, 15 731 mots ; vingt-deux leçons, environ 26 450 mots (x 1,68).
 
 ## Erreurs trouvées
 Aucune nouvelle. Celle que signale `ancrage/` (cours 30/02.txt, ligne 361, « tous les sujets d'un roi étaient baptisés ») est déjà corrigée dans le fichier actuel : « presque tous ».
+
+## Relecture
+### Ma redite, leçon par leçon
+1. Rome n'a plus de protecteur, et une famille fait élire pape un garçon de dix-huit ans. Plus bas, le roi donne lui-même la crosse aux évêques, et le seigneur nomme le curé. La charge rapporte, donc elle s'achète et s'hérite.
+2. Un roi écarte trois papes, puis Léon IX voyage et juge les évêques qui ont payé. Leurs prêtres sont vraiment prêtres, car le Christ agit. En 1059, l'élection passe aux cardinaux, défendus par les Normands.
+3. Le pape interdit au roi de donner la crosse, le roi le rejette, le pape l'exclut. Henri IV fait pénitence à Canossa et sauve sa couronne. Grégoire VII meurt en exil ; de ses vingt-sept phrases, l'Église garde la primauté.
+4. Un évêque reçoit deux choses : une charge et des terres. Rendre toutes les terres a échoué en 1111. À Worms, l'Église donne la crosse et le roi le sceptre.
+5. Les règles rassemblées se contredisent. Gratien demande à chacune de quel temps, de qui et avec quelle force elle parle. Les lettres des papes tranchent ensuite les cas nouveaux.
+6. Innocent III a toute l'autorité dans l'Église et dit ne juger chez les rois que le péché. L'interdit fait céder Philippe à moitié, et Jean quand il a peur. La peine frappait des innocents.
+7. Frédéric II prend les terres du pape en étau : les papes gagnent, par les armes, et dépendent de la France. Philippe le Bel veut être maître chez lui et fait arrêter Boniface VIII. L'Église garde le jugement moral.
+8. Les deux épées viennent d'une scène mal comprise par les disciples. Trois lectures, aucune définie. Dans la bulle, seule la dernière phrase définit, et elle parle du salut.
+9. Byzance appelle, le pape voit plus grand. Le croisé est un pèlerin armé, lié par un vœu. L'indulgence remet la peine de péchés déjà pardonnés ; en 1300, elle se donne sans armes.
+10. Des bandes tuent les Juifs du Rhin. Les armées prennent Antioche, se brouillent avec les Grecs, prennent Jérusalem et massacrent. Elles ont réussi parce que l'adversaire était divisé.
+11. Une minorité tient la côte avec des châteaux et des moines-soldats. Saladin unit ses voisins et reprend Jérusalem sans massacre. Richard renonce, faute de gens pour garder la ville.
+12. Une dette envers Venise mène à Zara, puis une promesse à Constantinople. La ville est pillée malgré le pape, qui en accepte ensuite les fruits. Les orthodoxes s'en souviennent.
+13. On refuse Jérusalem, puis on perd tout. François va au sultan sans armes, Frédéric II obtient la ville par traité. Saint Louis échoue et reste juste ; les franciscains sont encore là.
+14. Reprendre une terre, soumettre des païens : deux guerres différentes. Un baptême forcé n'est pas la foi. Vladimiri défend les terres des païens qui vivent en paix.
+15. Trois questions : défense, liberté de croire, charité. On juge des actes. L'Église, comme une mère, demande pardon pour ses fils.
+16. Un concile définit, légifère ou règle une situation. Deux élections doubles donnent les deux tiers ; mille jours d'attente donnent la clé. En 1139, le mariage du prêtre devient nul.
+17. Contre les cathares, un seul Dieu a fait la matière. Le mot transsubstantiation dit que ce n'est plus du pain. Entre Dieu et nous, la ressemblance est réelle et la différence plus grande.
+18. Se confesser une fois l'an, à un prêtre exigeant, doux et muet. Plus de fer rouge. Un signe imposé aux Juifs, que l'Église a abandonné et regretté.
+19. L'empereur a peur, le pape espère. L'union est jurée sans débat et meurt en huit ans. L'Esprit vient du Père et du Fils comme d'un seul principe.
+20. Tous arrêtés le même matin, ils avouent sous la torture. Ceux qui se rétractent sont brûlés. Le pape supprime l'ordre sans le condamner.
+21. L'âme n'est pas un pilote dans un navire : elle fait vivre le corps. Nul n'est assez parfait pour se passer de la grâce. Le roi a forcé le concile sur les Templiers, et sur eux seuls.
+22. Chacun a son âme, immortelle, et cela est vrai pour la raison comme pour la foi. Le pape échange le choix des évêques de France. Rome ne s'applique pas ses réformes, et Luther arrive.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 3 : rien ne disait que ce roi est l'enfant de cinq ans de la leçon 2 ; c'est dit. L'encadré sur les deux décisions coupait le récit entre la sentence et son effet : il passe à la fin de la partie.
+- 6 : Philippe et Jean étaient « le roi de France » et « le roi d'Angleterre » en 1204, puis revenaient sous leur nom ; ils sont nommés dès le début. Le retour à 1193 est annoncé.
+- 8 : « un autre pape, Clément V », que la leçon 7 avait présenté.
+- 9 : Boniface VIII « affrontera bientôt » le roi, alors que le premier conflit date de 1296. Devenu : arrêté trois ans plus tard.
+- 10 : l'ordre des faits à Antioche était faux. Alexis fait demi-tour après la prise de la ville, quand les croisés y sont assiégés à leur tour (30/03.txt, l. 328-331). Récit et corrigé refaits ; le second siège, qui manquait, est raconté.
+- 11, 12 : « la quatrième croisade » arrivait dans L'essentiel sans avoir été nommée ; troisième et quatrième sont dites. « Sultan » est expliqué.
+- 13 : al-Kamil est présenté (neveu de Saladin). « Sa mère le supplie » allait plus loin que le cours : « tente de l'en dissuader ».
+- 15 : « les habitants de Jérusalem réduits en esclavage » laissait croire à tous ; ce sont les pauvres. Antioche, jamais racontée, est située.
+- 16 : le mot « constitutions » paraissait dans le tableau avant d'être expliqué.
+- 19 : le purgatoire et les sept sacrements, que l'ancienne version et le diagramme nomment, sont remis. L'image du maître et du disciple dit maintenant où elle boite, comme le cours (30/11.txt, l. 320).
+- 21 : le côté du Christ et le baptême des enfants étaient tassés dans « Pourquoi l'Église y tient », sans que l'on sache pourquoi le concile en parle. Ils ont leur partie, avec les deux idées prêtées à Olivi (30/11.txt, l. 945-958). Olivi est mort en 1298, et non « quelques années plus tôt ».
+- Humaniser, sur l'ensemble : quelques suites de phrases courtes liées (10, 13, 14).
+
+### Points « À relire de près » tranchés
+- *Unam sanctam* et le salut des non-catholiques : juste, avec ses deux conditions (n. 846-847). Indulgence : juste. *Filioque* : juste, la nuance orthodoxe est dite. Baptême des enfants, œcuménicité des conciles : justes.
+- Les images : la mère et le fils, le juge et sa sentence, l'ami mort et le drapeau, les montres tiennent ; celle du maître et du disciple vient du cours.
+- Chiffres discutés : conformes aux cours, avec leur degré.
+
+### Découpage
+Vingt-deux leçons gardées. J'ai pesé 3 et 4, 14 et 15, 17 et 18. Chacune porte sa question : une leçon unique dirait à la fois le duel de Canossa et l'accord de Worms, ou un cas et le jugement sur l'ensemble. L'introduction les range en trois groupes (huit, sept, sept). S'il fallait réduire, 14 et 15 se réuniraient le plus facilement. La mesure reste sous le double (x 1,69), et je n'ai rien trouvé d'important à y ajouter.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée dans les passages comparés. Les faits nouveaux ont été contrôlés dans les cours par sondage large (dates, noms, chiffres, scènes), non par une lecture intégrale des quinze fichiers. Aucune recherche en ligne.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : elles racontent, puis expliquent. La 7 reste la plus chargée, avec deux duels et la fin d'une prétention ; on redit les deux histoires, moins bien les causes du déclin. La 19 demande une seconde lecture pour « comme d'un seul principe », et la 17 porte trois idées difficiles. C'est le sujet qui résiste, et le chemin y est.
