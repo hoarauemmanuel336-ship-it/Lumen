@@ -62,7 +62,7 @@ Raison commune : un nom ou un détail de plus, sans lequel la leçon se comprend
 - Leçons 18 à 20 : Windesheim, Gerson et Gersen, Corneille et Lamennais, Sénèque, François de Sales, Fontenelle.
 
 ## Longueurs
-Corps : 14 522 mots avant, 21 482 après (x 1,48). Leçons : 13 avant, 20 après. `verifier.py` passe, 55 versets justes. L'ensemble reste sous le double visé : je n'ai développé que là où le chemin allait trop vite. Les plus courtes sont 19 et 20 (environ 800 mots).
+Corps : 14 522 mots avant, 21 488 après (x 1,48). Leçons : 13 avant, 20 après. `verifier.py` passe, 55 versets justes. L'ensemble reste sous le double visé : je n'ai développé que là où le chemin allait trop vite. Les plus courtes sont 19 et 20 (environ 800 mots).
 
 ## À relire de près
 - Cas et images du professeur, jamais attribués aux auteurs : l'homme en colère chaque soir, le portrait restauré, l'enfant au visage de son père (2) ; le père qui a crié et son voisin (3) ; Étienne (4) ; la mère à table (5) ; le soleil en face et le médecin qui n'a pas rencontré l'enfant (13) ; l'homme qui a trahi un ami (16) ; la phrase lue cent fois et le collègue (19) ; l'ordonnance du médecin et le père de famille (20).
