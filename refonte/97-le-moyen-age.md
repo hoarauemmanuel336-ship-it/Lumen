@@ -76,3 +76,63 @@ Corps : 14 522 mots avant, 21 488 après (x 1,48). Leçons : 13 avant, 20 après
 
 ## Erreurs trouvées
 Aucune relevée dans le cours ni dans le diagramme.
+
+## Relecture
+Dix-neuf leçons : les anciennes 18 et 19 (les quatre livres de l'*Imitation*) sont réunies en 18, et la 20 devient la 19. Les numéros des parties ci-dessus sont ceux d'avant la relecture.
+
+### Redite, sans regarder la leçon
+1. Des moines partent vivre pauvrement à Cîteaux, et Bernard les rejoint. Leurs règles servent à apprendre à aimer. L'Église l'envoie sans cesse sur les routes ; il tient en gardant Dieu premier dans le cœur et en se remplissant avant de donner.
+2. On s'éloigne de Dieu en ne lui ressemblant plus, comme le fils parti au loin, qui reste pourtant un fils. L'homme qui crie chaque soir reste libre de choisir, mais il n'a plus la force de bien vouloir. La grâce la lui rend, s'il consent.
+3. L'humble se voit tel qu'il est, et cela le rend compatissant, puis capable de regarder Dieu. L'orgueil descend la même échelle : on se disperse, on brille, on refuse la vérité, on rompt. Celui qui s'accuse pour être admiré se fâche dès qu'on le croit.
+4. On aime Dieu sans mesure parce qu'il est infini et qu'il a aimé le premier. Étienne s'aime d'abord, appelle Dieu au secours, puis l'aime pour lui-même. Au sommet, l'homme veut ce que Dieu veut et reste un homme.
+5. Dieu s'est fait homme pour qu'on puisse l'aimer avec le cœur. Bernard a reconnu sa visite à ce qu'elle changeait en lui, puis à son absence. Le Christ est venu, il reviendra, et il vient maintenant chez qui garde sa parole.
+6. Marie dit oui, et le Christ vient par elle. Elle est l'étoile, il est le port. Bernard s'est trompé sur sa conception, mais il avait remis son avis à l'Église.
+7. Un fils de marchand voit son rêve de chevalier se briser, embrasse un lépreux, entend un crucifix et rend tout à son père. Il aime la pauvreté parce que le Christ fut pauvre. La plus profonde est de ne pas tenir pour sien ce qu'on a reçu.
+8. Les siens se veulent frères, et les plus petits. Il demande l'accord du pape et honore les prêtres même pécheurs, à cause de l'eucharistie. Il va sans armes parler du Christ au sultan.
+9. Claire s'enfuit la nuit, vit enfermée et se bat pour ne rien posséder. Elle regarde le Christ comme un miroir. Des familles vivent le même esprit chez elles.
+10. À Greccio, François veut voir la pauvreté de l'Enfant, et l'on dit la messe sur la mangeoire. Usé et triste, il reçoit les plaies du Christ. L'amour l'avait déjà rendu semblable à lui.
+11. Presque aveugle, il chante le soleil, son frère, parce qu'ils ont le même Père. La vraie joie est de rester en paix quand les siens lui ferment la porte. Cela n'approuve pas le portier.
+12. Bonaventure cherche Dieu dans le monde, où il a laissé sa trace, dans l'âme, qui est son image, puis en Dieu, qui est et qui se donne. Comprendre mène à la porte. L'amour entre.
+13. La vie mystique est l'union au Christ, offerte à tous. Hildegarde voit et demande l'avis de l'Église ; Angèle passe de la honte à la reconnaissance. On connaît Dieu aussi en l'aimant.
+14. Mechtilde, béguine, parle à Dieu avec les mots des fiancés, et l'image vient de la Bible. Gertrude entend battre le Cœur du Christ, et l'offre au Père pour suppléer à ce qui lui manque.
+15. Brigitte a vu Noël, et personne n'est obligé d'y croire : Dieu a tout dit en Jésus. L'Église examine et garde ce qui est bon. Elle a dit non quand on effaçait la différence avec Dieu ou la morale.
+16. Catherine se fait une chambre au fond d'elle, où elle voit à la fois son néant et la bonté de Dieu. Le Christ est un pont. Elle presse le pape de rentrer sans contester son autorité.
+17. Julienne voit le monde comme une noisette, qui dure parce que Dieu l'aime. Au sujet du mal, elle reçoit une promesse et aucune explication. Elle garde toute la foi de l'Église.
+18. Un petit livre né aux Pays-Bas mène en quatre étapes : lâcher ce qui passe, rentrer en soi, écouter le Christ, le recevoir. On n'y arrive pas seul, et c'est pourquoi il finit par la communion.
+19. Une erreur dit faux, une limite dit trop peu. L'*Imitation* parle peu de l'intelligence, du monde que Dieu aime et des autres. On la lit sous l'Évangile, avec d'autres maîtres.
+
+### Ce qui m'avait arrêté
+- Sommaire : cinq leçons sur Bernard ne disaient pas son nom ; les quatre livres de l'*Imitation*, annoncés comme « un seul chemin », étaient coupés au milieu.
+- 2 : la définition de l'image et de la ressemblance employait « péché » et « grâce » juste avant qu'on les explique.
+- 5 : « racheter » n'était pas dit en clair.
+- 9 et 10 : François « mort depuis deux ans », puis vivant à la leçon suivante, sans un mot.
+- 12 : « regarder deux fois » était annoncé, et le second regard n'était jamais montré.
+- 13 : « une autre est de ce temps » : on ne savait pas de quel temps.
+- 15 : Catherine de Sienne citée comme connue, une leçon trop tôt.
+- 18 : « ceux de son rang » : on ne savait pas quel rang avait Groote.
+- 19 (ancienne 20) : « les garder du Mauvais » restait sans explication.
+
+### Corrigé
+- 18 : leçon unique, « un chemin en quatre livres », cinq objectifs et cinq exercices au lieu de six et six. « Le même geste » est retiré et son contenu passe dans « Pour qui ? » ; « Pas digne » demande maintenant de suivre les quatre étapes.
+- 18, faute d'attribution : « toute créature est un livre de sainte doctrine » était donné comme du premier livre. Elle est du deuxième, chapitre 4 (cours 97/09, ligne 359).
+- 18 : le Christ modèle d'humilité (Matthieu 11:29) et la règle du diacre, présents dans l'ancienne version, sont remis.
+- 17 : ce que les sept femmes ont en commun (le Christ dans son humanité, les langues parlées) est remis ; le diagramme le montre et la refonte l'avait perdu.
+- 13 : la mort des proches d'Angèle vient trois ans après sa confession (vers 1288), et non « peu après ».
+- 14 : la tristesse de Gertrude dure des semaines, depuis l'Avent 1280, et non « des mois » ; Magdebourg et Helfta sont en Saxe.
+- 1 : la lettre sur la « chimère » va à un prieur chartreux ; « un ami » n'était pas dans le cours.
+- 11 : « En 1226 » pour l'annonce du médecin, seule date que donne le cours ; « et il le sait », pensée prêtée à François, est retiré.
+- 6 : les saints sont ceux que l'Église « déclare être auprès de Dieu » (« elle les croit » était trop faible).
+- 2, 5, 9, 10, 12, 15, 19 : les arrêts notés plus haut. Titres 2 à 6 précédés de « Bernard : ». Introduction, prérequis et bilan accordés.
+- Humaniser : onze retouches, surtout des questions posées pour y répondre aussitôt.
+
+### Découpage
+8 et 9 restent séparées : réformer l'Église et vivre l'Évangile chez soi sont deux vraies questions, et l'ancienne leçon unique se perdait dans les noms. 10 et 11 aussi : la ressemblance au Christ, puis la joie.
+
+### Points « À relire de près »
+Tous gardés. Les images du professeur sont annoncées comme telles ou évidentes, et plusieurs viennent du cours (l'ami qui a payé la dette, la mélodie, l'étudiante). La formule sur les stigmates est dans le cours (97/07, ligne 675), comme le portier et les frères savants (ligne 943). Eckhart : dix-sept et onze propositions, et la rétractation, vérifiées dans le plan du cours 30. « La faire mourir pour cela était un mal » : juste, et à sa place.
+
+### Erreurs dans les cours ou le diagramme
+Aucune nouvelle. Celle du Tiers-Ordre (les armes, cours 97/07, ligne 493) est déjà notée dans `ancrage/97-le-moyen-age.md` ; l'initiation dit juste.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux demandent plus d'attention : la 12, parce que le troisième lieu (Dieu qui est, Dieu qui se donne) reste abstrait, et la 15, qui porte la révélation privée, la prophétie et deux condamnations. La 4 et la 18 sont les plus longues (1 800 à 1 900 mots) ; une personne qui avance dans l'une, un chemin en quatre étapes dans l'autre, tiennent le fil.
