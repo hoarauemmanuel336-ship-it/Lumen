@@ -74,3 +74,56 @@ Corps : 17 629 mots avant, environ 28 550 après (x 1,62). Leçons : 14 avant, 2
 
 ## Erreurs trouvées
 Aucune relevée dans les cours ni dans le diagramme. Je ne les ai pas contrôlés pour eux-mêmes.
+
+## Relecture
+
+### Chaque leçon redite, sans la regarder
+1. Le pape et le nouveau-né sont fidèles du Christ pour la même raison, le baptême. Il les fait entrer dans un peuple et leur donne part à ses trois fonctions. Le baptême est une naissance, et l'on n'est pas plus ou moins enfant de Dieu.
+2. À Corinthe, certains se croient supérieurs, d'autres inutiles : Paul leur montre leur propre corps. Une place plus haute oblige à servir. Un charisme est un don pour les autres, il ne prouve pas la sainteté, et les pasteurs l'examinent, comme celui de François.
+3. On pose deux questions : est-on ordonné ? s'est-on consacré ? Elles se croisent, et l'échelle à trois barreaux les mélange. La religieuse est laïque par la première réponse et consacrée par la seconde.
+4. La sainteté est l'amour mené au bout, et on le vit dans sa propre journée. Chaque état donne aux autres ce qui leur manque. Dieu appelle, on répond librement, et l'on ne juge pas seul.
+5. Le grand prêtre passait seul derrière le voile ; le Christ s'est offert lui-même et reste l'unique prêtre. Les baptisés ont part à ce qu'il est, comme la lune à la lumière du soleil. Même un esclave peut offrir toute sa vie.
+6. Le soir de la Cène et celui de Pâques, Jésus donne deux pouvoirs aux Apôtres ; l'imposition des mains les transmet. Le Christ parle par le prêtre, même mauvais. La différence est d'essence, et chacun a besoin de l'autre.
+7. Pour Luther, dix frères choisissent l'un d'eux : le prêtre est un délégué. Il a trois raisons, le mot, l'unique sacrifice, les abus. L'Église accorde que tous sont prêtres et répond que le ministère vient du Christ.
+8. Trois paroisses : un curé qui possède, des gens qui se déchargent, une laïque que l'on prend pour le curé. Les trois mesurent l'Église au pouvoir. Jésus lave les pieds, et aider n'est pas remplacer.
+9. Claire voudrait quitter ses camions pour la paroisse. Dieu l'attend dans son garage : elle y est prophète quand elle répond, prêtre quand elle offre sa semaine, reine quand elle change les primes. Le monde a ses lois, qui viennent de Dieu.
+10. Le baptême envoie, sans permission à demander. On distingue celui qui est ordonné, celui qui est institué, celui qui supplée. Les ministères ouverts aux femmes viennent du baptême ; l'ordination vient d'un autre sacrement, que l'Église a reçu du Christ.
+11. Cinq amis peuvent prier dès jeudi. S'ils grandissent, association privée ou publique. La dérive vient à petits pas ; cinq questions et un regard extérieur protègent.
+12. Au jeune homme riche, Jésus rappelle une règle, puis fait une proposition. Antoine l'a prise à la lettre, l'artisan en vit l'esprit. La perfection est l'amour, demandé à tous.
+13. Agathe et Simon sont blessés par une phrase de Trente. Mariage et virginité montrent le même amour, aujourd'hui et à la fin. « Meilleur » compare des états, jamais des personnes.
+14. On possède des choses, un corps, une volonté : trois promesses offrent tout. La sœur demande ses chaussures au lieu de les acheter. Tous doivent être chastes ; elle a en plus renoncé au mariage.
+15. Frère Paul part sans être d'accord. Il refuserait de falsifier des comptes, d'obéir à quelqu'un qui n'a plus de charge, de livrer sa conscience. Se servir de l'obéissance pour dominer est un abus, et on le signale.
+16. Lucie donne chaque jour des pommes à Dieu ; par le vœu, elle donnerait le pommier. Luther fait trois objections, l'exemple des époux répond à celle de la liberté. L'Église fait attendre pour que la promesse soit libre.
+17. Odile, Marie, Bernard, Joseph : religieuse, vierge consacrée, membre d'institut séculier, ermite. Le don est le même, la forme change, et l'Église reçoit l'engagement. Les Filles de la Charité, les couples et le curé se tiennent à côté.
+18. Hugo trouve sa cousine inutile. Marie écoute ce qui durera toujours ; la prière cachée porte les autres ; la grille est un jardin fermé où l'on est entré librement. Même les sœurs qui soignent prient d'abord.
+19. Seul, de qui laver les pieds ? Benoît demande à des moines errants de rester. La journée tourne autour de l'office. Les chartreux cherchent la solitude, les cisterciens la pauvreté, et ceux de Tibhirine sont restés.
+20. François entend une phrase d'Évangile et la vit à la lettre. Ses frères n'ont rien, même en commun. Claire tient quarante ans pour avoir la même pauvreté. Un don, une règle, une approbation font une famille.
+21. Le moine demeure, le chanoine sert une église, le frère est envoyé. Dominique voit des prédicateurs à cheval que l'on n'écoute pas : ses frères seront pauvres et instruits. Des ermites descendent en ville, Thérèse les ramène à leur prière, et d'autres frères rachètent des esclaves.
+22. Ignace retire tout ce qui empêcherait de partir. Les femmes, elles, étaient enfermées par le droit. Vincent refuse le mot « religieuses » pour que ses filles restent dans la rue.
+23. Don Bosco et mère Teresa ont regardé des gens que tous voyaient. L'Église attend les fruits. Si le fondateur a trahi, elle cherche ce qui venait de l'Esprit. Une famille reste fidèle en revenant à sa source, quitte à changer d'œuvre.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 2 : « Les Corinthiens le pensaient » affirmait trop ; adouci.
+- 3 : l'explication du mot « clerc » par les lévites était donnée comme un fait ; elle est de saint Jérôme (cours 57/01), qui est maintenant nommé et présenté.
+- 6 : la leçon s'ouvrait sur « livré pour vous » et se fermait sur « donné pour vous » ; accordé sur les paroles de la messe.
+- 7 : « trop peu parlé de tout cela, avant comme après Luther » : le cours 57/02 ne le dit que des siècles d'après. Corrigé.
+- 8 : « leur remplaçable délégué » ne se comprenait pas ; phrase refaite.
+- 9 : première tentation, phrase boiteuse (« on… ses collègues… ses enfants ne le savent que trop ») ; simplifiée.
+- 13 : « Dieu aime son peuple… quand elle le trahit » : on ne savait plus qui ; corrigé. L'« excellence objective » de saint Jean-Paul II (Vita consecrata 18), perdue, est remise : elle montre que l'enseignement de Trente tient toujours.
+- 17 : « pour ne vexer personne » remplacé par ce que l'on veut dire : ce don ne vaut pas moins.
+- 19 : « l'œuvre de Dieu » n'était pas expliquée ; c'est le nom de l'office dans la règle.
+- 21 : « le fils de saint Dominique » se lisait au sens propre. Surtout, les carmes, les augustins et Thérèse d'Avila coupaient le fil des trois hommes à table, sous un titre qui ne les annonçait pas. La table vient maintenant après Dominique, et ces ermites ont leur partie, « Des ermites descendus en ville ».
+- 22 : « chœur » n'était pas expliqué (titre et À retenir) ; les galériens, Châtillon et la visite de Marie à Élisabeth le sont.
+
+### Contrôlé
+- Les faits, dates, noms et citations nouveaux des vingt-trois leçons ont été cherchés dans les cours 57/01 à 57/06. Tous ceux que j'ai cherchés s'y trouvent, sauf les points de connaissance générale déjà listés plus haut (Bernardone, Catherine de Sienne, la grande dame des rêveries d'Ignace, les Légionnaires nés au Mexique) : justes d'après ce que je sais, sans source ouverte.
+- Points « À relire de près » : le prêtre diocésain qui garde ses biens, juste ; la doctrine de Trente, dite avec ses conditions ; la journée de Cécile, vraisemblable et annoncée comme imaginée ; Maciel, dans les termes du cours ; la description de l'emprise (11 et 15), sobre, sans rien qui charge la victime, et conforme aux trois signes du cours.
+- L'ancienne version relue en entier (textes, encadrés et mots clés) : rien d'important n'est perdu, une fois l'« excellence objective » remise. Le diagramme est couvert, à trois éléments près : l'instruction de 1997 « en forme spécifique », les évêques dans l'état de perfection, le classement par rangs de saint Thomas, dit en une phrase.
+- Découpage : vingt-trois leçons, gardées. Paires pesées : 1 et 2, 6 et 7, 10 et 11, 14 et 15. Chacune porte sa question, et réunies elles referaient les leçons doubles de l'ancienne version. L'introduction les range en groupes.
+- Mesure : x 1,63. Rien ne me paraît à l'étroit, sauf la 21, qui est pleine.
+- Humaniser passée sur l'ensemble : la prose était déjà naturelle, une seule phrase reprise à ce stade (19).
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : chacune suit une personne ou une scène jusqu'à la réponse. Deux demandent plus d'attention. La 21 porte encore beaucoup de familles et de noms ; on retient bien les trois hommes, Dominique et les captifs, moins bien les carmes et les augustins. La 17 distingue des formes voisines, et la vierge consacrée se confond facilement avec le membre d'un institut séculier, malgré la question « qui les a reçus ? ».
+
+Aucune erreur relevée dans les passages des cours consultés, ni dans le diagramme.
