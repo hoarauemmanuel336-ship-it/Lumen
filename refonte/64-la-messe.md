@@ -68,3 +68,52 @@ Doctrine délicate :
 
 ## Erreurs trouvées
 Aucune dans les cours lus ni dans le diagramme.
+
+## Relecture
+### Ma redite, leçon par leçon (sans regarder le texte)
+1. La Pâque rappelait la sortie d'Égypte. La veille de sa mort, à cette fête, Jésus prend le pain et la coupe, les donne comme son corps et son sang, et demande de le refaire. La messe reprend ses quatre gestes après la lecture de la Bible, comme sur la route d'Emmaüs, et Justin la décrit déjà vers 150.
+2. Jésus est ressuscité un dimanche, et ses disciples se réunissent ce jour-là. En 304, des chrétiens meurent plutôt que d'y renoncer. L'Église a fait de ce besoin un devoir grave, dont une raison sérieuse excuse.
+3. Des gens dispersés deviennent une assemblée. On salue le Christ dans l'autel, on se reconnaît pécheur, on appelle, on chante, et une prière rassemble toutes les autres. L'absolution du début est une prière et ne remplace pas la confession.
+4. Quand on lit la Bible, c'est le Christ qui parle. Élisée nourrit cent hommes, Jésus cinq mille : l'Ancien Testament prépare l'Évangile. Un livre commun répartit les lectures sur trois ans.
+5. L'homélie relie le texte à aujourd'hui, et elle revient à celui que l'ordination envoie prêcher. On se tait, puis on dit sa foi avec les mots de toute l'Église. On prie enfin pour le monde, parce que le baptême donne part à la charge du Christ prêtre.
+6. On apporte le pain, le vin, l'argent pour les pauvres et sa propre vie. L'Église garde le pain et le vin parce que Jésus les a choisis. Rien n'est encore consacré, et le prêtre parle déjà de sacrifice en regardant vers la suite.
+7. Le prêtre parle au Père, demande l'Esprit, raconte la Cène, puis dit « mon Corps » en prêtant sa voix au Christ. L'aspect du pain reste, ce qu'il est a changé. Le Christ était déjà là de trois manières, et celle-ci est unique.
+8. Le sacrifice de la croix est unique et suffit. Le mémorial le rend présent sans le recommencer, parce que celui qui s'est offert est vivant. On l'offre avec le prêtre, on s'offre avec lui, pour adorer, remercier, demander pardon et supplier.
+9. On demande que ceux qui communient deviennent un seul corps, puis on prie avec le pape, l'évêque et les saints, pour les vivants et les morts. Une messe pour un défunt demande que le fruit du sacrifice s'applique à lui, sans en priver personne. Les prières changent de mots, la foi est la même.
+10. On dit le Notre Père, on se donne la paix, on rompt le pain. « Je ne suis pas digne » est la phrase d'un officier plein de foi, qui demande. Pour communier, il faut le baptême et la foi, l'état de grâce et une heure de jeûne ; celui qui reste à sa place a toute sa place.
+11. « Amen » dit la foi et engage. L'hostie seule donne le Christ entier, parce qu'il est vivant. La bénédiction et le renvoi envoient vers les autres.
+12. Chacun fait toute sa part et rien que sa part. Le prêtre est l'instrument du Christ, donc sa messe vaut même s'il est pécheur, et il ne peut rien y changer. Jeanne, au dernier banc, offre et s'offre.
+13. À Corinthe, l'eucharistie se célébrait dans un repas où l'on humiliait les pauvres ; les deux se sont peu à peu séparés. Rome a pris le latin pour être comprise, la messe basse est née de messes dites avec un seul servant, l'élévation du désir de voir l'hostie. Ce qui vient du Christ n'a pas bougé.
+14. Luther disait : la messe est un don, on ne l'offre pas. Trente répond que c'est le Christ qui s'y offre. Pie V et Paul VI ont chacun révisé le missel à la demande d'un concile.
+15. Marc a vu deux façons de célébrer la même messe. La langue, la place du prêtre et l'offertoire ont chacun leur raison.
+16. On peut préférer l'ancien missel et discuter la réforme, on ne peut pas dire la nouvelle messe mauvaise. Les papes ont réglé une discipline, qui a changé ; aujourd'hui, l'évêque autorise. Le schisme est de refuser l'autorité du pape.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : saint Luc, saint Paul, « l'Évangile », les prophètes et le nom de « Christ » arrivaient sans explication : présentés en quelques mots. « La mort frappa l'Égypte » restait obscur : le premier-né de chaque maison (Exode 12:29).
+- 2 : « torturés, puis mis à mort » contredisait le cours 84/06 (« ils meurent en prison, l'un après l'autre ») ; Benoît XVI, à Bari en 2005, dit qu'ils furent tués. Le texte et le mot clé disent maintenant ce que les deux ont en commun. « C'est notre loi », suivi de « aucune loi écrite », se contredisait en apparence : recousu. Les quatre fêtes d'obligation et le curé sont expliqués.
+- 3 : « sacrement », employé dans tout le cours, n'était défini nulle part : défini à la confession et en mot clé. Le Temple, Marie, les saints et « Fils de David » sont présentés.
+- 6 : Abraham disait que Dieu donnerait l'agneau, et le récit s'arrêtait sans dire ce qui fut offert : le bélier est là (Genèse 22:13). « Celui ou celle » devient « celui ou ce que ».
+- 7 : retiré « un enfant croirait qu'il se chauffe », qui jurait à ce moment ; « chacune conduit à la suivante » rendu à la formule de l'ancienne version.
+- 8 : la traversée de la mer n'avait jamais été racontée : remplacée par la sortie d'Égypte, connue du lecteur.
+- 10 : l'Agneau de Dieu était donné trois fois avec « prends pitié de nous » ; la dernière demande est « donne-nous la paix » (cours 64/07, l. 512).
+- 11 : « espèces » était un mot clé absent du texte : introduit à propos de la coupe. Saint Jacques est présenté.
+- 12, 16 : diocèse, confirmation, cardinaux, rite romain, chant grégorien expliqués en passant.
+- 13 et 14 : la question qui ouvre la 13 (Corinthe, le moine, votre grand-mère) ne recevait sa réponse qu'à la fin de la 14 : la réponse est revenue dans la 13. La fin de la 14 répond à sa propre question et porte les huit dates.
+- Humaniser passé sur l'ensemble : quelques chutes et tournures retouchées (3, 4, 14).
+
+### Points « À relire de près », tranchés
+- Points non lus par l'auteur : les faits nouveaux et les passages délicats ont été contrôlés par recherche dans les cours 64 et 84, sans relire ces cours en entier. Un seul écart, la mort des martyrs d'Abitène.
+- « C'est notre loi » : confirmé, Jean-Paul II, <i>Dies Domini</i> 46. « Sous peine de mort », quarante-neuf : confirmé, Benoît XVI, homélie de Bari, 29 mai 2005.
+- Cas imaginés : tous annoncés. Comparaisons : gardées, chacune sert l'idée qu'elle suit.
+- Doctrine : dimanche, transsubstantiation, épiclèse, mémorial, purgatoire, conditions pour communier, ordination, « différence essentielle » : justes, avec leurs conditions. Le raisonnement de Luther répond aux cours 64/01 (l. 1148) et 64/04 (l. 978).
+- 1988 et 2026 : conformes au cours 64/10 (l. 763 à 799) ; non vérifiés ailleurs.
+- Éphésiens écrite de prison : l'auteur s'y dit prisonnier dans la lecture de ce dimanche. Corinthe : la scène est celle du cours 64/01 (l. 262).
+
+### Découpage et mesure
+Seize leçons gardées. Aucune paire voisine ne porte une seule question ; les réunir ferait des leçons de 2 300 mots et plus. L'introduction les groupe, et le chemin se voit. Longueur : environ × 1,54, suffisante, rien d'important n'est perdu.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus exigeantes restent la 7 (ce qui change et ce qui demeure) et la 8 (comment un acte passé est présent), à cause du sujet ; le chemin y est complet. La 3 est la plus longue et porte beaucoup de rites, mais elle suit l'ordre de la scène. La 12 est dense à l'endroit des ministères et de l'ordination des femmes. La 16 demande d'avoir bien lu la 14 et la 15.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée.
