@@ -73,5 +73,67 @@ Rien n'a été cherché sur internet : tout vient des cours, du diagramme et de 
 ## Erreurs trouvées
 Aucune dans les leçons de cours lues ni dans la partie du diagramme lue.
 
-## Relecture
+## Relecture par l'auteur
 L'initiation entière a été relue du début à la fin, puis passée à la skill humaniser. Retouches de cette relecture : quelques chutes et entrées en matière retirées (2, 6, 12, 15, 16), le célibat des prêtres (10) et la communion des saints (11) ajoutés, l'objectif 3 de la leçon 19 ramené à ce que son exercice éprouve.
+
+## Relecture
+Relue en entier sans source, puis comparée à l'ancienne version, à l'ancrage, au diagramme (parcouru en entier) et aux cours : 31/08 et 31/09 presque en entier, 31/10 (1, 2, 3, 7, 10, 11, 12), 31/11 et 31/12 presque en entier, dont trois des leçons que l'auteur disait ne pas avoir lues en entier (08.8, 10.11, 11.8). Les redites ont été mises par écrit à la fin.
+
+### Redite, leçon par leçon
+1. Luther, menacé de condamnation, en appelle à un concile en 1518. La peur des papes, la guerre des princes et le désaccord sur un concile « libre » le retardent de vingt-sept ans. Il s'ouvre en 1545 pour défendre la foi, refaire l'unité et réformer.
+2. Les théologiens étudient, les évêques débattent et votent, le pape confirme. Un décret de doctrine ne se défait plus, une loi de réforme se change. Un canon condamne une phrase précise et ne dit pas qu'une personne est damnée.
+3. Trois périodes : une épidémie arrête la première, une guerre la deuxième. La troisième se bloque sur « de droit divin » : si résider est un ordre de Dieu, le pape ne peut plus en dispenser. Morone fait voter ce qui unit et laisse le reste ouvert.
+4. L'Évangile vient par des livres et par des traditions, sans partage entre les deux. Les sept livres de plus étaient déjà dans la liste reçue. On lit la Bible avec l'Église.
+5. Nous naissons privés de l'amitié de Dieu, sans avoir commis cette faute. Le baptême efface tout le péché. La pente reste, et sentir n'est pas consentir.
+6. Luther et Trente disent que tout vient de la grâce. Pour Luther, la justice du Christ est mise à notre compte ; pour Trente, elle devient la nôtre et nous change. La liberté répond, et la foi vit par la charité.
+7. Le Christ agit dans les sacrements, même par un mauvais prêtre. Dans l'eucharistie, il est là lui-même, et ce n'est plus du pain. L'Église règle la manière, pas ce que le Christ a institué.
+8. Les réformateurs disent que la Croix suffit. Trente répond que la messe est cette même offrande rendue présente. Les abus sont corrigés, et le latin est une décision de prudence.
+9. Marc a calomnié. Il dit sa faute parce que le prêtre a reçu un pouvoir de décider, il regrette, et il répare sans acheter son pardon. L'onction est pour les malades, pas seulement pour les mourants.
+10. Tous les baptisés offrent leur vie ; le prêtre reçoit en plus un pouvoir par un sacrement. Le mariage est un sacrement et son lien ne se rompt pas, mais on peut vivre séparés. La vie consacrée est un état meilleur, ce qui ne classe pas les personnes.
+11. Un cœur pardonné peut avoir encore besoin d'être purifié, même après la mort, et nos prières l'aident. Une indulgence remet une peine, pas une faute. Trente garde la doctrine et coupe l'argent.
+12. Demander à un saint de prier est comme le demander à un ami. L'image renvoie à la personne. Le baroque sert ces vérités sans être l'art du concile.
+13. La charge rapportait de l'argent, on l'a cherchée pour cela, et le village n'a pas de curé. Trente oblige à être là, à prêcher, et crée le séminaire.
+14. Le oui des époux doit être public. Celui de la religieuse doit être libre, et elle est ensuite cloîtrée. Le pape publie les livres que le concile n'a pas pu finir.
+15. Charles Borromée, neveu du pape, change de vie et applique tout à Milan. Ailleurs, le roi, la guerre et le manque de prêtres retardent d'un siècle.
+16. Gênes, Ximénès, les théatins, les capucins, Angèle Merici : on se réformait avant Luther ou sans penser à lui. D'où deux noms pour ce temps.
+17. Ignace apprend à lire dans ses rêves, puis forme des hommes prêts à partir. Philippe reste à Rome et la gagne par l'amitié et la joie.
+18. Thérèse hésite vingt ans, puis fonde une petite maison pour prier pour l'Église divisée. Jean, enfermé par les siens, écrit des poèmes. La nuit est un temps où Dieu purifie.
+19. Canisius sépare l'erreur et la personne, Bellarmin expose d'abord l'adversaire, François de Sales écrit des feuilles, et le duc contraint.
+20. Le malade est le Christ. Vincent organise la charité. Louise et lui évitent la clôture par des vœux privés d'un an.
+21. Pie V applique le concile et chasse les Juifs : canoniser n'est pas approuver chaque acte. Grégoire XIII corrige le calendrier, Sixte Quint organise la curie.
+22. La peur d'une contagion crée le tribunal en 1542. Il a fait plus de mille morts, loin des millions. L'Église garde le devoir de dire la foi et rejette la contrainte.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : la ville que Luther quitte de nuit n'était pas nommée (Augsbourg).
+- 2 : le Credo est expliqué.
+- 3 : **deux faits**. L'empereur « vient de vaincre » en mars 1547 : la victoire décisive est du 24 avril (cours 08.5) ; il « est en train de vaincre ». Le sauf-conduit plus sûr était donné avant l'audience du 24 janvier 1552 ; il a été demandé ce jour-là et voté le lendemain (08.6). « Justification », que l'exercice emploie, est maintenant dit dans le texte. Le cardinal de Lorraine reçoit son prénom, Charles, car un autre cardinal de Lorraine, Jean, paraît en 13. Ajouté, d'après le diagramme : guère plus de quatre ans de travail effectif.
+- 5 : « par la génération » expliqué ; « La confiance est morte » adouci.
+- 6 et 10 : deux tournures de démonstration simplifiées.
+- 7 : le caractère était défini deux fois de suite.
+- 8 : la Pâque juive expliquée ; « tous les temps y ont accès » remplacé par ce que dit le n. 1085.
+- 10 : la ville qui choisit son pasteur est annoncée comme imaginée.
+- 11 : la « rancune » de Marc n'avait pas été racontée ; c'est l'envie de médire.
+- 12 : le reniement de Pierre est dit en une phrase.
+- 14 : « l'Église latine » expliquée.
+- 15 : Vincent de Paul n'est plus « l'un des plus grands prêtres de France ».
+- 16 : saint François d'Assise et la confrérie présentés ; « a fait des petits » retiré.
+- 17 : la liste des missions de 1540 nomme les hérétiques, parmi d'autres ; le taire affaiblissait la réponse.
+- 18 : « Celui qui prêche… finit par se prêcher lui-même » et « Thérèse croyait que… » prêtaient à Thérèse une pensée sans source. Remplacé par sa raison à elle, la prière pour ceux qui prêchent (cours 12.4). « Vers 1560 » devient « au début des années 1560 », la guerre de France commençant en 1562. La nuit : « Dieu est plus près que d'habitude » remplacé par l'image de la lumière trop forte pour un œil malade (cours 96/02).
+- 19 : « deux générations » protestantes au Chablais : le cours dit une ; « près de soixante ans ».
+- 21 : une phrase obscure sur le concile de Rome refaite ; « navires de course » devient « corsaires » ; « excommunie » expliqué ; « grave erreur politique » ramené aux mots du cours, « erreur politique ».
+
+### Points « À relire de près », tranchés
+- Catéchisme, n. 1085 : le sens est confirmé par les cours 106/03 et 106/04. Les autres numéros (120, 1159, 1363) n'ont pas été relus sur le texte même ; ils sont bien connus et disent ce que la leçon leur fait dire.
+- Cas imaginés et comparaisons du professeur : gardés, aucun n'est prêté à un personnage. La veuve et son fils (11) et Claire (9) se lisent sans méprise.
+- 5, « l'amitié de Dieu » : gardé, la définition donne les mots exacts. 11, le trésor de l'Église dit sans le mot : gardé. 21, « l'aveuglement de son temps » : gardé, la suite dit que l'époque ne rend pas l'acte juste.
+- 18, la joie que l'on aime plus que Dieu : gardé, c'est la « gourmandise spirituelle » de Jean (cours 96/02).
+- **Découpage : vingt-deux leçons gardées.** J'ai pesé 5 avec 6, 11 avec 12, 13 avec 14, 17 avec 18. Chacune porte sa question, et les réunions donneraient 2 100 à 2 600 mots ; 11 et 12 réunies referaient la leçon à cinq sujets dont on est parti.
+- Longueur : 1,54 fois l'ancienne. Je n'ai trouvé aucun maillon manquant de plus.
+
+### Jugement
+Un débutant peut redire presque toutes ces leçons : elles suivent une personne, un village ou un texte. Restent plus difficiles : la 6 (justification), par son sujet, même si l'homme qui revient de loin la porte bien ; la 14, qui réunit trois sujets et dont on retient surtout la grange et la jeune fille ; la 16, qui présente cinq fondations, dont on redira deux ou trois.
+
+### Erreurs dans les cours et le diagramme
+COURS : `cours/31/11.txt`, ligne 614 (leçon « La Compagnie de Jésus et le Collège romain ») : « Leur texte fondateur, approuvé en 1540, ne nomme les luthériens qu'en passant, parmi ceux vers qui le pape pourra les envoyer, à côté des Turcs et des peuples du Nouveau Monde. » Correction : « Leur texte fondateur, approuvé en 1540, ne nomme pas les luthériens ; il parle seulement des hérétiques, en passant, parmi ceux vers qui le pape pourra les envoyer, à côté des Turcs et des peuples des Indes. » Preuve : la Formule de 1540 dit « Turcs, autres infidèles, jusqu'aux Indes, hérétiques ou schismatiques, fidèles » (jesuitsourcesdigital.bc.edu/3df7CMK) ; c'est le premier projet, de 1539, qui nommait les luthériens et le Nouveau Monde (jesuitsourcesdigital.bc.edu/wT017Gf). Le cours 31/12, ligne 63, est juste.
+COURS : `cours/31/12.txt`, ligne 428 : « enfermé dans un réduit sans fenêtre ». La ligne 446 de la même leçon dit « sans autre jour qu'une meurtrière ». Correction : « enfermé dans un réduit presque sans jour ».
+DIAGRAMME : aucune erreur trouvée ; il a été parcouru en entier, mais une partie de ses explications n'a été lue qu'en début de phrase.
