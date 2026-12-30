@@ -74,3 +74,57 @@ Corps : 17 020 mots avant, environ 25 900 après (x 1,52). Leçons : 13 avant, 2
 
 ## Erreurs trouvées
 Aucune dans les cours du thème ni dans le diagramme.
+
+## Relecture
+
+### Redite de chaque leçon
+1. À Athènes, l'*ekklèsia* est l'assemblée des citoyens que l'on convoque ; au Sinaï, Dieu rassemble Israël pour lui parler. Les chrétiens prennent ce nom : c'est Dieu qui les appelle, et il appelle tout le monde. Une assemblée, une communauté locale, tous les croyants : une seule Église à trois échelles.
+2. Le péché disperse, de Caïn à Babel ; Dieu rassemble en appelant Abraham pour toutes les familles de la terre. Israël manque à sa parole, les prophètes annoncent une Alliance dans les cœurs. L'Église est le but de la création, comme la famille est le but de la maison.
+3. Jésus choisit douze hommes, promet à Pierre « mon Église », donne la Cène, meurt, et du sang et de l'eau sortent de son côté, comme Ève du côté d'Adam. Puis il envoie les siens partout. Un homme qui attend la fin pour demain ne fait pas cela.
+4. À la Pentecôte, l'Esprit fait sortir au grand jour une Église déjà née, et tous comprennent, à l'inverse de Babel. Elle est au Royaume ce que le gland est au chêne. À la fin, les rites passent et l'Église demeure.
+5. Une définition perd toujours une moitié de l'Église, alors la Bible donne des images. Le Christ est le seul berger et confie ses brebis à Pierre ; Paul plante, Dieu fait pousser ; le sarment vit de la vigne.
+6. La pierre jetée devient la pierre d'angle, et les chrétiens sont des pierres vivantes. L'Église est mère parce qu'elle transmet une vie reçue. L'arche dit que le salut est un don reçu avec d'autres, sans juger ceux du dehors.
+7. Le mal sépare de Dieu et des autres, donc Dieu fait un peuple. On y entre par la foi et le baptême. L'Église est greffée sur l'olivier d'Israël, qui n'est pas mort.
+8. Jésus dit « me » à Saul qui arrête des chrétiens : ils sont son corps. Les membres sont divers et les plus faibles sont nécessaires. Le Christ est la tête, et l'union ne fait pas de l'Église une personne divine.
+9. Osée et sa femme infidèle montrent un Dieu qui se fiance de nouveau ; le Christ aime l'Église pour la rendre belle. Dieu habite une tente, un temple, Jésus, puis l'Église. Chaque image trompe si on la garde seule.
+10. Au baptême, le don que l'on ne voit pas passe par l'eau que l'on voit : une seule Église. Comme la main de Jésus guérissait, sauf que l'Église n'est pas Dieu et que ses membres pèchent. Trois liens la font reconnaître, et ils ne disent rien des cœurs.
+11. Pour Wyclif, Hus, puis autrement les réformateurs, la vraie Église est connue de Dieu seul. Mais le filet garde bons et mauvais jusqu'à la fin, et une Église introuvable ne baptiserait personne. Ne voir que l'organisation est l'erreur d'en face. On écoute d'abord celui qui est blessé.
+12. L'Église est sainte par ce qu'elle reçoit, et ses membres pèchent. Un prêtre indigne baptise vraiment, car c'est le Christ qui baptise, et sa faute en est plus lourde. Ce qui vient des hommes se réforme, ce qui vient de Dieu se garde.
+13. Une épreuve ne prouve pas un échec : Jésus l'avait annoncée. Thomas voit un homme et croit qu'il est Dieu ; de même pour l'Église. On croit « en » Dieu seul, ce qui protège celui qu'un homme d'Église a trompé.
+14. Dieu envoie Philippe à l'Éthiopien : le Christ sauve, en se servant de quelqu'un, comme un peintre de son pinceau. L'Église est « en quelque sorte » un sacrement, signe et moyen de l'union avec Dieu et entre les hommes. Nos péchés mettent un voile sur le signe.
+15. La communion est d'avoir part au même bien, la vie de Dieu, avant la bonne entente. L'eucharistie fait de ceux qui la reçoivent un seul corps. Entre chrétiens séparés, elle dirait une unité qui n'est pas encore là.
+16. L'unité vient du Père, du Fils et de l'Esprit. Elle ressemble à un chœur, et n'égale pas celle de Dieu. Elle est donnée, et elle oblige à se réconcilier.
+17. Le diocèse est une portion, comme du pain. L'évêque relie le village aux Apôtres, le curé vient de sa part. Georges, maronite, est catholique autant qu'Agnès.
+18. L'Église universelle n'est nulle part ailleurs que dans les diocèses, et elle est leur mère depuis la Pentecôte. On le voit à la collecte, à la lettre du voyageur, aux deux noms de la messe. Ni fédération, ni administration.
+19. Ignace demande de rester autour de l'évêque et de la même eucharistie ; Cyprien défend l'unité et se trompe sur le baptême ; Augustin refuse une Église des purs, car c'est le Christ qui baptise.
+20. Le roi, les protestants, puis 1870 font parler surtout de l'autorité. Möhler, la liturgie, Pie XII et Congar retrouvent la vie du corps et le peuple. On pèse ce que chaque texte définit.
+21. Un premier projet est refusé parce qu'il commence par les pouvoirs. Le nouveau part du Christ, puis du peuple entier. Il ne définit rien de neuf, et on le reçoit quand même.
+22. Le bébé baptisé est prêtre parce qu'il pourra offrir sa vie ; l'homme ordonné reçoit un autre service, pour les autres. Le peuple entier reconnaît la foi. Les évêques agissent avec Pierre et sous Pierre.
+23. Claire, infirmière, est l'Église dans la chambre du malade. La sainteté est la charité, la même pour tous, et les religieux en sont un signe. Les morts restent liés à nous, et Marie est déjà arrivée.
+24. L'Église du Christ demeure dans l'Église catholique avec tous ses biens, et l'on trouve de ces biens chez les autres. Avec eux, la communion est réelle et imparfaite. Rien n'est changé à ce que disait Pie XII.
+25. Dieu entendait Corneille avant Pierre, et il a envoyé Pierre quand même. L'Église est nécessaire parce que le Christ l'est ; celui qui l'ignore sans faute peut être sauvé par lui. On annonce l'Évangile parce que le connaître est un bien.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Mots employés sans explication : « Christ » et « Nouveau Testament » (3), « Pâques » (4), « clergé » (11), « défini » (14), « communier » (15), « orthodoxe » (17), « pénitence » (19), « dominicain », « jésuite », « cardinal » et « dogme » (20), « laïcs » et « religieux » dans le plan du concile (21), « sacrement de l'ordre » (22), « confirmation » (23). Chacun est dit au passage.
+- Leçon 1 : « refaire » le dernier repas de Jésus était maladroit pour la messe : on y fait ce qu'il a demandé.
+- Leçon 6 : Cyprien « leur écrit » : il s'agit d'un livre adressé à ses fidèles, non d'une lettre aux séparés.
+- Leçon 7 : « ne descendent pas d'Abraham » disait trop : la lettre s'adresse surtout à d'anciens païens (diagramme : « juifs ou païens »).
+- Leçon 13 : *La Cité de Dieu* n'est pas écrite « peu après » 410 : elle va de 413 à 426 environ (cours 54/03, ligne 772).
+- Leçon 15 : « le jour de Pâques », pour le sermon 272 d'Augustin, n'est pas dans les cours : retiré. « L'Église de Marc » contredisait la leçon 24, qui réserve ce nom aux orthodoxes : corrigé, dans l'exercice aussi.
+- Leçon 16 : « On l'a parfois oublié » ne disait pas quoi. Leçon 17 : « rien de moins qu'eux » se lisait mal. Leçon 18 : le départ d'Agnès pour Tokyo est annoncé comme imaginé.
+- Leçon 21 : la question parle d'un concile « pastoral », et le texte n'en disait rien : l'objection et la réponse le disent. Ce qu'est une constitution dogmatique, perdu dans la définition, est revenu.
+- Leçon 23 : les « trois séas de farine », expliqués par l'ancrage (correction 17), ne l'étaient plus : rétabli.
+- Skill humaniser passée sur l'ensemble : quelques phrases qui faisaient signe au lecteur (« Relisez la promesse », « Remarquez l'ordre », « Ce verbe change le regard ») sont remplacées par ce qu'elles annonçaient.
+
+### Découpage
+Aucune leçon réunie. J'ai pesé 5 et 6, 10 et 11, 15 et 16, 17 et 18 : chaque réunion ferait une leçon de 1 850 à 2 000 mots, avec six à huit idées, et rendrait les leçons trop chargées d'où l'on est parti. L'introduction range les vingt-cinq en cinq groupes. S'il fallait quand même en ôter, 17 et 18 d'abord, puis 5 et 6.
+
+### « À relire de près », tranché
+Cas imaginés : annoncés ou clairement donnés en exemple, gardés. Comparaisons : justes. Israël et l'olivier, ce qui manque aux orthodoxes et aux protestants, Cyprien, la dernière phrase d'*Unam sanctam*, le baptême reçu dans la division, le salut de ceux qui ignorent l'Évangile : conformes aux cours et au diagramme, conditions comprises. Les livres saints brûlés pendant la persécution de 303 : exact de mémoire, non vérifié dans les cours. Le purgatoire sans le livre des Maccabées : suffisant ici. Longueur (x 1,53) : rien ne manque, je n'ai pas allongé.
+Ajouts non tirés des cours du thème : la confirmation, qui fortifie pour être témoin (doctrine commune du Catéchisme), et l'honneur du cardinalat.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée. Les cours n'ont pas été relus d'un bout à l'autre : j'y ai contrôlé par recherche les faits nouveaux.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons. Deux restent difficiles. La 20 traverse six siècles avec beaucoup de noms : on retient le mouvement, moins bien chaque auteur. La 21 demande de distinguer quatre poids d'une même sorte de texte, ce qui est abstrait. La 9 (cinq images dans un tableau) et la 14 (la phrase du concile pesée mot à mot) demandent une lecture lente, mais elles se suivent.
