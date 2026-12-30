@@ -49,3 +49,53 @@ Corps : 11 185 mots avant, 19 662 après (× 1,76). De 799 à 1 802 mots par le�
 
 ## Erreurs trouvées
 Aucune dans les parties des cours et du diagramme qui ont été lues.
+
+## Relecture
+
+### Ce que j'ai pu redire après chaque leçon, sans la regarder
+1. En 1891, Léon XIII voit des ouvriers payés trop peu pour vivre et dit qu'un salaire accepté par faim peut être injuste. L'Église parle de ces choses parce que l'Évangile s'adresse à l'homme entier, et par des raisons que tous peuvent suivre. Elle dit ce qui est juste et laisse les moyens honnêtes aux responsables.
+2. On regarde les faits, on les juge, on agit. Un principe vaut toujours, un critère vaut pour un genre de situation, une directive vaut ici et maintenant. Les principes n'ont pas changé depuis 1891, l'accent s'est déplacé.
+3. Tout homme est quelqu'un, créé à l'image de Dieu, et cela ne se perd pas. Quand on parle de conduite, de logement ou de vie « indigne », on emploie le mot dans d'autres sens. Les institutions sont faites pour l'homme.
+4. Les droits viennent de ce qu'est l'homme, et une loi qui les nie les viole. Être libre, c'est choisir le bien et non le fabriquer. Chaque droit va avec un devoir, et les peuples aussi ont des droits.
+5. L'homme est fait pour vivre avec d'autres. Le bien commun est le bien de tous et de chacun, donc Caïphe a tort. Il réunit le respect de la personne, le développement et la paix, et le premier ne se sacrifie pas.
+6. Chacun répare le mur devant sa maison. La fraude a une victime, même sans visage. L'État est le garant de ce bien, et il ne possède pas les consciences.
+7. La terre a été donnée à tous avant d'être partagée. L'affamé sans autre moyen peut prendre l'indispensable. La propriété est un vrai droit, mais second, et elle porte une charge envers les autres.
+8. Une usine se possède pour le travail, un brevet ne doit pas priver un malade de son remède, et l'eau nécessaire à la vie ne se refuse pas.
+9. Dieu défend le pauvre parce qu'il est juste : il empêche qu'on lui donne tort à cause de sa pauvreté. Luc et Matthieu se complètent. Au jugement, le reproche porte sur ce qu'on n'a pas fait.
+10. L'expression vient des évêques d'Amérique latine. L'Église a gardé la préférence pour les pauvres et écarté l'explication de Marx. C'est une priorité, qui n'exclut pas les riches et n'est à aucun parti.
+11. Jéthro conseille à Moïse de laisser juger les petites affaires. On ne prend pas sa tâche à celui qui peut la faire, et on aide celui qui n'y arrive pas. Trop d'État et trop peu manquent tous deux au principe.
+12. La solidarité est une décision qui dure, comme celle du Samaritain, et elle change aussi les règles. La foi la porte jusqu'au don de soi. Sans la subsidiarité, elle humilie ; la subsidiarité sans elle abandonne.
+13. L'infirmière participe déjà, par sa famille et son travail. Voter est un devoir, même si une voix pèse peu, et un vote ne rend pas juste une loi injuste. Certains ne peuvent pas participer, d'autres ne pensent qu'à eux, d'autres sont découragés.
+14. Des règles justes ne suffisent pas : il faut la vérité, la liberté, la justice et la charité. La justice a plusieurs formes. La charité commence par la justice et va plus loin.
+15. Un principe tout seul se gâte. On part de la personne, on va au bien commun, puis aux moyens, et on commence par les pauvres.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Introduction : les renvois du genre « *Gaudium et spes* 43 » n'étaient expliqués nulle part ; une phrase dit à quoi ils servent.
+- Leçon 1 : « diocèse », Marx et *Gaudium et spes* arrivaient sans présentation ; phrase lourde sur le marché récrite ; le rattachement à la théologie morale, que montrent le diagramme et l'ancienne version, est remis.
+- Leçon 2 : « presbytère » et le *Catéchisme* sont expliqués.
+- Leçon 4 : « les sages-femmes qui les aidaient » laissait un doute sur les personnes. Maritain a pris part à l'enquête de l'Unesco de 1947 (cours 91/02, ligne 729), et non à la rédaction de la Déclaration : précisé.
+- Leçon 7 : « donnée à l'homme pour le cultiver et le garder » ne s'accordait pas ; le jardin est maintenant raconté avant la citation.
+- Leçon 8 : « posséder justement » pouvait se lire « précisément » ; récrit partout. « Saint-Siège » est expliqué.
+- Leçon 9 : « né dans une mangeoire » devient « couché dans une mangeoire » (Luc 2:7).
+- Leçon 10 : « Pour elle » pouvait désigner la violence ; c'est l'Église.
+- Leçon 11 : « régimes totalitaires » est expliqué à son premier emploi.
+- Leçon 12 : le texte disait que les papes avaient employé d'autres noms « avant d'employer ce mot », alors que la liste finit par François, en 2020. Phrase corrigée, et la liste suit maintenant la définition de Jean-Paul II au lieu d'arriver après les retraites. « Justice sociale » y est expliquée d'un mot.
+- Leçon 13 : un accord fautif ; la muraille de Jérusalem est rappelée d'une phrase qui tient seule ; la fable est située au livre des Juges.
+- Leçon 14 : chez saint Augustin, l'histoire du pirate illustre la phrase sur les brigands et ne la précède pas ; « en conclut » est corrigé. Alexandre est présenté.
+- Humaniser : quelques passages hachés réunis (leçons 5, 10, 11 et 13).
+
+### Le découpage
+Quinze leçons, gardées. J'ai pesé les réunions 5 et 6, 7 et 8, 9 et 10, 14 et 15. Chaque paire porte deux questions (ce qu'est le bien commun, puis qui en répond ; pourquoi tout est destiné à tous, puis ce que cela demande à une usine ou à un brevet), et les réunir donnerait des leçons d'environ 2 200 à 2 400 mots, plus longues que toutes les autres. L'introduction les présente par paires, ce qui aide à voir le chemin.
+
+### Points « À relire de près », tranchés
+- Vérifiés dans les cours : Victor de l'Aveyron (02, l. 539), Jean-Paul II dans la carrière et l'usine chimique (04, l. 694), saint Martin (05, l. 285), les ouvriers vers 1880 (01, l. 29 et 37), l'accord de 2001 et ses effets (04, l. 544).
+- Assentiment (01, l. 779), malade et mort donnée (02, l. 1093 et 1120), tri de 1984 et 1986, autorité mondiale (06, l. 849), abstention (08, l. 592) : conformes.
+- Organisation des nations : le principe et sa forme sont bien deux choses (03, l. 886 à 888, et le diagramme). La nouvelle leçon a raison. L'ancienne version de l'initiation disait que l'Église « n'en fait pas un principe » : inexact.
+- Fable des arbres : le cours l'applique lui-même au désintérêt (08, l. 449 et 490). Gardée.
+- Vérifié de mémoire seulement, le cours donnant l'année sans le mois : Kolbe en « juillet » 1941.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée dans les passages consultés. Le diagramme a été lu en entier ; les cours, par recherche des faits nouveaux et des points de doctrine, non d'un bout à l'autre.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux demandent plus d'attention : la leçon 12, la plus chargée (définition, règles, générations, foi, lien avec la subsidiarité), et la leçon 4, qui traite cinq points, le dernier sur les peuples étant un peu à part. La partie de la leçon 2 sur le poids de chaque affirmation reste abstraite, malgré l'exemple.
