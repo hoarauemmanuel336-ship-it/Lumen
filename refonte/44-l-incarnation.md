@@ -47,3 +47,46 @@ Corps : 8 759 mots avant, environ 15 200 après (x 1,74). Leçons : 7 avant, 12 
 
 ## Erreurs trouvées
 Aucune erreur certaine relevée dans les cours ni dans le diagramme.
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. Jésus n'a pas commencé à Bethléem : avant le monde, il est le Verbe, la Parole en qui le Père se dit tout entier. Il est distinct du Père et pourtant un seul Dieu avec lui, contre Sabellius et contre Arius. Il a fait le monde, et c'est lui qui vient le refaire.
+2. Le Verbe est la lumière, et la nuit vient de ceux qui ferment leurs volets. Jean-Baptiste, un homme daté, l'a vu et l'a montré. Les siens l'ont refusé ; ceux qui l'accueillent deviennent enfants de Dieu, par don et non par nature.
+3. La Parole qui demeure est devenue un être fragile. Ni déguisement, ni demi-dieu, ni mélange, ni homme adopté. À « qui ? » on répond : le Fils ; à « quoi ? » on répond deux fois : Dieu et homme.
+4. Au désert, Dieu habitait sous une tente, et Moïse n'a pas pu voir sa face. En Jésus, la tente est quelqu'un. Philippe voulait voir le Père : qui a vu Jésus l'a vu.
+5. Gabriel annonce l'enfant à Marie, un songe l'annonce à Joseph, et Jésus est conçu sans père humain : c'est un fait pour l'Église. Marie a dit oui là où Ève avait cru le serpent. L'Immaculée Conception parle d'elle, non de Jésus.
+6. Ni mythe (aucune union), ni impossibilité pour le Créateur, ni invention tardive (Matthieu, Luc, Ignace), ni erreur de traduction (des Juifs avaient déjà écrit « vierge »). Le signe dit que le Sauveur est donné et que Jésus a déjà un Père. Il ne le fait pas Fils.
+7. À des chrétiens qui se disputent, Paul cite un chant : le Fils descend de lui-même jusqu'à la croix, puis Dieu l'élève. Il s'est vidé en prenant, sans rien perdre. Adam saisit, le Christ donne.
+8. À douze ans, Jésus apprend, et pour de bon, avec une intelligence d'homme, tout en sachant tout comme Dieu. Thomasius voulait qu'il ait déposé son savoir : il ne serait plus Dieu. « Le Père est plus grand que moi » se dit de sa condition de serviteur.
+9. Quatre raisons, un seul salut : nous réconcilier, nous montrer l'amour de Dieu, être notre modèle, nous donner part à sa vie. Le pont touche les deux rives. Le fer dans le feu reste du fer.
+10. Le Christ reprend la route au carrefour où Adam s'était trompé, et passe par tous les âges. Il a pris aussi l'intelligence et la volonté, car c'est par elles que l'homme a péché. Tout homme porte donc une dignité que rien n'ôte, et reste libre de répondre.
+11. Athanase : le pardon ne guérit pas. Anselme : l'homme doit réparer, Dieu seul le peut, il faut un Dieu homme. Thomas : Dieu n'y était pas obligé, c'était la voie qui convenait le mieux.
+12. Sans le péché, Jésus serait-il venu ? Thomas pense plutôt que non, d'après l'Écriture ; Scot pense que oui, parce qu'un chef-d'œuvre ne dépend pas d'une faute. L'Église laisse libre, et il est de foi qu'il est venu pour nous sauver.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **1** : « Dieu n'est pas dans le temps, comme nous » se lisait à l'envers ; remplacé par la raison du cours 1.4 (ni avant ni après, le temps est créé). Thomas et les Apôtres n'étaient pas présentés ; Marie non plus.
+- **2** : « celui-là » et « font de même » : on ne savait plus qui suivait qui.
+- **3** : le puits arrivait avec une citation coupée au milieu de la phrase ; Jean 4:6 est lu en entier, et la femme qui puise est nommée.
+- **4** : la nuée n'était pas expliquée. Les deux tentes portaient le même nom dans les deux versets cités : c'est dit. « Dieu demande ensuite » inversait l'Exode, où la Demeure est demandée avant (chapitres 25 à 31) : « avait aussi demandé ». L'encadré sur Abraham coupait l'explication de Jean 1:18 ; il vient maintenant après la première moitié du verset.
+- **5** : « Pour la rassurer » prêtait un motif à l'ange. Zacharie retrouve la parole après la naissance, le jour où l'enfant reçoit son nom (Luc 1:59-64), et non à la naissance : mots de Luc 1:20 repris. « La seconde question » dans une partie sur deux confusions. Le lien entre « Messie » et « Christ » manquait.
+- **8** : « Des trente premières années, presque rien sauf une scène » oubliait les récits de l'enfance. En Marc 13:3-4, les disciples interrogent sur la ruine du Temple, non sur la fin du monde : la phrase part maintenant du retour annoncé (Marc 13:26). « Reviennent à la charge » : leur question porte sur le règne (Actes 1:6).
+- **9** : la goutte d'eau supposait la messe connue. Le prophète est nommé (Isaïe 49:15). Le mensonge du serpent est dit jusqu'au bout, comme au cours 2.6.
+- **10** : « récapituler ne veut pas dire résumer » contredisait le cours 2.7, qui garde ce sens et le dépasse.
+- **11** : un maillon manquait chez Anselme : pourquoi réparer, et non punir ? (cours 2.9 : la peine ou la réparation, et Dieu ne renonce pas au bonheur de l'homme). « Il n'a aucune dette » était inexact : le Christ doit son obéissance comme tout homme, il ne doit pas sa mort (même leçon). Corrigé de l'exercice accordé.
+- **12** : la comparaison du malade était embrouillée. « Franciscain » est expliqué. La précision de l'ancienne version, que le Fils lui-même n'a pas été fait, est remise. « C'est souvent un enfant qui le demande » affirmait sans source.
+- Humaniser passée sur l'ensemble : quelques retouches (7, 9).
+
+### Points « À relire de près », tranchés
+- Images et cas du professeur : gardés, aucun n'est attribué à un auteur. L'épaule et le bandage, les trois tisserands, le cheval et la nourriture, le carrefour, le portrait viennent des cours. « Nus, au bord des routes » aussi (cours 5.6).
+- Le serpent et le diable : doctrine commune (Apocalypse 12:9), gardé. Joseph : le texte dit ce que dit Matthieu, sans trancher son motif ; gardé.
+- Tryphon et Danaé : conforme au cours 4.5 et 4.9. Marc 13:32 et Actes 1:7 : rapprochement du Catéchisme (474), gardé. Pélage, Boson, l'ancienneté du chant : degrés justes.
+- **Douze leçons gardées.** Le sommaire se tient en trois questions de quatre leçons (qui, comment, pourquoi). Réunir 1 et 2 ferait environ 2 650 mots et deux questions distinctes (qui est-il ? comment l'a-t-on reçu ?) ; 10 et 11 sont l'ancienne leçon 6, qui échouait parce qu'elle portait deux sujets.
+- Mesure : environ 1,76 fois l'ancienne version. Rien à retirer.
+- Rien d'important perdu ; les retraits de « Laissé au cours complet » sont justes.
+
+### Erreurs dans le cours ou le diagramme
+Aucune relevée dans les passages consultés (les cours n'ont pas été relus en entier).
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus exigeantes restent la 8 (deux savoirs dans un seul Christ, puis « pas même le Fils », où l'explication du Catéchisme demande une seconde lecture) et la 12 (l'ordre des raisons chez Scot) : la difficulté vient du sujet. La 6 est dense, mais ses quatre objections se suivent bien.
