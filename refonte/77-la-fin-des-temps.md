@@ -51,7 +51,7 @@ Introduction, prérequis, numéros du bilan : accordés aux dix-neuf leçons. Da
 Corps : 16 256 mots avant, 23 654 après (x 1,46). Leçons : 10 avant, 19 après, de 1 000 à 1 730 mots chacune. `verifier.py` passe (123 versets justes).
 
 ## À relire de près
-- Cas imaginés ou comparaisons du professeur, absents des cours : l'arbre à la racine tranchée et « l'heure est grave » (leçon 2), la piqûre de l'enfant (4), la famille réduite à quelques-uns (7), le chien attaché (8), le maire (9), la photo d'enfance (12), la femme et l'homme qui souffrent (13), le soldat qui rentre et le gué (18).
+- Cas imaginés ou comparaisons du professeur, absents des cours : l'arbre à la racine tranchée et « l'heure est grave » (leçon 2), la piqûre de l'enfant (4), la famille réduite à quelques-uns (7), le chien attaché (8), le maire (9), la photo d'enfance (12), la femme et l'homme qui souffrent (13), le gué (18).
 - Degrés de certitude à garder tels quels si l'on retouche : l'Antichrist comme personne (enseignement commun), le retour d'Élie (non défini), les quatre qualités du corps (enseignement commun), l'âge des ressuscités (opinion), les fautes pardonnées qui paraîtraient (non tranché), le feu qui serait le Christ (opinion rapportée avec faveur), espérer que nul ne soit damné (discuté).
 - Leçon 5, Israël : le ton et chaque mot ont été pesés. « Quelques milliers de Juifs crurent en lui » vient des Actes (2:41 et 4:4), non du cours.
 - Leçon 9 : le règne de Münster, « un peu plus d'un an », est déduit des dates du cours (1534-1535).
