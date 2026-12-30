@@ -85,3 +85,60 @@ Doctrine ou exégèse délicates :
 ## Erreurs trouvées
 
 Aucune nouvelle dans les cours ni dans le diagramme. Celles relevées à l'étape précédente sont dans le rapport d'erreurs de cette initiation (`erreurs-11-le-texte-les-langues-et-les-versions.md`) ; plusieurs paraissent déjà corrigées dans les cours lus aujourd'hui (Jérémie plus court « d'un septième », par exemple). Je ne les ai pas revérifiées une à une.
+
+
+## Relecture
+
+### Ma redite, leçon par leçon
+1. Israël parlait hébreu et a écrit ses livres dans cette langue ; après l'exil, on parle araméen, puis Alexandre répand le grec, et les Apôtres écrivent pour toutes les nations. Le latin est une traduction. L'original l'emporte, et personne n'a besoin de le lire pour recevoir la Parole.
+2. Jésus parlait araméen, et l'Évangile grec garde quelques-uns de ses mots parce que des témoins les avaient entendus. *Abba* dit la confiance du Fils, et l'Esprit nous le fait redire. En araméen, « Pierre » et « pierre » sont un seul mot.
+3. L'hébreu s'écrit sans voyelles, et le lecteur les remet ; le vieux Jacob s'appuie donc sur un lit ou sur un bâton. Les mots vont par familles. Le verbe dit si l'action est finie ou non, et un prophète peut raconter l'avenir comme fait.
+4. Le cœur pense et décide, l'âme est une gorge qui a soif, la gloire est un poids. La tendresse de Dieu porte le nom du sein maternel. Dieu n'a pas de corps, et ces images disent pourtant vrai.
+5. Au buisson, Dieu donne son nom : il est, et il sera avec les siens. On cesse de le prononcer, on dit « Seigneur », et le grec dit *Kyrios*. Paul donne ce nom à Jésus.
+6. Ruth reste auprès de Noémi quand rien ne l'y oblige : voilà le *hesed*. L'*emet* est ce qui tient quand on s'appuie, comme *amen*. Dieu se présente avec ces deux mots à ceux qui viennent de le trahir.
+7. Dieu passe seul entre les animaux partagés, et le grec prend pour cette alliance le mot du testament. Le *shalom* est la paix de qui ne manque de rien. Un seul mot dit le vent, le souffle et l'Esprit.
+8. Jean commence avant toute naissance : le Verbe est là, auprès du Père, et il est Dieu. Sans article, le grec dit ce qu'il est. Rien n'a été fait sans lui, donc il n'a pas été fait.
+9. La charité est l'amour qui se donne, et l'amour qui désire est appelé à y mûrir. L'Église est une assemblée que Dieu convoque. « Évangile » servait pour l'empereur, et Luc le donne à un nouveau-né.
+10. La lettre dictée à Tertius a été lue, copiée, usée. Le rouleau de Jérémie brûle, et la parole reste. Dieu a inspiré les auteurs, non les copistes. Les chrétiens ont vite choisi le livre à pages.
+11. Les massorètes comptaient les versets pour ne rien perdre. Des bergers trouvent un Isaïe plus vieux de mille ans, et c'est le même livre. Jérémie a connu deux éditions.
+12. Érasme imprime les copies qu'il a sous la main. On retrouve ensuite des Bibles du IVe siècle, puis des papyrus plus anciens encore. Le même Évangile est au bout.
+13. Un copiste saute une ligne ou retouche pour bien faire. On pèse les manuscrits, puis on demande quelle forme explique les autres. La louange du Notre Père vient de la prière des Églises.
+14. Deux questions : quand la page est-elle entrée dans le livre, et l'Église la reçoit-elle ? La femme adultère et la fin de Marc sont reçues. La phrase sur les trois témoins du ciel vient sans doute d'une note en marge.
+15. Tacite tient à un manuscrit, le Nouveau Testament en a des milliers, plus les traductions et les Pères. Tant de copies font tant de variantes, et permettent de les corriger. Que le texte soit inspiré, c'est la foi qui le dit.
+16. Des Juifs d'Alexandrie ne comprenaient plus l'hébreu, et l'on a traduit pour eux. La légende des soixante-douze l'embellit. Les Apôtres y ont trouvé des mots tout prêts.
+17. L'hébreu dit « jeune fille », des Juifs ont traduit « vierge », et Matthieu raconte d'abord un fait. Le grec s'écarte de l'hébreu pour trois raisons. Origène met les textes côte à côte pour que l'on discute du même.
+18. À la synagogue, on lit l'hébreu et on redit de mémoire en araméen. On a gardé quatre Évangiles. Des peuples ont reçu un alphabet pour la Bible, et Cyrille répond que toutes les nations louent Dieu.
+19. Un mot changé fait une émeute. Jérôme a voulu remonter à l'hébreu, Augustin craignait de séparer Latins et Grecs. L'Église a gardé les deux témoins.
+20. La Vulgate est faite de plusieurs pièces, dont le plus gros vient de Jérôme. On lui doit le second numéro des psaumes et le pied de Marie sur le serpent. « Authentique » veut dire sûre, et choisie parmi les Bibles latines.
+21. Le paysan ne lisait pas, il entendait et voyait. Des défenses locales ont répondu à des crises ; de 1559 à 1757, une règle générale a demandé une permission. Puis on a examiné le livre plutôt que le lecteur.
+22. Luther ajoute « seule », et Jacques le refuse. Chaque camp a eu sa Bible, l'un sur les originaux, l'autre sur la Vulgate. Aujourd'hui, on traduit sur les originaux, parfois ensemble.
+23. Traduire, c'est avoir compris, jusqu'à la virgule ; mais une lecture se juge. On rend la lettre ou l'effet. Depuis la Pentecôte, la Parole s'entend dans toutes les langues.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « s'affolent et le supplient » prêtait aux ministres une émotion absente de 2 Rois 18:26.
+- 2 : *Rabbouni* était dit araméen alors que Jean 20:16 porte « en hébreu » ; une parenthèse l'explique. « Les Juifs de ce temps ne s'adressaient guère à Dieu de cette manière » disait plus que le cours 11/09 (« les textes juifs de l'époque ne montrent guère de prières… ») : ramené à cela.
+- 7 : « le troisième jour après sa mort » comptait mal : « le troisième jour, celui de Pâques ».
+- 8 : « est devenu Jésus de Nazareth » pouvait laisser croire que le Verbe avait cessé d'être Dieu ; texte et corrigé disent « s'est fait homme ». « Avec leur propre Bible » précédait une citation de la Chérubin : changé.
+- 10 : « Vérifiez » et un exercice supposaient que le rouleau ne s'écrit que d'un côté, ce que la leçon ne disait pas ; elle le dit. « Il croit avoir fait taire la parole » prêtait une pensée au roi : retiré.
+- 11 : « des dizaines de copistes », nombre sans source : retiré.
+- 12 : « un siècle plus tôt, posséder ces livres pouvait coûter la vie » : l'ordre de brûler les Écritures est de 303, dix ans avant 313. Les cent quarante papyrus ne sont pas tous du IIe et du IIIe siècle : précisé.
+- 14 : les accusateurs sont présentés (hommes instruits de la Loi) ; le dialogue avec la femme était sans guillemets, et l'on ne savait plus qui parlait ; phrase bancale sur le jeune homme au tombeau.
+- 17 : Aquila, Symmaque et Théodotion étaient donnés comme « des Juifs ». Le cours 11/08 dit Aquila et Théodotion convertis au judaïsme et Symmaque mal connu, ébionite ou samaritain selon les anciens. Objectif, essentiel et texte accordés.
+- 18 : quatre amis étaient annoncés, trois parlaient.
+- 19 : « tout le monde connaît l'histoire » de Jonas semblait viser le lecteur ; c'est l'assemblée.
+- Humaniser, sur l'ensemble : la prose était déjà naturelle, quelques retouches seulement, comprises ci-dessus.
+
+### Points « À relire de près », tranchés
+- **Découpage : 23 leçons, gardées.** Paires pesées : 3 et 4, 8 et 9, 16 et 17, 19 et 20. Chacune des huit répond à sa propre question, et une réunion donnerait plus de 2 000 mots. S'il fallait en réunir une, ce serait 19 et 20 (Jérôme, puis la Vulgate).
+- **Mesure : x 1,55, gardée.** Rien d'important ne manque pour comprendre ; allonger n'aiderait pas.
+- 587, les deux royaumes, Alexandre, Tibère : justes (2 Rois 25 ; 1 Rois 12 ; 1 Maccabées 1:1 ; Luc 3:1).
+- Jean 1:1, Isaïe 43:10, Romains 3:28 et Jacques 2:24, Isaïe 7:14, Trente, 1897 et 1927, Osée 3:1, le passif, Luc 15:20 : justes, avec leurs conditions.
+- Cas imaginés : tous se reconnaissent comme tels.
+- Comparé aux cours, passage par passage et non en entier : les mots araméens, Priène et *ekklèsia*, *shelemah* (11/09) ; Dioclétien, Jérémie, Qumrân, Tischendorf, Tacite, Nestle-Aland (11/07) ; Aristée, Oea, Paule, Mesrop, Édesse, Cyrille et Méthode, les trois traducteurs (11/08) ; Tours, 1409, 1596, Martini, 1713, Sacy, la Wartburg, la TOB et sa lettre aux Romains de 1967 (11/10). Le reste est comparé à l'ancienne version et au diagramme.
+- Laissé au cours en plus de la liste ci-dessus : les Esséniens, Tobie à Qumrân, les six mille différences du texte samaritain, le grec de l'Église de Rome.
+
+### Mon jugement
+Un débutant peut redire presque toutes les leçons : elles partent d'une scène, et le reste en découle. Trois demandent plus d'effort. La 13 : on redit bien le Notre Père, moins bien les trois types de texte. La 12 : beaucoup de noms de manuscrits, dont on retient surtout le mouvement. La 20 : quatre sujets (les pièces, les psaumes, Marie, Trente), que seule la Vulgate relie.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée dans les passages lus.

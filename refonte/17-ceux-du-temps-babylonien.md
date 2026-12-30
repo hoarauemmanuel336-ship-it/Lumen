@@ -43,3 +43,51 @@ Corps : 7 164 mots en 6 leçons, environ 15 080 en 14 leçons (x 2,1). La plus l
 
 ## Erreurs trouvées
 Aucune dans les passages lus des cours et du diagramme.
+
+## Relecture
+### Ma redite, leçon par leçon
+1. Juda, petit royaume de Jérusalem, paie tribut à l'Assyrie, et Manassé met des idoles jusque dans le Temple. Josias réforme en 622, Ninive tombe en 612, puis Babylone brûle Jérusalem en 587. Sophonie parle avant la réforme, Nahum avant 612, Habacuc vers 605, Abdias après la ruine.
+2. Sophonie dénonce ceux qui prient les étoiles, ceux qui se partagent entre deux dieux et ceux qui ne cherchent plus Dieu. Ces derniers sont comme un vin épaissi sur sa lie : ils ne nient pas Dieu, ils vivent sans lui. Ils ont mis ailleurs leur confiance, et Dieu les cherche avec une lampe.
+3. Israël attendait un jour contre ses ennemis, et Sophonie le tourne contre Jérusalem, avec les signes du Sinaï. La colère de Dieu est son opposition au mal, sans trouble en lui. Ce jour est venu en 587, il annonce le jugement dernier, et le Dies irae en fait une prière au Christ.
+4. Le prophète juge les peuples voisins pour leur orgueil, et l'auditeur découvre que la dernière ville visée est la sienne. Dieu juge pour que tous l'invoquent ensemble. Il reste un peuple humble, qui n'a que lui pour appui ; Marie en est la première.
+5. Jérusalem pardonnée est appelée à la joie, et Dieu se réjouit d'elle. L'ange dit presque les mêmes choses à Marie : c'est une allusion probable, non une citation. Le Seigneur promis au milieu de la ville vient en Marie, d'où son titre de fille de Sion.
+6. Ninive régnait par la terreur. Que Dieu arrête le tyran et qu'il protège l'opprimé, c'est la même chose, et voilà pourquoi il est « vengeur » et « bon ». Le repaire des lions est vide : la ville est prise en 612.
+7. On peut se réjouir qu'une oppression finisse, jamais qu'un homme souffre, et la vengeance est à Dieu. Ninive est épargnée chez Jonas parce qu'elle change, jugée chez Nahum parce qu'elle s'endurcit. Le lion annoncé par l'Apocalypse est un agneau immolé.
+8. Habacuc se plaint de l'injustice, Dieu annonce les Babyloniens, et c'est pire. Dieu permet leur violence sans la vouloir, comme pour Joseph et ses frères. Le prophète se plaint encore, puis attend sur sa tour : la plainte parle à Dieu, la révolte lui tourne le dos.
+9. L'orgueilleux s'appuie sur sa force et ne tiendra pas ; le juste s'appuie sur Dieu et vivra. Le mot « foi » est celui des mains de Moïse restées fermes parce qu'on les soutenait. Dieu ne dit ni pourquoi ni quand, il dit comment vivre en attendant.
+10. Paul reprend la phrase : Dieu rend juste celui qui croit au Christ, et c'est un don, comme une main tendue à celui qui se noie. Jacques rappelle qu'une foi sans œuvres est morte. L'Église tient les deux : don gratuit, foi vivante qui agit par la charité.
+11. Les peuples écrasés chantent cinq « malheurs » contre leur bourreau, comme à un enterrement. Le mal revient sur celui qui l'a fait, et la racine est d'adorer sa propre force. À la fin, la terre se tait devant Dieu, dont la gloire la remplira.
+12. Habacuc voit Dieu venir comme au Sinaï et à la mer Rouge : il se souvient pour pouvoir attendre. Il tremble, compte ce qu'il peut perdre, et choisit de se réjouir en Dieu. Le livre n'explique pas le mal ; il donne une parole, une mémoire et une façon de vivre.
+13. Édom descend d'Ésaü, Juda de Jacob, deux jumeaux ennemis puis réconciliés. En 587, Édom regarde, se moque, pille et livre les fuyards : regarder était déjà choisir son camp. Le Samaritain fait le chemin inverse.
+14. « Comme tu as fait, il te sera fait » est la règle de Dieu juge, et Jésus y invite à choisir la mesure du pardon. « J'ai haï Ésaü » dit une préférence pour une mission, non une damnation. Le livre finit sur le règne de Dieu, que nous demandons dans le Notre Père.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Introduction : les cinq malheurs (leçon 11) n'étaient pas annoncés. Ajoutés.
+- 1 : le tribut « chaque année » n'était pas dans les passages du cours que j'ai lus. Retiré, le tribut reste.
+- 3 : l'attente du jour était prêtée aux « gens de Jérusalem au temps de Sophonie » ; le cours (17/14) dit « le peuple d'Israël ». Accordé.
+- 4 : « on ne lui présente pas de facture » : image embrouillée. Devenu « Dieu ne nous doit rien ».
+- 5 : la réponse de Marie était citée sans référence. {Luc 1:38} ajouté.
+- 6 : l'ouverture disait que Nahum n'ajoute « rien pour accorder » les deux phrases, alors que la leçon montre ensuite « lent à la colère ». Corrigé. L'orage qui est aussi un abri, et la phrase sur le nom de l'auteur, récrits.
+- 7 : la prostituée arrivait comme connue ; aucune leçon n'avait parlé de cette image. Nahum 3:4 est maintenant présenté en une phrase.
+- 8 : « il l'a dit lui-même » pouvait désigner Juda. C'est Habacuc.
+- 9 : « on attend une date » se lisait mal après la promesse de la vision ; le motif de l'écrit est dit.
+- 10 : « Grec » expliqué. « La sentinelle » est Habacuc sur sa tour. La troisième citation de la phrase (Hébreux 10:38) était annoncée dans l'essentiel et jamais montrée : elle est citée.
+- 11 : « Il a prêté, saisi, dépouillé. Un matin… » : télégraphique, et « un matin » ajouté. Récrit d'après Habacuc 2:6-8 et le cours 17/16.
+- 12 : le texte parle des fleuves, non d'un fleuve, et ces images « rappellent » la mer Rouge et le Jourdain. Le sujet de « C'est le juste » est nommé.
+- 13 : la rancune d'Édom, reprochée par Amos (1:11), avait disparu alors que la fin de la leçon s'appuie sur elle. Remise. « Édom se trouve parmi les deux premiers » récrit ; la suite de phrases en « il » allégée.
+- 14 : « se livrer entre eux » devenu « se trahir ».
+
+### Contrôle
+- Lus en entier : les deux versions, le diagramme, `ancrage/`, Sophonie, Nahum, Habacuc et Abdias dans la Chérubin, et la leçon du cours 17/16 sur les malheurs. Lus par passages ciblés, et non en entier : 2 Rois 21 à 25, Genèse 25, 27, 29 et 33, Nombres 20, Jérémie 22, 27 et 28, Jonas 4, Luc 1, Jacques 2, Hébreux 10 et 12, et le reste des cours 17/14 à 17/17.
+- Vérifiés dans les cours : le siège d'environ trois mois, l'écrivain grec devant les ruines (Xénophon), les bas-reliefs de la prise d'une ville de Juda, Augustin sur la colère, les brigands et Abdias, les strophes du Dies irae, Luther, Trente et 1999, 594, les grands qui gouvernent pour Josias enfant.
+- Points « À relire de près » : la justification (10) dit la même chose que le cours et l'ancienne version ; la main tendue porte sa limite. « Vouloir et permettre » (8), le droit de demander justice (7), l'élection (14) et Marie (5) sont justes, avec leurs conditions. Jonas 4:2 confirme la raison de sa fuite. Les cas imaginés sont annoncés.
+- Les neuf corrections de `ancrage/` sont là, ou leur matière est maintenant racontée. Rien d'important n'est perdu ; ce qui reste au cours y est bien.
+
+### Découpage
+Quatorze leçons, gardées. La 9 et la 11 sont les plus courtes. Réunir 9 et 10 alourdirait la plus difficile ; réunir 11 et 12 remettrait ensemble deux questions (le mal a-t-il le dernier mot ? peut-on se réjouir quand tout manque ?), le défaut de l'ancienne version. Le nom du prophète en tête des titres rend le sommaire lisible d'un coup d'œil. La longueur est autour du double.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée dans les passages lus.
+
+### Jugement
+Un débutant peut redire treize leçons sur quatorze sans peine : elles partent d'une scène ou d'un texte et avancent pas à pas. La 10 (saint Paul et la justification) reste la plus difficile, par son sujet : trois lettres, Jacques, Luther et Trente s'y suivent. Il en retiendra le don gratuit et la foi qui agit par la charité. La 14 demande de l'attention, car elle répond à trois difficultés distinctes. Rien ne demande une décision humaine.

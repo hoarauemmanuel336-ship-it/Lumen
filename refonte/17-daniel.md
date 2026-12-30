@@ -10,7 +10,7 @@
 - 7, Ils se réveilleront (doctrine) : se suivait à moitié ; les martyrs manquaient avant la question. **Refaire** (16).
 - 8, Le Fils de l'homme et son Royaume (texte et doctrine) : deux questions, le procès supposé connu. **Refaire**, en deux leçons (18, 19).
 
-## Fait (dix-neuf leçons)
+## Fait (dix-neuf leçons ; numéros d'avant la relecture, qui a réuni 3 et 4 : à partir de 5, retirer un)
 1. À la table du roi : l'exil raconté, les quatre compagnons, l'essai de dix jours, où passe la limite.
 2. Le songe que personne ne peut dire : la nuit de prière, la statue et la pierre lues, le Christ et l'Église pour les Pères.
 3. « Et même s'il ne le fait pas » : la fournaise jusqu'à la confession du roi, puis la réponse des trois jeunes gens.
@@ -56,3 +56,55 @@ Corps : 9829 mots en 8 leçons, 18830 en 19 leçons (x 1.92). La plus longue est
 
 ## Erreurs trouvées
 Aucune dans les passages lus des cours et du diagramme.
+
+## Relecture
+Numéros définitifs : 18 leçons.
+
+### Redite de chaque leçon, sans la regarder
+1. Nabuchodonosor prend Jérusalem, mais c'est Dieu qui a livré le roi. Quatre jeunes déportés acceptent l'école et les noms de Babylone, et refusent la table du roi. On peut tout recevoir du monde, sauf ce qui sépare de Dieu.
+2. Le roi exige qu'on lui dise son rêve ; Daniel prie, et Dieu le lui montre. La statue, ce sont quatre empires de moins en moins précieux et de plus en plus durs. Une pierre que personne n'a taillée la renverse : le royaume de Dieu, que les Pères lisent comme le Christ.
+3. Trois hommes refusent d'adorer la statue, « et même s'il ne le fait pas ». Dans le feu, Azarias dit « nous avons péché » et offre un cœur brisé ; l'Ange descend, ils chantent, le roi voit quatre hommes. Leur fidélité ne dépendait pas du miracle, et la messe et les laudes gardent leurs mots.
+4. Le roi se voit en arbre abattu ; Daniel lui conseille d'aider les malheureux, il n'en fait rien, se vante sur sa terrasse et perd la raison. Elle revient quand il lève les yeux vers le ciel. Cela ne dit rien des malades.
+5. Balthazar boit dans les vases du Temple, une main écrit trois noms de poids que Daniel lit comme des verbes : compté, pesé, divisé. Il savait, et il est tué la nuit même. Dieu donne le pouvoir, le juge et mène l'histoire.
+6. Des jaloux font interdire la prière ; Daniel continue comme toujours, passe la nuit avec les lions et en sort vivant. Les chrétiens ont pensé au tombeau scellé de Jésus. On désobéit sur le point précis où un ordre contredit Dieu.
+7. Deux juges menacent Suzanne ; elle préfère mourir que pécher, on les croit parce qu'ils sont respectés. Le jeune Daniel les sépare et leur demande sous quel arbre. On juge sur des faits, et rien n'est reproché aux victimes.
+8. La cendre montre les pas des prêtres qui mangeaient à la place de Bel ; le serpent vivait, mais il meurt. Jeté encore aux lions, Daniel est nourri par Dieu. Une idole vit de ceux qui la nourrissent.
+9. Alexandre, puis les rois grecs ; en 167, Antiochus interdit la Loi et profane le Temple. Mattathias cite à ses fils les héros de Daniel. Une apocalypse montre l'envers du décor, en images, et n'est pas un calendrier.
+10. Quatre bêtes sortent de la mer, une corne se vante, Dieu s'assied et juge. Quelqu'un qui ressemble à un homme vient avec les nuées et reçoit un règne sans fin. Les bêtes prenaient, lui reçoit.
+11. Quatre empires, le premier est Babylone ; pour les Pères le dernier est Rome, pour les savants les Grecs. La petite corne est Antiochus, et une figure de l'Antichrist. Le Fils d'homme est le Christ, qui partage son règne avec les saints.
+12. Le bélier perse tombe devant le bouc grec, Alexandre se brise, une petite corne supprime le sacrifice. « Jusqu'à quand ? » Une durée fixée, puis le sanctuaire purifié, et Dieu brise lui-même le persécuteur.
+13. Jérémie promettait un retour après soixante-dix ans ; Daniel, devant les ruines, prie en comptant sur la seule tendresse de Dieu. Gabriel parle de soixante-dix semaines d'années et de la fin du péché. L'Oint tué est Onias pour les savants, le Christ pour les Pères, et la promesse dépasse 164.
+14. L'ange arrive après trois semaines : Daniel était entendu dès le premier jour, un combat invisible se livrait. Rois du sud et du nord, c'est l'Égypte et la Syrie. Tout mène à Antiochus, et Dieu connaît cette histoire.
+15. Éléazar et les sept frères meurent sans être délivrés. L'ange annonce que ceux qui dorment dans la poussière se réveilleront, corps compris, pour la vie ou la honte. La lumière est venue peu à peu, jusqu'à Jésus ; Daniel aussi se lèvera.
+16. Le chapitre 11 est exact jusqu'en 167 et se trompe sur la mort d'Antiochus : le livre a donc sans doute été fini entre les deux, avec des récits plus anciens. L'Église n'a fixé ni date ni auteur ; il est inspiré et vrai. Trois langues, et deux moitiés en miroir.
+17. Jésus se nomme « le Fils de l'homme », et y joint la souffrance du serviteur d'Isaïe. Au grand prêtre, il répond avec Daniel et un psaume : il siégera à la droite de Dieu. C'est un blasphème, ou c'est vrai ; Étienne le voit.
+18. Le royaume est donné à ceux que la corne avait vaincus. Il est commencé, et pas achevé. On y règne en servant, sans le prendre par la force.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **Découpage : 3 et 4 réunies** (« Et même s'il ne le fait pas »). C'était une seule histoire racontée en deux fois : la leçon 3 passait du feu à la stupeur du roi, la leçon 4 y revenait. Le récit suit maintenant l'ordre de la Bible (la chute, la prière, l'Ange, le chant, le roi qui se lève), puis viennent la réponse expliquée et ce que l'Église en garde ; le mot « deutérocanonique » attend la fin du récit. Quatre exercices en deviennent trois, un par objectif. La leçon a environ 1 670 mots, la plus longue.
+- Paires pesées et laissées : l'arbre et le festin (deux récits entiers, chacun se redit seul), Suzanne et Bel (rien de commun que le grec), les deux leçons sur la vision des bêtes (voir, puis comprendre), les deux dernières (le procès, puis le Royaume). Le titre « Qui sont-ils ? » ne disait rien dans un sommaire : « Qui sont les bêtes et le Fils d'homme ? ».
+- 1 : c'est le chef des serviteurs qui craint pour sa tête, et non l'intendant (Daniel 1:10-11) ; l'intendant est présenté.
+- 2 : « aire » expliquée ; « Beaucoup de lecteurs prennent la pierre… » n'avait pas de source ; « Sa vie, elle, change peu » : on ne savait plus de qui ; une citation du corrigé n'était pas exacte.
+- 4 : même défaut de citation dans un corrigé.
+- 9 : Mattathias arrivait sans scène, et le Juif qu'il tue n'était pas dit ; le récit l'est maintenant (1 Maccabées 2:15-28).
+- 10 et 12 : les visions reviennent sous Balthazar, alors que le lecteur venait de quitter Cyrus ; c'est dit (Daniel 7:1 et 8:1). « Le trône des bêtes est vide » : elles n'avaient pas de trône.
+- 12 : « couper la parole entre eux » se comprenait de travers.
+- 13 : la lettre de Jérémie part après les premières déportations (Jérémie 29:1-2), et non « au début de l'exil », que la leçon 1 place en 587. « Le livre ne rapporte aucune faute de lui » : Daniel confesse aussi son propre péché (Daniel 9:20).
+- 14 : « forces du mal » durcissait le cours, qui parle de princes célestes qui résistent au dessein de Dieu ; « puissances invisibles », comme dans l'ancienne version.
+- 15 : le second livre des Maccabées est nommé ; les amis d'Éléazar étaient chargés du repas, pas de l'exécution (2 Maccabées 6:21).
+- 16 : remis le sens du centre du miroir et la place du chapitre 7, que montre le diagramme et que la refonte avait perdus.
+- 17 : « deux pages que l'on n'avait pas pensé à rapprocher » n'était pas dans le cours ; la définition de « blasphème » suit maintenant le mot.
+- 18 : « Certains en ont conclu… » n'avait pas de source.
+
+### Points « À relire de près », tranchés
+- Les familles jetées aux lions (6) et « il ne la donne pas en exemple » : gardé, le récit n'approuve rien ; taire le fait serait pire.
+- La mort des prêtres et de leurs familles (8) : dite en une ligne, gardée.
+- Prophétie après l'événement, deux lectures de l'Oint, « beaucoup », le Fils d'homme et les saints, la mort de Jésus, Suzanne, la maladie mentale, le deuil : conformes au cours 17/09, avec leurs degrés de certitude.
+- Onias « vers 171 » : cours 17/09, leçon 15. Les cas imaginés et les comparaisons sont annoncés comme tels et ne trompent pas.
+- Lu pour cela : les leçons 2 et 4 (en grande partie) et 6 à 23 du cours 17/09, sans leurs exercices ; dans la Chérubin, Daniel 1 à 10, la fin du 11 et le 12 au 14, avec les passages utiles des Maccabées. Le début de Daniel 11 et les leçons 1, 3 et 5 du cours, en partie ou par le plan.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée.
+
+### Jugement
+De 9 829 à environ 18 700 mots (x 1,90). Un débutant peut redire les récits (1 à 9) presque sans effort. Restent difficiles par leur sujet : la 11, qui répond à trois questions avec chaque fois deux lectures, et la 13, où les soixante-dix semaines demandent une seconde lecture ; on en retient la prière et la promesse, moins bien le découpage du temps. La 16 se suit bien si l'on a lu la 14. Dix-huit leçons font un sommaire long, que l'introduction range en quatre groupes.

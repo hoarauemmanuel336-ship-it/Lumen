@@ -70,3 +70,71 @@ Aucune recherche sur internet n'a été faite : les faits viennent des cours, du
 
 ## Erreurs trouvées
 Aucune relevée dans les cours lus ni dans le diagramme.
+
+## Relecture
+Les numéros des parties « Fait » et « À relire de près » ci-dessus sont ceux d'avant la relecture (28 leçons). Ci-dessous, les nouveaux (26 leçons).
+
+### Découpage : 28 leçons deviennent 26
+Les quatorze leçons d'origine avaient presque toutes été coupées en deux. Deux paires portaient au fond une seule question et sont réunies.
+- 3 et 4 → **3**, « De vrais auteurs » : comment un livre a-t-il deux auteurs ? Les trois images fausses viennent après les hommes au travail et la scie, dont elles sont le contraire. L'action de Dieu, « pousser, éclairer, assister », n'est plus racontée deux fois avec le même homme. La partie « Faut-il partager ? » est fondue dans celle de la scie.
+- 13 et 14 → **12**, « Quand les récits ne tombent pas juste » : les anciens racontaient à leur manière, d'où des écarts. Le tableau « historien d'aujourd'hui, auteur ancien », qui redisait la prose, est retiré.
+- Restent séparées, bien que l'auteur les propose ou qu'elles soient voisines : 4 et 5 (ce qui est inspiré, puis qui l'a été), 6 et 7, 8 et 9, 18 et 19, 23 et 24. Chacune porte une vraie question, et réunies elles referaient les leçons surchargées dont on est parti.
+Prérequis, bilan et introduction suivent (sept, huit et onze leçons). Aucun exercice perdu.
+
+### Ma redite, leçon par leçon
+1. Paul en prison dit à Timothée que l'Écriture est soufflée par Dieu. Pierre dit que l'Esprit portait des hommes, comme le vent un navire. Jésus la lisait déjà comme une parole de Dieu, et elle mène à lui.
+2. Marcion trouvait le Dieu de l'Ancien Testament trop dur et en a fait un autre dieu. L'Église répond qu'un seul Dieu a parlé, par les prophètes puis par son Fils. Il est l'auteur : il a voulu ces livres et il en répond.
+3. L'un résume, l'autre enquête, le troisième voudrait se taire : ils écrivent vraiment. Le banc est tout entier du menuisier et de la scie, la page tout entière de Dieu et de l'homme. Dieu n'a donc ni dicté, ni approuvé après coup, ni seulement surveillé.
+4. Même le manteau de Paul est inspiré, sinon la Bible serait trouée. Mais Paul savait où il l'avait laissé : inspiré ne veut pas dire révélé.
+5. Tous ceux qui ont vraiment formé un livre ont été inspirés, non les copistes. Ce don a fini avec les Apôtres. Le pape et les conciles sont gardés de l'erreur dans certaines conditions, et n'ajoutent rien à la Bible.
+6. « Dieu regretta » est un mot d'homme, comme un père dit que le soleil se couche. Dieu s'abaisse à nos mots comme son Fils à notre chair. Le livre conduit à quelqu'un.
+7. Antoine défend tout, Claire rejette tout, et tous deux lisent à la lettre. Il fallait demander ce que l'auteur voulait dire.
+8. Se tromper, c'est affirmer le faux. Ce que l'auteur affirme, Dieu l'affirme, et Dieu ne se trompe ni ne trompe. Devant une difficulté, Augustin vérifie d'abord sa lecture.
+9. On a proposé une Bible sûre seulement pour la foi. Léon XIII a refusé, parce que Dieu est l'auteur de tout et que la foi repose sur des faits. « Pour notre salut » dit le but, et ne trie rien.
+10. Les amis de Job parlent bien et se trompent : la Bible rapporte sans affirmer. Une fable et une parabole sont vraies à leur façon. On pose quatre questions dans l'ordre.
+11. Josué a vu un jour qui ne finissait pas, et l'auteur le dit comme on voit. La première page dit qui a fait le monde. On n'oppose ni ne mélange la Bible et les sciences.
+12. Matthieu a sauté trois rois pour montrer trois étapes. Un chiffre peut être mal copié ou compté autrement, un écriteau rapporté en d'autres mots. Les faits restent, et l'on peut dire « je ne sais pas ».
+13. La Bible raconte le crime de David et le juge. Moïse a permis le divorce à cause des cœurs durs. Dieu élève son peuple pas à pas jusqu'à Jésus.
+14. Jéricho est dit dans la langue de guerre du temps, demande de rompre avec les idoles, et n'est qu'une étape. Le psaume des déportés est un cri remis à Dieu. Rien de cela n'autorise la violence.
+15. Le diable coupe un verset, Jésus lui en oppose un autre. À Emmaüs, il montre que toute la Bible parle de lui.
+16. Le canon est la règle du maçon. L'Église reconnaît un livre comme la mairie inscrit une naissance. Il y en a quarante-six et vingt-sept.
+17. Sérapion lit et retire sa permission. On demande d'où vient le livre, ce qu'il dit, qui le lit. L'Église n'a ni inventé la liste, ni reçu une liste évidente.
+18. Des Juifs d'Égypte ne comprenaient plus l'hébreu, et l'on a traduit. La Bible grecque avait quelques livres de plus, et les Apôtres l'ont transmise.
+19. Jérôme cherche le texte sûr, Augustin les livres que lisent les Églises. L'Église a pris la traduction de l'un et la liste de l'autre, et l'Occident s'accorde vers l'an 400.
+20. On parle d'abord, puis on lit les lettres de Paul et on se les prête. Marcion coupe, Irénée tient quatre Évangiles parce qu'il les a reçus.
+21. L'Occident doutait d'Hébreux, l'Orient de l'Apocalypse, et chacun a écouté l'autre. Ignorer l'auteur n'ôte rien au livre. La Didachè est bonne, et n'est pas des Apôtres.
+22. Une dispute sur les morts rouvre la question. Luther juge les livres d'après sa doctrine. Trente définit la vieille liste, sans rien ajouter.
+23. « Second » dit quand on les a reconnus. Je sais raconter Tobie, Judith, les Maccabées et Suzanne ; la Sagesse, le Siracide et Baruch, à peine.
+24. L'Église les lisait bien avant la dispute. Judas prie pour ses morts, donc une purification est possible. Raphaël porte les prières sans prendre la place du Christ.
+25. Jude cite Hénoch sans en faire un livre saint. Anne et Joachim viennent d'un récit que l'Église n'a pas reçu : elle a gardé les noms, laissé le livre.
+26. Thomas aligne des paroles et tait la mort de Jésus. Il promet le salut par un secret. On pose les trois questions, et l'on peut lire ces livres comme des documents.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 2, 9, 19 : une frise redisait le paragraphe voisin, date après date : retirées. Les manichéens, qui n'étaient que dans la frise, sont dans le texte.
+- 9 : la Commission biblique « le dit elle-même » : les cours disent seulement que son étude n'est pas un acte du Magistère (01.txt, 02.txt) : retiré.
+- 12 : « Les deux chiffres ne peuvent pas être exacts à la fois », puis une explication où ils le sont tous deux (deux comptes différents) : corrigé.
+- 15 : Jésus crucifié « trois jours plus tôt » le jour de Pâques : « l'avant-veille ».
+- 19 : « Orient », « Occident » et « édification » n'étaient pas expliqués, et trois leçons s'en servent ensuite : expliqués à leur première occasion.
+- 22 : « la femme adultère » présentée. 25 : « péché originel » expliqué ; le renvoi « déjà rencontré avec Tobie » retiré. 26 : Dante et le Credo présentés.
+- 24, exercice du frère défunt : le corrigé disait la purification possible, sans condition. Il dit maintenant « pour ceux qui meurent dans l'amitié de Dieu », sans promettre que les fautes s'effacent sans repentir ; la consolation reste.
+- 2 : « l'exclut de sa communion » devient « de la communauté ». 6 : Jérôme n'a pas passé « sa vie » à traduire, mais une grande partie.
+- Style : la skill humaniser a été passée sur l'ensemble. Une dizaine de « Voilà… » et une vingtaine de fins de paragraphe en phrase sèche, reliées ou retirées.
+
+### Points « À relire de près », tranchés
+- **Œil pour œil** : juste. Genèse 4:23, Lamek a « tué un homme pour une blessure ». **Rahab** : juste (Josué 6:25).
+- **L'Évangile de Thomas et la croix** : juste. Le cours le dit (06.txt : la croix « n'y figure qu'une fois », parole 55), et une étude de l'institut Westar aussi.
+- **Les hésitations rassurantes** (21) : c'est un raisonnement et non un fait ; gardé.
+- **Vérifiés aux cours** : Marcion, Sérapion, la jarre, Tobie traduit en un jour, Leipzig, les brochures américaines, la demande de Paul VI, les moineaux, Pie V et Sixte V, Justin et l'empereur, Polycarpe et Tobie, la chaîne de Jean à Irénée. **À la Chérubin** : Timothée, David et Urie, le recensement et les deux tribus, les soldats de Judas, Emmaüs.
+- **Doctrine** : la liberté de l'écrivain (3), l'inspiration de tous les contributeurs donnée comme enseignement commun (5), « pour notre salut » (9), Jonas, Tobie et Judith laissés ouverts, l'interdit (14), Isaïe 7:14 et Yavné (18), Paul et Jacques (22), l'unique médiateur (24) : justes, avec leurs conditions.
+- **La position protestante** (17, 22, 24) : dite loyalement, avec ses raisons (Jérôme, la liste hébraïque, le témoignage intérieur de l'Esprit).
+- **Les comparaisons imaginées** sont annoncées (« Imaginez », « Supposons », « Pensez ») ou se voient comme telles.
+
+### Perdu ?
+Rien d'important. Le diagramme se retrouve partout, sauf <i>Humani generis</i> et <i>Verbum Domini</i>, déjà absents de l'ancienne version. Les neuf corrections d'`ancrage/` sont là.
+
+### Erreurs dans le cours ou le diagramme
+Aucune relevée dans les passages consultés (je n'ai pas relu les six cours en entier).
+
+### Jugement
+Un débutant peut redire presque toutes ces leçons : chacune part d'une scène ou d'un objet, et la question du début reçoit sa réponse. Restent plus difficiles : la 5, qui avance quatre idées (qui, jusqu'à quand, les saints, le pape) ; la 9, parce que l'histoire d'un adjectif demande de l'attention ; la 23, où sept livres se suivent et dont on retient surtout les récits. Les leçons 3 et 12, réunies, sont les plus longues (environ 1 600 mots). Vingt-six leçons restent un long parcours, que l'introduction range en trois groupes.
+Longueurs finales : corps 15 484 → environ 27 050 mots (x 1,75). `verifier.py` passe, 96 versets justes.

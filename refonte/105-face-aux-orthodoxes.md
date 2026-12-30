@@ -75,3 +75,61 @@ Corps : 14 979 mots avant, environ 27 200 après (x 1,82). Leçons : 13 avant, 3
 
 ## Erreurs trouvées
 - À accorder entre deux cours : `cours/105/04.txt`, leçon sur 1204 : « les croisés prirent la ville d'assaut le 13 avril 1204 » ; le diagramme dit aussi « Le 13 avril 1204, ils prennent la ville ». `cours/29/08.txt` : « Le 12 avril 1204, les croisés donnent l'assaut et prennent Constantinople », et le repère « 12-15 avril 1204 ». L'initiation dit « Le 13 avril 1204, la ville est à eux », ce qui va avec les deux. Je n'ai pas tranché.
+
+## Relecture
+Les numéros de cette partie sont les nouveaux : 29 leçons. Les leçons 22 et 23 du premier jet sont réunies en une seule, la 22 ; dans les parties « Fait », « Laissé au cours complet » et « À relire de près » ci-dessus, les numéros 24 à 30 sont donc devenus 23 à 29.
+
+### Ma redite, après une lecture, sans source
+1. Nikos l'orthodoxe a presque la même messe que nous. Son Église se gouverne elle-même, sans pape, et reconnaît les sept premiers conciles. Ses prêtres sont de vrais prêtres ; il manque surtout l'accord sur le pape.
+2. L'Orient grec et l'Occident latin ont cessé de se lire et de se comprendre. En 1054, trois envoyés du pape et un patriarche se condamnent, eux et non leurs Églises. En 1204, des croisés pillent Constantinople, et c'est tout un peuple qui est blessé.
+3. Un même mot peut avoir deux sens : on demande « Qu'entends-tu par là ? ». Puis on pèse le reproche : dogme, enseignement, règle qui peut changer, question ouverte. On ne cède pas sur un dogme, on cède facilement sur une règle.
+4. L'Espagne a ajouté « et du Fils » au Credo contre ceux qui rabaissaient le Fils ; Rome a longtemps résisté. Le concile d'Éphèse interdisait une foi rivale, pas une explication. Rome reconnaît que l'ajout s'est fait sans l'Orient et ne l'impose pas.
+5. Pour Photius, être l'origine de l'Esprit est à un seul ou aux trois, donc au Père seul. Il oublie le cas de deux. Le Père et le Fils sont une seule source, et le Fils le tient du Père.
+6. Beaucoup de Pères grecs disent « par le Fils », et Damascène refuse de dire « du Fils ». On s'est rapproché. Reste à savoir si le Fils a part à l'être de l'Esprit ou seulement à son rayonnement.
+7. Le pape a un vrai pouvoir sur toute l'Église, défini en 1870, et les évêques ne sont pas ses employés : Pie IX l'a confirmé aux évêques allemands. Grégoire le Grand refusait un titre qui effaçait les autres évêques, et il jugeait pourtant des appels.
+8. Jésus bâtit sur Pierre parce qu'il croit, prie pour lui et lui confie son troupeau. Chrysostome dit les deux. Les orthodoxes ont eux-mêmes des évêques au-dessus d'autres évêques : pourquoi pas pour l'Église entière ?
+9. Athanase, Chrysostome et Théodoret, chassés, écrivent à Rome. Un concile en fait une règle, et l'Orient la reprend en 692. Rome ne gouvernait pas l'Orient, mais on allait à elle en dernier.
+10. À Chalcédoine, on juge un patriarche au nom du pape, puis on vote sans ses envoyés que le rang vient de la capitale. Léon refuse. Si le rang suit la capitale, il passe à Moscou.
+11. Le pape ne se trompe pas quand il définit solennellement une vérité pour toute l'Église, et seulement là. Honorius a écrit une lettre malheureuse et a été condamné ; il ne définissait rien.
+12. Pour les orthodoxes, un concile est vrai quand toute l'Église l'accueille. Mais on ne le sait qu'après : en 449 et en 754, tout avait l'air vrai. Qu'est-ce qui garantissait la vérité avant ? Le catholique répond : la promesse faite à Pierre et aux Apôtres.
+13. Palamas défend des moines : Dieu est hors d'atteinte, et il se donne pourtant lui-même. Le catholique croit aussi que Dieu vient habiter en nous ; « grâce créée » veut dire que cette présence nous change, comme une maison où l'on revient vivre.
+14. Irina prie pour son grand-père et refuse le purgatoire. L'Église n'a défini ni feu, ni lieu, ni durée, mais une guérison. Si la prière aide un mort, c'est qu'il est sauvé et qu'il lui manque encore quelque chose.
+15. L'Immaculée Conception dit que Marie a eu la grâce dès le début, par le Christ, comme quelqu'un qu'on retient avant la chute. L'orthodoxe refuse surtout qu'un pape le définisse seul ; l'Assomption, il la fête.
+16. La foi grandit comme un enfant qui devient homme. L'Orient a grandi lui aussi. On discute de ce qui est fidèle, et de qui en juge.
+17. Le pain avec ou sans levain, l'eau où l'on plonge ou que l'on verse : le sacrement est vrai. On ne rebaptise pas Julien.
+18. L'évêque ne pouvait plus être partout. L'Orient a gardé les trois sacrements ensemble, l'Occident a gardé l'évêque. L'enfant baptisé a déjà la vie de Dieu.
+19. L'orthodoxe attend l'appel de l'Esprit, le catholique les paroles de Jésus. Chrysostome dit que le Christ agit par sa parole. C'est une seule prière.
+20. Le célibat est une loi, pas un dogme ; elle vient d'un don dont parle Jésus. Les évêques orthodoxes sont célibataires aussi. Il n'explique pas les abus.
+21. Le vieux calendrier a treize jours de retard. Un moine a rompu avec son Église pour lui. La Tradition, c'est la foi ; les traditions peuvent changer.
+22. Sofia est abandonnée. Les orthodoxes permettent un second mariage par indulgence ; les catholiques ne trouvent pas ce pouvoir dans l'Évangile. Une nullité dit qu'il n'y a jamais eu de mariage : Anna, forcée, oui ; Laure et Thomas, heureux dix ans, non.
+23. Chaque Église orthodoxe se gouverne seule, et elles sont unies par la foi. En 1872, elles ont condamné l'Église réservée à un peuple, et elles la vivent dans nos villes parce que personne ne peut trancher.
+24. La Crète : quatre Églises absentes suffisent à tout affaiblir. L'Ukraine : deux règles vraies qui se contredisent, et pas de juge. Rome a eu trois papes, et elle en est sortie.
+25. L'empereur, puis le tsar, puis l'État soviétique ont pesé sur l'Église ; elle a eu ses martyrs, et des orthodoxes ont condamné le « monde russe ». Chez nous aussi des rois ont voulu commander.
+26. Des croisés endettés prennent Zara, puis Constantinople. Le pape l'avait interdit, puis a accepté le résultat. Un crime ne rend pas une doctrine fausse ; on en demande pardon.
+27. Des Églises d'Orient sont catholiques et gardent tout de l'Orient. Des évêques de Kiev l'ont demandé, le roi les a aidés, les Latins les ont parfois mal traitées, et Staline les a supprimées. Rome renonce à la méthode, pas à ces fidèles.
+28. On commence par la personne, puis par la question de Pierre, les usages en dernier. Quatre mauvais arguments à chasser d'abord de chez soi.
+29. On peut prier ensemble et se marier. Pour communier, on respecte la règle de l'autre, et l'on en souffre.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **Découpage** : « Un second mariage ? » et « Vos nullités… » racontaient une seule histoire. La réponse à Sofia ne venait que dans la seconde leçon, et c'est la réplique du même prêtre. Réunies : les deux couples restent, l'exercice « Répondre à Sofia » nomme maintenant l'examen possible du mariage, deux redites sont retirées. Introduction, prérequis et bilan accordés. Les trois leçons sur le Filioque, les six sur le pape et les cinq sur les usages portent chacune une vraie question : elles restent.
+- Leçon 1 : « cet enfant » arrivait sans que l'on sache lequel.
+- Leçon 7 : la phrase sous le tableau répétait sa dernière ligne.
+- Leçon 9 : la réserve sur les écrits de Maxime (traductions latines) coupait le récit de sa mort ; elle vient avant, et Théodore Studite a son paragraphe.
+- Leçon 15 : « Marie est ce second homme » prêtait à une lecture étrange.
+- Leçon 17 : « aucune permission d'évêque… » répondait à un argument que la leçon n'avait pas dit. L'argument (l'indulgence, d'après Nicodème l'Hagiorite) est maintenant donné d'abord.
+- Leçon 19 : le Missel romain n'était pas expliqué.
+- Leçon 22 : « Elle l'a toujours tenu » devient « C'est sa doctrine constante », les mots du cours ; la réaction des disciples redevient une question, comme il convient à un indice.
+- Leçon 24 : la condition de 1686 était annoncée sans être dite ; Pavel retrouve l'argument « nos disputes ne touchent pas la foi », et l'équilibre vécu par les Églises d'Orient unies à Rome, perdu depuis l'ancienne version, est remis.
+- Leçon 26 : la promesse d'Alexis se lisait mal ; la date de l'assaut est précisée (12 avril, la ville prise le 13).
+- Leçon 28 : le tableau redisait mot pour mot les trois paragraphes qui le précédaient. Il est retiré, et la citation coupée, qui n'était que dans le tableau, a son paragraphe.
+- Leçon 29 : l'exercice nommait « Andreï » un autre que l'étudiant de la leçon 5 ; il s'appelle Stefan.
+
+### Points « À relire de près », tranchés
+Confrontés aux cours `105/04.txt`, `105/05.txt`, `29/08.txt` et `74/03.txt`, par recherche des passages, sans relire ces cours en entier : l'unique principe et la monarchie du Père, les quatre mots de 1870, les conditions de l'infaillibilité, les deux grâces, les peines du purgatoire, la communion des petits enfants, la forme de l'eucharistie, l'exception de Matthieu et la dissolution de certains mariages, le canon 844 et la validité du mariage béni par un prêtre orthodoxe (canon 1127) sont justes, avec leurs conditions. Les récits de 1054, 1204, 1686-2018 et 1946 s'accordent aux cours. Les cas imaginés s'annoncent comme tels. La maison habitée éclaire bien la grâce créée et ne la confond pas avec Dieu : gardée.
+
+### Erreurs présentes ailleurs
+COURS : `cours/105/04.txt`, leçon sur 1204, deux fois : « les croisés prirent la ville d'assaut le 13 avril 1204 » et « les croisés prirent la ville le 13 avril 1204 ». Correction : « donnèrent l'assaut le 12 avril 1204 et furent maîtres de la ville le lendemain ». Preuve : `cours/29/08.txt` (« Le 12 avril 1204, les croisés donnent l'assaut et prennent Constantinople ») ; World History Encyclopedia, « 1204 : le siège de Constantinople », place l'assaut décisif et l'entrée dans la ville le 12 avril. Écart d'un jour, sans portée sur le fond.
+DIAGRAMME : `diagrammes/105-face-aux-orthodoxes.txt` : « Le 13 avril 1204, ils prennent la ville et la pillent trois jours. » Correction : « Ils donnent l'assaut le 12 avril 1204, prennent la ville et la pillent trois jours. » Même preuve.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : chacune part d'une personne et d'une phrase, et la réponse vient après l'objection. Restent difficiles la 5 (Photius et l'unique principe) et la 13 (Palamas, les deux grâces), par leur matière : il faudra peut-être les relire une fois. La 6 se redit bien, sauf la dernière distinction, l'être et le rayonnement de l'Esprit. La 22 est la plus longue (environ 1 500 mots), mais elle suit une seule histoire. Aucune décision humaine n'est nécessaire.
