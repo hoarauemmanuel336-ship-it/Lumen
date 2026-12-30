@@ -48,3 +48,46 @@ Corps : 10 490 → 16 600 mots (× 1,58). Par leçon : 1 839, 1 214, 1 882, 1 04
 
 ## Erreurs trouvées
 Aucune nouvelle dans les cours ni dans le diagramme. Celle que signalait `ancrage/63-le-mystere-celebre.md` (63/04, leçon 7, « Raphaël pour Tobie ») est déjà corrigée dans le cours (« comme Raphaël pour Tobit et Sara »).
+
+## Relecture
+
+### Ce que j'ai pu redire de chaque leçon, sans la regarder
+1. À Athènes, une liturgie était une charge payée par un riche au nom de tous ; le mot passe au Temple, puis au Christ, prêtre toujours vivant. Dans la liturgie, le Christ rend les hommes saints et honore son Père avec son Église. Une prière est liturgique quand elle est dite au nom de l'Église, même par un moine seul.
+2. À la Samaritaine qui demande où adorer, Jésus annonce un culte libéré d'un lieu, pas du corps. Nous avons un corps et nous vivons en peuple, d'où des gestes et des rites reçus. Tout ce que fait l'Église mène à la liturgie et en repart.
+3. À la messe, le Christ est dans l'assemblée, dans les lectures, dans le prêtre, puis dans l'hostie, et l'Esprit agit à chaque étape. L'hostie est à part : c'est le Christ lui-même. On parle au Père, par le Fils, dans l'Esprit.
+4. À Damas, Paul apprend que toucher aux chrétiens, c'est toucher à Jésus. Tête et membres ont donc une seule voix, le « je » des psaumes. La femme du fond offre vraiment ; le prêtre, lui, agit au nom de la Tête.
+5. La nuit d'Égypte, Dieu épargne les maisons marquées du sang de l'agneau et libère Israël. Jésus meurt et ressuscite pendant cette fête et passe de la mort à la vie. Le baptême y fait entrer, et chaque célébration y revient.
+6. La croix ne se refait pas, et elle ne passe pas, parce qu'elle a vaincu la mort et que celui qui y meurt est le Fils éternel. Dans la Bible, se souvenir, c'est entrer dans l'événement, comme le père qui dit « pour moi ». La messe n'est ni un souvenir ni une répétition.
+7. Isaïe entend « Saint, saint, saint », le voile du Temple se déchire, Jean voit l'Agneau debout. Il n'y a qu'une liturgie, au ciel et sur la terre. Nous en avons un avant-goût, et nous demandons au Seigneur de venir.
+8. L'ange Raphaël portait à Dieu la prière de Tobit et de Sara. À la messe, on nomme les saints comme on nomme les absents d'une famille, et l'on n'offre qu'à Dieu. L'Orient le fait voir ; la beauté va avec la charité.
+9. Basile prouve par le baptême que l'Esprit est Dieu ; la mère qui prie pour son fils montre que la foi est un don. La foi corrige aussi la prière, et le Magistère juge. La fête de la Conception a précédé sa définition.
+10. « Nous te baptisons » ne laisse plus parler le Christ : le baptême est nul. Ce qui vient du Christ ne change pas ; le reste change par l'autorité de l'Église. Le livre et la traduction gardent la même foi.
+11. Le peuple priait à côté de la messe ; un siècle d'efforts, puis le concile, l'y ont fait entrer. Le concile gardait le latin ; la suite est allée plus loin. On distingue son texte, les livres, et ce qui se fait dans une paroisse.
+12. Deux amis voient une rupture, l'un content, l'autre triste ; l'Église voit une même foi. La règle sur l'ancien missel a changé deux fois, et c'est de la discipline. On apprend la liturgie en la comprenant et en y prenant part.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 4 : « en trois mots » annonçait trois phrases. L'évêque, la cathédrale et la hiérarchie, que montrent le diagramme et l'ancienne version, avaient disparu sans être signalés : un paragraphe et un mot clé les remettent (cours 63/02, SC 41, Luc 22:27). Augustin « commente » les psaumes, au lieu de « prêche sur tous » (63/02).
+- 5 : les premiers-nés étaient annoncés, et leur mort n'était pas dite ; la mer était traversée sans qu'on sache comment (Exode 12:29-30 ; 14:21-22). « Immoler » est expliqué.
+- 6 : « il faut deux étapes » ne correspondait pas aux parties qui suivent.
+- 7 : le mot clé « Sanctus » parlait de l'acclamation de la foule à Jérusalem, absente de la leçon : elle y est (Matthieu 21:9).
+- 8 : « une suite de deuils », « son malheur » restaient des énigmes : les sept maris et le démon sont dits (Tobie 3:8.17 ; 8:3). Ce qui sépare le protestant des catholiques sur les saints est dit en trois mots.
+- 9 : « Elle était là la première » et « né de là » étaient obscurs. L'Immaculée Conception est distinguée de la conception de Jésus, confusion très courante (63/12).
+- 10 : tableau retiré, il redisait mot pour mot le paragraphe qui le précédait.
+- 11 : nuance remise, le latin est gardé « sauf droit particulier » (SC 36, 63/13). L'Orient reçoit son sens. « Épître », jamais expliqué, est devenu « première lecture ».
+- 12 : « les deux amis » n'avaient pas été présentés comme tels ; « cette décision » était trop loin de ce qu'elle désignait.
+- Bilan : « Raconter une messe » s'appuie aussi sur les leçons 4 et 8, et non sur la 5.
+- Humaniser : quelques phrases seulement, la prose était déjà naturelle.
+
+### Points « À relire de près », tranchés
+- Cas imaginés : tous annoncés dans le texte. Comparaisons (pied et bouche, trou, décoration) : justes et utiles, gardées.
+- Doctrine des leçons 3, 5, 6 et 10 : conforme aux cours et au diagramme, conditions comprises.
+- 12, le missel de 1962 : confirmé, pages ouvertes. En juillet 2026, le cardinal Roche dit que Léon XIV ne changera pas *Traditionis custodes* (ncronline.org, 30 juillet 2026) ; le pape lui-même, en novembre 2026, dit qu'on continuera à l'appliquer (infovaticana.com, 17 novembre 2026). Depuis le rescrit de février 2023, certains cas sont réservés à Rome : je l'ai ajouté. À revoir si la règle change.
+- 10, Détroit : l'ordre des faits avait été tranché dans `ancrage/63-le-mystere-celebre.md` ; la leçon le suit.
+- Découpage : gardé à douze. Les leçons vont deux par deux dans l'introduction et chacune porte sa question ; les voisines réunies dépasseraient 2 300 mots.
+- Longueur : 1,6 fois l'ancienne. Je n'ai rien ajouté pour atteindre le double.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée. Je n'ai pas relu les quatorze cours en entier : j'ai contrôlé les passages qui portent les faits nouveaux.
+
+### Jugement
+Un débutant peut redire chaque leçon. La plus exigeante reste la 6, dont le paragraphe sur les trois explications des théologiens peut se perdre sans dommage. La 3 est longue, avec la substance et les apparences vers la fin, mais la messe suivie pas à pas la porte. La 9 aligne beaucoup de noms ; ce sont Basile et la mère qui prie que l'on retient.
