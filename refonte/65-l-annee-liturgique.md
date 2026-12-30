@@ -39,10 +39,31 @@ Toutes les leçons ont été relues d'un bout à l'autre après l'écriture (les
 
 ## Laissé au cours complet
 - **Montré par le diagramme et absent d'ici** : la Septuagésime (déjà absente de l'ancienne version) ; les tables de Denys le Petit et de Bède ; la rose d'or ; le détail des treize rangs ; le dimanche in albis ; les samedis de la Vierge. Ce sont des précisions d'histoire ou de calendrier, dont aucune leçon ne se sert.
-- **Présent dans l'ancienne version** : les messes *rorate*, saint Valentin, 1 Corinthiens 11:26, Élie parmi les quarante jours, les trois occupations de l'étymologie de « Laetare » déjà dites ailleurs. L'idée reste chaque fois, portée par un autre exemple.
+- **Présent dans l'ancienne version** : les messes *rorate*, saint Valentin, 1 Corinthiens 11:26 et Élie parmi les quarante jours. L'idée reste chaque fois, portée par un autre exemple.
 - **Histoire savante** : l'Avent en Gaule et en Espagne, les stations romaines, Pline et la Didachè, la réforme de Pie XII, les étapes de la fête du Sacré-Cœur, le Panthéon et la date de la Toussaint.
 - **Le Triduum en détail** : il a sa propre initiation ; la leçon 12 en donne le chemin.
 
 ## Longueurs
 84 versets justes, structure bonne
 leçons 9 -> 18 ; corps 12142 -> 21685 mots (x 1.79)
+
+De 985 à 1 523 mots par leçon.
+
+## À relire de près
+**Texte relu par son seul auteur** ; aucun autre lecteur ne l'a vu.
+
+Cas imaginés, annoncés comme tels : les cinq visites (1), le père reparti (4), l'amie du matin de Noël (6), le couple catholique et orthodoxe (9), Samira (11), l'ami des trois jours (12), l'enfant de juillet (14), le visiteur protestant (16), la petite fille (18), et les personnes des exercices.
+
+Points délicats :
+- 2 : la part permanente et la part passagère du sabbat, et le respect dû aux Juifs.
+- 3 : la messe manquée délibérément, péché grave (Catéchisme, 2181), avec ses excuses.
+- 5 : le premier sens d'Isaïe 7:14 est donné comme l'avis de beaucoup de spécialistes, d'après le cours ; la question du mot hébreu *'almah* reste au cours complet.
+- 7 : la mort des Innocents ; Nestorius est résumé en deux phrases ; « Mère de Dieu » est expliqué par ce que fait une mère.
+- 10 : les âges et les dispenses, à comparer aux canons 1249 à 1253.
+- 13 : la présence du Christ après l'Ascension.
+- 15 : la rigueur du XVIIe siècle est dite sans nommer le jansénisme. « Sept ans après une guerre qui avait fait des millions de morts » est un fait connu, que le cours dit autrement (« au sortir de la Première Guerre mondiale »).
+- 14 : l'ordre des trois dimanches de juillet (le Samaritain, Marthe et Marie, « apprends-nous à prier ») suit saint Luc ; le cours n'atteste que le seizième dimanche. Le quinzième (13 juillet 2025, année C, le bon Samaritain) est confirmé par les titres d'une recherche (AELF, Vatican News). Le dix-septième vient de ma connaissance du lectionnaire et reste à vérifier.
+- 17 : l'âge et le siècle des martyrs de l'Ouganda (« de jeunes Africains », XIXe siècle) sont absents du cours ; une recherche confirme les morts de 1886 et 1887.
+
+## Erreurs trouvées
+Aucune dans les leçons du cours lues, ni dans le diagramme. Le plan des huit cours a été lu en entier ; dans le texte des cours, une quarantaine de leçons ont été ouvertes, dont plusieurs en partie seulement : 1.1, 1.4, 1.7 à 1.9 ; 2.1, 2.3 à 2.7, 2.9 à 2.12 ; 3.2 à 3.4, 3.6, 3.7, 3.9, 3.10 ; 4.2, 4.3, 4.5, 4.7 ; 8.1, 8.4, 8.10 ; 9.4 à 9.8 ; 10.2, 10.3, 10.7, 10.8, 10.11, 10.12 ; 11.1, 11.5, 11.9. Pour les autres, je me suis appuyé sur le plan, l'ancienne version déjà vérifiée et la Bible.
