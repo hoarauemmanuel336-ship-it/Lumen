@@ -77,8 +77,8 @@ Le rapport reste sous le double parce que six leçons surchargées ont été cou
 - L19 : la gravité d'un désir consenti.
 
 **Cas et images imaginés ou repris** (à lire comme des exemples)
-- Repris du cours ou de l'ancienne initiation : le puits et la sécheresse (L1), l'entrepreneur (L7), la caisse de la boulangerie (L8), le dépanneur (L9), les deux artisans (L20).
-- Imaginés ici : Marc et sa nièce (L6), le douanier (L7), le vélo racheté (L8), le toit et la vache (L10), les trois plaintes et la main sans sang, qui n'est pas de Pie XI (L11), le repas du dimanche, les garçons et le chat (L14), la cheffe d'entreprise et ses paniers (L15), les trois amis (L17), la femme frappée (L18), Étienne et la maison d'en face (L19), les deux sœurs (L20), la femme sans emploi (L21).
+- Repris du cours ou de l'ancienne initiation : le puits et la sécheresse (L1), l'entrepreneur et le douanier (L7), la caisse de la boulangerie et le vélo d'occasion racheté (L8), le dépanneur (L9), les deux sœurs et les deux artisans (L20), la perte d'un emploi (L21).
+- Imaginés ici : Marc, sa semaine et sa nièce (L6), le toit et la vache (L10), les trois plaintes et la main sans sang, qui n'est pas de Pie XI (L11), le repas du dimanche, les garçons et le chat (L14), la cheffe d'entreprise et ses paniers (L15), les trois amis (L17), la femme frappée (L18), Étienne et la maison d'en face (L19).
 
 **Non vérifié sur la source**
 - Les détails des *Misérables* (L5), de connaissance générale.
