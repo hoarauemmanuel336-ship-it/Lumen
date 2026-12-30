@@ -76,7 +76,7 @@ Vingt-deux leçons, c'est beaucoup : chaque ancienne leçon a été partagée en
 **Ce que je n'ai pas fait.**
 - Relu seulement par moi. Le corps des vingt-deux leçons a été relu à la suite ; les exercices, l'autoévaluation et le bilan n'ont été contrôlés que par le vérificateur et par un compte (autant d'objectifs, d'exercices et de « Je sais »).
 - Leçons du cours non lues : 6.1, 6.8, 7.4, 7.7, 7.9, 7.10, 8.7, 9.3, 9.9, 10.2, 10.3, 10.11, 11.2, 11.10. Lues en extraits : 5.1, 9.10, 11.11. Quelques autres ont été coupées à la fin par l'affichage.
-- Le diagramme n'a été lu qu'en partie (environ les 40 premiers pour cent), et le plan sans ses lignes « Essentiel ».
+- Le diagramme n'a été lu qu'en partie (environ les deux premiers cinquièmes), et le plan sans ses lignes « Essentiel ».
 - Leçons modèles lues en entier : genres 4, 6 et 8. Les autres genres, par leur fiche seulement.
 - Aucune recherche sur internet.
 
