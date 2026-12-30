@@ -74,6 +74,7 @@ Celui d'un maître qui explique posément à quelqu'un qu'il estime : clair, con
 1. Les leçons d'Étude d'abord, par le connecteur de Lumen : les plans des cours (`plan_cours`), puis en entier les quatre à huit leçons qui servent la réponse (`lire_lecons`).
 2. Les textes de l'Église (vatican.va, le Catéchisme) et une source vérifiée pour ce que les leçons ne disent pas, et pour l'actualité (une loi, un document récent du pape).
 3. Ce qui n'est pas sûr s'omet. Rien ne se cite de mémoire : ni une date, ni un numéro de Catéchisme, ni un verset.
+4. Les numéros d'une encyclique sont ceux de vatican.va. Des éditions françaises en ont d'autres : *Quadragesimo anno* 71, 79 et 113 à 120 y deviennent 77, 86 à 88 et 122 à 127, ce qui n'est pas une erreur de l'essai.
 
 Les phrases sont neuves. Une erreur trouvée dans une leçon ne se suit pas : elle se signale à Emmanuel et se corrige dans le cours.
 

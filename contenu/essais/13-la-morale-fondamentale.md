@@ -40,7 +40,7 @@ Il pose seulement une question à cet homme heureux : voudrait-il que cela fini
 
 Au bord d’un puits de Samarie, Jésus parle à une femme qui a eu cinq maris et qui vit avec un sixième homme. Il lui parle d’eau : *« Quiconque boit de cette eau aura de nouveau soif ; mais celui qui boira de l’eau que je lui donnerai n’aura plus jamais soif. L’eau que je lui donnerai deviendra en lui une source jaillissant jusqu’à la vie éternelle. »* **Jean 4:13-14**. Sans lui reprocher d’avoir soif, il lui indique une source.
 
-Cette source est Dieu lui-même. Dieu ne possède pas la bonté comme une qualité reçue, il est la Bonté, et tout ce qui nous attire dans les créatures vient de lui. En lui seul le désir trouve un bien sans limite. Saint Augustin l’a écrit au début de ses Confessions, après avoir longtemps cherché ailleurs : « notre cœur est sans repos tant qu’il ne repose en toi » (cité par le Catéchisme 30).
+Cette source est Dieu lui-même. Dieu ne possède pas la bonté comme une qualité reçue, il est la Bonté, et tout ce qui nous attire dans les créatures vient de lui. En lui seul le désir trouve un bien sans limite. Saint Augustin l’a écrit au début de ses Confessions, après avoir longtemps cherché ailleurs : « notre cœur est sans repos tant qu’il ne se repose en Toi » (cité par le Catéchisme 30).
 
 Le bonheur parfait consiste à voir Dieu face à face et à l’aimer dans cette lumière. L’Église l’appelle la vision béatifique, c’est-à-dire la vision qui rend heureux. Saint Jean la promet : *« nous lui serons semblables, car nous le verrons tel qu’il est »* **1 Jean 3:2**. Aucun effort humain n’y suffit. Un tel bonheur dépasse les forces de toute créature, et Dieu le donne gratuitement (Catéchisme 1722).
 
