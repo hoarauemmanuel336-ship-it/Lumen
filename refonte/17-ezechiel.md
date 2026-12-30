@@ -85,3 +85,53 @@ Corps : 9 717 mots en 8 leçons, 17 446 en 20 leçons (x 1,80). `verifier.py` pa
 
 ## Erreurs trouvées
 Aucune dans les passages lus du cours et du diagramme.
+
+## Relecture
+(Les numéros ci-dessous sont les nouveaux : l'initiation a maintenant dix-neuf leçons. Les parties « Fait », « Longueurs » et « À relire de près » plus haut gardent la numérotation en vingt leçons ; à partir de 14, retirer un.)
+
+### Ma redite, leçon par leçon
+1. Un prêtre, Ézéchiel, est déporté à Babylone en 597 avec un jeune roi et l'élite de Juda. Les exilés vivent libres au bord d'un canal, loin du Temple où Dieu habitait. Ils se croient oubliés, et comptent pourtant sur ce Temple pour rentrer vite.
+2. En 593, il voit venir un orage, quatre vivants à quatre visages, des roues, un trône et une silhouette. C'est la gloire de Dieu, sa présence rendue visible, qu'il décrit avec des « comme ». Si le trône roule jusqu'à Babylone, Dieu n'est pas enfermé au Temple, et il peut aussi le quitter.
+3. Il mange un rouleau de plaintes, doux parce qu'il vient de Dieu. Il devient sentinelle : s'il se tait, il répond du mort ; s'il avertit, l'autre reste libre. Dieu fait sonner l'alarme parce qu'il veut que le méchant vive.
+4. Il assiège une brique, reste couché des mois, mange le pain d'un siège, partage ses cheveux. Tout annonce la ruine, avec un petit reste sauvé. Il porte la faute par signe ; Jésus la portera pour l'enlever.
+5. En vision, il voit quatre cultes d'idoles dans le Temple et le tau sur le front de ceux qui en gémissent. La gloire part par étapes, vers l'est. Babylone brûlera une maison vide, et Dieu est lui-même le sanctuaire des exilés.
+6. Dieu fait vivre une enfant jetée, l'épouse, la couvre de bijoux ; elle le trahit et ses amants la tuent. C'est l'histoire de Jérusalem. Dieu se souvient pourtant, promet une Alliance éternelle, et la honte naît du pardon.
+7. « Les pères ont mangé, les fils ont mal aux dents » : Dieu refuse ce proverbe. Un juste, son fils violent, son petit-fils juste : chacun répond de soi, et chacun peut revenir. Les suites d'une faute passent aux enfants, la culpabilité non, et c'est ainsi que se comprend le péché originel.
+8. Samarie puis Jérusalem se donnent aux empires et en meurent. C'est un adultère parce que Juda est lié à Dieu. La coupe qu'elles ont méritée, Jésus l'accepte à Gethsémani.
+9. Sa femme meurt et il ne prend pas le deuil : les exilés perdront ainsi le Temple. La ville tombe en 587, un rescapé l'annonce, le prophète retrouve la parole. Le livre tourne autour de cette nouvelle.
+10. Tyr est un navire qui sombre, l'Égypte un roseau qui casse. Dieu juge l'orgueil partout. Il a commencé par son propre peuple, donc ce n'est pas une revanche.
+11. « Vous saurez que je suis le Seigneur » vient de la sortie d'Égypte : Dieu se fait connaître par ses actes. Israël a abîmé son nom ; Dieu le relève en sauvant Israël. C'est ce que demande le Notre Père.
+12. Les chefs ont mangé le troupeau ; Dieu vient lui-même le chercher et promet aussi un nouveau David. Jésus, Dieu et fils de David, est ce seul berger, et il donne sa vie. Les pasteurs de l'Église gardent un troupeau qui n'est pas à eux.
+13. Rentrer avec le même cœur ne servirait à rien. Dieu promet l'eau, un cœur de chair, son Esprit ; il agit le premier et l'homme répond. L'Église y reconnaît le baptême, la nuit de Pâques.
+14. Des os secs se rassemblent, puis le souffle les fait vivre. Ce sont les exilés, que Dieu ramènera et réunira. La page prépare la foi en la résurrection sans l'enseigner encore directement.
+15. Gog attaque un peuple sans remparts, et Dieu le brise seul. Le récit répond à la peur de tout reperdre. Il ne donne ni date ni carte.
+16. Un guide mesure un Temple neuf, la gloire y revient par l'est, pour toujours. Le pays est partagé à égalité, et la ville s'appelle « Le Seigneur est là ». Ce plan est une promesse, et le vrai Temple est le Christ.
+17. Un filet d'eau sorti du Temple devient un fleuve et fait revivre la mer Morte. Jean le reconnaît dans l'eau sortie du côté de Jésus. L'Église le chante au temps de Pâques.
+18. La dernière ville de la Bible ressemble à celle d'Ézéchiel, mais sans sanctuaire, parce que Dieu y est partout. C'est l'épouse enfin fidèle. Cela a commencé, et n'est pas achevé.
+19. Les quatre vivants sont devenus les signes des quatre évangélistes, d'après le début de chaque évangile. Ils disent aussi le Christ.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **Découpage** : les anciennes 12 et 13 posaient une question et y répondaient, chacune de son côté. Elles n'en font plus qu'une, « Le berger que Dieu promet » : les mauvais bergers, « Me voici », deux bergers ou un seul, la réponse de Jésus, ce qu'il ajoute, puis la mesure des pasteurs. Pierre y arrive après Jésus. L'exercice « Compter les nouveautés » est passé dans « Comprendre un scandale ». C'est la plus longue leçon (environ 1 540 mots). Introduction, prérequis, liens et bilan renumérotés.
+- Laissées séparées, après examen : 6 et 8 (deux récits, l'un finit sur la promesse, l'autre sur la coupe, et la politique des alliances est une autre question) ; 14 et 15 ; 18 et 19 (la dernière ville, les symboles des évangélistes : deux vraies questions).
+- Leçon 1 : le corrigé demandait pourquoi compter sur le Temple était une erreur, et la leçon ne l'enseignait pas. Ajouté : l'avertissement de Dieu à Salomon (1 Rois 9:6-7).
+- Leçon 3 : le prophète rendu muet arrivait après l'application au croyant d'aujourd'hui, sans lien. L'épisode suit maintenant la charge de sentinelle.
+- Leçon 5 : « Tant que Dieu y demeure, rien ne peut arriver à sa maison » n'était ni dans le cours ni dans la Bible : remplacé. « Une chose a pu leur échapper » prêtait une pensée aux anciens : retiré. « Pendant ce temps » : en Ézéchiel 9:3, la gloire se lève au moment du marquage.
+- Leçon 6 : Vatican II et saint Paul présentés.
+- Leçon 7 : « Un nouveau-né n'est coupable de rien » pouvait faire croire qu'il naît sans péché originel : « n'a commis aucune faute », et le baptême « efface ce péché » (n. 405, que l'ancienne version disait et qui s'était perdu). Le Catéchisme est présenté à son premier emploi.
+- Leçon 9 : « Pendant six ans » était faux à l'ouverture du siège (593 à janvier 588) : « Depuis plus de quatre ans ». Mot clé « Restauration » retiré, la leçon ne l'employait pas.
+- Leçon 14 : l'Alliance éternelle d'Ézéchiel 37:26, que l'ancienne donnait, est revenue.
+- Leçon 16 : la gloire qui « traverse les cours » et la porte « que l'on ferme » n'étaient pas dans le texte (43:4-5 ; 44:1-2). « Restés fidèles » précisé (44:10-15).
+- Humaniser : tours répétés (« un détail… », « regardez… », annonces avant l'idée) allégés. La prose était bonne, je l'ai peu touchée.
+
+### Points « À relire de près », tranchés
+- 1 : pensée des exilés et âge de trente ans, conformes au cours, gardés. 5 : « À force de vivre comme s'il était parti, ils l'ont fait partir » s'appuie sur Ézéchiel 8:6, gardé. 6 : ordre pardon puis honte, conforme à 16:60-63. 13 : grâce et liberté justes, avec la limite de l'image. 17 : mille coudées, environ un demi-kilomètre, juste. 16 : l'ordre des tribus reste au diagramme.
+- Les cas imaginés sont annoncés comme tels ou se comprennent comme des comparaisons.
+
+### Ce que j'ai vérifié
+L'ancienne version et le diagramme lus en entier ; dans la Chérubin, les chapitres racontés, sauf la fin des versets coupée par l'outil pour quelques-uns ; dans le cours 17/08, les passages qui portent les faits nouveaux, cherchés un à un, et non le cours entier. Pas de recherche internet. N'ont pas de source dans le cours : la distance de la mer Morte (« une trentaine de kilomètres ») et l'an 95.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée dans ce que j'ai lu.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus exigeantes restent la 7 (la dernière partie, sur le péché originel, demande une seconde lecture) et la 11 (cinq étapes autour du Nom). La 12 est longue, mais elle suit une seule question. Rapport final : 19 leçons, x 1,80.
