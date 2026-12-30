@@ -92,7 +92,7 @@ Quinze leçons, gardées. J'ai pesé les réunions 5 et 6, 7 et 8, 9 et 10, 14 e
 - Assentiment (01, l. 779), malade et mort donnée (02, l. 1093 et 1120), tri de 1984 et 1986, autorité mondiale (06, l. 849), abstention (08, l. 592) : conformes.
 - Organisation des nations : le principe et sa forme sont bien deux choses (03, l. 886 à 888, et le diagramme). La nouvelle leçon a raison. L'ancienne version de l'initiation disait que l'Église « n'en fait pas un principe » : inexact.
 - Fable des arbres : le cours l'applique lui-même au désintérêt (08, l. 449 et 490). Gardée.
-- Vérifié de mémoire seulement, le cours donnant l'année sans le mois : Kolbe en « juillet » 1941.
+- Kolbe en « juillet » 1941 : le cours ne donne que l'année ; le musée d'Auschwitz (auschwitz.org) donne le 29 juillet 1941. Exact.
 
 ### Erreurs dans les cours ou le diagramme
 Aucune trouvée dans les passages consultés. Le diagramme a été lu en entier ; les cours, par recherche des faits nouveaux et des points de doctrine, non d'un bout à l'autre.
