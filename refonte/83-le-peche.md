@@ -115,8 +115,9 @@ Numéros définitifs : 24 leçons. 1 à 15 inchangées ; 16 réunit les ancienne
 - Bilan : numéros refaits, et complétés par les leçons dont les corrigés se servent.
 
 ### « À relire de près », tranché
-- Leçon 2, le trésor perdu : gardé, la définition le corrige aussitôt. Leçon 7, Luther, Calvin et Trente : conforme au cours 83/03. Leçon 10, le démon : juste, et la liberté est sauve. Leçon 15, Sodome : l'acte et la personne sont bien distingués. Leçon 17, Las Casas : conforme au cours 83/06 (1511, 1514, 1542) ; l'avis de 1516 et son repentir viennent de l'ancienne version, je ne les ai pas revérifiés. Leçon 23, Judas : exact, et l'encadré sur les pensées de mort reste. Leçon 24, indulgences : suffisant ici. La mort de l'enfant de David : je suis d'accord pour la laisser au cours.
+- Leçon 2, le trésor perdu : gardé, la définition le corrige aussitôt. Leçon 7, Luther, Calvin et Trente : conforme au cours 83/03. Leçon 10, le démon : juste, et la liberté est sauve. Leçon 15, Sodome : l'acte et la personne sont bien distingués. Leçon 17, Las Casas : conforme au cours 83/06 (1511, 1514, 1542) ; l'avis de 1516 et son repentir se lisent dans le cours 101/10.txt, ligne 1433. Leçon 23, Judas : exact, et l'encadré sur les pensées de mort reste. Leçon 24, indulgences : suffisant ici. La mort de l'enfant de David : je suis d'accord pour la laisser au cours.
 - Cas imaginés : tous annoncés comme tels.
+- Humaniser, passée en dernier : la prose sonnait déjà juste, seules quelques phrases des leçons réunies ont bougé.
 
 ### Erreurs dans le cours ou le diagramme
 Aucune relevée dans les passages que j'ai comparés.
