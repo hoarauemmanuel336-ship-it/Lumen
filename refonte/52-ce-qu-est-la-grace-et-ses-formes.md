@@ -51,3 +51,58 @@ Corps : 11 534 mots avant, 19 138 après (x 1,66). Leçons : 6 avant, 15 après 
 ## Erreurs trouvées
 - COURS : aucune. L'écart de degré signalé dans `ancrage/` (`cours/52/04.txt`, ligne 737) est déjà corrigé.
 - DIAGRAMME : `diagrammes/52-ce-qu-est-la-grace-et-ses-formes.txt`, ligne 382, carte sur la conversion du pécheur. Texte : « Selon l’enseignement commun, Dieu donne au pécheur croyant au moins la grâce de prier, et il n’abandonne entièrement aucun endurci en cette vie. » Correction : « Selon l’enseignement le plus commun des théologiens, Dieu donne au pécheur croyant au moins la grâce de prier, et il n’abandonne entièrement aucun endurci en cette vie. » Preuve : `cours/52/04.txt`, ligne 737, et le tableau de la même leçon (« Le pécheur endurci […] Enseignement le plus commun des théologiens »).
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. Des ouvriers reçoivent plus que leur dû : la grâce se donne de la même façon. Le mot dit la faveur de Dieu, le don, puis le merci, comme on le voit chez Marie. Personne ne peut la réclamer, car elle fait vivre de la vie de Dieu ; le mérite vient après elle et par elle.
+2. Bartimée retrouve la vue : une chose de ce monde, donnée d'une manière divine. La grâce donne une part à la vie de Dieu, et l'homme reste un homme, comme le fer reste du fer dans le feu. Trop grande pour être sentie, elle se connaît par la foi.
+3. Dieu promet de changer le cœur de pierre et de venir y habiter. Son amour crée le bien qu'il aime ; le soleil entre et la vitre s'éclaire. Luther plaçait notre justice hors de nous, Trente enseigne que Dieu nous rend vraiment justes.
+4. Nous ressemblons au voyageur dépouillé et blessé : la grâce perdue, les forces en désordre, la liberté toujours là. Luther et Calvin disaient « corrompu », l'Église dit « blessé ». Le Christ s'arrête et soigne, toute la vie.
+5. Même sans péché, il aurait fallu la grâce, comme aux anges, car la vie de Dieu dépasse toute nature. Le même don guérit et élève. Il ne retire rien d'humain : Simon reste Simon.
+6. L'homme a soif de Dieu, et cette soif ne lui donne aucun droit, pas plus que le besoin d'un ami. Deux erreurs : la grâce plaquée, la grâce due. Les théologiens discutent encore de l'explication.
+7. Le nouveau-né baptisé a reçu une vie qui demeure. Pour chaque acte, Dieu donne une aide qui passe. Le charisme est donné pour les autres, comme la lettre du facteur, et ne prouve pas la sainteté.
+8. La grâce fait de nous des enfants adoptés qui reçoivent une vraie vie, des héritiers de Dieu lui-même, des amis, des temples. Avec elle viennent la foi, l'espérance, la charité, d'autres vertus et les dons de l'Esprit.
+9. La grâce est semée au baptême, ou par le désir du baptême. Elle grandit par les sacrements, le bien fait avec charité et la prière. Le ciel est l'épi de cette graine, et chacun y est comblé.
+10. On perd la grâce en partant, par le péché mortel et ses trois conditions. La foi peut rester, et Dieu appelle. Le père court : la confession rend tout, et le regret par amour déjà avant elle.
+11. Le sarment coupé ne porte pas de fruit : sans la grâce, aucun pas vers le salut, pas même le premier. L'homme qui ne croit pas peut faire de vrais biens. Pélage n'y voyait qu'une aide du dehors.
+12. Les premiers pas de l'enfant sont tout entiers les siens et tout entiers dus à sa mère. Dieu, qui a fait la volonté, lui donne de vouloir sans la forcer. Les noms de la grâce actuelle répondent à quatre questions.
+13. Jésus regarde Pierre pendant qu'il renie : Dieu fait le premier geste. Il veut sauver tous les hommes ; Pharaon s'est fermé lui-même. On prie pour les autres, comme Monique, et pour sa propre fin.
+14. Un oui et un non condamnaient Jeanne. On ne peut pas savoir de foi que l'on est en grâce, puisque la conscience peut se tromper ; des signes suffisent pour vivre et communier en paix.
+15. L'ancre est accrochée en Dieu, et non à bord. L'espérance passe entre la présomption et le désespoir. Le scrupule est une souffrance que l'on soigne.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « Évangile » et « Nouveau Testament » employés sans un mot d'explication : ajouté.
+- 2 : « L'Église enseigne que la grâce est le plus grand des deux dons » : le cours (52/01, ligne 265) le dit en théologien. Devenu « La théologie la tient pour ». Le miracle donnait « une chose humaine », ce qui ne vaut pas pour tout miracle : « une chose de notre monde ».
+- 3 : l'accord de 1999 affirmait « l'essentiel » ; le cours (52/01, ligne 209) dit « ce point fondamental ». Repris ainsi.
+- 4 : le baptême arrivait dans la définition de la concupiscence sans avoir été présenté. Une phrase le présente, et mène de « dépouillé » à « blessé ».
+- 5 : « Paul » et « Jeanne », personnages d'un exercice, se confondaient avec saint Paul et Jeanne d'Arc : Julien et Claire.
+- 7 et 9 : la grâce sacramentelle était nommée deux leçons avant que le mot sacrement soit expliqué. Elle passe en leçon 9, juste après la définition. Le règne de Dieu est expliqué dans les deux leçons ; « au dernier jour » devient « au jour du jugement ».
+- 8 : prudence, justice, force étaient nommées sans être expliquées : quelques mots pour chacune. La conclusion disait « donc enfants de Dieu » sans la nuance de l'ouverture : « en un premier sens ».
+- 9 : « communier » expliqué.
+- 10 : la marque du baptême, sans explication, en a une.
+- 11 : la Loi, la Gaule, et l'origine de Pélage : « îles Britanniques », comme le cours 52/07, ligne 21 (saint Jérôme le disait d'Irlande). La phrase de Vatican II lui est attribuée ; la première moitié n'est pas dans *Gaudium et spes* 22.
+- 12 : la dernière phrase du corrigé « La marionnette » se comprenait mal : récrite.
+- 13 : on ne savait pas que Pierre est le Simon de la leçon 5 : dit. 15 : Calvin rappelé.
+- Bilan : « libre arbitre », jamais enseigné, devient « liberté » ; la leçon 11, dont le corrigé se sert, ajoutée au troisième exercice.
+- Skill humaniser passée sur l'ensemble : deux passages hachés repris (l'héritage, leçon 8 ; l'incertitude et la fermeté, leçon 15).
+
+### Le découpage
+Quinze leçons, gardées. Les paires 2 et 3, 5 et 6, 14 et 15 ont été pesées : chacune porte deux vraies questions (que reçoit-on, et en est-on changé ? pourquoi la grâce sans péché, et Dieu la doit-il ? puis-je savoir, et sur quoi m'appuyer ?), et réunies elles feraient des leçons de 2 000 à 2 800 mots. Les cinq groupes annoncés dans l'introduction (3, 3, 4, 3, 2) font voir le chemin.
+
+### Points « À relire de près »
+- Images et cas imaginés : ils servent leur idée et ne sont attribués à personne. Gardés.
+- Le fils prodigue et le regret imparfait : le cours 52/08, ligne 676, fait lui-même ce rapprochement. Réglé.
+- Thérèse enfant inquiète de l'inégalité au ciel : confirmé par l'*Histoire d'une âme*, chapitre II (texte du Projet Gutenberg, n° 16772). Réglé.
+- Pharaon : la leçon n'affirme rien que l'Exode contredise (5:2, 8:4-11, 9:12 relus). Gardé.
+- Degrés d'autorité (leçon 13) : conformes au cours 52/04.
+- Simon au « tempérament vif » : cours 52/02, ligne 50.
+
+### Rien d'important perdu
+Comparée à l'ancienne version, au diagramme et aux corrections de `ancrage/` : tout y est. Ce qui reste au cours complet est du vocabulaire d'école.
+
+COURS : aucune erreur nouvelle.
+DIAGRAMME : la seule erreur est celle déjà notée plus haut (« enseignement commun » pour le pécheur endurci, au lieu de « le plus commun »).
+
+### Jugement
+Un débutant peut redire les quinze leçons. Deux restent plus exigeantes : la 6, parce que la difficulté est dans le sujet même (la dernière partie, sur la « nature pure », se redit moins bien que le reste, sans gêner la suite), et la 12, dont les huit noms de la grâce ne se retiendront pas d'une seule lecture ; l'idée centrale, elle, se redit facilement grâce aux premiers pas de l'enfant.
