@@ -89,3 +89,86 @@ Leçons 14 -> 44 ; corps 20516 -> 35140 mots environ (x 1,71). Leçons de 570 à
 
 ## Erreurs trouvées
 Aucune relevée dans les cours 10/05 à 10/09 ni dans le diagramme.
+
+## Relecture
+Lue une fois en entier comme un débutant, puis comparée à l'ancienne version et au diagramme, lus en entier, et aux cours 10/05 à 10/09 par recherches ciblées (je ne les ai pas lus d'un bout à l'autre).
+
+### Découpage : 44 leçons deviennent 37
+Les numéros des parties « Fait » et « À relire de près » ci-dessus sont ceux d'avant la relecture. Sept paires portaient une seule question ou une seule rencontre et sont réunies, texte gardé et raccords écrits :
+- 20 + 21 → **20**, Averroès et Maïmonide : le philosophe et le livre saint se heurtent, que faire ?
+- 22 + 23 → **21**, la nature : chercher ses causes éloigne-t-il de Dieu ?
+- 25 + 26 → **23**, le métier de Thomas et ses deux sommes.
+- 31 + 32 → **28**, Bonaventure, du brin d'herbe aux six degrés.
+- 34 + 35 → **30**, Duns Scot, l'individu et la liberté.
+- 38 + 39 → **33**, Ockham : le rasoir vient maintenant avant le nominalisme, qu'il aide à comprendre.
+- 40 + 41 → **34**, Dieu veut-il sans raison ? La croix, puis le meurtre et Abraham : la même réponse, la sagesse de Dieu.
+Autres numéros : 1 à 19 inchangés ; 24 → 22, 27 → 24, 28 → 25, 29 → 26, 30 → 27, 33 → 29, 36 → 31, 37 → 32, 42 → 35, 43 → 36, 44 → 37. Introduction, prérequis et bilan accordés.
+Gardées à part, parce qu'elles portent deux vraies questions : 7 et 8 (Augustin), 12 et 13 (Anselme), 26 et 27 (la crise, puis 1277), 35 et 37 (la séparation, puis le chemin entier).
+
+### Ce que je sais redire de chaque leçon
+1. Paul part de l'autel au dieu inconnu et d'un poète grec, et on l'écoute. On rit quand il annonce un mort ressuscité, ce qu'aucun raisonnement ne donne. Aux Colossiens, il vise une sagesse qui remplace le Christ.
+2. Justin essaie les écoles, puis un vieillard lui parle des prophètes ; il garde son manteau. Socrate vivait selon la raison, et la raison en l'homme vient du Verbe. Il n'avait que la graine.
+3. Tertullien refuse que Platon juge l'Évangile. On prend l'or d'Égypte, on laisse les idoles. Basile fait lire Homère comme l'abeille va aux fleurs.
+4. Le stoïcien voit une raison qui conduit tout, l'épicurien des atomes. On garde la providence et la loi naturelle, on refuse le destin. L'homme est un petit monde, et un seul être.
+5. Sous le récit, Philon lit l'histoire de l'âme. Le plan du monde est dans la pensée de Dieu, comme la ville dans la tête de l'architecte. Pour Jean, le Verbe est Dieu et s'est fait homme.
+6. Arius accepte tous les versets et en change le sens : il faut un mot qu'il ne puisse pas tourner. Une ousia, trois hypostases. « Quoi ? » et « qui ? » font deux questions.
+7. Les manichéens promettaient des preuves, les sceptiques n'en voyaient aucune. Si je me trompe, j'existe. Je comprends assez pour croire, puis je crois pour mieux comprendre.
+8. Le mal est un trou dans la barque : un manque dans une chose bonne. Sept et cinq font douze dans une lumière qui vient de Dieu. On va où l'on aime.
+9. Boèce perd tout, et la Philosophie lui montre que la Fortune reprend ce qu'elle prête. Dieu voit demain comme je vois un passant : il ne le pousse pas. Il a sauvé la logique d'Aristote.
+10. L'empereur ferme une école, Philopon écrit un livre. On ne vient pas à bout d'une infinité de jours. Dépendre de la lampe et avoir commencé sont deux choses.
+11. Dieu invisible se voit dans ses œuvres, comme la lumière sur les objets. Érigène va trop loin en faisant de Dieu l'essence des choses. Une prière suppose que l'on soit deux.
+12. Des moines qui croient veulent des raisons, parce qu'ils aiment. Dieu est ce dont on ne peut rien penser de plus grand, donc il existe. Thomas répond : d'une idée, on ne tire qu'une idée.
+13. L'homme doit réparer et ne le peut pas ; Dieu le peut et ne le doit pas. Il faut quelqu'un qui soit les deux. Cela éclaire la foi, cela ne la remplace pas.
+14. À Saint-Victor, on étudie et on prie. Le troisième œil est éteint, la foi le remplace. L'amour parfait s'ouvre à un troisième, mais c'est Dieu qui nous a dit qu'il est Trinité.
+15. Abélard met face à face des Pères qui se contredisent, et donne des règles pour les accorder. On loue le cœur des sages-femmes, pas leur mensonge. L'Église a refusé des phrases et gardé la méthode.
+16. Lombard range tout en un manuel. Dans une dispute, l'adversaire parle d'abord. Chez Thomas, sa pensée est dans la réponse, jamais dans les objections.
+17. « Homme » : un bruit, une chose unique en tous, ou une idée tirée de ce que chacun est vraiment. Si rien n'est commun, trois Personnes font trois dieux.
+18. Aristote passe par la Syrie, Bagdad et Tolède. Il éblouit et inquiète, on l'interdit. Albert apprend à le trier.
+19. Je peux décrire le phénix sans savoir s'il existe. Dans une file où chacun a emprunté le livre, il faut que quelqu'un l'ait possédé. Ce quelqu'un est Dieu.
+20. Une vérité ne contredit pas une vérité, dit Averroès. Mais si une seule intelligence pense pour tous, il ne reste rien de moi. Maïmonide apprend à lire « la main de Dieu », et Thomas ajoute que « bon » n'est pas une image.
+21. Dieu et la nature ne tirent pas le même char : la page est toute de la plume et toute de la main. On cherche donc des angles, on fait des essais, on tend du fer à l'autruche. Le monde se comprend, et il n'est pas Dieu.
+22. Sa famille le voulait abbé, il veut mendier et étudier. On l'enferme un an. À la fin, ses livres lui semblent de la paille, qui porte le grain.
+23. Il enseigne la Bible, et le sens littéral porte les autres. Avec qui n'ouvre pas la Bible, on part de la raison. Le Christ vient en dernier parce qu'il est le chemin.
+24. J'ai vu la pluie, ou un ami me l'a dit : la raison et la foi. Elles viennent du même Dieu. La grâce ne remplace pas ce que nous sommes.
+25. Il retouche ce qu'il emprunte. La graine est un arbre en puissance. Exister est reçu à chaque instant, comme une chanson tant qu'on la chante.
+26. « Je conclus ceci et je crois le contraire » : alors on croit une chose fausse, ou la preuve est mauvaise. Si un autre pensait en moi, je serais un mur que l'on voit.
+27. Un évêque pressé condamne trop large. Thomas est ensuite déclaré saint, puis docteur. On peut discuter ses thèses.
+28. Le monde est une lettre dont nous avons oublié la langue. On monte en regardant dehors, en soi, au-dessus de soi. Au bout, on aime plus loin qu'on ne comprend.
+29. Tous deux croient que le monde a commencé ; l'un pense qu'on peut le prouver, l'autre non. La planche se juge à la règle. Trop d'eau change le vin en eau.
+30. Deux pièces semblables sont deux, et chacune est celle-ci. On ne peut pas refuser que deux et deux fassent quatre, on peut refuser une promenade. On aime son avantage, et l'on peut aimer ce qui est juste.
+31. Celui qu'on retient au bord du fossé est sauvé, et mieux que l'autre. C'est un dogme. Que le Fils serait venu sans le péché est une opinion.
+32. « Être » se dit de Dieu et de la pierre, au même sens ou presque. L'un des deux professeurs se trompe, mais pas sur la foi.
+33. Ockham fuit le pape, et c'est cela qu'on punit. La batterie suffit, pas besoin de lutin ; et pas besoin d'une nature commune, dit-il. Mais pourquoi « homme » ne convient-il pas au chien ?
+34. Dieu pouvait nous sauver autrement. Ockham s'arrête là, Thomas demande pourquoi la croix. De même pour le meurtre : Dieu ne fabrique pas le bien, il est le bien.
+35. Si l'on n'appelle preuve que ce qui est clair comme un triangle, on ne prouve presque plus rien de Dieu. La foi reste, muette devant l'ami qui interroge. L'Église distingue et ne sépare pas.
+36. Biel demande de nager seul jusqu'à la rive. Luther n'y arrive pas, et il a raison contre Biel. Puis il dit que l'homme ne peut plus que pécher, et c'est trop.
+37. On ne juge pas un homme sur ce que d'autres ont pensé trois siècles après. Une sagesse, une recherche, deux lumières, deux chemins. La raison prépare, éclaire et défend ; elle ne donne pas la foi.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 9 : « Il le voit parce que je le choisis » (texte et corrigé) faisait dépendre la connaissance de Dieu de nos actes. Boèce dit l'inverse, <i>Consolation</i> V, prose 6 (vérifié, traduction de H. R. James) : elle vient de la simplicité de Dieu et ne contraint rien. Le regard de Dieu voit maintenant mon choix comme un choix libre.
+- 36 : l'image de la main tendue laissait croire que Dieu tend la main et que l'homme fait le reste. Le texte dit que Dieu met lui-même l'homme en mouvement.
+- 34 : « L'un s'arrête là. L'autre continue » : on ne savait pas lequel. Nommés.
+- 24 : remis, ce que disait l'ancienne version : une même vérité est sue par l'un et crue par l'autre.
+- 20 : la question de droit « arrivait devant un juge » ; selon le cours 10/06, c'est Averroès qui la pose.
+- 30 : l'expérience « deux et deux font quatre » était donnée comme une expérience de Scot ; elle s'adresse maintenant au lecteur.
+- 33 : l'eccéité « ne sert à rien » : selon le cours 10/09, Ockham la juge inutile et incohérente. Les deux sont dits.
+- 22 : la convocation au concile de Lyon est du début de 1274, avant la mort de Thomas, et non « trois mois plus tard ».
+- 18 : Tolède semblait reprise au XIIe siècle ; ce sont les traductions qui datent de ce siècle.
+- 14 : Richard « dirige la communauté » : il en est prieur (cours 10/06).
+- 10 : « Philopon est-il un docteur de l'Église ? » : personne ne se le demandait. La question porte sur ce que l'Église a pensé de ses écrits.
+- Mots non expliqués : l'Exode (3), un sacrement (12, et non plus seulement à la 16), Cluny (15). Les indulgences (36), nommées sans suite, sont retirées.
+- Humaniser passée en dernier : quelques fins de leçon qui faisaient de l'effet retirées (28, 32), des phrases hachées reliées (5, 20, 33).
+
+### Points « À relire de près », tranchés
+- Cas imaginés : tous se comprennent comme tels, ou sont annoncés. Gardés.
+- Doctrine : salut de Socrate, personne et nature, péché d'Adam, sages-femmes, grâce et nature, Immaculée Conception, Abraham : conformes à l'ancienne version, avec leurs conditions. Gardés. Deux corrections : prescience (9) et premier pas (36), ci-dessus.
+- Ratisbonne et Gilson (37) : présentés comme des interprétations. Gardés.
+
+### Erreurs dans les cours ou le diagramme
+Aucune relevée dans les passages consultés.
+
+### Mesure
+Corps 20 516 mots avant, 35 100 environ après (1,71 fois). Rien d'important ne manque ; rien d'autre à retirer.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : elles partent d'une scène ou d'un objet, et l'argument y avance pas à pas. Trois restent difficiles, par leur sujet. La 17 (les universaux) aligne quatre réponses, et l'on en retient deux. La 25 (l'être) : on redit la chanson et la graine, moins bien pourquoi l'être est un « acte ». La 32 (Thomas et Scot) porte deux débats très fins, le mot « être » et la distinction formelle ; on retient surtout que l'on peut se contredire sans perdre la foi. La 8 se redit en morceaux, parce qu'elle réunit quatre idées d'Augustin. Les leçons réunies (20, 21, 23, 28, 34) sont plus longues, de 1 370 à 1 540 mots. Trente-sept leçons restent un long parcours, le plus long des initiations refaites : cinq cours et mille ans d'histoire y entrent.

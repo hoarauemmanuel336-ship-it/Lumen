@@ -84,3 +84,67 @@ Corps : 18 219 mots avant, 30 439 après (x 1,67). Leçons : 10 avant, 32 après
 
 ## Erreurs trouvées
 Aucune erreur établie dans le cours complet, le diagramme ou l'ancienne initiation.
+
+## Relecture
+Les numéros sont ceux d'après la relecture (31 leçons). L'initiation entière, son ancienne version et l'ancrage ont été lus ; pour le diagramme, la première partie a été lue en entier, le reste par ses titres et ses étiquettes. Les faits nouveaux ont été cherchés un par un dans les cours, sans relire les cours en entier.
+
+### Ma redite de chaque leçon
+1. Après la Shoah, l'historien juif Jules Isaac demande à Jean XXIII de corriger ce que l'on enseignait sur les juifs. Le texte manque de disparaître, puis s'élargit à toutes les religions. Il est voté le 28 octobre 1965.
+2. Le concile part de ce que les hommes ont en commun et se rapproche peu à peu des juifs. Il ne rejette rien de ce qui est vrai et saint, et il oblige à annoncer le Christ. Le regard a changé, la foi non.
+3. Le vrai que disait Socrate lui venait du Verbe, comme une semence. Chez Corneille, l'Esprit agit avant le baptême, et il y conduit. Admirer n'empêche donc pas d'annoncer.
+4. Tout salut vient du Christ par l'Église. Celui qui l'ignore sans faute peut être sauvé, s'il cherche Dieu et suit sa conscience avec la grâce. On ne dit pas pour autant qu'il l'est.
+5. Hick voulait mettre toutes les religions à égalité autour de Dieu. Mais si Dieu est venu lui-même en Jésus, il est venu pour tous. L'Esprit peut se servir de ce qu'une religion a de bon, sans qu'elle soit une voie de salut.
+6. Le judaïsme s'est rebâti après la chute du Temple autour de l'étude, de la prière et des commandements. David ne croit pas en Jésus parce que la paix n'est pas venue et que Dieu n'est pas un homme. L'Église répond que la paix viendra au retour du Messie.
+7. Nous sommes des rameaux greffés sur l'olivier d'Israël, et la racine nous porte. Dieu n'a pas repris son Alliance, et le Christ reste le Sauveur de tous. Comment il sauve les juifs qui ne croient pas en lui, l'Église le laisse à Dieu.
+8. Des chefs et un gouverneur romain ont fait mourir Jésus, non un peuple ; la foi dit que tous les pécheurs en sont la cause. L'accusation a produit des massacres. Un chrétien ne peut être antisémite.
+9. Mahomet annonce un Dieu unique, doit quitter La Mecque, puis y revient. Le musulman suit le Coran et l'exemple de Mahomet, par cinq actes. Sunnites et chiites se séparent sur le chef.
+10. Il n'y a qu'un Créateur, et musulmans et chrétiens ne le connaissent pas de la même façon. Pour les uns sa Parole est un livre, pour les autres quelqu'un. Voilà pourquoi l'Église ne peut appeler Mahomet prophète.
+11. Le Coran honore Jésus et en fait une créature. L'islam refuse la Trinité pour garder un seul Dieu, et la croix parce que Dieu n'abandonne pas les siens. On répond que Dieu est un en trois Personnes, et qu'il a ressuscité Jésus.
+12. On nomme ceux qui tuent, sans accuser le voisin. À Ratisbonne, Benoît XVI dit que contraindre au nom de Dieu est contraire à Dieu ; après la tempête, des musulmans et des catholiques se parlent davantage.
+13. L'hindou veut cesser de renaître, car même une bonne action le ramène dans la roue. Il a quatre chemins. Au bout, il est un avec l'absolu ou vit auprès d'un Seigneur, selon les écoles.
+14. Les nombreux dieux sont souvent les visages d'un seul, et l'image est reçue comme un hôte. La caste a été combattue par des hindous, et l'Église la juge contraire à la dignité de tous.
+15. La réincarnation paraît juste, mais elle accuse celui qui souffre. Dieu pardonne sans qu'il faille renaître. Mon corps est moi, et il ressuscitera.
+16. Vishnou prend une forme et la quitte, plusieurs fois. Jésus est devenu homme une fois et le reste. L'hindou attend une délivrance, le chrétien un pardon.
+17. Siddhartha voit la vieillesse, la maladie et la mort, et cherche six ans. Il trouve que la soif fait souffrir et qu'elle peut s'éteindre. Ses disciples forment trois familles.
+18. Le bouddhiste ne trouve pas de moi, comme le char n'est que ses pièces, et laisse de côté la question d'un Créateur. Le chrétien renonce à lui-même pour se donner. Sa soif est faite pour Dieu, et il dit merci.
+19. Celui qui médite ne parle à personne, celui qui prie est devant quelqu'un. On peut emprunter une posture. On demande ce que l'on fait, vers quoi cela mène et qui accompagne.
+20. Les peuples d'Afrique connaissent Dieu, qu'ils croient loin, et se tournent vers les ancêtres. Le chrétien garde ce qui est de la culture et réserve le culte à Dieu. Joseph honore son grand-père, prie pour lui et n'en a pas peur.
+21. Confucius enseigne le respect des parents. Les gestes devant les tablettes ont été interdits en 1715 et permis en 1939, parce que leur sens a été jugé autrement. La règle est restée : on n'adore que Dieu.
+22. Le taoïste s'accorde à la Voie comme l'eau, le shintoïste honore les puissances de la nature. Le chrétien admire et remercie le Créateur. Un pays ne doit pas se faire dieu.
+23. Les sikhs adorent un Dieu unique, comptent sur sa grâce et nourrissent tout le monde ; pour eux il ne se fait pas homme. Les jaïns n'ont pas de créateur et ne veulent blesser aucun vivant.
+24. Inès cherchait un accueil, et c'était bon. Une secte se reconnaît à ce qu'elle lui prend : ses proches, ses questions, sa liberté. On garde le lien avec elle.
+25. Pour le Nouvel Âge, Dieu est une énergie et je me sauve seul. Pour le chrétien, Dieu est quelqu'un qui pardonne. Avec une amie, on fait comme Jésus au puits : on écoute sa soif, puis on dit qui il est.
+26. On parle avec les autres croyants parce que Dieu a parlé le premier sans contraindre. Cela se fait en voisins, en servant ensemble, en étudiant, en partageant ce que l'on vit dans la prière.
+27. Le dialogue ne remplace pas l'annonce. L'infirmière témoigne quand on l'interroge. Une foi forcée n'en est pas une ; acheter, tromper ou presser quelqu'un trahit l'Évangile.
+28. Des chrétiens ont tué au nom du Christ, et l'Église en a honte. Mais des régimes sans Dieu ont tué aussi, et Jésus a refusé l'épée. À Assise, on était ensemble pour prier, sans prière commune.
+29. Les religions se contredisent, et celui qui voit tous les sentiers se rejoindre prétend voir le sommet. Les personnes sont égales, pas les doctrines. Dieu permet les religions diverses, il ne les veut pas comme il veut les peuples.
+30. Mélanger défait la foi, puisque la réincarnation rend la croix inutile. Enraciner, c'est faire changer de sens ce que l'on emprunte. Nobili y a réussi, sauf pour la caste.
+31. Devant un geste, on demande à qui il s'adresse, s'il est du culte, ce qu'il suppose, ce qu'il produit et ce qu'en verront les autres. On refuse l'encens sans mépriser l'ami.
+
+### Ce qui m'avait arrêté, et les corrections
+- **Découpage : 31 leçons au lieu de 32.** « Y a-t-il un moi ? » et « Un chemin sans Dieu créateur » portaient une seule question : qu'est-ce qui sépare un bouddhiste et un chrétien ? Elles sont réunies en 18, autour des deux amis devant le coucher de soleil et de trois questions (le moi, le désir, Dieu). Les trois familles bouddhistes passent en 17. La Terre pure vient en 18, là où elle fait exception à l'effort personnel. Introduction, prérequis et bilan suivent.
+- **Non réuni** : taoïsme et shintoïsme (22) avec les sikhs et les jaïns (23), que l'auteur proposait. Quatre religions sans question commune referaient la leçon catalogue dont on est parti. Les autres leçons courtes ont chacune leur question.
+- **Sommaire** : 14 titres changés, ceux des leçons 17 et 18 compris. Plusieurs ne disaient pas de quelle religion ils parlaient (« La Voie et la cascade », « Un avatar de plus ? », « Reconnaître une emprise »). On y lit maintenant le chemin.
+- 3 : on ne savait pas pourquoi un juif n'entrait pas chez un étranger. C'est dit (Actes 10:28).
+- 6 : l'ami David et le roi David se confondaient. Le roi est présenté, et l'attente du Temple rebâti, perdue, est remise.
+- 7 : la raison pour laquelle l'Église n'organise pas de mission envers les juifs était incomplète. Ajouté : ils connaissent déjà le vrai Dieu (cours 02, « Témoigner sans mission organisée »).
+- 8 : la partie « Le retour » avait un titre obscur ; elle s'appelle « Ce que l'Église a corrigé ».
+- 9 : Mahomet a été élevé par son grand-père, puis par son oncle (cours 03, ligne 29).
+- 12 : la mosquée est la mosquée Bleue, et la première lettre des savants musulmans vient dès le mois suivant, avant le voyage en Turquie (cours 03, lignes 1065 et 1067).
+- 15 : la correction de l'ancrage sur Élie, enlevé au ciel et promis par Dieu, avait été perdue ; elle est remise. La conclusion semblait promettre le ciel à tous sans condition, dans une phrase lourde : récrite.
+- 18 : le « secours venu d'en haut » du concile, perdu, est remis.
+- 20 : les accusations de sorcellerie étaient mises au passé ; elles continuent.
+- 25 : l'aveugle-né était supposé connu, alors que le prérequis ne mène pas à la leçon 15 ; il est présenté.
+- Style (humaniser) : quelques passages hachés ou en contraste artificiel, en 3, 18 et 22.
+
+### Points « À relire de près », tranchés
+- 3, 4, 5, 7, 10, 11, 21, 22, 24, 29 : gardés. Les conditions du salut, les degrés d'autorité (2001, 2015, 1986, 2003, Abou Dhabi) et la distinction entre vouloir et permettre y sont.
+- Cas imaginés et comparaisons : gardés, ils sont annoncés ou se voient comme tels.
+- « Habillé comme un pauvre » (26) : gardé, sans source dans les cours ; François avait fait vœu de pauvreté.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons. Trois restent difficiles : la 7, qui enchaîne après l'olivier l'Alliance, l'unique Sauveur, la mission et la lecture juive ; la 5, longue, avec deux tableaux ; la 11, pour la Trinité, qui tient en peu de mots. La 18, la plus longue, se suit grâce à ses trois questions, mais demande de l'attention.
+31 leçons, c'est encore beaucoup, pour un sujet qui parcourt une dizaine de religions.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée dans les passages ouverts.

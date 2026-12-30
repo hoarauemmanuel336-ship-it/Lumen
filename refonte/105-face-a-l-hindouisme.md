@@ -73,3 +73,71 @@ Restent aussi aux cours, comme avant : Hacker et le mot « acosmisme », les sep
 
 ## Erreurs trouvées
 Aucune erreur nouvelle dans les passages des cours lus pour ce travail. Celles déjà relevées sont dans `erreurs-105-face-a-l-hindouisme.md` et `ancrage/105-face-a-l-hindouisme.md`.
+
+## Relecture
+Lue d'abord seule, d'un bout à l'autre, comme un lecteur, puis comparée à l'ancienne version (corps lu en entier), au diagramme (en entier), à `ancrage/`, et aux cours 105/13 à 105/16 par recherches ciblées sur chaque fait nouveau. Les cours n'ont pas été relus en entier.
+
+### Redite de chaque leçon
+1. L'hindouisme s'est formé sans fondateur ni credo. Presque tous partagent les Védas, le karma, les renaissances et l'espoir d'en sortir, mais sur Dieu ils se séparent. On demande donc à chacun ce qu'il croit, lui.
+2. Vivekânanda voulait la paix, mais son sommet est celui d'une école, où le Dieu que l'on aime n'est qu'un échelon. Les religions n'espèrent pas la même chose. On concède, on distingue, on interroge.
+3. L'avatar prend une forme et la quitte, et la liste reste ouverte. Jésus se donne le nom de Dieu, meurt, ressuscite et reste homme. Il n'a donc pas à revenir, et il est venu en un lieu pour tous.
+4. « Le Père et moi, nous sommes un » : les auditeurs prennent des pierres, et Jésus maintient. Il prie un autre que lui et donne sa vie. Le yoga se juge sur ce qu'on y demande de croire.
+5. Notovitch a raconté un manuscrit que personne n'a vu, et un professeur est allé vérifier. Une copie se prouve par la ressemblance, la date et le passage. La foi repose sur un fait.
+6. Je vois passer mes pensées, je ne suis donc pas elles : Shankara en conclut que je suis l'absolu. D'où le sait-on, qui se trompe, que devient l'amour ? Dieu est en tout parce qu'il fait tout exister.
+7. Shankara tient la souffrance pour réelle dans la vie ordinaire, pas au niveau ultime. La goutte n'a plus personne pour se réjouir. Le fer dans le feu reste du fer.
+8. Râmânuja croit en un Dieu bon et en un monde réel, « corps de Dieu », mais les âmes n'ont pas été créées. Madhva fixe leur sort par leur nature. Deux mots séparent : créé, librement.
+9. Le potier a besoin d'argile, Dieu non. Quatre raisons de croire les âmes éternelles reçoivent chacune une réponse. Celui qui dépend de Dieu pour connaître en dépend aussi pour exister.
+10. La formule du guide recouvre des croyances différentes, et les récits se disputent la première place. Deux êtres parfaits ne pourraient pas différer. La vraie question : ce Dieu nous connaît-il ?
+11. Un rite appelle le dieu dans la statue. La statue de la Vierge ne contient personne, comme une photo. L'hostie, elle, est devenue le corps du Christ, par sa parole.
+12. Sans auteur, pas d'erreur, dit une école ; mais sans auteur, personne ne veut rien dire, répond une autre. Luc a enquêté, et Dieu a parlé par lui.
+13. On ne peut pas vérifier qu'un maître est arrivé. S'il est Dieu, rien ne le juge. Le pape sert une parole qu'il a reçue.
+14. Le karma recule sans fin et ne laisse aucun innocent. Les amis de Job raisonnaient ainsi, et Dieu leur donne tort. Une loi ne punit pas, un juge dit la faute.
+15. Passeraient un soi sans histoire et des penchants sans conscience : pas le soldat romain. Les récits sont sincères et ne prouvent pas. Le malfaiteur reçoit le paradis, lui, le jour même.
+16. Un hymne fait naître quatre classes d'un corps, Manu en tire des règles. La faute prouvée par la naissance tourne en rond. Jésus touche le lépreux ; la caste chez des catholiques est un péché.
+17. Arjuna laisse tomber son arc. « L'âme ne meurt pas » excuserait tout meurtrier ; « tu es né guerrier » décide. La foi pose à tous les mêmes conditions.
+18. Le berger, le troupeau, la corde à trois brins. Shiva délivre des âmes qu'il a trouvées. Les cinq gestes du danseur, et le tambour qui ne crée pas de rien.
+19. Le retraité espère être fils dans une autre vie, le bébé l'est au baptême. Mourouga cherche Valli hors du temps, Jésus trouve Zachée à Jéricho.
+20. Le soleil ouvre le lotus prêt, le Christ saisit Saul en pleine colère. On ne pardonne pas à une tache, on pardonne à un fils. Le mal a commencé, il peut finir.
+21. Pour le shivaïte, naître, c'est être attaché. Le Fils naît parce qu'il aime, et meurt dans son humanité. Un maître enseigne ; il fallait nous guérir.
+22. Goa fut une faute, et l'Église l'a dit. Il y avait des chrétiens au Kerala mille ans plus tôt, et le zéro ne se juge pas à son bateau. Soigner, répondre, acheter : trois gestes.
+23. Gandhi voulait que chacun reste dans sa religion, et il passait sa vie à convaincre. Qui a trouvé la vérité doit pouvoir la suivre. L'hindutva n'est pas l'hindouisme : Gandhi en est mort.
+24. Mariamen, Pandialé et Karli protègent, et l'on ne sait pas qui les a fait connaître. Est Dieu celui qui a fait le ciel et la terre. Un Père ne se venge pas.
+25. Offrir une vie, c'est dire « tu es Dieu ». Les sacrifices de la Bible annonçaient celui du Christ, que la messe rend présent. Une pénitence : à qui, pourquoi, dans quelle mesure ?
+26. Jeu, état naturel ou esprit : on ne sait pas, et l'on n'accuse personne. Une parole vraie peut venir d'une mauvaise source. L'Esprit Saint rend l'homme à lui-même.
+27. Le gâteau et la plaque. Ne pas se brûler prouverait trop de dieux à la fois. Un vœu se fait à Dieu et n'oblige que son auteur.
+28. Le coq ne fait pas lever le soleil. La magie veut tenir, la prière demande. Le médecin, l'Église, quelqu'un pour accompagner.
+29. Des baptêmes ont été imposés de fait. La langue et la cuisine sont une culture, le coq offert à Karli un culte. Abraham et Ruth n'ont pas trahi ; on fleurit la tombe.
+30. L'oncle sert les dieux de sa famille, d'autres sont formés ou blessés. On parle de Dieu d'abord. Tout ce que dit l'Église n'a pas le même poids.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Introduction : elle prêtait aux hindous le récit du voyage de Jésus en Inde, que la leçon 5 attribue à un Russe.
+- 3 : Moïse, « le guide d'Israël » : Israël n'était pas expliqué. Il est dit qui il est, en une incise.
+- 7 : l'argument du rêve se suivait mal et finissait sec. Le second réveil est maintenant expliqué avant sa conséquence (cours 105/14, ligne 662).
+- 8 : Madhva « combat Shankara toute sa vie », mort cinq siècles plus tôt : « la doctrine de Shankara ».
+- 9 : « être libre, c'est pouvoir aimer, et donc pouvoir refuser » : inexact comme définition (Dieu et les saints du ciel sont libres). Dit maintenant de l'âme que Dieu crée.
+- 12, 15, 16, 18, 22 : *smriti*, *shruti*, *samsâra*, *varna*, Natarâja et « prosélytisme » étaient des mots clés que la leçon n'employait pas. Ils y sont, avec leur sens.
+- 13 : la leçon s'arrêtait sur le lavement des pieds sans dire pourquoi. Jean 13:14 et une phrase la terminent.
+- 16 : « même si les discriminations n'ont pas disparu », dans l'ancienne version, était perdu.
+- 17 : on ne savait plus de qui était « la nuit de son arrestation ».
+- 20 et bilan : l'âme délivrée était « comme le cuivre débarrassé de son vert-de-gris ». Or la leçon dit que l'*ânava* demeure, sans force, et le cours emploie cette image pour dire qu'on ne les sépare jamais (105/15, ligne 615). Remplacé par la bête délivrée de sa corde ; objectif, essentiel et exercices accordés.
+- 21 : « il fallait que Dieu devienne homme » se lisait comme une nécessité. Il est dit que Dieu aurait pu nous sauver autrement, et que l'on voit pourquoi cela convenait (cours du thème 45).
+- 23 : les maoïstes sont présentés ; une répétition (« sa propre vie. Il a passé sa vie ») retirée.
+- 24 : rien ne disait que Karli est Kâlî, rencontrée aux leçons 1 et 2. « Cette grand-mère » n'avait pas été présentée ; Saint-André est situé.
+- 25 : « ni pour Karli, ni pour personne » laissait croire que le sacrifice à Karli avait eu une raison d'être.
+- 27 : les trois hommes de la fournaise restaient sans suite pour le collègue : deux phrases la donnent.
+- 29 : « il ne prend pas part au culte d'une autre divinité », dans l'ancienne version, n'était plus que dans un corrigé.
+- 30 : le tableau redisait deux phrases que la prose venait de traiter. Il garde les deux autres. La liste des fautes, en fragments, est devenue une prose.
+- Humaniser passée sur l'ensemble : quelques passages hachés reliés (16, 19, 28), deux tournures de mise en scène retirées (9, 14).
+
+### Points « À relire de près », tranchés
+- Doctrine (Trinité, hostie, présence de Dieu en tout, Passion, péché originel et *ânava*, messe, réincarnation) : conforme aux cours et à l'ancienne version, avec les conditions et les degrés d'autorité.
+- Comparaisons ajoutées : justes, chacune éclaire ce qui la précède, gardées.
+- Leçon 29, aucune loi, messe exigée, prénoms refusés : bien dans le cours 105/15, lignes 2166 et 2211.
+- Vérifiés dans les cours : Chicago, le dialogue des 3306 dieux, l'enquête de Hémis et les excuses de Max Müller, Dayânanda, Goa (1510, années 1540, 1560), Valli et l'éléphant, Mariamen, Karli, Staines, Kandhamal, Gandhi et le mot « convertir », 1349.
+- Découpage : trente leçons sont beaucoup. J'ai cherché des réunions (8 et 9, 12 et 13, 19 et 20). Aucune paire ne porte une seule question, et chaque réunion donnerait une leçon de 2 800 à 3 300 mots, contre 1 700 en moyenne. Gardé ; l'introduction range les trente en groupes.
+
+### Erreurs dans le cours ou le diagramme
+Aucune nouvelle. Celle du cours 105/15, ligne 2286 (rites « qui opèrent vraiment »), est déjà dans `ancrage/`.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons. Les plus réussies partent d'une scène et la mènent au bout : 5, 14, 16, 20, 25 à 29. Restent difficiles, par leur sujet : la 7, où l'argument du rêve demande une seconde lecture ; la 8, qui fait connaître deux maîtres puis un tableau de quatre écoles ; la 21, dont la dernière partie range huit questions à la suite, que l'on consulte plus qu'on ne redit. L'ensemble est long et se lira en plusieurs fois.
