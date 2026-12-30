@@ -66,3 +66,59 @@ Corps : 13 603 mots avant, environ 22 200 après (x 1,63). Leçons : 10 avant, 1
 
 ## Erreurs trouvées
 Aucune, dans les cours lus ni dans le diagramme.
+
+## Relecture
+
+**Redite de chaque leçon**
+1. Un pharisien énumère ses mérites, un collecteur d'impôts demande pitié, et c'est lui que Dieu rend juste. Être juste, c'est vivre dans le lien que Dieu attend. L'honnêteté ne rend pas l'amitié perdue, et la Loi montre le mal sans le guérir.
+2. Le péché est un refus d'amour ; le Fils de Dieu, dans un cœur d'homme, aime jusqu'à la mort, et cela répare. Il est la tête d'une humanité nouvelle, comme Adam de l'ancienne. On lui est uni par la foi et le baptême, ou par le désir du baptême.
+3. Luther ne se trouvait jamais assez pur. Il comprend que la justice de Dieu est celle qu'il donne, ce qu'Augustin avait déjà dit. Mais il pense qu'elle reste celle du Christ, mise au compte du croyant, et la rupture vient.
+4. Trente répond à Pélage et aux réformateurs. Quand Dieu parle, la chose arrive : il pardonne et renouvelle à la fois. La justice est dans l'homme comme la chaleur dans le fer, et elle vient du feu.
+5. Le fils voulait être ouvrier, le père lui rend les signes du fils. Dieu adopte en donnant une part de sa vie, et l'homme reste une créature. L'état de grâce ne se mesure pas à ce qu'on ressent.
+6. Zachée cherchait Jésus, et Jésus était venu le chercher. Le désir de Dieu est déjà un appel de Dieu. L'homme peut refuser ; quand il dit oui, c'est lui qui le dit, porté par la grâce.
+7. Hélène croit, craint, espère, commence à aimer, déteste son vol, se décide. La peur réveille et ne suffit pas. Pierre et Judas ont regretté tous deux ; Pierre a espéré.
+8. L'accord du malade est nécessaire et ne paie pas le chirurgien. L'adulte revient librement parce qu'il est parti librement ; le bébé n'a rien à désavouer, et l'Église croit pour lui. Le don est le même.
+9. Paul parle à ceux qui comptent sur la Loi, Jacques à ceux qui parlent sans rien faire. Abraham croit sous les étoiles, puis obéit sur la montagne : c'est la même foi. Les œuvres viennent de la grâce comme le raisin de la vigne.
+10. « Seule » est vrai contre les œuvres faites sans la grâce, faux contre l'espérance, l'amour et le oui de l'homme. Une foi sans amour est vraie et morte. Croire n'est pas être sûr d'être pardonné.
+11. Un nouveau-né est tout à fait vivant et il grandit : la grâce aussi. Elle grandit par les sacrements, la prière et les œuvres, et Dieu donne la croissance. Il commande, et il donne la force à qui la demande.
+12. L'envie repoussée n'est pas un péché ; le péché commence quand la volonté accueille. Les petites fautes blessent l'amour sans l'éteindre, et personne ne les évite toutes. On demande pardon et on avance.
+13. David croit en Dieu et fait tuer un homme : la foi reste, la grâce est perdue. Le regret et la confession la rendent. Le pardon est entier, et il reste à réparer, comme la fenêtre du voisin.
+14. Jeanne ne dit ni oui ni non, elle demande. On est sûr de Dieu, non de soi. On peut perdre la grâce, tenir est un don qui se demande, et personne n'est exclu d'avance.
+15. Le père ne doit la mer que parce qu'il l'a promise. Dieu récompense ainsi ce qu'il a donné, et nos œuvres sont à la fois ses dons et nos mérites. La récompense, c'est lui.
+16. L'acte fait dans la grâce est une graine du ciel. On mérite la croissance, la vie éternelle et plus de gloire ; la première grâce, le relèvement et la persévérance se demandent. Monique obtient par amitié, et Thérèse vient les mains vides.
+17. On a relu les condamnations en demandant si l'autre enseigne encore la thèse visée. Rome a demandé des précisions en 1998, l'Annexe les a données, on a signé en 1999. Aucun canon n'est effacé, et ce n'est pas un dogme.
+18. « Il n'a rien fait », « il a dit oui » : deux accents sur une même foi. Sur la pente au mal, la différence demeure. D'autres Églises ont suivi, et des questions restent ouvertes.
+
+**Ce qui m'avait arrêté, et ce qui est corrigé**
+- 1 : « Christ » arrivait dans la définition sans que l'on sache que c'est Jésus. Une incise.
+- 2 : saint Jean présenté comme apôtre. 3 : « psaume » expliqué.
+- 4 : la foi d'Abraham était citée comme connue, alors qu'il n'est raconté qu'à la leçon 9. Une phrase le présente.
+- 5 : le festin, que la fin de la leçon et le bilan supposent, n'était pas raconté. « Le vieil homme » n'est pas dans la parabole. La définition de l'adoption ouvrait la partie avant l'image qui l'explique : elle vient maintenant après.
+- 6 : « une ville riche où l'on perçoit des péages » et « personne ne lui fait de place » ne sont ni dans Luc ni dans le cours : retirés. Jésus « s'adresse à » Jérusalem (Matthieu 23:37), rien ne dit qu'il la regarde.
+- 7 : le haussement d'épaules des grands prêtres était inventé ; leur réponse seule reste. Une répétition retirée.
+- 8 : le décret de la session V n'est pas « un an plus tôt » mais de juin 1546, sept mois avant. Remis ce que disait l'ancienne version : l'adulte reçoit en plus le pardon de ses fautes personnelles.
+- 9 : « il ne comprend pas » prêtait une pensée à Abraham : le récit n'en dit rien, et le texte le dit. « Isaac redescend avec son père » n'est pas dans Genèse 22:19.
+- 10 : l'espérance avait disparu de ce que « seule » écarte à tort, alors que L'essentiel la nommait : remise, avec le chapitre 7. L'homme qui croit et hait son frère est annoncé comme imaginé. Dans l'exercice, « Thomas » pouvait se confondre avec saint Thomas d'Aquin, cité dans la leçon : il s'appelle Éric.
+- 11 : François d'Assise situé ; « convoiter » dit en mots courants ; la phrase « S'il pensait que c'est impossible » ne laissait pas voir de qui l'on parlait.
+- 12 : la communion rattachée à l'eucharistie.
+- 13 : « Il ne dit rien à personne » retiré (absent du récit). La « seconde planche » venait sans la première : le baptême est nommé. La mort de l'enfant de Bethsabée était dans une parenthèse serrée : dite en clair, avec la précaution du cours (05, « Ce que montre l'Écriture »). L'effet de la foi de David n'est plus affirmé comme un fait du récit.
+- 14 : « son disciple cite » : on ne savait pas quel disciple. Ce sont « ses partisans », comme dans l'ancienne.
+- 15 : le mot « mérite » se lit ailleurs dans la Chérubin, en un autre sens (Néhémie 6:19, Luc 15:19, cité leçon 5) : « dans ce sens » ajouté.
+- 16, 17, 18 : rien à reprendre sur le fond.
+- Humaniser : quelques « vraiment » et phrases d'appui retirés. Ceux qui portent la doctrine (« vraiment juste ») restent.
+
+**Points « À relire de près », tranchés**
+- Cas et images : annoncés comme tels, ou clairement des comparaisons. Gardés.
+- 2 (Dieu aurait pu pardonner autrement), 7 (*Catéchisme*, n. 2282-2283, utile puisque la mort de Judas est racontée), 13, 15 : justes, avec leurs conditions.
+- 14 : date, question, juge, réponse et « la plus dolente du monde » conformes au cours 52, leçon 10. « Pas vingt ans » : juste pour une naissance vers 1412.
+- 17 : la « douche froide », le travail discret des théologiens et la part du cardinal Ratzinger sont dans le cours 07.
+- 18 : « Rome trouvait l'expression trop forte » : juste, sa Réponse la jugeait insuffisante et le cours dit même qu'elle « ne peut pas être employée ».
+- Dix-huit leçons gardées. J'ai pesé 7 et 8, 9 et 10, 17 et 18. La leçon 8 est la plus petite (environ 850 mots), mais elle porte sa propre question, et avec la 7 elle ferait 2 000 mots et neuf parties. Les autres paires dépasseraient 2 400 mots. L'introduction range les leçons en quatre temps, ce qui aide à embrasser le sommaire.
+
+**Contrôle.** Rien d'important perdu par rapport à l'ancienne version ni au diagramme. L'ancienne version, la nouvelle et le diagramme ont été lus en entier ; du cours, le fichier 01 en entier et le début du 02, les autres (03 à 07, 52, 31) par recherche des passages qui portent les faits nouveaux.
+
+**Jugement.** Un débutant peut redire presque toutes les leçons. Trois restent plus exigeantes : la 4 (le tableau des cinq causes), la 10 (la place exacte de l'amour dans la foi) et la 16 (six parties, et la différence entre mériter et demander). Le tableau des sept questions, leçon 18, se consulte plus qu'il ne se redit.
+
+Longueur : au-dessous du double (environ x 1,64) ; je n'ai pas trouvé d'autre trou à combler.
+
+Aucune erreur trouvée dans les cours lus ni dans le diagramme.
