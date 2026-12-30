@@ -2,7 +2,7 @@ import re,subprocess,os
 os.chdir('/home/claude/abreges')
 G=[
 ('1-recit','15-la-royaute',[1,2],'Raconter une histoire','La royauté : Samuel et Saül',
- "La version en ligne commente une histoire qu'elle suppose connue. On y apprend que Samuel « avait été prévenu » sans savoir de quoi, la mort du prêtre Éli n'est pas racontée, et Saül tombe sans qu'on l'ait vu régner.",
+ "La version en ligne commente une histoire qu'elle suppose connue. On y apprend que Dieu a prévenu Samuel, sans savoir de quoi, la mort du prêtre Éli n'est pas racontée, et Saül tombe sans qu'on l'ait vu régner.",
  "Le modèle raconte d'abord, dans l'ordre, en présentant chaque personne et chaque lieu. L'explication vient après la scène. Ce que l'on sait du livre et de ses dates passe à la fin, quand on connaît l'histoire."),
 ('2-texte','17-isaie',[6],'Lire un texte de la Bible','Isaïe : le Serviteur souffrant',
  "La version en ligne explique un poème qu'elle ne fait presque pas lire.",
