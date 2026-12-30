@@ -42,3 +42,44 @@ Corps : 8 607 mots avant, environ 14 000 après (x 1,63). Leçons : 6 avant, 9 a
 
 ## Erreurs trouvées
 Aucune vérifiée, ni dans les cours 65/12 et 65/13 (corps des leçons lu en entier, sans les exercices), ni dans le diagramme.
+
+## Relecture
+
+### Redite, leçon par leçon, sans regarder le texte
+1. Paul et Jésus demandent de prier sans cesse, ce qui semble impossible. Augustin répond que cette prière est un désir de Dieu, qui dure pendant le travail et qui tiédit si on ne le ranime pas. L'Église s'arrête donc à des heures fixes, comme Israël offrait les premiers fruits pour toute la récolte.
+2. Un prêtre seul sous sa lampe prête sa voix à l'Église, et le Christ prie en lui. L'office prolonge la messe dans la journée. Les prêtres et les consacrés en ont la charge, les laïcs y sont invités par leur baptême.
+3. Les Juifs offraient un agneau le matin et un le soir ; les Apôtres gardent ces heures et y attachent la mort et la résurrection de Jésus. Au IVe siècle, les villes prient matin et soir avec l'évêque, les moines disent tous les psaumes. Benoît fixe huit heures et veut qu'on ne préfère rien à l'office.
+4. L'office devient long et latin, le peuple s'éloigne ; des clercs qui voyagent ont besoin d'un seul livre, le bréviaire. On y gagne une prière portée partout, on y perd le chant commun et le vrai moment des heures. Vatican II rend les heures à leur moment, supprime Prime, étale les psaumes sur quatre semaines et invite tout le monde.
+5. Aux Laudes, on demande à Dieu d'ouvrir ses lèvres, on chante une hymne, des psaumes et un cantique, on écoute quelques lignes, on se lève pour le chant de Zacharie. Les demandes viennent ensuite, parce qu'on sait alors à qui l'on parle. C'est la prière du jour qui commence et de la Résurrection.
+6. À 9 heures, midi et 15 heures, dix minutes de prière coupent le travail, en souvenir de l'Esprit Saint, des ténèbres et de la mort de Jésus ; on peut n'en dire qu'une, celle de l'heure où l'on est. L'office des lectures se dit quand on a du calme, parce qu'il sert à lire. La page d'un Père aide à comprendre la Bible, sans en avoir le rang.
+7. Aux Vêpres, on remercie pour la journée et l'on prie pour tous, avec le chant de Marie. Aux Complies, on demande pardon et l'on remet la nuit à Dieu, avec Siméon et un chant à Marie. Le samedi soir est déjà le dimanche.
+8. Un homme crie « pourquoi m'as-tu abandonné ? », et Jésus reprend son psaume sur la croix. On le dit avec lui et pour ceux qui souffrent, même quand on est heureux. L'office retire les pires malédictions ; celles qui restent se disent avec les victimes et contre le mal.
+9. Hélène commence ce soir par les Complies, et s'y tient. Pour les autres offices, elle lit les textes du jour sur aelf.org, ou cherche la semaine de I à IV et ajoute un au numéro du psaume. À plusieurs, sans prêtre, on conclut sans bénir.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 1, exercice 1 : Lucius « trouvait étranges » des moines, une pensée que la source ne donne pas ; remplacée par sa question.
+- Leçon 2 : « Celui qui ne le dit pas ne commet aucune faute » pouvait se lire du prêtre, qui y est tenu ; « le laïc ».
+- Leçon 3, texte et exercice 2 : l'encens était prêté à la soirée de Jérusalem ; ni la leçon ni le cours ne le disent de cet office-là. Il est rendu aux villes en général.
+- Leçon 4 : « Il garde… Il servira » ne disait plus si l'on parlait du pape ou du livre.
+- Leçon 5 : le nom des Laudes semblait venir du Psaume 117 ; il vient des Psaumes 148 à 150 (cours 65/12). Notre Père : Benoît le fait dire par le supérieur, à voix haute, pour que tous entendent la demande de pardon (nuance de l'ancienne version, remise). Le chant de Moïse est celui de « ce samedi », et non de tous.
+- Leçon 6 : une sœur disait « demain très tôt » l'office d'aujourd'hui, ce qui n'est pas possible ; « ce matin, avant les Laudes ».
+- Leçon 7 : le Psaume 141 était donné comme le premier psaume du même samedi que les Laudes de la leçon 5. Or ce samedi est celui de la semaine I, et son soir ouvre le dimanche de la semaine II (Psaumes 119:105-112 et 16). La leçon dit maintenant que les psaumes changent d'une semaine à l'autre et que celui-ci est l'un de ceux du samedi soir.
+- Leçon 8 : le Psaume 22 n'est jamais un psaume du matin (vendredi de la semaine III, au milieu du jour) ; « ce matin » retiré. « L'Église a pris deux décisions » devient « y répond de deux façons », la seconde étant une façon de lire.
+- Leçon 9 : le temps de Noël manquait à la définition du temps ordinaire. L'avertissement sur le Psaume 109 de l'office, qui est le 110 de la Bible et non celui qui maudit, avait été perdu ; il est remis.
+- Bilan, exercice 2 : la leçon 9 ajoutée (c'est elle qui dit que les deux groupes sont un usage des moines).
+
+### Points « À relire de près », tranchés
+- Psaumes du samedi : confirmés dans l'index du psautier de catholic-resources.org et, pour le matin et le soir, dans le tableau de liturgyoffice.org. Laudes du samedi I : Psaumes 119:145-152 et 117, Exode 15. Milieu du jour : Psaume 34. Psaume 141 : premières Vêpres du dimanche I. Philippiens 2 : tous les samedis soir. Les deux pages ont été lues à travers un outil qui résume.
+- Psaumes du dimanche chaque soir aux Complies : déjà dans l'ancienne version, gardé.
+- Refrains du bréviaire (leçon 4) : développement fidèle au cours, gardé.
+- « Dans l'angoisse il prie encore » (leçon 8) : juste, gardé. Le pied que l'on écrase reste sans attribution.
+- Cas imaginés : tous annoncés.
+
+### Découpage et mesure
+Neuf leçons, chacune sur une vraie question ; le sommaire se lit comme un chemin (pourquoi, qui, d'où, la journée, les psaumes, commencer). Rien à réunir. Longueur : environ 1,64 fois l'ancienne, suffisante. La skill humaniser a été passée en dernier sur l'ensemble : peu de retouches, la prose était déjà naturelle.
+
+### Jugement
+Un débutant peut redire les neuf leçons. La plus chargée est la 5 (neuf mots nouveaux), mais le déroulement la porte. Dans la 9, le calcul de la semaine du psautier demande une seconde lecture ; il n'est pas nécessaire pour commencer, puisque les textes du jour se lisent tout prêts en ligne.
+
+### Erreurs dans le cours ou le diagramme
+Aucune relevée dans les passages consultés (cours 65/12 et 65/13, par passages et non en entier ; diagramme lu en entier).
