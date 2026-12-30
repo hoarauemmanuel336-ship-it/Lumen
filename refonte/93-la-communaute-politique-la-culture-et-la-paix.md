@@ -146,11 +146,10 @@ Numéros définitifs : 21 leçons. 1 à 11 gardent leur numéro ; l'ancienne 12,
 - Laissés au cours, en plus de la liste ci-dessus, bien que le diagramme les montre : la Journée mondiale du migrant, l'instruction Erga migrantes, le Conseil pontifical de la culture, le Saint-Siège observateur à l'ONU. L'ancienne version ne les avait pas.
 
 ### Ce que j'ai comparé
-L'ancienne version : le corps des onze leçons, sauf les dernières lignes des leçons 3 et 8, que l'affichage a coupées. Le diagramme en entier. Les cours, par recherche des faits nouveaux et par lecture suivie des passages sur la note de 2002, Quanta cura, la dissuasion, le pardon entre les peuples, la dette écologique et le Beagle ; ils n'ont pas été lus en entier. Dans la Chérubin, les scènes de Samuel, de Naboth, de Babel, de Lazare et de la gifle ; tous les versets cités sont contrôlés par le vérificateur.
+L'ancienne version : le corps des onze leçons, sans ses exercices ni son bilan. Le diagramme en entier. Les cours, par recherche des faits nouveaux et par lecture suivie des passages sur la note de 2002, Quanta cura, la dissuasion, le pardon entre les peuples, la dette écologique et le Beagle ; ils n'ont pas été lus en entier. Dans la Chérubin, les scènes de Samuel, de Naboth, de Babel, de Lazare et de la gifle ; tous les versets cités sont contrôlés par le vérificateur.
 
 ### Erreurs dans le cours ou le diagramme
-Aucune nouvelle dans ce que j'ai comparé. Celle déjà notée reste à corriger :
-DIAGRAMME : « Jean-Paul II a parlé d'écologie humaine en 1991 (Centesimus annus 38) […] et voyait dans la famille la première structure de cette écologie » : la phrase sur la famille est au n. 39. Le texte extrait du diagramme que j'ai lu porte déjà ce n. 39 : à vérifier dans le fichier en ligne avant d'y toucher.
+Aucune nouvelle dans ce que j'ai comparé. Celle que rappelle « Erreurs trouvées » (la famille et Centesimus annus 39) est déjà corrigée dans le texte extrait du diagramme que j'ai lu.
 
 ### Jugement
 Un débutant peut redire presque toutes les leçons, parce que chacune s'appuie sur une scène ou un cas suivi. Trois demandent plus d'effort. La 8 : on redit l'histoire, plus difficilement ce qui demeure et ce qui change. La 5 : la loi de 1905 et les papes successifs font beaucoup de dates. La 11 est la plus longue et mène de Babel à l'ONU ; on la redit en deux temps. Vingt et une leçons restent beaucoup ; s'il fallait encore réunir, ce serait 12 et 13.
