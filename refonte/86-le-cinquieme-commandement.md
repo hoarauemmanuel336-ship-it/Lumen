@@ -62,3 +62,48 @@ Sous le double : l'ancienne version portait déjà beaucoup de points, et la pla
 
 ## Erreurs trouvées
 Aucune erreur de fond dans ce que j'ai lu. Je n'ai pas lu les neuf cours en entier : le plan complet, et les leçons qui touchent aux sujets traités ; du diagramme, la plus grande partie.
+
+## Relecture
+**Ma redite de chaque leçon**
+1. Caïn, jaloux, tue Abel ; Dieu entend la victime, punit Caïn et protège sa vie. À Noé, il dit pourquoi : l'homme est à son image. La vie est « sacrée » parce qu'elle vient de Dieu et va vers lui ; on peut la donner, puisqu'elle n'est pas le plus grand bien.
+2. Au Sinaï, le commandement interdit le meurtre. Jésus le conduit au cœur : la colère peut être juste, la haine veut le mal, la vengeance le rend. Aimer et pardonner sont des actes de la volonté, qui laissent sa place à la justice.
+3. Naboth est innocent parce qu'il n'attaque personne. La règle : ne jamais tuer directement et volontairement un être humain innocent, même pour sauver une ville. L'acte se juge à ce qu'il est, la personne à ce qu'elle savait et à sa liberté.
+4. Les conditions où vit Jeanne peuvent être indignes d'elle ; elle ne perd pas sa dignité. L'homme endormi montre qu'il suffit d'être humain. Une société peut s'habituer à mesurer les gens à ce qu'ils coûtent.
+5. Le bûcheron n'a rien à se reprocher, le chasseur si. Prévoir, pouvoir, devoir : trois oui, et l'on répond de la mort. Cela vaut pour celui qui ne fait rien, et pour un pays devant une famine.
+6. Le chauffeur de taxi ne tue pas un innocent, et il ne voulait que respirer. L'attaque doit être présente, la force nécessaire, le bien à la hauteur. On protège ceux que l'on a en charge ; Jésus écarte la vengeance.
+7. La peine répare, protège et corrige. L'Église a longtemps admis la mort comme on ampute une jambe perdue ; les prisons sûres ont retiré cette raison, puis elle s'est appuyée sur la dignité : inadmissible depuis 2018.
+8. L'enfant est un être humain dès la conception, et le doute même interdirait de le supprimer. La fausse couche est un deuil. Un soin qui vise la maladie de la mère peut être permis. Ce refus date des premiers chrétiens.
+9. Autour de Camille, chacun a sa part. L'enfant malade ou né d'un viol reste innocent ; la loi ne peut pas être neutre. À celle qui a avorté, on dit la vérité, et tout prêtre peut lui donner le pardon.
+10. Donner la mort, même par omission, c'est l'euthanasie. Arrêter ce qui est de trop, c'est accepter de ne pas pouvoir empêcher la mort. La dose suit la douleur, et le soin ne s'arrête pas.
+11. André invoque sa liberté, puis l'amour. On ne peut pas donner à un autre un droit de tuer ; la compassion reste. Sa demande appelle de l'aide, comme celle d'Élie ; les soins palliatifs, la présence et les sacrements y répondent.
+12. L'intendant conduit le domaine et ne le brûle pas. Kolbe a voulu la vie d'un autre. Le suicide est grave, la personne souvent peu libre, et l'on espère pour elle. On demande, on écoute, on agit, on revient.
+13. La chance n'excuse pas le conducteur ivre. La torture brise une personne et reste interdite. On ne se sert pas d'un corps comme d'un matériau. On honore les morts, et les cendres se gardent dans un lieu sacré.
+14. Le scandale fait tomber, il ne se réduit pas à choquer. Le père répond de l'exemple qu'il donne ; cacher une faute est un scandale. On ménage le fragile de bonne foi, on ne cède pas au prétexte.
+15. La paix est un ordre juste. On tente tout avant la guerre ; quatre conditions, toutes à la fois. Les deux derniers papes demandent de dépasser la « guerre juste » et gardent la légitime défense.
+16. Même avec une cause juste, on ne vise jamais les civils. La bombe menace des villes entières. Un soldat refuse l'ordre criminel, et l'objecteur sert autrement.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- Introduction : les numéros « n. 2258 » n'étaient pas expliqués et le *Catéchisme* n'était présenté qu'en leçon 7. L'introduction dit maintenant ce qu'ils sont. Un accord corrigé (« sans les avoir voulues »).
+- 3 : « Innocent. Vous savez maintenant ce que cela veut dire » n'expliquait pas le mot : la phrase le redit avec Naboth. Dans le corrigé des mineurs, une « part d'eau » surgissait alors qu'il s'agit d'air : retirée.
+- 6 : « au neveu qui empoisonne son oncle » était traité comme connu, alors qu'il n'avait paru que dans un exercice : il est présenté.
+- 7 : l'appui sur saint Paul (l'autorité « ne porte pas l'épée pour rien », Romains 13:4) avait disparu ; remis. La présentation du *Catéchisme*, maladroite (« que citent ces textes »), est allégée.
+- 8 : « La femme de dix semaines », « Rome l'a dit » : clarifiés. « Avortement indirect » était au lexique sans être dans la leçon : expliqué à sa place (cours 86/03, ligne 58 ; diagramme). Le baptême est expliqué.
+- 9 : la paroisse et la communion sont dites en quelques mots. Le renvoi « n. 99 » pouvait passer pour le *Catéchisme* : c'est *Evangelium vitae* 99, écrit en toutes lettres.
+- 12 : il n'était plus dit que l'Église célèbre les funérailles de ceux qui se sont donné la mort et entoure leurs proches : remis. « Crise suicidaire », au lexique, est nommée dans le texte.
+- 13 : « on rassemblait les lépreux » : c'était une mise à l'écart ; le mot est dit simplement.
+- 15 : « où chacun a la place et reçoit ce qui lui est dû » se lisait mal ; « lui qui a désarmé Pierre » supposait la scène de la leçon 6 ; un corrigé parlait de « l'État qui attaque », venu d'un autre exercice : corrigés.
+- Humaniser, passée sur l'ensemble : prose saine, très peu à reprendre (la phrase de remplissage de la leçon 3).
+
+**Les points « À relire de près »**
+- Sources retrouvées dans les cours, conformes : la statue du roi (01, 356), Osnabrück (01, 1061), von Galen (01, 1096), l'infaillibilité du magistère ordinaire (01, 885), les deux cent mille malades (02, 51), l'Irlande (02, 363), le taxi (02, 778), *teknon* (03, 262), la phrase de 1974 (03, 663), ceux que l'excommunication n'atteint pas (03, 870-874), l'Oregon (04, 263), Kolbe (05, 128), Damien (06, 61), Tuskegee (06, 588), 1252 (06, 883), Boniface (09, 307), Jägerstätter (09, 1344).
+- *Magnifica humanitas*, n. 192 : le cours en donne la phrase (09, 1440), et la presse catholique (Aleteia, 28 mai 2026) confirme le numéro et le sens. Je n'ai pas lu l'encyclique elle-même.
+- Pardon de Jean-Paul II : absent des cours pour 1981. Confirmé par Vatican News : pardon donné quatre jours après l'attentat, visite à la prison le 27 décembre 1983.
+- Les malades de la lèpre mis à l'écart à Molokaï : confirmé par la National Library of Medicine (premiers envois en 1866).
+- Récits relus dans la Chérubin : Genèse 4, Deutéronome 19, 1 Rois 21, 2 Samuel 12, Tobie 1, Luc 13. Rien d'inventé.
+- Conjoint violent, viol, pilule du lendemain, grossesse extra-utérine, sédation, sonde, sacrements refusés, débat sur « inadmissible », perpétuité, cendres : mêmes conditions que l'ancienne version et que le diagramme. Gardés. Les cas imaginés sont annoncés comme tels.
+
+**Découpage : 16 leçons, gardées.** Paires pesées : 3 et 4, 10 et 11, 13 et 14, 15 et 16. Chacune porte sa question (ce que l'on peut arrêter, puis que répondre à celui qui demande la mort ; quand se défendre, puis ce qui reste interdit), et les réunir ferait des leçons de 2 700 à 2 900 mots, celles dont on est parti. L'introduction range l'ensemble. Longueur : x 1,56, suffisante, car l'ancienne version était déjà longue.
+
+**Erreurs dans le cours ou le diagramme** : aucune trouvée. J'ai lu le diagramme en entier, et des cours seulement les passages qui portent les faits nouveaux.
+
+**Jugement.** Un débutant peut redire chaque leçon : presque toutes tiennent par un cas suivi du début à la fin (Antoine et Julien, Naboth, Jeanne, le balcon, le taxi, Camille, André). Trois demandent plus d'attention. La 7 : on redit la jambe gangrenée et 2018, moins bien les trois lectures du mot « inadmissible ». La 8 est la plus chargée ; la pilule du lendemain et la grossesse extra-utérine s'y retiennent moins que le reste. La 13 fait passer cinq sujets que seul le respect du corps relie ; chacun est clair, l'ensemble se redit en morceaux.
