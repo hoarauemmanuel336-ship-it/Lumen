@@ -75,3 +75,65 @@ Corps : 17 101 mots avant, environ 31 800 après (x 1,86). Leçons : 12 avant, 2
 
 ## Erreurs trouvées
 Aucune relevée dans les passages consultés des cours. Les cours n'ont pas tous été relus mot à mot.
+
+## Relecture
+Lue une fois en entier comme un débutant, puis comparée à l'ancienne version, au diagramme et, par recherches ciblées et non en entier, aux cours 97/01 à 97/06 (et 27/09 pour Antoine et Pacôme). Humaniser passée en dernier.
+
+### Découpage : 28 leçons deviennent 27
+Les leçons 26 et 27 des parties « Fait » et « À relire de près » ci-dessus sont réunies en **26, « Six familles, six manières de chercher Dieu »** : quatre portraits puis deux, coupés sans raison, pour une seule question, où trouver Dieu. La femme cadre ouvre la leçon et y revient chez Ignace. L'ancienne 28 devient 27. Introduction, prérequis et bilan suivent. Cinq exercices gardés.
+9 et 10 (les huit pensées) restent séparées : réunies, elles feraient plus de 2 300 mots, le double des autres, et la seconde a sa propre question, pourquoi un homme qui a tout quitté voudrait tout quitter encore.
+
+### Ce que je sais redire de chaque leçon
+1. Antoine entend « vends ce que tu possèdes » et le fait. Dans la Bible, le désert montre le cœur et Dieu y parle ; Jésus y a combattu. Vingt ans après, Antoine sort en paix, et une foule le suit.
+2. Pacôme, prisonnier, est nourri par des chrétiens et promet de servir. Sa première communauté abuse de lui, il recommence avec une règle. Servir et obéir valent prière.
+3. On marche une journée pour une phrase, parce que l'ancien a vécu ce dont il parle. On lui dit ses pensées, qui perdent alors leur force. Un vrai père n'attache pas à lui.
+4. Le démon passe par des pensées raisonnables, mais il est vaincu. On juge un élan à ce qu'il laisse. On n'arrête pas le vent ; on choisit ce qu'on garde.
+5. Judas et Pierre regrettent tous deux, un seul regarde Jésus. Le démon ne peut pas s'abaisser. L'humble dit vrai : il a tout reçu.
+6. Lucius travaille, redit un verset, donne à un pauvre qui prie pendant qu'il dort. La parole redite descend dans le cœur.
+7. Évagre fuit une passion, l'avoue, devient moine. Une pensée vient, on s'y attarde, on dit oui, cela devient une pente. On coupe au deuxième moment.
+8. Le guéri se souvient sans être troublé, et il est libre d'aimer. Trois étapes mènent à Dieu, connu dans la prière. L'Église a rejeté ses idées sur les âmes, gardé le reste.
+9. Huit tentations, dans l'ordre où un moine les rencontre. La gourmandise parle de santé, l'avarice de prévoyance, la luxure décourage celui qui lutte.
+10. La tristesse regarde en arrière, la colère met un visage devant Dieu, l'acédie veut partir. On reste, un jour à la fois. La dépression est une maladie.
+11. La vaine gloire a besoin des regards, l'orgueil s'en passe. Grégoire remanie la liste, et elle devient celle des sept péchés, « têtes » d'autres péchés.
+12. Le paysan veut une récolte et prépare sa terre : le royaume est la fin, le cœur pur le but. Le jeûne est un outil, et l'excès trompe plus que la mollesse.
+13. La prière se prépare avant. Un verset suffit : « Dieu, viens à mon aide ». Celui qui appelle est déjà attiré : Cassien s'était trompé sur ce point.
+14. Un paysan russe apprend à redire « Seigneur Jésus-Christ, aie pitié de moi ». La première moitié dit qui est Jésus, la seconde demande tout. Le souffle n'est qu'une aide.
+15. Le repos du moine est un cœur occupé de quelqu'un. Dieu nous fait vivre de sa vie, comme le feu rougit le fer, et nous restons des hommes.
+16. Climaque monte trente degrés jusqu'à la charité. Syméon dit que l'Esprit du baptême peut dormir. On peut avoir la grâce sans la sentir.
+17. Barlaam : votre lumière est Dieu, qu'on ne voit pas, ou une créature. Palamas : Dieu reste caché et se donne vraiment. Rome n'a ni condamné ni adopté.
+18. Un recueil réveille la Russie. Séraphin : la prière et le jeûne sont des moyens, le but est d'accueillir l'Esprit. Un catholique peut apprendre de lui.
+19. Benoît quitte Rome, vit dans une grotte, échappe au poison, fonde le Mont-Cassin. Sa sœur aime davantage ; à la fin il voit le monde dans un rayon.
+20. La Règle commence par « Écoute ». L'abbé tient la place du Christ, donc il sert et rendra compte. Le moine obéit librement, jamais pour pécher.
+21. On monte en s'abaissant, de la crainte à l'amour. La mesure laisse à désirer aux forts et ne fait pas fuir les faibles.
+22. Huit fois l'Office, puis le livre et la bêche. L'esprit s'accorde à la voix. « Prie et travaille » oublie la lecture.
+23. Après un an, il promet de rester, de changer, d'obéir. L'hôte et le vieux frère sont reçus comme le Christ.
+24. La Règle survit au monastère détruit, Benoît d'Aniane la dédaigne puis la répand. L'Orient et l'Occident sont deux branches du même désert.
+25. Être spirituel, c'est vivre de l'Esprit. Tous sont appelés à la sainteté ; plusieurs peintres font un seul portrait.
+26. Augustin au-dedans, Bruno dans le silence, François sans rien, Dominique à pied et savant, le Carmel comme chez un ami, Ignace d'après ce que laisse un rêve.
+27. La vie de l'Église suffit. Une famille aide, un groupe qui isole s'égare. Un chemin est bon s'il fait aimer davantage.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : les fonctionnaires de Trèves étaient placés trente ans après la mort d'Antoine. Le cours 27 place là le récit entendu par Augustin à Milan ; redressé.
+- 2 : « à Tabennèse, il recommence » laissait croire à un autre lieu que celui du premier échec, et Tabennèse n'était pas situé. Dit : un village abandonné au bord du Nil, où il s'est installé (cours 97 et 27).
+- 4 : le conseil d'Antoine, recommencer chaque jour et vivre comme si l'on ne devait pas voir le soir, était perdu, alors que le diagramme et l'ancienne leçon le donnaient. Remis.
+- 8 : « On s'attendrait à trouver saint Évagre au calendrier » devient une remarque que le lecteur peut faire lui-même : le cours ne dit jamais « saint » Évagre.
+- 11 : « tous ces noms, sauf l'envie, viennent d'Évagre » ne se vérifiait pas à l'œil. Dit maintenant : l'impureté est la luxure, la tristesse et la vaine gloire ne sont plus comptées à part. Remis aussi : Cassien intervertit colère et tristesse. Ajouté : le compte tombe à sept.
+- 13 : la parole de Jésus était citée entre guillemets sous une forme raccourcie dans un corrigé ; elle est rapportée. « Notre Bible » précisé.
+- 14 : « vers 1855 » était plus précis que le cours ; « au milieu du XIXe siècle ». Le <i>Kyrie eleison</i>, perdu, est remis.
+- 19 : « il apprend… sa sœur l'avait mieux compris que lui » prêtait à Benoît une pensée que le récit ne donne pas, et le cours dit qu'il n'avait pas tort. Récrit, avec l'essentiel et le corrigé. L'homme du fortin est nommé.
+- 22 : « sept fois avant le soir » oubliait que le dernier office est à la nuit.
+- 23 : l'abbé rompt son jeûne pour l'hôte « sauf les jours de grand jeûne » : condition remise.
+- Humaniser : « on s'attend à… » ouvrait trop de scènes ; gardé une fois dans le récit d'Antoine, retiré ailleurs. Quelques raccords.
+
+### Points « À relire de près », tranchés
+- Images du professeur : gardées, aucune ne se donne pour la parole d'un auteur.
+- Palamas (17) : l'âge est un calcul juste (né en 1296, Barlaam arrive vers 1336) ; les deux difficultés et l'accord possible suivent le cours 97/04.
+- Encadrés de 23 (rester) et de 27 (abus) : gardés, ils protègent des personnes et ne contredisent rien.
+
+### Erreurs dans le cours ou le diagramme
+Aucune relevée dans les passages consultés (les cours n'ont pas été relus en entier).
+
+### Jugement
+Un débutant peut redire presque toutes les leçons. La 17 (Palamas) reste difficile par sa matière, surtout la partie « Et l'Église catholique ? ». La 8 demande une lecture lente : la santé de l'âme, trois étapes, puis la condamnation. La 26 est longue, avec six portraits, mais chacun a son image et le tableau les rassemble. Vingt-sept leçons restent beaucoup pour un coup d'œil ; l'introduction les range en groupes.
+Longueur : 17 101 mots avant, environ 32 000 après (x 1,87).
+
