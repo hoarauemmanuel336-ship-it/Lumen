@@ -96,7 +96,7 @@ Comparée à l'ancienne version et au diagramme : rien d'important ne manque. Le
 - Images du professeur : gardées ; aucune n'est prêtée à un auteur ancien.
 - 14, la troisième clé qui n'aide pas à Jéricho : gardé, c'est exact et honnête.
 - 15, les abstentions : conforme à Actes 15:20.
-- 17, les chefs de Jérusalem : les cours 21/07 et 21/09 confirment le reste ; la phrase suit *Nostra aetate* 4. Gardé.
+- 17, les chefs de Jérusalem : le cours 21/07 (ligne 913) confirme le reste ; la phrase suit *Nostra aetate* 4. Gardé.
 - 17, les deux marcheurs : gardé. L'encadré qui suit dit que la lecture juive n'est pas un aveuglement coupable, et celui qui marche encore « connaît chaque pierre ».
 - 8 et 13, exercices : gardés.
 

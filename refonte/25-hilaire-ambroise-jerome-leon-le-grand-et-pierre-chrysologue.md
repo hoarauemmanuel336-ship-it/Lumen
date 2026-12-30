@@ -97,7 +97,7 @@ Relue d'abord sans source, puis comparée à l'ancienne version, au diagramme et
 - 2 : l'Esprit Saint arrivait au milieu de la partie sur la faim de Jésus : il a sa partie. « Un père est avant son fils » contredisait la naissance sans commencement : retiré.
 - 4 : Constance disparaissait sans être mort. Le premier livre d'Hilaire, sur saint Matthieu, montré par le diagramme, est nommé.
 - 5, 6, 12, 16, 18, 19 : quelques passages hachés liés entre eux ; « déposer » un évêque expliqué.
-- 7 : le <i>Te Deum</i>, attribué à tort, remis (ancienne version et diagramme).
+- 7 : le *Te Deum*, attribué à tort, remis (ancienne version et diagramme).
 - 10, 11, 14, 17 : remis les vies de moines, la fête de Jérôme et des traducteurs, Rome « tête du monde » par le siège de Pierre, la fête de Léon, les priscillianistes.
 - 11 : « qui ne parlaient plus que le grec » allait plus loin que le cours : « qui parlaient grec ».
 - 13 : les idées reprochées à Origène sont de nouveau « attribuées » à Origène, et non affirmées de lui.
@@ -110,7 +110,7 @@ Relue d'abord sans source, puis comparée à l'ancienne version, au diagramme et
 - Les images du professeur sont justes, et aucune n'est prêtée à un Père : gardées. Les cas imaginés sont annoncés : gardés.
 - « Les deux explications gardent la même foi » (5) : gardé. Le cours donne la réponse d'Hilaire (25/01) et celle d'Ambroise (25/02), et Hilaire lit lui aussi les paroles d'abaissement selon la condition de serviteur.
 - Callinicum, Origène, livres deutérocanoniques, Églises coptes et orthodoxes : conformes aux cours, avec leurs nuances.
-- « Compétents » : le sens latin (« ceux qui demandent ensemble ») n'est pas dans le cours. Je le donne de mémoire, d'après un sermon d'Augustin aux futurs baptisés, sans l'avoir vérifié à la source.
+- « Compétents » : le sens latin (« ceux qui demandent ensemble ») vient des cours 26/01 (l. 916), 65/04 (l. 146) et 05/01 (l. 497).
 
 ### Jugement
 Un débutant peut redire presque toutes les leçons : chacune part d'une scène ou d'une question et y revient. Trois demandent plus d'attention. La 3 a quatre partis aux noms voisins, que le tableau aide à tenir. La 11 suit beaucoup de textes à la fois (hébreu, Septante, vieilles latines, Vulgate). La 13 porte quatre querelles, et l'on en redira plutôt une ou deux que les quatre. La 6 est longue, mais se raconte bien. L'ensemble reste à 1,6 fois l'ancienne version, ce qui suffit : je n'ai pas trouvé de maillon manquant qui demande davantage.
