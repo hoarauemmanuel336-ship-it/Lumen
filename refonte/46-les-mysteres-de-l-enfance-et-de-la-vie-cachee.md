@@ -53,7 +53,7 @@ Leçons 11 -> 17. Corps 14 015 -> environ 23 850 mots (x 1,70). Le double n'est 
 ## À relire de près
 - **Cas imaginés**, annoncés comme tels : la porte poussée à Bethléem et le soir à Nazareth (1) ; le maître qui guide la main (1) ; l'homme qui annonce le jour (5) ; le père qui s'accroupit, les deux personnes qui échangent (8) ; le croquis du peintre, repris du cours (13) ; les deux récits d'un mariage (14) ; le médecin appelé pendant un repas, repris du cours (15) ; l'infirmière de nuit, développée depuis le cours, et ce que contient « soumis » (16) ; l'aïeul dont on ignore le jour de naissance (17).
 - **Doctrine délicate** : le baptême de Jean et Trente (4) ; Jean purifié avant de naître et l'Immaculée Conception (3) ; Israël et la Loi (9, 10, 11) ; Marie et l'épée, le seul Rédempteur (10) ; la permission du mal (12) ; les degrés d'autorité (14, 15, 17) ; la vision de Dieu dans l'âme du Christ (15).
-- **Hors du cours** : l'exception à l'obéissance, si les parents demandaient un mal (16), vient du *Catéchisme*, n. 2217 ; le cours cite ce numéro sans en donner cette phrase. À confirmer sur le texte.
+- **Hors du cours** : l'exception à l'obéissance, si les parents demandaient un mal (16), vient du *Catéchisme*, n. 2217 ; le cours cite ce numéro sans en donner cette phrase. Vérifié sur le texte anglais du n. 2217 (catholicculture.org).
 - Relu par son seul auteur, sans relecteur extérieur ni essai dans un navigateur.
 
 ## Erreurs trouvées
