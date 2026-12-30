@@ -25,7 +25,7 @@ Lis chaque leçon comme le lecteur, et demande-toi ce qu'il pourrait en redire. 
 ## Écrire
 **Ce qui vaut partout**
 - **Montrer la chose avant de l'expliquer** : le récit avant sa leçon, le texte avant son commentaire, le geste avant son sens, la question avant la réponse, le cas avant la règle.
-- **Donner à l'idée centrale toute la place qu'il lui faut**, pas à pas, sans maillon manquant. Une leçon trop chargée se partage en deux.
+- **Donner à l'idée centrale toute la place qu'il lui faut**, pas à pas, sans maillon manquant. Une leçon trop chargée se partage en deux. Mais on ne morcelle pas : une leçon porte une vraie question et sa réponse, et deux questions proches et brèves tiennent mieux ensemble que dans deux petites leçons.
 - **Tenir le fil** : chaque paragraphe naît du précédent. Un personnage entre en scène avec qui il est, un lieu avec où il se trouve, un mot nouveau avec son sens. Ce qui est annoncé trouve sa suite. Ce qui est raconté a un début et une fin : on ne laisse pas mourir quelqu'un hors du récit, ni sauter vingt ans sans le dire.
 - **Une prose qui se lit avec plaisir** : des phrases liées, courtes et longues, le ton posé et chaleureux d'un bon professeur, au vouvoiement. Ni télégramme, ni roman : aucune pensée, aucun détail, aucun dialogue inventé. Un cas imaginé pour faire comprendre s'annonce comme tel (« imaginez », « supposons », « appelons-la »).
 
@@ -38,6 +38,8 @@ Lis chaque leçon comme le lecteur, et demande-toi ce qu'il pourrait en redire. 
 - Un encadré ne coupe pas un récit ou un raisonnement en marche : il attend la fin de l'étape. Ce qui se raconte ou se raisonne s'écrit en prose suivie ; tableaux et cartes servent ce qui se compare ou se retient, après la prose.
 - Un encadré ne répète pas le paragraphe voisin. Il ne dit rien de plus dur ni de plus vague que le texte.
 - Tout ce qu'il faut pour répondre à un exercice a été enseigné, et le corrigé explique. Les encadrés actuels ont été vérifiés un par un (`ancrage/<NOM>.md` dit ce qui y a été corrigé et pourquoi) : ces corrections restent acquises.
+
+**Déjà éprouvé** : `refonte/24-les-cappadociens.source.html` (des Pères, de la doctrine) et `refonte/15-la-royaute.source.html` (du récit) montrent une initiation entière reprise ainsi ; leurs `.md` montrent un bon compte rendu.
 
 **Les sources.** Tout vient des cours et de la Bible, rien de mémoire. Pour chaque leçon à refaire ou à retoucher, lis en entier les leçons des cours qui portent le sujet (`cours/NN/*.txt`, par morceaux de 200 lignes au plus ; le plan te dit où), et les chapitres de la Bible dont elle parle (`/home/claude/relais-images/ia/skills/bible/cherubin`). Un fait absent des cours se vérifie à une source sérieuse (WebSearch, mode « standard ») ou ne s'écrit pas. Une citation d'un auteur ou d'un texte de l'Église se copie telle que le cours la donne.
 
