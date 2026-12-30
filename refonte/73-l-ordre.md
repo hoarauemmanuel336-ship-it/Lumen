@@ -63,3 +63,57 @@ leçons 10 -> 16 ; corps 14469 -> 22984 mots (x 1.59). `verifier.py` passe. Le r
 
 ## Erreurs trouvées
 Aucune erreur nouvelle dans les cours ni dans le diagramme ; celles de `erreurs-73-l-ordre.md` restent à traiter là où elles ne l'ont pas été.
+
+## Relecture
+
+### Ma redite, après une seule lecture
+1. Le prêtre d'Israël se tenait entre Dieu et le peuple, et une fois par an le grand prêtre passait seul derrière le voile pour demander pardon. Mais il fallait toujours recommencer. Jésus, qui n'était pas de la bonne tribu, est prêtre par le serment de Dieu, à la manière de Melchisédek, et il s'est offert lui-même une fois pour toutes.
+2. Le Christ est vivant, il n'a pas de remplaçant : le prêtre lui prête sa voix. Tous les baptisés sont prêtres quand ils offrent leur vie. Le prêtre ordonné a reçu un don d'une autre nature, pour servir les autres, sans être plus saint.
+3. Jésus a confié sa mission aux Apôtres, qui sont mortels ; ils l'ont transmise en priant et en imposant les mains. Une communauté peut proposer un homme, elle ne peut pas lui donner ce pouvoir. Les noms d'évêque et de prêtre se sont fixés peu à peu, la charge existait déjà.
+4. Un même homme devient diacre, prêtre, puis évêque : un seul sacrement, trois degrés. On s'est longtemps demandé si l'évêque recevait par le sacrement plus que le prêtre. Trente a défini qu'il lui est supérieur ; Vatican II enseigne qu'il a la plénitude du sacrement.
+5. L'évêque reçoit du Christ trois charges, enseigner, sanctifier, gouverner ; le pape lui confie un diocèse. Lui seul ordonne, parce qu'il a reçu toute la mission des Apôtres. La grâce l'aide, sans agir à sa place.
+6. Les évêques succèdent ensemble aux Apôtres : le groupe vient accueillir le nouveau, et le pape, qui en est la tête, donne son accord. Sans lui, l'ordination est vraie, mais gravement interdite et punie.
+7. Le village sans curé n'a ni messe, ni pardon, ni onction, parce que le Christ y agit par un homme ordonné. L'annonce de l'Évangile vient en premier sur le chemin, l'eucharistie en est le sommet.
+8. Une vie tiraillée tient ensemble par l'amour du Christ reçu dans la prière, comme on le voit chez le curé d'Ars. Le prêtre promet d'obéir à l'évêque, jamais de pécher. Les autres prêtres sont ses frères, ce qui n'autorise pas à se taire sur un mal.
+9. Le diacre est ordonné pour servir, sans être prêtre : il fait tout ce qui ne suppose pas le sacerdoce. Il peut être marié avant, il ne peut plus se marier après.
+10. Dieu appelle, souvent par un désir qui dure, et l'Église vérifie pendant environ sept ans, puis appelle par la voix de l'évêque. Elle regarde l'homme entier. Personne n'y a droit.
+11. On appelle Julien, il promet, il se couche par terre ; l'évêque pose les mains sur sa tête en silence et prie : il est prêtre. L'huile, le pain et le vin montrent ensuite ce qu'il a reçu.
+12. Une ordination peut être nulle (il manquait quelque chose au sacrement) ou réelle mais interdite. Rome juge nulles les ordinations anglicanes, à cause du rite. L'ordination ne s'efface jamais, et l'indignité du prêtre n'empêche pas le Christ de donner.
+13. Jésus parle d'un renoncement au mariage pour le Royaume, qui est un don. Autrefois on ordonnait des hommes mariés ; l'Occident leur demandait la continence, l'Orient leur laisse la vie conjugale. En 1139 le mariage d'un homme ordonné est déclaré nul. Partout, on ne se marie pas après.
+14. Le célibat ressemble au Christ, dit l'amour de l'Église et annonce le monde à venir, mais c'est une loi que l'Église pourrait changer. Ordonner des hommes mariés et laisser un prêtre se marier sont deux demandes différentes.
+15. L'Église dit qu'elle n'a pas le pouvoir d'ordonner des femmes prêtres, parce qu'elle a reçu le choix du Christ et des Apôtres. Jésus ne cédait pas à son époque. La doctrine est définitive sans définition solennelle, et ne dit rien contre la dignité des femmes.
+16. Galates, Junia, les prêtresses anciennes, le manque de prêtres : chaque argument a du vrai et ne donne pas à l'Église un pouvoir qu'elle n'a pas. Les femmes diacres sont une autre question : le droit l'exclut, sans jugement définitif.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « prière eucharistique » avant toute explication.
+- 2 : « consacrer l'eucharistie » n'était expliqué nulle part, alors que toute l'initiation en dépend ; une phrase le dit au premier emploi. Le *Catéchisme* et *Lumen gentium* sont présentés.
+- 3 : on passait de la Cène à « il est ressuscité » sans la mort. Clément est présenté. L'eucharistie appelée « ce repas » s'accordait mal avec la leçon 2. Le choix des Sept y était raconté comme à la leçon 9 : il n'en reste que ce qui sert ici. Trente était nommé avant d'être situé.
+- 4 : saint Jérôme répondait à quelqu'un qui plaçait les diacres au-dessus des prêtres (cours 02, lettre à Évangelus) ; « ceux qui les rabaissent » était vague.
+- 5 : les Sept avaient été choisis par la communauté, et non par les Apôtres, qui leur ont imposé les mains.
+- 6 : « elle ne dit pas que ces hommes ne sont pas évêques » s'appuyait sur le silence d'un décret non lu ; la phrase dit maintenant la règle générale que donne le cours. « Absolution » venait avant son explication.
+- 7 : le titre « Le même feu que l'évêque » renvoyait à une image de la leçon 5 ; « le diacre de la vallée » surgissait sans avoir été présenté ; « hosties » et « vocations » n'étaient pas expliqués.
+- 8 : « Quand il a été ordonné » ne disait plus de qui l'on parlait.
+- 9, 11 : « martyr », « prière eucharistique », « Vendredi saint » et « calice » expliqués. 11 : le sourd qui regarde devient quelqu'un qui regarde de loin sans rien entendre, comme dans le diagramme.
+- 10 : l'âge de vingt-trois ans pour le diaconat, que montrent l'ancienne version et le diagramme, est revenu ; Jean-Paul II est présenté comme pape.
+- 13 : « conseil évangélique » figurait dans les mots clés sans être dans la leçon ; il y est maintenant.
+- 15 : le rappel de 2018, montré par le diagramme, est revenu en une demi-phrase (cours 08, article du cardinal Ladaria). « Enseignée par tous les évêques » devient « par les évêques du monde entier unis au pape ».
+- 16 : la conclusion de 2002 sur les diaconesses, montrée par le diagramme, est revenue en une phrase.
+- Humaniser, sur l'ensemble : quelques annonces vides (« Reste une question »), des phrases hachées et une suite de « Elle regarde » reprises.
+
+### Le découpage
+Seize leçons restent. Aucune n'est petite (de 1 030 à 1 820 mots de corps) et chacune répond à une question que l'on peut poser séparément. J'ai pesé la réunion de 13 et 14 (le célibat) et celle de 5 et 6 (l'évêque) : elles donneraient des leçons de 2 700 à 3 000 mots, à cinq ou six objectifs, et mêleraient l'histoire d'une règle avec le débat sur son avenir, ou ce que l'évêque reçoit avec ce qui le lie aux autres.
+
+### Points « À relire de près » tranchés
+- Les cas imaginés sont tous annoncés comme tels. Le repas avec le cousin se comprend comme une mise en situation.
+- Le verre, le bateau et le gland sont justes et ne disent rien de plus que la doctrine : gardés.
+- Le régime communiste chinois voulait bien couper les catholiques de Rome : le cours 33 le dit (association patriotique de 1957) : gardé.
+- Le prêtre des États-Unis : conforme au cours 06, leçon 1.
+- « De Paul VI à François » : exact, et la phrase ne dit rien de Léon XIV ; gardé.
+- Le passage sur l'homosexualité et celui sur les abus gardent leurs nuances et la parole qui protège les personnes.
+- « Comme frère et sœur » (13) : dans le cours 07, à propos du concile d'Elvire.
+- Contrôlés aussi dans les cours : le rite de l'Expiation (Lévitique 16), Borromée, le curé d'Ars, Sirice, Hormisdas, l'affaire anglicane, l'Australie et l'Allemagne, Firmilien et Épiphane.
+
+Erreurs dans le cours ou le diagramme : aucune nouvelle.
+
+### Jugement
+Un débutant peut redire chaque leçon. Trois demandent plus d'attention : la 4, pour la question de l'évêque, qui suppose de suivre deux façons de raisonner ; la 12, qui porte trois affaires (nullité, anglicans, prêtre renvoyé) ; la 15, pour la différence entre une doctrine définitive et une définition solennelle. Les étapes y sont toutes, une seconde lecture peut être utile. Aucune décision humaine n'est nécessaire.
