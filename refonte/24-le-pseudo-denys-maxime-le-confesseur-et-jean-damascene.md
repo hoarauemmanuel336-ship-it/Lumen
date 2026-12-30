@@ -55,3 +55,56 @@ Corps : 9 922 mots avant, 16 569 après (x 1,67). Leçons : 9 avant, 15 après. 
 
 ## Erreurs trouvées
 Aucune dans les cours 24/10, 24/11 et 24/12 (corps des leçons lus, sauf la partie sur Érigène et la fin de la leçon sur l'héritage de Maxime, lues dans le plan) ni dans le diagramme.
+
+## Relecture
+
+### Ma redite, leçon par leçon
+1. Un chrétien inconnu, vers 500, signe du nom d'un converti de saint Paul et joue le témoin des Apôtres. On le croit mille ans, jusqu'à ce qu'on voie, en 1895, qu'il suit un traité de Proclus. L'Église garde ce qu'il enseigne, comme on garde un bon professeur dont on a découvert le faux nom.
+2. Pour Proclus, le monde déborde de l'Un sans avoir été voulu ; pour Denys, Dieu le donne par amour et l'attire à lui. Il garde les mots de Proclus et change la source et le chemin. Le mal n'est pas une chose créée : c'est un bien qui manque.
+3. On nomme Dieu d'après ses dons. On affirme qu'il est bon, on nie qu'il le soit à notre mesure, on dit qu'il l'est au-delà. Nier n'est donc pas renoncer à le connaître.
+4. Moïse entre dans la nuée où Dieu se tient. L'âme aussi finit par laisser ses idées, et l'obscurité vient d'une lumière trop forte. C'est un don, et toute sécheresse n'en est pas un signe.
+5. Une hiérarchie, au départ, est une lumière reçue pour être donnée, comme l'eau d'un bassin à l'autre. Les anges la reçoivent par l'esprit, nous par l'eau, le pain et l'huile. Démophile s'est servi de l'ordre pour fermer la porte au pécheur, contre ce que l'ordre veut faire.
+6. L'empereur veut réunir les chrétiens divisés depuis Chalcédoine. On propose une seule activité du Christ, puis une seule volonté. C'était lui retirer ce qui fait un homme.
+7. Un seul veut, par deux volontés, puisque la volonté va avec la nature : la Trinité le montre. À Gethsémani, Jésus recule comme homme devant la mort, puis consent. Il guérit ainsi la volonté avec laquelle Adam avait dit non.
+8. On ordonne à Maxime de se taire. Il refuse, on le juge, on lui coupe la langue et la main. Dix-neuf ans après sa mort, un concile définit ce qu'il défendait, et condamne le pape Honorius, qui n'avait rien défini.
+9. Dieu a une pensée pour chaque chose. L'homme devait réunir le monde et le ramener à lui ; Adam s'est détourné, le Christ l'a fait. À la fin, l'homme participe à la vie de Dieu en restant un homme.
+10. Aimer tout le monde également, c'est vouloir pour chacun le même bien, comme une mère pour des enfants différents. Une église réunit deux espaces sans les confondre, et la messe fait parcourir le chemin jusqu'à Dieu.
+11. Jean grandit à Damas, sous un calife, puis se fait moine. Il répond aux musulmans à partir de leur propre livre. Sa question demeure, son ton a vieilli.
+12. Avec « nature » et « hypostase », on dit la Trinité et le Christ en deux phrases. Jean rassemble les Pères sur Dieu, l'homme, Marie et la messe. L'Église reçoit la foi qu'il transmet, sans prendre tous ses avis.
+13. Au Sinaï, on n'avait rien vu : toute image de Dieu aurait été inventée. Depuis, on a vu son Fils, et l'on peut peindre ce qu'on a vu. L'icône montre quelqu'un, pas une nature.
+14. Le même geste peut adorer ou honorer. Le baiser donné à une photographie va à la personne ; de même pour l'icône. Le concile de 787 l'a dit, et celui de 754 n'avait ni le pape, ni les autres Églises, ni la tradition.
+15. Jean prêche que Marie est au ciel, corps et âme, parce que cela s'accorde avec tout ce qu'on croit d'elle ; l'Église l'a défini en 1950. Son chant de Pâques reprend la nuit de la sortie d'Égypte, avec un passage plus grand, de la mort à la vie.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 4 : la leçon 1 donne Paul pour maître à Denys, et « son maître, Hiérothée » arrivait ici sans explication. Il est présenté comme le second maître qu'il se donne (cours 24/10, l. 29).
+- 6 : le cœur de la réponse de Sophrone manquait : une seule opération suppose une seule nature, donc on abandonne Chalcédoine sans le dire (cours 24/11, « Le monoénergisme »). Remis dans la leçon, l'essentiel et le corrigé. L'exercice attribuait l'exemple du feu à Sophrone, alors qu'il vient de la définition du mot : corrigé.
+- 7 : la conséquence tirée par Maxime contre Pyrrhus (une seule volonté, donc une seule nature), montrée par le diagramme, est ajoutée en une phrase.
+- 8 : Maxime était à Carthage, puis à Rome sans qu'on sache comment : le voyage est dit. La définition de 681 avait perdu « et lui est soumise », que donnait l'ancienne version : remis. « Si bien que » donnait l'absence des évêques d'Orient pour la raison du rang du concile de 649, ce que le cours ne dit pas : remplacé par « et ».
+- 9 : le tableau des cinq différences restait muet. L'Ascension est expliquée en prose avant lui, et la première ligne dit pourquoi la naissance d'une vierge touche à la différence de l'homme et de la femme.
+- 11 : « Jean quitte tout » laissait la question du pourquoi. La réponse est celle du cours : on ne le sait pas, et la perte de la charge de son père a pu compter.
+- 12 : « il mettait à part » deux livres ne disait pas ce qu'il en faisait. C'est dit.
+- 13 : « Empire byzantin » n'était expliqué nulle part ; le départ de Germain est daté (730).
+- 15 : « homélies » expliqué ; « le fléau » de la nuit d'Égypte n'était pas dit : c'est la mort (Exode 12:23.30). « Ancien Testament », jamais expliqué, sort de l'exercice.
+- Bilan : le premier exercice s'appuie aussi sur la leçon 2.
+
+### Découpage
+Quinze leçons gardées, cinq par auteur : le sommaire se lit d'un coup d'œil. J'ai pesé la réunion de 9 et 10, puis de 13 et 14. Chacune porte sa question (à quoi l'homme est-il appelé ? comment aimer ? peut-on peindre ? peut-on vénérer ?), et les réunir referait les leçons trop chargées d'avant.
+
+### Points « À relire de près », tranchés
+- Images de comparaison (1, 3, 4, 9, 13) : gardées. Elles se présentent comme des comparaisons, et leur limite est dite quand elle compte (3, 7).
+- 2, « Denys ne prétend pas non plus expliquer pourquoi telle personne souffre » : gardé. Son chapitre répond à la question de l'auteur du mal, et la phrase protège le lecteur éprouvé.
+- 7, ordre du raisonnement : conforme à la *Dispute* telle que le cours la rapporte.
+- 9, « lui qui a un corps » : gardé, c'est ce qui unit le visible et l'esprit.
+- 11, la parole en l'homme avant qu'il la prononce, et « Un musulman comprend évidemment ces mots autrement » : gardés, le texte ne les prête pas à Jean.
+- 12, « Pierre peut vivre loin de Paul » : gardé, suivi de la vraie réponse (chaque Personne est dans les deux autres). Le passage sur l'Esprit Saint garde ses degrés : Filioque enseigné comme la foi, Florence, avis de Thomas nuancé.
+- 13, « On peint quelqu'un » : gardé, accordé à la définition de Nicée II que cite le cours.
+- 14, la superstition en encadré : à sa place, juste après l'honneur qui passe au modèle.
+
+### Resté au cours
+L'affirmation de Hiéreia selon laquelle l'eucharistie est la seule image permise du Christ (diagramme et cours) : elle demanderait une réponse sur la présence réelle, qui couperait la leçon 14. Elle manquait déjà à l'ancienne version.
+
+### Erreurs du cours ou du diagramme
+Aucune relevée. J'ai lu dans les cours 24/10, 24/11 et 24/12 les parties qui portent ces leçons, sans relire les exercices ni les parties sur Érigène, les *Questions à Thalassios* et la transmission de Maxime.
+
+### Jugement
+Un débutant peut redire treize leçons sur quinze sans aide. Deux restent difficiles. La leçon 9 : la « raison d'être » et les cinq différences sont des idées abstraites, et l'on retient mieux l'architecte et l'Ascension que l'ensemble. La leçon 12 : elle est dense (deux mots grecs, quatre réponses, l'Esprit Saint), et la partie sur « du Père et du Fils » se comprend mais se redit mal après une seule lecture. Je ne vois pas comment l'alléger sans perdre une condition de doctrine.
