@@ -70,3 +70,57 @@ La page n'a pas été ouverte dans un navigateur.
 
 ## Erreurs trouvées
 Aucune relevée dans les cours ni dans le diagramme. Simple différence de formulation : le diagramme dit que les Vandales tiennent le Fils « pour une créature », le cours « inférieur au Père » ; la leçon 10 suit le cours.
+
+## Relecture
+
+### Ce que je peux redire, leçon par leçon
+1. Patrice veut une carrière pour son fils, Monique le veut chrétien, et l'on remet son baptême par calcul. Il étudie, vit à Carthage avec une femme qu'il n'épouse pas, et ils ont un fils. Un livre de Cicéron lui fait désirer la sagesse, mais le Christ n'y est pas, et la Bible le rebute.
+2. Les manichéens lui promettent des preuves et lui offrent une excuse : ce sont les Ténèbres qui pèchent en lui. Monique voit en songe son fils debout sur sa règle de bois. Fauste ne sait pas répondre, et Augustin part de nuit pour l'Italie, où il se convertira.
+3. Au sommet de sa carrière, il envie un mendiant et renvoie sa compagne. Ambroise lui montre qu'il se moquait d'une foi que l'Église n'a pas. Il s'aperçoit que nous croyons tous des témoins.
+4. Il n'imagine que des corps. Une vérité comme sept et trois font dix n'est nulle part, et elle existe : Dieu est esprit, le mal est un manque. Les philosophes voient la patrie, le Christ est le chemin.
+5. Convaincu, il ne se décide pas, lié par une chaîne qu'il a forgée. Victorinus et les hommes de Trèves ont franchi le pas. Au jardin, une page de Paul lui dit de revêtir le Christ, et il cesse de compter sur lui-même.
+6. Il se prépare à la campagne avec les psaumes et reçoit le baptême à Pâques 387. À Ostie, sa mère et lui touchent un instant la Sagesse. Elle meurt en demandant une prière à l'autel, et il finit par la pleurer.
+7. Il voulait prier avec ses amis, la foule d'Hippone le fait prêtre. Il pleure, demande du temps pour étudier, puis devient évêque. « Pour vous » dit la charge, « avec vous » dit le baptême.
+8. L'évêque vit sans rien à lui, prêche simplement, juge des procès, fond des calices pour des captifs. Les évêques décident ensemble et consultent Rome sur la foi. Contre les donatistes, le Christ baptise ; contre Pélage, la grâce guérit la volonté.
+9. On n'a pas à salir le mariage pour louer la virginité. Il est bon par les enfants, la fidélité et un lien qui ressemble à celui du Christ et de l'Église. La virginité est un don plus grand, que l'orgueil peut gâter.
+10. Il relit ses livres et note ses fautes. Un pasteur ne part que si son peuple n'est pas abandonné. Il meurt dans la ville assiégée devant des psaumes de pénitence, et Possidius le raconte.
+11. Le livre parle à Dieu, qui sait tout : avouer, louer et croire y sont un seul geste. Augustin est le fils parti au loin. Le cœur sans repos du début trouve à la fin le repos du septième jour.
+12. Les choses belles renvoient à celui qui les a faites. Dans sa mémoire, il trouve le désir d'un bonheur vrai, qui est déjà désir de Dieu. L'évêque reste tenté et s'appuie sur le Christ.
+13. Il n'y a pas d'« avant » la création, puisque le temps commence avec elle. Quand je récite un psaume, le passé et l'avenir sont dans mon esprit. Un verset peut avoir plusieurs sens vrais, à certaines conditions.
+14. Le mal est un manque, comme la vue qui manque à l'aveugle. Le vol des poires montre qu'on peut aimer la faute pour elle-même. Rien ne force la volonté : le péché vient d'elle.
+15. La liberté est bonne comme nos mains. Dieu sait d'avance sans forcer, comme je me souviens sans causer. Il tire un bien du mal, et la mosaïque ne console personne à elle seule.
+16. Être heureux, c'est vouloir de bonnes choses et avoir un bien qu'on ne peut perdre. Il avait aimé un ami mortel comme s'il ne devait pas mourir. La vertu remet chaque amour à sa place.
+17. Celui qui doute est sûr d'exister. Les vérités ne changent pas et corrigent mon esprit : elles sont plus hautes que lui. Au-dessus de l'esprit, il y a la Vérité, qui est Dieu.
+18. Les mots disent où regarder, et l'élève doit voir lui-même. Il voit dans une lumière qui vient de Dieu, et le Christ est le maître du dedans. Voir la table au soleil n'est pas voir le soleil.
+19. On comprend un peu pour croire, et l'on croit pour comprendre davantage, comme avec un médecin. Augustin s'est converti au Christ. Il a pris aux philosophes leur or et laissé leurs idoles.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : le jugement de l'évêque sur ses études, que montrent l'ancienne version et le diagramme, avait disparu ; il revient en deux phrases. « Bientôt » répété.
+- 2 : « Dieu l'aurait privée de la seconde » disait plus que la source, comme si Dieu n'avait eu que ce moyen. La phrase dit maintenant où menait ce départ.
+- 3 : « sur la pointe des pieds » était un détail inventé ; « Augustin l'avait appris » lui prêtait une réflexion.
+- 4 : on ne venait pas de traduire les platoniciens. Le traducteur, Victorinus, s'est converti vers le milieu du siècle (cours 26/01) ; la leçon dit qu'on les lit en traduction latine.
+- 5 : « Simplicien sourit » est devenu « s'en réjouit » (cours 26/01, ligne 708). « Ne regarde plus son visiteur » est devenu ce que dit Augustin : il se voit lui-même.
+- 6 : « et avec eux l'offrande que Jésus a faite » faisait de la messe deux offrandes. Phrase refaite.
+- 7 : un laïc n'est pas un chrétien sans « aucune fonction » ; c'est un chrétien qui n'est ni prêtre ni évêque.
+- 8 : « venu de Bretagne » s'entend de la région française ; c'est la Grande-Bretagne (cours 26/07, ligne 19).
+- 11 : « aucun de ses livres n'était plus lu » pouvait se comprendre à l'envers. « En trois lignes » était inexact.
+- 12 : on passait de « l'orgueil de la richesse » au désir d'être loué sans voir le lien ; le mot « orgueil » le fait. « Même » répété.
+- 13 : « Lui-même a son idée » restait sans suite. La leçon dit laquelle : les anges, qui contemplent Dieu (cours 26/03, ligne 1063, et diagramme). Les trois présents tiennent en une phrase.
+- 14 : « lui-même n'est pas un moindre bien », obscur, est devenu « il ne vaut pas moins pour autant ».
+Skill humaniser passée sur l'ensemble : une seule retouche, les trois présents de la leçon 13. `verifier.py` passe.
+
+### Points « À relire de près »
+- Les images et les cas du professeur sont annoncés comme tels ou clairement dits au lecteur ; aucun n'est attribué à Augustin. Gardés.
+- 3 (union sans mariage), 9 (faute légère, *Gaudium et spes* 49, virginité « meilleure »), 11 (péché originel), 13 (éternité), 15 (prescience), 18 (Saint-Office, 1861) : conformes aux cours, avec leurs conditions. Gardés.
+- 19 : la phrase sur le vrai et le saint dans les autres religions vient juste après celle sur la religion que garde l'Église catholique. L'équilibre est bon. Gardé.
+- Dates arrondies : justes.
+- Vandales : « inférieur au Père » suit le cours 26/02 ; « créature », dans le diagramme, est la doctrine d'Arius, que le même cours définit ainsi. Aucune correction.
+
+### Découpage et mesure
+Dix-neuf leçons, gardées. Les deux paires qui pouvaient se réunir, 14 avec 15 et 17 avec 18, portent chacune deux vraies questions (d'où vient le mal, pourquoi Dieu le permet ; puis-je être sûr, qui m'éclaire), et feraient des leçons de plus de 2 200 mots. L'introduction les range en quatre groupes (la conversion, le pasteur, les *Confessions*, le philosophe), et le chemin se voit. Rapport d'environ 1,6 : sous le double, sans manque qui justifie d'ajouter.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons, et les six premières se lisent comme une histoire. Deux restent difficiles, par leur sujet. Dans la 13, on redit le psaume récité, moins bien pourquoi le temps serait un étirement de l'âme. Dans la 19, on retient le médecin et l'or des Égyptiens, moins bien les cinq corrections faites aux platoniciens ; le tableau y aide. La 8 est la plus chargée : ses scènes se retiennent, la liste entière demande une seconde lecture.
