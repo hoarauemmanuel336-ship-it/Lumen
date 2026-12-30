@@ -88,3 +88,67 @@ Vérifié hors des cours : les débuts des prêtres-ouvriers « depuis les anné
 
 ## Erreurs trouvées
 Aucune nouvelle dans les cours ni dans le diagramme. Celles de `erreurs-33-de-leon-xiii-a-pie-xii.md` restent à traiter.
+
+## Relecture
+Relue d'abord en entier, sans source, puis comparée à l'ancienne version (corps des leçons), au diagramme (début, frise et question romaine) et aux cours 33/01 à 33/06, où les faits, les dates et les noms ont été cherchés par mots clés (les cours n'ont pas été relus ligne à ligne). Un outil a comparé les citations entre guillemets : toutes viennent des cours ou de l'ancienne version, sauf des traductions de mots.
+
+### Ma redite, leçon par leçon
+1. L'Italie prend Rome en 1870, et le pape s'enferme pour protester et rester indépendant. Léon XIII, élu pour peu de temps, avait vu en Belgique une Église libre sans l'aide de l'État. Il garde la doctrine et change la manière : il explique par des lettres et négocie.
+2. On se méfiait de la raison, ou on lui demandait trop. Thomas donne à la raison et à la foi leur part. Le pape ouvre ses archives : ne rien dire de faux, ne rien taire de vrai.
+3. Bismarck veut tenir l'Église et échoue. L'Église et l'État ont chacun leur domaine et doivent s'entendre. Vatican II reconnaît la liberté religieuse, fondée sur la dignité de la personne.
+4. Un toast à Alger, puis le pape : acceptez la République, combattez ses lois injustes par le vote. L'affaire Dreyfus gâche tout. On adapte la manière de dire la foi, jamais son contenu.
+5. Joseph signe parce qu'il a faim : ce n'est pas juste pour autant. Le pape refuse le marché seul et la suppression de la propriété. Il demande un salaire qui fait vivre, la protection de l'État et le droit de s'associer.
+6. Le chapelet médite la vie du Christ, et chaque série répond à un mal du temps. En 1899 le pape confie tous les hommes au Cœur du Christ, sans rien leur imposer. Les lois ne changent pas les cœurs.
+7. Un curé devenu pape voit des gens pieux se priver de communion. Elle est un remède : état de grâce et intention droite suffisent. Les enfants communient vers sept ans.
+8. On chantait comme à l'opéra ; Pie X veut que les fidèles prient la messe. Il impose le catéchisme du dimanche et fait réunir les lois de l'Église en un Code. Une loi peut changer, la doctrine non.
+9. Le Concordat payait et surveillait l'Église ; la France y met fin seule. Pie X refuse des associations où l'évêque n'a pas de place. L'Église perd ses biens et choisit librement ses évêques.
+10. L'histoire de la Bible est un bon outil, sauf quand on décide d'avance qu'il n'y a pas de miracle. Loisy répond à Harnack que l'Église est le fruit de l'Évangile. Mais son Jésus n'a pas voulu d'Église, et sa défense perd l'essentiel.
+11. Pour les modernistes, la religion sort de nous et les dogmes changent. Pie X condamne en 1907 : Dieu a parlé du dehors. Un dogme grandit comme un enfant, sans devenir un autre.
+12. Lagrange et Blondel répondent à Loisy dans la foi et sont soupçonnés. Un réseau secret dénonce des innocents. Benoît XV garde la condamnation et arrête la chasse.
+13. Benoît XV refuse de désigner un coupable pour rester le père de tous. Son plan de 1917 échoue, mais il secourt les deux camps. On l'écarte de la paix.
+14. Le Christ règne d'abord sur les cœurs, et sa loi vaut aussi en public. Maurras aimait l'Église sans croire au Christ. Pie XI le condamne : on ne se sert pas du Christ pour une politique.
+15. L'ouvrier évangélise l'ouvrier, le Chinois gouverne l'Église de Chine, l'association garde ce qu'elle sait faire. L'autorité aide sans prendre la place.
+16. Le mariage vient de Dieu et a trois biens. Pie XI refuse la contraception, l'avortement, le divorce et la stérilisation par l'État. Il demande un salaire familial, et n'exige pas le plus d'enfants possible.
+17. En 1929, un petit État rend le pape indépendant ; Mussolini y gagne du prestige. En 1931, le régime veut les enfants, et le pape refuse.
+18. Au Mexique, plus de messe publique, puis une guerre de paysans. En Espagne, des milliers de prêtres tués, et des crimes dans l'autre camp aussi. L'Église honore un martyr, jamais une armée.
+19. Le traité de 1933 est aussitôt violé. En 1937, une lettre imprimée en secret est lue presque partout : ni la race ni l'État ne sont Dieu. Cinq jours après sa date, le pape condamne aussi le communisme.
+20. Kolbe prend la place d'un père de famille. Edith Stein, juive et religieuse, est arrêtée après la lettre des évêques et meurt avec son peuple. L'Église n'oublie pas qu'elle est morte comme juive.
+21. Pie XII parle en termes généraux et ne nomme ni les Juifs ni l'Allemagne, par crainte d'aggraver leur sort. Des milliers sont cachés à Rome. Les historiens discutent toujours.
+22. Les régimes communistes étouffent l'Église sans la fermer. Mindszenty refuse tout, Wyszyński signe puis dit « nous ne pouvons pas », Stepinac reste discuté. On ne cède ni la foi, ni le pape, ni le choix des pasteurs.
+23. L'Église est un corps dont le Christ est la tête ; le pécheur en reste membre. Tout salut vient du Christ par elle. Celui qui l'ignore sans faute peut être sauvé par un désir animé de foi et de charité.
+24. Les fidèles offrent la messe avec le prêtre, qui seul consacre. Pie XII rend la veillée de Pâques à la nuit, et toute la Semaine sainte à ses heures.
+25. Le jour y précède le soleil : la Genèse n'est pas un compte rendu. Il faut chercher ce que l'auteur affirme, donc son genre de texte. Pie XII rend cette liberté aux savants, dans la foi.
+26. La Bible ne raconte pas l'Assomption, mais l'Église la fêtait depuis le VIe siècle. Le pape interroge les évêques, puis définit. Il n'est infaillible qu'à des conditions précises.
+27. Le manuel donne des fleurs coupées. On revient à la Bible, à la messe, aux Pères, à l'unité. La mer Rouge est la figure du baptême.
+28. L'homme désire Dieu par nature, dit de Lubac. Dieu est-il alors obligé ? Non : on peut désirer du fond de soi ce qui reste un don. L'encyclique de 1950 défend ce don, permet d'étudier l'évolution du corps, refuse le polygénisme.
+29. De Lubac et Congar sont écartés, obéissent, puis sont appelés au concile. Une réforme demande charité, communion, patience, retour à la source. Teilhard a une vraie intuition et des erreurs signalées.
+
+### Ce qui m'avait arrêté, et corrigé
+- 1 : la médiation des îles Carolines était dite arbitrage ; le cours précise que l'Espagne n'accepta qu'une médiation. « Le jour même ou presque » devient « dès son élection », comme le cours.
+- 2, 3 : « Vatican I » n'était jamais nommé avant la leçon 26 ; Gilson et Maritain présentés ; la Prusse située.
+- 7 : « la Bible Chérubin » arrivait sans explication ; le mot grec est donné ; « patriarche » expliqué.
+- 8 : Pie X y mourait, puis on le retrouvait vivant pendant quatre leçons. Sa mort est maintenant à la leçon 12, où elle ouvre la suite ; sa canonisation y était déjà. Le curé suivi un dimanche est annoncé comme imaginé.
+- 9 : presbytère et « fondations » expliqués.
+- 10 : le titre du livre de Loisy ne paraissait que dans les mots clés ; date de sa chaire perdue (1893) ; mot grec donné.
+- 11 : le Credo expliqué. 12 : « mieux que personne » était un jugement sans source.
+- 14 : tous les diplomates ne quittèrent pas Varsovie, « la plupart » (cours). 16 : les anglicans présentés. 17 : les fascistes nommés avant « le chef fasciste ».
+- 18 : la leçon disait seulement que les canonisés de 2000 n'avaient pas combattu. José Sánchez del Río, canonisé en 2016, suivait une troupe de Cristeros : le taire affaiblissait la réponse. Ajouté, avec la raison de son martyre (cours 33/04), dans la leçon et le corrigé.
+- 19 : le résumé disait « toutes les églises », la leçon « presque toutes ». Le Centre est nommé.
+- 21 : phrase confuse sur 2023 refaite.
+- 22 : « nous ne pouvons pas » était dit tiré d'un verset où ces mots ne sont pas ; la suite de la réponse des Apôtres est ajoutée. Orthodoxes, Tito et la Yougoslavie présentés.
+- 23 : le fils et le testament annoncés comme imaginés. 25 : résumé obscur refait, la Genèse nommée.
+- 26 : le péché originel et « les mœurs » expliqués. 28 : la nature et la grâce expliquées dans l'image de la maison.
+- Skill humaniser passée sur l'ensemble : quelques suites de phrases courtes liées, deux titres de partie au même moule séparés, une exagération retirée (6, « tout l'Évangile »).
+
+### Le découpage
+Vingt-neuf leçons, gardées. Paires pesées : 3 et 4, 7 et 8, 10 et 11, 14 et 15, 23 et 24, 28 et 29. Chacune porte sa question, et réunies elles feraient 1 850 à 2 450 mots, comme les leçons chargées dont on est parti. Les leçons 17 et 19 se posent presque la même question (signer avec un régime que l'on n'approuve pas), mais ce sont deux longs récits séparés par le Mexique et l'Espagne ; réunies, elles feraient près de 2 000 mots. S'il fallait en réunir une, ce serait 23 et 24. Le titre de la 15 porte maintenant le nom de Pie XI, pour que le sommaire se lise pape par pape.
+La mesure (environ x 1,6) convient : rien d'important de l'ancienne version ne manque, et je n'ai pas trouvé de trou qu'un ajout comblerait.
+
+### Points « À relire de près », tranchés
+Gardés tels quels : 3 (développement ou rupture), 7, 11, 16, 20, 21, 23, 29. En 12, le rôle de Pie X est dit comme dans le cours 33/03. En 22, « abandonnées » ne vise que les mesures de 1949, et la leçon garde le jugement sur la doctrine. En 26, les conditions de l'infaillibilité sont complètes. En 28, la comparaison de l'amour dit sa limite, et le refus du polygénisme garde la raison de l'encyclique. L'excommunication de Feeney (1953) et sa réconciliation (1972) viennent de l'ancienne version, les cours du thème 33 ne donnant pas ces dates ; elles sont exactes à ma connaissance, non revérifiées.
+
+### Erreurs dans les cours ou le diagramme
+Aucune nouvelle.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : la plupart partent d'une scène ou d'un homme, et la réponse arrive au bout. Trois restent difficiles. La 28 passe du désir de Dieu à une encyclique de quatre sujets ; on retient la comparaison de l'amour et moins le reste. La 11 demande de suivre une idée abstraite, l'immanence, que l'exemple de la résurrection éclaire bien. La 22 fait passer trois hommes et trois pays ; on retient la limite, moins les noms. L'ensemble est long, mais il se lit pape par pape.
