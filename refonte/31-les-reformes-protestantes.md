@@ -81,3 +81,61 @@ leçons 14 -> 30 ; corps 19338 -> 35586 mots (x 1.84)
 
 ## Erreurs trouvées
 Aucune erreur relevée dans les cours ni dans le diagramme.
+
+## Relecture
+
+### Ce que j'ai pu redire de chaque leçon, une fois la page fermée
+1. Depuis 1417, l'Église sait ce qu'elle doit corriger. Les papes craignent les conciles et vivent des revenus qu'il faudrait supprimer. Luther changera la doctrine, quand les autres voulaient corriger les conduites.
+2. Vers 1500, on croit beaucoup et l'on a peur de n'en avoir jamais fait assez. L'imprimerie porte une voix partout, et un prince allemand peut dire non à l'empereur. Rien n'était pourtant joué d'avance.
+3. Luther entre au couvent après un orage et n'y trouve pas la paix. Chez Paul, il comprend que la justice de Dieu est celle qu'il donne. Augustin et l'Église le disaient déjà.
+4. L'indulgence aide à purifier ce qui reste après le pardon. En 1517, elle sert à rembourser la dette d'un prince et on la prêche mal. L'Église a gardé la doctrine et supprimé le gain.
+5. À Augsbourg, Luther refuse le jugement du pape ; à Leipzig, il dit qu'un concile a pu se tromper sur Hus. Il ne lui reste que la Bible. L'Église répond que l'Esprit garde un concile uni au pape quand il définit la foi.
+6. Trois livres, une bulle brûlée, puis Worms : la conscience de Luther est liée à l'Écriture. Si deux lecteurs sincères se contredisent, qui tranche ? Son prince le cache, et il traduit la Bible.
+7. Luther sépare le règne de la Parole et celui de l'épée. Il condamne les paysans avec des mots terribles. Faute d'évêques, il confie son Église au prince.
+8. « Protestants » vient d'un vote refusé en 1529. En 1555, le prince choisit et le sujet suit ou part. Luther a écrit des pages affreuses contre les juifs, et l'Église reconnaît sa recherche de Dieu.
+9. Un voleur pardonné : pour Luther, la foi seule reçoit le pardon ; pour l'Église, Dieu donne aussi l'amour. Paul et Jacques ne parlent pas des mêmes œuvres. La grâce tend la main, et l'homme peut la prendre.
+10. Pour Luther, Dieu compte au croyant la justice du Christ ; pour l'Église, il le rend juste. Une envie repoussée n'est pas un péché, dit l'Église. En 1999, on a pu dire ensemble que ce salut vient de la grâce.
+11. L'Écriture seule est une règle qui ne se trompe pas. L'Église demande qui a dressé la liste des livres, et qui guide le lecteur. Elle lit l'Écriture dans la Tradition.
+12. Tout baptisé est prêtre, et l'Église ajoute le sacrement de l'ordre. Luther garde deux sacrements. La messe rend la croix présente sans la refaire, comme le père juif dit « pour moi ».
+13. Des saucisses en carême, puis un débat jugé par le conseil de la ville, puis la fin de la messe. L'Église peut donner des lois qui changent. Elle ne reconnaît pas à une ville le droit de juger de la foi.
+14. Dieu interdit les idoles et fait faire des chérubins. L'honneur va à la personne représentée. On demande aux saints de prier comme on le demande à un ami, et l'on prie pour les morts comme Judas Maccabée.
+15. À Marbourg, Luther et Zwingli se séparent sur quatre mots. Jésus insiste et laisse partir la foule. Quatre réponses, deux familles protestantes.
+16. À Zurich, des hommes se font baptiser adultes, et on les tue des deux côtés. L'Église baptise les enfants parce que le don de Dieu vient d'abord.
+17. Des anabaptistes ont voulu bâtir la Jérusalem nouvelle par l'épée à Münster. Menno a rassemblé ceux qui refusaient les armes. Dieu seul achève son royaume.
+18. Calvin, retenu à Genève, puis chassé et rappelé, y organise une Église sans évêques. Le consistoire surveille, les conseils gouvernent. Ce modèle voyage.
+19. Servet nie la Trinité ; des catholiques le condamnent, Genève le brûle, Castellion proteste. Le mot « Trinité » n'est pas dans la Bible, ce qu'il dit s'y trouve.
+20. Deux auditeurs, un seul croit. Pour Calvin, Dieu a choisi l'un et laissé l'autre ; pour l'Église, celui qui croit le doit à Dieu, et celui qui se perd l'a refusé.
+21. Henri VIII demande que son mariage soit déclaré nul, le pape tarde, le roi se fait chef de l'Église. La messe reste la même, le lien avec Pierre est coupé.
+22. More accepte l'héritier et refuse de nier l'autorité du pape ; il en meurt. Le roi supprime les monastères, et la vente des terres attache leurs acheteurs à la rupture.
+23. Un livre de prières change la foi d'un peuple. Marie rend le pays à Rome et brûle plus de deux cent quatre-vingts personnes. L'Église garde le premier fait et condamne le second.
+24. Élisabeth garde les formes et change la doctrine. La bulle de 1570 fait des catholiques des suspects. Campion meurt pour la messe.
+25. Les anglicans se voient entre Rome et Genève. Newman, qui le défendait, est devenu catholique. Rome juge nulles leurs ordinations et les traite en frères.
+26. La foi commune tenait la ville debout, on se bat donc pour elle. À la Saint-Barthélemy, on tue les chefs sur ordre, puis la foule va bien plus loin.
+27. Un chef protestant devient roi catholique et donne la paix à Nantes. Louis XIV loge des soldats chez les protestants, puis reprend l'édit. Une foi arrachée ne vaut rien.
+28. Les Pays-Bas se coupent en deux. À Prague, on se bat pour la foi, puis la France catholique s'allie aux luthériens. En 1648, on fige la carte.
+29. Que s'est-il passé, pourquoi, était-ce juste ? La foi ne se commande pas. L'Église a demandé pardon sans renier ce qu'elle croit.
+30. Les familles protestantes, le baptême qui fait des frères, la communion encore impossible, l'unité que l'on cherche.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **Mots jamais expliqués** : la messe (2), le Credo et la Cène (introduction, 6), les reliques (6), les luthériens (7), « la coupe » (8), Moïse (14), le chapelet (18), les vêtements de cérémonie appelés « surplis » (25), les orthodoxes (25), l'hostie (26), la dîme (27). Marie est dite mère de Jésus (3), Worms et Vienne sont situées (6, 19).
+- **Gens dont le récit perdait la trace** : Anne Boleyn disparaissait entre 21 et 23 ; sa mort et la nullité de son mariage (mai 1536) sont dites en une phrase, vérifiées hors du cours (worldhistory.org, history.com). Le roi de 1572 et celui de 1584 semblaient le même : Charles IX et Henri III sont nommés et reliés (26, 27). Henri IV meurt en 1610, et Louis XIII puis Louis XIV sont présentés (27).
+- **Erreurs de faits du premier jet** : 16, les baptêmes ne sont pas « le soir du même jour » que le débat (débat le 17 janvier, ordre le 18, interdiction et baptêmes le 21) ; 15, les cantons n'étaient pas « affamés », le cours dit que le blocus les fait souffrir sans les faire céder ; 6, « centaines de milliers de pages » était « d'imprimés » ; 14, « Zwingli est soulagé » et « personne ne crie » n'étaient dans aucune source ; 20, « il n'aimait pas étaler cette doctrine » devient ce que dit le cours, sa mise en garde contre la curiosité ; 3, une faute de conjugaison (« s'il l'aurait pu »).
+- **Remis de l'ancienne version** : Jacques 1:13 (20), et les méthodistes, réformés et anglicans associés à l'accord de 1999 (30 ; cours 103/04, ligne 911).
+- **Un prénom** : le voleur pardonné s'appelait Mathieu, trop proche de l'évangéliste Matthieu. Il s'appelle Julien (9, 10).
+- **Titres** : douze titres ne disaient pas de qui ils parlaient (5, 6, 8, 15, 16, 21, 22, 26 à 30). On lit maintenant le chemin dans le sommaire.
+- **Prose** : suites de phrases très courtes liées (8, 13, 17, 20, 21, 22, 24, 26, 28, 29), annonces et chutes inutiles retirées (« Relisez », « Voyez », « La voici »…), au passage de la skill humaniser sur l'ensemble.
+
+### Points « À relire de près », tranchés
+- Images : toutes gardées. Le juge et le médecin, l'eau glacée, la bougie et la photographie portent leur leçon. Celle du père et de la voiture garde sa limite, dite avant le verset.
+- Doctrine : infaillibilité (5, 29), mérite et liberté (9), concupiscence et 1999 (10), messe et présence (12, 15), péché originel (16), satisfaction (19), prédestination (20), primauté (21), ordinations anglicanes (25), baptême et communion (30) : conformes aux cours, avec leurs conditions. Rien à changer, sauf la définition de la messe que j'ai ajoutée en 2, écrite pour ne pas laisser croire à un sacrifice refait.
+- Les cas imaginés sont tous annoncés.
+
+### Découpage et mesure
+Trente leçons gardées. C'est beaucoup, mais chacune a de 930 à 1 720 mots de corps, et l'introduction les range en groupes. J'ai pesé 1 et 2, 5 et 6, 7 et 8, 9 et 10, 16 et 17, 21 et 22, 27 et 28. Chaque paire porte deux questions, et une réunion donnerait 1 950 à 2 850 mots, le défaut de l'ancienne version. S'il fallait en réunir une, ce serait 7 et 8, les plus courtes. Longueur : x 1,85, suffisante.
+
+### Vérification
+Faits, dates et citations nouveaux cherchés un par un dans les cours 31/01 à 31/07 (recherche par passages, et non lecture suivie des sept cours), le diagramme lu en entier, l'ancienne version lue en entier, versets contrôlés par l'outil.
+Aucune erreur relevée dans les cours ni dans le diagramme.
+
+### Jugement
+Un débutant peut redire presque toutes ces leçons, les récits surtout. Restent plus difficiles : la 12, qui répond à quatre questions (le prêtre, les sacrements, la messe, la présence) ; la 19, où un procès et une réponse sur la Trinité se suivent ; la 20, par son sujet, dont on retient les deux certitudes de la fin mieux que les querelles de 1607 et 1618.
