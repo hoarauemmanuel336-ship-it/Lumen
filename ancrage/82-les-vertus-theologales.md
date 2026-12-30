@@ -119,3 +119,11 @@ Source : cours 82/15.txt, leçon sur la vertu des païens ; Jean 1:9 et 1:14.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+- Leçon 1, « Ce qui passe et ce qui reste » : après la définition du parler en langues, « elles durent » n'avait plus de sujet visible. La phrase est coupée et les trois vertus sont nommées.
+- Leçon 3, Pierre : « Jésus » et « l' » se confondaient (« on l'interroge sur son lien avec Jésus ») ; on demande à Pierre s'il est des siens (Matthieu 26:73).
+- Leçon 3, Inquisition : deux phrases réunies, sans changement de sens.
+- Leçon 3, sacrement de pénitence : la condition manquait. Dieu y pardonne à celui qui regrette ses péchés et les avoue.
+- Les autres corrections sont justes et utiles : rien à reprendre.

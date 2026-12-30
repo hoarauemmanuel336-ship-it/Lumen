@@ -162,3 +162,11 @@ Source : Matthieu 2:13 et 2:16 ; cours 76/04, l. 216.
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages consultés du cours 76.
+
+## Relecture
+- Leçon 1, Calvaire : trois « lui » de suite pour deux personnes ; « à côté de Jésus » rétabli.
+- Leçon 1, 1336 : après la définition de « définir », on ne voyait plus que la suite était le contenu du texte ; « Selon ce texte ».
+- Leçon 2, Thérèse : « carmélite » n'est pas expliqué ; « religieuse au carmel de Lisieux ».
+- Leçon 3, protestants : l'exemple de la greffe illustre la réponse sur la croix, et le paragraphe sur le commerce les séparait ; l'exemple remonte d'un cran. « Des abus », alors qu'un seul est donné : « un abus ».
+- Leçon 5, la parole du Roi : la raison pour laquelle la perte de Dieu vient avant le feu avait été perdue (« car il dit d'abord de s'écarter de lui ») ; rétablie. « Ceux qu'il écarte de l'autre » se lisait de travers ; ordre changé.
+- Les 20 autres corrections : justes et utiles, rien à reprendre. Aucun doute à trancher.

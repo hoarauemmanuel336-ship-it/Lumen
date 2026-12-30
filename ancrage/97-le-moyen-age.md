@@ -128,3 +128,13 @@ Source : <i>Imitation</i>, livre I, chapitre 20 ; cours 97/09.txt, lignes 232 et
 Aucune erreur prouvée.
 
 DOUTE : leçon 6, le Tiers-Ordre. L'initiation et le cours (97/07.txt, ligne 493) donnent au texte de 1221 l'exception « sauf pour défendre l'Église ou la patrie » dans le refus des armes. De mémoire, le texte de 1221 interdit les armes sans exception, et l'exception vient de la règle de Nicolas IV, en 1289. Je n'ai pas pu le vérifier dans les cours ; rien n'a été changé.
+
+## Relecture
+- Leçon 6, le Tiers-Ordre (DOUTE tranché, faute de fond) : le texte de 1221 interdit de porter des armes contre quiconque, sans exception (Memoriale propositi, n. 16). L'exception pour défendre l'Église, la foi ou le pays vient de la règle de Nicolas IV (Supra montem, 1289, ch. VII). « Le refus des armes hors de la défense de l'Église ou de la patrie » devient « le refus de porter des armes contre quiconque ». Sources : ciofs.info, « Memoriale propositi », contribution de juin 2021 (traduction du texte) ; secularfranciscansusa.org et intratext.com (ENG0652) pour Supra montem.
+- Leçon 11, le Tiers-Ordre de saint Dominique : « à la même époque » pouvait s'entendre de l'époque de Catherine, née plus d'un siècle après. La phrase dit maintenant « au temps de François », et nomme les dominicains.
+- Leçon 13, saint Ignace : « Il en garde le désir » renvoyait désormais aux Exercices, présentés juste avant. L'Imitation est nommée.
+- Leçon 4, les trois baisers : le regret était comparé à une personne (« le regret des péchés, comme cette pécheresse »). Phrase redressée.
+- Leçon 4, la prière « Souvenez-vous » : « On attribue aussi » paraissait continuer l'erreur de Bernard ; la phrase dit d'emblée que l'attribution est fausse.
+- Les autres corrections sont justes et utiles ; rien à y changer.
+
+COURS : 97/07.txt, ligne 493 (et le corrigé de la ligne 550) : « Les pénitents ne doivent pas porter d'armes offensives, sauf pour défendre l'Église ou leur patrie » est donné comme le texte de 1221. Ce texte n'a pas l'exception (n. 16 : « Non prendano contro nessuno armi da offesa, né le portino con sé »), qui date de 1289 (Supra montem, ch. VII).

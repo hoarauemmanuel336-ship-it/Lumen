@@ -101,3 +101,14 @@ Source : cours 87/07.txt, lignes 152 et 210 ; 87/04.txt, ligne 958.
 Aucune nouvelle. Celles de `erreurs-87.md` et de `clair/87-la-bioethique.erreurs.md` ne sont pas reprises ici.
 
 DOUTE : leçon 5, la parole du pape Léon XIV du 9 janvier 2026 sur la maternité de substitution n'est dans aucun cours 87 ; `manque/87-la-bioethique.md` la disait déjà confirmée par la presse et non relue sur vatican.va. Laissée telle quelle.
+
+## Relecture
+Les 13 corrections sont utiles et leurs faits se trouvent dans les cours 87 ou dans la Chérubin. Trois retouches :
+- Leçon 1, Evangelium vitae : « à toute l'Église, qui a la plus grande autorité des trois » pouvait se lire de l'Église. Devient : « une lettre du pape saint Jean-Paul II à toute l'Église. Des trois, c'est elle qui a la plus grande autorité. »
+- Leçon 6, saint Paul : « un corps, dont chacun de nous est un membre » étendait la parole à tout lecteur, baptisé ou non ; saint Paul parle des baptisés (1 Corinthiens 12:13 et 12:27). Devient : « dont chaque baptisé est un membre ».
+- Leçon 11, le coma : « ne s'éveille pas » semblait définitif, alors que le corrigé de « Trois malades » dit que le malade peut se réveiller. Devient : « ne s'éveille pas, même quand on le stimule, mais il peut en sortir » (cours 87/06.txt, ligne 782).
+
+DOUTE tranché (leçon 5, Léon XIV, 9 janvier 2026) : la parole est exacte, elle reste. Discours au corps diplomatique, lu sur vatican.va (textes anglais et italien) : la maternité de substitution viole la dignité de l'enfant et celle de la mère.
+https://www.vatican.va/content/leo-xiv/it/speeches/2026/january/documents/20260109-corpo-diplomatico.html
+
+Humaniser passé sur les lignes nouvelles : rien d'autre à reprendre. L'assembleur passe.

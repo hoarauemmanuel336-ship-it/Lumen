@@ -131,3 +131,14 @@ Source : cours 05/03.txt, ligne 921 ; cours 69/05.txt.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+- Leçon 1 : « Saül, le premier, devient infidèle » se lisait « le premier à être infidèle » ; « le premier roi ».
+- Leçon 3 : la définition du concile coupait la phrase en deux ; ramenée à « une assemblée d'évêques ».
+- Leçon 5, extension des mains : phrase trop longue, coupée.
+- Leçon 6, Pierre à Antioche : « est resté faillible » pouvait faire croire qu'on parlait de l'infaillibilité du pape ; « a encore eu des faiblesses », le mot du cours (69/03, l. 250).
+- Leçon 9 : un patriarche est lui-même un évêque, la phrase les opposait ; corrigé.
+- Leçon 10 : ce ne sont pas les diocèses qui font leur profession de foi ; tournure reprise (69/05, l. 559).
+- Leçon 11, ouverture : trois explications empilées avant le verbe ; deux phrases.
+- Leçon 11, carte de l'Orient : « un peu de vin consacré » ne disait pas que c'est le Sang du Christ ; ajouté.
+- Les 11 autres corrections : justes et utiles, rien à reprendre. Aucun doute à trancher.

@@ -67,3 +67,7 @@ Source : cours 59/02.txt, ligne 910 ; cours 33/10.txt, ligne 760.
 Vérifié sans rien changer : les 14 versets sont mot pour mot ceux de la Chérubin ; les faits de l'exemple sur la Fraternité Saint-Pie-X concordent avec les cours 98/13, 64/10 et 33/09.
 
 Erreurs trouvées dans les cours : aucune.
+
+## Relecture
+- Leçon 11, exercice « Santo subito » (faute de sens) : avec l'exemple de Jean-Paul II, l'énoncé laissait croire que l'Église avait attendu les cinq ans pour lui. Benoît XVI l'en a dispensé. L'énoncé demande maintenant pourquoi le droit prévoit une attente, une enquête et un miracle, et le corrigé dit la dispense. Source : cours 98/14.txt, lignes 1575 et 1591 ; cours 33/10.txt, ligne 1118.
+- Les sept autres corrections sont justes et utiles ; rien à y changer.

@@ -169,3 +169,11 @@ Source : cours 93/02 et 93/04.
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+
+## Relecture
+
+Les onze corrections sont fondées sur les cours ou la Chérubin. Deux retouches :
+- Leçon 3, Marthe : « deux sœurs l'accueillent » s'écartait de Luc 10:38, où c'est Marthe qui accueille, et « Marie » seule pouvait se confondre avec la mère de Jésus, nommée au paragraphe d'avant. Texte : « Un jour, une femme appelée Marthe l'accueille chez elle. Sa sœur, Marie, s'assied pour écouter sa parole. »
+- Leçon 9, Action française : « Charles Maurras, un mouvement nationaliste » se lisait mal. Texte : « L'Action française, le mouvement nationaliste de Charles Maurras, voulait rétablir la monarchie. Elle défendait l'Église… »
+Aucun doute à trancher.

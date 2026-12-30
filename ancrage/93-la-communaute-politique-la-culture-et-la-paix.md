@@ -228,3 +228,14 @@ Source : cours 93/11 (message du 8 décembre 2025 ; « quand Pierre tire l'épé
 Aucune.
 
 DOUTE : leçon 10, « environ un Polonais sur six » ne se trouve pas dans les cours consultés (93/11 dit « une grande partie de sa population ») ; le chiffre est gardé tel quel.
+
+## Relecture
+Les 15 corrections sont utiles. Trois retouches :
+- Leçon 3, empereurs byzantins : « les patriarches » laissait entendre que tous l'avaient été ; l'ancien « des patriarches » est rétabli, l'explication reste.
+- Leçon 7, jubilé de 2025 : la phrase ajoutée (« L'Église célèbre elle aussi des jubilés… ») coupait le lien entre les nouveaux prêts et l'appel de François, et répétait la leçon 4. Devient : « Pour le jubilé de 2025, une année sainte célébrée par toute l'Église, François a demandé… »
+- Leçon 10, évêques de Pologne : voir le doute ci-dessous.
+
+DOUTE tranché (leçon 10, « environ un Polonais sur six ») : la proportion n'est dans aucun cours et varie selon les sources (un sixième ou un cinquième, d'après la population retenue). Le total est mieux établi : 5,6 à 5,8 millions selon l'Institut polonais de la mémoire nationale (2009), environ 6 millions selon d'autres. Devient : « coûte la vie à près de six millions de citoyens polonais ».
+Source des estimations (Wikipédia, faute de mieux) : https://en.wikipedia.org/wiki/World_War_II_casualties_of_Poland
+
+Humaniser passé sur les lignes nouvelles : rien d'autre à reprendre. L'assembleur passe.

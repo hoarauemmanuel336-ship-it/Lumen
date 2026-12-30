@@ -166,3 +166,13 @@ Source : cours 96/06.txt, lignes 288 et 1623
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les vingt-cinq corrections ont été lues dans leur leçon ; faits contrôlés dans les cours, versets dans la Chérubin, humaniser passée sur les lignes nouvelles. Sept retouches :
+- Leçon 3, Saint-Sacrement : « l'hostie consacrée où le Christ est présent » devient « c'est-à-dire devant le Christ présent dans l'hostie consacrée, et il y trouve une grande paix » ; la première tournure laissait croire que l'hostie reste du pain où le Christ viendrait se loger.
+- Leçon 6, le guide : phrase remise d'aplomb (« Un guide l'aide : c'est une personne expérimentée, à qui elle parle… »).
+- Leçon 7, la retraite : l'explication passe entre parenthèses, car elle coupait la phrase en deux.
+- Leçon 7, corrigé de « Expliquer une image » : « Arrivée à cette union » n'avait pas d'antécédent dans le corrigé ; « Unie ainsi à Dieu, elle remercie la nuit ».
+- Leçon 8, Pierre : « Alors » devient « En voyant cela » (Luc 5:8, « À cette vue »), parce que la correction avait perdu l'idée que Pierre se connaît en regardant Jésus agir.
+- Leçon 11, les miracles : « des miracles obtenus après la mort du futur saint par son intercession, le plus souvent des guérisons » ; tous sont postérieurs à la mort, et non les seules guérisons (cours 96/06, ligne 1092 ; 96/01, ligne 1257).
+- Leçon 11, Lourdes : « en 1862 » retiré, la date étant déjà dans la même leçon.

@@ -163,3 +163,10 @@ Source : 1 Rois 19:4-7 ; cours 94/07.txt, ligne 985.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+
+Les vingt-quatre corrections sont justes, versets compris. Une retouche :
+- Leçon 5, l'eucharistie : la définition était glissée au milieu de la phrase, qu'elle coupait de « Notre Père ». Elle fait maintenant une phrase à part : « Le plus grand de ces sacrements est l'eucharistie : à la messe, le pain et le vin deviennent le corps et le sang du Christ. »
+Aucun doute à trancher.

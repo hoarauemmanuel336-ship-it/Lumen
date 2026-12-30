@@ -112,3 +112,10 @@ Source : leçon 11 de l'initiation, exemple du fileur et de la traductrice
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 16 corrections sont utiles et leurs faits se trouvent dans les cours ou dans la Chérubin. Deux retouches :
+- Leçon 3, encadré sur la justice sociale (faute de sens) : « le patron qui sous-paie ses ouvriers toute l'année reste injuste envers eux » contredisait le paragraphe d'avant, où le patron que la concurrence empêche de payer davantage n'a peut-être rien à se reprocher, et le corrigé de « Chercher l'injustice » (« Si ce patron peut payer davantage, il le doit »). Devient : « le patron qui pourrait payer un juste salaire et ne le fait pas reste injuste envers ses ouvriers, même s'il leur offre de belles étrennes à Noël. »
+- Leçon 6, le Catéchisme : le numéro (n. 2309) suivait l'explication du livre ; il est remis juste après le titre.
+
+Aucun doute à trancher. Humaniser passé sur les lignes nouvelles : rien d'autre à reprendre. L'assembleur passe.

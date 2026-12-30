@@ -148,3 +148,13 @@ Source : accord avec l'énoncé, rien d'ajouté.
 Aucune. L'exemple des trois voleurs (correction 4) et le Kyrie (correction 17) sont justes dans le cours : le défaut venait du résumé.
 
 DOUTE : leçon 2, fin de « Donner à une faute son nom » : le verset 1 Corinthiens 6:19 est coupé après « Ne savez-vous pas que », et sa fin (« et que vous ne vous appartenez pas ») se rattache mal au début. Il est exact et compréhensible, je n'y ai pas touché.
+
+
+## Relecture
+- DOUTE tranché (leçon 2, 1 Corinthiens 6:19) : la citation coupée ne tenait pas grammaticalement ; le verset est rendu en entier.
+- Leçon 3, indulgences : les conditions manquaient. Ajout de « fidèle bien disposé », de « certaines conditions » (cours sur les indulgences ; Catéchisme, n. 1471) et de « tout ou partie ».
+- Leçon 6, loi naturelle : « que chacun porte en lui » pouvait s'entendre d'une morale propre à chacun ; elle est inscrite en tout homme et la raison peut la connaître (cours 83/01 et 83/03).
+- Leçon 6, Sodome : Lot est présenté, neveu d'Abraham (Genèse 14:12 ; cours 83/02).
+- Leçon 9, femme adultère : « Il répond » sans question posée, et « lui jette » se lisait comme un constat. La question est dite, et l'invitation est claire (Jean 8:5-9).
+- Leçon 2, jugement dernier, et leçon 4, Gethsémani : phrases rendues plus coulantes.
+- Les autres corrections sont justes et utiles. La correction 22 du compte rendu répète la 21.

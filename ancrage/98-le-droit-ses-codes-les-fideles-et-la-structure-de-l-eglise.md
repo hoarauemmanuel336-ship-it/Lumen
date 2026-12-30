@@ -123,3 +123,9 @@ Source : cours 98/08.txt, ligne 86 ; 98/03.txt, ligne 663
 
 ## Erreurs trouvées dans les cours
 cours 98/06.txt, ligne 27 (leçon 1, sur Pierre) : « Pendant la Passion, Jésus confie à Pierre une mission envers les autres Apôtres », suivi de Luc 22:32. La parole est dite pendant le dernier repas (Luc 22:14, « Jésus se mit à table »), avant le départ pour le mont des Oliviers (Luc 22:39). C'est une imprécision plus qu'une erreur, puisque la liturgie fait commencer le récit de la Passion à ce repas. Cours non modifié.
+
+## Relecture
+- Leçon 8, l'assemblée de Jérusalem : « toute l'Église s'associa à son envoi » ne se comprenait pas. La phrase suit maintenant Actes 15:22 : la décision est prise par les Apôtres et les presbytres, et toute l'Église choisit avec eux ceux qui la porteront.
+- Leçon 2, l'institut : « Une religieuse... la communauté religieuse » se répétait ; « la communauté dont elle est membre » suffit.
+- Leçon 5, la réputation : deux virgules retirées, qui coupaient le sujet de son verbe.
+- Les autres corrections sont justes et utiles ; rien à y changer. La remarque sur Luc 22:32 dans le cours 98/06 est une imprécision, sans erreur de fond.

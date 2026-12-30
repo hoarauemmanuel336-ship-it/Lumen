@@ -189,3 +189,14 @@ Source : cours 84/06 (les martyrs d'Abitène) ; cours 84/04 (saint Justin, philo
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+
+## Relecture
+- Leçon 1, réformés : la phrase pouvait faire des orthodoxes des héritiers de Calvin ; elle est retournée.
+- Leçon 1, images : « bien avant les controverses sur les images », comme dans le cours 84/01.
+- Leçon 3, « haïr » sa vie : « il » n'avait plus de sujet clair, remplacé par « Jésus ».
+- Leçon 4, serpent de bronze, et leçon 5, chaîne de prières : phrases trop chargées, dénouées.
+- Leçon 6, saut du Temple : personne ne force Dieu ; « vouloir forcer », comme dans le corrigé du bilan.
+- Leçon 8, « rompre le pain » : présenté comme le nom que les premiers chrétiens donnaient à la célébration.
+- Leçon 8, Abitène : « Ils meurent en prison » est dans le cours, mais Benoît XVI (homélie de Bari, 29 mai 2005) dit qu'ils furent tués après des tortures. « Ils meurent martyrs » s'accorde aux deux et au corrigé.
+- Les autres corrections sont justes et utiles : rien à reprendre.

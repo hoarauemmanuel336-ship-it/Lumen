@@ -268,3 +268,12 @@ Source : leçon 9 elle-même (tableau et quatre questions) ; cours 65/05
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages consultés.
+
+## Relecture
+- Leçon 1, Annonciation : « l'annonce faite à Marie » ne disait pas de quoi ; ajouté « de la naissance de Jésus » (Luc 1:31).
+- Leçon 2, encadré « Attention » : « rassemblée devant Pilate », pour que la phrase se lise d'un trait.
+- Leçon 5, reproches : « La mer est ici » venait après deux couplets, dont le second parle du sceptre ; « La mer du premier couplet ».
+- Leçon 6, corrigé de l'exercice 3 : le lien entre le conseil et l'exemple de Marie avait disparu ; rétabli (Jean 19:25-26).
+- Leçon 7, « heureuse faute » : le paragraphe sur Adam arrivait sans lien avec le refrain, et « le premier homme » est déjà dit à la leçon 6 ; l'enchaînement est repris.
+- Leçon 7, 5e lecture : « Le prophète offre à manger » était inexact, c'est Dieu qui parle (Isaïe 55:1-3).
+- Les 22 autres corrections : justes et utiles, rien à reprendre. Aucun doute à trancher.

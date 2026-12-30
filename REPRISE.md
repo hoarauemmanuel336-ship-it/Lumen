@@ -62,3 +62,7 @@ Si cette archive manque, les textes se refont : reprendre au coffre les cours et
 
 ## 29 déc. 2026 (compte 2) : les 40 initiations sans trace de comparaison avec leur diagramme
 Comparées (`verifdiag/<NOM>.md`), 192 petits ajouts, relus par d'autres agents, passés par humaniser, assemblés, mesurés à l'écran. `verifdiag/liste.txt` donne les 40. Avec elles, 11 diagrammes et 5 cours corrigés (`corr7/journal.json`, fichiers dans `corr7/poses.tar.xz`, faits à partir des versions en ligne du 29 au matin). **En ligne depuis le 29 déc. 2026 au matin (envoyées, reprises et comparées : identiques ; sommaire sur `main`).**
+
+
+## 30 déc. 2026 (compte 2) : les encadrés, exemples et exercices qui s'appuyaient sur ce que la leçon ne disait pas
+Emmanuel a trouvé un encadré sur les nourrissons des Amalécites que la leçon n'annonçait pas. Les 173 initiations ont été relues sur ce point (`ANCRAGE.md`, un agent par initiation), puis les corrections relues par d'autres agents et passées par humaniser (`RELIREANCRAGE.md`) : 2 648 corrections, comptes rendus dans `ancrage/<NOM>.md`, versions d'avant dans `ancrage/avant/`. 173 assemblées, 346 mesures d'écran sans débordement. Avec elles, 13 cours et 2 diagrammes corrigés (`corr9/corr9.py`, `corr9/journal.json`, à partir des versions en ligne du 30 déc.). **Pas encore en ligne : attend l'accord d'Emmanuel.** Avant l'envoi : les 173 initiations en ligne étaient identiques à la branche le 30 déc. à 15 h.

@@ -225,3 +225,21 @@ Source : 100-la-theologie-pastorale.source.html, ligne 853 ; erreurs-99-la-catec
 Aucune nouvelle.
 
 DOUTE : le 17 (leçon 9) figurait déjà dans l'initiation ; il n'est dans aucun cours du thème 99, et je ne l'ai pas vérifié.
+
+## Relecture
+
+Les 23 corrections sont utiles et gardées ; les faits et les versets ont été repris dans les cours et la Chérubin. Onze endroits retouchés :
+
+- Correction 17 (leçon 7, première communion). Le récit de la Cène ne parlait que du pain, alors que la phrase suivante dit que le pain et le vin deviennent le Corps et le Sang. Ajouté : « Puis il leur donna la coupe de vin, en disant que c'était son sang, versé pour eux. » (Luc 22:20 ; Matthieu 26:28 ; cours/99/06.txt, ligne 414). « Il apprend » devient « L'enfant apprend », car « il » aurait désigné Jésus.
+- Correction 7 (leçon 4). « Marthe, qui pleure son frère Lazare » : en Jean 11:31-33, c'est Marie qui pleure. Après : « Marthe, dont le frère, Lazare, vient de mourir ».
+- Correction 21 (leçon 9, Zachée). Il promet de rendre quatre fois plus (Luc 19:8) : précisé. « elle naît de cette rencontre » évite « vient » deux fois.
+- Correction 22 (leçon 9, Pentecôte). Les Actes comparent : « un bruit pareil à celui d'un violent coup de vent », « des langues qu'on aurait dites de feu » (2:2-3). La comparaison est rendue.
+- Correction 14 (leçon 6, la Pâque). « sauvé d'Égypte » devient « fait sortir d'Égypte », comme dans Exode 20:2 cité à la leçon 2.
+- Correction 8 (leçon 4). « Trois dimanches de suite, on lit une page » pouvait faire croire à la même page relue : « trois pages de saint Jean ».
+- Correction 23 (leçon 9, le 119). Phrase trop hachée, reprise ; le 17 est présenté lui aussi.
+- Correction 5 (leçon 3, saint Augustin), correction 10 (leçon 5, concile de Trente, dates entre parenthèses) et correction 12 (leçon 5, le fils perdu) : phrases allégées, même sens.
+- Leçon 5, corrigé « S'en servir avec justesse » : la dernière Cène y paraît deux leçons avant d'être expliquée. Ajouté : « le dernier repas de Jésus avec ses Apôtres ».
+
+DOUTE tranché : le 17 est juste. La gendarmerie nationale (page « Mineurs en danger ») donne le 119, jour et nuit, et le 17 en cas de danger immédiat ; info.gouv.fr dit de même (17 ou 112). La fiche F781 de service-public.gouv.fr confirme le 119 et l'obligation de signaler.
+
+Aucune erreur trouvée dans le cours.

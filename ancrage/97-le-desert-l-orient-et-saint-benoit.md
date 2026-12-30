@@ -204,3 +204,13 @@ Source : cours 97/01 (« la Compagnie de Jésus, approuvée par le pape Paul III
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (recherches ciblées ; les cours n'ont pas été relus en entier).
+
+## Relecture
+Les dix-sept corrections ont été lues dans leur leçon ; faits contrôlés dans les cours, versets dans la Chérubin, humaniser passée sur les lignes nouvelles. Retouches :
+- Leçon 6, « Péché capital » : le péché mortel était défini par la seule faute grave ; ajouté « commise en sachant ce qu'elle est et en la voulant » (cours 83 : matière grave, pleine connaissance, consentement délibéré).
+- Leçon 4, le diable : « au désert » retiré ; il cite le psaume au sommet du Temple (Matthieu 4:5-6).
+- Leçon 6, Pélage : « Cette opinion » suivait le paragraphe sur le concile d'Orange et pouvait désigner son enseignement ; « L'opinion de Cassien ». « Il tient la grâce pour nécessaire à chaque étape » retiré, car la partie s'ouvre sur cette phrase.
+- Leçon 8, Climaque : « On a donc appelé l'auteur » suivait le récit de Jacob sans conséquence ; « De là vient le surnom de l'auteur ».
+- Leçon 4, péchés véniels : « même véniels, c'est-à-dire légers », plus court.
+- Leçon 4, corrigé de l'exercice 3 : « le mot » deux fois dans la phrase ; « l'apatheia ».
+- Leçon 10, l'échelle : « s'y trouvait déjà » devient « se trouvait déjà au désert ».

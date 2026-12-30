@@ -81,3 +81,10 @@ Source : initiation, leçon 9, et cours 97/16.txt, ligne 391.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les onze corrections ont été lues dans leur leçon ; faits contrôlés dans les cours, versets dans la Chérubin, humaniser passée sur les lignes nouvelles. Quatre retouches, aucune faute de sens :
+- Leçon 2, corrigé de « Guider sans pousser » : « à ce jeune homme » devient « à chacun », l'expression revenant dans la phrase suivante.
+- Leçon 3, le Carmel : « elle vit » devient « Thérèse vit », parce que la phrase ajoutée sur l'ordre avait éloigné le sujet.
+- Leçon 3, Marthe et Marie : « elle rappelle deux sœurs » devient « elle évoque deux sœurs ».
+- Leçon 9, le fils prodigue : récit coupé en deux phrases, sans « au loin » suivi de « du plus loin ».

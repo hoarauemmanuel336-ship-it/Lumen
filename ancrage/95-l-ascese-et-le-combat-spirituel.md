@@ -172,3 +172,15 @@ Quand deux corrections touchent le même paragraphe, « Avant » donne le paragr
 
 ## Erreurs trouvées dans les cours
 Aucune parmi les passages ouverts pour ces vérifications.
+
+
+## Relecture
+
+Six retouches, le reste est juste :
+- Leçon 10, saint Paul : le texte le disait envoyé à Ananie ; dans Actes 9:6-18, il est envoyé dans la ville, et c'est Ananie qui vient à lui. Texte : « Elle l'envoya pourtant dans la ville, où un chrétien, Ananie, vint le trouver et le baptisa. »
+- Leçon 11, supérieur majeur : « celui qui a autorité sur lui dans son ordre » pouvait désigner le supérieur de sa maison, donc envoyer une victime à la mauvaise personne. Texte : « celui qui gouverne tout son ordre ou sa province » (Code de droit canonique, canon 620, vatican.va). La phrase, trop longue, est coupée avant « porter plainte ».
+- Leçon 6, le serpent : « Vient donc un démenti » était un faux lien ; « ensuite » est rétabli.
+- Leçon 8, Padre Pio : « capucin » ne disait pas qu'il était prêtre. Texte : « un prêtre italien de l'ordre des capucins ».
+- Leçon 3, Thérèse de Lisieux : « on ne les lui permettait pas, et sa santé non plus » était bancal. Texte : « n'avait guère le droit de faire de grandes pénitences, et sa santé ne le permettait pas » (cours 95/02).
+- Leçon 4, Grégoire le Grand : phrase allégée (« le récit de la chute, la première faute, que raconte la Genèse »).
+Aucun doute à trancher.
