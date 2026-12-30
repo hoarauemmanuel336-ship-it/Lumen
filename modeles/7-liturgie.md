@@ -49,3 +49,20 @@ Une adulte, Nathalie, fait le même chemin en un an et demi au moins : elle déc
 
 ### Jugement
 La leçon se redit. Ce qui la porte est le chemin dans l'église : le lecteur retrouve chaque geste en se rappelant où il était. La seconde demande un peu plus de mémoire, à cause des noms (catéchumène, appel décisif, scrutins) ; le tableau final et l'histoire de Nathalie y suppléent.
+
+## Mesure
+Corps des leçons, sans objectifs, mots clés ni exercices : **1 820 mots** dans la leçon en ligne, **4 980** dans le modèle long, **environ 3 850** aujourd'hui (2 450 pour l'enfant, 1 400 pour l'adulte). Les deux leçons restent : l'enfant et l'adulte font deux célébrations, et les réunir obligerait à quitter l'une au milieu. Les parties qui précèdent décrivent la version longue.
+
+Ce que chaque leçon doit laisser : l'eau et les paroles font le baptême, les gestes d'avant y conduisent et ceux d'après montrent ce que Dieu a donné ; un adulte fait le même chemin en plus d'un an, parce qu'il répond en son propre nom, et ce qu'il reçoit reste un don.
+
+**Laissé au cours complet**
+- L'enfant : le demi-tour d'ouest en est à Jérusalem, le détail de la prière sur l'eau, l'habit blanc porté dans l'Antiquité, l'inscription au registre, le verset de saint Jean sur les enfants de Dieu, le baptême pendant la messe, la question posée au milieu de la leçon, que l'exercice sur l'exorcisme reprenait.
+- L'adulte : la croix tracée sur les sens, la règle des trois ans, les trois récits de saint Jean lus au Carême, le Credo récité la veille de Pâques, le mot latin pour le garant, l'exemple de la marraine éloignée, la question finale, que l'exercice sur le délai reprenait.
+- Les tableaux gardent seulement les lieux et les pas : le sens de chaque geste est dans la leçon et dans l'essentiel.
+
+**Gardé en entier** : le bain et ce que Dieu y donne, le non et le oui, l'explication de l'exorcisme, les récits d'où viennent l'huile et l'*Effata*, l'origine du Credo, les conditions du parrain, les cas où un geste s'omet, le danger de mort.
+
+**Comment on choisit ce qui reste**
+1. Chaque geste de la célébration reste à sa place, vu puis expliqué par une seule source, la plus parlante : un récit de la Bible ou un usage ancien.
+2. Le centre du sacrement garde toute sa longueur ; on gagne de la place sur l'histoire des rites et sur leurs variantes.
+3. Une explication reste quand, sans elle, le geste étonnerait ou inquiéterait celui qui y assiste.

@@ -48,3 +48,21 @@ Des chrétiens en ont pourtant lâché une pour protéger le reste. Les uns ont 
 
 ### À savoir si le modèle est retenu
 Le titre de Mère de Dieu et Éphèse reviennent dans les leçons « Comment l'Église a trouvé ces mots » et « Dieu est né, Dieu est mort » : à alléger là-bas.
+
+## Mesure
+
+**Longueur du corps** (ouverture et parties, sans objectifs, essentiel, mots clés ni exercices) : leçon en ligne 834 mots, modèle long 4 680, modèle réduit 2 918. Deux leçons, car la matière porte deux idées. Exercices et le reste compris : 1 387, 6 430, 4 469.
+
+**Ce que le lecteur doit avoir compris.** Leçon 1 : celui qui dort dans la barque et celui à qui la mer obéit sont le même, le Fils de Dieu devenu homme. Leçon 2 : on se trompe sur lui en perdant l'une des trois vérités, et la phrase de Chalcédoine les garde ensemble.
+
+**Laissé au cours complet**
+- Leçon 1 : Thomas (le paralysé montre déjà que Jésus agit comme Dieu, et saint Jean le dit en toutes lettres) ; le second psaume ; la preuve par le sang et l'eau ; la scène de Lazare, devenue un exercice, les deux questions s'essayant désormais sur la tempête elle-même.
+- Leçon 2 : le tableau des six erreurs et leurs noms. Les idées restent toutes, rangées sous la vérité qu'elles perdent. Arius, Apollinaire, Nestorius et Eutychès sont nommés et racontés dans la leçon suivante du même cours, « Mère de Dieu » et Éphèse dans celle-ci et dans la quatrième. Les Églises d'Orient et les déclarations communes ont leur partie entière dans la leçon suivante. Restent au seul cours complet : les mots « docètes » et « adoptianisme », les disciples d'Arius sur l'âme de Jésus, Nicée comme origine de « consubstantiel », le projet « de deux natures », le poisson grillé.
+- « Hypostase » attend la troisième leçon, qui l'explique et s'en sert ; l'exercice de bilan qui l'emploie reste juste.
+
+**Comment on choisit ce qui reste**
+1. Suivre une seule scène du début à la fin et lui faire porter la question, l'essai des mots nouveaux et la réponse ; une autre scène entre quand elle montre ce que la première ne montre pas.
+2. Garder chaque erreur par son idée, sous la vérité qu'elle perd ; les noms et les dates viennent là où leur histoire est racontée.
+3. Regarder les leçons suivantes avant de couper : ce qu'elles développent s'annonce ici par l'idée seule, et ce dont elles ont besoin reste.
+
+**À savoir si le modèle est retenu.** La leçon suivante commence par supposer connues « les grandes erreurs » : c'est encore vrai des idées, plus des noms, qu'elle présente elle-même. Dans la leçon « Une humanité qui est celle du Fils », les images de l'alliage et des deux amis reviennent, dans le texte et dans un exercice : à alléger au besoin.

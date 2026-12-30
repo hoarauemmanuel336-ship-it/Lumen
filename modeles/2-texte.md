@@ -58,3 +58,23 @@ Qui est-ce ? Un Éthiopien le demande à Philippe sur son char. Le peuple d'Isra
 - Leçon 3, expiation : la désobéissance des hommes et l'obéissance du Christ (Catéchisme, n. 615) ; pourquoi un seul peut offrir pour tous (n. 616, d'après les cours sur la Rédemption) ; Jésus jamais rejeté comme un pécheur (n. 603). La comparaison de la mère ne laisse plus croire que les souffrances ne comptent pas. L'essentiel et l'exercice suivent.
 - Leçon 3, lecture juive : le document de 2001 (n. 22) a été relu sur le site du Vatican. La leçon dit maintenant que cette lecture prolonge celle de l'époque du Temple, que chaque lecture tient à la foi du lecteur, et que l'avis d'une commission n'est pas un dogme.
 - Le reste (faits, dates, versets, degrés de certitude) a été comparé au cours et à la Chérubin, et tient.
+
+## Mesure
+Corps des leçons (les parties, versets compris) : 1 641 mots dans la leçon actuelle, 6 185 dans la version longue, en trois leçons, et 3 797 dans celle-ci, en deux leçons (2 195 et 1 602). Avec le début, les exercices et les mots clés : 2 403, 9 026, puis 5 372. Le total dépasse un peu les 3 500 visés : le quatrième chant, lu en entier, compte à lui seul près de 500 mots.
+
+Les parties ci-dessus décrivent la version longue. Dans la version réduite, les trois premiers chants et le quatrième tiennent dans une même leçon. Le lecteur sait ainsi ce que le Serviteur est pour Dieu quand il rencontre ceux qui le croient puni. La seconde leçon garde la question du voyageur éthiopien et la réponse de l'Église.
+
+Laissé au cours complet :
+- les trois premiers chants lus en entier : chacun garde ses versets décisifs, et ce que dit le reste se raconte en une phrase ;
+- l'image du village et du visage brûlé, celle de la mère au chevet de son enfant : le poème fait déjà sentir ce qu'elles montraient ;
+- le tableau des quatre chants, qui redisait ce que l'on venait de lire : une phrase garde le mouvement (la souffrance grandit, la voix s'éteint, la mission s'élargit) ;
+- trois des sept rapprochements avec les Évangiles : il en reste un par chant ;
+- Cyrus comparé au Serviteur, le détail du sacrifice de réparation, le butin partagé, les brebis égarées, les hypothèses sur l'identité des témoins, la traduction grecque d'« asperger » ;
+- Origène, l'ancienne traduction juive qui nomme le Messie, l'arrière-plan du document de 2001.
+
+Toutes les nuances de la leçon actuelle restent : l'innocent qui ne devient pas coupable, le crime qui reste un crime, la résurrection pas encore clairement dite, le petit reste fidèle, le sens plein, la lecture juive, et la mise en garde qui protège les victimes.
+
+### Comment choisir ce qui reste
+1. Le texte central se lit en entier. Les textes qui y préparent donnent le verset qui fait avancer le portrait, et le reste se raconte en une phrase.
+2. L'explication va d'abord au mot sur lequel toute la page bascule et au passage qui heurte. Une difficulté de détail se signale en une phrase, avec son degré de certitude.
+3. Quand le texte fait voir lui-même une idée, il suffit : l'image inventée et le tableau servent quand il ne la montre pas.

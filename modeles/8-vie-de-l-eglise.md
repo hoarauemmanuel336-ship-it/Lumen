@@ -56,3 +56,23 @@ Kenji avait fait un vrai mariage avec Aiko, qui le quitte à cause de son baptê
 - Ajouts tirés du cours : les époux lisent les témoignages avant le jugement ; le silence d'Aiko vaudrait un refus ; la dispense des deux questions a deux conditions réunies ; pour la dissolution en faveur de la foi, l'engagement propre à chacun, signé par les deux (article 5 des normes de 2001), et les limites des articles 6 et 7, qui manquaient.
 - Vérifié hors du cours, sur le site du Vatican (par un outil qui résume la page) : les normes de 2001 ; Familiaris consortio 82 (communion des catholiques mariés seulement à la mairie) et 83 (soutien dû à l'époux séparé).
 - Ce qui reste tel quel : les trois histoires, leur ordre, le tableau final et les exercices, sauf les deux corrigés touchés par ces changements.
+
+## Mesure
+Corps des leçons (situation de départ et parties, même façon de compter, signes isolés compris) : leçon actuelle 1 000 mots ; modèle long 5 352 en trois leçons ; modèle réduit environ 3 060 en deux leçons, 1 480 pour la nullité, 1 580 pour réparer et dissoudre. C'est un peu au-dessus des 2 900 visés : sous ce seuil, il aurait fallu retirer une condition de droit ou tasser les phrases.
+
+Ce que le lecteur doit avoir compris :
+1. L'Église ne défait pas un mariage : elle cherche, preuves à l'appui, si quelque chose manquait le premier jour.
+2. L'Église peut écarter ce que sa loi a posé, et le pape délier certains vrais mariages ; elle ne peut ni dire oui à la place des époux, ni défaire le mariage consommé de deux baptisés.
+
+Laissé au cours complet :
+- Nullité : l'image du notaire, le délai donné à Julien, la lecture du dossier avant le jugement, la présence du défenseur du lien quand les deux époux sont d'accord, l'abus qui explique la règle de 1741, les raisons du rôle de l'évêque, le rappel des devoirs envers l'ancien conjoint.
+- Réparer : le couple de Julie et Antoine (la voie ordinaire se dit désormais avec Maria et Jean), les deux raisons du nouveau oui, le défaut secret, l'effet sur les années passées, la dispense quand Jean n'est pas baptisé, la régularisation à l'insu d'un époux, les cas réservés à Rome.
+- Dissoudre : 1 Corinthiens 7:12 et Matthieu 16:19 cités en toutes lettres (leur enseignement reste), Fatou et Moussa, la dispense des deux questions et le silence, les promesses et les limites de la dissolution en faveur de la foi, les cas nés des missions, l'autorité de la doctrine du canon 1141.
+- Exercices : « La fête des vingt-cinq ans », « Un sacrement imposé ? », « Deux poids, deux mesures ? » ; « Appliquer la réponse de saint Paul » et « Possible ou non ? » n'en font plus qu'un.
+
+Pour choisir ce qui reste :
+- Une personne porte une question. Le chemin facile et le chemin difficile se racontent avec elle, et le second couple s'efface.
+- Chaque règle garde sa condition et sa raison ; les modalités de la règle (délais, dispenses rares, formalités) vont au cours complet.
+- Le cas dont on change un seul élément passe avant l'image : il montre la même idée en restant dans l'histoire. La réponse due à la personne blessée garde toute sa place.
+
+Les parties plus haut décrivent la version longue. Dans la version réduite, une leçon devient deux : les liens `#l7` à `#l11` se décalent d'un rang, et « certitude morale » et « défenseur du lien » restent dans la première.

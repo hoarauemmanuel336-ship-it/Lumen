@@ -2,6 +2,43 @@
 
 À lire en entier par l'IA qui reprend, depuis n'importe quel compte Claude. Emmanuel lui dira par exemple : « reprends le travail sur les initiations, la branche travail/initiations du dépôt Lumen ».
 
+# OÙ L'ON EN EST (depuis le 30 décembre 2026) : LA REFONTE
+
+**Ce qui se fait.** Les 173 initiations sont en ligne et justes, mais elles résument pour quelqu'un qui connaît déjà (Emmanuel : « on s'y perd si on n'a pas déjà lu la Bible, il y a des trous »). On les reprend toutes pour qu'un débutant les suive. Emmanuel a dit oui à la méthode des neuf modèles, un par genre, ramenés **autour du double de la longueur actuelle** (« okay fais ça »), et veut que **tout parte en ligne en même temps, à la fin** (« on mettra tout en ligne, en même temps »), sur son « dépose-le ».
+
+**La méthode est écrite, il n'y a rien à réinventer :**
+| Fichier | Ce qu'il contient |
+|---|---|
+| `REFONTE.md` | la consigne de celui qui récrit une initiation : le lecteur, le diagnostic, **comment combler les trous**, **comment faire les encadrés « Attention », les exemples et les exercices**, la longueur, les sources, l'accord des leçons entre elles |
+| `RELIREREFONTE.md` | la consigne du relecteur : d'abord comme un débutant, sans aucune source, puis comme vérificateur |
+| `modeles/<GENRE>.lecon.html` et `.md` | les neuf leçons modèles et les principes de chaque genre (`modeles/longs/` : leur première version, quatre fois plus longue ; `RACCOURCIR.md` : comment on les a ramenées à la mesure) |
+| `ANCRAGE.md`, `RELIREANCRAGE.md`, `ancrage/<NOM>.md` | la vérification des encadrés, exemples et exercices, **faite** pour les 173 (2 648 corrections) et déjà posée dans les `.source.html` ; la refonte part de là et garde ces corrections |
+
+**L'avancement** : `python3 refonte/file.py etat`. Chaque initiation va de `ouvert` à `en cours`, `fait`, `en relecture`, `relu`, `posé`. Ce qui est écrit est dans `refonte/<NOM>.source.html` (fini ou en cours), son compte rendu dans `refonte/<NOM>.md`. Les fichiers `<NOM>.source.html` de la racine restent la version d'avant la refonte jusqu'à `posé`. Toute la branche avant la refonte : `git show 5a42e08:<NOM>.source.html`.
+
+**Continuer.** Installer (plus bas), puis :
+1. Ce qui est `en cours` ou `en relecture` sans agent vivant (le cas après un changement de compte) : `python3 refonte/file.py rouvrir <NOM>` si c'était l'écriture (l'agent suivant garde ce qui est déjà écrit), `rerelire <NOM>` si c'était la relecture.
+2. Lancer un agent par initiation, 32 en marche au plus : « Lis en entier /home/claude/abreges/REFONTE.md et applique-la. Prends ton initiation dans la file (une seule). » À mesure qu'il y a des `fait`, un autre agent chacune : « Lis en entier /home/claude/abreges/RELIREREFONTE.md et applique-la (une seule initiation). »
+3. L'IA principale lit elle-même des leçons entières dans chaque bloc : se suivent-elles sans rien savoir ? les encadrés tombent-ils juste ? la longueur reste-t-elle autour du double ? Ce qu'elle apprend s'ajoute aux deux consignes. Une initiation faible repart par `rouvrir` ou `rerelire`, avec une ligne dans `refonte/<NOM>.md` qui dit pourquoi.
+4. `bash sauver-tout.sh` toutes les cinq minutes environ, travail en cours compris.
+5. Quand elles sont `relu` : `bash refonte/poser.sh NOM…`.
+
+**Finir et mettre en ligne**, quand les 173 sont `posé` :
+1. Assembler tout (`for f in *.source.html; do python3 assembler.py ${f%.source.html}; done`), puis mesurer à l'écran, téléphone et ordinateur, sans débordement (`essai-ecran/`, le serveur `srv.py` puis `debA.py 0`, `1`, `2` ; les chemins en tête sont à adapter).
+2. Rassembler les erreurs trouvées dans les cours et les diagrammes (`grep -h "^COURS :\|^DIAGRAMME :" refonte/*.md`, et les parties « Erreurs trouvées »), les vérifier, les corriger sur les versions **en ligne** reprises au coffre, avec celles du 30 décembre qui attendent déjà (`corr9/corr9.py`, 13 cours et 2 diagrammes, tout faits dans `corr9/poses.tar.xz`), et inscrire pour les audios ce qui les touche (`documentation/audios-a-corriger.md`).
+3. Les coches « Je sais… » d'un lecteur se rangent sous le numéro de la leçon (`l01.1`) : les leçons changeant, regarder dans `pages/etude.js` comment une initiation les garde, et faire en sorte qu'une ancienne coche ne se pose pas sur une affirmation nouvelle. Même chose pour la place de lecture.
+4. Vérifier que les versions en ligne n'ont pas bougé depuis (reprendre et comparer à `ancrage/avant/` assemblé), sinon reporter le changement.
+5. Montrer le résultat à Emmanuel (quelques initiations à lire, dont La royauté), et attendre son **« dépose-le »**.
+6. L'envoi, sans rien écraser : `documentation/abreges.md` du dépôt Lumen, « Les envoyer au coffre sans rien écraser ». Un seul fichier d'essai (`48-la-passion`), le reprendre et comparer, puis les lots : noms dans `envois.json`, cours et diagrammes dans `poses/cours` et `poses/diagrammes`, `python3 envoyer.py NOM espece:lot`, `bash attendre.sh NOM`, puis `bash tout-comparer.sh`.
+7. Le sommaire des cours changés (`node fabrication/cours-sommaire.js`), une ligne dans `racine/nouveautes.html`, le dépôt sur `main`, le robot du site vérifié, le site regardé en ligne.
+8. Mettre à jour `documentation/abreges.md` (« Où elles en sont ») et ce fichier.
+
+**Ne pas oublier** : rien sur le site ni au coffre sans son accord ; un seul compte à la fois sur la branche ; humaniser en tout dernier ; lui parler en langage courant, brièvement, sans noms de fichiers ; lui répondre aussitôt quand il écrit pendant le travail.
+
+---
+
+# LE CONTEXTE ET L'HISTOIRE (avant le 30 décembre)
+
 ## De quoi il s'agit
 Étude, sur le site Lumen, range par thème 173 paires « diagramme et vidéo ». Chacune a un cours qui en reprend le contenu au format des cours normaux. Il est en ligne sous le nom d'« Abrégé » depuis le 28 décembre 2026 ; il s'appellera **« Initiation »** (choix d'Emmanuel). Emmanuel en a lu un et a buté (« je n'ai pas compris ») : la première version était trop serrée. On la reprend entièrement.
 
@@ -44,7 +81,7 @@ git clone https://github.com/hoarauemmanuel336-ship-it/Lumen /home/claude/lumen
 git clone -b travail/initiations https://github.com/hoarauemmanuel336-ship-it/Lumen /home/claude/abreges
 bash /home/claude/abreges/installer.sh
 ```
-`installer.sh` déplie les textes des cours et des diagrammes, corrigés (`textes-des-cours.tar.xz`, dans cette branche), retrouve les trois skills (cours-html, humaniser, bible) sur le compte ou dans relais-images (`ia/skills/`, à cloner dans `/home/claude/relais-images`), et vérifie que l'outil d'assemblage marche. Tous les chemins sont écrits pour `/home/claude/abreges`.
+`installer.sh` déplie les textes des cours et des diagrammes, corrigés (`textes-des-cours.tar.xz`, dans cette branche), les remplace par les versions corrigées depuis (`textes-corriges.tar.xz`), prépare les branches locales dont l'envoi a besoin, retrouve les trois skills (cours-html, humaniser, bible) sur le compte ou dans relais-images (`ia/skills/`, à cloner dans `/home/claude/relais-images`), et vérifie que l'outil d'assemblage marche. Tous les chemins sont écrits pour `/home/claude/abreges`.
 
 Si cette archive manque, les textes se refont : reprendre au coffre les cours et les diagrammes (`demander.sh`), puis `matiere.py` sur chaque fichier reçu et `planpaire.py` (la répartition des cours entre les paires est dans `parcours/diagrammes.json` et `documentation/diagrammes-videos.md`).
 
@@ -75,4 +112,4 @@ Emmanuel trouve que les initiations résument pour quelqu'un qui connaît déjà
 - Aucun `.source.html` n'est changé. Après son avis, genre par genre : juger chaque leçon d'après le modèle de son genre, garder celles qui sont déjà bonnes, reprendre les autres, puis renuméroter (introduction, prérequis, bilan) et inscrire les principes dans `documentation/abreges.md`.
 - Attendent toujours son accord : la mise en ligne des 173 initiations corrigées (encadrés), de 13 cours, de 2 diagrammes et de la règle du guide (dépôt local 9122901 de `site-init`).
 - Réponse d'Emmanuel sur la mise en ligne (30 déc., 15 h 34) : « on mettra tout en ligne, en même temps ». Les corrections des encadrés, les 13 cours, les 2 diagrammes et la règle du guide attendent donc les leçons refaites, et partiront avec elles, sur son « dépose-le ». Avant l'envoi : comparer de nouveau avec les versions en ligne (elles auront pu bouger), refaire les 13 cours et 2 diagrammes à partir d'elles si besoin (`corr9/corr9.py`).
-- Son avis sur les neuf modèles et leur longueur est attendu avant de reprendre les 173.
+- 30 déc., 15 h 37 : il a choisi la méthode des modèles, ramenée autour du double de la longueur actuelle. 15 h 38 : tout mettre sur GitHub, au fur et à mesure, pour pouvoir finir et mettre en ligne depuis un autre compte.

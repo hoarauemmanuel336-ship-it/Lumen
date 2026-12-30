@@ -63,3 +63,19 @@ Avant cela, il avait visité les moines. À ceux qui l'interrogent, il conseille
 
 ### À voir
 Le théâtre et le mot « voleur » manquent au cours 24/03, leçon 5 ; ils pourraient y entrer.
+
+## Mesure
+Corps des leçons (ouverture et parties, sans objectifs, exercices ni mots clés) : 1 090 mots dans la leçon de départ, 4 990 dans la version longue, BODY dans celle-ci. Les trois leçons restent, parce que chacune répond à une question différente : à qui est le pain gardé en trop, d'où vient la liberté de Basile, pourquoi vivre ensemble. La première est la plus longue : elle porte la parabole et l'idée centrale. Les deux autres ont chacune deux objectifs au lieu de trois.
+
+**Laissé au cours complet**
+- Leçon 1 : l'évêque qui connaît mal la théologie, l'homélie sur la sécheresse, le père qui doit vendre un de ses enfants, l'image du théâtre, le mot « voleur », la définition de l'avare, le fleuve aux mille canaux et le *Compendium*, l'éloge de la « ville nouvelle », le verset au jeune homme riche (raconté en une phrase), la scène du jugement (résumée avant son verset principal).
+- Leçon 2 : l'argument d'Athanase et son naufragé (sa conclusion reste), le poids de Césarée dans la province, le vertige de l'empereur, son offrande et son fils malade, la mort et les funérailles de Basile, les versets de Paul et des Apôtres.
+- Leçon 3 : la vie des ermites en détail, le voyage, le mal de mer (déjà dans la leçon 1 de l'initiation), la protestation de Pierre, la communauté de Jérusalem, les écoles, la veille de nuit.
+- Les trois « Vérifiez », qui redisaient le paragraphe voisin ou un exercice.
+
+Ajusté : « Basile ne condamne pas les ermites », les deux contresens et les degrés de certitude sont gardés. La comparaison de l'entrepôt reste annoncée comme n'étant pas de Basile.
+
+**Comment choisir, dans ce genre**
+- On garde la chaîne entière qui mène à la phrase de l'auteur : la situation, le texte qu'il commente, sa raison, un seul cas qui la fait voir.
+- De la vie de l'auteur, on garde les faits qui expliquent sa pensée ou la rendent croyable ; les autres épisodes appartiennent au cours complet.
+- Une seule image par idée, celle qui porte le plus loin dans le raisonnement et que l'exercice pourra reprendre.

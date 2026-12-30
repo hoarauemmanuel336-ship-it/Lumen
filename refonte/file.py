@@ -1,0 +1,24 @@
+"""file.py etat|init|prendre [NOM]|fini NOM|prendre-relire|relu NOM|rouvrir NOM|rerelire NOM : la file de la refonte (états : ouvert, en cours, fait, en relecture, relu, posé)"""
+import json,glob,os,sys,fcntl
+from collections import Counter
+D='/home/claude/abreges/refonte/';F=D+'file.json'
+L=open(D+'verrou','w');fcntl.flock(L,fcntl.LOCK_EX)
+d=json.load(open(F)) if os.path.exists(F) else {}
+a=sys.argv[1]; x=sys.argv[2] if len(sys.argv)>2 else None
+if x and a!='init': assert x in d,'nom inconnu : '+x
+def pr(de,vers):
+    n=x or next((k for k in d if d[k]==de),None)
+    if n: d[n]=vers
+    print(n or 'RIEN')
+if a=='init' and not d: d={os.path.basename(f)[:-12]:'ouvert' for f in sorted(glob.glob('/home/claude/abreges/*.source.html'))}
+if a=='prendre': pr('ouvert','en cours')
+if a=='prendre-relire': pr('fait','en relecture')
+if a=='fini': d[x]='fait'
+if a=='relu': d[x]='relu'
+if a=='rouvrir': d[x]='ouvert'
+if a=='rerelire': d[x]='fait'
+if a=='pose': d[x]='posé'
+if a=='etat':
+    print(dict(Counter(d.values())))
+    for e in('en cours','en relecture'): print(e,':',' '.join(k for k in d if d[k]==e))
+json.dump(d,open(F+'.n','w'),ensure_ascii=False,indent=0); os.replace(F+'.n',F)

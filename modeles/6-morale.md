@@ -59,3 +59,17 @@ Ce que je n'ai pas su redire : ce que devient celui qui suit un usage injuste ad
 - Pierre, Paul et les païens de Rome sont présentés ; la crainte est définie avant l'exemple du marchand.
 
 Le cas de la lettre, les trois versions de l'ignorance, les chasseurs, la partie sur la victime et les exercices étaient réussis : ils restent.
+
+## Mesure
+Corps de la leçon : environ 1 280 mots dans la leçon actuelle, 2 760 dans le modèle long, 2476 ici, toujours en une leçon. Le repère était 2 300 ; ce qui dépasse tient à la partie sur la victime et au mariage obtenu par la menace, gardés parce qu'ils parlent à une personne blessée.
+
+### Laissé au cours complet
+- Le tableau de l'infirmière, du médecin et de l'associé : les trois versions de Claire portent déjà le même raisonnement.
+- Les refus ordinaires de savoir (la lettre des impôts, les soirées de l'enfant) et le cas du journal intime.
+- La prison de Paul et Silas. L'idée qu'elle illustrait, une part de soi que personne ne peut prendre, reste dans le texte.
+- Un second exemple sur la mesure du soin, une comparaison avec le calomniateur, et les réponses que la liste finale répétait.
+
+### Comment on choisit ce qui reste
+1. Le cas principal porte chaque règle, et un cas nouveau entre seulement quand il montre ce que le premier ne peut pas montrer.
+2. Une règle garde sa raison, sa limite et ce qui la distingue de la règle voisine ; ses illustrations se réduisent à une seule, racontée en entier.
+3. Toute parole qui libère une personne blessée garde sa place, dans le texte, avec sa raison, et se retrouve dans les questions finales.

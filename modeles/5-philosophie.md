@@ -63,3 +63,33 @@ Deux jumeaux sont deux parce que leurs corps sont deux, comme un sceau dans deux
 ### Reste à savoir
 - La première leçon demande un effort dans sa dernière partie, avec trois objections de suite. Elles sont vraies toutes les trois, je les ai gardées.
 - Les anges, à la fin de la troisième leçon, se rattachent bien au sceau et à la cire, mais ils font un quatrième objectif : c'est l'endroit à alléger si Emmanuel trouve la leçon longue.
+
+## Mesure
+
+Les parties précédentes décrivent la version longue, en trois leçons. La version réduite en a deux.
+
+| | Corps (de l'ouverture à la dernière partie) | Avec objectifs, exercices, etc. |
+|---|---|---|
+| Leçon d'aujourd'hui | 1 344 mots, une leçon | 2 109 |
+| Modèle long | 5 445 mots, trois leçons | 7 516 |
+| Modèle réduit | 3 282 mots, deux leçons | 4 815 |
+
+### Ce que le lecteur doit avoir compris
+1. **L'âme et la pensée.** Comprendre, c'est saisir ce qui vaut pour tous les cas : aucun organe ne le peut, même si le cerveau est nécessaire.
+2. **Ce que la mort ne défait pas.** Ce qui agit par soi-même existe par soi-même. De là viennent les réponses de toute la leçon : l'âme demeure, elle est créée par Dieu, elle reste celle de quelqu'un, et elle attend son corps.
+
+### Comment les deux dernières leçons n'en font qu'une
+Elles dépendaient de la même idée, « elle existe par elle-même ». Une seule comparaison, le sceau et la cire, sert maintenant du début à la fin : la fleur qui disparaît avec la cire, puis la même fleur dans deux morceaux de cire. Elle remplace la figure du château, que le lecteur devait quitter pour le sceau.
+
+### Laissé au cours complet
+- Sur la pensée : la petite fille et le chien, le polygone de mille côtés, le retour de l'intelligence sur elle-même, Francis Crick, la trace qui sert de signe et la pancarte.
+- Sur l'immortalité : Pomponazzi, Duns Scot, la phrase « ma raison prouve que l'âme meurt », la remarque que Dieu ne réduit au néant rien de ce qu'il a créé.
+- Sur l'individu : Averroès et ses raisons (l'idée qu'il soutenait, l'âme unique, garde sa réponse), le nom de Duns Scot.
+- Sur les anges : Luc 24, et la thèse de saint Thomas que chaque ange est seul de son espèce. **La leçon d'aujourd'hui la donne et le diagramme la montre** ; c'est une thèse d'école, dont aucune leçon suivante de l'initiation ne se sert.
+- Pie XII et l'évolution, que la leçon d'aujourd'hui donne aussi : les initiations 38 et 40 en parlent.
+- L'initiation 08 traite aussi le polygone, le retour sur soi, Averroès et l'âme séparée.
+
+### Comment on choisit ce qui reste, dans ce genre
+1. On écrit la chaîne du raisonnement, un maillon par ligne. Chaque maillon garde son paragraphe et son cas concret ; tout ce qui n'est ni un maillon, ni l'appui d'un maillon, est le premier à partir.
+2. Un seul exemple porte une étape, et une seule comparaison porte autant d'étapes qu'elle le peut. On choisit l'exemple que le lecteur a déjà en main, celui de l'ouverture d'abord.
+3. On garde l'objection que tout lecteur se fait, avec sa force et sa réponse entière. Celle qui demande d'avoir déjà lu des philosophes revient au cours complet, avec les noms et les dates qui l'accompagnent.

@@ -59,3 +59,26 @@ Contrôlé et juste : les dates et les deux journées de Worms, Leipzig, la règ
 
 ### Un principe à ajouter au genre
 Une nuance accordée à l'autre au début reste valable jusqu'à la fin : chaque réponse en tient compte, et celle qui l'oublierait se reprend.
+
+## Mesure
+Corps des leçons, sans l'essentiel, les mots clés ni les exercices.
+
+| | Mots | Leçons |
+|---|---|---|
+| Leçon actuelle | environ 1 560 | 1 |
+| Version longue (`longs/`) | environ 5 510 | 3 |
+| Version retenue | environ 3 630 | 3 (1 200, 1 290, 1 150) |
+
+Les parties plus haut décrivent la version longue. Les trois leçons restent : chacune porte une idée que l'on peut redire (ce que l'autre affirme ; ce que répond le texte de Paul ; où la Bible le dit-elle). En deux leçons, la réponse aurait de nouveau réuni les textes et l'épreuve du principe, ce qui était le défaut de départ. L'ensemble dépasse un peu le double parce que la position de l'autre, ses répliques et les limites de l'argument sont gardées. Sept exercices au lieu de neuf.
+
+**Laissé au cours complet :**
+- Leçon 1 : le nom de Jean Hus, l'excommunication, l'explication du purgatoire, Galates 1:8 et la règle de Smalkalde, l'exemple de Jésus au désert, saint Augustin chez Calvin, *Dei Verbum* 9, le tableau des quatre affirmations (la prose le disait déjà).
+- Leçon 2 : « Vous n'ajouterez rien » (Deutéronome 4:2) et les Juifs de Bérée (Actes 17:11), que la leçon actuelle traitait ; l'addition (le Credo de Nicée, que le lecteur connaît déjà, suffit à montrer la même chose).
+- Leçon 3 : « Je n'en connais pas d'autre » et la sortie du musée ; « moi, je vous dis » ; la promesse de Matthieu 28:20.
+
+**Textes gardés :** 2 Timothée 3, le plus souvent invoqué, et 1 Corinthiens 4:6, le plus proche du principe par ses mots. Ce que Bérée apprenait, une parole de Dieu reçue de la bouche d'un Apôtre, est montré à la leçon 3 par 1 Thessaloniciens 2:13. Bérée et Deutéronome 4:2 s'entendent aussi beaucoup : si l'on en voulait un troisième, ce serait Bérée, que le diagramme cite.
+
+**Comment on choisit ce qui reste dans une controverse :**
+1. On garde l'argument le plus fort de l'autre, exposé et discuté jusqu'au bout ; un argument plus faible, ou auquel répond la même idée, va au cours complet.
+2. On garde chaque concession, chaque réplique de l'autre qui change la réponse, et la limite de ce que l'on a prouvé : c'est ce qui rend la leçon loyale.
+3. Une raison donnée à l'autre reçoit sa réponse, ou bien elle attend le cours complet avec elle ; un exemple déjà connu du lecteur sert de preuve avant un exemple nouveau.
