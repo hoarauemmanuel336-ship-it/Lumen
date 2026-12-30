@@ -34,7 +34,6 @@ Introduction, prérequis et numéros du bilan accordés aux quatorze leçons. Le
 - Leçon 1 : les « pères » d'un concile (« la foi des Pères » passe en leçon 2), l'acclamation de Léon (en leçon 7), le tableau des marques, que la prose remplace.
 - Leçon 3 : la date de la proclamation qui ne dit pas le rang (l'exemple d'Irénée le montre).
 - Leçon 5 : la distinction en tableau du dogme, de l'opinion et de l'erreur (dite en prose) ; la phrase d'Augustin contre Julien.
-- Leçon 6 : Philon, source de la méthode : un nom de plus, sans suite dans l'initiation. Le diagramme le montre.
 - Leçon 10 : dans le tableau des genres, le commentaire et l'histoire de l'Église (Eusèbe est en leçon 4) ; le florilège passe en leçon 5.
 - Leçon 12 : le projet de Migne et les éditions de Vienne et de Berlin en détail.
 - Leçon 14 : l'exemple de la lycéenne, que « Par où commencer » disait déjà ; la Règle de saint Benoît sur la lecture de nuit.
@@ -55,3 +54,53 @@ Corps : 11 539 mots avant, environ 16 900 après (x 1,46). Leçons : 8 avant, 14
 
 ## Erreurs trouvées
 Aucune. (L'ancien `erreurs-22-la-patristique.md` opposait 1882 et 1883 pour Cyrille de Jérusalem : les cours 22/02 et 24/06 disent maintenant 1882, comme le diagramme. L'initiation ne donne pas cette date.)
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. Ce qui fait un Père : Irénée a écouté Polycarpe, qui avait écouté Jean ; la foi passe de main en main, et ceux qui font naître à la foi sont appelés pères. Arius et Athanase, même ville et même siècle, montrent que l'ancienneté ne suffit pas. Il faut aussi une doctrine fidèle, la sainteté, et l'accueil de l'Église, qui reconnaît ses Pères surtout en les citant, en les fêtant et en les lisant.
+2. Sept siècles de témoins : les premiers gardent et transmettent ; les suivants défendent la foi contre l'Empire et contre les gnostiques. Après 313, l'Église libre se réunit en concile et cherche les mots exacts. Quand le monde antique s'effondre, les derniers rassemblent tout.
+3. Les docteurs de l'Église : on reconnaît un Père peu à peu, on proclame un docteur un jour précis, à n'importe quelle époque. Quatre Latins et quatre Grecs sont les grands docteurs. Le titre recommande un enseignement sans garantir chaque phrase.
+4. Trois grands auteurs : Tertullien a donné les mots latins et s'est retourné contre l'Église ; Origène a cherché le Christ partout et risqué des hypothèses rejetées ; Eusèbe a sauvé les documents et mal choisi son camp face à Arius. L'Église garde ce qui est bon.
+5. L'accord des Pères : Jérôme et Augustin se disputent sur une page de Paul, et l'on suit les raisons, non le titre. Quand des témoins éloignés disent la même chose comme reçue, cela vient des Apôtres, à trois conditions. Trente en fait une limite, Vatican II y voit aussi une nourriture.
+6. Deux portes : Alexandrie voit Jésus dans Josué ; Antioche demande d'abord qui pleure au bord des fleuves. L'Église garde les deux, le sens spirituel reposant sur le sens littéral.
+7. Lazare : Alexandrie dit que c'est le Fils de Dieu qui pleure, Antioche qu'il pleure avec une âme d'homme. Trois hommes ont perdu l'un des deux côtés. Chalcédoine confesse une personne en deux natures.
+8. D'autres voix : on voyage de Séville à Nisibe, puis au désert, et chaque pays donne quelque chose. La même foi se dit en grec, en latin et en syriaque.
+9. Les philosophes : Justin voit des semences du Verbe partout, Clément un pédagogue, Origène un or dont on peut faire une idole. On garde de Platon l'âme sans matière, on refuse le corps prison et l'échelle des dieux. « Consubstantiel » est un mot grec qui écarte une idée grecque.
+10. Le genre : un sermon secoue une foule, une vie de saint donne un modèle, une parole du désert soigne un homme, un chant fait contempler. Les lions disent un homme réconcilié avec la création.
+11. La prière : à Jérusalem on explique la foi avant et les rites après, parce que voir persuade plus qu'entendre. Basile écrit un livre pour défendre le mot « avec », qui dit que l'Esprit est Dieu.
+12. Les copies : aucune page de leur main ne reste. Des fautes communes révèlent un même modèle, si bien qu'on pèse les manuscrits au lieu de les compter.
+13. Fausses citations : une phrase a une adresse, et « Rome a parlé » n'en a pas. Les livres de Nag Hammadi viennent des gnostiques, que l'Église a réfutés au grand jour.
+14. Les lire avec justesse : ils ont vécu quand l'Église fixait ses formules. Certains ont écrit des pages injustes, que l'Église rejette. Cinq questions suffisent pour lire une page.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 2 : Grégoire le Grand était dans le tableau sans avoir été raconté. Une phrase le présente (cours 22/02, l. 243 et 264).
+- Leçon 5 : la question d'ouverture parlait d'un « évêque saint, savant et martyr », et la scène montrait Jérôme et Augustin, qui ne sont pas martyrs. La question porte maintenant sur deux docteurs qui se contredisent. La formule qui ouvre la définition de Chalcédoine, « Suivant donc les saints Pères », que l'ancienne version et le diagramme donnaient, est revenue.
+- Leçon 6 : Philon est revenu en une phrase : le diagramme le montre, et il répond à la question « d'où vient cette façon de lire ? ». Dans le tableau, « On commence par » devient « On cherche surtout » pour Alexandrie, puisque la leçon montre Origène partant du récit.
+- Leçon 7 : « Quand Pierre se casse le bras » précédait de peu « Pierre a parlé par Léon » : l'exemple parle maintenant d'un ami. L'acclamation ne se comprenait pas sans savoir que l'évêque de Rome est le successeur de Pierre : c'est dit.
+- Leçon 8 : l'essentiel disait que le grec est la langue du Nouveau Testament et des premiers conciles, ce que la leçon n'avait pas dit. Les trois langues sont annoncées à l'ouverture.
+- Leçon 9 : « Un chrétien peut-il lire Platon ? » arrivait deux parties avant la présentation de Platon. Il est présenté dès l'ouverture. Le « Dieu avec un bras » est expliqué.
+- Leçon 11 : l'évêque et le livre n'avaient pas de nom. Cyrille de Jérusalem, ou son successeur Jean, est nommé avec l'incertitude du cours (22/07, l. 580), et le <i>Traité du Saint-Esprit</i> aussi.
+- Leçon 12 : le cas des cinq manuscrits s'appuyait sur une seule ligne sautée, « que deux copistes ne font pas par hasard », alors que l'exemple voisin montre justement un saut où deux copistes peuvent tomber chacun de son côté. Le raisonnement repose maintenant sur plusieurs fautes communes, comme au cours 22/08, l. 606 (« qu'un copiste n'a pas pu faire deux fois par hasard »). Cicéron et son livre sont présentés, et « une grande partie » du livre remplace « un grand livre » (22/08, l. 154).
+- Leçon 14 : l'encadré « revenir aux Pères n'est pas chercher un christianisme pur que l'Église aurait trahi » avait disparu sans être noté. Il est revenu.
+- Skill humaniser passée sur l'ensemble : quatre phrases retouchées (leçons 6, 7, 9, 10).
+
+### Points « À relire de près », tranchés
+- Images du professeur : gardées ; elles sont annoncées ou se reconnaissent comme telles.
+- Leçon 1 : saint Paul envoyé « après eux », et la condition du baptême, sont justes (cours 22/01, l. 312).
+- Leçon 2 : Grégoire de Nysse (28/02, l. 160), l'évêque aux mains brûlées (28/02, l. 424), l'empereur qui attend un signe pour s'asseoir (27/07, l. 925) : conformes.
+- Leçon 5 : le règne de mille ans sous la troisième condition se comprend, puisque le texte dit aussi que l'idée était régionale et combattue. Le diagramme le range sous la première : les deux se tiennent.
+- Leçon 7 : personne et nature par deux questions, Eutychès admirateur de Cyrille (22/04, l. 1003) : gardés.
+- Leçon 10 : les deux frères imaginés sont annoncés ; la perle d'Éphrem reste.
+- Leçon 14 : le ton sur les Juifs est juste, sans excuse ni excès ; la communauté « ancienne et respectée » est au cours 24/08, l. 881.
+- Faits nouveaux contrôlés au cours : Polycarpe devant le gouverneur, Thérèse, Ambroise et Théodose, la légende des trois saints, Tertullien et l'adultère, Origène et ses élèves, la durée de la dispute, le psaume 137, Osée, les quatre psaumes de Théodore, Blandine, le pape Jules, les trois sièges de Nisibe, le vieillard de Justin, les signes échangés à Nicée, les lions et le corbeau, les statues d'Antioche, Égérie, Nag Hammadi, <i>Le Bien du mariage</i>.
+
+### Découpage
+Quatorze leçons, gardées. Les deux voisines que l'on pourrait réunir sont la 12 et la 13. La première demande si le texte est bien celui de l'auteur, la seconde s'il est de lui et si on nous en a caché d'autres. La seconde est celle qu'un lecteur cherchera dans le sommaire, et réunies elles feraient l'une des leçons les plus longues, avec sept parties. Les leçons 3 et 4 répondent aussi à deux questions différentes.
+Mesure : l'ensemble reste sous le double. Rien ne manque au chemin, je n'ai donc pas allongé davantage.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux demandent plus d'attention. La 7, parce que trois erreurs et deux mots nouveaux s'y suivent ; la scène de Lazare, reprise à la fin, la tient. La 5, à cause des trois conditions ; chacune a son cas. La 8 se redit dans l'ensemble, mais on n'en retient pas tous les noms : le tableau y sert.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée dans les passages contrôlés. Je n'ai pas relu les huit cours en entier.
