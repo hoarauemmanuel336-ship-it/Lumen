@@ -89,7 +89,7 @@ Aucune erreur vérifiée dans les cours ni dans le diagramme.
 16. Le communisme s'est trompé sur l'homme. Le marché est bon avec des règles, le profit renseigne comme un voyant. Sans vérité sur l'homme, une majorité peut écraser le plus faible.
 17. Il faut servir la soupe et changer les lois. La justice revient à la politique ; aucune loi ne peut aimer.
 18. Le blé gratuit a ruiné les paysans : l'amour a besoin de vérité. Le marché vit d'une confiance qu'il ne fabrique pas. La technique dit comment, pas pourquoi.
-19. Si Dieu est Père de tous, je ne peux pas passer devant l'homme au carton. « Cette économie tue » vise l'exclusion. La maire suit les quatre principes.
+19. Si Dieu est Père de tous, je ne peux pas passer devant l'homme au carton. « Une telle économie tue » vise l'exclusion. La maire suit les quatre principes.
 20. La région a été ruinée par une manière de voir. L'homme cultive et garde. Le cri de la terre et celui des pauvres viennent de la même crise.
 21. Jésus retourne la question : c'est moi qui deviens le prochain. Il faut aussi des auberges, c'est-à-dire des lois. Tous sont frères parce qu'ils ont le même Créateur.
 22. Léon XIV reprend le nom de celui qui a répondu à la première machine. Les briques ne sont pas le mal, l'orgueil de la tour l'est. De quinze mai en quinze mai, les papes écrivent un seul livre.
@@ -110,9 +110,9 @@ Aucune erreur vérifiée dans les cours ni dans le diagramme.
 - 24 : « plus de mille ouvrières » : les morts étaient surtout des femmes, non toutes (cours 92/07, l. 279) ; le Bangladesh est nommé.
 
 ### Vérifié
-Les 36 versets, les dates, les citations et presque tous les numéros de paragraphe ont été retrouvés dans les cours 92/01 à 92/10. Points « À relire de près » :
+Les 36 versets sont contrôlés sur la Chérubin par `verifier.py`. Les faits nouveaux, les dates, les citations et la plupart des numéros de paragraphe ont été cherchés un par un dans les cours 92/01 à 92/10 et s'y trouvent ; les numéros déjà présents dans l'ancienne version n'ont pas tous été repris. Points « À relire de près » :
 - Leçon 11 : la citation de *Magnifica humanitas* 192 est dans 93/11.txt, l. 484 ; les quatre conditions du *Catéchisme* 2309 dans 106/14.txt, l. 1468. Rien à changer.
-- Leçon 22 : « enfants qui broient », « désarmer », « aucun programme » : 92/01.txt, l. 1058. « Des gens trient des images et des textes » explique le « travail invisible » et n'est pas une citation ; gardé. Les deux traductions de titres sont exactes ; le diagramme donne « Je t'ai aimé ».
+- Leçon 22 : « enfants qui broient », « désarmer », « aucun programme » : 92/01.txt, l. 1058. « Des gens trient des images et des textes » explique le « travail invisible » et n'est pas une citation ; gardé. Pour les titres, le diagramme donne « Je t'ai aimé » ; « la magnifique humanité » est la traduction littérale du latin.
 - Leçon 24 : la phrase sur la retraite, le travail des enfants et le syndicat est juste et sans excès. Les cas imaginés s'annoncent ou se voient comme tels.
 - Leçon 7 : la limite mise au droit de l'État vient d'une lettre de 1948 aux évêques des États-Unis, et non d'*Exsul familia* ; le texte dit « Pie XII demande », ce qui est exact.
 - Peine de mort, réchauffement, silence de Pie XII, travail des femmes : conformes aux cours, avec leurs nuances.
