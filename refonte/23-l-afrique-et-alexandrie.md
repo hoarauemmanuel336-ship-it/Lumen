@@ -61,3 +61,54 @@ Corps : 12 123 mots avant, 22 223 après (x 1,83). Leçons : 9 avant, 20 après.
 
 ## Erreurs trouvées
 Aucune dans les cours lus ni dans le diagramme.
+
+## Relecture
+**Jugement.** Un débutant peut redire chaque leçon. Les plus exigeantes restent la 3 (« substance » et « personne »), la 7 (sept idées sur l'unité, la plus dense de celles de Cyprien) et la 20 (deux hypothèses, puis trois siècles d'histoire) ; elles se suivent, mais demandent une lecture lente.
+
+**Redite de chaque leçon**
+1. On condamne les chrétiens parce qu'ils disent l'être. Tertullien montre que la règle se contredit, puis décrit leur vie. L'âme du païen elle-même appelle un Dieu unique.
+2. L'Écriture appartient à l'Église, qui l'a reçue des Apôtres. Marcion voyait deux dieux dans la Bible ; Tertullien répond qu'un Dieu juste est un Dieu bon, qui éduque par étapes. Le Christ a eu un vrai corps, sinon personne n'est mort.
+3. Praxéas fait du Père et du Fils un seul personnage : alors Jésus ne prie personne. Tertullien donne deux mots, un pour « quoi », un pour « qui ». Nicée précisera ce qu'il disait mal.
+4. Des prophètes de Phrygie prétendent compléter l'Évangile. Tertullien les suit et change des conseils en lois. L'Église garde ses mots et ne l'appelle pas Père.
+5. Hippolyte, savant et sévère, se dresse contre Calliste, ancien esclave devenu pape, sur Dieu et sur le pardon. L'Église suit Calliste. Les deux camps finissent côte à côte par l'exil d'Hippolyte et de Pontien.
+6. Dèce oblige tout le monde à sacrifier, et beaucoup renient. Les uns pardonnent sans pénitence, les autres jamais. Cyprien et les conciles demandent une pénitence, puis rendent la paix.
+7. Le Christ commence par Pierre pour montrer que l'Église est une. Une branche coupée meurt. « Hors de l'Église » avertit celui qui part en le sachant.
+8. Cyprien veut baptiser les convertis venus des schismes, Rome non. Rome avait raison : c'est le Christ qui baptise. Cyprien n'a pas rompu et meurt martyr chez lui.
+9. Trois ans de préparation, une nuit de veille, trois questions et trois plongées, puis la communion. Dieu choisit l'eau parce qu'elle est humble. On baptisait aussi les bébés.
+10. On dit « notre » parce qu'on prie avec tout le peuple. L'eau dans le vin, c'est ce peuple uni au Christ.
+11. Le baptême ne protège pas de la peste ; on soigne tout le monde. L'aumône guérit sans acheter. Personne ne connaît la date de la fin.
+12. Trois amis sur une plage, et un païen convaincu par la raison. Le Christ viendra « demain ». Arnobe : entre deux incertitudes, choisir celle qui porte une espérance.
+13. Un Dieu qui aime réprouve le mal ; il peut le permettre pour un bien, et il a souffert lui-même. On ne force pas un cœur à croire.
+14. La philosophie a mené les Grecs au Christ comme la Loi les Juifs, puis elle protège la foi. On croit, on connaît, on aime. Jésus a pleuré.
+15. Le Christ appelle, puis éduque jusque dans les petites choses. Il donne part à la vie de Dieu. Le riche doit libérer son cœur et partager.
+16. Fils de martyr, maître à dix-huit ans, chassé, puis torturé sans renier. Il trie le savoir païen comme l'or d'Égypte. La foi des simples est bonne, chercher les raisons est meilleur.
+17. Six colonnes pour savoir ce qui est écrit. Trois lectures de l'arche : l'histoire, le Christ, moi. Tout repose sur le sens littéral.
+18. Je suis libre, savoir n'est pas causer, Dieu a tenu compte de ma prière. La prière est une marche dans le désert, avec des absences.
+19. L'éclat vient de la flamme sans arriver après elle. Origène a aussi des phrases qui abaissent le Fils ; les ariens n'ont cité que celles-là.
+20. Deux hypothèses nées de bonnes intentions, que l'Église rejette. Des disciples en font un système, condamné avec le nom d'Origène. Le reste nourrit encore l'Église.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- 1 : « le baptême » arrivait sans explication ; il est dit en quelques mots. « Voyez comme ils s'aiment » était une moquerie (cours 23/13, l. 384), le texte le dit. Le paragraphe final répétait l'encadré « À retenir » : retiré.
+- 2 : la définition de la règle de foi tombait sans être amenée ; une phrase l'introduit, et le Credo est expliqué.
+- 3 : la phrase sur la « portion » vient du traité *Contre Praxéas* lui-même (ch. 9) ; « quelque part » est remplacé.
+- 4 : Montan est du milieu du IIe siècle (23/13, l. 114), et non « quarante ans » avant 207. L'hésitation de Rome est remise (23/13, l. 154).
+- 5 : « refuge de débauchés » était prêté à Hippolyte sans source ; remplacé par ce qu'il écrit (23/19, l. 335). « Pontien sait qu'il ne rentrera pas » était une pensée inventée. « Selon toute probabilité » ajouté à la séparation après 222. « Antipape » est défini avant le tableau qui l'emploie.
+- 9 : les « costumes, torches et processions » des cultes païens ne sont pas dans le cours ; il reste leur faste.
+- 13 : le livre sur la mort des persécuteurs arrivait sans lien ; il est amené par la réponse que les chrétiens s'interdisent.
+- 14 : des chrétiens « viennent dire leur crainte » à Clément : scène inventée, retirée.
+- 15 : Jean partait « seul » ; le cours dit avec un guide, et pris par les brigands (23/16, l. 587). Le troisième temps du Verbe, seulement nommé, est dit en quelques mots. Le jugement de l'Église sur Clément a sa propre partie.
+- 18 : « des chrétiens ont cessé de prier » allait plus loin que le cours, qui dit qu'ils jugeaient la prière inutile (23/17, l. 1133).
+- 20 : la raison contre la fin de l'enfer faisait dire à Origène que Dieu sauverait malgré nous, alors qu'il pensait à un retour libre. Elle suit maintenant le cours : la mort fixe la liberté dans son choix (23/18, l. 638).
+- Humaniser : quelques entrées en scène et chutes retirées (4, 5, 14, 18, 20).
+
+**Points « À relire de près » tranchés**
+- Les cas et images du professeur sont annoncés ou se voient comme tels : gardés.
+- 2, « croyable parce que c'est inepte » : attribué à plusieurs historiens, gardé.
+- 11, Matthieu 24:36 : la phrase correspond à l'enseignement du *Catéchisme*, n. 474 (dit de mémoire, texte non rouvert) ; gardée.
+- 18, la prière exaucée autrement : juste et prudent, gardé.
+- 20 : corrigé, voir plus haut.
+- 6, 11, 13, 18, 20, les personnes blessées : le ton convient.
+- Vingt leçons : gardées. 9 et 10, 19 et 20 portent des questions différentes (entrer dans l'Église et dire « notre » ; l'éternité du Fils et la condamnation), et réunies elles feraient chacune près de 2 000 mots, le défaut dont on partait.
+
+Perdu depuis l'ancienne version : rien d'important ; ce qui manque est dans « Laissé au cours complet ».
+Erreurs dans les cours ou le diagramme : aucune trouvée dans les passages contrôlés.
