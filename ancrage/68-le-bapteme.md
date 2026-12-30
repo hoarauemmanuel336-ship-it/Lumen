@@ -150,3 +150,7 @@ Source : Jean 11:1.11.32-35 ; cours 68/08, ligne 934.
 
 ## Erreurs trouvées dans les cours
 Aucune erreur nouvelle.
+
+## Relecture
+Les 15 corrections sont justes et utiles ; la n° 11 (le mot « assurer ») s'accorde avec le Catéchisme, n. 1259. Aucun doute à trancher. Une retouche :
+- n° 15 (leçon 9, Lazare) : le nom de Lazare revenait deux fois de suite. « Quand sa sœur, Marie de Béthanie, vint à Jésus en pleurant ».
