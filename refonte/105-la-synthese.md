@@ -17,6 +17,7 @@
 Les passages réussis sont gardés (l'ambassadeur, le chœur, le tisserand, le compositeur, les tableaux, la plupart des exercices).
 
 ## Fait
+(Numéros d'avant la relecture, qui a réuni 22 et 23 et changé le prénom Julien en Antoine : voir « Relecture ».)
 1. Une seule raison de croire : Julien et ses quatre-vingt-dix pour cent, les deux sens de « foi », l'ami que l'on croit à moitié, la réponse de Pierre.
 2. Croire sans voir : les lettres de l'ambassadeur, difficulté et doute, le titre de propriété et le gland.
 3. Reçue de Dieu, portée par l'Église : les deux frères, le fils prodigue raconté, la Samaritaine, le chœur, le tableau des cinq questions.
@@ -79,3 +80,68 @@ Corps : 17 706 mots avant, environ 29 900 après (x 1,69). Leçons : 10 avant, 3
 
 ## Erreurs trouvées
 Aucune relevée dans les cours 106/01 à 06 ni dans le diagramme. Quelques passages des cours n'ont pas été lus en détail (1.6, 4.10, fin de 6.3, 6.6, 6.9, 6.12) : cette ligne ne vaut pas pour eux.
+
+## Relecture
+Faite par un agent qui n'a pas écrit l'initiation : une lecture entière sans source, puis la comparaison avec l'ancienne version, le diagramme, l'ancrage, et des recherches ciblées dans les cours 106/01 à 06, 05/02 et 104/02 (ces cours n'ont pas été relus en entier). Les numéros sont ceux de maintenant.
+
+**Découpage : 33 leçons, devenues 32.** 22, « Un centre, et rien à retrancher », réunit « Un centre et un ordre » et « Tirer un fil » : les deux demandaient si l'on peut laisser de côté ce qui paraît secondaire. La conversation des deux amis ouvre et ferme la leçon ; les quatre exercices sont gardés ; un paragraphe que le tableau répétait est retiré. Les autres restent séparées, chacune porte une vraie question : 13 et 14 (le pardon, le corps), 15 et 16 (pourquoi une histoire, le Christ est-il une solution de secours), 24 et 27 (les quatre côtés de la foi, puis leur rencontre dans la messe, qui sert de sommet au groupe). Introduction, liens, prérequis et bilan accordés.
+
+**Redite de chaque leçon, sans la regarder**
+1. « Foi » veut dire l'élan de celui qui croit, et ce qu'il croit. On croit parce que Dieu l'a dit, et non parce que l'idée plaît. Si l'on refuse une vérité en le sachant, on ne croit plus les autres pour la même raison ; mais avoir du mal n'est pas refuser.
+2. Des signes montrent que Dieu a parlé, comme les lettres d'un ambassadeur. La foi est sûre parce qu'il ne trompe pas, obscure parce qu'on ne voit pas. Elle est comme un titre de propriété, et au ciel on verra.
+3. Le désir de croire vient déjà de Dieu, et l'homme se lève lui-même, comme le fils perdu. On reçoit la foi par l'Église, à cause de Dieu. Chacun chante sa voix dans un chœur.
+4. Le Credo vient de trois questions posées au baptême. Il a trois parties, le Père, le Fils, l'Esprit. Il contient toute la Bible comme une graine contient l'arbre.
+5. Dieu est Père depuis toujours, peut tout ce qui est bon, et a tout fait de rien. Le mal des hommes vient de leur liberté, et Dieu peut en tirer un bien, comme pour Joseph. Devant celui qui souffre, on est d'abord présent.
+6. Arius disait que le Fils est la plus haute créature. Nicée répond qu'il est engendré, donc Dieu comme le Père. Qu'est-il ? Dieu et homme. Qui est-il ? Un seul, le Fils.
+7. Marie est dans la phrase sur Jésus. On est mère de quelqu'un, et son enfant est Dieu en personne. Les quatre vérités sur elle parlent toutes de lui.
+8. Jésus est livré, jugé, crucifié, et il pardonne. Le Père donne, le Fils se donne, et Dieu ne fait pas payer un autre. C'est cet amour jusqu'au bout qui sauve, et il est allé chercher les morts.
+9. Le tombeau est vide, on le voit, il mange. Lazare est revenu en arrière, le Christ est passé en avant. Sans cela la foi est vide.
+10. On est jugé sur l'amour, à sa mort, puis devant tous à la fin. Il y a le ciel, le purgatoire où l'on se prépare, l'enfer où l'on s'enferme. Le juge est le Sauveur, et les victimes seront entendues.
+11. L'Esprit est Dieu, et fait voir le Christ comme une lampe fait voir la page. La grâce est une vie stable, et aussi des aides d'un moment. L'homme colérique a changé, et il ne l'a pas fait seul.
+12. L'Église est un hôpital : ce qui guérit vient du Christ, et les malades sont malades. Un sacrement fait ce qu'il montre. Vivants, défunts et saints forment un seul corps.
+13. Dieu seul pardonne, et le soir de Pâques Jésus a confié ce pardon à des hommes. Le baptême d'abord, la confession ensuite. Aucune faute n'est trop grave.
+14. L'homme est une âme et un corps, et le corps sera relevé comme celui du Christ. On ne sait pas comment. La vie éternelle est de vivre avec Dieu, et elle a commencé.
+15. Dieu annonce, délivre, puis dit ce que cela signifie : c'est la sortie d'Égypte. L'acte sans la parole est muet, la parole sans l'acte est creuse. Tout cela fait une seule histoire.
+16. L'homme et la femme cessent de faire confiance, et tout se blesse. Dieu cherche Adam et promet qu'un descendant vaincra. Le Christ n'est pas un second plan : tout a été fait pour lui.
+17. Dieu forme peu à peu, comme un maître de piano : Noé, Abraham, Moïse, David. L'exil enlève tout, et l'on attend alors un salut de Dieu seul. Siméon reconnaît l'enfant.
+18. Sans l'Ancien Testament, on ne sait plus qui est Jésus. Les pages dures sont des étapes. Dieu n'a pas repris ses dons au peuple juif.
+19. Le temps s'est rempli comme un vase. Les gnostiques coupaient l'histoire en deux ; Irénée montre le Christ qui refait le chemin d'Adam à l'envers et l'achève. L'homme vit quand il voit Dieu.
+20. À la Pâque juive, on revit la sortie d'Égypte. Jésus confie un mémorial. Il est vivant, donc son don est présent à la messe, sans recommencer.
+21. L'Esprit vient à la Pentecôte, et l'on se comprend, au contraire de Babel. La bataille est gagnée, la guerre dure encore. La fin est l'arrivée de quelqu'un, et le monde sera transformé.
+22. Le centre est la Trinité, connue par le Christ et sa Pâque. « Secondaire » veut dire « qui dépend d'une autre », et non « facultatif ». Si le corps ne vaut rien, tout le Credo se défait.
+23. Une vérité étrange se comprend à sa place : d'où vient-elle, où conduit-elle, que garde-t-elle ? Le purgatoire n'est pas une prison. « Nous sommes un » et « plus grand que moi » sont vrais tous les deux.
+24. « Il s'est livré » se croit, se célèbre, se vit et se prie. Celui qui prie croit déjà quelque chose. La prière de l'Église a gardé la foi en l'Esprit.
+25. Dieu libère d'abord, commande ensuite. La grâce ne s'achète pas, et elle fait agir. La conscience voit le bien, elle ne le fabrique pas ; croire en Jésus, c'est le suivre.
+26. Prier, c'est passer de « il » à « tu », et Dieu a commencé. On peut ne rien sentir et prier vraiment. Le Notre Père contient tout.
+27. Des chrétiens sont morts pour une messe. On y trouve tout ce que l'on croit, et l'on y offre sa semaine. La mère qui veille donne son corps, comme le Christ.
+28. Le même mot grec dit « livré » et « transmis » : on remet quelqu'un. La foi passe comme une flamme. Les mots peuvent changer, pas le sens, et l'on donne tout, à son heure.
+29. On commence par Jésus mort et ressuscité. Dieu, le Christ, l'Église, puis la conduite : l'ordre change ce que l'on entend. Augustin conseille de raconter pour faire aimer.
+30. La vie pose une question, la parole y répond. On demande à l'autre ce qu'il cherche. À un enfant, on raconte.
+31. Paul part de l'autel au dieu inconnu et va jusqu'à la résurrection. Avec un protestant, on part de ce qui unit et l'on dit ce qui sépare. On laisse libre.
+32. On plante, Dieu fait pousser, et l'on prie. La foi passe dans les fêtes et les gestes. « Amen » veut dire que cela tient.
+
+**Ce qui m'avait arrêté, et corrigé**
+- Le prénom : Julien (1, 14, 22, 32, bilan) se confondait avec l'empereur Julien de la leçon 30. L'homme aux quatre-vingt-dix pour cent s'appelle maintenant Antoine.
+- 1 : « après le baptême », dans la définition de l'hérésie, n'était pas expliqué.
+- 8 : on ne savait pas pourquoi on voulait la mort de Jésus. Ajouté, d'après Luc 22:66-71 : le conseil lui demande s'il est le Fils de Dieu, et il répond oui. « Un homme nommé Joseph » se confondait avec l'époux de Marie : Joseph d'Arimathie est présenté.
+- 8 : le récit étant maintenant raconté, un encadré dit que la mort de Jésus ne se reproche pas aux Juifs (cours 05/02, *Catéchisme*, n. 597 et 598).
+- 8 et 9 : la question ouverte au début (le Credo ne dit rien de la vie de Jésus) n'avait plus de réponse ; elle est remise, d'après l'ancienne version.
+- 13 : « des hommes qui viennent d'être pardonnés » : l'Évangile ne le dit pas ; il dit qu'ils l'avaient abandonné et qu'il leur donne la paix.
+- 15 : le pharaon cédait sans cause ; les fléaux sont nommés.
+- 16 et 21 : « l'arbre de la vie » apparaissait à la fin sans avoir été raconté, et l'homme n'était jamais renvoyé du jardin. Ajouté (Genèse 3:22-24).
+- 17 : « il n'y a plus de roi » après l'exil est inexact (les rois hasmonéens) : « aucun fils de David ne règne plus ».
+- 19 : la Judée n'était pas une province à la naissance de Jésus : « un petit pays au bord de l'Empire ». Le tableau d'Irénée, qui répétait ligne à ligne le paragraphe au-dessus, est retiré.
+- 24 : la conversion de saint Paul était une allusion. 26 : la femme du puits est la même que dans la leçon 3, le texte le dit.
+- Une dizaine de phrases lourdes ou obscures (10, 11, 16, 19, 25, 27). Skill humaniser appliquée en dernier.
+
+**Points « À relire de près » tranchés**
+- 8, « Un amour qui va jusqu'au bout » : juste. C'est l'enseignement du *Catéchisme* (n. 616 : l'amour jusqu'à la fin donne sa valeur au sacrifice, et la personne divine du Fils embrasse tous les hommes), et le texte dit que l'explication reste ouverte.
+- 20 (n. 1085), 22 (« l'Esprit est leur communion »), 27 (la mère, « dans la foi et l'amour ») : gardés.
+- L'image de la bataille est bien d'Oscar Cullmann selon le cours (106/03). Philippe « un des premiers diacres » : usage constant, gardé. « Plus de trois mille ans » pour la Pâque : ordre de grandeur, gardé.
+- Les images du professeur sont annoncées comme telles et ne portent aucune doctrine fausse.
+
+**Laissé au cours complet, en plus** : le septième jour de la création, signe de l'amitié pour laquelle le monde est fait (16) ; l'ancienne catéchèse en quatre parties (24).
+
+**Longueurs** : de 17 706 à environ 30 000 mots (x 1,7), 32 leçons. La plus longue est la 22 (1 700 mots).
+
+**Jugement** : un débutant peut redire presque toutes les leçons. Restent difficiles, par leur sujet : la 6 (deux natures, une personne), la 22 (la plus longue et la plus abstraite, malgré le pull et l'arbre), et un peu la 20 (comment un événement passé est présent). Trente-deux leçons restent beaucoup pour un coup d'œil ; l'introduction les range en groupes. Aucune erreur relevée dans les passages consultés des cours ni dans le diagramme.
