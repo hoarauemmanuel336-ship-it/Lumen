@@ -66,3 +66,11 @@ Comparées (`verifdiag/<NOM>.md`), 192 petits ajouts, relus par d'autres agents,
 
 ## 30 déc. 2026 (compte 2) : les encadrés, exemples et exercices qui s'appuyaient sur ce que la leçon ne disait pas
 Emmanuel a trouvé un encadré sur les nourrissons des Amalécites que la leçon n'annonçait pas. Les 173 initiations ont été relues sur ce point (`ANCRAGE.md`, un agent par initiation), puis les corrections relues par d'autres agents et passées par humaniser (`RELIREANCRAGE.md`) : 2 648 corrections, comptes rendus dans `ancrage/<NOM>.md`, versions d'avant dans `ancrage/avant/`. 173 assemblées, 346 mesures d'écran sans débordement. Avec elles, 13 cours et 2 diagrammes corrigés (`corr9/corr9.py`, `corr9/journal.json`, à partir des versions en ligne du 30 déc.). **Pas encore en ligne : attend l'accord d'Emmanuel.** Avant l'envoi : les 173 initiations en ligne étaient identiques à la branche le 30 déc. à 15 h.
+
+
+## 30 décembre, soir : neuf modèles de leçons, un par genre (rien en ligne)
+Emmanuel trouve que les initiations résument pour quelqu'un qui connaît déjà (« on s'y perd si on n'a pas déjà lu la Bible, il y a des trous »). Il a refusé trois modèles pour tout (« ce n'est pas les mêmes genres de cours ») et dit oui à un modèle par genre.
+- Consignes : `MODELES.md` (écrire), `RELIREMODELE.md` (relire : d'abord comme un débutant, puis vérifier). Les neuf modèles : `modeles/<GENRE>.lecon.html`, leurs principes et leur relecture dans `modeles/<GENRE>.md`, contrôle par `modeles/verifier.py <GENRE>`, page de comparaison par `modeles/page.py`.
+- Ils sont environ quatre fois plus longs que les leçons actuelles : la longueur voulue est à décider par Emmanuel avant de reprendre les 173.
+- Aucun `.source.html` n'est changé. Après son avis, genre par genre : juger chaque leçon d'après le modèle de son genre, garder celles qui sont déjà bonnes, reprendre les autres, puis renuméroter (introduction, prérequis, bilan) et inscrire les principes dans `documentation/abreges.md`.
+- Attendent toujours son accord : la mise en ligne des 173 initiations corrigées (encadrés), de 13 cours, de 2 diagrammes et de la règle du guide (dépôt local 9122901 de `site-init`).
