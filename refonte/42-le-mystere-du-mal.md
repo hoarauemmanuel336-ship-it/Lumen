@@ -85,7 +85,7 @@ Relue d'abord sans source, d'un bout à l'autre, puis comparée à l'ancienne ve
 Tous gardés, sauf la définition du péché originel (7), complétée. Les cas imaginés sont annoncés comme tels. Les images ajoutées (trou dans l'étoffe, cercle carré, héritage) ne disent rien de plus que les cours ; le cercle carré est dans le diagramme. L'espérance pour les enfants morts sans baptême est bien donnée comme permise. L'épreuve qui fait grandir est dite par Éliphaz (Job 5:17-18).
 
 ### Découpage et mesure
-Douze leçons gardées : aucune n'est petite (de 1 170 à 1 850 mots), et chacune porte une question distincte. L'ensemble reste autour du double (x 1,94). Rien d'important de l'ancienne version ni du diagramme n'est perdu, hors ce qui est noté sous « Laissé au cours complet ».
+Douze leçons gardées : aucune n'est petite (de 1 170 à 1 850 mots), et chacune porte une question distincte. L'ensemble reste autour du double (x 1,95). Rien d'important de l'ancienne version ni du diagramme n'est perdu, hors ce qui est noté sous « Laissé au cours complet ».
 
 ### Erreurs dans les cours ou le diagramme
 Aucune trouvée dans les passages consultés.
