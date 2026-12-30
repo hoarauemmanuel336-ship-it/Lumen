@@ -55,3 +55,51 @@ Corps : 14 666 mots avant, environ 22 150 après (x 1,51). C'est sous le double 
 
 ## Erreurs trouvées
 Aucune dans ce que j'ai lu des cours et du diagramme.
+
+## Relecture
+Faite par un agent qui n'a pas écrit le texte : lecture entière sans source, puis comparaison avec l'ancienne initiation, le diagramme, les versets et les passages des cours qui portent les faits nouveaux (par recherche, et toutes les mises en garde « Attention » des sept cours). Les cours n'ont pas été relus d'un bout à l'autre.
+
+### Chaque leçon redite
+1. Jésus guérit un jour de sabbat, pardonne les péchés et parle de la Loi en maître : il prend la place de Dieu, et cela paraît un blasphème. Il annonce trois fois sa mort et monte quand même à Jérusalem. Caïphe, qui craint les Romains, veut sacrifier un innocent et annonce sans le savoir qu'il mourra pour tous.
+2. Une femme répand sur Jésus un parfum qui vaut une année de travail, puis Judas le vend trente pièces. On connaît mal ses raisons. Satan l'a tenté et Jésus savait, mais il a choisi.
+3. La Pâque rappelle la nuit où le sang d'un agneau protégea Israël. Jésus donne à ce repas son corps et son sang, avec les mots du Sinaï, de Jérémie et d'Isaïe. Le lendemain, on lui prendra une vie déjà donnée.
+4. Jésus lave les pieds des siens et leur demande de s'aimer comme lui. Il part, et c'est un bien, car l'Esprit le rendra présent en chacun. Il prie pour que tous soient un.
+5. Le Jeudi saint, l'Église refait ce que Jésus a demandé. Le pain et le vin deviennent réellement son corps et son sang, et la messe rend présente la croix sans la recommencer. Puis on veille avec lui, devant un autel nu.
+6. Jésus a peur, prie trois fois et dit oui, pendant que ses amis dorment. C'est sa volonté d'homme qui recule, puis consent. Il est exaucé parce que la volonté du Père se fait et qu'il ressuscite.
+7. Judas l'embrasse, Pierre frappe, Jésus se livre et protège les siens. Pierre le renie, pleure sous son regard et sera pardonné ; Judas avoue à ceux qui n'en ont que faire et se donne la mort. L'Église laisse son sort à Dieu.
+8. Les témoins se contredisent. Jésus répond à Caïphe qu'il est le Christ et qu'on le verra à la droite de Dieu : blasphème. Comme Rome seule peut tuer, on l'accuse devant Pilate de se faire roi.
+9. Pilate le sait innocent et essaie Hérode, Barabbas, le fouet, la pitié. Menacé d'une plainte à l'empereur, il cède. Le Credo garde son nom comme une date.
+10. La croix était la mort des esclaves, et la Loi disait maudit celui qui y pendait. Simon porte la croix, on défie Jésus de descendre, et il reste parce qu'il donne sa vie. Les chrétiens y voient jusqu'où Dieu aime.
+11. Il pardonne, promet le paradis, donne sa mère, crie le début d'un psaume, a soif, achève son œuvre et se remet au Père. Le cri dit une vraie détresse, sans désespoir ni rejet par le Père.
+12. C'est le Fils de Dieu qui meurt, dans son humanité. Le voile se déchire, un païen dit qui il est, la lance ouvre son côté. On le dépose dans un tombeau neuf, sous les yeux des femmes.
+13. Quelques hommes ont agi, Juifs et Romains, et une faute ne passe ni à un peuple ni à des enfants. L'accusation contraire a coûté des siècles de mépris et de massacres. Le concile Vatican II l'a rejetée.
+14. L'ignorance diminue la faute sans l'effacer. La cause profonde est le péché de tous. Les hommes livrent Jésus par péché, le Père et le Fils par amour, et Dieu n'a forcé personne.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Introduction : les quatre évangélistes n'étaient nommés nulle part, alors que « saint Marc », « saint Jean » reviennent partout. Ils le sont.
+- 1 : « maître même du sabbat » était donné comme l'explication de la main guérie ; Jésus le dit un autre sabbat, à propos des épis (Marc 2:23-28). La scène est dite en une phrase.
+- 2 : « cet ordre fait comprendre beaucoup de choses » ne disait pas quoi ; la phrase le dit.
+- 3 : saint Paul paraissait avant d'être présenté. Le jeudi soir et le vendredi comme une seule journée juive (ancienne initiation, diagramme, cours 02) manquait, et la difficulté de la date ne se comprenait pas sans cela : remis. « Pendant des siècles, on s'était demandé » qui est le Serviteur allait au-delà des sources : ramené à la question que se posaient les lecteurs (Actes 8:34). Le Catéchisme est présenté à son premier emploi.
+- 5 : le lavement des pieds n'est pas un sacrement (ancienne initiation, cours 02) : remis.
+- 6 : « un patriarche » expliqué.
+- 7 : l'essentiel disait que Pierre « jure trois fois » : il nie trois fois et finit par jurer. « De sang-froid », à propos de Judas, est remplacé par ce que les textes montrent (il a préparé et discuté le prix).
+- 8 : « décidée depuis longtemps » et « connaissent par cœur » en disaient trop.
+- 9 et 11 : Pilate condamne « vers midi », puis les ténèbres commencent « à midi » avec Jésus déjà en croix. Une parenthèse dit que ces heures sont approximatives (cours 05, diagramme).
+- 12 : pourquoi le sabbat commence le soir ; l'officier « dit plus qu'il ne sait » (nuance du cours 05).
+- 14 : Pierre monte au Temple avec Jean (Actes 3:1).
+- Skill humaniser passée en dernier : quelques phrases hachées ou répétées reprises (leçons 3, 6, 9, 11).
+
+### Points « À relire de près », tranchés
+- Cas imaginés : tous gardés. La fenêtre (2) et la somme donnée à un inconnu (14), qui ne viennent pas des cours, sont justes et annoncés comme des images.
+- Leçon 5 : conforme au concile de Trente tel que le cours le donne ; l'offrande qui « ne passe pas » avec le vendredi est dans le cours 02.
+- Leçon 6 : les deux moitiés de la phrase dites par la volonté humaine, conforme au cours 03 et au diagramme.
+- « Jamais plus aimé qu'à cette heure » (11, 14) : cours 03 et 06.
+- Leçon 13 : faits et dates conformes au cours 07. Leçon 14 : l'échelle de saint Thomas reste donnée comme une opinion.
+- Découpage : quatorze leçons gardées. Aucune paire voisine ne porte une seule question, et le sommaire suit le récit heure par heure.
+- Longueur : 1,5 fois l'ancienne. Rien d'important ne manque, je n'ai pas allongé pour atteindre le double.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée dans ce que j'ai contrôlé.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : ce sont des récits qui se suivent. Trois restent plus exigeantes. La 1 est la plus longue et mène trois choses de front (les reproches, les annonces, la décision). La 12 demande un effort sur « qui est mort », par la nature de la question. La 14 est la plus abstraite, malgré ses images ; elle se redit mieux si l'on s'appuie sur « trois façons de livrer ».
