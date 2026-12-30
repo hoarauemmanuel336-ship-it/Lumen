@@ -70,3 +70,63 @@ Vingt leçons, c'est beaucoup. Si l'on veut resserrer, 15 et 16, ou 17 et 18, se
 
 ## Erreurs trouvées
 Aucune nouvelle dans les cours ni dans le diagramme. Les deux anciennes, notées dans `erreurs-29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054.md` (cours 8, la date de la Donation ; cours 6, le Filioque en 589), sont déjà corrigées dans les textes que j'ai lus.
+
+## Relecture
+
+### Ma redite de chaque leçon, sans la regarder
+1. L'Empire s'efface en Occident, et l'évêque de Rome reste. Léon va parler à Attila avec une ambassade, puis seul à Genséric. Grégoire nourrit la ville avec le blé de Sicile, sans en être le roi.
+2. L'empereur Zénon publie un texte qui tait Chalcédoine, et Rome rompt. Gélase écrit qu'il y a deux charges : l'autorité des évêques pour la foi, le pouvoir de l'empereur pour l'ordre public. Vigile et Martin ont payé pour l'avoir vécu.
+3. Les Lombards veulent toute l'Italie, l'empereur ne vient pas. Pépin gouverne les Francs sans être roi ; il consulte Zacharie et se fait élire. Étienne II passe les Alpes, chacun ayant besoin de l'autre.
+4. Le pape sacre Pépin comme Samuel avait oint David. Pépin bat Aistulf deux fois et donne des villes à saint Pierre. Cet État devait rendre le pape libre, et il l'a mêlé aux guerres.
+5. La Donation parle de choses qui n'existaient pas encore : Valla le montre. De fausses lettres de papes protégeaient des évêques chassés. Si on les retire, ni les États du pape ni sa primauté ne tombent.
+6. Le pape Léon III, attaqué, jure son innocence puis couronne Charles à Noël 800. L'empire est romain de nom, franc de centre, chrétien de but. Il protège l'Église et choisit ses évêques.
+7. Des moines écrivent mal, Charles craint qu'ils ne comprennent plus la Bible : on corrige, on ouvre des écoles, on examine les prêtres. Félix dit Jésus fils adoptif comme homme. Alcuin répond que « fils » se dit d'une personne, et qu'il n'y en a qu'une.
+8. Charles soumet les Saxons et punit de mort le refus du baptême, parce qu'il confond fidélité au roi et foi. Alcuin répond : la foi est libre, on enseigne d'abord, on ne fait pas payer. La patience a converti le pays.
+9. Benoît quitte Rome, vit dans une grotte, échappe au poison, fonde le Mont-Cassin. Sa sœur obtient qu'il reste. Tout vient de Grégoire, qui écrit pour montrer un saint.
+10. Marc frappe à la porte, promet, se lève la nuit, lit et travaille. La mesure touche les moyens, non le but, comme Jacob qui marche au pas des enfants. Louis le Pieux impose la Règle.
+11. L'empire se partage, une famille romaine fait les papes, puis Otton dépose Jean XII. L'Église ne choisit plus son évêque. La promesse à Pierre porte sur l'Église, non sur la sainteté de chaque pape.
+12. Des comtes se disent abbés et prennent l'argent. Guillaume donne Cluny à deux Apôtres, pour que personne ne le reprenne. Plus tard, le pape le soustrait aussi à l'évêque.
+13. Odon réforme Fleury, la famille grandit. Odilon crée le 2 novembre et soutient la Trêve. L'église immense est faite pour chanter sans fin, au prix de l'équilibre de Benoît.
+14. Bernard reproche à Cluny son luxe, Pierre répond par la charité. Pierre accueille Abélard, fait traduire le Coran, écrit durement contre les juifs. Cluny faiblit : idéal, argent, un seul abbé.
+15. On ne lit plus la langue de l'autre, on n'a plus le même empereur. Rome dit que sa première place vient de Pierre ; l'Orient y voit une présidence parmi cinq patriarches.
+16. Ignace est chassé, Photius le remplace en six jours, le pape Nicolas le dépose. On se dispute les Bulgares, Photius dresse sa liste et fait déposer le pape. Tout finit par une paix, et la liste reste.
+17. L'Esprit vient du Père ; les Latins ajoutent « et du Fils ». Léon III dit : c'est vrai, mais on ne touche pas au texte. Il y a donc deux questions, la foi et le droit d'ajouter.
+18. À Rome on jeûne le samedi, à Milan non. Le pain, le mariage des prêtres, le jeûne ont leurs raisons de chaque côté. C'est de la discipline, et la foi n'en dépend pas.
+19. Humbert vient chercher une alliance et une soumission. Il pose une sentence contre le patriarche, qui condamne la sentence. Des hommes sont visés, aucune Église ; le schisme s'est fait lentement.
+20. Des croisés endettés pillent Constantinople en 1204. Les unions signées ensuite échouent. En 1965, on retire les sentences ; l'accord sur la place du pape reste à trouver.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « cet empereur veut reprendre » ne disait pas lequel, et rien n'annonçait les Goths, que l'on retrouve avec Totila en leçon 9. Les rois goths et Justinien sont présentés.
+- 2 : « il exclut Acace » pouvait se lire de l'empereur. La phrase sur l'impôt et les troupes que nul pape n'aurait contestés n'était dans aucun cours : retirée. L'essentiel disait que Vigile avait payé sa résistance, alors qu'il a cédé : rectifié.
+- 4 : « oint » était employé avant d'être expliqué. Le mot l'est maintenant juste après l'histoire de David. Grégoire VII et Henri IV arrivaient sans présentation ; on dit qui ils sont, et que la lettre de 1081 dit plus que l'on ne sait de la réponse de Zacharie (cours 29/05, ligne 366).
+- 7 : « nous ne sommes pas nés de Dieu » contredisait Jean 1:13, qui le dit des croyants. Devient « nous ne sommes pas ses fils par nature ».
+- 9 : « des rois et des papes se disputent l'Italie » vers 500 était inexact : l'Italie est alors en paix sous Théodoric (cours 29/01, ligne 588).
+- 10 : la « mère des vertus » n'était que dans les mots clés ; elle est dans la leçon.
+- 11 : « personne ne lui a trouvé de mérite » était ajouté sans source : retiré. Albéric est nommé, pour que l'on suive le père de Jean XII.
+- 12 : « une parade à laquelle personne n'avait pensé » n'est dans aucun cours : devient « une parade habile ».
+- 13 : la part de Cluny dans la réforme des papes, présente dans l'ancienne version et dans le diagramme, avait disparu : remise avec sa nuance. L'usage de prier pour les morts « s'appuie » sur la Bible, au lieu d'en être « tenu ». Judas Maccabée est situé dans le temps.
+- 16 : une image inachevée (« qui met le feu ») est remplacée.
+- 17 : « que l'Esprit procède de lui » laissait un doute sur « lui » ; la phrase dit maintenant « d'être, avec lui, celui de qui l'Esprit procède ».
+- 19 : la sentence condamne trois hommes, comptés comme tels.
+- Humaniser : passée sur l'ensemble. Peu de choses à reprendre, quelques chutes et deux ou trois tournures.
+
+### Points « À relire de près », tranchés
+- Leçon 1, « parce qu'il est encore là » : gardé, le cours dit que personne d'autre ne le fait.
+- Leçon 2, « les soldats de l'empereur » : gardé, c'est l'histoire communément reçue du massacre de Thessalonique ; le cours 29/01 ne le détaille pas.
+- Leçon 3, l'honneur rendu à l'image va à celui qu'elle représente : gardé, c'est la doctrine de Nicée II.
+- Leçon 7, « un autre quelqu'un » : gardé, le cours raisonne de même (29/06, exercice « Fils par nature, fils par grâce »).
+- Leçon 12 : le raisonnement sur les propriétaires possibles reste en questions du professeur.
+- Leçon 14 : fidèle au cours, la condamnation de Vatican II est dite.
+- Leçon 15 : équilibre juste, chacun peut s'y reconnaître.
+- Leçon 17 : les bougies aident, et la limite de l'image est écrite. « Comme d'un seul principe » et le jugement de Florence sont exacts.
+
+### Le découpage
+Vingt leçons gardées. J'ai pesé 9 et 10, 13 et 14, 15 et 16, 17 et 18. Chaque leçon a sa question, et réunies elles feraient de 2 300 à 2 550 mots, soit les leçons trop chargées d'où l'on est parti. La 18 est courte (722 mots), mais « foi ou discipline ? » s'y comprend mieux seule qu'à la suite du Filioque. L'introduction range le tout en quatre histoires. S'il fallait réduire, 17 et 18 se réuniraient d'abord.
+
+Longueur : 1,6 fois l'ancienne. Rien d'important ne manque ; je n'ai pas allongé pour atteindre le double.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée. Je n'ai pas relu les cours en entier : j'ai cherché dans leurs textes les passages qui portent les faits nouveaux, et j'ai lu le diagramme en entier.
+
+### Jugement
+Un débutant peut redire chaque leçon. Trois demandent plus d'attention : la 7 (le raisonnement sur le fils adoptif), la 16 (beaucoup de retournements et de noms) et la 17 (la procession de l'Esprit, difficile par son sujet).
