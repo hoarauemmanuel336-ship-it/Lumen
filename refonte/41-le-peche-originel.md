@@ -46,3 +46,48 @@ Corps : 9 963 mots avant, 16 030 après (x 1,61). Leçons : 7 avant, 13 après. 
 
 ## Erreurs trouvées
 Aucune relevée dans les parties lues des cours, ni dans le diagramme (lu presque en entier).
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. Dieu donne tout un jardin et défend un seul arbre ; le serpent trompe la femme, l'homme mange aussi, ils se cachent, s'excusent, puis sont habillés et renvoyés. Le récit parle en images : le serpent est le diable, le jardin l'amitié de Dieu. Le fait est réel, sinon le mal viendrait de Dieu.
+2. L'arbre laissait à l'homme de quoi dire oui librement. Le serpent peint un Dieu avare, menteur et jaloux ; la confiance meurt, puis vient la désobéissance. Le péché commence quand la volonté consent. L'homme a voulu prendre sans Dieu ce que Dieu voulait lui donner.
+3. L'amitié de Dieu tenait tout le reste ; perdue, tout se défait, avec Dieu, en soi, dans le couple, avec la terre. La mort entre par là. Aucun malheur ne prouve pour autant que celui qui souffre est puni.
+4. Caïn, Lamek, le déluge, Babel : le mal gagne jusqu'à former un climat, le péché du monde. Dieu cherche, habille, protège. Il ferme l'arbre de vie par pitié, et le Christ rouvre le chemin.
+5. Le mot désigne un acte, celui d'Adam, et un état, le nôtre. Un enfant n'est coupable de rien, il lui manque la vie de Dieu, et le baptême la donne. Pour ceux qui meurent sans baptême, l'Église espère sans définir.
+6. Paul met Adam en face du Christ. Pélage disait « mauvais exemple » ; alors le Christ ne serait qu'un bon exemple. Le péché passe avec la nature, par la naissance ; comment il devient celui de chacun reste un mystère.
+7. Une seule famille tombée en un seul homme, sauvée par un seul. Pie XII refuse le polygénisme, sans définition de foi. La science n'observe ni l'âme ni un acte libre ; l'accord des deux se cherche encore.
+8. Irénée puis Cyprien disent la chose avant qu'Augustin trouve le mot. La traduction discutée n'emporte pas la doctrine. L'Église a trié ce qu'Augustin pensait.
+9. Contre Pélage : guide ou Sauveur ? Au Moyen Âge : ce péché est un manque. Trente : cinq règles. Aujourd'hui : le péché du monde est réel, et il ne suffit pas à dire le péché originel.
+10. Le voyageur est dépouillé de son manteau et blessé dans son corps : la grâce est perdue, la nature demeure, blessée. Ni Rousseau ni Luther. Quatre blessures, quatre vertus.
+11. Le bois sec n'est pas le feu : l'inclination qui reste après le baptême n'est pas un péché. Trois directions, trois remèdes. Elle est laissée pour le combat, et la grâce vient d'abord.
+12. Au moment de juger, Dieu promet qu'un descendant de la femme écrasera la tête du serpent. Le Christ reprend le chemin d'Adam, Marie celui d'Ève ; elle est sauvée elle aussi, en étant préservée.
+13. Le dragon est vaincu par la croix et combat encore pour peu de temps. Sans péché originel, plus de Sauveur de tous. Dieu a tiré du mal un bien plus grand.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Introduction : saint Augustin nommé sans être présenté ; présenté en quelques mots.
+- 1, l'essentiel : « rejettent la faute l'un sur l'autre » contredisait le récit (l'homme accuse la femme, la femme accuse le serpent).
+- 3 : « chacun de ces deux biens » venait après quatre choses, on ne savait plus lesquels ; « Il l'avait accueillie » sans nom en tête de partie.
+- 4 : la jalousie de Caïn n'était que dans l'essentiel, elle entre dans le récit ; « péché du monde » se définissait par « péché originel », expliqué seulement à la leçon 5 ; dernière phrase (« fermé une porte pour en préparer une autre ») contraire à l'image du chemin rouvert.
+- 5 : phrase bancale sur la miséricorde de Dieu, récrite.
+- 6 : « Avant lui » pouvait viser le Christ ou Paul.
+- 8 : nuance perdue et remise, d'après l'ancienne version et le cours : en parlant des péchés « d'autrui », Cyprien ne rend pas l'enfant coupable. « Martyr » remplacé par « tué pour sa foi ». Deux apostrophes au lecteur (« Pesez », « Relisez lentement ») retirées.
+- 9 : « elle tenait beaucoup » ne renvoyait à rien ; la réponse de Carthage « s'appuie sur » le baptême des enfants (son premier canon porte sur la mort d'Adam, « part de » était inexact) ; Cyprien resitué ; la phrase de Trente sur Marie rendue lisible.
+- 10 : Pierre renie plus d'une fois, c'est dit ; corrigé des quatre phrases : une blessure n'est pas une faute, mais les actes cités peuvent en être.
+- 11 : « concupiscence » nommait une des quatre blessures à la leçon 10 et toute l'inclination ici, sans que le lien soit fait (l'ancienne le faisait) ; remis.
+- Humaniser passé sur l'ensemble : quelques phrases liées, le reste laissé.
+
+### Points « À relire de près », tranchés
+- Le désert (12), « ton Père te laisse avoir faim » : gardé. Le cours 1 oppose le doute sur la parole au doute sur la filiation et parle du pain obtenu hors de la volonté du Père ; la phrase glose cela sans se donner pour une citation.
+- Le déluge (4) et « est-ce juste ? » (6) : gardés ; Genèse 6:5-6, 8:21 et 9:11 portent le premier, les cours 2 et 4 le second.
+- Le polygénisme avant la génétique (7) : gardé, l'encyclique de 1950 le condamne déjà.
+- Pie XII, Luther et Trente, 1999, limbes, Genèse 3:16, grâce rendue et harmonie non rendue : degrés et conditions justes, conformes à l'ancienne version. Le supérieur inquiet de Luther, les signes du consentement, l'exil des pélagiens en Orient, les neuf ans de manichéisme, 386, Baïus et la commission de 1968 se trouvent dans les cours 5, 6 et 7.
+- Le reste des leçons de cours non lues par l'auteur a été contrôlé par recherche des passages, et non relu en entier.
+
+### Découpage et mesure
+Treize leçons gardées. J'ai pesé trois réunions : 6 et 7 (la leçon 7 est courte, mais la question de la science se pose à part, et la 6 est déjà pleine), 8 et 9, 12 et 13 (deux questions chacune, et plus de 2 000 mots une fois réunies). L'introduction les groupe en cinq étapes, ce qui aide à embrasser le sommaire. Longueur : environ 1,6 fois l'ancienne ; rien à retirer ni à gonfler.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux restent plus exigeantes : la 9, qui fait passer beaucoup de noms et de dates (l'image du pont et les quatre questions se retiennent, les noms moins), et la fin de la 6, où le mystère de la transmission est difficile par lui-même.
+
+Aucune erreur relevée dans les passages consultés des cours, ni dans le diagramme.
