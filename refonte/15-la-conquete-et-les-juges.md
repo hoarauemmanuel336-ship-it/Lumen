@@ -39,3 +39,45 @@ Corps : 7 672 mots avant, environ 15 950 après (x 2,08). Leçons : 5 avant, 15 
 
 ## Erreurs trouvées
 Aucune dans les leçons des cours 15/01 à 15/04 consultées, ni dans le diagramme.
+
+## Relecture
+### Redite, leçon par leçon
+1. Dieu a promis Canaan à Abraham ; après l'Égypte et quarante ans de désert, Josué y fait entrer Israël. Rahab, à Jéricho, cache les espions parce qu'elle croit ce qu'elle a entendu dire de Dieu. Le Jourdain s'arrête, et douze pierres obligeront les pères à raconter.
+2. Jéricho tombe sans combat, et Rahab est sauvée. Akan vole ce qui est à Dieu, et tout le peuple est battu. Gabaon obtient un serment par ruse, et Israël le tient jusqu'à partir en guerre pour elle.
+3. On ne peut ni arracher ces pages ni les imiter. Le livre parle comme les récits de victoire de son temps, et montre des survivants. Dieu éduque un peuple peu à peu, jusqu'au Christ qui demande d'aimer ses ennemis.
+4. La terre est tirée au sort, donc reçue de Dieu. Les villes de refuge abritent celui qui a tué sans le vouloir. À Sichem, le peuple promet de servir Dieu, et Josué lui fait mesurer ce qu'il promet.
+5. La parole au soleil est un poème cité, et l'Église n'a pas défini ce qui s'est passé. Les murs de Jéricho sont tombés bien avant Josué, et Aï n'était qu'une ruine. Cela ne prouve pas que rien n'est arrivé.
+6. Les enfants ne savent plus, et Baal promet la pluie. Faute, oppression, cri, juge, repos, rechute : Dieu délivre par pitié. Il se sert d'un gaucher, d'une prophétesse et d'une étrangère.
+7. Gédéon a peur, Dieu lui laisse trois cents hommes pour que la victoire soit la sienne. Il refuse la couronne et laisse une idole. Son fils se fait roi par le meurtre, comme le buisson d'épines de la fable.
+8. Jephté fait un vœu que Dieu ne demandait pas et sacrifie sa fille, ce que la Loi condamne. Samson dépense en vengeances la force que Dieu lui donne, puis la perd. Un don reçu pour les autres ne rend pas saint.
+9. Mika se fait une religion à lui ; à Guibéa, une femme est livrée et tuée, et les tribus se font la guerre. Du premier au dernier chapitre, l'ennemi est devenu un frère. On attend un roi choisi par Dieu.
+10. Ruth refuse de quitter Noémi, ramasse des épis chez Boaz, puis lui demande de racheter le champ et de l'épouser. Un parent plus proche renonce. De leur fils viendra David.
+11. Dieu n'agit ouvertement que deux fois ; le reste du temps, il exauce les prières par ceux qui les font. Ruth fait le contraire de ce que la Loi reprochait à Moab. On entre dans le peuple par la foi.
+12. Les textes portent des indices d'âges différents. La parenté avec le Deutéronome est sûre, la grande œuvre unique est une hypothèse, l'inspiration est un enseignement de l'Église. Ces livres racontent des faits pour en dire le sens devant Dieu.
+13. Josué et Jésus ont le même nom. Le psaume parle encore d'un repos à des gens qui ont celui de Josué : il en restait donc un autre. La ressemblance s'arrête à l'épée.
+14. La lettre aux Hébreux loue un acte de foi, pas une vie. L'Esprit passait sur les juges, il demeure sur Jésus. La toison est une belle image de Marie, et non une preuve.
+15. Boaz rachète parce qu'il est parent ; le Fils de Dieu se fait homme pour nous racheter. Matthieu nomme des étrangères parmi les ancêtres de Jésus. On entre dans son peuple par la foi.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : le fleuve reprenait son cours, « puis » douze hommes y ramassaient des pierres : l'ordre est rétabli (Josué 4:3-18). « Nouveau Testament » reçoit son sens à son premier emploi.
+- 2 : « par le sort » expliqué, avec Dieu qui désigne (Josué 7:14) ; le service des Gabaonites est dit pour ce qu'il est, le prix de leur ruse (Josué 9:22-23).
+- 3 : « Vérifiez » citait « aucun survivant », absent de la leçon et du texte : « sans laisser un survivant » (Josué 10:28). Les psaumes et l'Évangile sont présentés d'un mot.
+- 4 : la demande de Caleb restait sans réponse : Josué lui donne la montagne, il en chasse les géants (Josué 14:13 ; 15:14). « La promesse vaut tant que des témoins… » laissait croire qu'elle cessait d'obliger : « est tenue tant que… ».
+- 5 et 12 : le même début d'encadré dans les deux leçons ; celui de la 5 est changé.
+- 7 : le cri vers Dieu manquait au cycle (Juges 6:6) ; la demande de l'or est recousue en une phrase.
+- 8 : l'ouverture faisait croire que l'Esprit n'était venu que sur deux hommes ; les Ammonites sont présentés ; les trente morts sont ceux d'une autre ville, et non les convives (Juges 14:19) ; ajout de la nuance du livre, Dieu se sert de Samson sans l'excuser (Juges 14:4 ; cours 15/03).
+- 9 : on ne savait pas comment Israël apprenait le crime (Juges 19:29-30, dit sans le détail), ni pourquoi massacrer une ville permettait de garder le serment (Juges 21:7-23).
+- 10 : « trois personnes » alors que la leçon et le bilan n'en montrent que deux.
+- 12 : les livres des Rois n'étaient pas présentés ; la réponse à la question du début ne découlait pas du paragraphe, elle s'appuie maintenant sur l'inspiration.
+- 15 : on ne disait pas de quoi le Christ nous rachète : de l'esclavage du péché, comme le go'el rachetait un parent devenu esclave ; Ruth retrouve sa place à part (cours 15/04, leçon sur Matthieu 1:5).
+- Bilan : leçons 7 et 12 ajoutées aux exercices qui s'en servent.
+
+### Points « À relire de près », tranchés
+- Images inventées : toutes annoncées ou évidentes, gardées.
+- L'interdit : les trois raisons, Dei Verbum 15, Marcion et Origène sont conformes au cours 15/02. Gardé.
+- La promesse de faire le mal n'oblige jamais, le jugement sur le vœu, la mort de Samson : conformes au cours 15/03 (saint Ambroise, saint Jérôme repris par saint Thomas, saint Augustin). Gardé.
+- Guibéa : la phrase sur la victime et celle sur le Christ viennent du cours. Gardées.
+- Les stèles de Mérenptah et de Mésha : conformes au cours 15/02.
+- Épisodes laissés au cours : d'accord, aucun ne manque à la compréhension.
+
+Vérifié : la Chérubin (Josué, Juges et Ruth pour les scènes racontées, passages cités de la Loi et du Nouveau Testament) et les leçons utiles des cours 15/02 à 15/04, sans relire ces cours en entier. Aucune erreur trouvée dans le cours ni dans le diagramme. Skill humaniser passée en dernier : trois phrases reprises.

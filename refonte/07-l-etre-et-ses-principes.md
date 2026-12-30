@@ -74,3 +74,65 @@ Leçons : 16 -> 35. Corps : 21 258 -> 36 114 mots (x 1,70). `verifier.py` : 52 v
 
 ## Erreurs trouvées
 Aucune relevée dans les cours ni dans le diagramme, dans les limites de lecture dites ci-dessus.
+
+## Relecture
+Lue une fois en entier comme un débutant, puis comparée à l'ancienne version, au diagramme et, par recherches ciblées et non en entier, aux onze cours. Humaniser passée en dernier sur l'ensemble.
+
+### Ce que je sais redire de chaque leçon
+1. L'eau froide peut chauffer : entre être et ne pas être, il y a pouvoir être. Changer, c'est réaliser cette capacité, et c'est la même eau. La capacité est réelle même quand elle dort, comme l'art du pianiste.
+2. La bûche ne s'allume pas seule : on ne donne pas ce qu'on n'a pas. Le chat se meut parce qu'une partie en meut une autre. Un chaos qui n'est que possible n'explique donc pas le monde.
+3. Le savant endormi sait encore : posséder et exercer font deux. L'enfant baptisé possède la foi, sans pouvoir l'exercer. Il l'a reçue de Dieu, et on l'aide à s'en servir.
+4. L'aveugle-né a reçu ce que la nature ne donnait pas. L'homme peut recevoir Dieu, parce qu'il connaît et qu'il aime ; c'est un don, pas un dû. Voir et aimer sont complets à chaque instant, donc le ciel ne lasse pas.
+5. Avant de savoir ce qu'est une chose, je sais qu'elle est. La métaphysique regarde tout sous cet aspect. La raison peut trouver que Dieu est, elle ne peut pas trouver qu'il est Père, Fils et Esprit.
+6. Kant a raison contre ceux qui partent des idées, Heidegger contre un dieu qui ferme un système. Saint Thomas part des choses, et son Dieu n'est pas la plus haute d'entre elles. Sans une telle philosophie, la dignité n'est qu'une convention.
+7. Arius acceptait tous les mots de la Bible en changeant leur sens. Nicée a pris un mot qu'il ne pouvait pas tourner. L'Église change les mots qu'elle emprunte.
+8. Le loup prend la matière du mouton et garde sa forme. Bronzer est un changement de surface, mourir est cesser d'être. La matière est créée, donc bonne.
+9. Les pièces d'une montre existent sans elle, celles d'un chien vivent de sa vie. Connaître les atomes ne dit pas ce qui en fait un seul être.
+10. L'âme est ce qui fait vivre un corps. L'idée de triangle vaut pour tous les triangles, un organe ne reçoit jamais que celui-ci : comprendre n'est pas l'acte d'un organe. Le cerveau est nécessaire comme la lampe au lecteur.
+11. Ce qui agit par soi existe par soi : l'âme humaine demeure. Dieu la crée, elle est celle de quelqu'un, et le reste. Elle n'est pas l'homme entier, elle attend son corps ; on ne devient pas un ange.
+12. Le chat existe en lui-même, son noir existe en lui. Seul Dieu existe par lui-même. Je ne trouve pas « moi » parmi mes pensées, parce que je suis celui qui les a.
+13. Jésus a dit « ceci est ». Ce que la chose est a changé, ce qui paraît est resté. Aucun instrument ne peut donc le voir ni le démentir.
+14. On peut dire dix sortes de choses de Pierre. La qualité est en lui, la relation le tourne vers un autre. Nous dépendons de Dieu, il ne dépend pas de nous et nous aime sans besoin.
+15. Dieu n'est pas dans un lieu, il est présent à tout. Le temps se compte dans ce qui change : il n'y a pas d'« avant » la création. Dieu n'entre dans aucune case.
+16. La description du dodo est intacte, et il lui manque d'exister. Rien de ce que nous voyons n'existe par ce qu'il est. Il faut arriver à celui qui n'a pas reçu d'exister.
+17. Dieu nous donne d'être comme le soleil éclaire l'air. Nous recevons à notre mesure, sans être des morceaux de lui. Pour dire merci, il faut être deux.
+18. En Dieu, rien n'est reçu ni en attente : ce qu'il est, c'est d'être. Il n'a pas la bonté, il l'est. Le nom dit à Moïse est une promesse que rien ne peut empêcher.
+19. La pierre ne change pas faute de vie, Dieu par plénitude. À Ninive, ce sont les habitants qui ont changé. Dieu donne certains biens par nos prières, comme la moisson par le labour.
+20. Pour la statue : de quoi, quoi, par qui, pour quoi. Une réponse n'exclut pas les autres. Dieu est l'auteur, le modèle et le but du monde, ni sa matière ni sa forme.
+21. Une cause donne, une condition permet, une occasion invite. Le tenté reste responsable, le tentateur aussi.
+22. Le but est voulu en premier et atteint en dernier. Darwin dit comment l'œil est venu, l'œil sert toujours à voir. Nous voulons le bonheur en tout ; Dieu crée pour donner.
+23. La lettre est toute de la plume et toute de l'écrivain. Ainsi la main de Jésus, l'eau du baptême, la Bible.
+24. Une chaîne qui transmet a besoin d'un crochet. Dieu et le paysan ne se partagent pas le blé. Dieu donne d'être libre ; ce qui boite dans l'acte vient de nous.
+25. On ne peut pas tout prouver. Une chose ne peut pas être et ne pas être sous le même rapport ; celui qui le nie s'en sert. Un par la nature, trois par les Personnes : pas de contradiction.
+26. Le principe ne dit pas « tout a une cause », il parle de ce qui a reçu l'être. Imaginer sans cause n'est pas pouvoir être sans cause. Un choix libre a des raisons qui ne forcent pas.
+27. Même le voleur cherche un bien. La conscience applique la règle au cas, et peut se tromper. La loi naturelle est lue par la raison, elle n'est pas l'instinct.
+28. Tout ce qui est se tient comme un et peut être connu. Le monde se comprend parce qu'il a été pensé. Le mystère éblouit, l'absurde est vide.
+29. Ce qui existe a une part de bien ; le mal est un bien qui manque. Il ne tient pas tout seul, donc il n'y a pas de dieu du mal. Cela ne dit pas pourquoi Dieu le permet.
+30. Est beau ce qui est entier, accordé et qui resplendit. Sur la croix, on voit jusqu'où Dieu aime.
+31. « Bon » ne se dit de Dieu ni au même sens que de ma grand-mère, ni sans rapport. On affirme, on écarte la limite, on porte plus haut. « Rocher » est une image, « bon » n'en est pas une.
+32. « Un être humain » dit quoi, « Pierre » dit qui. C'est l'enfant qui frappe, pas sa main. Le mot est passé du masque à chacun de nous.
+33. La conscience montre que je suis quelqu'un, elle ne me fabrique pas. On est une personne par ce qu'on est, au berceau et dans le coma. Une machine est un assemblage ; Dieu n'est pas moins que quelqu'un.
+34. Un seul « quoi », trois « qui ». Père et Fils disent un rapport, qui distingue sans diviser. Ce ne sont pas trois rôles.
+35. Un seul « qui », deux « quoi ». C'est le Fils de Dieu qui a faim et qui meurt, par son humanité. Marie a mis au monde quelqu'un qui est Dieu.
+
+Les plus difficiles à redire d'un trait : la 11 (quatre questions, 1 900 mots ; c'est la leçon du modèle, je ne l'ai pas coupée), la 18 (simplicité et tableau des trois compositions) et la 34 (la relation qui subsiste).
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Mots ou noms non expliqués : l'Évangile de Jean (2), le Credo (3 et 7), l'hostie et la Fête-Dieu (6), un dogme (10 et 25), « de foi » (11), un psaume et Salomon (15), les dominicains (16) et les jésuites (24), les Hébreux (18), Jonas et « fils de Jacob » (19), Amos (23), Carthage (29 et 32), « chair », les Pères de l'Église et saint Pierre (35).
+- Arrivé sans être annoncé : « la casserole » (1) ; « le lion », dans un titre et dans l'essentiel mais jamais dans le texte (31, il vient maintenant d'Osée 11:10) ; « métaphore », défini dans les mots clés seulement (31) ; « elles » dans la citation de Matthieu 18:7, sans les occasions de chute dont elle parle (21) ; le condamné, dont on ne disait pas qu'il est Jésus (35).
+- Récits sans fin : l'aveugle-né, chassé puis retrouvé par Jésus (4) ; les sept frères et leur mère, qui meurent (8). Vérifié dans Jean 9:34-38 et 2 Maccabées 7:40-41.
+- Images obscures : la maison à deux étages (3), « on a pris la lampe pour la chambre » (33).
+- Inexact : « l'Église répond : tout » a changé, alors que les apparences demeurent (13) ; l'essentiel de la 13 disait que, dans la nature, une chose garde toujours ce qu'elle est, contre la leçon elle-même (le bois brûlé) ; le chimiste « décrit cette structure » confondait la forme et la structure (9, cours 07/03) ; les six dernières catégories « viennent de ce qui l'entoure », ce qui ne convient pas à l'action (14, cours 07/05) ; la création « a lieu maintenant » pouvait faire oublier le commencement (17) ; la question de Moïse était paraphrasée au-delà du texte (18) ; *Fides et ratio* « à toute l'Église » devient « encyclique » (6).
+- Pas manquant : de « on désire ce qui accomplit » à « exister est déjà un bien » (29) ; de la bonté au mot « père » (31).
+- Perdu et remis : les deux sens de « de même substance » (35), enseignés par l'ancienne leçon 6 et le diagramme.
+- Pastorale : la phrase sur ceux qui « savent mieux que d'autres » ce qu'est un père affirmait trop (31) ; elle dit seulement que souffrir de ce manque, c'est déjà savoir qu'un père devrait être autre chose.
+
+### Points « À relire de près », tranchés
+- Trente-cinq leçons : gardé, chacune porte une question.
+- Cas imaginés : tous reconnaissables comme des comparaisons, rien n'y est donné pour un fait. Gardés.
+- Doctrine (Vienne 1312, accidents sans support, colonne, prière, liberté et mal, coma et enfant à naître, Nestorius, « Dieu est mort ») : juste, avec ses conditions et ses degrés. Rien à changer.
+- Attributions : Heidegger (cours 07/01), Barth (07/11), Reid (07/10), Kant et le manuel de Baumgarten (07/01), l'âge de saint Thomas pour *L'Être et l'Essence* (07/06, « un peu moins de trente ans ») sont conformes aux cours.
+- Laissé au cours complet (évolution et Pie XII, Averroès, Luc 24:39) : accepté, la leçon 11 est déjà la plus chargée.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée, dans les passages consultés.

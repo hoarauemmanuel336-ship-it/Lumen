@@ -57,7 +57,7 @@ Compare avec l'ancienne : ce qu'elle enseignait d'important et qui n'est plus l�
 2. En tout dernier, ouvre la skill humaniser avec l'outil Skill (`anthropic-skills:humaniser`) et passe-la sur toute la prose nouvelle, puis revérifie.
 3. `refonte/<NOM>.md` : le diagnostic, puis « Fait » (ce qui a changé, leçon par leçon, une ligne chacune), « Laissé au cours complet », les longueurs, « À relire de près » (ce que tu n'as pas pu vérifier, les cas imaginés, les points de doctrine délicats), et « Erreurs trouvées » : une ligne par erreur présente aussi dans le cours ou le diagramme, avec le fichier, le texte réel, la correction et la preuve. Tu n'y touches pas toi-même.
 4. `python3 refonte/file.py fini <NOM>`.
-Tu ne touches qu'à `refonte/<NOM>.source.html` et `refonte/<NOM>.md`. Fichiers de travail dans `/tmp/<NOM>/`. Rien sur GitHub, aucun agent. Réponse finale : quatre lignes au plus (longueur avant et après, leçons avant et après, ce qui est à relire de près).
+Tu ne touches qu'à `refonte/<NOM>.source.html` et `refonte/<NOM>.md`. Fichiers de travail dans `/tmp/<NOM>/`. Rien sur GitHub, aucun agent. Réponse finale : une seule ligne (le nom, le rapport de longueur, les leçons avant et après) ; tout le reste est dans le `.md`.
 
 ## La file
 Tout se lance depuis `/home/claude/abreges`. `python3 refonte/file.py prendre` te donne le `<NOM>` de ton initiation (`RIEN` : tu t'arrêtes). Une seule par agent. Si l'on t'a donné un nom : `python3 refonte/file.py prendre <NOM>`.

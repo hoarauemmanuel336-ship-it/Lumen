@@ -52,9 +52,9 @@ Corps : 13 391 mots en 11 leçons, environ 24 700 en 20 leçons (x 1,84). De 970
 
 ## À relire de près
 - **Cas imaginés**, annoncés comme tels ou présentés comme des situations ordinaires : le guide et le voisin (cours), Camille et Paul, Marc et sa voiture, la famille à la messe et la mère en deuil (leçon 5), la corde dans la nuit (image de la foi, limite dite), l'homme aux lunettes bleues pour Kant (image courante, qui n'est pas de lui), le persécuteur à qui l'on parle, les deux pères, la vieille paysanne, l'étudiante (cours).
-- **Leçon 11** : la première réponse du jeune esclave (« en doublant le côté ») et le carré quatre fois plus grand ne sont pas dans le cours, qui dit seulement qu'il se trompe. C'est le récit bien connu du Ménon (82e-83b), mais je n'ai pas pu ouvrir le texte en ligne pour le contrôler.
+- **Leçon 11** : la première réponse du jeune esclave (« en doublant le côté ») et le carré quatre fois plus grand ne sont pas dans le cours ; vérifiés dans le texte du Ménon (traduction Jowett, extrait en ligne du Trinity College de Dublin).
 - **Leçon 10** : Helen Keller « répétait les mots comme un jeu » résume le cours (« sans comprendre qu'ils signifiaient quelque chose ») ; le jeu vient de son autobiographie, non recontrôlée.
-- **Leçon 5** : « Vers l'an 55 » pour la première lettre aux Corinthiens est la date courante, absente des cours de ce thème.
+- **Leçon 5** : « Vers l'an 55 » pour la première lettre aux Corinthiens : d'autres cours du parcours disent « vers 54 » ou « vers 55 ».
 - **Leçon 8** : la formulation sur l'Eucharistie (substance, « ce n'est plus du pain »), et l'encadré sur « représente ».
 - **Leçon 5** : la foi plus certaine par sa cause et moins claire pour nous ; le doute involontaire (Catéchisme, n. 2088) dans le corrigé de la mère en deuil.
 - **Leçon 13** : « la religion des manichéens » dit en une demi-phrase ce que le cours rapporte.
