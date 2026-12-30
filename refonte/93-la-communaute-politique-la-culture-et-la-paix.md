@@ -98,3 +98,59 @@ Vingt-deux leçons, c'est beaucoup : chaque ancienne leçon a été partagée en
 
 ## Erreurs trouvées
 Aucune nouvelle dans ce que j'ai lu. Rappel de celle déjà notée dans `erreurs-93-la-communaute-politique-la-culture-et-la-paix.md` : dans le diagramme, la phrase sur la famille, première structure de l'écologie humaine, vient de Centesimus annus 39, et non 38.
+
+## Relecture
+Numéros définitifs : 21 leçons. 1 à 11 gardent leur numéro ; l'ancienne 12, « La force du droit », est répartie entre 6, 11 et 19 ; 12 à 21 sont les anciennes 13 à 22. Les numéros des parties ci-dessus sont ceux d'avant cette relecture. Corps : 16 333 -> environ 25 300 mots (x 1,55).
+
+### Mes redites
+1. Une rivière déborde, les voisins s'entraident, mais quelqu'un doit décider pour tous. L'État existe parce que nous sommes faits pour vivre ensemble. Il aide les familles et les groupes sans prendre leur place.
+2. L'agent n'a pas plus de force qu'un passant, il a un droit reçu. Ce droit vient de Dieu, et les citoyens choisissent qui l'exerce. On obéit en conscience, et l'on refuse ce qui est gravement injuste.
+3. En 1933, un Parlement élu a voté la fin des libertés. La majorité tranche les questions d'opinion, elle ne touche pas aux droits de la personne. Si rien n'est vrai, le plus fort peut tout ; les minorités le savent.
+4. Un procès dans les formes a tué Naboth. Il faut une loi juste, qui commande aussi au roi, et des juges sans peur. Un cadeau aveugle même l'honnête homme.
+5. La pièce revient à César, l'homme à Dieu. L'Église et l'État sont autonomes et servent les mêmes gens. Pie X a condamné une séparation hostile ; Jean-Paul II reconnaît une laïcité qui respecte la liberté.
+6. Deux amis votent différemment et restent catholiques, parce qu'ils discutent des moyens. Certaines exigences ne se négocient pas. Devant des programmes tous imparfaits, chacun pèse en conscience.
+7. Un père ne peut pas forcer son fils à croire, ni l'empêcher de changer. L'homme doit chercher la vérité, et il ne le peut que librement. Une seule limite, l'ordre public juste.
+8. Des chrétiens ont forcé d'autres à croire, et l'Église en a demandé pardon. Pie IX condamnait une liberté indifférente à la vérité ; le concile reconnaît un droit de la personne. C'est un développement, et l'on discute encore de la façon de l'expliquer.
+9. Des écoliers polonais défendaient une prière dans leur langue. En cultivant le monde, l'homme se cultive. Paul part de l'autel d'Athènes : l'Évangile entre dans une culture sans s'y perdre.
+10. Inès lit bien, il reste à l'éduquer. Ses parents d'abord, parce qu'ils lui ont donné la vie ; l'État aide et rend le choix possible. L'école catholique se voit à toute sa vie.
+11. Babel voulait une unité sans Dieu, la Pentecôte garde les langues. On peut aimer son pays sans mépriser les autres. Entre nations, la parole donnée oblige même le plus fort.
+12. Le riche n'a rien volé à Lazare, il l'a laissé à sa porte. Le superflu est dû à ceux qui manquent. Du blé gratuit pendant dix ans ruine les paysans : il faut aider à produire.
+13. On devait rendre le manteau avant la nuit : le droit du créancier s'arrête devant la vie. La dette est due, mais pas au prix de la faim. Un homme qui a faim signe n'importe quoi, et son accord ne rend pas le prix juste.
+14. Abraham, puis Israël ont été étrangers, et le Christ se reconnaît dans l'étranger. Un pays accueille autant qu'il le peut et règle les entrées. La dignité ne se discute pas, les chiffres si.
+15. Jérémie dit aux déportés de bâtir et de prier pour la ville, sans oublier leur Dieu. Accueillir, protéger, promouvoir, intégrer. On ne renvoie pas quelqu'un vers le danger, et chacun devrait pouvoir rester chez lui.
+16. Le jardin est à Dieu, l'homme le cultive et le garde. Trois relations se sont brisées ensemble. Devant une mine, on pose toutes les questions à la fois.
+17. La mer sale les puits, et les pauvres partent les derniers. Les pays qui ont le plus usé la terre doivent quelque chose aux autres, et nous à ceux qui viendront. L'homme sobre partage, l'avare garde.
+18. Deux pays séparés par un mur ne sont pas en paix. Le Christ a reçu la haine sans la rendre. Pardonner n'est ni oublier, ni laisser impuni, ni être faible, et l'on n'y force personne.
+19. Jésus giflé ne frappe pas et ne se tait pas. Le pape a des ambassadeurs parce qu'il est le pasteur d'une Église mondiale, et non pour son petit État. Il a aidé deux pays à éviter une guerre, et chacun a sa part.
+20. Je peux tendre ma joue, pas celle des autres. Quatre conditions, et jamais les civils. La bombe a été tolérée comme une étape, puis condamnée ; celui qui vend un fusil regarde à qui.
+21. Le terroriste se sert de la mort d'innocents, et on le combat sans torture ni punition collective. Un État qui massacre son peuple ne peut pas se cacher derrière ses frontières. Les autres agissent ensemble, la force en dernier.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **Découpage, 22 leçons devenues 21.** « La force du droit » réunissait quatre sujets (les traités, l'ONU, les ambassadeurs du pape, la prudence), que je redisais mal. Les traités et l'ONU suivent maintenant la famille des peuples (11), dont ils sont les règles. Les ambassadeurs du pape viennent juste avant la guerre évitée en 1978 (19), qu'ils expliquent. Le jugement de prudence est défini au moment de voter (6), où l'on en a besoin pour la première fois ; il servait déjà dans la suite. Les concordats passent dans la leçon 5, où le mot est expliqué. Un exercice réunit les deux qui portaient sur le droit et sur l'ONU.
+- **Pesé et laissé** : 12 et 13 (aider est-il un devoir ? une dette doit-elle toujours être payée ?) sont deux vraies questions ; réunies, elles feraient près de 2 000 mots et une dizaine de scènes. Même chose pour 16 et 17.
+- « Lazare à la porte » s'appelle « Le riche et Lazare » : deux titres voisins finissaient par « à la porte ».
+- Leçon 16 : la question du début, « Vous avez acheté un terrain… », restait sans réponse. L'ancienne version y répondait ; remis. Saint François d'Assise n'était pas présenté.
+- Leçon 19 : on ne savait pas à qui revenaient les îles (cours 93/11, le Beagle : les îles au Chili, l'essentiel de la mer à l'Argentine).
+- Leçon 3 : « Il ne cite aucun crime » contredisait le verset, où Aman accuse les Juifs de ne pas observer les lois du roi. Et l'on ne savait pas comment ils étaient sauvés : la reine Esther est nommée.
+- Leçon 8 : la liberté que visait Pie IX n'était pas « sans aucune borne ». Ses partisans admettaient une limite, la paix publique (cours 93/06, tableau des deux textes). Corrigé dans le texte et dans l'essentiel.
+- Leçon 2 : la phrase « la Bible ne demande jamais à un roi s'il est bien roi » était obscure et trop absolue. Récrite.
+- Leçon 6 : « unité de vie » était un objectif et un mot clé sans paraître dans le texte. Ajouté.
+- Remis ou ajouté d'après le diagramme : l'Alsace et la Moselle sous le concordat (5), les premiers chrétiens « étrangers et voyageurs » et l'origine du mot « paroisse » (14).
+- Introduction, prérequis et bilan : numéros refaits.
+- Humaniser, passée en dernier sur l'ensemble : quelques contrastes et chutes retirés (6, 11, 12, 13, 17), le reste sonnait juste.
+
+### « À relire de près », tranché
+- 6, la note de 2002 : conforme au cours 93/05, leçon 12, y compris la phrase sur le vote et celle qui défend d'isoler un point. 8, 1864 et 1965 : conforme au cours 93/06, leçon 9, après la correction ci-dessus ; la phrase sur l'erreur et la vérité résume bien l'enseignement d'alors, et elle est donnée comme telle. 14, Catéchisme 2241 : conforme à ce que le cours et le diagramme en disent. 18, le pardon et les victimes : juste, à garder. 20, Magnifica humanitas 192 et la dissuasion : conformes aux cours 93/11 et 86/09 ; « très peu de condamnations » au concile se lit dans le cours 93/11.
+- Faits que le cours ne dit pas : Alcuin était bien un proche de Charlemagne, Sant'Egidio est bien surtout laïque (le cours la dit fondée par des laïcs), et le massacre de 1994 a bien été conduit par le gouvernement rwandais d'alors. Je les garde de connaissance générale : je n'ai pas fait de recherche sur internet.
+- Cas imaginés : tous annoncés comme tels. Les images ajoutées sont claires et ne disent rien de faux.
+- Laissés au cours, en plus de la liste ci-dessus, bien que le diagramme les montre : la Journée mondiale du migrant, l'instruction Erga migrantes, le Conseil pontifical de la culture, le Saint-Siège observateur à l'ONU. L'ancienne version ne les avait pas.
+
+### Ce que j'ai comparé
+L'ancienne version : le corps des onze leçons, sauf les dernières lignes des leçons 3 et 8, que l'affichage a coupées. Le diagramme en entier. Les cours, par recherche des faits nouveaux et par lecture suivie des passages sur la note de 2002, Quanta cura, la dissuasion, le pardon entre les peuples, la dette écologique et le Beagle ; ils n'ont pas été lus en entier. Dans la Chérubin, les scènes de Samuel, de Naboth, de Babel, de Lazare et de la gifle ; tous les versets cités sont contrôlés par le vérificateur.
+
+### Erreurs dans le cours ou le diagramme
+Aucune nouvelle dans ce que j'ai comparé. Celle déjà notée reste à corriger :
+DIAGRAMME : « Jean-Paul II a parlé d'écologie humaine en 1991 (Centesimus annus 38) […] et voyait dans la famille la première structure de cette écologie » : la phrase sur la famille est au n. 39. Le texte extrait du diagramme que j'ai lu porte déjà ce n. 39 : à vérifier dans le fichier en ligne avant d'y toucher.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons, parce que chacune s'appuie sur une scène ou un cas suivi. Trois demandent plus d'effort. La 8 : on redit l'histoire, plus difficilement ce qui demeure et ce qui change. La 5 : la loi de 1905 et les papes successifs font beaucoup de dates. La 11 est la plus longue et mène de Babel à l'ONU ; on la redit en deux temps. Vingt et une leçons restent beaucoup ; s'il fallait encore réunir, ce serait 12 et 13.
