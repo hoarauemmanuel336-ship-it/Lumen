@@ -67,3 +67,60 @@ Introduction et numéros du bilan refaits. Les corrections de l'ancrage visaient
 
 ## Erreurs trouvées
 Aucune erreur vérifiée dans les cours ni dans le diagramme.
+
+## Relecture
+
+### Ma redite, leçon par leçon
+1. Avec l'usine, la pauvreté vient de la façon dont le travail est organisé. Les uns disent de laisser faire le marché, les autres de tout mettre en commun. Ozanam, Ketteler et de Mun gardent l'aumône et demandent en plus des lois justes.
+2. Léon XIII refuse de supprimer la propriété, parce que l'ouvrier y perdrait le fruit de son travail. L'Église, l'État et les associations doivent agir ensemble. Un contrat signé ne rend pas juste un salaire qui ne fait pas vivre.
+3. Le vote désigne la personne, l'autorité vient de Dieu. L'Église et l'État ont chacun leur domaine, et le mal rend esclave. On peut servir la République et combattre ses mauvaises lois.
+4. La concurrence sans règle finit par se détruire, comme un match sans arbitre. La justice sociale change les règles, la subsidiarité empêche l'État de tout prendre. Même sans violence, le socialisme met la production avant la personne.
+5. Pie XI a signé avec Mussolini et Hitler pour protéger des gens, puis a protesté quand ils ont trahi leur parole. L'État, la race, la classe : chacun met une idole à la place de Dieu. Il refuse la main des communistes et demande aux catholiques d'être justes.
+6. Pie XII parle à la radio : les hommes sont une seule famille, et l'État n'est pas Dieu. Une loi votée peut n'avoir du droit que l'apparence. Un peuple juge, une masse suit.
+7. La terre est à tous avant d'être à chacun. Celui qui n'a pas de quoi vivre peut donc partir, et l'État règle l'entrée sans fermer par simple refus. Saint Joseph le 1er mai, c'est la dignité du travail des mains.
+8. On regarde, on juge, on agit : à l'usine, au guichet, à la ferme. Un bon salaire ne suffit pas si l'on est traité comme un rouage.
+9. La paix se bâtit par étages, à partir des droits de chaque personne. Le réfugié emporte les siens. On rejette l'erreur, on respecte celui qui se trompe, et l'on peut bâtir une école avec lui.
+10. Le concile regarde le monde comme un médecin son malade. Le Christ montre ce qu'est l'homme. L'ingénieur a sa science, le maire sa conscience, et l'économie a l'homme pour but.
+11. La peur retarde la guerre sans faire la paix. Un pays attaqué peut se défendre, jamais raser des villes. Les papes récents écartent la théorie de la guerre juste et gardent la légitime défense.
+12. Une aide peut dominer. Se développer, c'est faire grandir tout l'homme et tous les hommes. Le pays qui vend son cacao par nécessité est comme l'ouvrier de 1891.
+13. Aucune idéologie, marxiste ou libérale, ne dit tout de l'homme. L'Église annonce le salut sans passer devant les chaînes. Rome reçoit l'attention aux pauvres et refuse la lutte des classes.
+14. Le travail vaut par celui qui le fait. Le rabot est l'outil du menuisier, donc le travail passe avant l'argent. Il y a aussi des responsables qui ne signent pas le contrat.
+15. Une faute imitée devient une règle qui pousse les autres à mal faire. Il faut changer les cœurs et les règles. La solidarité, c'est tenir quand l'émotion est passée.
+16. Le communisme s'est trompé sur l'homme. Le marché est bon avec des règles, le profit renseigne comme un voyant. Sans vérité sur l'homme, une majorité peut écraser le plus faible.
+17. Il faut servir la soupe et changer les lois. La justice revient à la politique ; aucune loi ne peut aimer.
+18. Le blé gratuit a ruiné les paysans : l'amour a besoin de vérité. Le marché vit d'une confiance qu'il ne fabrique pas. La technique dit comment, pas pourquoi.
+19. Si Dieu est Père de tous, je ne peux pas passer devant l'homme au carton. « Cette économie tue » vise l'exclusion. La maire suit les quatre principes.
+20. La région a été ruinée par une manière de voir. L'homme cultive et garde. Le cri de la terre et celui des pauvres viennent de la même crise.
+21. Jésus retourne la question : c'est moi qui deviens le prochain. Il faut aussi des auberges, c'est-à-dire des lois. Tous sont frères parce qu'ils ont le même Créateur.
+22. Léon XIV reprend le nom de celui qui a répondu à la première machine. Les briques ne sont pas le mal, l'orgueil de la tour l'est. De quinze mai en quinze mai, les papes écrivent un seul livre.
+23. Il faut voir qui parle, puis distinguer principe, constat et mesure. Le principe demande une adhésion ; la mesure se discute.
+24. Le Catéchisme, puis le Compendium, puis les principes, puis la situation. Ce sont les laïcs qui agissent, sans promettre le paradis.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « acheteront » (faute) ; « L'ouvrier a lu le chiffre et il a signé » ne disait pas l'argument des libéraux, il le dit maintenant ; « de Mun défend à la Chambre des lois » se lisait comme le nom d'une chambre ; la haine que découvre Albert de Mun est celle des ouvriers contre les riches (cours 92/01, l. 324), et il était officier de cette armée.
+- 2 : « (n. 3) » arrivait sans explication, alors que les numéros ne sont expliqués qu'à la leçon 23 : une phrase dans la définition d'encyclique. « La phrase la plus dure » devient « l'une des plus dures » (cours 92/02, l. 733 : « l'une des plus fortes »).
+- 4 : « on ne parle plus que d'un remède » disait trop.
+- 6 : deux passages hachés recousus.
+- 7 : « ni l'une ni l'autre » ne se rattachait à rien de clair : ni terre ni travail.
+- 12 : « celle-ci a un créancier » était obscur ; « Vous avez déjà rencontré cette histoire » était un renvoi.
+- 13 : « Rome » n'était pas expliqué.
+- 16 : le pape « admire celui qui crée » une entreprise, sans dire pourquoi, puis le texte passait à la richesse : la raison de l'ancienne version est remise.
+- 17 : l'Église contribue à la justice « de loin » disait moins que le texte de Benoît XVI : « sans gouverner, en éclairant les consciences ».
+- 22 : renvoi retiré à propos du 15 mai.
+- 24 : « plus de mille ouvrières » : les morts étaient surtout des femmes, non toutes (cours 92/07, l. 279) ; le Bangladesh est nommé.
+
+### Vérifié
+Les 36 versets, les dates, les citations et presque tous les numéros de paragraphe ont été retrouvés dans les cours 92/01 à 92/10. Points « À relire de près » :
+- Leçon 11 : la citation de *Magnifica humanitas* 192 est dans 93/11.txt, l. 484 ; les quatre conditions du *Catéchisme* 2309 dans 106/14.txt, l. 1468. Rien à changer.
+- Leçon 22 : « enfants qui broient », « désarmer », « aucun programme » : 92/01.txt, l. 1058. « Des gens trient des images et des textes » explique le « travail invisible » et n'est pas une citation ; gardé. Les deux traductions de titres sont exactes ; le diagramme donne « Je t'ai aimé ».
+- Leçon 24 : la phrase sur la retraite, le travail des enfants et le syndicat est juste et sans excès. Les cas imaginés s'annoncent ou se voient comme tels.
+- Leçon 7 : la limite mise au droit de l'État vient d'une lettre de 1948 aux évêques des États-Unis, et non d'*Exsul familia* ; le texte dit « Pie XII demande », ce qui est exact.
+- Peine de mort, réchauffement, silence de Pie XII, travail des femmes : conformes aux cours, avec leurs nuances.
+Rien d'important perdu par rapport à l'ancienne version, au diagramme ou à `ancrage/`.
+
+### Découpage
+Vingt-quatre leçons, gardées. J'ai pesé 23 avec 24, 17 avec 18, 6 avec 7. Chaque paire porte deux vraies questions (ce texte m'oblige-t-il, puis comment chercher et qui agit ; justice ou charité, puis le don dans l'économie ; la loi au-dessus de l'État, puis à qui est la terre). Réunies, la première aurait six notions, et les deux autres feraient 2 200 à 2 400 mots, plus que toutes les autres. Les titres datés et l'introduction, qui range les leçons par pape, aident à embrasser l'ensemble. S'il fallait réduire : 23 et 24 d'abord.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons, parce que chacune suit un cas du début à la fin. Trois demandent plus d'effort. La 3 porte quatre questions et cinq textes : on redit bien le club et le menteur, moins bien ce qui sépare *Immortale Dei* de *Libertas*. La 4 enchaîne cinq idées ; les corps professionnels sont celle que l'on oublie. La 13 mène de 1971 à 1986 avec quatre documents, et l'on confond facilement celui de 1984 et celui de 1986.
+Erreurs dans les cours ou le diagramme : aucune trouvée.
