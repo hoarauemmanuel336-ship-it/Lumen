@@ -78,7 +78,7 @@ VÉRIFICATION PASSÉE
 Aucune nouvelle, ni dans les cours ni dans le diagramme. Celles que je connaissais sont dans `erreurs-51-l-esprit-dans-l-histoire-du-salut.md`.
 
 ## Relecture
-Relue d'abord sans aucune source, puis comparée à l'ancienne version, au diagramme et aux cours. J'ai lu dans les cours 51/02, 05 et 10 le corps des leçons que l'auteur disait n'avoir pas lues (symboles, Pentecôte, âme de l'Église, encycliques, hymne, épiclèse), et dans 51/01, 03 et 04 les passages qui portent les points délicats. Je n'ai pas relu les exercices des cours, ni 1.10, ni 3.9 en dehors du plan. Samson et David ont été relus dans la Chérubin (Juges 13 à 16 ; 1 Samuel 10, 11 et 16).
+Relue d'abord sans aucune source, puis comparée à l'ancienne version, au diagramme et aux cours. J'ai lu le corps, sans les exercices, des leçons que l'auteur disait n'avoir pas lues dans les cours 51/10 (1 à 9), 51/05 (2 à 10) et 51/02 (pour l'eau et l'onction, les parties utiles seulement), et, dans 51/01, 03 et 04, les passages qui portent les points délicats. Je n'ai pas lu 1.10 (le doigt de Dieu), 2.2 (le souffle et le vent) ni 3.9 (l'Esprit et la Sagesse) : ce que l'initiation en dit n'a été comparé qu'à l'ancienne version et au diagramme. Samson et David ont été relus dans la Chérubin (Juges 13 à 16 ; 1 Samuel 10, 11 et 16).
 
 ### Ma redite de chaque leçon
 1. Le nom de l'Esprit veut dire souffle : on ne le voit pas, on le connaît à ce qu'il fait. À Antioche, il dit « je », il appelle deux hommes : il est quelqu'un. En 381, un concile répond à ceux qui en faisaient un serviteur : il est Seigneur, il donne la vie, on l'adore.
