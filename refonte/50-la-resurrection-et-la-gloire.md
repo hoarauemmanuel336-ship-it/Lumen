@@ -48,7 +48,7 @@ Introduction, prérequis et numéros du bilan : accordés aux quinze leçons. Le
 Corps : 13 259 mots avant, 20 635 après (x 1,56). Leçons : 10 avant, 15 après. L'ancienne version était déjà longue ; je n'ai rien ajouté pour atteindre le double. `verifier.py` passe : 122 versets justes.
 
 ## À relire de près
-- Cas imaginés, tous annoncés : « Hélène » et sa grand-mère (leçon 8), l'homme pardonné par sa famille (12), la lumière dans la pièce (12). L'épée et le fourreau (1), l'accident de la route (4), l'étoile (9) et la guêpe (12) viennent des cours.
+- Cas imaginés, tous annoncés : « Hélène » et sa grand-mère (leçon 8), l'homme pardonné par sa famille (12), la lumière dans la pièce (12). L'épée et le fourreau (1), l'accident de la route (4) et l'étoile (9) viennent des cours. La guêpe sans dard (12) est une image du professeur, tirée du mot « aiguillon » de Paul ; elle n'est prêtée à personne.
 - Leçon 4 : le début suit Luc et Marc, la course suit Jean, où Marie Madeleine court prévenir Pierre sans avoir entendu les anges. Le texte le dit (« Dans son récit… ») pour que le lecteur n'y voie pas une contradiction.
 - Leçon 14 : la bénédiction vient de Luc 24, l'élévation et la nuée des Actes ; les deux sources sont nommées.
 - Leçon 1 : « le supplice des esclaves et des rebelles » vient d'autres cours (`cours/102/04.txt`, `cours/23/10.txt`), absent du bloc 50.
