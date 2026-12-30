@@ -23,6 +23,8 @@
 4. La sauvegarde sur GitHub se fait à chaque pas de la file (`prendre`, `fini`, `prendre-relire`, `relu`) ; `bash sauver-tout.sh` après chaque pose et chaque autre travail.
 5. Quand elles sont `relu` : `bash refonte/poser.sh NOM…`.
 
+**AU 30 DÉCEMBRE 2026, 21 H : LES 173 SONT ÉCRITES, RELUES, POSÉES, ASSEMBLÉES ET MESURÉES À L'ÉCRAN** (8 014 pages, téléphone et ordinateur, sans débordement ni erreur). Les étapes 1 à 4 ci-dessous sont faites : les corrections des cours et diagrammes sont dans `corr10/corr10.py` (33 cours, 15 diagrammes, celles de corr9 comprises ; `corr10/depart/` = versions en ligne reprises au coffre + `corr9/poses`, à refaire par `demander.sh` sur un autre compte, puis `python3 corr10/corr10.py`), les changements du site (mémoire de lecture, nouveautés, sommaire, documentation, audios) dans `site-refonte.patch`, à appliquer sur `main`. **Il ne reste que le « dépose-le » d'Emmanuel**, puis les étapes 6 à 8.
+
 **Finir et mettre en ligne**, quand les 173 sont `posé` :
 1. Assembler tout (`for f in *.source.html; do python3 assembler.py ${f%.source.html}; done`), puis mesurer à l'écran, téléphone et ordinateur, sans débordement (`essai-ecran/`, le serveur `srv.py` puis `debA.py 0`, `1`, `2` ; les chemins en tête sont à adapter).
 2. Rassembler les erreurs trouvées dans les cours et les diagrammes (`grep -h "^COURS :\|^DIAGRAMME :" refonte/*.md`, et les parties « Erreurs trouvées »), les vérifier, les corriger sur les versions **en ligne** reprises au coffre, avec celles du 30 décembre qui attendent déjà (`corr9/corr9.py`, 13 cours et 2 diagrammes, tout faits dans `corr9/poses.tar.xz`), et inscrire pour les audios ce qui les touche (`documentation/audios-a-corriger.md`).
