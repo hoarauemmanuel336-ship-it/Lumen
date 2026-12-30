@@ -23,3 +23,8 @@ if a=='etat':
     print(dict(Counter(d.values())))
     for e in('en cours','en relecture'): print(e,':',' '.join(k for k in d if d[k]==e))
 json.dump(d,open(F+'.n','w'),ensure_ascii=False,indent=0); os.replace(F+'.n',F)
+# chaque pas de la file sauvegarde le travail sur GitHub (Emmanuel : « au fur et à mesure »)
+if a in('prendre','fini','prendre-relire','relu'):
+    import subprocess; fcntl.flock(L,fcntl.LOCK_UN)
+    try: subprocess.run(['bash','/home/claude/abreges/sauver-tout.sh'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=60)
+    except Exception: pass

@@ -20,7 +20,7 @@
 1. Ce qui est `en cours` ou `en relecture` sans agent vivant (le cas après un changement de compte) : `python3 refonte/file.py rouvrir <NOM>` si c'était l'écriture (l'agent suivant garde ce qui est déjà écrit), `rerelire <NOM>` si c'était la relecture.
 2. Lancer un agent par initiation, 32 en marche au plus : « Lis en entier /home/claude/abreges/REFONTE.md et applique-la. Prends ton initiation dans la file (une seule). » À mesure qu'il y a des `fait`, un autre agent chacune : « Lis en entier /home/claude/abreges/RELIREREFONTE.md et applique-la (une seule initiation). »
 3. L'IA principale lit elle-même des leçons entières dans chaque bloc : se suivent-elles sans rien savoir ? les encadrés tombent-ils juste ? la longueur reste-t-elle autour du double ? Ce qu'elle apprend s'ajoute aux deux consignes. Une initiation faible repart par `rouvrir` ou `rerelire`, avec une ligne dans `refonte/<NOM>.md` qui dit pourquoi.
-4. `bash sauver-tout.sh` toutes les cinq minutes environ, travail en cours compris.
+4. La sauvegarde sur GitHub se fait à chaque pas de la file (`prendre`, `fini`, `prendre-relire`, `relu`) ; `bash sauver-tout.sh` après chaque pose et chaque autre travail.
 5. Quand elles sont `relu` : `bash refonte/poser.sh NOM…`.
 
 **Finir et mettre en ligne**, quand les 173 sont `posé` :
