@@ -61,3 +61,59 @@ L'introduction, les prérequis et le bilan suivent la nouvelle numérotation.
 ## Erreurs trouvées
 - Diagramme `diagrammes/05-les-symboles-de-foi` (.txt, ligne 270, et le .html), à propos du Symbole d'Athanase : « écrit en latin, dans le sud de la Gaule, plus d'un siècle après lui » → « entre le milieu du Ve siècle et le début du VIe, bien après lui ». Preuve : Athanase meurt en 373, et le cours 05/04, leçon 2, date le texte à partir du milieu du Ve siècle, soit moins d'un siècle après.
 - Les autres erreurs de ce thème sont déjà dans `erreurs-05-les-symboles-de-foi.md`.
+
+## Relecture
+
+### Redite, leçon par leçon (l'initiation a été lue en entier avant toute source ; les redites ont été mises par écrit à la fin, après la vérification)
+1. Au troisième siècle, on demandait à celui que l'on baptisait s'il croyait au Père, au Fils et à l'Esprit ; il répondait « Je crois » et on le plongeait trois fois. Ces réponses mises bout à bout font le Credo, dont la matière est déjà dans l'ordre du Christ et dans le résumé reçu par Paul. On l'appelle Credo, profession de foi, ou Symbole, comme la moitié d'une tablette brisée.
+2. L'évêque disait le Credo, le candidat l'apprenait sans l'écrire et le rendait devant tous. Face aux gnostiques, qui refont un renard avec les pierres du roi, la règle de foi dit quel est le vrai visage. Des mots communs accordent les voix et résument la Bible sans la remplacer.
+3. Les Apôtres n'ont pas écrit ce texte : il est le Credo du baptême de Rome, connu par Marcel et Rufin, complété jusqu'au huitième siècle. Il a trois parties et douze articles, et les trois Personnes agissent ensemble. On croit « en » Dieu, « à » l'Église, son œuvre.
+4. « Père » vient avant « tout-puissant », parce que la puissance de Dieu est celle d'un père. Il a tout créé de rien, donc la matière est bonne. Le mal est un bien qui manque, entré par la liberté des créatures, et Dieu peut en tirer un bien.
+5. L'ange annonce à Marie un fils, conçu de l'Esprit Saint. Jésus, Christ, Fils unique, Seigneur : chaque nom dit davantage qui il est. Il naît du Père depuis toujours et de Marie dans le temps, un seul et le même, et Marie est donc Mère de Dieu.
+6. Jésus est condamné, crucifié, enseveli ; Pilate sert de date et n'accuse personne. Le Fils de Dieu est mort dans son humanité, il est allé chercher les justes au séjour des morts, et le troisième jour il est vivant, avec son corps, pour toujours, ce que Lazare n'était pas.
+7. Monté aux cieux, il est entré en Dieu avec son corps ; à la droite du Père, il règne et prie pour nous, donc il n'est pas loin. Il reviendra juger. Le jugement particulier fixe le sort de chacun, le dernier montre tout au grand jour, et le juge est le Sauveur.
+8. Jésus promet un autre défenseur, l'Esprit, qui est Dieu et fait vivre l'Église. Elle est sainte par ce qu'elle reçoit, malgré ses pécheurs, et catholique parce qu'elle est pour tous. Ses membres s'entraident par-delà la mort.
+9. Dieu remet la dette du péché et a voulu que ce pardon passe par l'Église. Le corps ressuscitera, comme l'épi sort du grain ; ce n'est ni l'âme seule ni la réincarnation. La vie éternelle est la vie de Dieu, et Amen veut dire « je m'y appuie ».
+10. Arius raisonne : le Fils vient du Père, donc il a commencé, donc il n'est pas Dieu. Or on est créateur ou créature, et une créature ne peut être adorée ni nous unir à Dieu. Son erreur est de mettre du temps en Dieu.
+11. À Nicée, les amis d'Arius acceptent tous les mots de la Bible ; on choisit donc « consubstantiel ». Le Fils est engendré, comme l'oiseau sort de l'œuf, et non fabriqué comme le nid, et il a la même et unique divinité que le Père. Il faut cinquante ans pour que le mot soit reçu.
+12. Certains font de l'Esprit un serviteur. Basile et Athanase répondent par le baptême et par le temple de Dieu. Le concile de 381 dit de lui ce qui ne se dit que de Dieu, sans écrire le mot, pour garder les hésitants ; il procède du Père, il n'est pas un second Fils.
+13. Le Credo de la messe a trois couches : Nicée, Constantinople, un mot d'Occident. Le règne sans fin répond à Marcel. L'Église est une, sainte, catholique et apostolique, le baptême ne se reçoit qu'une fois, et le monde à venir est le nôtre renouvelé.
+14. « Et du Fils » naît en Espagne contre l'arianisme ; Léon III le dit vrai et refuse de l'écrire ; Rome l'adopte en 1014. L'Orient reproche le changement et craint deux sources. Rome répond : une seule origine, le Fils tenant tout du Père.
+15. Le texte n'est pas d'Athanase, mais dit sa foi. « Quoi ? » : un seul Dieu ; « qui ? » : trois, distincts par leur origine. Pour le Christ, un seul « qui » et deux « quoi » : c'est le même qui pleure Lazare et qui le ressuscite.
+16. Être sauvé, c'est vivre avec Dieu, et la foi est le premier pas. La phrase sévère vise celui qui sait et refuse, et non l'ignorant sans faute. « Hors de l'Église » dit que tout salut vient du Christ par elle.
+17. On écrit une nouvelle profession pour répondre à une erreur ou pour se réunir. Bérenger ne voit que du pain : l'apparence demeure, la substance change. Les cathares ont deux dieux : le concile répond un seul créateur, et un diable créé bon.
+18. Lyon et Florence échouent parce que le peuple ne s'y reconnaît pas. La profession de Pie IV répond à la Réforme, le Credo de Paul VI à des doutes venus du dedans. Le pape est infaillible dans un cas précis et rare, et l'on dit oui de trois façons.
+19. Le Credo est un chemin de Dieu à Dieu, dont Jésus est le milieu. La foi se dit mieux sans grandir, comme le gland et le chêne, et les catéchismes suivent son plan. Croire, c'est prendre appui sur quelqu'un.
+20. On redit le Credo la nuit de Pâques, le dimanche, matin et soir. Il est une prière parce qu'on le dit devant Dieu. Celui qui doute peut s'appuyer sur la foi de l'Église, comme le père de l'enfant malade.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « chaque grande Église » n'était pas expliqué ; c'est maintenant la communauté d'une grande ville.
+- 2 et 8 : le Polonais et le Sénégalais, la femme en deuil sont des cas imaginés, et s'annoncent désormais comme tels.
+- 3 : « le français suit ici le latin » était inexact (le latin met « in » devant l'Esprit et rien devant l'Église) : « le latin faisait déjà cette différence ».
+- 4 : après les exemples de la maladie et de la cécité, dire que le mal est entré par la faute laissait croire qu'un malade paie une faute. Jean 9:3 est ajouté.
+- 6 : Abraham et Moïse n'étaient pas présentés, ni la Judée ; Césarée au bord de la mer se confondait avec celle de Basile (11).
+- 8 : « ces hommes qui se cachaient » : la fuite au moment de l'arrestation est ce que dit l'Évangile (Matthieu 26:56).
+- 9 : la parole de l'ancienne initiation sur le cœur d'un mourant avait disparu ; elle est remise, après la phrase sur les fautes graves.
+- 13 : le concile de 381 n'a pas « gardé » les condamnations de Nicée ; il condamne les mêmes erreurs dans son premier canon (cours 05/03, l. 467). Carthage est située.
+- 16 et 18 : luthériens, anglicans, réformés, Luther, la cène et les croisés de 1204 sont présentés. La liste de Pie IV redevient ouverte (« entre autres »).
+- 19 : « jésuite » n'était pas expliqué ; il est rétabli que la première partie du *Catéchisme* suit le Symbole des Apôtres, ce que montre le diagramme.
+- Humaniser : quelques annonces sans contenu enlevées (leçons 1, 6, 14, 16, 18).
+
+### Contrôle des faits
+Vérifiés dans les cours par recherche ciblée (les six cours n'ont pas été relus d'un bout à l'autre), ou déjà présents dans l'ancienne version : la scène du baptême, la tablette d'Athènes, Victorinus, Cyrille, Marcel et Rufin, 1438-1439, le début de l'affaire d'Arius, les chiffres de Nicée et de Constantinople, le récit du mot « consubstantiel », 359, le « avec » de Basile, les trente-six évêques, Cyprien et Étienne, Récarède, les moines de Jérusalem, Léon III et ses boucliers, İznik en 2025, 1955 et 1971, Bérenger, les cathares, Michel VIII, Florence, le curé de 1750, la lettre de 1949, l'exemple de l'euthanasie, Laurent, Naples, Ratzinger.
+
+### Points « À relire de près », tranchés
+- Scènes imaginées : bonnes, toutes annoncées ou anonymes après correction.
+- *Filioque* : conforme au cours et au *Catéchisme* ; doctrine définie et formule grecque reconnue, les deux sont dits.
+- Salut hors de l'Église : les conditions de Vatican II et de la lettre de 1949 y sont toutes.
+- Mort de Jésus : juste, dans les deux sens (la personne et la nature).
+- Trois degrés : justes ; l'euthanasie est l'exemple du cours 05/05, l. 967.
+- Le reproche des anges et le double sens d'Isaïe 7:9 : le premier reste prudent (« comme un reproche »), le second vient du cours 05/06.
+- « Vers l'an 30 » et Augustin tourmenté par le mal : non trouvés dans les cours du thème, bien connus par ailleurs (le second par les *Confessions*, livre VII) ; gardés sans nouvelle recherche.
+
+### Erreurs dans le cours ou le diagramme
+DIAGRAMME : « Celui-ci a en fait été écrit en latin, dans le sud de la Gaule, plus d'un siècle après lui. » → « Celui-ci a en fait été écrit en latin, dans le sud de la Gaule, entre le milieu du Ve siècle et le début du VIe, bien après sa mort. » Preuve : Athanase meurt en 373, et le cours 05/04 fait commencer la période au milieu du Ve siècle, soit moins d'un siècle après.
+Aucune autre erreur nouvelle ; les précédentes sont dans `erreurs-05-les-symboles-de-foi.md`.
+
+### Jugement
+Un débutant peut redire les vingt leçons. Trois demandent plus d'attention, par leur sujet : la 11 (le passage de « même nature » à « une seule substance », puis l'hypostase), la 14 (« comme d'un seul principe » et les deux verbes « procéder ») et la 15 (« quoi ? » et « qui ? » appliqués deux fois). La 18 est la plus chargée : on la redit, mais en plusieurs morceaux. Les récits (6), Bérenger et les cathares (17), Arius (10) sont les plus réussis.

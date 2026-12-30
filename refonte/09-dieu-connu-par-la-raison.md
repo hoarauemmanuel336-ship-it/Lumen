@@ -19,3 +19,99 @@ Le fond est juste et la langue est claire. Le défaut général : presque chaque
 14. « On ne peut pas savoir ». Controverse. Trois adversaires difficiles. **Refaire, partager en trois** (28, 29, 30).
 15. Répondre à ceux qui ne croient pas. Doctrine et vie de l'Église. **Refaire, partager en deux** (31 et 32).
 Bilan : **accorder** les numéros, exercices gardés.
+
+## Fait (32 leçons)
+1. Deux chemins vers le même Dieu (ancienne 1) : partagée ; cendres, livre sur la table, puis les mots.
+2. « Au dieu inconnu » (1) : la Sagesse, Romains, et Athènes racontée comme une scène.
+3. Ce que l'Église a défini (2) : quatre réponses entendues avant leurs noms, la phrase de 1870 lue mot à mot.
+4. Deux chrétiens qui se méfient de la raison (2) : le modernisme et Barth racontés avec leurs raisons.
+5. Une empreinte dans le sable (3) : évidence, preuve par les effets, Robinson.
+6. « Et qui a créé Dieu ? » (3) : le principe de causalité pas à pas, la réponse dans le texte, la maison et la chanson.
+7. Trois voies (4) : une voie à la fois, avec le cas du vivant.
+8. Deux voies encore, et le nom de Dieu (4) : degrés, but, hasard, récapitulation, Pascal.
+9. Une cause de trop ? (5) : l'objection de l'économie, la foudre, Newton.
+10. L'horloger, Darwin et les bougies (5) : Paley et Darwin racontés, la critique de la troisième voie.
+11. L'argument de saint Anselme (6) : l'argument, l'île, la réponse de saint Thomas.
+12. Neuf siècles de reprises (6) : Descartes, Kant, Leibniz, Plantinga, Barth.
+13. Regarder en soi (7) : vérité, bonheur, conscience, et trois objections.
+14. Pourquoi y a-t-il quelque chose ? (7) : Leibniz, le débat Copleston-Russell.
+15. Un monde beau, réglé, et qui a commencé (7) : beauté, réglage, passé infini, Big Bang.
+16. Des témoins et des indices (8) : peuples, Frossard, le câble.
+17. Le pari de Pascal (8) : une conversation suivie jusqu'au bout.
+18. Ce que la raison découvre de Dieu (9) : les attributs déduits un à un.
+19. Si Dieu ne change pas, à quoi bon prier ? (9) : la colonne, la prière, l'incompréhensible.
+20. Dire Dieu avec des mots d'hommes (10) : trois mouvements, silence, images.
+21. « Dieu est bon » : que veut dire ce mot ? (10) : deux impasses, l'analogie, Latran, « Notre Père ».
+22. Le mal prouve-t-il que Dieu n'existe pas ? (11) : l'objection au plus fort, la privation, la protestation.
+23. Pourquoi Dieu permet-il le mal ? (11) : mal commis et mal subi, Joseph raconté, la limite de la raison, la croix.
+24. « Tu crois parce que… » (12) : le sophisme génétique, Feuerbach, Marx.
+25. La lanterne et le père (12) : la scène du fou, Freud, les maîtres du soupçon.
+26. Dieu, rival de l'homme ? (13) : Sartre, l'appel, Lubac.
+27. La science a-t-elle tranché ? (13) : Comte, Dawkins, le scientisme, la violence, l'erreur commune.
+28. « On ne peut pas savoir » (14) : deux agnostiques, Hume et la cause, Spencer.
+29. Peut-on croire à un miracle ? (14) : la balance de Hume, Lourdes, la pomme.
+30. Kant et ses lunettes (14) : les lunettes, le postulat, les trois preuves, la réponse.
+31. Pourquoi ils ne croient pas (15) : visages, idée et personne, part des croyants.
+32. Répondre avec douceur (15) : l'indifférent, foi et raison, deux excès.
+Introduction réécrite d'après les 32 leçons. Bilan : six exercices gardés, numéros de leçons refaits.
+
+## Laissé au cours complet
+Rien d'important de l'ancienne version n'est tombé. Huit anciens exercices ont été remplacés par des exercices tirés des scènes nouvelles. Du cours complet, restent dehors :
+- la quatrième voie dans le détail (être, noblesse), les catégories et les antinomies de Kant, la fourche de Hume sous ce nom : trop techniques, sans effet sur l'idée centrale ;
+- Weber, Taylor, le « parvis des gentils », l'indifférentisme de *Mirari vos* : noms sans nécessité pour un débutant ;
+- Meslier, d'Holbach, les nouveaux athées autres que Dawkins, les trois athéismes de Maritain : même raison ;
+- « intrinsèquement pervers » (*Divini Redemptoris* 58) : la leçon 24 donne le jugement de l'encyclique et sa raison.
+
+## Longueurs
+```
+42 versets justes, structure bonne
+leçons 15 -> 32 ; corps 19803 -> 37880 mots (x 1.91)
+   1  1422 Deux chemins vers le même Dieu
+   2  1526 « Au dieu inconnu »
+   3  1598 Ce que l'Église a défini
+   4  1308 Deux chrétiens qui se méfient de la raison
+   5  1037 Une empreinte dans le sable
+   6  1290 « Et qui a créé Dieu ? »
+   7  1180 Trois voies : ce qui change, ce qui produit, ce qui passe
+   8  1307 Deux voies encore, et le nom de Dieu
+   9   967 Une cause de trop ?
+  10  1132 L'horloger, Darwin et les bougies
+  11  1247 L'argument de saint Anselme
+  12  1029 Neuf siècles de reprises
+  13  1318 Regarder en soi
+  14   854 Pourquoi y a-t-il quelque chose ?
+  15  1163 Un monde beau, réglé, et qui a commencé
+  16  1205 Des témoins et des indices
+  17   917 Le pari de Pascal
+  18  1027 Ce que la raison découvre de Dieu
+  19  1004 Si Dieu ne change pas, à quoi bon prier ?
+  20  1240 Dire Dieu avec des mots d'hommes
+  21  1234 « Dieu est bon » : que veut dire ce mot ?
+  22  1095 Le mal prouve-t-il que Dieu n'existe pas ?
+  23  1161 Pourquoi Dieu permet-il le mal ?
+  24  1246 « Tu crois parce que… »
+  25  1238 La lanterne et le père
+  26  1050 Dieu, rival de l'homme ?
+  27  1146 La science a-t-elle tranché ?
+  28  1248 « On ne peut pas savoir »
+  29  1071 Peut-on croire à un miracle ?
+  30  1370 Kant et ses lunettes
+  31  1141 Pourquoi ils ne croient pas
+  32  1109 Répondre avec douceur
+VÉRIFICATION PASSÉE
+```
+
+## À relire de près
+Doctrine :
+- 3 et 4 : les degrés d'autorité (définition de 1870, serment de 1910, libre discussion).
+- 7 et 10 : la troisième voie (« nécessaire », « à un moment donné »).
+- 19 : la prière et l'immutabilité.
+- 23 : mort et péché, mal subi « permis », la phrase sur la croix (« le plus grand mal qui ait jamais été commis », d'après le CEC 312).
+- 24 : Pie XI et Jean-Paul II sur le communisme, résumés en trois phrases.
+- 31 : ce que l'Église juge de l'athéisme et ce qu'elle laisse à Dieu.
+Cas imaginés, à juger pour leur justesse : 4 (radiographie, œil malade), 10 (oiseaux au bec dur), 13 (la ville qui réclame l'innocent), 14 (tache sur la peau), 17 (barque, volets), 19 (paysan, océan), 21 (dessin d'enfant), 23 (petit enfant opéré), 28 (coq et soleil, dans un exercice), 30 (wagons, lettre d'un ami), 31 (médecin qui fume), 32 (lettre fermée, cousin au téléphone). La lettre fermée est placée près de Pascal : elle n'est pas de lui.
+Faits absents des cours lus : 17 (machine à calculer, poids de l'air, calcul des chances, mort à trente-neuf ans), vérifiés sur la biographie de Pascal de l'université de St Andrews ; 1 (miroirs antiques en métal poli), vérifié sur l'Encyclopedia of the Bible (Bible Gateway). Que l'on s'y voyait « moins bien » que dans les nôtres n'y est pas dit : à relire.
+Paroles résumées, non citées (« dit-il à peu près ») : Épicure et Ivan Karamazov (22), Feuerbach (24), Sartre (26), Hume (28, 29), Kant (30).
+
+## Erreurs trouvées
+Aucune erreur relevée dans les cours ni dans le diagramme en écrivant. Ils n'ont pas été vérifiés pour eux-mêmes.

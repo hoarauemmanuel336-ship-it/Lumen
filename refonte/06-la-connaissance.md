@@ -62,3 +62,61 @@ Corps : 13 391 mots en 11 leçons, environ 24 700 en 20 leçons (x 1,84). De 970
 ## Erreurs trouvées
 - `cours/06/03.txt`, leçon « La vérité des sens », partie « Où naissent les illusions » : « Les rayons de lumière se courbent en passant de l'eau à l'air ». Correction proposée : « Les rayons de lumière changent de direction en passant de l'eau à l'air ». Preuve : la réfraction dévie le rayon à la surface, il ne se courbe pas ; la même leçon dit ailleurs « le passage de l'eau à l'air, qui dévie cette lumière ».
 - Diagramme : aucune.
+
+## Relecture
+
+### Chaque leçon redite, sans la regarder
+1. Une phrase est vraie quand elle dit ce qui est : c'est la porte qui décide. Une idée seule n'est ni vraie ni fausse, il faut affirmer ; et une chose est vraie quand elle répond à la pensée qui l'a faite. Se tenir, réussir ou mettre tout le monde d'accord sont des signes du vrai, comme la fièvre est un signe de la maladie.
+2. Le guide a dit faux sans mentir, le voisin a menti en disant vrai : on ment quand on dit le contraire de ce que l'on pense, pour tromper. Nous devons la vérité aux autres, parce que l'on ne peut pas vivre ensemble sans se croire. Un roman, un silence discret ne sont pas des mensonges.
+3. Pilate demande ce qu'est la vérité et s'en va. Nous nous réglons sur les choses, les choses se règlent sur Dieu, et Dieu ne se règle que sur lui-même : il est la vérité, il ne peut ni se tromper ni tromper. Jésus est la Parole en qui il se dit, donc la réponse se tenait devant Pilate, et elle libère de l'erreur et du péché.
+4. Devant un train, on peut ignorer, douter, avoir une opinion ou être certain. Le joueur de roulette est sûr de lui et n'est pas certain, parce qu'il n'a pas de raison. Un calcul, une pierre qui tombe et Jules César sont trois certitudes, chacune avec sa preuve à elle.
+5. On croit avec raison un témoin qui a su et qui est sincère. La raison peut poser ces deux questions aux Apôtres ; la foi, elle, s'appuie sur Dieu, donc elle est ferme sans être claire. Ne pas comprendre, hésiter malgré soi et refuser sont trois choses.
+6. Marc a vu une rayure et a accusé un garçon : il a affirmé plus qu'il n'avait vu, parce qu'il avait envie d'un coupable. Précipitation, passion, préjugé, chacun a son remède. On peut se tromper sans faute, et l'on respecte celui qui se trompe.
+7. La pierre chauffe, ma main sent que la pierre est chaude : connaître, c'est accueillir une chose sans la prendre. Cinq sens apportent chacun leur part ; au-dedans, on rassemble, on garde l'image, on sent le danger, on se souvient.
+8. Le bâton paraît brisé parce que la lumière est déviée ; l'œil est fidèle, c'est moi qui conclus trop vite, comme Isaac. Les Apôtres ont vu et touché. À la messe, les sens disent vrai sur l'aspect du pain, et la parole du Christ dit ce que c'est devenu.
+9. Une image montre un chien, une idée dit ce qu'est un chien et vaut pour tous. L'intelligence éclaire l'image comme une lampe et n'invente rien. « L'homme en général » n'existe que dans l'esprit, et le Fils de Dieu a pris une nature humaine bien à lui, la même que la nôtre.
+10. Avant les mots, il y a ce que l'on veut dire : une parole intérieure. Elle aide à parler du Fils, Parole du Père, sans rien prouver. Nous pensons avec des images, donc avec le cerveau, qui est la lampe et non l'œil.
+11. Platon et Descartes mettent des idées en nous dès le départ ; mais l'aveugle-né n'a pas l'idée du rouge, et un mauvais cercle suffit pour comprendre le cercle. Nous naissons avec une lumière qui vient de Dieu. On lit grâce au soleil sans le regarder : comprendre n'est pas voir Dieu.
+12. Hume dit qu'une idée est une sensation pâlie. Une image qui pâlit devient floue et non générale, l'habitude suppose qu'on a vu la ressemblance, et sa thèse n'a jamais été sentie. L'esprit remonte des traces à l'animal, et du monde à Dieu.
+13. « Rien n'est certain » se détruit, et personne ne vit ainsi. Si je me trompe, j'existe. Les erreurs se découvrent grâce à du vrai, un désaccord ne prouve pas qu'il n'y a pas de réponse, et les preuves reposent sur ce qui se voit.
+14. Descartes ne garde que sa pensée et doit jeter un pont vers le monde ; Berkeley et Kant restent sur la rive. L'erreur est au départ : on connaît les choses d'abord, ses idées ensuite, en y repensant. Le Credo parle donc de ce qui est arrivé.
+15. « Tout est relatif » : cette phrase aussi ? Ce que je ressens, ce que l'on sait, les coutumes et les mots changent ; une phrase vraie, dite en entier, l'est pour tous. On peut changer les mots de la foi, pas leur sens.
+16. Pour dire au persécuteur qu'il a tort, il faut une vérité qui vaille pour lui : la dignité de chacun. Elle interdit aussi de forcer à croire. Quand le relativisme est seul permis, il ne reste que la force ou la mode ; le chrétien dit la vérité avec amour.
+17. Le botaniste et le philosophe ne posent pas la même question au chêne. Celui qui mesure ne ramène que ce qui se mesure, comme le pêcheur et son filet : ne pas trouver Dieu ne prouve rien. « Seule la science fait connaître » n'est pas un résultat de la science.
+18. On apprend pour comprendre ou pour agir. Savoir ce qu'est le courage n'est pas être courageux, et la prudence trouve ce qu'il faut faire ce soir-là. Le sage, comme l'architecte, juge tout à partir de ce qui est premier : par la raison, par la théologie ou par le don du Saint-Esprit.
+19. La raison monte, la foi écoute le guide. Comme les deux viennent du même Dieu, elles ne peuvent pas se contredire ; si elles semblent le faire, on cherche l'erreur : une foi mal comprise, ou une opinion déguisée en preuve. La foi donne aussi des questions à la raison.
+20. On croit parce que Dieu a parlé, sans devoir démontrer. La philosophie prépare, éclaire, défend. Il y a ce qui se démontre, ce que Dieu seul apprend, et les signes qui rendent la foi raisonnable. Elle sert comme le maçon sert l'architecte, avec ses propres règles.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- L. 1 : « Il ne demande pas non plus de tout dire » (qui, « il » ?) ; une phrase d'annonce retirée. Remis, car perdu : cette définition est de la philosophie, l'Église n'en a pas fait une vérité à croire.
+- L. 3 : « posée par un homme pressé » était donné comme un fait, alors que le cours n'y voit qu'une lecture possible ; c'est redevenu une question. « Se sont vexés » devient « ont protesté ». L'objectif « ce que Jésus aurait pu répondre » lui prêtait une réponse : il dit maintenant en quoi Jésus est lui-même la réponse.
+- L. 5 : la définition du doute volontaire retrouve « et que l'Église propose à croire » (Catéchisme, n. 2088), dans le texte et dans le mot clé.
+- L. 7 : Dieu « n'a rien à recevoir » heurtait la définition « connaître, c'est accueillir » : la raison est dite. Le nom « cogitative », que montre le diagramme, est donné.
+- L. 8 : le titre et la suite parlaient de l'Eucharistie et de la communion sans dire ce que c'est : une phrase l'explique.
+- L. 9 : Chalcédoine est aujourd'hui un quartier d'Istanbul, et non « près » de la ville ; « concile » est expliqué.
+- L. 10 : « y penser sans que ce soit absurde » récrit.
+- L. 11 : le carré « deux fois plus grand » l'est en surface, sans quoi la première réponse du garçon semble juste.
+- L. 12 : le motif de Hume pour jeter les livres au feu était inexact (« nous n'en avons aucune sensation ») ; il est remis d'après le cours (ni calcul, ni observation des faits). La formule « Rien n'est dans l'intelligence… » n'est pas un résumé des disciples de saint Thomas : c'est un adage reçu, qu'il cite et accepte (cours 06/03).
+- L. 14 : la partie sur le réalisme s'ouvrait par la définition ; elle vient maintenant après le paysan, le juge et la forme au crépuscule.
+- L. 15 : Socrate semblait discuter avec Protagoras ; c'est un livre de Platon qui rapporte l'exemple du vent et la réponse.
+- L. 16 : le concile appuie aussi la liberté de croire sur la dignité de la personne ; c'est dit.
+- L. 17 : « ce qui existe en tant que cela existe » reste obscur pour un débutant : une phrase l'explique.
+- L. 20 : trois phrases hachées réunies ; une transition éclaircie.
+- La skill humaniser a été passée en dernier : peu de chose à reprendre, la prose était déjà liée.
+
+### Points « À relire de près »
+- Cas imaginés : tous se lisent comme tels. Rien à changer.
+- Ménon : juste, sous la réserve de la surface, corrigée.
+- Helen Keller : vérifié dans son autobiographie, chapitre IV (afb.org) : elle parle bien d'un jeu de doigts qu'elle imitait sans savoir que c'étaient des mots.
+- « Vers l'an 55 » : gardé, c'est la date courante et « vers » suffit.
+- Eucharistie : juste, avec ses conditions (toute la substance, par la puissance de Dieu, ce qui paraît demeure réellement). L'encadré sur « représente » est utile.
+- Foi plus certaine par sa cause, moins claire pour nous : conforme au cours (II-II, q. 4, a. 8). Le corrigé de la mère en deuil est juste et la protège.
+- Manichéens : conforme au cours 06/12.
+- Laissé au cours complet : d'accord avec chaque choix, « l'âme est la forme du corps » compris.
+
+### Erreurs présentes ailleurs
+COURS : `cours/06/03.txt`, leçon « La vérité des sens » : « Les rayons de lumière se courbent en passant de l'eau à l'air ». Correction : « Les rayons de lumière changent de direction en passant de l'eau à l'air ». Preuve : la réfraction dévie le rayon à la surface sans le courber ; la même leçon dit plus loin que le passage de l'eau à l'air « dévie cette lumière ».
+Diagramme : rien à signaler.
+
+### Jugement
+Un débutant peut redire les vingt leçons. Trois demandent plus d'effort : la 14 (Descartes, Berkeley et Kant à la suite ; l'image du fleuve porte l'ensemble, Kant reste le passage le plus dense), la 9 dans sa dernière partie (l'homme en général et l'Incarnation) et la 20, la plus longue, à cause de ses mots techniques (préambules, articles, motifs de crédibilité, fidéisme, rationalisme). Elles restent claires si l'on ralentit, et je ne vois rien à y retirer sans perte.
