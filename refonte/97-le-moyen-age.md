@@ -3,18 +3,18 @@
 ## Diagnostic
 | Leçon d'avant | Genre | Idée centrale | Ce qui manquait | Décision |
 |---|---|---|---|---|
-| 1. Bernard, l'homme du cloître et des routes | auteur, récit | un moine sans cesse appelé au-dehors | ce qu'est un monastère, un abbé, Cluny ; Marthe et Marie commentées sans être racontées | refaire |
-| 2. L'homme loin de Dieu, l'humilité | auteur, doctrine | l'image reste, la ressemblance se perd | deux sujets en une leçon ; le fils perdu supposé connu ; les trois libertés données avant le cas qui les appelle | refaire, en deux leçons |
-| 3. Les degrés de l'amour | auteur | l'amour part de soi et finit en Dieu | quatre degrés définis sans personne qui les traverse ; la femme de Samarie citée sans son histoire | refaire |
-| 4. Le Christ, l'âme et Marie | auteur | aimer Dieu dans le Christ fait homme | trois sujets ; le Cantique, Emmaüs et le péché originel non présentés | refaire, en deux leçons |
-| 5. François et Dame Pauvreté | récit | la pauvreté aimée à cause du Christ pauvre | la conversion résumée, ses épisodes cités sans leurs raisons | refaire |
-| 6. Les trois familles de François | récit | un même esprit, trois formes de vie | trop de noms et de dates en une leçon ; Claire réduite à un portrait | refaire, en deux leçons |
-| 7. Greccio, l'Alverne, le chant, la joie | récit, texte | l'abaissement de Dieu, puis la joie | quatre scènes serrées ; la parfaite joie commentée plus que racontée | refaire, en deux leçons |
-| 8. Bonaventure | auteur | monter vers Dieu par l'amour du Crucifié | six degrés énumérés, sans que le lecteur voie ce que l'on regarde à chacun | refaire |
-| 9. Les femmes mystiques | auteur | l'union au Christ enseigne | quatre vies en une leçon, puis un tableau de sept | refaire, en deux leçons ; le tableau passe en leçon 17, quand on les connaît toutes |
-| 10. Éprouver les visions | doctrine | une vision n'oblige pas à croire | le mot Révélation, et l'enjeu de chaque condamnation | refaire |
-| 11. Catherine et Julienne | auteur | se connaître, faire confiance | deux femmes très différentes en une leçon | refaire, en deux leçons |
-| 12. L'Imitation, ses quatre livres | texte | un chemin en quatre livres | le contenu résumé livre par livre, sans exemple | refaire, en deux leçons |
+| 1. Bernard, un moine appelé au-dehors | auteur, récit | un moine sans cesse appelé au-dehors | ce qu'est un monastère, un abbé, Cluny ; Marthe et Marie commentées sans être racontées | refaire |
+| 2. Bernard : revenir à soi, revenir à Dieu | auteur, doctrine | l'image reste, la ressemblance se perd | deux sujets en une leçon ; le fils perdu supposé connu ; les trois libertés données avant le cas qui les appelle | refaire, en deux leçons |
+| 3. Bernard : aimer sans mesure | auteur | l'amour part de soi et finit en Dieu | quatre degrés définis sans personne qui les traverse ; la femme de Samarie citée sans son histoire | refaire |
+| 4. Bernard : le Christ qui vient, et Marie | auteur | aimer Dieu dans le Christ fait homme | trois sujets ; le Cantique, Emmaüs et le péché originel non présentés | refaire, en deux leçons |
+| 5. François d'Assise, le chevalier de Dame Pauvreté | récit | la pauvreté aimée à cause du Christ pauvre | la conversion résumée, ses épisodes cités sans leurs raisons | refaire |
+| 6. La famille de François | récit | un même esprit, trois formes de vie | trop de noms et de dates en une leçon ; Claire réduite à un portrait | refaire, en deux leçons |
+| 7. François : la crèche, la croix, le chant et la joie | récit, texte | l'abaissement de Dieu, puis la joie | quatre scènes serrées ; la parfaite joie commentée plus que racontée | refaire, en deux leçons |
+| 8. Bonaventure : monter vers Dieu avec François | auteur | monter vers Dieu par l'amour du Crucifié | six degrés énumérés, sans que le lecteur voie ce que l'on regarde à chacun | refaire |
+| 9. Des femmes unies au Christ | auteur | l'union au Christ enseigne | quatre vies en une leçon, puis un tableau de sept | refaire, en deux leçons ; le tableau passe en leçon 17, quand on les connaît toutes |
+| 10. Éprouver sans éteindre | doctrine | une vision n'oblige pas à croire | le mot Révélation, et l'enjeu de chaque condamnation | refaire |
+| 11. Catherine et Julienne, au temps des malheurs | auteur | se connaître, faire confiance | deux femmes très différentes en une leçon | refaire, en deux leçons |
+| 12. L'Imitation de Jésus-Christ, un chemin en quatre livres | texte | un chemin en quatre livres | le contenu résumé livre par livre, sans exemple | refaire, en deux leçons |
 | 13. Lire l'Imitation aujourd'hui | texte, doctrine | un livre bon, avec des limites | les contresens arrivaient loin des passages qu'ils concernent | refaire ; mépris du monde et croix passent en leçon 18 |
 
 ## Fait

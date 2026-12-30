@@ -52,9 +52,8 @@ Dix-huit leçons, c'est beaucoup. S'il faut réduire, réunir 8 et 9, ou 12 et 1
 **Ce que je n'ai pas lu en entier**
 - Leçons du cours 74 : 01 (2, 3, 5) ; 02 (6, 11, 12) ; 03 (1) ; 04 (1, 2, 4, 8, 9, et 6 en partie) ; 05 (4, 7, et 6 en partie) ; 06 (6, 9, et 7, 8 en partie) ; 07 (5, 6, 9, et 4, 11 en partie). Un relecteur devrait y confronter surtout les leçons 8, 9, 11, 14 et 18.
 - Modèles : les fiches lues pour leurs parties utiles ; en version leçon, le corps de 6 et de 7 lu seulement une fois le texte écrit, 4 et 8 en partie, 1, 2, 3, 5 et 9 non lus.
-- Le skill humaniser a été appliqué aux corps des leçons ; les exercices et les essentiels n'ont pas été relus un à un après écriture, sauf ceux de la leçon 9 et du bilan.
 
-**Cas imaginés** : Rémi et Léa, Marc et Inès (5), Louise (6), Bruno (6, 13) et Hélène (13), Lucie et Karim (9), l'homme aux trois épouses et le mari infidèle (10), Sylvie (12), le couple séparé le soir des noces, Mei et Lin, Anna et Simon (13), Catherine et Michel (14), Julie (15). Camille et Antoine (8), Claire et Jonas (9) viennent du cours. Dans les exercices : Awa, Julie, Karl et Eva, Li et Tao, Marthe et Luc, Élodie et Matthias, Paul et Mei ; au bilan, Paul et Mina. Le prénom Mei sert deux fois, pour deux personnes.
+**Cas imaginés** : Rémi et Léa, Marc et Inès (5), Louise (6), Bruno (6, 13) et Hélène (13), Lucie et Karim (9), l'homme aux trois épouses et le mari infidèle (10), Sylvie (12), le couple séparé le soir des noces, Mei et Lin, Anna et Simon (13), Catherine et Michel (14), Julie (15). Camille et Antoine (8), Claire et Jonas (9) viennent du cours. Dans les exercices : Lucas et Émilie (5), Awa et Solène, Thomas, Hugo et Manon, Nora (6), Élodie et Matthias, Paul et Sana (9), Denise, Jean et Rose (12), Karl et Eva, Li et Tao, Marthe et Luc (13) ; au bilan, Paul et Mina.
 
 **Comparaisons de ma main** : la photo d'un feu et la flamme (5), la sépulture « que personne ne reprend ». Viennent du cours : le portefeuille, le don et le prêt, la maison achetée à deux, le père et le fils.
 
