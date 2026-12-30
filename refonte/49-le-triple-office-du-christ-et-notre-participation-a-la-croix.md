@@ -96,14 +96,14 @@ Aucune que j'aie vérifiée, ni dans les cours lus (49/06 à 49/10, sans leurs e
 - Cas imaginés : tous annoncés, gardés. Comparaisons ajoutées : justes, gardées.
 - 4, « d'une même voix » : gardé, le cours 49/07 dit « enseignement commun des Pères et des théologiens ».
 - 8, « qui resterait debout » : gardé, simple bon sens, donné comme tel.
-- 11, l'assistance de l'Esprit dans l'enseignement ordinaire : juste (Catéchisme 892, de mémoire, non relu dans le texte ; Dei Verbum 10, cité par le cours 49/08, va dans le même sens).
+- 11, l'assistance de l'Esprit dans l'enseignement ordinaire : juste : *Donum veritatis* 17, cité par un autre cours du parcours, le dit en toutes lettres pour l'enseignement qui n'est pas défini.
 - 14, la gloire de Dieu est son amour qui se voit : gardé, c'est dans le cours. 15, les fidèles que l'on voit passer : gardés, la scène entière est annoncée comme imaginée.
 
 ### Découpage et mesure
 Quinze leçons gardées. J'ai regardé les paires 3-4, 5-6, 7-8, 10-11, 12-13 et 14-15 : chacune porte deux vraies questions, aucune leçon n'est petite (1 130 à 1 600 mots), et l'introduction les range en quatre temps. Corps : 20 300 mots, x 1,71. Rien d'important ne manque par rapport à l'ancienne version et au diagramme, hors la liste « Laissé au cours complet ».
 
 ### Vérifié, et non vérifié
-Comparé en entier à l'ancienne version ; le diagramme lu presque en entier (sauf quelques paragraphes du milieu de la dernière partie, sur la réparation et le scandale). Les cours ont été consultés par recherche sur les faits nouveaux, non relus en entier. Aucune erreur relevée dans le cours ni dans le diagramme.
+Comparé en entier à l'ancienne version ; le diagramme lu en entier. Les cours ont été consultés par recherche sur les faits nouveaux, non relus en entier. Aucune erreur relevée dans le cours ni dans le diagramme.
 
 ### Jugement
 Un débutant peut redire chaque leçon. Les plus chargées sont la 4 (quatre questions : le médiateur, la prière, l'offrande, l'intercession), la 9 (beaucoup de mots nouveaux) et la fin de la 13 (la réparation et la consolation du Christ, l'idée la plus difficile de l'ensemble). Elles se suivent, mais demanderont peut-être une seconde lecture.

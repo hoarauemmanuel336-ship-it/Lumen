@@ -58,7 +58,61 @@ Corps : 13 593 mots avant, environ 22 400 après (x 1,65). Leçons : 11 avant, 1
 - Leçon 14 : la définition du purgatoire (mots clés) ne vient pas des cours 49 ; elle s'accorde avec celles des initiations 76, 103 et 105.
 - Leçon 16 : « son désir même de lui répondre est déjà un signe que cette grâce est à l'œuvre » : phrase de consolation, fondée sur l'enseignement de la leçon, absente telle quelle du cours.
 - Leçon 17 : l'espérance que tous soient sauvés (Balthasar) est donnée comme une opinion ni adoptée ni condamnée. Le salut de ceux qui ignorent l'Évangile est dit possible, jamais acquis.
-- L'initiation a été relue par son auteur seulement : une relecture par un autre reste à faire.
 
 ## Erreurs trouvées
 Aucune, ni dans les cours 49/01 à 49/05 ni dans le diagramme.
+
+## Relecture
+Lue d'abord seule, du début à la fin, puis comparée à l'ancienne version, au diagramme, aux passages des cours 49/01 à 49/05 qui portent les faits nouveaux, et à la Chérubin.
+
+### Ma redite de chaque leçon
+1. Jésus sait qu'on veut sa mort et va à Jérusalem. Au dernier repas, encore libre, il donne son corps et son sang ; au jardin il a peur et dit oui à son Père. On le crucifie, il ressuscite : sa mort est le crime de quelques-uns, non d'un peuple, et il avait déjà donné sa vie.
+2. Un sacrifice est un don fait à Dieu, et le cœur le rend vrai. Au Calvaire, les bourreaux commettent un crime, et Jésus s'offre : il est prêtre et victime. Son oui répare le non d'Adam, et c'est son amour qui vaut, non la quantité de douleur.
+3. En Israël, le sang veut dire la vie rendue à Dieu, et c'est Dieu qui donne ce moyen de pardon. Une fois l'an, le grand prêtre passe derrière le voile, et un bouc emporte les fautes. Il fallait recommencer, car une bête ne choisit pas de s'offrir.
+4. L'agneau d'Égypte sauve de la mort, le sang du Sinaï lie Dieu et le peuple, le Serviteur innocent porte la faute des autres. Jésus reprend les trois. « Agneau de Dieu » les réunit.
+5. Le Christ, prêtre sans péché, s'offre une fois, et les anciens sacrifices, qui étaient son ombre, cessent. Luther reproche à la messe d'ajouter à la croix. Trente répond que c'est le même sacrifice, rendu présent par celui qui est vivant.
+6. Racheter, c'est l'affaire du plus proche parent. Nous nous étions vendus au péché, et le Fils s'est fait notre frère pour nous reprendre. La rançon ne va pas au démon, qui n'avait aucun droit, et le Christ est vainqueur par l'obéissance et l'amour.
+7. On calme Apollon ; le Père de Jésus, lui, aime le premier et donne le moyen du pardon. Expier veut dire effacer, la colère est le refus du mal, et l'offensé fait le premier pas. Les images du salut se corrigent l'une l'autre.
+8. Pardonner ne recolle pas le vase. Pour Anselme, l'homme doit réparer et ne le peut pas, Dieu seul le peut : il faut un Dieu homme, qui donne une vie qu'il ne devait pas. Il ne fait pas du Christ un puni, mais il veut trop prouver.
+9. Dieu pouvait pardonner d'un mot ; il a choisi la croix parce qu'elle donne plus. On répare en offrant un amour plus grand que l'offense. Le Christ le fait pour nous, comme le père qui accompagne son fils chez le voisin.
+10. On peut payer pour un ami, on ne peut pas être coupable à sa place : le Père n'a donc pas puni son Fils. Il l'a donné, et le Fils s'est donné. L'Église garde « à notre place » et laisse le tribunal.
+11. Jésus se met avec les pécheurs, au Jourdain, à table, en croix. Son cri est le début d'un psaume, prié en notre nom. « Fait péché » veut dire sacrifice pour le péché ; il prend notre mort et donne sa vie.
+12. Le salut est gratuit pour nous et gagné par lui, comme les études payées par un père. Toute sa vie mérite, et la croix va au bout de son oui. Un seul vaut pour tous parce que c'est le Fils de Dieu qui agit.
+13. Dieu guérit le lépreux par la main de Jésus ; il nous touche de même, par la foi et les sacrements. Ce que la tête a gagné est aux membres. Il ne jette pas un manteau sur nous, il nous change.
+14. Denis est pardonné, et il lui reste à réparer et à guérir : c'est la pénitence. L'indulgence allège la peine qui reste, elle ne pardonne pas et ne s'achète pas. Prier les saints vient du seul médiateur.
+15. Le Christ est mort pour tous, l'Écriture le dit trois fois. « La multitude » n'exclut personne. Le remède est pour tous, et il guérit celui qui le boit.
+16. Dieu mène à la vie et ne destine personne à l'enfer. Les jansénistes croient que le oui et le non ont la même source : le oui est un don, le non vient de nous. La croix n'est pas une facture.
+17. Celui qui ignore le Christ sans faute peut être sauvé, par le Christ. Dire que tous le seront saute la réponse de chacun. L'Église prie pour tous et ne désespère de personne.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : l'ouverture répétait celle de l'introduction. « Tout en lui aurait voulu s'épargner cela » niait le consentement de sa volonté : c'est sa nature d'homme qui recule. « Comme son corps » pouvait s'entendre d'un simple symbole.
+- 2 : le lien entre le repas et la croix, une seule offrande, manquait alors que l'ancienne version et le diagramme le disent.
+- 3 : la bête sauvage arrivait sans raison ; « Ancien Testament » servait dans un exercice sans avoir été expliqué.
+- 4 : « il y en a trois à connaître » ne disait pas trois quoi ; « une même vie sur Dieu » était obscur ; le sens d'« Agneau *de Dieu* » est maintenant donné comme une lecture possible.
+- 5 : « le sien ne se répète pas », on ne savait plus de qui.
+- 6 : « elle a ses raisons » prêtait à l'Écriture une intention sans source ; « trois jours plus tard, les chrétiens chantent » était inexact ; « Éden » n'avait jamais été nommé.
+- 7 : le fils « meurt de faim » se lisait au sens propre. « Beaucoup de gens ont quitté l'Église » n'avait pas de source.
+- 7, 9, 12, 13 : les cas imaginés s'annoncent (« Imaginez »).
+- 10 : la réprobation était expliquée après l'encadré qui l'employait.
+- 11 : « attend son tour » et « que tout le monde savait par cœur » étaient ajoutés au texte ; retirés.
+- 12 : la différence entre satisfaction (le mal réparé) et mérite (le bien obtenu), que montrent l'ancienne version et le diagramme, est remise.
+- 14 : on passait de l'attachement au mal à une « dette » sans maillon ; le passage est refait.
+- 15 : la demande de revenir aux mots « pour la multitude » date de 2006, et la lettre de Benoît XVI, en 2012, en donne les raisons (cours 49/05, lignes 645 à 650).
+- 16 : « élus » employé sans être expliqué ; « n'aurait aucun sens », sur Romains 14:15, était trop fort.
+- humaniser passée sur l'ensemble ; peu de retouches, la prose était déjà naturelle.
+
+### Points « À relire de près »
+- Images du professeur : gardées, chacune dit sa limite quand elle en a une.
+- Agneau *de Dieu* : le cours 49/01 (ligne 540) rapproche ce titre de l'agneau auquel Dieu pourvoit (Genèse 22:8) ; lecture gardée, donnée comme telle.
+- Le deuil de l'Égypte : je n'ai pas retrouvé ce rapprochement dans le cours 14/04 ; « un deuil semblable » suffit au récit.
+- Répliques de Boson, parole du Père au Jourdain, purgatoire, désir de répondre à Dieu (16), Balthasar : justes, gardés.
+- Hors du camp (Hébreux 13), que montre le diagramme : absent aussi de l'ancienne version ; laissé au cours, comme l'a choisi l'auteur, pour ne pas affaiblir la fin de la leçon 3.
+
+### Découpage et longueur
+Dix-sept leçons gardées. Elles ont toutes entre 1 090 et 1 560 mots, et chacune porte une vraie question : aucune paire de petites leçons à réunir. Anselme et Thomas (8 et 9) feraient ensemble une leçon de 2 400 mots, et leurs questions diffèrent.
+
+### Jugement
+Un débutant peut redire les leçons 1 à 6, 8 à 12, et 14 à 17. Deux restent plus denses : la 7 (quatre mots difficiles et la carte des images) et la 13 (l'instrument, le corps, la justification et les cinq regards). Elles se suivent, mais il faudra sans doute les lire deux fois.
+
+Aucune erreur nouvelle dans les cours. Au diagramme, une nuance seulement :
+DIAGRAMME : « En 2012, le pape Benoît XVI a demandé de traduire fidèlement le latin pro multis du Canon romain » : la demande aux conférences épiscopales est de 2006 ; la lettre du 14 avril 2012, aux évêques de langue allemande, l'explique et la confirme. Correction possible : « En 2006, Rome a demandé de traduire fidèlement le latin pro multis, et Benoît XVI en a donné les raisons dans une lettre de 2012 ». Preuve : cours 49/05, repères 2006 et 14 avril 2012.
