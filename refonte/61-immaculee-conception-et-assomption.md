@@ -34,15 +34,15 @@ Introduction, prérequis, exercices et numéros du bilan : accordés aux onze le
 - Leçon 1 : la remarque que l'accord des Pères va jusqu'au quatrième siècle est passée en leçon 2.
 
 ## Longueurs
-Corps : 8 947 mots avant, 15 002 après (x 1,68). Leçons : 8 avant, 11 après. `verifier.py` passe. Je suis resté sous le double, faute de trou à combler : au-delà, il aurait fallu reprendre des détails des cours.
+Corps : 8 947 mots avant, 15 007 après (x 1,68). Leçons : 8 avant, 11 après. `verifier.py` passe. Je suis resté sous le double, faute de trou à combler : au-delà, il aurait fallu reprendre des détails des cours.
 
 ## À relire de près
 - Images et cas du professeur, annoncés ou évidents comme tels, absents des cours : le duel au nom du village (2), la maison perdue par le premier père (3), le voisin veuf (5), « la conception a tardé » (6), l'homme honnête et la mère qui se lève la nuit (8), le tableau prêté (9). Viennent des cours : le ravin, le vaccin, la maison habitée, le livre offert, le conducteur, l'enfant en bonne santé, les sentiers.
 - Leçon 3, la maison perdue : la limite est dite (l'amitié de Dieu était un cadeau).
 - Leçon 3 et 4 : le péché originel dit comme un « manque », avec ses suites (nature blessée, emprise de l'ennemi). C'est la « privation » du Catéchisme, n. 405 et 407, cités par le cours 61/02.
 - Leçon 1 : « La Genèse parle ici en images, mais l'Église y reconnaît un événement vrai » suit le cours 01/04 (Catéchisme, n. 390).
-- Leçon 2 : les dates de Vatican II (1962 à 1965) et, leçon 6, la fondation de l'ordre franciscain au début du treizième siècle, viennent de la culture générale : absentes des cours 61, non vérifiées sur internet.
+- Leçon 2 : le début de Vatican II (1962) est dans d'autres cours du dépôt ; sa fin (1965) et, leçon 6, la fondation de l'ordre franciscain au début du treizième siècle viennent de la culture générale, sans vérification.
 - Leçon 5 : « Pour la plupart des protestants, l'Écriture est la seule règle sûre » résume l'Écriture seule en langage courant.
 
 ## Erreurs trouvées
-Aucune, dans les leçons des cours que j'ai lues et dans le diagramme. Leçons des cours non lues : 61/01 leçons 5 et 6, 61/03 leçon 10, 61/05 leçon 6, 61/06 leçons 1, 4, 5 et 6. Lues sans leur toute fin (sortie coupée) : 61/02 leçon 2, 61/03 leçons 4 et 7, 61/04 leçon 9, 61/06 leçons 3 et 11 ; et sans leurs questions « Vérifiez » : la plupart des cours 61/05 et 61/06.
+Aucune, dans les leçons des cours que j'ai lues et dans le diagramme. Leçons des cours non lues : 61/01 leçons 5 et 6, 61/05 leçon 6, 61/06 leçons 1, 4, 5 et 6. Lues sans leur toute fin (sortie coupée) : 61/02 leçon 2, 61/03 leçons 4 et 10, 61/04 leçon 9, 61/06 leçon 3 ; et sans leurs questions « Vérifiez » : la plupart des cours 61/05 et 61/06.
