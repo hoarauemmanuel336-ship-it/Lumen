@@ -90,7 +90,7 @@ Humaniser : passée en dernier sur l'ensemble ; les retouches portent sur les d�
 
 ### Contrôle
 - Récits relus dans la Chérubin : Tobie, Genèse 3, 22 et 28, Exode 32-33, Juges 13, Daniel 9 et 12, Job 1-2 et 42, Matthieu 4, 22 et 28, Marc 1 et 5, Luc 1, 2 et 22, Actes 12 et 19.
-- Points « À relire de près » : l'historicité de Tobie, laissée ouverte, convient (les passages du cours 15/01 que j'ai vus parlent de la place du livre dans la Bible, et non de son historicité : le renvoi du premier compte rendu est à préciser). Le reniement de Pierre éclaire bien l'irrévocable et ne force pas la doctrine. « Peut-on penser », sur la mission de Pierre, suit le cours 39/03 (« On peut le comprendre ainsi »). Les images ajoutées ne sont prêtées à personne. L'encadré de protection et les passages sur la maladie sont intacts.
+- Points « À relire de près » : l'historicité de Tobie est bien laissée ouverte par le cours (15/01, lignes 602 et 650 ; 15/09, ligne 246). Le reniement de Pierre éclaire bien l'irrévocable et ne force pas la doctrine. « Peut-on penser », sur la mission de Pierre, suit le cours 39/03 (« On peut le comprendre ainsi »). Les images ajoutées ne sont prêtées à personne. L'encadré de protection et les passages sur la maladie sont intacts.
 - Découpage : quinze leçons gardées. J'ai pesé 9 et 10, 12 et 13, 14 et 15 : chacune porte sa question, et réunies elles feraient 2 400 à 2 900 mots. L'introduction les range en deux groupes, anges puis démons.
 - Mesure : x 1,97. Rien de l'ancienne version ni du diagramme ne manque sans être inscrit dans « Laissé au cours complet ».
 
