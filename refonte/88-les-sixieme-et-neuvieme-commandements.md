@@ -36,7 +36,7 @@ Introduction et bilan : accorder.
 12. L'acte, la personne et le pardon : trois jeunes gens et la même faute, avant les trois conditions du péché mortel ; la confession décrite pas à pas.
 13. L'homosexualité : la personne, l'attirance, les actes (tirée de l'ancienne 12) : le jeune homme et son curé ; « désordonné » expliqué par l'homme marié attiré par une collègue (exemple du cours), avec la limite de la comparaison.
 14. L'homosexualité : la Bible, la loi, les bénédictions (tirée de l'ancienne 12) : Sodome, le Lévitique et Romains 1 lus puis expliqués ; une partie par question d'actualité.
-15. Ce qui contredit le mariage : David, Bethsabée, Urie et Natan racontés en entier ; Jacob, Léa et Rachel ; Karim et Julie pour l'union libre.
+15. Ce qui contredit le mariage : David, Bethsabée, Urie et Natan racontés en entier ; Jacob, Léa et Rachel ; Bastien et Julie pour l'union libre.
 16. Quand un mariage se brise (tirée de l'ancienne 14) : la question des pharisiens racontée ; quatre femmes au lieu de quatre cartes.
 17. Les divorcés remariés (tirée de l'ancienne 14) : Olivier suivi de sa question à ce qu'il peut faire ; 1981, 2016 et 2023 en prose, chacun avec sa raison.
 18. Un cœur pur : les trois moments de saint Augustin montrés d'abord sur David ; les moyens suivis avec une seule personne.
@@ -65,7 +65,7 @@ Doctrine délicate :
 
 Cas repris des cours : Lucie et Antoine, Hélène, Marc, Claire (5), les deux amis de vingt-cinq ans, les deux maris (4), la femme aux quatre césariennes, l'adolescente à la piscine, la femme mariée et le collègue, le jeune homme et son curé, le divorcé remarié (le cours l'appelle Pierre).
 
-Cas imaginés ou développés de ma main : le célibataire de trente ans (1), l'homme qui rentre chez lui (2), Élodie et Martin (8), Nadia et Thomas (9), les deux jeunes de vingt-trois ans (10), les trois jeunes gens et le frère (12), le repas de famille (14), Karim et Julie (15), Rose, Martine, Sonia et Louise (16), la démarche d'Olivier auprès de son curé (17).
+Cas imaginés ou développés de ma main : le célibataire de trente ans (1), l'homme qui rentre chez lui (2), Élodie et Martin (8), Nadia et Thomas (9), les deux jeunes de vingt-trois ans (10), les trois jeunes gens et le frère (12), le repas de famille (14), Bastien et Julie (15), Rose, Martine, Sonia et Louise (16), la démarche d'Olivier auprès de son curé (17).
 
 Images de ma main : la jambe cassée (2), la bouche et les langues (3), la vitre et le tableau (12), le nageur au bord du bassin (15), le nageur à contre-courant (18), la lettre d'amour sur la table (19).
 
@@ -75,3 +75,57 @@ Les cours ont été lus par leçons choisies : une quarantaine sur cent dix envi
 
 ## Erreurs trouvées
 Aucune relevée. Les cours et le diagramme ont servi de sources ; ils n'ont pas été contrôlés pour eux-mêmes.
+
+## Relecture
+### Redite de chaque leçon
+1. Au Sinaï, Dieu donne dix paroles ; deux gardent l'amour, l'une dans les actes, l'autre dans les désirs. L'adultère ruinait une maison, et Osée y voit l'image de l'infidélité du peuple à Dieu. Jésus descend jusqu'au regard, et comme la sexualité touche toute la personne, le célibataire est concerné aussi.
+2. Dieu crée l'homme et la femme égaux, différents, faits pour devenir une seule chair, et trouve cela très bon. La faute change leur regard : la honte et la domination entrent dans l'amour, qui reste bon. Le Christ pardonne et guérit, comme avec la femme adultère.
+3. On reçoit son corps avec la vie, et on l'accepte sans entrer dans une caricature. Les rôles viennent en partie de la société, la différence n'en vient pas : on distingue le sexe et le genre, on ne les sépare pas. L'Église juge des interventions, et la dignité de chacun demeure.
+4. Le corps montre quelqu'un, et ce quelqu'un est fait pour se donner. La convoitise fait de l'autre une chose, même dans le mariage ; le regard peut guérir. À la résurrection, le corps vivra et le don sera accompli.
+5. Refouler et céder laissent l'homme coupé en deux ; la chasteté met le désir au service de l'amour. Augustin montre qu'elle est un don et un combat. Elle se prépare avant la tentation.
+6. Les époux restent chastes en se donnant avec respect. Les fiancés attendent, parce que le corps dirait un don qu'ils n'ont pas encore fait. D'autres ne se marient pas, sans l'avoir choisi ou pour Dieu, et ils aiment autrement.
+7. On peut promettre d'aimer parce qu'aimer est vouloir le bien de l'autre. L'union des corps dit « tout », d'où sa place dans le mariage. Le désir et le plaisir sont bons, et le désir devient soin de l'autre.
+8. L'enfant est quelqu'un que l'on reçoit. Un mariage sans enfant garde toute sa valeur. L'amour change de forme avec les années, et le pardon le fait tenir, sans jamais obliger à rester sous les coups.
+9. Les époux décident du nombre de leurs enfants. L'union les unit et peut donner la vie : ils ne lui retirent pas eux-mêmes sa fécondité, mais ils peuvent s'abstenir les jours féconds. L'enseignement est exigeant, et ceux qui tombent sont accueillis.
+10. Le plaisir accompagne un bien ; cherché seul, il se dérègle. Deux personnes peuvent être d'accord pour se servir l'une de l'autre. La pornographie et la prostitution font d'une personne une chose, et cette personne garde sa dignité.
+11. La victime n'a pas voulu, donc elle n'a pas péché. L'histoire de Tamar montre ce que fait le silence. On doit croire, protéger, soigner, rendre justice, et l'Église a dû l'apprendre contre ses propres silences.
+12. Trois jeunes gens font la même faute et n'en répondent pas de la même manière. On juge l'acte, et Dieu la personne. On peut toujours revenir ; le pardon ne dispense pas de réparer.
+13. L'Église respecte la personne, dit que l'attirance n'est pas un péché, et n'approuve pas les actes. « Désordonnée » parle de ce vers quoi l'attirance porte. La règle est la même pour tous, et l'appel à la sainteté aussi.
+14. Sodome raconte une violence ; les règles du porc ont fini leur tâche, les règles morales demeurent ; Paul juge l'acte, puis celui qui juge. La loi, le séminaire et les bénédictions reçoivent chacun leur réponse.
+15. David a volé la femme d'un autre. La polygamie partage un don qui devrait être entier. À l'union libre et à l'essai, il manque la promesse faite pour toujours et devant tous.
+16. Jésus renvoie au commencement : le lien demeure. Rose se sépare, Martine divorce pour protéger un droit, Sonia rompt, Louise n'a jamais été mariée. Personne n'est tenu de rester sous la violence.
+17. Olivier n'est pas exclu. En 1981, on regarde ce que dit le signe ; en 2016, on regarde aussi la responsabilité de chacun. Il n'y a ni admission générale ni exclusion : on discerne avec un prêtre, et la continence est proposée d'abord.
+18. Voir et être attiré n'est pas pécher ; consentir l'est. Le cœur pur aime, reste chaste et ne se ment pas. Le baptisé lutte encore, et la grâce l'aide.
+19. La pudeur cache ce qui est précieux. La pruderie a honte du corps, l'impudeur le livre à tous. On l'apprend à un enfant par l'exemple et des paroles vraies.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Pensées ou détails que la source ne donne pas : les auditeurs qui « pensent être en règle » (1), les disciples « effrayés » (6) et « si surpris » (16), le roi qui « se croit sorti d'affaire », Rachel qui « crie » et « personne n'est heureux » (15). Récrits au plus près du texte biblique.
+- Leçon 1 : « elle a toujours compris » disait plus que le Catéchisme (n. 2336), qui parle de la Tradition. Le mot est repris et expliqué.
+- Leçon 3 : la comparaison avec le serpent semblait venir de *Dignitas infinita* ; elle est maintenant à part. Le Dicastère était défini par « Saint-Siège », mot inconnu : la définition se passe de lui, et le mot est expliqué à la leçon 13, à son premier emploi.
+- Leçon 4 : Jean-Paul II semblait commencer sa recherche une fois pape ; le texte dit qu'il l'expose. « Corps glorieux », mot clé absent de la leçon, y est nommé.
+- Leçon 5 : le mot clé « Occasion prochaine » n'était pas celui du texte ; il devient « Occasion de péché », avec le sens de « prochaine ».
+- Leçon 6 : les prêtres latins sont « normalement » choisis parmi ceux qui ont reçu le don du célibat (Catéchisme, n. 1579).
+- Leçon 7 : *Una caro* est présentée comme une note de Rome sur le mariage.
+- Leçon 9 : renvoi « on a vu que » retiré ; « continence périodique », mot clé absent de la leçon, y entre.
+- Leçon 10 : « désordonné » revient trois fois avant d'être expliqué à la leçon 13 ; une phrase le dit dès la leçon 10.
+- Leçon 12 : Serenelli, « première démarche d'homme libre » : inexact (voir plus bas).
+- Leçon 13 : renvoi aux « leçons précédentes » retiré.
+- Leçon 14 : « des femmes, chez qui cette coutume n'existait pas » affirmait un fait d'histoire que le cours ne donne pas ; la phrase dit seulement que ces usages entre hommes ne les concernaient pas.
+- Leçon 15 : Karim devient Bastien. Le passage parle du sacrement entre baptisés et du baptême du fils ; le prénom faisait attendre un mariage entre un musulman et une chrétienne, que la leçon ne traite pas.
+- Leçon 18 : « cette robe » était inattendue ; la phrase suit maintenant le cours (elle s'habille pour lui plaire).
+
+### Points « À relire de près »
+- Leçons 3, 9, 13, 14, 17 : comparées à l'ancienne version phrase par phrase. Les conditions, les degrés d'autorité et les restrictions y sont tous (« risque, en règle générale », « dans certains cas », « jamais automatique », les trois ans avant le diaconat, l'adaptation laissée aux évêques). Rien à changer sur le fond.
+- L'œil aveugle (13) : l'image est juste et reste dans ce que dit l'argument.
+- Les versets cités en entier à la leçon 14 : exacts, et suivis chacun de ce qui empêche d'en faire une arme. À garder.
+- Les paroles aux victimes (11, 16, bilan) : justes, et placées au bon endroit.
+- Les récits (Genèse 2-3, 19, 29-30 ; 1 Samuel 1 ; 2 Samuel 11-13 ; Jean 8 ; Matthieu 19 ; Luc 2) : relus dans la Chérubin, conformes.
+
+### Découpage et mesure
+Dix-neuf leçons, trois de plus qu'avant. Chacune porte une vraie question et fait plus de mille mots. Les deux paires qui pourraient se réunir (13 et 14, 16 et 17) donneraient des leçons de 2 300 à 2 700 mots, avec deux questions chacune. Je les laisse séparées. La longueur (× 1,35) est sous le repère, mais je n'ai rien trouvé d'important perdu, ni dans l'ancienne version ni sur les étiquettes et débuts d'explication du diagramme, que j'ai parcouru sans en lire toutes les explications en entier.
+
+COURS : `cours/88/03.txt`, ligne 1232. Texte : « À sa sortie, il alla demander pardon à la mère de Maria ». Correction : « Après sa sortie, il alla demander pardon à la mère de Maria ». Preuve : libéré en 1929, il ne rencontra Assunta Goretti qu'à Noël 1934 (Wikipédia en anglais, « Alessandro Serenelli », consulté par un outil qui résume la page ; à confirmer par une seconde source).
+
+### Jugement
+Un débutant peut redire les leçons 1, 2, 4 à 8, 10 à 13, 15, 16, 18 et 19 après une seule lecture. Trois demandent plus d'attention. La 17 est la plus difficile : il faut tenir ensemble deux raisonnements que l'Église n'a pas fini d'accorder, et le texte le dit. La 9 est longue, et ses cas de stérilisation sont serrés. La 3 passe des rôles sociaux au changement de sexe, avec un raisonnement plus abstrait que le reste. La 14 se suit bien, mais elle traite six sujets, et le lecteur retiendra surtout la partie sur la Bible.
+Skill humaniser passée sur l'ensemble : le texte sonnait déjà juste, les retouches sont peu nombreuses.

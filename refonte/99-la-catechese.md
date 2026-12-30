@@ -50,3 +50,45 @@ Leçons : 9 avant, 11 après. Corps : 11 249 mots avant, environ 17 260 après (
 
 ## Erreurs trouvées
 Aucune dans les cours ni dans le diagramme.
+
+## Relecture
+### Mes redites, sans regarder
+1. À la Pentecôte, Pierre annonce que Jésus crucifié est ressuscité, des gens croient et sont baptisés, puis ils se font instruire et vivent ensemble. La catéchèse est cette instruction : elle éduque la foi, dans un ordre et en reliant tout au Christ, là où un cours ne vise que le savoir. Elle doit conduire à vivre en communion avec lui.
+2. Jésus vivait avec les Douze, leur expliquait, priait, les reprenait et les envoyait. L'Église en tire six tâches : connaître, célébrer, vivre, prier, vivre en frères, annoncer. Si l'on n'en garde qu'une, elle se déforme.
+3. Les païens avaient tout à apprendre, d'où un chemin de trois ans, jugé sur la charité. L'évêque les instruisait pendant le Carême, et ils recevaient trois sacrements dans la nuit de Pâques, expliqués ensuite. Le baptême des nouveau-nés a vidé ce chemin, et Vatican II l'a rétabli.
+4. Claire est accueillie, marquée de la croix, instruite deux ans, appelée par l'évêque, portée par la prière pendant le Carême, puis baptisée, confirmée et nourrie de l'eucharistie à Pâques. D'autres marchent avec elle. Celui qui est déjà baptisé ne l'est pas une seconde fois.
+5. La foi se transmettait par cœur et par des voix ; l'imprimerie et la division des chrétiens font naître le livre. Luther, Canisius, Trente et Bellarmin écrivent chacun pour un lecteur. L'épisode de Napoléon montre qu'un État n'a pas à écrire la foi, et celui des Pays-Bas qu'il faut la dire en entier.
+6. Les évêques ont demandé un livre auquel comparer les autres. Ses quatre parties vont de ce que Dieu donne à ce que l'homme répond. On change les mots selon la personne, et jamais ce qui est affirmé.
+7. Les parents sont les premiers, même sans rien savoir : trois minutes le soir, des fêtes que l'on raconte, l'exemple. Au petit, on montre un Dieu qui aime, et la paroisse aide. En chemin, le père découvre qu'il a lui aussi à apprendre.
+8. Dès sept ans environ, un enfant peut se confesser et communier. On part du père qui court, on distingue l'accident du péché, et on lui apprend qui est l'hostie. Une personne handicapée a le même droit.
+9. L'adolescent veut croire par lui-même, et on lui annonce de nouveau le Christ. Dans la confirmation, c'est Dieu qui donne une force. L'ordre des sacrements a changé en Occident pour deux raisons pratiques.
+10. Le catéchiste transmet la Parole de Dieu, reçue par l'Écriture et la Tradition et gardée par les évêques. Il fait comme Jésus sur la route d'Emmaüs. Il parle au nom de l'Église, après s'être laissé former.
+11. On raconte, on explique, on fait retenir et prier, avec cinq questions sur une feuille. Si un enfant dit qu'on lui fait du mal, on l'écoute, on le croit, on ne promet pas le secret, on appelle le 119.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- L. 1 : la partie « Un mot venu du son » portait trop de choses ; coupée en deux (« Plus qu'un cours »). L'adolescente qui « ne sait pas si Dieu l'aime » vient d'un exemple du cours et passait pour un fait : annoncée (« imaginez »). Question de vérification rendue sur le kérygme fait « à la rentrée », car la troisième erreur de l'ancienne version n'était plus éprouvée.
+- L. 2 : « Celle qui n'enseignerait que des règles » laissait croire à une catéchiste ; « témoignage », mot clé absent du texte, y est nommé.
+- L. 3 : « Satan » expliqué hors de la formule ; « néophyte » et « baptême de désir », mots clés absents du texte, y entrent ; saint Cyrille et saint Ambroise, montrés par le diagramme, sont rendus.
+- L. 4 : trois anecdotes sans personne (une « autre baptisée », « une femme », celle « qui l'a reçu ») coupaient le fil. Tirées d'exemples du cours, elles entrent maintenant dans l'histoire imaginée de Claire et d'Hélène. « La purification et l'illumination » arrivait seulement dans le tableau, alors que l'exercice 1 la demande : expliquée dans le récit.
+- L. 5 : Bellarmin n'a pas « passé sa vie » à répondre aux protestants (le cours dit : trois gros volumes de *Controverses*) ; « on attendait un livre de combat » était une attente inventée ; les « vieillards » venaient d'un exemple imaginé du cours.
+- L. 7 : la question de Lucie restait sans suite, elle va à la rencontre de parents ; « éveil à la foi », mot clé absent du texte, y est présenté ; la place des grands-parents, parrains et marraines est rendue.
+- L. 8 : la pensée prêtée aux disciples (« le maître a mieux à faire ») n'est pas dans Marc, retirée ; Antoine, quatorze ans, n'est plus dans le groupe des enfants de huit ans ; « examen de conscience » et *Quam singulari* sont nommés.
+- L. 9 : Luc dit que Jésus est retrouvé « au bout de trois jours », et non qu'on l'a cherché trois jours (Luc 2:44-46).
+- L. 10 : Emmaüs se passe « ce même jour » (Luc 24:13), et non le soir ; « tout est fini » remplacé par ce que disent les disciples (Luc 24:21) ; le mot « diacre » et le titre *Antiquum ministerium* sont expliqués.
+- L. 11 : la fête des Rameaux n'était pas racontée, et la scène de la catéchiste est annoncée comme imaginée ; phrases répétées adoucies dans « Quand un enfant parle », toutes les consignes gardées.
+- Skill humaniser passée en dernier : débuts de phrase répétés (l. 1, 3, 9, 10, 11).
+
+### Points « À relire de près », tranchés
+- Croix et imposition des mains vers 220 : gardé, le cours et le diagramme disent la même chose.
+- N. 1259, péché originel, résumé de Luther et réponse catholique, n. 1374, autorité du *Catéchisme* et paragraphe de 2018 : justes, avec leurs conditions.
+- Confession avant la première communion, droit des personnes handicapées, conditions de la confirmation, ordre latin : conformes au cours 06 et au diagramme.
+- Protection des enfants : aucune consigne perdue, encadré aux victimes inchangé.
+
+### Découpage et mesure
+Onze leçons, gardées : les paires 5-6 (d'où vient le livre, comment s'en servir) et 8-9 (l'enfant, l'adolescent) portent chacune deux vraies questions. Environ × 1,56 : au-dessous du double, et je n'ai pas allongé, car je n'ai plus trouvé de maillon manquant.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée sur les points contrôlés.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus chargées restent la 1 (beaucoup de mots nouveaux : organique, systématique, hiérarchie des vérités, kérygme) et la 5 (six livres et leurs dates, faciles à suivre, plus difficiles à retenir). Aucune décision humaine n'est nécessaire.
