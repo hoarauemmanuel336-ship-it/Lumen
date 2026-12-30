@@ -63,3 +63,56 @@ Neuf leçons deviennent quatorze, toutes récrites. Le fil : une visiteuse imagi
 
 ## Erreurs trouvées
 Aucune relevée dans les cours 05 à 11 ni dans le diagramme. Je les ai lus pour écrire, sans en refaire la vérification.
+
+## Relecture
+Relue d'abord seule, en entier, puis comparée à l'ancienne version, au diagramme entier, à `ancrage/` et aux passages des cours qui portent les faits nouveaux (cours 05 à 11, et 65/07 pour la nuit de Pâques), cherchés par sujet : je n'ai pas relu les cours en entier.
+
+**Jugement.** Un débutant peut redire chaque leçon : chacune part d'une scène, la suit et revient à sa question. Deux demandent plus d'attention. La 9 est la plus longue et montre beaucoup de lieux ; on redit le chemin de la porte à l'autel, moins facilement les noms et le tabernacle. La 11 traverse dix-sept siècles : on retient bien la maison, la basilique, la voûte et le vitrail, moins bien la Renaissance, le baroque et la suite, que le tableau rattrape.
+
+### Mes redites, sans regarder
+1. Un symbole relie à ce qu'il montre, comme deux moitiés d'un même objet. Au baptême, l'eau et les paroles font ce qu'elles disent. Dieu passe par des choses parce que nous avons un corps et parce qu'il s'est fait homme.
+2. Le repas de tous les jours devient en Égypte le souvenir d'une délivrance, puis, à la Cène, le don que Jésus fait de lui-même. On ne touche pas aux signes qu'il a choisis, et le pape et les évêques règlent les autres. Un geste que l'on ne comprend plus se fait avec soin et s'apprend.
+3. Une seule flamme entre dans l'église noire et gagne tout le monde. Sonia descend dans l'eau comme au tombeau et en remonte vivante. L'huile, qui faisait les rois, explique le mot « Christ ».
+4. Le pain nourrit et rassemble, le vin réjouit et rappelle le sang de l'Alliance ; à la messe, ils deviennent le Corps et le Sang du Christ. Des chrétiens sont morts plutôt que d'offrir de l'encens à l'empereur, et l'Église l'a repris quand il n'a plus eu ce sens. Le silence laisse à chacun le temps de prier.
+5. Debout comme un ressuscité, assis comme Marie qui écoute, à genoux pour adorer. On fléchit le genou là où le Christ est présent, on s'incline devant ce qui le représente. S'agenouiller devant Dieu seul rend libre devant les hommes.
+6. La voix nomme Dieu, la main dessine la croix. Le prêtre ouvre les bras comme Moïse sur la colline, et les étend pour appeler l'Esprit Saint. La procession montre un peuple en marche derrière la croix.
+7. Israël sauvé chante au bord de la mer. Cinq chants reviennent chaque dimanche, et presque tous sortent d'une scène de la Bible. On chante d'abord ce que le prêtre et l'assemblée se disent.
+8. On regarde les paroles, le moment, le temps de l'année, puis la musique : sainte, belle, reconnue par tous. Le grégorien est premier sans être seul. Le chant appartient à l'assemblée.
+9. Le vrai temple est le Christ avec les siens, et le bâtiment en est le signe. On va de l'eau de l'entrée à l'autel, où son sacrifice est rendu présent. La petite lampe dit qu'il demeure là.
+10. L'évêque entre dans une église nue ; l'eau, la lecture, l'huile, l'encens, la nappe et la lumière se suivent. L'huile fait de la pierre un signe du Christ. Seule la première messe est nécessaire.
+11. On se réunit dans une maison, puis dans une salle publique. La voûte de pierre demande de gros murs, et le gothique porte son poids ailleurs pour ouvrir le mur à la lumière. L'Église n'a pas de style à elle : c'est la dédicace ou la bénédiction qui rend une église sacrée.
+12. Jésus défend la femme au parfum : on n'oppose pas Dieu et les pauvres, mais le luxe et l'oubli des pauvres sont une faute. Dieu interdit l'idole et fait faire deux chérubins. L'honneur donné à l'image va à la personne.
+13. Balthazar boit dans des coupes données à Dieu. On soigne les miettes parce que le Christ est tout entier dans chaque partie de l'hostie. La croix de l'autel montre le crucifié, parce que la messe rend présent son sacrifice.
+14. La mode a changé, et l'Église a gardé la tunique et le manteau des Romains. L'aube dit le baptême, l'étole l'ordination, la chasuble la charité. L'évêque porte un bâton de berger, et il ôte sa mitre devant Dieu.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « la Loi interdisait de toucher » un lépreux. La Loi le met à l'écart et le déclare impur (Lévitique 13:45-46) ; la leçon dit maintenant cela.
+- 2 : « un bonjour de paysans » devient « un salut de tous les jours » (l'ancienne version : un salut courant en Israël).
+- 3 : la leçon laissait croire que Sonia devient chrétienne, et reçoit l'Esprit, à la confirmation seulement. Elle porte ce nom depuis son baptême ; c'est dit.
+- 8 : la phrase sur l'orgue des cirques (« avant que tout le monde l'oublie ») ne se comprenait pas ; refaite.
+- 9 : « table de la Parole » était dans le tableau et dans l'essentiel sans avoir été expliqué ; « sa passion » non plus. Le choix entre les deux orientations relève des règles de l'Église et des pasteurs : la phrase était tombée, elle revient.
+- 10 : « le sacrifice que le Christ offrira ici » pouvait faire penser à un nouveau sacrifice ; c'est son sacrifice « rendu présent sur cet autel ». Luc ne dit pas que Siméon est un vieillard ; retiré.
+- 11 : le plafond peint du Gesù semblait dater de sa construction ; il est de la fin du XVIIe siècle (cours 09, ligne 686), et le tabernacle doré vaut pour les églises baroques en général (ligne 664). « Abbé » est expliqué.
+- 12 : dans un corrigé, « un soir, à Béthanie » devient « un jour » : Matthieu ne le précise pas.
+- 13 : « Personne ne sait lire » se lisait de travers ; précisé d'après Daniel 5:8.
+- 14 : on ne dit pas la messe en surplis (cours 11, lignes 245 à 248) : la précision était tombée, elle revient.
+- Humaniser : neuf passages hachés, redondants ou au sujet incertain (1, 3, 5, 6, 7, 9, 14).
+
+### Découpage
+Quatorze leçons, gardées. La seule petite est la 10 (la dédicace, environ 870 mots). Je l'ai pesée avec la 9, sur le même édifice, et avec la 11, qui s'appuie sur elle : elle a sa question à elle et raconte une seule journée, et chacune des deux réunions donnerait près de 2 900 mots, bien plus que toutes les autres. Autres paires pesées : 7 et 8 (pourquoi chanter, comment choisir), 13 et 14 (les objets, les vêtements). L'introduction range les leçons par groupes, si bien que le sommaire se suit.
+
+### Mesure
+Environ 1,7 fois l'ancienne. Il n'y a pas de maillon manquant à mes yeux ; je n'ai rien ajouté pour le compte.
+
+### « À relire de près », tranché
+- Cas imaginés : Inès est annoncée dès l'introduction, et les siens se lisent avec elle. Gardés.
+- Images du professeur : justes, et chacune éclaire l'idée voisine. Gardées.
+- Péché originel en une phrase : exact, et suffisant ici.
+- Nuit de Pâques : conforme au cours 65/07 (le feu dehors, l'arrêt à la porte, les cierges allumés au milieu de l'église). La leçon ne dit pas le troisième arrêt ; ce n'est pas une erreur. Le prêtre qui baptise un adulte cette nuit-là le confirme : juste, comme l'évêque dans le bilan.
+- Sang de l'Alliance et Pline : conformes à Exode 24:5-8 et au cours 05 (ligne 980).
+- Bartimée et l'agneau d'Égypte : présentés comme des rapprochements ; gardés.
+- Anneau et mitre : la formule de la mitre est au cours 11, ligne 736. l'anneau à la main droite, à la ligne 820.
+
+### Erreurs des cours et du diagramme
+COURS : `cours/63/05.txt`, ligne 798, « Il touche le lépreux, que la Loi interdisait de toucher » → « Il touche le lépreux, que la Loi tenait à l'écart comme impur ». Preuve : Lévitique 13:45-46 (« il habitera à l'écart, sa demeure sera hors du camp ») ; la Loi n'y formule pas d'interdiction de le toucher. Simple précision.
+DIAGRAMME : aucune erreur relevée.
