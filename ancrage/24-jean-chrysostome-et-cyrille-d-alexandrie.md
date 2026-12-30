@@ -102,3 +102,9 @@ Source : cours 24/09.txt, lignes 941 et 953.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les quatorze corrections sont justes et utiles. Trois retouches :
+- Leçon 1, exemple des serments (correction 1) : le verset cité seul laissait croire que tout serment est interdit au chrétien. L'encadré dit maintenant ce que l'Église en comprend : le refus des serments inutiles, et non du serment prêté pour une cause grave et juste (Catéchisme, n. 2154). Source : cours 84/05.txt, l. 600.
+- Leçon 6, « L'héritage de Théophile » (correction 9) : la présentation d'Athanase arrivait après coup et coupait le passage du pouvoir de Théophile à sa succession. Elle suit maintenant le nom d'Athanase.
+- Leçon 6, « Hypatie » (correction 10) : phrase remise dans l'ordre, le clerc d'abord, puis sa fonction de lecteur expliquée.

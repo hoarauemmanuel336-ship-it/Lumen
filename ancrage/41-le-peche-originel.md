@@ -90,3 +90,10 @@ Source : Apocalypse 12:2 et 12:17 ; cours 41/08.txt, lignes 877-904.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Toutes les corrections ont été relues dans leur leçon, avec les cours et la Chérubin : elles sont utiles et justes. Aucune ligne DOUTE. Retouches :
+
+- Leçon 1, le récit : « ce récit » n'avait pas été nommé dans la leçon.
+  Avant : <p>Dans ce récit, Dieu a établi
+  Après : <p>Dans le récit de la Genèse, Dieu a établi

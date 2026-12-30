@@ -222,3 +222,13 @@ Source : Jean 8:53 ; cours 43/08, l. 548 ; cours 43/08, l. 582.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+- Correction 12 (leçon 4) : « En plaçant la mort de Jésus à l'heure… » laissait croire que Jean avait arrangé la date, alors que la phrase suivante et le corrigé « Comparer » tiennent cette date pour historique. Devient « Jésus y meurt à l'heure où l'on immole les agneaux, et Jean fait ainsi voir en lui… ».
+- Correction 17 (leçon 5) : les marchands chassés étaient racontés deux fois, dans le tableau puis dessous. Le tableau dit seulement « son geste contre les marchands du Temple ».
+- Correction 20 (leçon 7) : ajout de « Sur l'ordre de Dieu » avant le serpent de bronze (Nombres 21:8), sans quoi le geste de Moïse paraît magique.
+- Correction 25 (leçon 8) : la définition de l'Alliance coupait le paragraphe et mettait les deux parties sur le même plan. Devient « Par l'Alliance, Dieu s'était engagé envers le peuple d'Israël, et le peuple envers lui » (cours 43/07, l. 1093).
+- Correction 26 (leçon 8) : « donc » retiré de la question, qui ne découle pas de la phrase d'avant.
+- Correction 33 (leçon 10) : « livre » répété et « Il répond » ambigu entre Neusner et son maître ; phrase refaite.
+- Correction 35 (leçon 10) : « pour le lapider, la peine prévue » mal construit ; devient « pour le lapider : c'était la peine prévue pour le blasphème ».
+- Les autres corrections sont gardées telles quelles.

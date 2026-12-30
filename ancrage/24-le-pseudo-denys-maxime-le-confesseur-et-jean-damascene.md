@@ -146,3 +146,10 @@ Source : cours 24/12.txt, l. 478.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Une correction ; le reste tient (faits et versets vérifiés dans les cours et dans la Chérubin).
+- Leçon 4, « Une formule pour réconcilier » : « avec le titre de patriarche » se rattachait mal, et « Elle avait déjà été essayée… : le Christ a » ne disait plus clairement ce qu'est la formule.
+  Avant : Il reprend une formule de Serge, évêque de Constantinople, sa capitale, avec le titre de patriarche. Elle avait déjà été essayée en Arménie en 622 : le Christ a deux natures,
+  Après : Il reprend une formule de Serge, patriarche de Constantinople : c'est le titre que porte l'évêque de sa capitale. Cette formule, déjà essayée en Arménie en 622, dit que le Christ a deux natures,
+  Source : cours 24/11, l. 113.

@@ -92,3 +92,9 @@ Source : cours 26/04, ligne 1138 ; 26/03, lignes 538 et 607 ; Exode 12:35-36 (Ch
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+- Leçon 1, « Un livre, puis une secte » : les parcelles libérées par les élus en mangeant étaient dites deux fois de suite. Une seule phrase le dit maintenant (cours 26/01, lignes 362, 373 et 378).
+- Leçon 8, « Un cœur sans repos » : tournure allégée (« au fils prodigue d'une parabole de Jésus »), sans changement de sens.
+- Le reste est juste, utile et bien placé.

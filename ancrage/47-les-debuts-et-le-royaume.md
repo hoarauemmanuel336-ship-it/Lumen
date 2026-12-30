@@ -164,3 +164,11 @@ Source : cours 47/05 (« La Loi et l'Évangile »)
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les seize corrections sont utiles et leurs faits se retrouvent dans les cours ou dans la Chérubin. Cinq retouches :
+- Leçon 2, Annonciation : la phrase disait la Trinité révélée à Marie et ne nommait que l'Esprit et le Fils. Ajout de « que la puissance du Très-Haut la couvrirait de son ombre » (Luc 1:35 ; cours 47/01 : « Le Très-Haut, l'Esprit, le Fils : tout y est »).
+- Leçon 3, « Quarante jours au désert » : « Dans deux de ces tentations, le diable le place […], puis lui montre » se lisait comme si les deux gestes revenaient dans chacune. Après : « Dans l'une, […] ; dans une autre, […] ».
+- Leçon 6, Pierre : « il a retenu Pierre, qui tirait l'épée » laissait croire que Pierre n'avait pas frappé, alors que Jésus parle après le coup (Jean 18:10-11). Après : « il a ordonné à Pierre de remettre son épée au fourreau ».
+- Leçon 7, Zachée : « trop petit pour le voir » pouvait se rapporter à Jésus. Phrase refaite avec le nom de Zachée.
+- Leçon 11, la gifle : temps des verbes accordés avec la suite du paragraphe (« a été interrogé », « l'a giflé »).

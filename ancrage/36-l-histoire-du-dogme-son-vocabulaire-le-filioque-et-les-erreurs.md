@@ -306,3 +306,10 @@ Source : cours 36/02, corrigé sur Marcel d'Ancyre (« une manière passagère d
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+Aucune erreur de doctrine. Quatre retouches :
+- Leçon 1, « substance » : la phrase dit maintenant que c'est le mot « substance » qui est expliqué, et non toute l'expression.
+- Leçon 3, les anoméens : trois « c'est-à-dire » dans le même paragraphe, ramenés à un.
+- Leçon 4, Ananie : « comme si c'était le tout » ajouté (Actes 5:2-4 ; initiation 35, leçon 11), car on ne voyait pas en quoi il avait menti.
+- Leçon 7, exemple de la famille : « l'ajout chanté en Espagne » n'est pas exact, car le cours 36/07 dit que l'Espagne le récitait et que ce sont les Francs qui le chantaient ; écrit « tant que l'Espagne et les Francs étaient seuls à dire l'ajout ».

@@ -100,3 +100,9 @@ Source : cours 32/06, ligne 352.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 12 corrections lues dans leur leçon et vérifiées dans les cours et la Chérubin : toutes utiles, aucune ligne DOUTE. Trois ont été retouchées.
+- Leçon 11, péché originel (faute de sens) : « on le reçoit en naissant » contredisait la phrase d'avant, qui dit Marie préservée dès sa conception. Le texte dit maintenant que chacun le reçoit avec la vie, dès sa conception.
+- Leçon 6, la Terreur : « hostile » précisé en « hostile à la Révolution », et « Au même moment » relie la Terreur à la lutte contre le christianisme, qui n'en est pas la définition.
+- Leçon 6, Robespierre : « l'homme de la Terreur » ne disait pas qui il est à un débutant. Remplacé par « principale figure du gouvernement pendant la Terreur ».

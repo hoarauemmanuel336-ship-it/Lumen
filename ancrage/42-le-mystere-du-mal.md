@@ -96,3 +96,7 @@ Source : leçons 6 et 7 de l'initiation (Salvifici doloris 19 et 28-30).
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (le cours n'a pas été relu en entier).
+
+## Relecture
+- Correction 4 (leçon 4, « Une humanité blessée ») : le récit du fruit défendu était donné sans dire comment l'Église le lit. Ajout : « La Genèse raconte cette faute dans un langage imagé, et elle parle d'un événement réel (Catéchisme, n. 390). » Source : cours 01/04, l. 129. La nuance s'accorde avec l'encadré sur le lion, juste après.
+- Les autres corrections sont gardées telles quelles : versets conformes à la Chérubin, faits présents dans les cours, encadré déplacé mieux à sa nouvelle place. Humaniser passée : rien d'autre à reprendre.

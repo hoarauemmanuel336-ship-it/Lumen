@@ -239,3 +239,10 @@ Source : reformulation d'après la leçon 3 (« une élection se juge sur ce qui
 ## Erreurs trouvées dans les cours
 
 Aucune dans les passages consultés (cours 30/12 à 30/15).
+
+
+## Relecture
+
+Les 17 corrections sont gardées ; deux retouches.
+- Leçon 5, « Ce qu'il doit à John Wyclif » : Wyclif est désormais nommé dans la partie précédente (correction 11), et le texte le présentait ensuite comme un inconnu (« un maître d'Oxford mort en 1384, John Wyclif »). Devenu : « John Wyclif, que Hus a beaucoup lu, était un maître d'Oxford, mort en 1384. »
+- Leçon 7, « Ce qui reste » : « Les orthodoxes, parmi lesquels se trouvent aujourd'hui les Grecs et les Russes » parlait des peuples et non des Églises. Devenu : « Les orthodoxes, dont font partie l'Église grecque et l'Église russe ».

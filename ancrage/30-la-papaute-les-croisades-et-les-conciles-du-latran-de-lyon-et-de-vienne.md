@@ -119,3 +119,13 @@ Source : leçon 5 de l'initiation ; cours 30/02.txt, ligne 361.
 
 ## Erreur trouvée dans les cours
 Cours 30/02.txt, ligne 361 (les deux glaives, « Ce que l'Église en dit aujourd'hui ») : « où tous les sujets d'un roi étaient baptisés ». C'est inexact : le même bloc raconte les communautés juives du Rhin (30/03.txt, massacres de 1096) et les mesures de 1215 contre les Juifs (30/10.txt). « Presque tous » suffirait. Cours non touché.
+
+
+## Relecture
+
+Les 17 corrections sont gardées ; trois retouches.
+- Leçon 11, « Deux hommes, un même projet » : « Il y fait venir les deux plus grands théologiens » disait que Thomas était arrivé à Lyon, alors qu'il meurt en chemin deux phrases plus loin. Devenu : « Il y appelle ».
+- Leçon 12, « Le concile était-il libre ? » : « que Philippe voulait faire juger pour hérésie après sa mort » pouvait se lire de la mort de Philippe. Devenu : « Boniface VIII, mort depuis 1303, que Philippe voulait faire juger pour hérésie ».
+- Leçon 6, encadré sur le discours d'Urbain II : « des chrétiens à Jérusalem. Les pèlerins et les chrétiens de Jérusalem » se répétait. Devenu : « des chrétiens à Jérusalem. Habitants ou pèlerins, ils connaissaient de vraies difficultés ».
+
+COURS : 30/02.txt, ligne 361, « où tous les sujets d'un roi étaient baptisés » est inexact : le bloc raconte lui-même les communautés juives du Rhin (30/03.txt) et les Juifs protégés sur les terres du pape (30/12.txt, ligne 719). « Presque tous » suffirait.

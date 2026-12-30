@@ -288,3 +288,10 @@ Source : cours 26/11, lignes 903-904 ; Matthieu 11:30 (Chérubin)
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+- Leçon 9, « Quand une parole est une image » : la demande faite à Abraham d'offrir son fils arrivait sans sa raison, ce qui laissait croire que Dieu voulait ce sacrifice. Ajouté : « Pour éprouver Abraham » (Genèse 22:1, Chérubin).
+- Leçon 3, « La contrainte » : la phrase sur Paul mettait l'accent sur sa persécution et non sur l'argument d'Augustin, et elle était lourde. Coupée en deux, même contenu (cours 26/06, lignes 946-952).
+- Leçon 11, ouverture : « à l'origine de la Réforme protestante » remplace « dont est partie », plus maladroit.
+- Le reste est juste, utile et bien placé.

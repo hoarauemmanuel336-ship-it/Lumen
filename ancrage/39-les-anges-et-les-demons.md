@@ -167,3 +167,34 @@ Source : cours 39/07, lignes 815 à 817
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Toutes les corrections ont été relues dans leur leçon, avec les cours et la Chérubin : elles sont utiles et justes. Aucune ligne DOUTE. Retouches :
+
+- Leçon 2, retour du Christ : le verbe « l'annoncent » ne se rattachait plus qu'au titre, après l'incise ajoutée.
+  Avant : des anges l'annoncent aux Apôtres, et ils seront avec lui quand il reviendra.
+  Après : des anges annoncent son retour aux Apôtres, et ils seront avec lui quand il reviendra.
+
+- Leçon 5, l'épreuve : après la phrase ajoutée (« Les anges ont donc eu à choisir »), « ils ont refusé Dieu » semblait dit de tous les anges.
+  Avant : L'Église enseigne qu'ils ont refusé Dieu et son Règne
+  Après : L'Église enseigne que les démons ont refusé Dieu et son Règne
+
+- Leçon 6, tableau, le psaume 91 : phrase embarrassée, et « il » pouvait désigner celui qui s'attache à Dieu.
+  Avant : La promesse vaut pour la route de celui qui s'attache à Dieu ; il s'en sert pour pousser Jésus
+  Après : La promesse vaut sur la route de celui qui s'attache à Dieu, et le diable s'en sert pour pousser Jésus
+
+- Leçon 6, la convoitise : « en tout homme » durcissait l'ancien « en nous » sans nécessité (le Christ et la Vierge Marie sont exceptés) ; l'explication ajoutée reste.
+  Avant : que laisse en tout homme le péché originel, transmis
+  Après : que laisse en nous le péché originel, transmis
+
+- Leçon 7, ouverture : la définition coupait le sujet de son verbe.
+  Avant : Parmi ceux qui vont trouver un exorciste, le prêtre que l'évêque charge de ces situations, la plupart souffrent d'autre chose, et la plus grande part de son travail
+  Après : L'exorciste est le prêtre que l'évêque charge de ces situations. Parmi ceux qui vont le trouver, la plupart souffrent d'autre chose, et la plus grande part de son travail
+
+- Leçon 7, saint Antoine : le désert, présent dans l'ancien texte, avait disparu.
+  Avant : saint Antoine, moine en Égypte, mort en 356,
+  Après : saint Antoine, moine au désert d'Égypte, mort en 356,
+
+- Leçon 7, la jeune femme : « l'oublier a coûté la vie » était maladroit après deux compléments.
+  Avant : En Allemagne, en 1976, l'oublier a coûté la vie
+  Après : En Allemagne, en 1976, cet oubli a coûté la vie

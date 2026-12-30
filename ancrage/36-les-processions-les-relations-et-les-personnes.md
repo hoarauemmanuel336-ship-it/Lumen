@@ -108,3 +108,10 @@ Source : cours 36/01 (« il a travaillé vingt ans à un grand ouvrage en quinze
 ## Erreurs trouvées dans les cours
 
 Aucune, dans les passages consultés avec grep (les cours n'ont pas été relus en entier).
+
+
+## Relecture
+
+- Leçon 4, « Il ne vient de personne » : « Trois évêques grecs » devient « Des évêques grecs ». La phrase suivante commence par « Trois hommes sont trois principes indépendants », et l'on pouvait croire qu'elle parlait encore des trois évêques.
+
+Le reste des corrections : relu dans chaque leçon, rien à corriger. Aucune ligne DOUTE à trancher.

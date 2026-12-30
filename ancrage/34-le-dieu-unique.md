@@ -202,3 +202,10 @@ Source : Jean 8:3-11
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (les cours n'ont pas été lus d'un bout à l'autre).
+
+## Relecture
+Aucune erreur de doctrine. Quatre retouches :
+- Leçon 1, Élie : « alors » retiré. 1 Rois raconte l'annonce de la sécheresse (17:1) avant le massacre des prophètes (18:4), et le mot faisait croire à l'ordre inverse. Les trois ans de sécheresse sont dans le cours 34/01.
+- Leçon 6, Jonas : « dire à Ninive » au lieu de « annoncer », et une virgule, pour alléger la phrase.
+- Leçon 8, Abraham : « en lui demandant de lui offrir » remplacé par « il lui demande d'offrir », car les deux « lui » désignaient deux personnes.
+- Leçon 14, la femme adultère : la question posée à Jésus d'après la Loi (Jean 8:5) est dite, et le fait que personne ne l'a condamnée (Jean 8:10-11), sans quoi « Moi non plus » restait sans appui.

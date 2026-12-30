@@ -170,3 +170,13 @@ Source : cours 24/05, leçon 8 (« en s'appuyant sur l'Écriture autant que sur 
 Aucune.
 
 DOUTE : le cours 24/03 dit que Basile distribue « une partie de ses biens » (leçon 3), puis qu'il « ne possède plus rien […] parce qu'il a distribué ses biens lors de sa conversion » (corrigé de la leçon 4). L'initiation garde « une partie » pour le don et « ne possède plus rien » pour la réponse au préfet, qui vient de Basile lui-même selon Grégoire de Nazianze.
+
+## Relecture
+Deux corrections ; le reste tient.
+- Leçon 2, « De qui laverez-vous les pieds ? » : la phrase sur le travail séparait les heures de prière de la Liturgie des Heures, à laquelle elles mènent. L'ordre est celui du cours (24/03, l. 840).
+  Avant : puis on s'arrête à des heures fixées, du matin à la nuit, pour prier ensemble. Pendant le travail même, le cœur continue de louer Dieu. On reconnaît déjà dans ces heures la trame
+  Après : et pendant ce travail le cœur continue de louer Dieu. Puis on s'arrête à des heures fixées, du matin à la nuit, pour prier ensemble. On y reconnaît déjà la trame
+- Leçon 3, « Écrire à Rome » : le froncement de sourcils est l'image du mot grec, que la leçon ne cite pas ; il ne définit pas le mot français.
+  Avant : La morgue est ici l'air hautain de celui qui fronce les sourcils
+  Après : La morgue est l'air hautain de celui qui se croit au-dessus des autres
+- DOUTE tranché : rien à changer. Le don d'une partie de ses biens à Annésis (24/03, l. 208) et le dénuement devant le préfet (l. 293, paroles de Basile rapportées par Grégoire) sont deux moments séparés de plus de dix ans. L'initiation ne dit pas que ce premier don fut total.

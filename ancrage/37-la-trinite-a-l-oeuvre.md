@@ -113,3 +113,10 @@ Source : Exode 33:18-20 ; cours 37/05.txt, ligne 1137
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+
+- Leçon 5, « Plongé dans le nom des Trois » : la phrase sur les deux baptêmes, chargée de deux relatives, est coupée en trois. Le sens est le même (source : cours 37/05, ligne 206).
+
+Le reste des corrections : relu dans chaque leçon, rien à corriger. Aucune ligne DOUTE à trancher.

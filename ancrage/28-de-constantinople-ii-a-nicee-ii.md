@@ -133,3 +133,9 @@ Source : leçons 4, 8 et 13 de l'initiation ; cours 28/08.txt, ligne 1009.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+- Leçon 3, Théodoret : après la phrase ajoutée sur les deux groupes d'évêques, « les évêques lui demandent » ne désignait plus clairement personne ; remplacé par « on demande à Théodoret ».
+- Leçon 8, la coupe : le cours dit « le sort que Dieu fait boire, souvent l'épreuve ou le jugement » (45/04, ligne 786) ; la correction avait perdu le jugement, qui est rétabli.
+Le reste tient : personnes, dates et votes conformes aux cours.

@@ -129,3 +129,9 @@ Source : cours 27/05 (les symboles des catacombes)
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+- Leçon 10, Doura-Europos : « un tombeau, image de sa résurrection » faisait du tombeau l'image de la résurrection ; remplacé par « et des femmes qui marchent vers un tombeau, ce qui rappelle sa résurrection » (cours 27/06, ligne 850).
+- Leçon 12, « Combien de victimes ? » : « les mettre en parallèle » ne renvoyait plus à rien après « ce compte » ; remplacé par « mettre ces persécutions en parallèle ».
+Le reste tient : versets, dates et degrés de certitude conformes aux cours et à la Chérubin.

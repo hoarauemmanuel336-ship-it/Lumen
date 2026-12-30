@@ -76,3 +76,7 @@ Source : cours 28/05.txt, lignes 146-151 (appui de la cour, convocation), 303 et
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les dix corrections sont relues dans leur leçon et contrôlées dans les cours 28/01 à 28/05 et dans la Chérubin (Jean 15:5) : neuf restent telles quelles.
+- Leçon 1, réponse du « Vérifie » (correction 3) : la phrase était lourde (« Mais le concile a aussi écrit… : elle est une définition de foi »). Elle devient : « La définition de foi de Nicée est son Symbole, c'est-à-dire sa profession de foi, qui confesse la divinité du Fils. »

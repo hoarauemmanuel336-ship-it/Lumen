@@ -81,3 +81,8 @@ Source : cours 23/06.txt, l. 153, 173 et 948 ; leçons 3, 4, 7 et 9 de l'initiat
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les onze corrections sont justes et utiles ; faits, citations et versets retrouvés dans les cours et dans la Chérubin. Deux retouches :
+- Bilan, exercice 3, corrigé (correction 11) : « Hermas ne le nomme pas : il parle du Seigneur » contredisait la leçon 7, où Hermas parle du Fils de Dieu. Le texte dit maintenant : « Hermas n'écrit ni « Jésus » ni « Christ » : il parle du Fils de Dieu, et du Seigneur, qui a pitié de sa créature. » Source : cours 23/06.txt, l. 153 et 948.
+- Leçon 9, encadré sur les moines (correction 9) : « Elle n'oblige pas » semblait désigner l'âme, sujet de la phrase d'avant. Remplacé par « La comparaison n'oblige pas ».

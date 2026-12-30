@@ -110,3 +110,9 @@ Source : cours 45/09, leçon sur l'adoration eucharistique (hostie consacrée, �
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages consultés (recherche ciblée, cours non relus en entier).
+
+## Relecture
+Les dix corrections sont utiles et leurs faits se retrouvent dans les cours ou dans la Chérubin. Trois retouches :
+- Leçon 3, baptême de Jésus : « il l'était déjà quand Marie l'a conçu » pouvait faire croire que Jésus est Fils de Dieu à partir de sa conception. Après : « il l'est de toute éternité, et son humanité est unie à lui depuis que Marie l'a conçu. »
+- Leçon 3, même paragraphe : « Jésus est baptisé » devient « il est baptisé », pour ne pas répéter le nom.
+- Leçon 6, Marc 13 : « Il leur parle longuement de la fin des temps, puis il dit » laissait croire que Jésus ne répondait pas sur le Temple, alors que sa réponse porte d'abord sur cette ruine. Après : « Sa réponse va jusqu'à la fin des temps, et il y dit ».

@@ -132,3 +132,9 @@ Source : cours 25/05.txt, ligne 817
 
 ## Erreurs trouvées dans les cours
 Aucune erreur de fond relevée. Les cours n'ont été consultés que sur les points corrigés.
+
+
+## Relecture
+- Leçon 10, « Pierre tient toujours le gouvernail » : la phrase annonçait que Jésus prie pour la foi d'un seul, et le verset cité ne contenait pas cette prière. Le verset commence maintenant à « j'ai prié pour toi, afin que ta foi ne défaille pas » (Luc 22:32, Chérubin ; cours 25/04, lignes 1151-1153).
+- Leçon 13, encadré « Attention » : la correction définissait l'Immaculée Conception par le « péché originel », que l'initiation n'explique nulle part, et sans dire que Marie est préservée par la grâce du Christ. Les deux sont ajoutés (cours 03/01, ligne 683, « en vue des mérites du Christ » ; cours 106/15, ligne 1665, pour la définition du péché originel).
+- Le reste est juste, utile et bien placé.

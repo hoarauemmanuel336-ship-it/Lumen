@@ -71,3 +71,18 @@ Source : Genèse 1:28 ; cours 40/01.txt, lignes 56 et 981.
 
 ## Erreurs trouvées dans les cours
 Aucune, dans les passages consultés.
+
+## Relecture
+Toutes les corrections ont été relues dans leur leçon, avec les cours et la Chérubin : elles sont utiles et justes. Aucune ligne DOUTE. Retouches :
+
+- Leçon 1, la ressemblance : la phrase ajoutée ne parlait plus que de la perte d'Adam, alors que la ressemblance manque à tous et leur est rendue dans le Christ.
+  Avant : Adam, le premier homme, l'a perdue par sa faute, en se détournant de Dieu ; elle est rendue
+  Après : Elle a été perdue par la faute d'Adam, le premier homme, qui s'est détourné de Dieu ; elle est rendue
+
+- Leçon 4, l'aveugle de naissance : « Il répond » suivait « cet homme ou ses parents ».
+  Avant : cet homme ou ses parents. Il répond :
+  Après : cet homme ou ses parents. Jésus répond :
+
+- Leçon 6, Genèse 1:28 : la parole est une bénédiction (« Dieu les bénit et leur dit »), « ordre » la réduisait ; et « on l'a accusée » pouvait se rapporter à la terre.
+  Avant : La Bible rapporte aussi cet ordre de Dieu à l'homme et à la femme : {Genèse 1:28|remplissez la terre et soumettez-la}. On l'a accusée d'avoir
+  Après : La Bible rapporte aussi cette parole de Dieu à l'homme et à la femme : {Genèse 1:28|remplissez la terre et soumettez-la}. On a accusé la Bible d'avoir

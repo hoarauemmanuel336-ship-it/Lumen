@@ -127,3 +127,12 @@ Source : cours 31/07.txt, ligne 1141.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 17 corrections lues dans leur leçon et vérifiées dans les cours et la Chérubin : toutes utiles, aucune ligne DOUTE. Six ont été retouchées.
+- Leçon 3, la Cène : « la célébration du dernier repas de Jésus » définissait mal l'eucharistie. Le texte dit maintenant que les protestants appellent ainsi l'eucharistie, en souvenir du dernier repas.
+- Leçon 3, « Hus et Luther » : la réponse annonçait l'édit que le paragraphe suivant raconte. Elle dit seulement que l'empereur l'a condamné après Worms ; l'édit n'est plus raconté qu'une fois.
+- Leçon 4, guerre d'avant 1555 : « sans parvenir à leur imposer une solution » laissait croire à une défaite de l'empereur, alors que la leçon 13 le dit vainqueur. Ajout de la date (1546), de la victoire et de la révolte qui l'oblige à négocier (cours 31/02, ligne 1164).
+- Leçon 10, « réprouvés » : la définition répétait « laissé dans son péché » de la phrase d'avant. Remplacée par « ceux que Dieu n'a pas élus ».
+- Leçon 10, « décret » : phrase rendue plus simple, sens inchangé.
+- Leçon 11, serment de More : « Dès le printemps 1534 », car la leçon vient de citer l'acte de novembre 1534.

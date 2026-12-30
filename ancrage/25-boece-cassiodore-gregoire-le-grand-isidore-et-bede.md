@@ -103,3 +103,23 @@ Source : cours 25/10, l. 19, 294 et 579.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Cinq corrections ; le reste tient.
+- Leçon 3, « La visiteuse de la prison » : « les Muses de la poésie » ne disait toujours pas qui elles sont.
+  Avant : chasser les Muses de la poésie, qui dictent
+  Après : chasser les Muses, déesses des arts chez les Grecs, qui dictent
+  Source : cours 22/04, l. 30.
+- Leçon 3, « La roue de la Fortune » : concordance des temps.
+  Avant : qui vient de perdre ses biens et ses enfants, avait dit
+  Après : qui venait de perdre ses biens et ses enfants, avait dit
+- Leçon 6, ouverture : « la menacent » pouvait désigner l'Italie.
+  Avant : et les Lombards, qui ont envahi l'Italie, la menacent toujours.
+  Après : et toujours menacée par les Lombards, qui ont envahi l'Italie.
+- Leçon 9, « Un royaume change de foi » : l'explication de « procède » coupait la phrase, et « pour affirmer » semblait dire le but de l'origine de l'Esprit.
+  Avant : son origine éternelle, pour affirmer contre les ariens que le Fils est en tout égal au Père.
+  Après : son origine éternelle. Les évêques veulent affirmer ainsi, contre les ariens, que le Fils est en tout égal au Père.
+- Leçon 11, « La « vraie loi de l'histoire » » : la ligne remplacée disait pourquoi Bède est sévère, et ce lien s'était perdu.
+  Avant : Repliés vers l'ouest devant les Anglais venus du continent, ils n'avaient pas voulu évangéliser leurs conquérants.
+  Après : Il leur reproche de n'avoir pas voulu annoncer l'Évangile aux Anglais, venus du continent, qui les avaient repoussés vers l'ouest.
+  Source : cours 25/08, l. 379 ; 25/10, l. 413.

@@ -90,3 +90,10 @@ CORRECTIONS : 12
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (les cours n'ont pas été relus en entier).
+
+## Relecture
+Les douze corrections sont justes et utiles. Quatre retouches :
+- Leçon 2, tableau des exils (correction 1) : « condamner par ceux d'Occident » laissait croire que tous avaient cédé, alors que l'encadré de la même leçon dit que des évêques d'Occident et le pape Libère l'ont soutenu. Le texte dit maintenant : « Il le fait condamner en Occident, exile les évêques qui refusent, puis envoie ses soldats. » Source : cours 24/01.txt, l. 313.
+- Leçon 6, corrigé de « Lire un paradoxe » (correction 10) : « le Feu habite ce vin », dit en notre nom, pouvait faire croire que le vin demeure après la consécration. Remplacé par « le Feu y habite » (dans la coupe).
+- Leçon 6, « Marie et le feu » (correction 9) : « bien avant la communion » était inexact, puisque la citation va jusqu'à notre baptême, puis au pain et à la coupe. Remplacé par « dans d'autres moments du salut ». Source : cours 24/07.txt, l. 937.
+- Leçon 6, question « Vérifiez » (correction 9) : le pain manquait à côté de la coupe, alors qu'Éphrem nomme les deux et que la réponse parle du corps du Christ. Ajouté.

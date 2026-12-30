@@ -264,3 +264,13 @@ Source : cours 29/04, ligne 67 ; cours 104/01, lignes 1-2
 
 ## Erreurs trouvées dans les cours
 Aucune nouvelle.
+
+## Relecture
+Aucune erreur de doctrine. Sept retouches, presque toutes parce que l'ajout coupait la phrase d'avant de celle d'après :
+- Leçon 1, le Verbe : l'explication du mot passe avant la seconde citation, pour que « Sans cette distinction » suive de nouveau le Père et le Fils.
+- Leçon 2, Augustin : présentation raccourcie (« évêque en Afrique du Nord au début du Ve siècle »).
+- Leçon 3, le Paraclet : le sens du mot passe avant le verset, pour que « Cet ordre » suive l'envoi du Père et du Fils.
+- Leçon 7, la coupe : « s'y rejoignent » ne renvoyait plus à la prière ; écrit « se rejoignent dans cette prière ».
+- Leçon 8, « Je suis » : « Ils ramassent des pierres » suivait Moïse et Dieu ; écrit « Les auditeurs de Jésus ».
+- Leçon 9, le serment : la phrase répétait celle d'avant (« tout genou fléchit devant lui ») ; resserrée.
+- Leçon 12, le sanctuaire : le sens (Jean 2:21) est mis dans la phrase, pour que « Ce souvenir éclairé » suive le verset.

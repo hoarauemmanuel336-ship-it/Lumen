@@ -131,3 +131,10 @@ Source : cours 27/09.txt, ligne 933.
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (les cours n'ont pas été relus en entier).
+
+
+## Relecture
+- Leçon 7, Jérôme : « à qui l'on doit la traduction de la Bible en latin » laissait croire à une traduction unique et entière de sa main ; remplacé par « dont le travail a donné la Vulgate, la traduction latine de la Bible » (cours 27/09, ligne 822 ; accord avec la leçon 11).
+- Leçon 8, Priscillien : « à Trèves » était dit deux fois en trois phrases ; le second est retiré.
+- Leçon 12, ouverture : le long séjour de Cassien en Égypte était dit ici puis redit deux parties plus loin ; remplacé par « Le moine Jean Cassien ».
+Le reste tient.

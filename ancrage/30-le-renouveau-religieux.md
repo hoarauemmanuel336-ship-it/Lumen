@@ -121,3 +121,12 @@ Source : cours 30/08.txt, ligne 1158 ; cours 101/10.txt, ligne 436
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+
+Les 17 corrections sont gardées ; quatre retouches.
+- Leçon 7, « Ce que l'Église répond » : « C'est l'Incarnation : le Fils de Dieu a pris un vrai corps » réduisait l'Incarnation au corps, alors que le Fils a pris toute la nature humaine. Devenu : « C'est l'Incarnation : le Fils de Dieu s'est fait homme. Il a pris un vrai corps, ce qu'il n'aurait pas fait si... ».
+- Leçon 6, péché originel : « la privation de la grâce dans laquelle naît tout homme » laissait croire que l'on naît dans la grâce. Devenu : « l'état privé de la grâce où naissent les hommes depuis la faute d'Adam ».
+- Leçon 11, « Trois institutions » : la phrase était devenue longue, et l'ordre ne suivait plus celui du tableau (médiévale, espagnole, romaine). Devenu : « Les bûchers des cathares, ceux de Séville en Espagne, le procès de Galilée ». Source : cours 30/09.txt, lignes 917 et 947.
+- Leçon 10, Sodome : « avant de la juger, il veut vérifier » avait un « il » peu clair. Devenu : « Un cri d'accusation contre la ville de Sodome est monté jusqu'à Dieu, qui veut vérifier avant de juger ».

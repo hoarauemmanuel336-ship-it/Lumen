@@ -163,3 +163,8 @@ Source : cours 29/08, ligne 1185
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les seize corrections sont relues dans leur leçon et contrôlées dans les cours 29/01, 29/05 à 29/08 et 103/02. Deux sont retouchées :
+- Leçon 1 (correction 2), faute de sens : Chalcédoine était présenté comme le concile qui enseigne que le Christ est « vrai Dieu et vrai homme ». Ceux qui refusaient ce concile le confessaient aussi, et la division devenait incompréhensible. Devient « une seule personne en deux natures, Dieu et homme » (cours 29/01, ligne 221 ; 28/05).
+- Leçon 10 (correction 12) : le texte de 325 complété en 381 « est devenue » le Credo de la messe, au lieu de « est ». Les deux phrases ajoutées éloignaient aussi « oui à la première » de ce qu'il désigne : « oui à la première question ».

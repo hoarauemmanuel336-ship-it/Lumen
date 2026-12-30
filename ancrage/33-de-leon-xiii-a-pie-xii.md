@@ -135,3 +135,12 @@ Source : reformulation, rien d'ajouté
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+19 corrections relues dans leur leçon et contrôlées sur les cours : toutes gardées. Cinq retouches :
+- Leçon 14, Immaculée Conception : ajouté « par une grâce de Dieu et en prévision des mérites du Christ », sans quoi la formule laisse croire que Marie n'a pas eu besoin du Sauveur (cours 03/02).
+- Leçon 14, Fatima : « avaient dit voir la Vierge » mettait en doute des apparitions reconnues. Remplacé par « que trois enfants avaient rapportées en 1917 et que l'Église a reconnues » (cours 01/07, leçon 1).
+- Leçon 11, Edith Stein : « carmel » désigne ici le couvent, comme dans la phrase suivante, et non l'ordre : « un couvent de religieuses contemplatives ».
+- Leçon 8, Wilson : phrase trop longue coupée par un point-virgule ; le sens ne change pas (cours 33/04).
+- Leçon 8, corrigé de l'exercice 2 : « la réduction des armements » au lieu de « le désarmement », comme dans le texte et dans les Quatorze Points (cours 33/04).
+Aucun DOUTE à trancher.

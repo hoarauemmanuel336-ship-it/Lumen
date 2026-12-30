@@ -313,3 +313,12 @@ Source : cours 13/07 (le dimanche, jour de la résurrection, premier jour de la 
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+21 corrections relues dans leur leçon et contrôlées sur les cours : toutes gardées. Cinq retouches :
+- Leçon 1, encadré sur Teilhard : la correction avait séparé « celle du corps humain » de « l'évolution » ; on pouvait lire « la science du corps humain ». Le mot « évolution » est rétabli.
+- Leçon 13, McCarrick : l'exercice 3 dit que Jean-Paul II a promu un cardinal, et le texte ne disait pas qui l'avait fait cardinal. Ajouté « qu'il fit cardinal l'année suivante » (2001) ; « en se fiant à » remplace « parce qu'il s'était fié à », comme le cours 33/10. Les accusations antérieures à la nomination sont confirmées par le compte rendu du rapport sur vaticannews.va (10 novembre 2020), le cardinalat de 2001 par Aleteia.
+- Leçon 2, exemple des projets : la question annoncée arrivait quatre phrases plus loin. Même contenu, remis dans l'ordre.
+- Leçon 12, Néhémie : « en ruine en se tournant » était maladroit ; « relève Jérusalem de ses ruines ».
+- Leçon 14, Béatitudes : l'explication, mise entre virgules dans une énumération, se confondait avec elle ; parenthèses.
+Aucun DOUTE à trancher.

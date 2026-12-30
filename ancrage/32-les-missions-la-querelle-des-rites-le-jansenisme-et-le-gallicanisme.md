@@ -137,3 +137,10 @@ Source : cours 32/04.txt, ligne 987 et suivantes.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+20 corrections relues dans leur leçon et contrôlées sur les cours : toutes gardées. Trois retouches :
+- Leçon 12, exemple des deux dogmes : la définition de l'Immaculée Conception ne disait plus que Marie tient tout du Christ. Ajouté : « par une grâce de Dieu et en prévision des mérites du Christ » (cours 03/02, définition « Immaculée Conception »).
+- Leçon 4, Rose de Lima : l'explication du tiers ordre coupait la phrase et le « qui » s'accrochait mal. Deux phrases à la place (cours 32/01, définition « Tiers ordre »).
+- Leçon 10, Pascal : « aussi » trois fois de suite ; l'un d'eux est retiré.
+Aucun DOUTE à trancher.

@@ -235,3 +235,13 @@ Source : cours 03 (la charge d'enseigner et le Magistère).
 ## Erreurs trouvées dans les cours
 
 Aucune relevée dans les passages consultés (cours 38/01, 06, 07 et 08).
+
+
+## Relecture
+
+- Leçon 5, partie 1 : « la seconde est plus ancienne » donnait pour un fait ce qui n'est que l'explication des savants ; la phrase passe au conditionnel. « Le peuple de Juda », jamais présenté, devient « le peuple juif ».
+- Leçon 5, partie 3, « Attention » : « Au troisième chapitre » devient « Au troisième chapitre de la Genèse », la leçon n'annonçant que les deux premiers.
+- Leçon 5, partie 4 : « mais il écrivait sous l'inspiration » pouvait se lire de Pie XII, sujet de la phrase ; « cet auteur » lève le doute.
+- Leçon 6, partie 4 : la phrase sur la Commission théologique internationale, trop longue avec la définition du Magistère, est coupée en trois. Ajout de « en communion avec lui », condition que donne le cours (03/01, ligne 78).
+
+Le reste des corrections : relu dans chaque leçon, rien à corriger. Aucune ligne DOUTE à trancher.

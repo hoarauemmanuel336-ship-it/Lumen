@@ -119,3 +119,12 @@ Source : cours 22/02.txt, ligne 12 ; 29/04.txt, ligne 1137.
 
 ## Erreurs trouvées dans les cours
 Aucune. L'erreur sur les « prêtres de Baal » (correction 7) n'était que dans l'initiation : le cours dit bien « les prophètes de Baal » (29/02.txt, ligne 1035).
+
+## Relecture
+Les dix-sept corrections sont relues dans leur leçon et contrôlées dans les cours 29/01 à 29/06, 27/03, 27/04, 28/04, 22/02 et dans la Chérubin. Six sont retouchées :
+- Leçon 1 (correction 1) : « où résident les empereurs d'Occident » était trop général, car Valentinien III a fini son règne à Rome (cours 29/01, ligne 222). Devient « à Ravenne, la résidence impériale ».
+- Leçon 3 (correction 4) : la phrase sur les indices séparait les trois raisons de « Ces raisons ne s'excluent pas », qui ne se rattachait plus à elles. Elle passe après, sous la forme « La première ne repose pas sur le seul récit de Grégoire : d'autres indices la confirment. »
+- Leçon 7 (correction 8) : après la phrase ajoutée, « À sa mort, en 885 » pouvait désigner Jean VIII. Devient « À la mort de Méthode, en 885 ».
+- Leçon 8 (correction 11) : la nomination d'Anschaire et l'incendie de Hambourg semblaient simultanés ; la date de 845 est ajoutée (cours 29/03, ligne 724).
+- Leçon 11 (correction 13) : ordre des temps rétabli, saint Cyprien puis saint Augustin, sans l'incise « et, avant lui, de ».
+- Leçon 12 (correction 16) : « parfois » était répété dans la même phrase ; devient « et il lui arrive d'être injurieux », les mots du corrigé.

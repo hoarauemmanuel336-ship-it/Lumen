@@ -84,3 +84,8 @@ Source : cours 44/03.txt, ligne 661.
 
 ## Erreurs trouvées dans les cours
 Aucune parmi les passages consultés (le cours n'a pas été relu en entier).
+
+## Relecture
+- Correction 8 (leçon 4) : l'interdiction faite à Adam est rapportée au récit (« La Genèse raconte que… »), dont le lecteur ne connaissait pas la source.
+- Corrections 1 et 6 : Augustin et Léon étant maintenant présentés aux leçons 1 et 3, leur présentation à la leçon 4 disait la même chose une seconde fois, presque mot pour mot pour Augustin. Elle est retirée.
+- Les autres corrections sont gardées telles quelles ; l'encadré sur les apparitions est mieux juste après Jean 1:18. Humaniser passée : rien d'autre à reprendre.

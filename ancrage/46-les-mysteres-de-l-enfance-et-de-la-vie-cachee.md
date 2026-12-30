@@ -83,3 +83,8 @@ Aucune. Seuls les passages des cours qui portent les faits contrôlés ont été
 ## Laissé tel quel, à signaler
 - Leçon 10, partie « Mon Père » : Luc 9:22 cite « le Fils de l'homme » sans expliquer ce titre. Le contexte dit que Jésus annonce sa propre mort, et rien ne s'appuie sur le titre.
 - Leçon 4, « Des faits, avec leur sens » : Samson est nommé comme exemple d'annonce de naissance sans être présenté. La phrase suivante dit tout ce que l'exemple demande.
+
+## Relecture
+Les dix corrections sont utiles et leurs faits se retrouvent dans les cours ou dans la Chérubin. Une retouche :
+- Leçon 2, corrigé « Lire une rencontre » : « Jésus, caché, donne l'Esprit Saint à Jean » devient « Jésus, caché, lui donne l'Esprit Saint » ; le nom de Jean revenait dans trois phrases de suite.
+Samson (leçon 4) et « le Fils de l'homme » (leçon 10), signalés par le premier agent, restent tels quels : le passage se comprend sans eux.

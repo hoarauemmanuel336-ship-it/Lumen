@@ -160,3 +160,11 @@ Source : cours 05/05.txt, ligne 309
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 23 corrections lues dans leur leçon et vérifiées dans les cours et la Chérubin : toutes utiles, l'exemple déplacé (leçon 4) est mieux à sa nouvelle place, aucune ligne DOUTE. Cinq ont été retouchées.
+- Leçon 6, les presbytres : « ceux qui conduisent la communauté », avec le sens « ancien », laissait ouverte la lecture que Trente écarte. Ajout : le concile précise que Jacques parle des prêtres, et non des plus âgés (cours 31/09, ligne 609, chapitre 3 du décret ; cours 20/02, ligne 1108, canon 4).
+- Leçon 3, Maccabées : « Luther le refusait » pouvait désigner le purgatoire ou l'argument. C'est l'argument (cours 31/02, ligne 749).
+- Leçon 10, missions : « C'étaient des jésuites et des capucins, deux ordres » confondait les prêtres et leurs ordres ; phrase redressée.
+- Leçon 11, corrigé « Choisir ses mots » : énumération rendue lisible par une parenthèse.
+- Leçon 13, Visitation : « comme Marie rend visite à » explique le nom de l'ordre mieux que « se rend chez ».
