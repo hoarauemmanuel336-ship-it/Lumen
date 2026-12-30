@@ -22,7 +22,7 @@
 | 17. Les autres chrétiens | doctrine, controverse | de vrais biens, une communion imparfaite | les biens, les noms et les deux erreurs opposées ensemble | refaire, en deux leçons |
 | 18. L'unité à retrouver | vie de l'Église | chercher une unité déjà reçue | les moyens énumérés | retoucher en profondeur |
 
-## Fait
+## Fait (numéros d'avant la relecture, qui a réuni 14 et 15 : à partir de 16, retirer un)
 1. Quatre mots dans le Credo : la messe, le signalement à la gare, le baptême, Nicée, Constantinople.
 2. Croire l'Église : la femme blessée, « croire » et « croire en », la lune, le don et la tâche.
 3. Quatre notes qui se tiennent : l'association de 1857 ouvre et ferme la leçon ; une question par note ; « romaine ».
@@ -74,3 +74,64 @@ Corps : 19725 mots avant, 26248 après (x 1,33). Leçons : 18 avant, 27 après. 
 
 ## Erreurs trouvées
 Aucune relevée dans les cours 55 ni dans le diagramme, sur ce qui a été lu.
+
+## Relecture
+Numéros définitifs : **26 leçons**. La 14 réunit les anciennes 14 et 15 ; 16 à 27 sont devenues 15 à 26. Introduction, prérequis et bilan accordés.
+
+### Ma redite, après une seule lecture sans source
+1. Une note est une marque, comme l'écharpe rouge du cousin à la gare. « Sainte » vient du baptême à Rome, « catholique et apostolique » de Nicée contre Arius, « une » des villes d'Orient. En 381, le Credo réunit les quatre.
+2. On croit en Dieu ; on croit l'Église, c'est-à-dire ce que Dieu a fait d'elle. Elle reçoit ses notes comme la lune sa lumière. Elle les a déjà, et doit y conformer sa vie.
+3. Chaque mot répond à une question. On ne peut pas garder « catholique » en lâchant « une », comme le voulait l'idée des trois branches. « Romaine » dit où est le centre.
+4. Une bonne marque se constate avant de savoir où est l'Église, comme le filigrane du billet. La « prédication pure » des réformateurs est ce dont on dispute ; elle ne tranche donc pas.
+5. La grand-mère n'a pas à étudier : l'Église, vue avec ses saints, ses œuvres et sa durée, est un signe. Ce signe rend la foi raisonnable, et Dieu la donne.
+6. Une seule Église, d'un seul tenant. Son unité vient de Dieu Trinité, de la croix qui a abattu le mur, de l'Esprit. La prière de Jésus est exaucée, et pas encore pour tous.
+7. Même foi, mêmes pasteurs, mêmes sacrements : la femme de Lima est chez elle à Manille. On ne communie pas ensemble tant que ce serait dire une unité qui n'est pas entière.
+8. Polycarpe et Anicet diffèrent et restent unis. On divise quand on rompt un lien : l'hérésie choisit dans la foi, le schisme déchire, l'apostasie abandonne. Il faut l'avoir voulu.
+9. 1054 et la Réforme : des torts des deux côtés, sans que tout se vaille sur la foi. Le jeune Suédois n'hérite pas d'une faute.
+10. Est saint ce qui est à Dieu. L'Église l'est parce que le Christ s'est livré pour elle ; elle le donne par les sacrements ; les saints le font voir ; tous y sont appelés.
+11. Le blé et l'ivraie poussent ensemble. Le péché se commet contre l'Église ; elle ne peut ni s'en laver les mains ni s'en servir pour se taire. Elle demande pardon.
+12. Les novatiens ferment la porte aux renégats, or Pierre avait renié. Les donatistes annulent les sacrements des indignes, or c'est le Christ qui baptise.
+13. Les cathares réservent l'Église à une élite, Hus la rend introuvable. L'Église peut punir un acte sans trier les âmes.
+14. « Selon le tout » : tout reçu, pour tous. C'était vrai à la Pentecôte avec cent vingt personnes, donc cela ne se compte pas ; mais personne n'est catholique tout seul.
+15. « Chrétien » est le nom, « catholique » le surnom de ceux qui n'ont rien retranché. Vincent : partout, toujours, par tous. La foi grandit comme un enfant.
+16. Le diocèse de montagne est l'Église entière, comme une hostie est le Christ entier, à condition de tenir aux autres et à Rome.
+17. Un Grec n'a pas dû devenir juif, un Chinois n'a pas à devenir européen. L'Église reçoit, purifie, élève ; le tri est parfois difficile.
+18. Apôtre veut dire envoyé. L'Église vient d'eux, garde leur foi, est conduite par leurs successeurs. Elle garde un coffret ; un mot nouveau peut le protéger.
+19. La charge passe par l'imposition des mains, et demande la communion ; avoir vu le Ressuscité ne passe pas. Tous les baptisés sont envoyés.
+20. S'il y avait eu un secret, les Apôtres l'auraient dit à ceux qu'ils établissaient. Et avant de discuter la Bible, à qui est-elle ?
+21. Les réformateurs : l'Évangile seul juge. Réponse : personne ne peut le changer, mais Luther et Zwingli lisaient la même phrase sans s'accorder. Il faut des gardiens.
+22. L'Église entière durera, parce que le Christ l'a promis ; aucun diocèse ni aucun évêque n'a reçu cette promesse.
+23. L'Église du Christ existe tout entière dans l'Église catholique ; des biens à elle sont ailleurs. « Subsiste » a été choisi pour dire les deux.
+24. Karin a de vrais biens et un lien réel, incomplet. On dit « Église » quand il y a l'évêque venu des Apôtres et l'eucharistie.
+25. Avoir tout n'est pas avoir seul : on ne rebaptise pas. Et l'Église n'est pas un puzzle à finir.
+26. Il manque des enfants à table. On commence par se convertir et prier ; on cherche la même foi, sans marchandage ni uniformité.
+
+### Ce qui m'avait arrêté
+- Leçons 14 et 15 : une seule question, « que veut dire catholique ? », coupée en deux ; la seconde redisait la plénitude et la mission pour s'appuyer dessus.
+- 1 : Chalcédoine paraissait dans les repères sans avoir été annoncé. 4 : une phrase sur la communauté du XIXe siècle où l'on ne savait plus qui était « il » ; l'essentiel et un corrigé employaient une condition (« plus facile à connaître qu'elle ») que le texte disait autrement.
+- 13 : le concile de 1215, puis 1208, sans dire que l'on revenait en arrière ; un titre qui ne disait pas le sujet.
+- 19 : « confirmer des jeunes » avant que la confirmation soit expliquée, et une imposition des mains tout de suite après celle de l'ordination.
+- 22 : rien ne disait pourquoi cette leçon est rangée sous « apostolique ».
+- 23 : « propose un autre verbe. Il s'appelle… » (le verbe ou l'homme ?).
+- Des mots clés définis que la leçon n'employait pas.
+
+### Corrigé
+- **Découpage** : 14 et 15 réunies, quatre exercices, l'encadré « Vérifiez » qui répétait le Japon retiré. Autres paires pesées : 12 et 13 (même erreur, mais plus de 2 000 mots et une vraie seconde question, punir) ; 4 et 5, 16 et 17, 18 et 19, 20 et 21 (deux questions chacune). Titre de 13 : « Les purs, mille ans plus tard ».
+- **Remis, perdu en route** : le degré d'autorité des trois sens d'« apostolique » (18) ; le lien entre la promesse et l'apostolicité (22) ; « Corps mystique » dans la phrase de Pie XII, correction acquise d'`ancrage` (23) ; Tromp disant que « subsiste » ne vaut que d'une seule Église (23, diagramme) ; « encourt » l'excommunication (8) ; l'hérésie et le schisme à côté de l'abandon de la foi (11).
+- **Mots clés** désormais employés dans leur leçon : voie des notes, Magistère, vocation universelle, crise arienne, Église universelle, assumer, Écriture seule, ministère, Congrégation pour la doctrine de la foi, Églises orientales anciennes, œcuménisme spirituel.
+- Phrases hachées liées en 4, 9, 10, 12, 14, 19 et 26 (passe humaniser sur l'ensemble).
+
+### Points « À relire de près », tranchés
+- **Cas imaginés** : tous annoncés comme tels ; aucun fait prêté à une personne réelle. Gardés.
+- **Doctrine** : communion des autres chrétiens (7), nécessité de l'Église et ignorance sans faute (9 et 25), « Église pécheresse » et abus (11), « subsiste » (23), ordinations anglicanes (21), « communautés ecclésiales » (24) : conformes à l'ancienne version et au diagramme, conditions comprises.
+- **Histoire** : retrouvés dans les cours 55 : 1857 et 1864, Victor et Irénée, Marcion, 1801, 1054, Adrien VI, Dèce, Carthage vers 311, 1208 et Montségur, le 12 mars 2000, les deux inscriptions du Temple, l'araméen et le grec, Vincentius, le Japon, Cyrille et Méthode, les rites chinois, la liste d'Irénée, Marbourg, 1949, Gabriella, Nicée en 2025. Dans d'autres cours : l'année 601 (101/07), le regret de 1999 pour Hus (30/14).
+- **Sources** : je n'ai pas lu les cours 55 d'un bout à l'autre ; j'y ai cherché les faits nouveaux un à un, et lu les passages autour. L'ancienne version et le diagramme ont été comparés presque en entier.
+
+### Longueur
+Corps : 19 725 mots avant, environ 26 500 après (x 1,34). Au-dessous du double, à raison : la version de départ était déjà très longue, et je n'ai pas trouvé d'idée qui manque encore de place.
+
+### Erreurs dans le cours ou le diagramme
+Aucune nouvelle. Celle du cours 55/03 sur la contrainte contre les donatistes est déjà notée dans `ancrage/55-les-notes-de-l-eglise.md` ; l'initiation ne la reprend pas.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : chacune part d'une personne ou d'une scène et y revient. Restent plus difficiles : la **23** (« subsiste dans »), parce que tout y tient au choix d'un verbe ; la **14**, longue, avec six étapes, dont on retiendra surtout la première moitié et la Pentecôte ; et la **4**, où il faut suivre l'objection des réformateurs, puis deux réponses. Vingt-six leçons restent beaucoup ; l'introduction les range en six groupes que l'on suit bien.
