@@ -76,3 +76,58 @@ VÉRIFICATION PASSÉE
 
 ## Erreurs trouvées
 Aucune nouvelle, ni dans les cours ni dans le diagramme. Celles que je connaissais sont dans `erreurs-51-l-esprit-dans-l-histoire-du-salut.md`.
+
+## Relecture
+Relue d'abord sans aucune source, puis comparée à l'ancienne version, au diagramme et aux cours. J'ai lu dans les cours 51/02, 05 et 10 le corps des leçons que l'auteur disait n'avoir pas lues (symboles, Pentecôte, âme de l'Église, encycliques, hymne, épiclèse), et dans 51/01, 03 et 04 les passages qui portent les points délicats. Je n'ai pas relu les exercices des cours, ni 1.10, ni 3.9 en dehors du plan. Samson et David ont été relus dans la Chérubin (Juges 13 à 16 ; 1 Samuel 10, 11 et 16).
+
+### Ma redite de chaque leçon
+1. Le nom de l'Esprit veut dire souffle : on ne le voit pas, on le connaît à ce qu'il fait. À Antioche, il dit « je », il appelle deux hommes : il est quelqu'un. En 381, un concile répond à ceux qui en faisaient un serviteur : il est Seigneur, il donne la vie, on l'adore.
+2. L'Esprit prête à Samson une force pour délivrer Israël, sans le rendre saint, et Samson la perd. Il quitte Saül, il demeure sur David. Après son crime, David ne supplie pas pour son trône, mais pour garder l'Esprit et recevoir un cœur pur.
+3. Moïse n'en peut plus, et Dieu partage l'Esprit avec soixante-dix anciens ; Moïse voudrait que tout le peuple le reçoive. L'Esprit fait parler les prophètes, rend habile et sage. On ne le savait pas encore quelqu'un : il fallait d'abord apprendre qu'il n'y a qu'un Dieu, puis connaître le Fils.
+4. Isaïe annonce un roi sur qui l'Esprit restera. Ézéchiel promet un cœur de chair à la place du cœur de pierre, et voit des ossements revivre. Joël promet l'Esprit à tous.
+5. Jésus est conçu de l'Esprit, qui n'est pas son père. Au Jourdain, l'Esprit montre ce qui était caché, ouvre sa mission, et vient sur lui pour nous. « Christ » veut dire oint, et son huile est l'Esprit.
+6. L'Esprit mène Jésus au désert, où il tient là où Israël et Adam étaient tombés. Il délivre un homme : un plus fort est entré chez Satan. Le péché sans pardon est celui qui refuse le pardon ; qui s'en inquiète ne l'a pas commis.
+7. L'Esprit n'était « pas encore » donné à tous, parce qu'il doit venir par Jésus mort et ressuscité. Il est un autre défenseur, qui rend Jésus présent au-dedans et fait comprendre ses paroles. Il montre le péché comme un médecin nomme la maladie.
+8. Sur la croix, l'Esprit est le feu d'amour de l'offrande. Le soir de Pâques, Jésus souffle sur les siens et leur donne vraiment l'Esprit, avec le pardon. Il l'a reçu comme homme et répandu comme Dieu.
+9. « Enverrai » a une date, « procède » n'en a pas. L'Esprit vient du Père et du Fils comme d'une seule source, et les orthodoxes contestent l'ajout. Il vient comme l'amour, et l'amour est ce qu'on donne d'abord : il est le Don.
+10. Vent, langues de feu, une foule qui comprend, Pierre qui explique par Joël, trois mille baptisés. On y a relu Babel et le Sinaï. À Pâques, l'Esprit est donné pour pardonner ; ce jour-là, pour témoigner.
+11. La foule reste unie parce qu'elle a reçu un même Esprit. L'Église est fondée par Jésus, née de la croix, montrée à la Pentecôte. La fête clôt cinquante jours, et le cierge va près des fonts.
+12. En Samarie, le baptême puis les mains des Apôtres ; chez Corneille, l'Esprit avant l'eau ; à Éphèse, des hommes qui en étaient restés à Jean. Chaque fois un obstacle tombe, et l'on arrive au baptême. Les langues ne sont pas promises à tous.
+13. L'Esprit n'a pas de visage, alors on le montre par ce qu'il fait. Les images se corrigent. Une figure annonce, une venue visible montre, un sacrement donne ; trois sacrements laissent une marque.
+14. L'Esprit habite le baptisé comme un temple. Il en fait un fils, par grâce et non par nature, et lui donne le mot de Jésus, *Abba*. C'est un acompte : la vie éternelle a commencé, le corps attend.
+15. L'Esprit fait dans l'Église ce que l'âme fait dans un corps, sans en être un morceau. À Jérusalem, on débat, on décide, et l'Esprit agit par ces hommes. Il garde la foi et l'unité, malgré les fautes, et il agit aussi hors des limites visibles.
+16. Que Judas baptise, c'est le Christ qui baptise. L'Esprit ouvre le cœur de Lydie. Celui qui a inspiré la Bible la fait comprendre dans l'Église.
+17. Le prêtre appelle l'Esprit sur le pain, puis sur les gens. La parole et le souffle agissent ensemble, comme au premier jour. Deux chants permettent à chacun de l'appeler.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : la mort et la résurrection de Jésus étaient nommées sans un mot d'explication, alors que les leçons 4, 6 et 7 s'en servent avant que la 8 les raconte. Deux phrases le disent.
+- 2 : on ne savait pas quel était le « secret » de Samson, ni pourquoi on lui rase la tête (Juges 16:17). « On n'avait encore jamais lu cela » s'accordait mal avec la leçon 3, où l'Esprit est sur Moïse ; la phrase ne parle plus que des juges et de Saül.
+- 3 : « des dieux par dizaines » était forcé ; « beaucoup de dieux », comme le cours.
+- 4 : « il ne le quittera pas, comme Saül » se lisait à l'envers.
+- 5 : « le péché du premier homme » arrivait une leçon avant Adam ; il est dit en une phrase. « Qui devient homme en elle » pouvait désigner l'Église : « en Marie ». « Le Fils dans l'homme qui sort de l'eau » semblait faire deux personnes : « le Fils en Jésus, qui sort de l'eau ».
+- 6 : « en évitant la croix » reçoit son explication. Le paragraphe sur les six péchés contre l'Esprit est retiré : il n'en nommait que deux, et séparait celui qui a peur de la réponse qui le rassure. « Une bonne nouvelle » devient « un bon signe ».
+- 8 : phrase boiteuse autour du feu d'Élie.
+- 9 : l'exemple d'envoi était la Pentecôte, que l'on ne raconte qu'à la leçon 10 ; c'est maintenant le soir de Pâques. « Engendrer » n'était pas expliqué.
+- 10 : les trois mille, « premiers fruits », étaient donnés comme un fait. Le cours en fait une lecture (51/05, encadré après « Trois mille »).
+- 11 : l'Évangile du soir de Pâques est « proposé chaque année » le jour de la Pentecôte ; il n'est le seul prévu que pour l'une des trois années (51/05, leçon 7).
+- 13 : le tableau disait que le Père avait marqué son Fils de son sceau, sans dire d'où cela vient ; c'est une parole de Jésus (Jean 6:27).
+- 16 : on ne savait pas de quoi ces évêques étaient accusés. La persécution et les livres livrés sont dits (cours 26/06, « La Grande Persécution et les traditeurs »). Augustin répond près d'un siècle après : c'est précisé. Une phrase d'ouverture était incorrecte.
+- 17 : « communier » n'était pas expliqué. « Jésus ne se rend pas présent sur l'autel pour y rester » pouvait faire croire que sa présence cesse après la messe : « ne se rend pas seulement présent ».
+- 14, 15 : deux phrases déliées. Humaniser passée sur l'ensemble : presque rien à reprendre.
+
+### Points « À relire de près », tranchés
+- Images de la main de l'auteur : toutes gardées. Elles se reconnaissent comme telles, et aucune n'est prêtée à un Père. Le geste du prêtre est celui du cours (51/10, leçon 9).
+- *Filioque* : conforme au cours 51/01, leçon 5. Les deux reproches des orthodoxes sont dits loyalement, et ce qui est de foi est distingué de l'explication par l'Amour (51/01, leçon 8).
+- « Par l'Esprit éternel », blasphème contre l'Esprit, « mauvais esprit venu du Seigneur » : conformes au cours 51/04 (leçons 7 et 10) et 51/03 (leçon 3), avec leurs réserves.
+- Membre coupé, chrétiens nés ailleurs, infaillibilité, sens de la foi : conformes au cours 51/10, leçons 1 et 2.
+- Prêtre indigne : ton juste, la parole aux personnes blessées est gardée.
+- Ordre changé : rien, avant la leçon 13, n'a besoin des symboles, et rien, avant la 9, n'a besoin de la procession.
+
+### Découpage et mesure
+Dix-sept leçons gardées. J'ai pesé trois réunions : 7 et 8 (la promesse et le don), 10 et 11 (la Pentecôte et l'Église), 16 et 17. Chacune ferait une leçon d'environ 2 000 à 2 300 mots portant deux vraies questions. L'introduction range les leçons en étapes, et le sommaire se lit comme une histoire. Une fois et demie l'ancienne (21 048 mots) : je n'ai pas trouvé de trou qui demande davantage. Les longueurs données plus haut datent d'avant la relecture.
+
+### Erreurs dans les cours ou le diagramme
+Aucune nouvelle dans ce que j'ai lu.
+
+### Jugement
+Un débutant peut redire seize leçons sur dix-sept après une lecture. La 9 (D'où vient l'Esprit ?) reste la plus difficile : on retient l'envoi, la source unique et le Don, mais « Connaître et aimer » demande une seconde lecture. La 13 est dense, à cause de ses huit symboles ; elle tient parce que presque toutes les scènes sont déjà connues. Je n'ai rien à soumettre à Emmanuel.
