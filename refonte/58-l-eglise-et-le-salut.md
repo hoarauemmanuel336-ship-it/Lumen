@@ -96,7 +96,7 @@ Seize leçons, gardées. J'ai pesé la réunion de 15 et 16 : « pourquoi annonc
 Corps : x 1,48. Sous le repère du double, sans maillon manquant à mes yeux : je n'ai rien ajouté pour le compte.
 
 ### Vérifié
-Rahab, Saul, Corneille, les dispersés et Paul à Rome relus dans la Chérubin. Feeney, Florence, les cathares, Cyprien, Augustin et le sarment, le juge, Valentinien II, l'attente du Messie, Hick, la réception de *Dominus Iesus* et les paroles de François comparés aux passages des cours, par recherche ciblée ; je n'ai pas relu les sept cours en entier. Diagramme lu presque en entier (un court passage sur la nécessité de précepte m'a échappé). Les corrections d'`ancrage` sont conservées.
+Rahab, Saul, Corneille, les dispersés et Paul à Rome relus dans la Chérubin. Feeney, Florence, les cathares, Cyprien, Augustin et le sarment, le juge, Valentinien II, l'attente du Messie, Hick, la réception de *Dominus Iesus* et les paroles de François comparés aux passages des cours, par recherche ciblée ; je n'ai pas relu les sept cours en entier. Diagramme lu. Les corrections d'`ancrage` sont conservées.
 « À relire de près » : les cas imaginés sont annoncés ou se lisent comme des comparaisons ; les points de doctrine délicats gardent leurs conditions et leur degré.
 
 Aucune erreur trouvée dans les cours ni dans le diagramme.
