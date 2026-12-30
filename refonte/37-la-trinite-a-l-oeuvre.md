@@ -43,3 +43,47 @@ Corps : 8 534 mots avant, environ 15 990 après (x 1,87). Leçons : 6 avant, 12 
 
 ## Erreurs trouvées
 Aucune nouvelle. Les trois erreurs de `erreurs-37-la-trinite-a-l-oeuvre.md` sont déjà corrigées dans les textes lus.
+
+## Relecture
+### Ma redite, leçon par leçon
+1. À Nazareth puis à la Pentecôte, les Trois se montrent ensemble : on connaît Dieu à ce qu'il fait, comme un collègue. Israël devait d'abord savoir que Dieu est un seul. On peut regarder le même Dieu en lui-même, ou dans ce qu'il fait pour nous.
+2. Dieu n'était pas seul, car le Père aimait déjà le Fils dans l'Esprit ; il a créé pour donner. Rahner a raison : c'est Dieu lui-même que l'on rencontre dans l'histoire, mais il s'y donne librement. La Croix montre son amour et ne le fait pas naître ; et la Trinité n'est pas une affaire de spécialistes.
+3. Le Fils envoyé ne change pas de lieu, ne s'éloigne pas de son Père et ne lui est pas inférieur : il vient du Père, et il devient présent autrement. On est envoyé par celui dont on vient, donc le Père ne l'est jamais. L'Esprit est envoyé par les deux, et l'Église catholique y voit le signe qu'il procède des deux.
+4. La colombe montre celui qui donnera l'Esprit, le souffle le donne aux Apôtres, le vent et le feu le montrent à tous. Ces signes passent, alors que Jésus est le Fils lui-même. L'Esprit et le Fils viennent aussi sans bruit dans un enfant baptisé, et l'Église est envoyée à son tour.
+5. Le Père a ressuscité Jésus et Jésus s'est relevé, car les Trois n'ont qu'une puissance et qu'une action. On ne peut donc pas compter trois dieux. On attribue la création au Père ou la sainteté à l'Esprit pour les faire mieux connaître, sans rien réserver à l'un d'eux.
+6. Trois amies cousent un manteau, une seule le porte : les Trois ont fait l'Incarnation, le Fils seul est homme. L'Esprit n'est pas le père de Jésus. Le Fils seul a souffert, et les Trois nous sauvent.
+7. Dieu a demeuré dans une tente, un Temple, le corps de Jésus, puis en ceux qui l'aiment. Il est partout comme créateur, et chez quelques-uns comme un ami. Le péché mortel fait perdre cette présence, et prier, c'est la rejoindre.
+8. Dieu se donne lui-même et il nous change, comme le feu chauffe le fer. Puisque le Fils et l'Esprit donnent la vie de Dieu, ils sont Dieu. Le fer reste du fer : l'homme reste une créature.
+9. Autrefois on était plongé trois fois, après trois « Je crois ». Le baptisé meurt au péché avec le Christ, il appartient aux Trois, il devient fils dans le Fils. Tout homme est enfant de Dieu par création ; le baptême l'adopte.
+10. La prière remonte le chemin des dons : dans l'Esprit, par le Fils, vers le Père. On peut aussi parler à Jésus ou à l'Esprit. Cela s'entend dans la collecte, la prière eucharistique, le signe de la croix et le Gloire au Père.
+11. On est fils d'abord, on apprend ensuite à vivre en fils, conduit du dedans par l'Esprit. L'Église reçoit son unité des Trois et doit la garder en se réconciliant. Elle ressemble à la Trinité, de loin.
+12. Le but de tout est d'entrer dans la vie de Dieu, sans s'y dissoudre et sans rester voisin. Moïse n'a vu Dieu que de dos ; les élus le voient face à face, parce que Dieu les en rend capables. On ne s'ennuie pas, on n'en fait pas le tour, et l'on reste soi.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **Leçon 3, erreur de fond** : la vie humaine du Fils y commençait « à Noël ». Elle a commencé à sa conception, à Nazareth (cours 37/02, lignes 297, 344 et 370). La question, le titre de la partie et le passage disent maintenant « quand il s'est fait homme », et Noël vient neuf mois plus tard. La comparaison disait aussi « hier à Paris », ville dont on n'avait pas parlé : « hier au bureau ».
+- Leçon 1 : la parole des ariens sur Lazare est donnée « en substance » ; la scène, hachée, est liée.
+- Leçon 2 : « la faute des hommes » n'était pas expliquée ; Rahner est présenté comme théologien.
+- Leçon 4 : le reniement de Pierre arrivait sans dire quand (la nuit de l'arrestation) ; « toute la ville » devient « une foule venue de partout » ; Abraham est présenté.
+- Leçon 5 : « un homme embarrassé » était un sentiment ajouté ; le cours dit « un correspondant ».
+- Leçon 7 : phrase ambiguë sur « l'ennui, avec les gens que nous aimons » ; « exprès » retiré (motif prêté à saint Jean).
+- Leçon 8 : le musicien qui accorde le piano restait sans application ; une phrase la donne.
+- Leçon 9 : l'encadré « Attention » dit maintenant la méprise avant de la corriger. L'adoption, œuvre des Trois (le Père adopte, le Fils modèle, l'Esprit sceau), que montraient l'ancienne version et le diagramme, avait disparu sans être signalée : elle est remise.
+- Leçon 10 : le chant à Jésus (le Gloria) vient juste avant la collecte, et non « dix minutes plus tôt » ; « au Père, son Père » était ambigu.
+- Leçon 11 : le petit garçon qui suit son père semblait une image de Jésus ; c'est la ressemblance du fils et du père qui est de lui.
+- Leçon 12 : « a osé le demander » ne disait pas quoi.
+- Bilan, troisième exercice : il s'appuie sur la leçon 7 (Dieu habite en nous), et non sur la 8.
+- Skill humaniser ouverte et passée sur l'ensemble : quelques liaisons seulement.
+
+### « À relire de près », tranché
+- Images du professeur : gardées, aucune n'est attribuée à un auteur. Le pianiste, le piano à accorder, les volets, le collègue, le savant et la femme simple viennent des cours.
+- Péché originel (9) : juste et utile, gardé. Miroirs de métal (12) : gardés.
+- *Filioque*, rédemption, « rien n'a changé en Dieu », relations propres : conformes au cours et au diagramme, avec leurs conditions.
+- Le découpage en douze leçons reste. Elles vont par paires, annoncées dans l'introduction, et chacune porte une vraie question. Réunir la 7 et la 8 aurait donné une leçon de près de 2 500 mots.
+
+Vérifié par recherche dans les cours sur les faits nouveaux, avec lecture du diagramme et des passages bibliques en cause ; les cinq cours n'ont pas été relus en entier.
+
+### Erreurs du cours ou du diagramme
+Aucune trouvée.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus exigeantes restent la 2 (la phrase de Rahner et sa seconde moitié), la 5 (l'appropriation) et la fin de la 3 (le *Filioque*) : elles demandent une lecture lente, mais aucun maillon n'y manque. La 1 est la plus longue ; ses deux récits la portent.
