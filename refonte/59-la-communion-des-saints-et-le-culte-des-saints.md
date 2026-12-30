@@ -63,3 +63,48 @@ Corps : 10 125 mots avant, environ 19 300 après (x 1,91). Leçons : 9 avant, 16
 
 ## Erreurs trouvées
 Aucune relevée dans le diagramme ni dans les passages des cours que j'ai lus. Je n'ai pas lu les cours 59 en entier.
+
+## Relecture
+
+### Ma redite de chaque leçon
+1. Les saints du Credo sont tous ceux qui sont au Christ, même les Corinthiens qui se disputent. L'Église est une seule sur la terre, au purgatoire et au ciel, parce que la charité ne meurt pas. On pleure donc ses morts en espérant, sans affirmer qu'ils sont déjà au ciel.
+2. Les chrétiens partagent cinq biens, et Ananie montre que le partage des biens matériels était libre. Le bien et le mal cachés touchent tout le corps, comme on le voit avec Thérèse. On peut offrir la souffrance que l'on n'a pas choisie, sans la chercher ni refuser les soins.
+3. Judas Maccabée fait offrir un sacrifice pour ses soldats, et Monique ne demande que l'autel. Il est de foi que notre prière aide ceux qui se purifient. Elle ne change pas le jugement et ne s'achète pas.
+4. En 1517, on vendait bel et bien les indulgences, et l'Église y a mis fin tard. Après le pardon, il reste à réparer et à guérir, comme pour la vitre cassée. L'indulgence aide à cette guérison, avec le bien du Christ et des saints.
+5. Honorer, c'est reconnaître une grandeur, et Dieu n'est pas sur la même échelle que ses créatures. On l'adore, on vénère les saints, et Marie plus que tous. Un geste se juge à ce qu'il veut dire, mais le sacrifice n'est que pour Dieu.
+6. Fauste disait que les martyrs avaient remplacé les idoles ; Augustin répond que l'autel est au Dieu du martyr. On prie librement chez soi un mort tenu pour saint, mais la messe en son honneur attend l'Église. L'honneur rendu au saint va jusqu'à Dieu.
+7. Dieu veut que l'on prie les uns pour les autres, comme Moïse sur la brèche. Invoquer un saint, c'est demander cela à un ami du ciel. Le Christ seul nous a réconciliés avec Dieu, et c'est pour cela même que Paul demande de prier pour tous.
+8. Jérémie, mort, prie pour son peuple, et les pèlerins de Rome écrivaient à Pierre et à Paul. Qohélet parle de la vie sous le soleil ; Jésus dit que tous vivent pour Dieu. Les saints connaissent nos prières, sans doute parce qu'ils les voient en Dieu.
+9. Saül a voulu arracher un secret à un mort ; prier un saint, c'est se tourner vers Dieu avec un frère. Un patron est un ami, sans guichet réservé. La superstition attend un effet automatique ; les saints, eux, aiment encore.
+10. Le pape déclare un saint comme la mairie déclare une naissance. Les fidèles et les évêques jugeaient d'abord, puis Rome, à cause des abus. On est sûr que le saint est au ciel, non que tout ce qu'il a dit était juste.
+11. Carlo passe par quatre titres, une enquête et deux miracles. L'Église cherche un amour qui tient, sans prodiges ni perfection. On peut aussi être martyr, ou donner sa vie comme Kolbe.
+12. Le commandement vise l'idole, puisque Dieu commande les chérubins et le serpent. Le serpent est détruit quand on s'arrête à lui. Depuis que Dieu a pris un visage, on peut le peindre.
+13. L'empereur enferme le peintre dans un piège ; Théodore répond qu'un portrait montre quelqu'un. Nicée II dit que l'honneur passe à la personne et que l'eucharistie n'est pas une image. Les réformés vident les églises, Trente corrige les abus et garde les images.
+14. On garde la montre d'un mort, et son corps était bien plus lui-même. Dieu a agi par les os d'Élisée et les linges de Paul, mais personne ne le commande. L'honneur vient des tombes des martyrs, et l'on corrige les abus sans tout supprimer.
+15. Luther fuyait un Christ redouté, puis a voulu lui rendre toute la confiance. Calvin n'admet dans le culte que ce que Dieu commande. On accorde qu'aucun verset ne prie un saint, et l'on répond que la Bible dit tout ce dont cette prière découle.
+16. À Lourdes, l'ami parle d'idolâtrie, puis des abus, puis de la gloire volée. On répond par ce que dit la foule, par Paul à Corinthe, par le maître et son élève. Une dévotion est juste quand elle conduit au Christ.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 1 : les noms que Vatican II préfère (pèlerinage, purification, gloire), perdus, sont remis.
+- Leçon 3 : « qui juge souvent durement ses personnages », ajout sans source, retiré ; la prière pour les morts attestée « en Italie » n'était pas dans le cours, qui donne l'Asie Mineure, l'Afrique et Jérusalem ; les amulettes dites plus simplement.
+- Leçon 4 : passage lourd vers « Portez les fardeaux » ; « intentions du pape » expliqué.
+- Leçon 5 : sainte Rita n'était présentée nulle part (Vatican News : née vers 1371, morte en 1447, épouse, mère, puis moniale augustine).
+- Leçon 6 : le livre de Fauste était daté « vers l'an 400 », qui est la date de la réponse d'Augustin (cours 59/02, l. 507). Devenu « à la fin du IVe siècle », l'essentiel aussi. Jean 12:26, enseigné par l'ancienne et par le diagramme, est remis.
+- Leçon 8 : saint Antoine, les adventistes et les Témoins de Jéhovah sont présentés ; Judas Maccabée y est présenté sans renvoi.
+- Leçon 9 : phrase obscure sur Samuel récrite ; la « dame de Lyon » venait de la leçon d'avant ; une phrase qui répétait le tableau retirée.
+- Leçon 10 : « aucun pape n'a canonisé personne » était trop affirmé ; la réserve « en général » sur la béatification est remise.
+- Leçon 11 : durées justes (Carlo meurt le 12 octobre 2006 : plus de six ans avant 2013, près de dix-neuf avant septembre 2025) ; le titre de vénérable vaut aussi pour l'offrande de la vie.
+- Leçon 12 : l'encadré sur la manière de compter les commandements commence par la méprise et s'enchaîne mieux.
+- Leçon 13 : le lecteur voyait un concile en contredire un autre. On dit maintenant pourquoi celui de 754 n'a pas été reçu (ni pape ni patriarches), et que le pape était représenté en 787.
+- Leçon 14 : les Actes sont nommés ; Smyrne se raconte sans renvoi.
+- Skill humaniser passée sur l'ensemble : très peu à reprendre, la prose était déjà naturelle.
+
+### Points tranchés
+- Seize leçons gardées. Les voisines (5 et 6, 10 et 11, 12 et 13, 15 et 16) répondent chacune à une vraie question ; réunies, elles feraient des leçons d'environ 2 400 mots. L'introduction les groupe déjà pour le lecteur.
+- Intercession des défunts du purgatoire, connaissance des prières, note de 1998, Kolbe, indulgences, mérite : conformes aux cours 59 et 105, avec leurs degrés d'autorité.
+- Fond d'or des icônes : il est dans le diagramme et dans l'ancienne version. Gardé.
+- Les cas imaginés s'annoncent comme tels.
+
+### Jugement
+Un débutant peut redire les seize leçons. Les plus exigeantes sont la 4 (peine temporelle et trésor de l'Église) et la 13 (le piège du peintre) : elles se suivent, mais demandent une lecture attentive.
+Aucune erreur trouvée dans le cours ni dans le diagramme aux passages contrôlés ; les cours n'ont pas été relus en entier.
