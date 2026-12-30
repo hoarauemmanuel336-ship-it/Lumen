@@ -63,3 +63,44 @@ Vérifié par l'outil : les versets, contre la Chérubin. Repris du cours ou de 
 
 ## Erreurs trouvées
 Aucune relevée dans le cours ni dans le diagramme.
+
+## Relecture
+### Redite de chaque leçon, sans la regarder
+1. Une alliance lie deux personnes par une parole et un signe, et « Testament » veut dire cela. Dieu s'est lié à tous les vivants après le déluge, puis à Abraham, vieux et sans enfant, en passant seul entre les animaux partagés. Abraham s'est appuyé sur sa parole : c'est la foi, et elle est venue avant la circoncision, que le baptême accomplit.
+2. Dieu sort Israël d'Égypte sans rien lui demander, puis lui propose une Alliance dans la forme d'un traité. La Loi apprend à vivre libre, et le même sang touche l'autel et le peuple. Le veau d'or rompt tout, Dieu pardonne, et chaque génération doit choisir à son tour.
+3. David veut bâtir une maison à Dieu, et Dieu lui promet une maison vivante, un trône pour toujours. Jérusalem tombe en 587, mais Dieu ne ment pas : on attend un autre fils de David. Toutes ces Alliances sont des étapes, comme on apprend à lire.
+4. Osée reprend la femme qui le trompe, et Dieu aime ainsi son peuple. Jérémie et Ézéchiel annoncent la même Loi, écrite sur le cœur, avec le pardon et l'Esprit. Au dernier repas, Jésus offre la vie qu'il livre le lendemain, et la messe la rend présente.
+5. Dieu en choisit un seul pour atteindre tous les autres, par amour et sans mérite. L'histoire se resserre jusqu'au Christ, puis s'élargit, comme un sablier. Jonas voulait garder la bonté de Dieu pour les siens ; être choisi, c'est être envoyé.
+6. Les chrétiens venus des nations sont greffés sur l'olivier d'Israël, qui n'a pas été arraché. Dieu ne reprend pas ses dons, et l'ancienne Alliance n'a jamais été révoquée. Il n'y a pourtant pas deux chemins : le Christ est le Sauveur de tous.
+7. « Christ » veut dire « oint », comme David sur qui Samuel versa l'huile. Les psaumes et les prophètes attendaient un roi plus grand que tous les rois de Jérusalem. Jésus est ce roi, humble sur son ânon, et il est Fils de Dieu par nature.
+8. On attendait un vainqueur, et Jésus annonce à Pierre qu'il va souffrir. Il prend la place du Serviteur innocent et le nom du Fils de l'homme de Daniel. Son cri sur la croix est le début d'un psaume qui finit en louange : sa détresse est réelle, il ne désespère pas.
+9. Isaïe donnait un signe à un roi effrayé, et Dieu y avait mis davantage. Les disciples ont compris après Pâques, sur la route d'Emmaüs. C'est un signe sérieux, qui ne force personne, et la lecture juive est possible.
+10. Le Royaume est d'abord Dieu qui règne. Jésus dit qu'il s'est approché, puis demande de se retourner. Ses histoires de graines le racontent, ses guérisons le montrent.
+11. Le Royaume est là comme une plante en germe, et l'on attend la moisson. « Que ton règne vienne » demande le retour du Christ et engage à faire sa volonté. L'Église en est le commencement ; il n'est ni un programme politique, ni une affaire privée.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « L'un d'eux, Abram » semblait désigner un peuple ; « loin à l'est » est devenu la Mésopotamie, au-delà de l'Euphrate (Josué 24:2, Genèse 12:4).
+- 2 : Jacob revenait sans qu'on reconnaisse l'homme au tas de pierres ; les « anciens » n'étaient pas présentés. « On ne connaît pas de traité de ce temps qui commence ainsi » retiré : le cours dit seulement que le prologue raconte une libération et non une conquête (21/01.txt, l. 212).
+- 3 : les douze tribus n'étaient pas expliquées ; rien ne disait que les Juifs sont le peuple d'Israël ; « cet homme » semblait viser celui qui a cessé de croire. « Oracle de Natan » était un mot clé absent de la leçon, et l'Alliance-promesse n'y était pas rappelée : les deux y sont.
+- 4 : les Évangiles arrivaient sans être présentés ; « un repas de noces » tombait sans qu'on sache de qui ; « L'Alliance est maintenant quelqu'un » était une formule obscure.
+- 5 : Isaïe 49:6 (la lumière des nations), que portent le diagramme et l'ancienne version, était perdu et n'était pas noté ; il revient après Jonas.
+- 6 : « figure », dans la définition d'accomplissement, n'est expliqué qu'à la leçon 9 : remplacé par « rite ». « Paganisme » expliqué.
+- 7 : « de graves ennuis » était annoncé sans suite. L'onction de Jésus semblait commencer à Nazareth : il la possède dès sa conception, et le baptême la manifeste (21/02.txt, l. 152 ; Catéchisme n. 438, 486, 536). Hérode présenté. « Il a toujours voyagé à pied » adouci. Le mot clé « Rejeton de Jessé » ne paraissait pas dans la leçon : « Souche de Jessé ».
+- 8 : la Transfiguration était racontée une seconde fois (leçon 5) : elle est rappelée, avec un prérequis. « Il priait pour ceux qui le tuaient » et « enterré avec les criminels » dépassaient le poème : ramenés à Isaïe 53:9 et 53:12. « Ces mots ne sont pas de lui » pouvait se comprendre de travers. « Moi », « lui » restait sans réponse. Le juste souffrant est nommé dans le texte.
+- 9 : le puzzle montrait un agneau dont l'initiation n'a jamais parlé : c'est l'ânon. Phrase obscure sur le portrait et son modèle retirée.
+- 10 : Jésus « quittait le désert » sans y être allé. L'objectif parlait d'une « première phrase », la leçon de quatre petites phrases.
+- 11 : l'encadré sur l'erreur prêtée à Jésus tenait deux paragraphes serrés : c'est une partie, qui reprend les savants de l'ouverture.
+
+### Points « À relire de près », tranchés
+- Isaac (1) : la phrase sur les peuples voisins tient (Deutéronome 12:31, 2 Rois 3:27). Pinhas (2) : juste, avec la clé de lecture du cours ; petit-neveu de Moïse, exact (Nombres 25:11).
+- Osée 3 (4) : le texte ne nomme pas Gomer, l'identification est la plus courante, la phrase reste.
+- Ésaü, Canaan (5), le peuple juif et le document de 2015 (6), le cri (8), le signe pour Achaz et la Commission de 2001 (9), la maladie (10), le Fils soumis au Père (11) : conformes à l'ancienne version vérifiée et au cours, conditions et degrés d'autorité gardés.
+- L'exil d'une cinquantaine d'années est dans le cours (21/04.txt, l. 959). « Près de mille kilomètres » : ordre de grandeur juste. La fête du don de la Loi (Chavouot) : juste.
+- Découpage : onze leçons gardées. La maison de David et les deux leçons du Royaume portent chacune une vraie question.
+
+### Erreurs dans le cours ou le diagramme
+Aucune relevée dans les passages consultés. Les cours n'ont pas été relus en entier : j'ai ouvert les passages qui portent les faits nouveaux.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux restent plus exigeantes : la 8, qui réunit beaucoup de textes (le fil de Pierre à la croix la tient), et la 6, à cause de Romains 11 et de l'équilibre entre les deux erreurs. La 1 est la plus longue, mais elle se raconte d'un trait.
+Longueur finale : environ 19 900 mots, x 1,58. Rien ne manque qui justifierait d'allonger.
