@@ -61,3 +61,56 @@ Introduction récrite (groupes de leçons), numéros du bilan accordés. Au bila
 
 ## Erreurs trouvées
 Aucune, ni dans les leçons de cours lues, ni dans le diagramme.
+
+## Relecture
+**Ma redite, leçon par leçon, après la première lecture sans source**
+1. La pianiste est plus libre grâce à ce qu'elle a répété, le fumeur l'est moins. Savoir le bien ne suffit pas : saint Paul le voit et ne le fait pas. On devient juste en faisant des actes justes, d'abord avec peine, comme l'enfant qui rend la monnaie.
+2. Au bord de l'eau, le lâche et le téméraire manquent tous deux le courage. Le milieu est une crête, et non une moyenne ; il dépend des personnes, et le meurtre n'en a pas. La règle retient du dehors, la vertu fait aimer ce que la règle protège.
+3. Le comptable a besoin de voir clair, de vouloir le droit, de tenir et de ne pas se laisser acheter : ce sont les quatre gonds. Les passions se gagnent peu à peu. Platon a fait la liste, la foi l'a tournée vers Dieu, et les autres vertus se rangent autour.
+4. Pascal s'est fait honnête, et aucun effort ne mène jusqu'à la vie avec Dieu. Mathieu a reçu le pouvoir, la facilité viendra des actes. Une faute grave fait perdre la charité, pas la foi ni l'honnêteté acquise, et la confession la rend.
+5. Hélène cherche, juge, puis téléphone au menuisier. La prudence n'est pas la peur du risque : elle va jusqu'à l'acte. Huit qualités l'aident.
+6. L'escroc est habile, et son but est faux. On garde l'épée du fou parce que la règle sert la justice, mais on ne fait jamais le mal. La prudence conduit les autres vertus, et un seul désir déréglé suffit à la fausser.
+7. Signer ne suffit pas si l'on m'a caché le défaut. La justice rend ce qui est déjà à l'autre : entre deux personnes, de la communauté à chacun, de chacun à tous. La loi ne crée pas tout ce qui est dû.
+8. Ne rien prendre n'est que la moitié de la justice : il faut rendre, payer, parler. Zachée donne aux pauvres et rend aux trompés. Le gardien ouvre la porte parce que la loi voulait sauver la ville.
+9. On n'est jamais quitte envers sa mère ni envers Dieu ; on rend ce que l'on peut. Le culte n'ajoute rien à Dieu et grandit l'homme. On n'invoque pas Dieu pour abandonner ses parents.
+10. Paul respecte la charge d'Ananie sans approuver l'homme. Obéir est un choix. Les sages-femmes refusent, parce que l'autorité vient de Dieu et ne peut rien commander contre lui.
+11. Neuf lépreux n'ont rien volé, et ils ont gardé le bienfait pour eux. On doit dire merci, dire vrai sans tout dire, demander justice sans haine, comme Paul à Philippes. Être aimable et généreux rend la vie humaine.
+12. Le courageux a peur et reste. Pilate savait et a cédé pour sa place ; Pierre a cédé, a pleuré et s'est relevé. Tenir est plus difficile qu'attaquer. Esther a tremblé, et elle est entrée.
+13. Étienne est tué pour sa foi, il l'accepte par amour, et il ne tue personne. Quintus court au-devant et renie, Polycarpe attend et tient. Le prix de cette mort est l'amour.
+14. Regarder ses dons fait oser, regarder sa faiblesse rend humble, et les deux sont vrais. Enterrer son talent est une faute ; viser le titre ou les regards en est une autre. Une grande dépense peut être une vertu.
+15. Jésus giflé ne se venge pas et proteste. Job crie et ne renie pas. Monique attend, Saül force ; Naaman écoute, l'obstiné n'écoute pas. Personne ne doit rester sous les coups.
+16. À Cana, le plaisir est un don. Quatre étudiants : la paix, la lutte, la chute, l'habitude approuvée. Sentir n'est pas consentir. Il y a une bonne honte et une fausse.
+17. Ésaü donne beaucoup pour très peu. On mange, on boit, on aime avec mesure ; le jeûne sert à prier et à partager. La maladie n'est pas une faute, et la chasteté est aussi pour les époux.
+18. Jésus au Temple est en colère et maître de lui. Punir a une mesure. L'humble dit vrai sur ses dons et sait de qui il les tient ; l'orgueilleux ne veut rien devoir à personne.
+19. L'arc toujours tendu casse. Il y a une mesure pour jouer, pour apprendre et pour se tenir, et la question est chaque fois : pourquoi est-ce que je le fais ?
+20. Pierre ramait, le vent est venu. Quatre dons achèvent les quatre vertus ; la crainte de Dieu est celle d'un fils. Au bout, il n'y a qu'un amour.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- Leçon 1 : le sens ancien du mot « vertu » (*virtus*, *aretê*), par où commence le diagramme et que donnait l'ancienne version, avait disparu : remis en deux phrases.
+- Leçon 3 : le Catéchisme parle de « vertus humaines » (diagramme et ancienne version) : remis.
+- Leçon 7, « Vérifiez » sur le combat à mort : la réponse s'appuyait sur une règle que la leçon n'avait pas dite (on ne fait pas tort à qui consent). Elle la présente maintenant, par l'exemple du vélo donné (cours 82/05.txt, « Nul ne subit l'injustice de son plein gré »).
+- Leçon 8, les trois hommes : l'homme au parapluie n'est pas en faute, et l'on ne voyait pas ce qu'il devait réparer. Il rend le parapluie dès qu'il s'aperçoit de l'erreur (82/05.txt, même leçon).
+- Leçon 8, exercice « Trois vitres cassées » : il faisait un devoir de réparer à un homme qui glisse sur le verglas sans aucune faute, ce que le cours n'enseigne pas (il parle de celui qui *détient* par erreur le bien d'un autre). Remplacé par « Trois vélos ».
+- Leçon 8, le sabbat : l'épikie ne vaut que pour les lois humaines, et l'exemple portait sur un repos voulu par Dieu, ce qui se contredisait. Deux phrases disent ce que Jésus fait : il rappelle le but de ce repos, avec autorité (82/06.txt, « Le Christ et le sabbat »).
+- Leçon 10 : « les Hébreux, le peuple dont naîtra Israël » était inexact (Exode 1:9, « le peuple des fils d'Israël ») ; le pharaon est présenté.
+- Leçon 12 : le reniement de Pierre était placé « cette même nuit » après la scène de Pilate, qui a lieu le matin. L'ordre est rétabli.
+- Leçon 16 : les quatre étudiants regardaient « des images qu'ils savent mauvaises », alors que le quatrième ne voit pas où est le problème. Les images sont maintenant nommées.
+- Leçon 16, le poirier : il était « près de notre vigne », dit Augustin (Confessions II, 4) ; corrigé. L'âge et la nuit sont bons.
+- Leçon 17 : l'exception des solennités au vendredi manquait (82/09.txt, « chaque vendredi, sauf s'il tombe un jour de solennité »).
+- Leçon 18 : on ne voyait pas pourquoi « humilité » vient de « la terre » ; la raison est remise.
+- Leçon 20 : le corrigé prêtait à Joseph un amour de Dieu que la Genèse ne dit pas à cet endroit ; retiré. « L'amour était le même » devant le tribunal est adouci, la Pentecôte ayant fait davantage que donner du courage. Une consigne d'exercice mal construite est récrite.
+- Humaniser, passée en dernier sur l'ensemble : quelques phrases seulement (leçons 9, 14, 16), le reste sonnait juste.
+
+**Les points « À relire de près »**
+- Cas imaginés : tous se lisent comme des situations ordinaires, aucun n'est donné pour un fait. Bon.
+- Esther, Quintus et Polycarpe, les trois traits du martyre, l'offrande de la vie : conformes au cours et à la Bible.
+- « Prêt à souffrir encore plutôt qu'à rendre le mal » (leçon 15) : c'est la phrase du cours, et l'encadré qui protège les victimes suit aussitôt. Bon.
+- Ivresse, dépendance, orgueil, dons nécessaires au salut : les conditions et les degrés d'autorité y sont.
+
+**Découpage.** Vingt leçons au lieu de onze. J'ai pesé deux réunions, 9 avec 10 et 18 avec 19. Je les laisse séparées : « jusqu'où obéir ? » et « un saint peut-il perdre son temps ? » sont de vraies questions, et chacune des leçons réunies aurait dépassé 2 100 mots avec six à huit notions. L'introduction range les vingt leçons par vertu, ce qui aide à embrasser le sommaire.
+
+**Rien d'important perdu** : comparée à l'ancienne version, partie par partie, et au diagramme. La mesure (environ une fois et demie) convient : rien n'est tassé, et rien n'appelait un ajout de plus.
+
+**Jugement.** Un débutant peut redire chaque leçon. Trois demandent plus d'attention que les autres : la 3, qui va des gonds aux passions, à Platon et aux annexes ; la 6, qui répond à trois questions (l'habileté, l'exception, le lien entre les vertus) ; la 11, à cause de ses cinq vertus. Le cas suivi dans chacune tient le fil.
+
+Aucune erreur trouvée dans les cours ni dans le diagramme, pour les passages contrôlés.
