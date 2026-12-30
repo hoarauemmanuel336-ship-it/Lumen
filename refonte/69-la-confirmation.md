@@ -52,7 +52,7 @@ Introduction récrite, bilan renuméroté sur les leçons nouvelles.
 
 **Cas imaginés** : les deux amis (1), Nadia (8), la jeune fille timide (10), la famille aux deux fils (12), Clara, Hugo et Rémi (14). Repris du cours ou inspirés de lui : le pasteur d'Alsace (4), le garçon au front brillant (5), Camille, sa grand-mère et le retardataire (6), les parents et l'adolescente (9), l'infirmière et le chef d'entreprise (10), la femme de trente-quatre ans (11), la mourante (12), Théo, la femme de soixante ans et Marc (13), le garçon et sa cousine (15), Inès et Paul, la fillette de Champagne (16).
 
-**Comparaisons de ma main** : la pièce de monnaie dans la boue et la graine sans eau (11), l'ami qui sonne à la porte (9), la rivière et sa source (12). Viennent du cours : le père et l'héritage (4), la maison sans toit (13), la lettre dans la boîte fermée (14).
+**Comparaisons de ma main** : la pièce de monnaie dans la boue et la graine sans eau (11), l'ami qui sonne à la porte (9). Viennent du cours : le père et l'héritage (4), l'eau et sa source (12), la maison sans toit (13), la lettre dans la boîte fermée (14).
 
 **Doctrine délicate** :
 - 3 : les Samaritains étaient vraiment baptisés et avaient l'Esprit ; Hébreux 6:2 est donné avec sa discussion.
