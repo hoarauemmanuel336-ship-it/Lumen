@@ -71,7 +71,7 @@ Images de ma main : la jambe cassée (2), la bouche et les langues (3), la vitre
 
 Sources hors des cours du thème 88 : la citation d'*Una caro* (leçon 7), déjà dans l'ancienne version, ne se trouve pas dans ces cours. Elle a été contrôlée le 30 décembre 2026 sur le site du Vatican (n. 5 ; approbation de Léon XIV à l'audience du 21 novembre 2025), par un outil qui lit la page et en rend compte. Le langage imagé de la Genèse (*Catéchisme*, n. 390) vient d'autres thèmes.
 
-Les cours ont été lus par leçons choisies : une quarantaine sur cent dix environ, et l'affichage en a tronqué quelques-unes. Le plan et le diagramme ont été parcourus en partie, pour vérifier que rien d'important ne manquait. Les leçons 4, 5, 7, 11, 12, 13 et 19 n'ont pas eu de seconde lecture à la suite, d'un bout à l'autre, après leur écriture : une relecture extérieure y serait utile en premier.
+Les cours ont été lus par leçons choisies : une quarantaine sur cent dix environ, et l'affichage en a tronqué quelques-unes. Le plan et le diagramme ont été parcourus en partie, pour vérifier que rien d'important ne manquait. L'initiation entière a été relue d'un bout à l'autre après l'écriture, sauf les exercices repris tels quels, déjà relus dans l'ancienne version. La phrase sur la pénitence donnée par le prêtre (leçon 12) est de connaissance générale.
 
 ## Erreurs trouvées
 Aucune relevée. Les cours et le diagramme ont servi de sources ; ils n'ont pas été contrôlés pour eux-mêmes.
