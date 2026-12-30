@@ -171,3 +171,14 @@ Source : cours 65/10.txt, l. 707.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 23 corrections relues dans leur leçon ; 8 retouchées, les autres tiennent.
+- Correction 8, voix de Marie (leçon 3) : la définition du péché originel s'était glissée au milieu, et « Dieu a ainsi préparé la mère » ne renvoyait plus à la préservation de Marie. La définition passe avant, le lien d'origine est rétabli.
+- Correction 15, Jeudi saint (leçon 6) : le lien entre le lavement des pieds et le commandement de l'amour avait disparu. Il est remis (cours 65/06, l. 302 et 312).
+- Correction 23, saint Christophe (leçon 8) : « à propos du patron des voyageurs » faisait deviner de qui l'on parlait. L'ancienne phrase revient, et « patron des voyageurs » suit le nom du saint.
+- Correction 12, Présentation (leçon 4) : passé au milieu du présent, et « le » sans nom clair ; « portent Jésus ».
+- Correction 2 (leçon 1) : « au dernier dimanche » de quoi ? « de l'année liturgique ».
+- Correction 5 (leçon 2) : « se souvient d'une réunion » devient « rapporte ».
+- Correction 13 (leçon 5) : phrase hachée sur le fils prodigue, coupée en deux.
+- Correction 14 (leçon 5) : « ce jour-là » dit deux fois.

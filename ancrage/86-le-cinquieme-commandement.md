@@ -92,3 +92,9 @@ Source : cours 86/09.txt, lignes 1313 et 1322.
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés.
+
+## Relecture
+Les treize corrections sont exactes et utiles. Trois sont retouchées :
+- Leçon 1, « Jusqu'à la racine » : la définition du sabbat coupait le récit de la colère de Jésus. Après : « Jésus lui-même s'est mis en colère, un jour de sabbat. C'était le jour consacré au repos et à Dieu, et beaucoup de maîtres de la Loi tenaient [...]. Des gens guettent Jésus pour l'accuser s'il guérit [...] ».
+- Leçon 6, « Soulager et prendre soin » : « le modèle de ce soin » suivait la phrase sur le malade que l'on endort, et semblait en parler. La parabole forme maintenant son propre paragraphe : « Jésus donne dans une parabole le modèle de celui qui prend soin. »
+- Leçon 9, « Obéir et refuser » : le paragraphe dit que les mots préparent le génocide, et la correction plaçait le massacre avant les mots. Après : « Au Rwanda, en 1994, une radio appelait les Tutsis des « cafards » et incitait chaque jour au massacre. Le génocide en tua des centaines de milliers en trois mois. » Source : cours 86/09.txt, lignes 1313 et 1322.

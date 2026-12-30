@@ -108,3 +108,7 @@ Source : Isaïe 65:17 ; cours 77/07.txt, lignes 28-32.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les quinze corrections sont utiles et exactes ; versets, faits et degrés de certitude contrôlés dans les cours 77/01 à 77/07 et la Chérubin.
+- Leçon 9, « Renouveler, sans détruire » : « Pour annoncer ces cieux nouveaux » devient « Pour annoncer les cieux nouveaux ». Le démonstratif renvoyait à un verset cité trois paragraphes plus haut, avant l'exemple de la fresque.

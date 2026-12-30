@@ -151,3 +151,9 @@ Source : cours 80/09.txt, lignes 229-233 et 254.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 22 corrections sont exactes et utiles ; faits et versets contrôlés dans les cours et dans la Chérubin. Trois retouches :
+- Leçon 8, avant la définition de la concupiscence : l'explication du péché originel coupait « a un nom » de la définition qui le donne, et « Il » semblait désigner ce nom. Ordre inversé : « Ce désordre des désirs vient du péché originel, la faute des origines dont tout homme hérite la blessure. Il a un nom. »
+- Leçon 10, « Et l'autre joue ? » : deux paroles de Jésus étant maintenant citées, « cette parole » pouvait désigner la seconde (Jean 18:23). Après : « la parole sur l'autre joue ».
+- Leçon 11, tableau des préceptes : double négation lourde. Après : « sans péché grave non pardonné ».

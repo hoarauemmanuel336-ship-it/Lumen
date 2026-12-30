@@ -150,3 +150,11 @@ Source : Jean 20:25-29 ; cours 67/08.txt, ligne 619.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 22 corrections sont utiles et exactes (cours 67, 02, 73 et Chérubin vérifiés). Six retouches de forme ou de précision :
+- Leçon 3, pénitence et onction : une citation suivait « dit aux Apôtres » et « écrit à propos du malade » sans deux-points, dans une ligne qui en a déjà un. Maintenant : « le soir de Pâques, Jésus donne aux Apôtres le pouvoir de pardonner, {Jean 20:23…} » et « saint Jacques dit ce que doit faire le malade, {Jacques 5:14…} ».
+- Leçon 3, ordre : phrase coupée par trop d'incises. Maintenant : « saint Paul a confié à Timothée l'Église d'Éphèse, et il lui rappelle qu'il a reçu, par un geste, un don durable, ».
+- Leçon 3, Orient : « Il leur répond » pouvait renvoyer aux Églises d'Orient, nommées juste avant. Maintenant : « Il répond aux luthériens, en 1576, que ».
+- Leçon 5, ordination : « elle se tient liée par » devient « elle se reconnaît liée par », le mot du Catéchisme, n. 1577 (cours 73/08, ligne 56).
+- Leçon 12 : « Cet homme » était séparé du condamné par un paragraphe entier sur Dieu. Maintenant : « Le condamné à qui Jésus promet le paradis, et que l'on appelle le bon larron, ».

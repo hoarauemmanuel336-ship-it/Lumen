@@ -38,3 +38,8 @@ Source : cours 91/07.txt, lignes 704 et 741.
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (les cours n'ont pas été lus en entier).
+
+## Relecture
+Quatre corrections contrôlées dans leur leçon, avec les cours et la Chérubin. Trois sont gardées telles quelles, une est complétée.
+- Leçon 3, Néhémie (correction 2) : on passait de la déportation par les Babyloniens au « retour des premiers exilés » et au « roi de Perse » sans savoir qui les avait laissés rentrer. Ajout : « Les Perses, vainqueurs de Babylone, laissent ensuite les exilés rentrer. Près d'un siècle après les premiers retours, la ville est encore en ruine. » Source : cours 13/01.txt, lignes 595 et 813-814.
+Aucun doute à trancher.

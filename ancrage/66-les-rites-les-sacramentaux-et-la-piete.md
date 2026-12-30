@@ -154,3 +154,15 @@ Source : Nombres 21:6-9 ; cours 66/06.txt, lignes 1111-1113.
 Aucune.
 
 DOUTE : leçon 6, corrigé « Vider un tiroir » : l'eau de Lourdes « peut servir à se signer, si elle a été bénite ». Le lecteur peut se demander pourquoi elle ne le serait pas (c'est l'eau d'une source). Les cours n'en parlent pas, je n'ai donc rien ajouté.
+
+## Relecture
+Les 22 corrections relues dans leur leçon ; 10 retouchées, les autres tiennent, et le doute est tranché.
+- Correction 10, exorcisme (leçon 9) : après la phrase ajoutée, « en reçoivent plusieurs » semblait parler du péché originel ; « reçoivent plusieurs de ces exorcismes ».
+- Correction 19, neuvaine (leçon 14) : « Quarante jours après Pâques » ne donnait pas les neuf jours annoncés ; « le quarantième jour à partir de Pâques », puis « le cinquantième ».
+- Correction 21, Cana (leçon 14) : « l'Évangile » répété, et « y attache » renvoyait à Cana ; « attache au scapulaire ».
+- Correction 14, funérailles (leçon 12) : incise qui coupait la phrase ; le mot du droit a sa phrase.
+- Correction 7, serpent (leçon 5) : « Il lui proposait », on ne savait pas à qui.
+- Correction 1, Pères grecs (leçon 1) : définition sortie du milieu de la comparaison.
+- Correction 2, prière eucharistique (leçon 1) : « cette grande prière » n'avait pas été annoncée ; « la grande prière ».
+- Corrections 4, 8 et 16 (ordinariats, litanie, neuvaine) : tournures lourdes allégées.
+- DOUTE tranché, eau de Lourdes (leçon 6, corrigé « Vider un tiroir ») : le corrigé dit maintenant que c'est une eau de source, non bénite par elle-même, et que l'on peut demander à un prêtre de la bénir. Source : site du sanctuaire, cité par Aleteia, https://fr.aleteia.org/2020/02/11/leau-de-lourdes-se-perime-t-elle/ (« L'eau de Lourdes n'est pas de l'eau bénite »).

@@ -114,3 +114,9 @@ Source : cours 81/06, ligne 426.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 16 corrections sont exactes et utiles ; faits et versets contrôlés dans les cours et dans la Chérubin. Trois retouches :
+- Leçon 6, la femme adultère : ses accusateurs s'en allaient sans qu'on sache pourquoi. Après : « Il répond que celui qui est sans péché lui jette la première pierre, et les accusateurs s'en vont l'un après l'autre. Il dit alors à la femme : » (Jean 8:7-9).
+- Leçon 6, l'état de grâce : phrase difficile à suivre, simplifiée sans changer les conditions. Après : « On est en état de grâce quand on n'a sur la conscience aucun péché mortel non pardonné, c'est-à-dire aucune faute grave commise en le sachant et en le voulant. »
+- Leçon 7, le pharaon : trois phrases de suite sur « la Bible » et « elle », les deux premières réunies.

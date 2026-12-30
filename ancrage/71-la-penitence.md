@@ -114,3 +114,11 @@ Les paragraphes sont donnés en entier ; quand deux corrections touchent le mêm
 
 ## Erreurs trouvées dans les cours
 - Cours 71/03, l. 770 (ferme propos) : « Le pardon et l'appel à une vie nouvelle sont donnés dans la même phrase. » Jean 8:11 dans la Chérubin a deux phrases (« Moi non plus, je ne te condamne pas. Va, et désormais ne pèche plus. »). Écrire « dans la même réponse ». Détail, sans portée doctrinale.
+
+## Relecture
+Les 16 corrections sont utiles et exactes (cours 71 et Chérubin vérifiés). Trois retouches :
+- Leçon 2, ouverture : « saint Basile, un évêque d'Asie Mineure, un meurtrier repenti » se lisait comme une énumération. Maintenant : « saint Basile, évêque en Asie Mineure, un meurtrier repenti ».
+- Leçon 5, femme adultère : phrase lourde, où « ceux qui l'accusent » était mal placé. Maintenant : « À ceux qui l'accusent, il répond que celui d'entre eux qui est sans péché lui jette la première pierre, et ils s'en vont un à un. » (Jean 8:7-9).
+- Leçon 7, épreuves : « ainsi offerte » renvoyait par-dessus la phrase sur les soins. Maintenant : « Une épreuve offerte avec le Christ peut aussi porter du fruit pour d'autres. »
+
+COURS : 71/03, ligne 770, « dans la même phrase » : Jean 8:11 a deux phrases dans la Chérubin (« Moi non plus, je ne te condamne pas. Va, et désormais ne pèche plus. »). Écrire « dans la même réponse ».

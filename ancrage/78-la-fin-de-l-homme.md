@@ -210,3 +210,9 @@ Source : Jean 11:35-36 ; Luc 16:20 ; cours 78/04, ligne 507.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les dix-sept corrections sont utiles. Trois sont retouchées.
+- Leçon 3, partie 4 : on apprend maintenant que Suzanne est sauvée, mais la phrase d'avant la rangeait encore parmi les martyrs. Texte : « Les martyrs en sont les témoins, et Suzanne avant eux. » (Daniel 13:62 ; cours 78/01, ligne 452.)
+- Leçon 8, partie 3 : la phrase sur saint Thomas emboîtait le témoin, le procès et son explication avant d'arriver à la parole. Elle est coupée en deux, et la réserve « selon un témoin » reste (« C'est du moins ce que rapporta un témoin »).
+- Leçon 11, partie 3 : la parole de Jésus aux accusateurs était paraphrasée de façon bancale ; elle est citée (Jean 8:7, Chérubin). Le récit forme un paragraphe à lui, qui commence par l'idée qu'il illustre : « Jésus unit les deux. »

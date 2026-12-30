@@ -79,3 +79,9 @@ Source : les faits que donne déjà le corrigé ; pour l'indulgence, cours 72/04
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (le cours n'a pas été relu en entier).
+
+## Relecture
+Les 11 corrections sont utiles et exactes (cours 72 et Chérubin vérifiés). Trois retouches :
+- Leçon 1, réformateurs : « refusent d'y voir un sacrement », en tête de partie, ne disait pas où. Maintenant : « refusent de voir un sacrement dans cette onction ».
+- Leçon 6, la coupe : l'explication venait un paragraphe après la citation. Elle est placée avant elle : « la prière de Jésus à Gethsémani, où la coupe désigne la souffrance et la mort qui l'attendent : {Matthieu 26:39…} », et retirée du paragraphe suivant.
+- Leçon 7, communion : la définition coupait le fil entre l'empêchement d'aller à la messe et les diacres de saint Justin, et laissait croire que le malade reçoit toujours le pain et le vin. Maintenant : « … empêchent d'aller à la messe, et la communion peut alors être portée à la maison. Le pain et le vin que le prêtre consacre pendant la messe deviennent le Corps et le Sang du Christ : c'est l'eucharistie, que l'on reçoit en communiant. »

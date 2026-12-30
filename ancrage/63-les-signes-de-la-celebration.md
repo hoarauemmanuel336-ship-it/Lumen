@@ -102,3 +102,11 @@ Source : Apocalypse 4:4 et 4:10 ; cours 63/04.txt, lignes 405-406
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés.
+
+## Relecture
+- Leçon 2, temps pascal : « les cinquante jours qui suivent Pâques » devient « les cinquante jours qui vont de Pâques à la Pentecôte » ; le dimanche de Pâques est le premier des cinquante, et la fin de ce temps est maintenant dite (cours 63/06, ligne 215).
+- Leçon 3, Esdras : « quand le prêtre Esdras ouvrit… » se répétait dans le verset, « quand il l'ouvrit ». Texte : « le jour où le prêtre Esdras lui lut le livre de la Loi ».
+- Leçon 5, croix de la dédicace : la correction disait que, dans bien des églises, chaque croix a son chandelier. Le cours dit que le rituel le demande, et que les cierges sont rallumés à l'anniversaire dans bien des églises, sans dire qu'on les trouve partout (63/08, ligne 174). Texte : « souvent au-dessus d'un petit chandelier », et la phrase est coupée en deux.
+- Leçon 7, arche de l'Alliance : « gardent » et « gardait » se suivaient ; « le coffre qui contenait les tables de la Loi ».
+- Leçon 9, les Anciens : « Ils déposent de même leurs couronnes devant ce trône » n'enchaînait plus avec la mitre. Texte : « Eux aussi déposent leurs couronnes devant Dieu ».
+Les autres corrections tiennent. L'encadré sur la communion est conforme au cours 63/06 (lignes 137 et 142).

@@ -152,3 +152,12 @@ Source : leçon 7 de l'initiation (Benedictus Deus)
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les quinze corrections ont été lues dans leur leçon ; faits et versets contrôlés dans les cours et dans la Chérubin, humaniser passée sur les lignes nouvelles. Aucun doute à trancher.
+- Leçon 4, Job (correction 2) : « Les Pères de l'Église […] l'y ont entendue » devient « Des Pères de l'Église, c'est-à-dire de grands auteurs chrétiens ». Le cours 75/02 parle de « la lecture des Pères » sans dire qu'ils étaient unanimes sur ce verset.
+- Leçon 5, Élie (correction 5) : phrase lourde allégée (« Dieu promit de l'envoyer avant le jour du Seigneur »), même sens.
+- Leçon 6, tableau (correction 10) : le péché mortel était réduit à « une faute grave ». « Et pleinement voulue » ajouté, d'après la définition de la leçon 7 (pleine conscience, consentement délibéré).
+- Leçon 9, bon larron (correction 13) : la phrase laissait croire que la demande suffisait sans repentir. « Il a reconnu ses fautes » ajouté (Luc 23:41 ; cours 75/05, « avec repentir et confiance »), et « Cette phrase a suffi » devient « Cela a suffi ».
+- Leçon 9, sainte Monique (correction 14) : ordre des mots repris, trois incises se suivaient.
+- Le reste : rien à corriger.

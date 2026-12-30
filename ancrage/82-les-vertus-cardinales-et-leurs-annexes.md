@@ -124,3 +124,9 @@ Source : Actes 1:8 et 2:1-4 ; cours 82/07.txt, lignes 1174 et 1208.
 
 ## Erreurs trouvées dans les cours
 Aucune. L'erreur sur Marc 2:27 (correction 7) était propre à l'initiation : le cours 82/06.txt, lignes 1395-1396, raconte bien les épis arrachés.
+
+## Relecture
+Les 18 corrections sont exactes et utiles, dont celle de Marc 2:27 (les épis arrachés, non une guérison) ; l'encadré du combat à mort est mieux à sa nouvelle place. Faits et versets contrôlés dans les cours et dans la Chérubin. Trois retouches :
+- Leçon 11, ouverture : dans « il jure qu'il ne connaît pas cet homme », on ne voyait pas de quel homme il s'agit. Après : « une servante reconnaît en Pierre un de ses disciples, et Pierre jure qu'il ne le connaît pas. Quelques semaines plus tard, il parle de Jésus devant… » (Matthieu 26:69-74).
+- Leçon 7, les brigands : « crucifiés… la même croix » se répétait. Après : « le même supplice que lui ».
+- Leçon 7, Quintus : « se livra… le livrer » se répétait. Après : « auxquelles on allait le jeter ».

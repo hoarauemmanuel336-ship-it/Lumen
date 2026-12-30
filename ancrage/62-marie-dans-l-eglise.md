@@ -171,3 +171,10 @@ Source : cours 62/08.txt, lignes 331 et 339
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+- Leçon 3, « La Mère du Roi » : « l'ancien roi d'Israël » devient « le roi d'Israël » ; « ancien » pouvait se lire « qui ne l'est plus ».
+- Leçon 4, orthodoxes : la phrase portait deux dogmes, une définition et un désaccord. Elle est coupée en trois ; « Les orthodoxes en contestent… » remplace « ils ».
+- Leçon 7, Gethsémani : « où il prie juste avant d'être arrêté, il pria » se répétait et changeait de temps. Texte : « à Gethsémani, peu avant son arrestation, il pria… ».
+- Leçon 8, carte « La Visitation » : la phrase enchaînait trois relatives. Elle est coupée, et « encore dans le ventre de sa mère », perdu dans la correction, est remis.
+Les vingt et une autres corrections tiennent : versets vérifiés dans la Chérubin, faits retrouvés dans le cours 62. Leçon 6, « dit » au lieu de « réserve » : gardé, le cours ne parle de titres réservés au Christ que dans l'exposé de l'objection.

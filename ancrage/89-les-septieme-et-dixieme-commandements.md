@@ -74,3 +74,8 @@ Source : cours 83, définition de « Péché mortel » (CEC 1855) ; cours 89/06.
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages consultés (les cours n’ont pas été relus en entier).
+
+## Relecture
+Neuf corrections contrôlées dans leur leçon, avec les cours et la Chérubin. Huit sont gardées telles quelles, une est remaniée.
+- Leçon 2, Chrysostome (correction 2) : la fin de la parabole s'intercalait entre la faute du riche (« ne lui a rien donné ») et la phrase « Chrysostome en conclut », qui s'appuie sur cette faute. Le sort des deux hommes passe avant, la faute vient juste avant la conclusion : « le pauvre couché à la porte d'un riche. Les deux hommes meurent. Lazare est porté par les anges [...] et le riche souffre dans le séjour des morts. Ce riche n'a pourtant frappé ni volé personne. Mais il voyait Lazare chaque jour et ne lui a rien donné. Chrysostome en conclut ». Source : Luc 16:19-25 ; cours 89/01.txt.
+Aucun doute à trancher.

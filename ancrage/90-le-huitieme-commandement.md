@@ -101,3 +101,12 @@ Source : cours 90/06.txt, lignes 448 et 498 ; texte de la leçon
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Quatorze corrections contrôlées dans leur leçon, avec les cours et la Chérubin. Neuf sont gardées telles quelles, cinq sont retouchées.
+- Leçon 2, Thomas More (correction 2) : « nier l'autorité du pape » devient « nier l'autorité du pape sur l'Église d'Angleterre », la précision du cours (31/06.txt, ligne 340).
+- Leçon 2, saint Augustin (correction 3) : « évêque d'Hippone » laissait un nom de ville inconnu ; ajout de « en Afrique du Nord » (cours 90/02.txt, ligne 236, pour la région).
+- Leçon 3, le serpent (correction 4) : « leurs yeux s'ouvriront, à Adam et à elle » était maladroit, et trois phrases de suite commençaient par « Il ». Devient : « Il lui promet aussi que ses yeux et ceux d'Adam s'ouvriront. Une part de vrai se mêle ainsi au mensonge ».
+- Leçon 6, la femme adultère (correction 10) : le récit suivait sans lien le conseil de se taire, et l'idée de l'ancien texte (Jésus tient ensemble le respect et la vérité) s'était affaiblie. Le récit a son paragraphe, ouvert par « Jésus tient ensemble le respect de la personne et la vérité sur sa faute. »
+- Leçon 10, le bon Samaritain (correction 12) : après « comme le prêtre et le lévite », « les voir » pouvait désigner ces deux hommes. Devient « voir ces blessés et en prendre soin ».
+Aucun doute à trancher.

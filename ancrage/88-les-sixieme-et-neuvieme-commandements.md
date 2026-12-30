@@ -125,3 +125,10 @@ Les corrections 13 et 14, puis 16 et 17, touchent deux par deux le même paragra
 
 ## Erreurs trouvées dans les cours
 Aucune sur les points vérifiés.
+
+## Relecture
+Les dix-sept corrections sont exactes et utiles. Quatre sont retouchées :
+- Leçon 6, corrigé « Appliquer les quatre caractères » (sens) : un mariage nul, « c'est-à-dire sans valeur dès le départ », laissait croire à un mariage qui existe et ne vaut rien. Après : « nul, ce qui veut dire qu'il n'a jamais existé ». Source : cours 88/08.txt, ligne 298.
+- Leçon 13, « La polygamie » : « Sara, la femme d'Abraham, n'a pas d'enfant, et lui donne pour femme » ne disait pas clairement à qui. Après : « Sara, qui n'a pas d'enfant, donne pour femme à son mari Abraham sa servante Agar ».
+- Leçon 13, même paragraphe : « la répudiation, c'est-à-dire que le mari puisse renvoyer sa femme » était mal construit. Après : « la répudiation, par laquelle un mari renvoyait sa femme ».
+- Leçon 4, « Un cœur rassemblé » : la définition de la continence prépare maintenant le sens plus large qui vient ensuite (« Au sens ordinaire, la continence est [...] »), et « Il voulait changer » devient « Augustin voulait changer », le pronom étant trop loin du nom.

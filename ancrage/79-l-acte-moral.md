@@ -126,3 +126,8 @@ Source : Matthieu 5:17 ; cours 79/08.txt, « La loi accomplie de l'intérieur »
 
 ## Erreurs trouvées dans les cours
 Aucune. L'inexactitude sur la demande de Judas (correction 8) ne se trouvait que dans l'initiation : le cours 79/04 cite la scène exactement.
+
+## Relecture
+Les dix-huit corrections sont utiles. Deux sont retouchées.
+- Leçon 5, « Ce que valent les passions » : faute de fait, déjà dans l'ancien texte. On guettait Jésus « pour l'accuser d'avoir guéri », alors qu'au moment du regard de colère il n'a encore guéri personne (Marc 3:2 et 3:5). Texte : « pour l'accuser s'il guérit un malade pendant le sabbat, le jour de repos où, selon eux, il est interdit de guérir ».
+- Leçon 11, « De près ou de loin » : la définition du scandale tenait en une phrase lourde ; deux phrases, au plus près du Catéchisme, n. 2284 (cours 79/07, ligne 57).

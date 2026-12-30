@@ -167,3 +167,13 @@ Source : cours 64/10 (« ancien archevêque de Dakar »).
 - Cours 63/04, leçon 7 (les anges et le Sanctus), L'essentiel : « L'Écriture montre des anges qui présentent les prières des hommes devant Dieu, comme Raphaël pour Tobie ». L'ange parle à Tobit, le père : « Quand tu priais, toi et Sara, c’est moi qui présentais le mémorial de votre prière […]. Et quand tu enterrais les morts » (Tobie 12:12) ; c'est Tobit qui enterrait les morts et que l'ange a été envoyé guérir (Tobie 12:13-14). Il faudrait « comme Raphaël pour Tobit et Sara ». Cours non touché.
 
 DOUTE : leçon 5, ouverture, le prêtre de Détroit : l'initiation et le cours 63/12 disent qu'il regarde la vidéo de son baptême en 2020, quelques mois avant la réponse de Rome du 6 août. Je ne peux pas confirmer cet ordre sans source extérieure ; l'initiation suit le cours, je n'ai rien changé.
+
+## Relecture
+- Leçon 4, Raphaël : Tobit était appelé « un Juif » ; il est de la tribu de Nephtali, déporté par les Assyriens (Tobie 1), donc « un Israélite ». « Votre prière », dans le verset, est celle de Tobit et de Sara (« Quand tu priais, toi et Sara », Tobie 12:12) ; le texte laissait croire à celle du père et du fils. Sara est maintenant nommée.
+- Leçon 2, définition du « Christ total » : présentation d'Augustin allégée (« évêque en Afrique, mort en 430 »), Hippone n'y servait à rien.
+- Leçon 3, « Aujourd'hui » : phrase sur l'Exsultet resserrée, même sens (cours 63/03, ligne 554).
+Les autres corrections tiennent.
+
+DOUTE tranché (leçon 5, le prêtre de Détroit) : l'ordre des faits est juste, rien à changer. Il regarde la vidéo en avril 2020 ; la note de Rome est du 6 août ; il est baptisé et confirmé le 9 août, ordonné prêtre le 17. Source : https://www.ncronline.org/news/after-learning-his-baptism-was-invalid-priest-finds-blessing-re-ordination ; dates du 6 et du 17 août confirmées par https://aod.org/August-2020-Vatican
+
+COURS : 63/04, leçon 7, L'essentiel (04.txt, ligne 748), « comme Raphaël pour Tobie » : l'ange présente la prière de Tobit, le père, et de Sara (Tobie 12:12, « Quand tu priais, toi et Sara »). Écrire « comme Raphaël pour Tobit et Sara ».

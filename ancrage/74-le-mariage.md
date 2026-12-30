@@ -116,3 +116,13 @@ Source : leçon 5 de l'initiation, ouverture ; leçon 6, « Un don avant d'être
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les dix-sept corrections ont été lues dans leur leçon ; faits et versets contrôlés dans les cours et dans la Chérubin, humaniser passée sur les lignes nouvelles. Aucun doute à trancher.
+- Leçon 2, « Ce mystère est grand » (correction 3) : la phrase disait ce que le Christ fait pour l'Église sans plus montrer que c'est cela, être la tête. Texte : « comme le Christ est la tête de l'Église, que Paul appelle le corps du Christ. Or le Christ sauve ce corps, le nourrit et en prend soin. »
+- Leçon 2, « Un lien et une grâce » (correction 4) : la phrase sur la validité s'était glissée entre le baptême et sa conséquence, si bien que « donc » ne suivait plus. « Tous les vrais mariages ne sont donc pas des sacrements » revient juste après le baptême ; la validité vient ensuite.
+- Leçon 5, femme adultère (correction 9) : « Il répond » venait sans question posée. Texte : « et on lui demande s'il faut la lapider, comme la Loi de Moïse l'ordonne » (Jean 8:5 ; cours 74/04).
+- Leçon 8, Lydie (correction 13) : « quand il en sort » pouvait renvoyer à la ville ; devient « une fois libéré ».
+- Leçon 8, sacerdoce (correction 16) : « et y prennent part » retiré, la définition qui suit le dit aussitôt.
+- Bilan, « Tenir ensemble » (correction 17) : « sans craindre d'être quitté » promettait trop, et le même corrigé parle plus bas de l'époux abandonné. Texte : « pouvoir se donner à quelqu'un qui s'est promis pour toujours ».
+- Le reste : rien à corriger.

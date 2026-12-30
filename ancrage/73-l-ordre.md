@@ -193,3 +193,8 @@ Source : cours 73/08.txt, ligne 238.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les vingt-huit corrections ont été lues dans leur leçon ; faits et versets contrôlés dans les cours et dans la Chérubin, humaniser passée sur les lignes nouvelles. Aucun doute à trancher.
+- Leçon 3, repère du 1er juillet 2026 : « l'appel de Léon XIV » devient « l'appel du pape Léon XIV ». La correction 13 présentait François et Benoît XVI comme papes dans les repères voisins et laissait celui-ci sans titre.
+- Le reste : rien à corriger.

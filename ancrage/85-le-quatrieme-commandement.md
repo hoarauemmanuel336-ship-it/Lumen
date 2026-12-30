@@ -90,3 +90,8 @@ Source : 1 Rois 18:3-4 ; cours 85/05.txt, ligne 995.
 Aucune.
 
 DOUTE : leçon 8, « Quand une famille n'en peut plus » : Boaz illustre l'aide des « autres familles », alors que le texte le dit « un parent ». Le cours fait de même (85/04.txt, lignes 396-397 : « un parent de la famille élargie »). Laissé tel quel.
+
+## Relecture
+Les douze corrections sont exactes et utiles, et restent. Deux retouches :
+- DOUTE tranché, leçon 8, « Quand une famille n'en peut plus » : « Boaz, un parent, épouse Ruth » devient « Boaz, un parent de la famille élargie, épouse Ruth ». Il n'est pas du foyer de Noémi : il vient bien d'une autre maison, et l'exemple tient. Source : cours 85/04.txt, ligne 397.
+- Leçon 9, « Gouverner, c'est servir » : la correction nomme désormais Jésus dès la phrase de Caïphe, si bien que « Le Christ lui-même est mort de ce calcul » l'annonçait comme une découverte. Après : « C'est de ce calcul que le Christ est mort. »

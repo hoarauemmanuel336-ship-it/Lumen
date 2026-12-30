@@ -91,3 +91,10 @@ Source : cours 65 (commun des pasteurs, avec une partie prévue pour un évêque
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages consultés.
+
+## Relecture
+Les 13 corrections relues dans leur leçon ; 4 retouchées, les autres tiennent.
+- Correction 3, « clercs » (leçon 2) : la liste fermée évêques, prêtres et diacres était fausse pour le Moyen Âge, où d'autres ministres (sous-diacres, ordres mineurs) étaient clercs jusqu'en 1972 (cours 12/10, l. 669-670). « surtout » ajouté.
+- Correction 5, Prime (leçon 2) : « celui des prêtres » les comptait tous, alors que des prêtres d'Orient et des moines ont un autre office ; « la plupart des prêtres et des fidèles » (cours 65/12, l. 357).
+- Correction 12, Psaume 137 (leçon 5) : « est chanté par » devient « fait parler », ce que le psaume montre sans trancher sa date.
+- Correction 13, « pasteurs » (leçon 6) : deux exemples emboîtés, phrase remise d'aplomb.
