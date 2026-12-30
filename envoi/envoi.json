@@ -1,0 +1,136 @@
+{
+ "entrees": [
+  {
+   "fichier": "cours/01-la-revelation.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/06-la-connaissance-et-la-logique.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/10-les-philosophes-et-la-foi.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/104-le-dialogue-interreligieux.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/105-la-controverse.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/13-l-histoire-d-israel.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/14-le-pentateuque.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/15-les-livres-historiques.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/17-les-prophetes.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/18-les-evangiles.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/19-les-actes-et-saint-paul.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/20-hebreux-les-epitres-catholiques-et-l-apocalypse.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/24-les-peres-d-orient.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/28-les-conciles-de-l-eglise-indivise.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/30-le-moyen-age-central-et-tardif.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/31-la-reforme-et-le-concile-de-trente.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/32-l-eglise-a-l-epoque-moderne.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/38-la-creation.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/45-le-dogme-christologique.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/47-le-ministere-public.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/49-la-redemption.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/50-la-resurrection-et-la-gloire.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/52-la-grace.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/55-les-notes-de-l-eglise.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/56-la-constitution-hierarchique-de-l-eglise.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/63-qu-est-ce-que-la-liturgie.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/71-la-penitence.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/76-le-ciel-le-purgatoire-et-l-enfer.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/81-la-conscience.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/88-les-sixieme-et-neuvieme-commandements.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/89-les-septieme-et-dixieme-commandements.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/97-les-grands-maitres-spirituels.html",
+   "espece": "cours"
+  },
+  {
+   "fichier": "cours/98-le-droit-canonique.html",
+   "espece": "cours"
+  }
+ ]
+}
