@@ -67,3 +67,53 @@ leçons 12 -> 17 ; corps 15169 -> 24200 mots environ (x 1.60). `verifier.py` pas
 
 ## Erreurs trouvées
 Aucune erreur nouvelle dans les cours ni dans le diagramme.
+
+## Relecture
+
+### Ma redite, leçon par leçon (de mémoire, mais mise par écrit en fin de travail et non après chaque leçon)
+1. La bioéthique naît des crimes jugés à Nuremberg et des pouvoirs nouveaux de la médecine (greffe de cœur, Louise Brown). Ni la technique, ni la loi, ni les quatre principes ne disent si un geste est bon, car ils ne disent pas qui est une personne. L'Église reçoit les faits des savants et répond à cette question-là.
+2. À la fécondation commence un organisme nouveau, qui se construit lui-même. Tous les seuils proposés ensuite montrent le même être qui grandit. Le rosier répond à l'objection des jumeaux.
+3. L'Église n'a pas défini quand l'âme est unie au corps, et sa règle n'attend pas la réponse : le chasseur ne tire pas dans le doute. La personne est un être de nature raisonnable, même quand elle ne raisonne pas. L'embryon a donc des droits, et un produit qui agit après la fécondation touche à une vie.
+4. Le désir d'enfant est bon, mais l'enfant n'est pas dû. Dieu a lié l'union des époux et la vie. La médecine peut aider cette union, comme une béquille, et non la remplacer.
+5. On cherche la cause et on la soigne, sans rien promettre. L'adoption fait de vrais parents, comme Joseph. Des époux sans enfant peuvent être féconds autrement.
+6. Même dans le cas le plus simple, un geste technique prend la place des parents. Dans la pratique, sept embryons meurent pour une naissance. La vie de l'enfant est un bien, et l'on peut juger la technique sans rien lui retirer.
+7. Le donneur partage l'origine de l'enfant, la mère porteuse le conçoit pour le remettre, la congélation le laisse sans issue juste, la « réduction » le tue. On ne fait pas un mal pour en éviter un plus grand.
+8. Un dépistage calcule un risque, un diagnostic cherche une certitude. Savoir est bon pour soigner et accueillir. Décider d'après le résultat si l'enfant vivra en fait une sentence, et le pardon est ouvert à ceux qui ont avorté.
+9. L'annonce parle d'un enfant et ne presse personne. Le handicap ne punit pas. À l'enfant dont la vie sera courte, on donne des soins, des bras, le baptême.
+10. L'eugénisme va de Galton aux nazis, et peut revenir par des choix privés qui vont tous dans le même sens. Trier des embryons ne guérit personne. Un couple porteur a d'autres chemins.
+11. Prendre des cellules à un embryon le tue, et aucune des trois raisons avancées ne le permet. Yamanaka a trouvé un autre chemin. On refuse l'embryon mêlé d'homme et d'animal.
+12. Vouloir le mal avec un autre est toujours interdit ; une aide lointaine et non voulue peut être permise pour une raison grave. Hélène peut accepter le vaccin et doit en demander un autre.
+13. On soigne les gènes d'un malade. On ne modifie pas une descendance (risques sans retour, passage par le laboratoire), et l'on n'« améliore » pas, car rien ne dit où s'arrêter.
+14. Un clone serait un jumeau né plus tard, fait d'après un modèle. Le clonage « thérapeutique » est le même geste, avec la mort en plus. La vie sans fin vient de Dieu.
+15. Un vrai don est voulu et gratuit. Le vivant peut donner ce qui ne lui coûte ni la vie ni ses fonctions. L'interdit du sang parlait de nourriture.
+16. On ne prélève un organe vital que sur un mort certain. La mort encéphalique n'est pas un coma. Le jugement de 2000 est favorable et prudent, la discussion continue, et chacun reste libre.
+17. On regarde qui signe, si le pape approuve, ce que dit la phrase. Trois phrases d'*Evangelium vitae* attestent un enseignement définitif. Renoncer à un traitement trop lourd n'est pas tuer.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 13, ouverture : « oui au premier de ces projets » désignait, à la lettre, la correction avant la naissance, celle que l'Église refuse. La phrase dit maintenant qu'elle approuve le soin des enfants et refuse les deux projets.
+- Leçon 13 : « la décision d'éviter une naissance » pouvait se lire d'un avortement. Devient « de ne pas concevoir » (cours 04.txt, ligne 672 : la continence périodique).
+- Leçon 6 : la question du début recevait sa réponse, puis la leçon repartait sur les ovocytes. Cette partie passe avant « Si c'est votre histoire », qui clôt la leçon ; objectifs, exercices et autoévaluation suivent.
+- Leçon 11 : le paragraphe sur l'enfant mort avant de naître se trouvait sous l'argument « Des millions de malades attendent ». Il rejoint la règle sur l'embryon vivant.
+- Leçon 15 : « le Catéchisme ne condamne pas ces lois » (consentement présumé). Le cours dit qu'il ne se prononce pas sur elles et que l'on raisonne d'après ce qu'il demande (06.txt, partie « Ce qu'en dit l'Église »). La phrase le dit maintenant.
+- Leçon 4 : la comparaison du père qui gifle son enfant, blessante devant un couple en attente, est remplacée par celle d'un médecin dévoué qui ment une fois. Le sperme est recueilli « lors d' » une union, et non « après » (02.txt, ligne 356).
+- Leçon 3 : « Tout cela, la raison peut l'établir » englobait la création de l'âme par Dieu. La phrase ne porte plus que sur la règle.
+- Leçon 2 : le placenta, objection que montre le diagramme, reçoit sa réponse en une phrase (c'est un organe de l'embryon).
+- Mots et personnes : saint Jean, saint Paul et les Apôtres présentés à leur première apparition ; le prochain ; « béatification », « continence » et « grâce » dits en mots simples ; « ovule » devient « ovocyte » partout ; « l'Ancien Testament » devient « la Bible ».
+- Leçon 17 : *Dignitas infinita* revient dans le tableau. Introduction : les leçons 8 à 10 ne se passent pas toutes pendant la grossesse.
+- Skill humaniser passée sur l'ensemble : quelques phrases seulement (ouverture de 5, transition de 11, ouverture de 14).
+
+### Points « À relire de près »
+- Cas imaginés : tous annoncés dans le texte. La mère de l'exemple de la leçon 9 et les sept heures viennent du cours (04.txt, lignes 855 et 948). Le rosier et la béquille aussi (01.txt, 902 ; 02.txt, 336).
+- Adoption prénatale (7) : exact. Le n. 19 loue l'intention, relève des problèmes « qui ne diffèrent pas » et n'interdit pas expressément (02.txt, 753).
+- La jeune femme atteinte d'un cancer (6) : exact, le texte dit que l'instruction ne traite pas son cas (02.txt, 858).
+- Hélène (12) : juste. Sa coopération est passive et très éloignée ; l'aide immédiate à l'acte qui tue reste exclue.
+- Voie germinale (13) : les deux raisons sont celles du cours et du diagramme, et « dans l'état actuel » est gardé.
+- Mort encéphalique (16) : jugement de 2000, « ne paraît pas », pas de définition de foi, objections : tout est conforme (06.txt, 839 à 844).
+- Les faits, dates et chiffres nouveaux ont été cherchés dans les cours, et ceux que j'ai cherchés s'y trouvent. Je n'ai pas relu en entier les cours que le premier agent n'avait lus que par leur plan.
+- Dix-sept leçons : je les garde. La 5 est la plus courte, mais elle répond à une vraie question (« que propose alors l'Église ? »), et réunie à la 4 elle ferait la plus longue leçon, de loin. Le rapport de 1,6 suffit : rien d'important de l'ancienne version ne manque.
+
+### Erreurs dans les cours ou le diagramme
+Aucune erreur nouvelle.
+
+### Jugement
+Un débutant peut redire chaque leçon. Restent plus exigeantes la 3 (l'âme, la règle, la personne et les droits se suivent sans repos), la 7 (quatre situations différentes, à redire une par une) et la 17 (les degrés d'autorité, surtout le magistère ordinaire et universel). Elles se comprennent, et demandent une seconde lecture pour être redites. Aucune décision humaine n'est nécessaire.
