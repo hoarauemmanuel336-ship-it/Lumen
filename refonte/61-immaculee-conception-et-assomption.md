@@ -67,7 +67,7 @@ Aucune, dans les leçons des cours que j'ai lues et dans le diagramme. Leçons d
 - Leçon 1 : « comblée de grâce », « péché » et « le Saint-Siège » arrivaient sans un mot d'explication. Ajouté.
 - Leçon 2 : « le premier de ses signes » et « Lumen gentium » n'étaient pas présentés. Ajouté.
 - Leçon 3 : « dans la première… dans la seconde » se lisait à l'envers (la conception virginale venait d'être nommée en premier) : les deux noms sont remis. Le Catéchisme est présenté ici, où il est cité pour la première fois, et non plus en leçon 7. Abraham est présenté ; Moïse passe en leçon 5, où l'on en a besoin.
-- Leçon 4 : « Elle n'en savait rien » ne vient d'aucun cours. Retiré. Jean le Baptiste : la promesse de l'ange (Luc 1:15), que donne le diagramme et sur laquelle s'appuie la tradition, manquait. Ajoutée.
+- Leçon 4 : « Elle n'en savait rien », dit de la grâce reçue, dépassait la source : le diagramme dit seulement que Marie « ne sait rien encore de ce qui l'attend ». Retiré ; « déjà toute à Dieu », qui en vient, reste. Jean le Baptiste : la promesse de l'ange (Luc 1:15), que donne le diagramme et sur laquelle s'appuie la tradition, manquait. Ajoutée.
 - Leçon 5 : le Temple, la Loi de Moïse et la circoncision étaient supposés connus. Expliqués. Une nuance de l'ancienne version était perdue : l'étude de la langue et de l'histoire ne suffit pas à tirer le dogme de ces textes. Remise.
 - Leçon 6 : « les savants en ont privés » les gens simples, sans que l'on sache quand ni comment. La suppression après la conquête normande est racontée (cours 61/03, leçon 2). « Il se dit proche des gens simples » dépassait le cours : « il prend le parti des gens simples ». « Sanctifiée » expliqué.
 - Leçon 7 : la « médaille miraculeuse » est présentée ; « en communion » devient « unies à Rome ».
@@ -86,10 +86,12 @@ Aucune, dans les leçons des cours que j'ai lues et dans le diagramme. Leçons d
 Onze leçons, gardées. J'ai pesé la réunion des leçons 1 et 2, puis 3 et 4 : elles font de 1 100 à 1 500 mots et chacune répond à une vraie question ; réunies, elles seraient les plus longues et les plus chargées. Le sommaire va du deuxième siècle à la gloire de Marie sans retour en arrière.
 
 ### Contrôles
-Lus en entier : la nouvelle version, l'ancienne et `ancrage/`. Le diagramme a été lu par morceaux dont deux ont été coupés à l'affichage : ses lignes 113 à 130 et 225 à 260 ne sont pas relues. Les cours ont été consultés par recherche sur les faits nouveaux, et non lus en entier. Versets : `verifier.py`. Humaniser passée : peu de retouches, la prose se tenait.
+Lus en entier : la nouvelle version, l'ancienne et `ancrage/`. Le diagramme aussi, en entier. Les cours ont été consultés par recherche sur les faits nouveaux, et non lus en entier. Versets : `verifier.py`. Humaniser passée : peu de retouches, la prose se tenait.
 
 ### Erreurs dans les cours ou le diagramme
 Aucune trouvée dans ce que j'ai lu.
+
+Longueur après relecture : 15 226 mots, 1,70 fois l'ancienne. Sous le double, et suffisant : je n'ai pas trouvé d'autre trou à combler.
 
 ### Jugement
 Un débutant peut redire chaque leçon. Les plus exigeantes sont la 7, qui enchaîne la querelle, l'infaillibilité, les orthodoxes et Lourdes, et la 11, dont le raisonnement en trois pas demande une lecture lente. Elles se suivent toutes deux.
