@@ -58,3 +58,54 @@ Leçons 11 -> 17. Corps 14 015 -> environ 23 850 mots (x 1,70). Le double n'est 
 
 ## Erreurs trouvées
 Aucune nouvelle dans les leçons de cours lues ni dans la partie du diagramme relue. Les points 1, 3 et 4 de `erreurs-46-les-mysteres-de-l-enfance-et-de-la-vie-cachee.md` sont corrigés dans les textes actuels (« la plupart des spécialistes pensent », « souvent introduite », « décide de la renvoyer en secret »).
+
+## Relecture
+
+### Ma redite, leçon par leçon
+1. On voit un nouveau-né, et la foi reconnaît le Fils de Dieu : « mystère » dit les deux ensemble. Ce qu'il vit montre le Père, reprend l'histoire abîmée par Adam et nous sauve déjà, avant la croix qui accomplit tout. Il est vivant, et peut donc nous y donner part.
+2. Un vieux prêtre demande une preuve et devient muet. Marie demande comment, et dit oui. Jean naîtra d'une femme stérile, Jésus d'une vierge, et il est le Fils de Dieu.
+3. Marie salue Élisabeth, et Jean bondit : Jésus lui donne l'Esprit Saint. Jean est guéri avant de naître, Marie avait été préservée. Zacharie écrit « Son nom est Jean », retrouve la voix et chante surtout l'enfant de Marie.
+4. Jean appelle chacun à revenir à Dieu et plonge les gens dans le Jourdain. Son baptême prépare, celui du Christ donne la grâce. Il montre l'Agneau de Dieu et s'efface ; préparer le chemin de Dieu devant Jésus, c'est dire qui est Jésus.
+5. Jean reproche son mariage à Antipas et va en prison. Il fait demander à Jésus s'il est celui qui vient, et Jésus répond par ses œuvres. Il a la mission d'Élie sans être Élie, et meurt pour la vérité.
+6. Joseph veut se séparer de Marie sans l'accuser ; un ange lui dit d'où vient l'enfant et lui demande de le nommer. Il devient son père devant la loi, et Jésus est ainsi fils de David. Les deux listes le relient à Israël, puis à tous les hommes.
+7. Un recensement conduit la famille à Bethléem, la ville de David. L'enfant est couché dans une mangeoire, et des bergers sont prévenus les premiers. La paix qu'on leur chante est un don.
+8. Le Fils se fait petit en prenant notre condition, sans rien perdre. Il prend notre vie pour nous donner la sienne. Devenir comme un enfant, c'est accepter de recevoir.
+9. Jésus reçoit le signe de l'Alliance d'Abraham sans en avoir besoin, pour accomplir la Loi à notre place. Son nom veut dire « le Seigneur sauve ». Le baptême donne ce que la circoncision annonçait.
+10. Ses parents l'offrent au Temple avec deux oiseaux. Siméon le reconnaît, lumière des nations et gloire d'Israël, et annonce une épée à sa mère : la croix. Anne en parle dans la ville.
+11. Des savants païens suivent une étoile, l'Écriture leur dit où aller, et ils adorent. Hérode a peur, les scribes ne bougent pas. Les trois rois viennent de la tradition.
+12. Joseph part la nuit même. Dieu garde un vrai enfant par un homme juste. Hérode tue les petits garçons, l'Église les honore comme martyrs, et la famille s'installe à Nazareth.
+13. Osée parlait d'Israël ; son histoire est le croquis, celle de Jésus le tableau. Jésus rappelle aussi Moïse. Pour le massacre, Matthieu écrit « Alors », car Dieu ne l'a pas voulu.
+14. Matthieu et Luc racontent des scènes différentes et s'accordent sur l'essentiel. Ils disent des faits avec les mots de la Bible. On distingue ce qui est de foi, ce qui est enseigné constamment et ce qui reste ouvert.
+15. On le retrouve au bout de trois jours, et il dit « mon Père ». Ses parents savent qui il est, sans voir encore son chemin. Il se sait le Fils, et son intelligence d'homme apprend vraiment.
+16. Trente ans de village, de métier, de prière et d'obéissance, sans prodige. Les « frères » sont des parents. Une journée ordinaire peut donc unir à lui.
+17. L'Église dit « aujourd'hui » parce que celui qu'elle fête est vivant. Les fêtes suivent les jours comptés par Luc, et la date de Noël est celle d'une fête. On médite en regardant longuement une scène.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : trois traits annoncés, le deuxième n'était pas signalé.
+- 2 : « Très-Haut » non expliqué. « Le Fils de Dieu a voulu avoir besoin » de l'accord de Marie : ramené à « Dieu a voulu d'abord l'accord d'une femme ».
+- 3 : « Elle resta trois mois » semblait parler d'Élisabeth ; c'est l'arche.
+- 4 : « l'Esprit Saint et le feu » sans explication (l'ancienne en donnait une, elle revient). « Il sait maintenant qui c'est » contredisait la protestation de Jean juste avant. « En trois mots » était faux.
+- 6, 9, 10, 16 : quelques phrases répétitives ou en contraste, lissées.
+- 9 : « des descendants aussi nombreux que des nations entières » devient « que les étoiles » (Genèse 15:5).
+- 11 : « Ils posent partout la même question » : « partout » n'est pas dans Matthieu.
+- 12 : « Il n'ajoute aucune explication » : on ne savait plus qui ; c'est Matthieu.
+- 14 : le tableau des degrés avait perdu la virginité dans la naissance même ; remise parmi ce qui est de foi.
+- 15 : « Celle-ci est la troisième » était ambigu ; « le Fils de l'homme » est maintenant expliqué.
+- 16 : la fin racontait une seconde fois le baptême de Jésus, avec le même verset qu'à la leçon 4. Elle le rappelle et garde ce qui est propre à la leçon : le Père dit sa joie avant toute prédication. Remis d'un mot : les Évangiles sont écrits pour que l'on croie, non pour la curiosité.
+- 17 : « Toutes les scènes ont leur date » était inexact (ni la fuite ni le Temple à douze ans n'en ont dans le tableau) ; « presque toutes ». François est dit diacre, car on se demandait pourquoi il chante l'Évangile.
+
+### Découpage
+Dix-sept leçons, gardées. Aucune n'est petite (1 150 à 1 960 mots) et chacune répond à sa question. J'ai pesé trois réunions : 2 et 3, 4 et 5 (Jean), 12 et 13 (l'Égypte). Elles auraient fait des leçons de 2 500 à 2 900 mots, en mêlant un récit et une explication de texte pour la dernière. Jean occupe quatre leçons, ce qui est beaucoup ; le diagramme lui donne aussi un bloc entier.
+
+### « À relire de près », tranché
+- Cas imaginés : tous s'annoncent comme tels.
+- Baptême de Jean et Trente, Jean et Marie devant le péché originel, Israël et la Loi, l'épée et le seul Sauveur, la permission du mal, les degrés d'autorité, la vision de Dieu dans l'âme du Christ : conformes aux cours et à l'ancienne version, aux mêmes degrés.
+- L'exception à l'obéissance des enfants (n. 2217) : gardée, avec la vérification notée par l'auteur ; je ne l'ai pas refaite.
+- « Des adversaires des chrétiens dès l'Antiquité » (13) : le cours 07 le dit.
+
+### Limites
+Ancienne version, diagramme et ancrage lus. Dans les cours, j'ai cherché et lu les passages qui portent les faits nouveaux, sans relire les neuf cours en entier.
+Erreurs nouvelles dans le cours ou le diagramme : aucune dans ce que j'ai lu.
+
+### Jugement
+Un débutant peut redire les dix-sept leçons. Deux demandent plus d'effort : la 1, la plus longue, qui passe par saint Paul, Irénée et Bérulle, et la 15 dans sa dernière partie (le Fils sait tout comme Dieu et apprend comme homme, avec quatre degrés d'autorité). La 13 est abstraite, mais le croquis et le tableau la portent. Les récits (2, 5, 7, 12) sont les plus réussis. Rien ne demande de décision humaine.
