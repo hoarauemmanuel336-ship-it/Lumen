@@ -71,3 +71,15 @@ Source : cours 17/02.txt, l. 1803 (Confessions IX, 5, 13).
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés.
+
+## Relecture
+Les neuf corrections ont été relues dans leur leçon, avec les cours 17/02, 17/03 et 17/04 et la Chérubin. Toutes étaient utiles, et l'encadré sur le « cercle de la terre » est mieux à sa nouvelle place ; deux ont été retouchées. Aucun doute à trancher.
+
+- Leçon 3, « Un roi comme il n'y en eut jamais » : après le verset ajouté, « Il défendra les faibles » se rapportait à l'Esprit, sujet de la phrase d'avant, et non au roi.
+  Avant : Il défendra les faibles
+  Après : Ce roi défendra les faibles
+  Source : Isaïe 11:4.
+- Leçon 8, « Lève-toi, resplendis » : « Leurs voyageurs », les voyageurs des chameaux, était maladroit.
+  Avant : vers cette clarté, avec des {Isaïe 60:6|foules de chameaux}. Leurs voyageurs arrivent {Isaïe 60:6|chargés d’or et d’encens, proclamant les louanges du Seigneur}.
+  Après : vers cette clarté. Des caravanes arrivent : {Isaïe 60:6|Des foules de chameaux te couvriront}. Les voyageurs viennent {Isaïe 60:6|chargés d’or et d’encens, proclamant les louanges du Seigneur}.
+  Source : Isaïe 60:6.

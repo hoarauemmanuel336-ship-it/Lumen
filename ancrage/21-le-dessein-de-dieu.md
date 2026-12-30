@@ -201,3 +201,22 @@ Source : Matthieu 25:40 ; cours 21/03.txt, l. 1457-1499.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+Toutes les corrections ont été relues dans leur leçon, avec les cours et la Chérubin. Aucune ligne DOUTE à trancher. Le reste est gardé tel quel. Passé par humaniser. Corrigé :
+- Avant : Le prêtre Pinhas, petit-fils d'Aaron, le frère de Moïse, et sa descendance
+  Après : Le prêtre Pinhas, petit-fils du frère de Moïse, Aaron, et sa descendance
+  Pourquoi : on pouvait lire que Pinhas était le frère de Moïse.
+- Avant : De cette parole naîtra l'attente d'un Messie.
+  Après : De cette promesse naîtra l'attente d'un Messie.
+  Pourquoi : le psaume ajouté juste avant faisait de « cette parole » le psaume, alors qu'il s'agit de la promesse de Natan.
+- Avant : À la Transfiguration, quand Jésus paraît dans la gloire devant trois disciples, le Père le désigne :
+  Après : À la Transfiguration, où trois disciples voient sa gloire, le Père le désigne :
+  Pourquoi : la leçon 7 raconte la scène presque dans les mêmes mots ; ici, une incise suffit.
+- Avant : et en qui la tradition reconnaît le diable :
+  Après : et en qui le dernier livre de la Bible reconnaît le diable :
+  Pourquoi : l'identification est dans l'Écriture même (Apocalypse 12:9, cours 21/02.txt, l. 212), et « la tradition » revenait à la phrase suivante du paragraphe d'après.
+- Avant : Jésus s'est retiré, et il dit à Pilate,
+  Après : Jésus s'est retiré, et il dira à Pilate,
+  Pourquoi : les deux scènes semblaient se suivre ; Pilate vient bien plus tard.

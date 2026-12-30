@@ -94,3 +94,10 @@ Source : leçons 7 et 9 ; Judith 9:2-4 ; Esther 4:17m.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+
+Les douze corrections ont été lues dans leur leçon entière et contrôlées dans les cours et la Chérubin. Retouches :
+- Leçon 5, « Une seule réponse » : la règle sur l'héritage séparait « ce que les personnages ignorent » de ce que le lecteur sait. L'ordre est repris : ce que Sara vient de dire, la Loi, puis le parent qui existe.
+- Leçon 11 : « à ses traditions que Jésus rencontrera » se lisait mal. Devenu « des pharisiens de l'Évangile, attachés à la Loi et à ses traditions ».
+- Leçon 16, ouverture : « qui atteint tous les descendants d'Adam » n'expliquait pas le péché originel et contredisait presque l'exception de Marie. Devenu « cet état où les hommes naissent privés de l'amitié de Dieu depuis la faute d'Adam » (Catéchisme, n. 404-405 ; initiation 14-la-genese, leçon 6).

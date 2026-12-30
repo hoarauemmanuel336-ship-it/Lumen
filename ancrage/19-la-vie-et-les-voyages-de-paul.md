@@ -66,3 +66,7 @@ Source : cours 19/02.txt, l. 1528.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Une correction ; les autres changements sont justes et utiles.
+- Leçon 1, « Persécuter par zèle » : l'accusation contre Étienne venait de faux témoins (Actes des Apôtres 6:13 ; cours 19/02), et le texte la donnait sans le dire. « Des disciples comme lui » pouvait aussi désigner Saul. Après : « De faux témoins avaient accusé Étienne de parler contre l'un et l'autre, et Saul croit que des disciples comme celui-là les menacent. »

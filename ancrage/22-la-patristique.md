@@ -105,3 +105,10 @@ Source : cours 48/07, ligne 484
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+- Leçon 1, 313 : « ses évêques » pouvait renvoyer à l'Empire, et la liberté de l'Église, première des trois conditions, avait disparu. Après : « L'Église est libre depuis 313, quand l'Empire a cessé de la persécuter : ses évêques peuvent ».
+- Leçon 3, règne de mille ans : la vision de l'Apocalypse coupait le « Mais » de ce qu'il corrige. Elle passe en tête, et l'attente de Papias, Justin et Irénée touche de nouveau l'objection. Source : cours 22/03, l. 965-974 ; Apocalypse 20:4.
+- Leçon 7, « Rome a parlé » : « un sermon de Pélage » se lisait comme un sermon prononcé par Pélage. Après : « Dans un sermon, il combat l'erreur de Pélage, qui niait que la grâce soit nécessaire. » Source : cours 22/06, l. 253-269.
+- Les sept autres corrections sont justes et utiles. Aucun DOUTE à trancher.

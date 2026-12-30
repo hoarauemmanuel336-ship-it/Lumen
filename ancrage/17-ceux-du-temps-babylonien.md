@@ -102,3 +102,9 @@ Source : cours 17/17, ligne 705 ; Abdias 1:18
 
 ## Erreurs trouvées dans les cours
 Aucune, dans les passages consultés.
+
+## Relecture
+Neuf corrections relues dans leur leçon, versets confrontés à la Chérubin, faits aux cours. Deux retouches :
+- Correction 8 (leçon 6, le bon Samaritain) : « Deux passants s'éloignent » ne disait pas qu'ils avaient vu le blessé, ce qui fait justement le rapprochement avec Édom. Devenu « Deux passants le voient et s'éloignent » (Luc 10:31-32 ; cours 17/17, l. 907).
+- Correction 9 (leçon 6, les deux royaumes) : phrase hachée par les virgules. Devenu « les deux parties du peuple séparées depuis des siècles, l'ancien royaume du nord et Juda, sont réunies ».
+Les sept autres : rien à corriger.

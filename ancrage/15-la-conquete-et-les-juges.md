@@ -106,3 +106,8 @@ Source : Ruth 4:3 ; cours 15/04, lignes 561 et 607
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (le cours n'a pas été relu en entier).
+
+## Relecture
+Les dix corrections sont utiles et leurs faits se retrouvent dans la Chérubin et dans le cours. Deux phrases reprises :
+- Leçon 3, « Il n'y avait pas de roi » : dans « pour punir ce crime, manquent de l'anéantir », « l' » désignait le crime. Désormais : « manquent d'anéantir la tribu entière ».
+- Leçon 2, « Le passage du Jourdain » : l'explication de la manne séparait le sujet de son verbe. Désormais : « Alors cesse la manne, le pain venu du ciel qui le nourrissait au désert : … ».

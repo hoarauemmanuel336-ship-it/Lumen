@@ -156,3 +156,10 @@ Après : <p>Après cette peur, presque tous les manuscrits donnent douze versets
 Source : Marc 14:10 et 16:14.
 
 Erreurs trouvées dans les cours : aucune dans les passages consultés (les cours n’ont pas été relus en entier).
+
+## Relecture
+Les 23 corrections sont utiles, justes et bien placées. Quatre retouches :
+- Leçon 6, « Jésus seul » : « qu'il emmènera prier à Gethsémani » faisait prier les trois disciples ; Jésus prie, eux doivent veiller et s'endorment (Marc 14:32-37). Remplacé par « emmènera avec lui à Gethsémani ».
+- Leçon 2, « Le premier des quatre ? » : le Sermon et le Notre Père étaient donnés comme deux textes de Matthieu, alors que le Notre Père est dans le Sermon (Matthieu 6:9-13). La phrase le dit maintenant.
+- Leçon 2, « Un récit dans un autre » : virgule retirée, « la nuit de son arrestation » se lisait comme un élément de la liste.
+- Leçon 8, encadré « cette génération » : quatre incises de suite ; phrase remise en ordre, même contenu (cours 18/03, l. 1840).

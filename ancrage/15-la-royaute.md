@@ -75,3 +75,10 @@ Source : 2 Chroniques 3:14 ; Exode 26:33 ; cours 15/07.txt, lignes 574 et 1525.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les neuf corrections sont utiles, ainsi que celle de la leçon 2 sur les Amalécites (déjà faite). Quatre phrases reprises :
+- Leçon 10, « Jérusalem brûle » : la phrase sur l'arche laissait croire que le livre des Rois raconte sa disparition. 2 Rois 24 et 25 n'en parlent pas ; c'est le cours (15/13, ligne 226) qui la date de la destruction du Temple. Désormais : « Le récit ne dit rien de l'arche de l'Alliance, qui disparaît avec le Temple. »
+- Leçon 14, « Le Temple et l'assemblée » : le voile « fermait » était dit deux fois à une phrase d'écart. Désormais : « un voile séparait le Saint des saints de la grande salle » (Exode 26:33, 2 Chroniques 3:14).
+- Leçon 14, « Anne, l'arche et Marie » : « Elle y chante » ne renvoyait à aucun lieu. Désormais : « C'est là qu'elle chante ».
+- Leçon 6, « Un cœur qui se partage » : « dans la loi du roi, défend au roi d'Israël » se répétait et supposait encore cette loi connue. Désormais : « Mais le Deutéronome contient une loi du roi, qui lui défend d'avoir… ».

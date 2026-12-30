@@ -114,3 +114,13 @@ Source : Jean 2:14-21 ; cours 17/08, ligne 1506
 
 ## Erreurs trouvées dans les cours
 Aucune, dans les passages consultés.
+
+## Relecture
+Les onze corrections ont été relues dans leur leçon, avec le cours 17/08 et la Chérubin. Toutes étaient utiles et justes ; deux ont été retouchées pour la phrase seulement. Aucun doute à trancher.
+
+- Leçon 2, « L'épouse infidèle » : phrase hachée, où « il » arrivait avant « Jésus ».
+  Avant : À Gethsémani, où il prie la nuit de son arrestation, Jésus, innocent, accepte de la boire pour les pécheurs.
+  Après : La nuit de son arrestation, Jésus prie à Gethsémani et accepte, lui l'innocent, de la boire pour les pécheurs.
+- Leçon 4, « Une phrase dans tout le livre » : la coupure en deux phrases séparait le nom révélé de la parole qui le révèle.
+  Avant : que Dieu a révélé à Moïse. Il lui parla du milieu d'un buisson en feu et lui dit : {Exode 3:14|Je suis celui qui suis.}
+  Après : que Dieu a révélé à Moïse, du milieu d'un buisson en feu, en lui disant : {Exode 3:14|Je suis celui qui suis.}

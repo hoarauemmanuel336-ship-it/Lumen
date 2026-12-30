@@ -134,3 +134,9 @@ Source : Jonas 1:7 ; cours 17/19, ligne 214
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les treize corrections sont justes, sourcées et utiles. Trois retouches :
+- Leçon 3, « Attention » : la citation d'Amos 1:2 tenait en deux mots et coupait la phrase. Après : « Au début du livre, c'est de là que le Seigneur parle : {Amos 1:2|de Jérusalem il fait entendre sa voix}. Ce qu'Amos condamne est… » (« il » aurait désigné le Seigneur).
+- Leçon 4, « Attention » : « l'époux trompé menace sa femme » pouvait se lire d'Osée menaçant Gomer, alors que c'est Dieu qui parle. Après : « Au chapitre 2, Dieu menace l'épouse infidèle : ».
+- Leçon 6, « La ville labourée » : après le paragraphe sur Jérémie, « Isaïe, lui » et « les deux prophètes » laissaient un doute. Après : « Isaïe, le contemporain de Michée, annonce pendant l'invasion de 701 ».

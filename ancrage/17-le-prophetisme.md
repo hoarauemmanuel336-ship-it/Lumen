@@ -124,3 +124,9 @@ Source : cours 31/12.txt (né en 1542 en Castille, entré chez les carmes) ; cou
 
 ## Erreurs trouvées dans les cours
 Aucune. Les cours n'ont été ouverts que pour les passages vérifiés, sans être relus en entier.
+
+## Relecture
+Les dix-huit corrections sont justes, sourcées et utiles. Trois retouches :
+- Leçon 2, tableau, Ézéchiel : dans « La gloire de Dieu, en Babylonie, où il a été déporté », « il » pouvait désigner Dieu. Après : « où le prophète a été déporté avec une partie du peuple ».
+- Leçon 3, l'extase : « Au temps d'Élie » ouvrait deux paragraphes de suite. Après : « Sur le mont Carmel, devant Élie, les prophètes de Baal, un dieu des peuples voisins, crient et se tailladent ».
+- Leçon 4, Naaman : phrase lourde. Après : « la guérison d'un lépreux, le général syrien Naaman, donc un étranger et un ennemi d'Israël. »

@@ -179,3 +179,9 @@ Source : Sagesse 11:6-7 et 16:16-20 ; Exode 7 à 17 ; cours 16/08 (« chaque pla
 ## Erreurs trouvées dans les cours
 
 Aucune parmi les passages consultés.
+
+## Relecture
+Les onze corrections sont utiles et exactes. Trois passages repris :
+- Leçon 4, « Job en procès avec Dieu » : depuis que la leçon cite Job 19:6, où Job accuse Dieu d'injustice, la réponse du « Vérifiez » (« il croit que Dieu est juste ») contredisait le texte. Désormais : « il croit encore, même quand il l'accuse, que Dieu est juste ».
+- Leçon 5, « Où étais-tu ? » : Job 41:3 coupait en deux ce qui est dit de Léviathan, et « tout ce qu'il donne est une grâce » annonçait déjà la réponse de « Le verdict et la fin ». La citation vient maintenant après la phrase des Pères, dans son propre paragraphe, sans cette répétition.
+- Leçon 12, « Fidèle et ouvert » : « du surnom de l'un d'eux, Judas » laissait croire que Judas était le surnom. Désormais : « d'après l'un des fils, Judas, surnommé Maccabée » (1 Maccabées 2:4).

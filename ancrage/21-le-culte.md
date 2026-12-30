@@ -158,3 +158,13 @@ Source : cours 21/06 et 21/04 (cité parmi les Pères)
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+Toutes les corrections ont été relues dans leur leçon, avec les cours et la Chérubin. Aucune ligne DOUTE à trancher. Le reste est gardé tel quel. Passé par humaniser. Corrigé :
+- Avant : Un fleuve y coule comme dans le jardin d'Éden,
+  Après : Un fleuve coule dans la ville comme dans le jardin d'Éden,
+  Pourquoi : « y » suivait « L'Agneau est le Christ » et ne disait plus où.
+- Avant : et il lui demande de l'offrir en sacrifice sur une montagne.
+  Après : et il lui demande d'offrir ce fils en sacrifice sur une montagne.
+  Pourquoi : « l' » pouvait désigner la descendance.

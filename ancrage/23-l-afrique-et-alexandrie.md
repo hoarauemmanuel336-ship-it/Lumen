@@ -87,3 +87,11 @@ Source : reformulation, rien d'ajouté.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+- Leçon 3, Prière eucharistique II : phrase lourde, coupée en deux. Le fait (la plus courte) est dans le cours 23/19, l. 1042.
+- Leçon 3, Augustin : « a donné raison » puis « en donne la raison » se répétaient ; « explique pourquoi vers 400 ».
+- Leçon 6, les gnostiques : le salut par une connaissance secrète était dit ici, puis redit au début de la partie suivante, qui l'explique. La présentation garde seulement ce qu'il faut à cet endroit.
+- Leçon 7, « figure » : la définition séparait l'annonce du tableau et le tableau. Elle passe avant, rattachée au sens spirituel. Source : cours 23/10, l. 673-675.
+- Les autres corrections sont justes, celle de Luc 13 comprise (la tour est évoquée par Jésus lui-même, Luc 13:4). Aucun DOUTE à trancher.

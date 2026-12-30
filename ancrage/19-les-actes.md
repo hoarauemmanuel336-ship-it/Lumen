@@ -270,3 +270,8 @@ Source : Actes 9:15 ; leçon 5.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Deux corrections ; les autres changements sont justes et utiles.
+- Leçon 9, corrigé « Relire des épreuves » : « il a annoncé le Christ, comme le Seigneur l'avait annoncé à Ananie » pouvait se lire comme si le Seigneur avait annoncé le Christ à Ananie. Le verbe d'origine revient : « comme le Seigneur l'avait dit à Ananie, le disciple de Damas ».
+- Leçon 4, la réponse sur la Loi : deux deux-points dans la même phrase la rendaient lourde. Après : « ont rejeté ceux que Dieu leur envoyait. Ils l'ont fait avec Joseph, que ses frères ont vendu comme esclave en Égypte, puis avec Moïse lui-même, puis avec les prophètes. »

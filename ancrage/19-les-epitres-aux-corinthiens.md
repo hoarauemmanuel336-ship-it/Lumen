@@ -216,3 +216,13 @@ Source : Matthieu 26:39-44 ; cours 19/05, ligne 1165
 ## Erreurs trouvées dans le cours
 
 Aucune.
+
+## Relecture
+Sept corrections ; les autres changements sont justes et utiles.
+- Leçon 4, concile de Trente : après l'ajout, « au-dessus d'elle » pouvait désigner l'Église ou l'assemblée. Après : « au-dessus de la virginité ».
+- Leçon 4, Église latine : « celle des catholiques d'Occident » était inexact, car elle a des fidèles sur tous les continents. Après : « celle des catholiques de tradition occidentale ».
+- Leçon 10, Gethsémani : il manquait que Jésus s'en remet à la volonté du Père (Matthieu 26:39.42), et « trois fois » répétait la question. Après : « Il demanda à son Père d'écarter de lui la souffrance qui venait, tout en s'en remettant à sa volonté. »
+- Leçon 1, la crise : « Il écrit alors » suivait « Un membre de la communauté », et l'on ne savait plus qui écrivait. Après : « Au cours de cette crise, un membre de la communauté l'offense gravement, lui ou l'un de ses envoyés. Paul écrit alors » (cours 19/05).
+- Leçon 1, corrigé « Reconnaître une méthode » : le frère fragile tombe en imitant les autres, ce qui explique pourquoi il faut le ménager. Après : « s'il imitait ceux qui mangent la viande offerte aux idoles » (cours 19/04).
+- Leçon 7, chemin de Damas : « Saul est le nom juif de Paul » coupait le verset de son explication. L'indication passe avant : « ce que Paul, appelé Saul de son nom juif, entendit ».
+- Leçon 6, encadré « Attention » : deux deux-points dans la même phrase. Après : « Devant un homme né aveugle, Jésus a refusé cette idée : ».

@@ -208,3 +208,10 @@ Source : Zacharie 9:9, Jean 12:14-16
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages consultés.
+
+## Relecture
+Les 21 corrections ont été relues dans leur leçon ; faits et versets contrôlés dans les cours et la Chérubin. Aucune ligne DOUTE à trancher. Quatre retouches :
+- Leçon 10, exemple sur Schweitzer : « à l'image de leur temps » ne venait pas du cours, qui dit que ces auteurs ont mis dans les Évangiles ce qu'ils y apportaient (cours 18/07, l. 170). Texte posé : « à partir de leurs propres idées ».
+- Leçon 4, Béatitudes : « parce qu'elles commencent par le mot « heureux » » n'expliquait pas le nom. Texte posé : « des paroles qui proclament quelqu'un heureux » (cours 18/05, l. 1077).
+- Leçon 11, recensement : « le père d'Hérode Antipas, comme Matthieu » se lisait mal ; phrase coupée en deux, « Comme Matthieu » en tête.
+- Bilan, exercice 3 : « avait dit à Jérusalem » pouvait désigner le lieu ; « avait écrit, en s'adressant à Jérusalem ».

@@ -130,3 +130,9 @@ Source : leçon 15 ; Nombres 13:2 et 14:3-8.
 
 ## Erreurs trouvées dans les cours
 Aucune relevée. Les cours n'ont été consultés que sur les points repérés, pas relus en entier.
+
+## Relecture
+
+Les neuf corrections ont été lues dans leur leçon entière et contrôlées dans les cours et la Chérubin. Deux retouches :
+- Leçon 16, corrigé 3 : « Les cinq sœurs ne l'ont pas encore » s'opposait à « le peuple voyait la terre », qui a disparu. Devenu « Les cinq sœurs n'y sont pas encore entrées non plus ».
+- Leçon 11, partie 2 : « Parmi celles qui vivent dans l'eau, il ne mange que celles » devient « Parmi les bêtes aquatiques, il ne mange que celles » (répétition).

@@ -84,3 +84,10 @@ Source : Colossiens 3:9-10 ; cours 19/09.txt, l. 867 et 1016.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les onze corrections sont justes et utiles, versets contrôlés dans la Chérubin et faits dans les cours. Quatre retouches :
+- Leçon 7 : « Paul lui-même, appelé aussi Saul, quand il persécutait » laissait croire qu'il ne s'appelait Saul qu'avant sa conversion, idée que le cours 19/02 écarte. Devient : « Paul lui-même, dont Saul est le nom juif, quand celui-ci persécutait les chrétiens ».
+- Leçon 4, corrigé « Raconter une naissance » : la phrase ajoutée répétait « les coups et la prison » et revenait en arrière dans le récit. Le chant est maintenant placé à son moment : « les coups et la prison, où ils chantent les louanges de Dieu ».
+- Leçon 4 : le mot grec « vient des philosophes stoïciens » disait trop ; il « appartient à la langue des philosophes stoïciens » (cours 19/08 : « appartient au vocabulaire »).
+- Leçon 5 : « pharisien, du courant juif le plus strict à l'observer » était maladroit. Devient : « Israélite, membre des pharisiens, le courant juif le plus strict, et irréprochable selon la Loi » (Actes 26:5).

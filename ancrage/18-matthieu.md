@@ -196,3 +196,10 @@ Source : Genèse 4:8.10.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 16 corrections sont utiles et justes. Quatre retouches :
+- Leçon 2, Tamar : « restée veuve sans enfant, se déguisa en prostituée » taisait le tort qu'on lui faisait, que le cours donne (« privée du fils que la loi lui devait », cours 18/03, l. 353 ; Genèse 38:14.26). Rétabli.
+- Leçon 6, partie 3 : la phrase sur les Samaritains coupait la consigne de « Le livre finira pourtant » ; la phrase suivante nomme maintenant Jésus et ses disciples, pour que l'opposition se voie.
+- Leçon 6, partie 5 : « le jour du sabbat, le jour de repos où » allégé.
+- Leçon 8, partie 1 : « Pierre répond… Jésus lui répond… Il lui dit » : répétition retirée.

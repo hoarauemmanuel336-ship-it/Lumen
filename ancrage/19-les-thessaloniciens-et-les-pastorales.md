@@ -109,3 +109,9 @@ Source : cours 19/01, ligne 374
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les dix corrections sont justes et utiles, versets contrôlés dans la Chérubin et faits dans les cours. Trois retouches :
+- Leçon 5 : la question des pharisiens est un épisode précis (Marc 7:5), non une habitude. Devient : « et ils demandèrent un jour à Jésus […] Il leur répondit ».
+- Leçon 6, carte « Pour un disciple » : « certains y voient » pouvait désigner certains des maîtres combattus. Devient : « certains savants y voient ».
+- Leçon 12 : « comme un serviteur dans une parabole » devient « comme le fait un serviteur dans une parabole », plus clair.

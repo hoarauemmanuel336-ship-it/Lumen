@@ -73,3 +73,9 @@ Source : cours 85/02.txt, l. 798 (« le père des moines d'Occident ») ; cours 
 
 ## Erreurs trouvées dans les cours
 Aucune nouvelle dans les passages consultés.
+
+## Relecture
+Dix corrections relues dans leur leçon, versets confrontés à la Chérubin, faits aux cours. Deux retouches :
+- Correction 2 (leçon 3, l'Alliance) : trois appositions se suivaient dans la même phrase (l'amour fidèle, la bonté, l'engagement), et l'on perdait le fil. Coupée en deux : « ...en vertu de l'Alliance. Par elle, Dieu s'est engagé envers Israël, et le priant lui rappelle ce qu'il a promis d'être. »
+- Correction 6 (leçon 6, Psaume 38) : « Celui qui prie le Psaume 38 est malade » pouvait se lire de tout lecteur qui prie ce psaume. Devenu « Le priant du Psaume 38 est malade ».
+Les huit autres : rien à corriger.

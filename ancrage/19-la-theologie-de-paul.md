@@ -214,3 +214,11 @@ Source : cours 19/07 et 19/10 (Magnifica humanitas 176)
 Aucune.
 
 DOUTE : leçon 6, exercice 3 : le corrigé dit que des chrétiens se sont servis de ces phrases « pour dominer » ; le cours l'établit pour l'esclavage (19/10) et, pour les épouses, met seulement en garde contre cet usage (19/07). Laissé tel quel.
+
+## Relecture
+Les 22 corrections sont utiles et justes. Trois retouches :
+- Leçon 2, saint Augustin : « évêque d'Hippone […] pensait d'abord » datait mal son erreur, antérieure à son épiscopat ; « futur évêque d'Hippone » (cours 19/03, l. 1961 et 2017).
+- Leçon 2, « La foi qui agit » : second « c'est-à-dire » du paragraphe retiré.
+- Leçon 4, « Un seul olivier » : « faite des patriarches […] que Dieu leur a faites », répétition retirée.
+
+DOUTE tranché (leçon 6, exercice 3, « pour dominer ») : gardé. L'usage abusif d'Éphésiens 5 contre les épouses est assez réel pour que l'Église le rejette : François, Amoris laetitia 156 (vatican.va), écarte les interprétations inappropriées de ce passage et cite saint Jean-Paul II. La leçon le prépare par « Cette page ne permet à aucun mari de dominer sa femme ».

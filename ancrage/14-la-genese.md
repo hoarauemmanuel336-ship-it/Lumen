@@ -471,3 +471,13 @@ Source : Jean 19:34 ; cours 14/02, ligne 581.
 - Cours 14/03, ligne 690 (corrigé) : « Abraham accueille en plein jour, sous sa tente ». Genèse 18:8 dit que les visiteurs mangent « sous l'arbre », et Genèse 18:9-10 que Sara est dans la tente ; le même cours dit bien « un repas sous un arbre » à la ligne 522.
 
 DOUTE : leçon 6, ni l'initiation ni le cours (14/02, ligne 1636) ne disent ce que l'étude des gènes apporte au juste sur l'origine de l'humanité ; rien n'a été ajouté de mémoire. Une phrase sourcée aiderait le lecteur à voir où est la difficulté.
+
+## Relecture
+
+Toutes les corrections ont été lues dans leur leçon entière et contrôlées dans les cours et la Chérubin. Retouches :
+- Leçon 4, corrigé « Lire l'interdit » : « Après avoir donné cet ordre » devient « Après avoir posé cet interdit », le mot de l'objection à laquelle on répond.
+- Leçon 11, « Un champ et une grotte » : « puis Léa […] et enfin Jacob » donnait un ordre des enterrements que Genèse 49:31 ne donne pas. Devenu « ainsi que Léa […], puis Jacob lui-même ».
+- Leçon 14, « Le sceptre de Juda » : on vengeait Dina sans savoir de quoi. Ajouté « qui y avait été violée » (Genèse 34:2).
+- DOUTE de la leçon 6, tranché : une phrase dit maintenant ce que l'étude des gènes apporte (« elles font penser que les hommes descendent d'une population de plusieurs milliers d'individus plutôt que d'un seul couple »), sans quoi la difficulté restait invisible. Sources : Harpending et autres, « Genetic traces of ancient demography », 1998 (https://pmc.ncbi.nlm.nih.gov/articles/PMC19224), qui estime la population ancestrale à environ 10 000 reproducteurs, souvent réduite à quelques milliers d'adultes ; Commission théologique internationale, « Communion et service », 2004, n. 63, qui parle d'une « population humanoïde de lignage génétique commun » (vatican.va) ; Society of Catholic Scientists, « Common Questions », qui parle d'au moins quelques milliers d'individus. Le reste du passage (Pie XII, hypothèses, aucun texte qui tranche autrement) est inchangé.
+
+COURS : 14/03, ligne 690, « Abraham accueille en plein jour, sous sa tente » : confirmé, Genèse 18:8 fait manger les visiteurs « sous l'arbre », et le même cours dit « un repas sous un arbre » à la ligne 522.

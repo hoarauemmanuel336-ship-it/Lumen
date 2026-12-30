@@ -127,3 +127,8 @@ Source : Apocalypse 20:1-6 ; cours 20/07.txt, l. 1442 à 1453.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+- Leçon 3, « Trois manières de lire » : « la venue de l'Antichrist, l'adversaire du Christ, puis le combat final » se lisait comme une liste de quatre événements ; « c'est-à-dire de l'adversaire du Christ » lève le doute.
+- Leçon 8, « Marie ou l'Église ? » : depuis l'ajout de la scène du Temple, « C'est là » pouvait renvoyer au Temple ; remplacé par « C'est au Calvaire » (cours 20/07.txt, l. 899).
+- Les seize autres corrections sont exactes et utiles : rien à corriger.

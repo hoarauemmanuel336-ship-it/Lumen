@@ -154,3 +154,9 @@ Source : Jean 18:39-40 ; cours 18/06, ligne 2106
 
 ## Erreurs trouvées dans les cours
 Aucune, dans les passages du cours 18/06 consultés pour ces points (le cours n'a pas été relu en entier).
+
+## Relecture
+Les 14 corrections ont été relues dans leur leçon ; faits et versets contrôlés dans les cours et la Chérubin. Aucune ligne DOUTE à trancher. Trois retouches :
+- Leçon 2, « Le même Jésus » : la phrase disait que Jean est « seul à raconter […] le dernier repas où il lave les pieds de ses disciples », donc seul à raconter le dernier repas, ce qui est faux. Texte posé : « ou le lavement des pieds des disciples, au dernier repas ». L'exercice du plan emploie ce même nom.
+- Même phrase : « au dernier repas » était répété ; l'Eucharistie est maintenant instituée « à ce même repas ».
+- Leçon 14, « Le juge et le jugé » : « un brigand » figurait déjà dans le tableau ; le texte dit « réclament Barabbas à sa place », ce qui rétablit aussi le « à la place de Jésus » de l'ancien texte.

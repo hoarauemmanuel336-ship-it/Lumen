@@ -124,3 +124,12 @@ Après : <p>Jean affirme à des croyants peu nombreux et divisés : {1 Jean 5:4|
 Source : Jean 3:16.
 
 Erreurs trouvées dans les cours : aucune.
+
+## Relecture
+- Leçon 4, « Le malade et les presbytres » : « ont contesté l'onction des malades » ne disait pas ce qui était contesté ; Luther la rejette comme sacrement (cours 20/02.txt, l. 1131). La phrase dit maintenant qu'ils ont refusé d'y voir un sacrement.
+- Leçon 4, Job : temps accordés (« avait perdu », puis « a crié »).
+- Leçon 6, l'agneau de la Pâque : « ses maisons » et « le protégea » étaient difficiles à rattacher ; le sang est mis « sur la porte des maisons » et protège « le peuple » (Exode 12:7.13).
+- Leçon 8, le serpent : le « déjà » qui reliait la promesse du serpent à celle de la lettre avait disparu, et « Où est la différence ? » ne se rattachait plus à rien ; le lien est rétabli.
+- Leçon 9, concile de Nicée : phrase remise dans l'ordre, Arius d'abord.
+- Leçon 10, « le Verbe » : « C'est lui » pouvait renvoyer au corps ; remplacé par « C'est ce Fils ».
+- Les douze autres corrections sont exactes et utiles : rien à corriger.

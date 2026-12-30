@@ -126,3 +126,9 @@ Source : le texte de la partie, d'après le Catéchisme, n. 1545.
 
 Erreurs trouvées dans les cours (rien n'y a été touché) :
 - cours 20/01.txt, l. 1310 et 1327 (définition et mot clé « Communion des saints ») : « l'union de tous les membres de l'Église, ceux qui sont en chemin sur la terre et ceux qui sont parvenus auprès de Dieu » oublie les défunts qui achèvent leur purification. Preuve : le cours 05/02.txt les nomme dans la même définition (« unit les fidèles de la terre aux saints du ciel et aux défunts qui achèvent leur purification »).
+
+## Relecture
+- Leçon 8, mot clé « Communion des saints » : « en purification après la mort » se lisait mal et ne disait pas de qui l'on parle ; le mot clé nomme maintenant les fidèles de la terre, les défunts qui achèvent leur purification et les saints du ciel, comme la définition.
+- Les dix-sept autres corrections sont exactes et utiles : rien à corriger.
+
+COURS : cours 20/01.txt, l. 1310 et 1327, la définition et le mot clé « Communion des saints » disent « tous les membres de l'Église » et ne nomment que ceux de la terre et ceux qui sont auprès de Dieu ; les défunts qui achèvent leur purification manquent (Catéchisme, n. 962).

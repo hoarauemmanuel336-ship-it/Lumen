@@ -60,3 +60,9 @@ Source : Baruch 1:3 ; cours 17/07.txt, l. 309-310, 329 et 360 ; cours 17/05.txt,
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les huit corrections sont justes, sourcées et utiles. Trois retouches :
+- Leçon 7, « Il a paru sur la terre » : Baruch 4:1 était déjà cité en entier plus haut dans la leçon, et le verset « nomme » la sagesse dans la Chérubin seulement (le grec dit « celle-ci », cours 17/07.txt, l. 628). Après : « Tout le poème parle d'elle, et le verset suivant en parle encore, pour l'identifier à la Loi. »
+- Leçon 7, corrigé de « Tenir deux lectures », pour la même raison. Avant : « le verset suivant la nomme ». Après : « le verset suivant parle encore d'elle ».
+- Leçon 7, « Une lecture à Babylone » : « Le Temple est brûlé » était redit deux phrases plus loin. Après : « Le Temple est en ruine ».

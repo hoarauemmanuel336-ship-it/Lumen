@@ -87,3 +87,14 @@ Source : Jean 18:33-36 ; leçon 3 de l'initiation (Jean 19:11)
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les huit corrections ont été relues dans leur leçon, avec le cours 17/09, les cours 13/07 et 13/08 et la Chérubin. Toutes étaient utiles ; deux ont été retouchées. Aucun doute à trancher.
+
+- Leçon 5, « Celui qui vient avec les nuées » : la phrase ajoutée sur le règne humain coupait « Qui est-il ? » de celui dont on parle, et « il » renvoyait à l'homme de la création.
+  Avant : Qui est-il ? Beaucoup d'exégètes y voient le peuple fidèle
+  Après : Qui est ce Fils d'homme ? Beaucoup d'exégètes y voient le peuple fidèle
+- Leçon 6, « Le bélier et le bouc » : « cet empire » n'avait pas d'antécédent clair, le seul royaume nommé dans la phrase étant celui des Mèdes et des Perses.
+  Avant : et sa grande corne est le premier roi de cet empire.
+  Après : et sa grande corne est le premier roi de l'empire grec.
+  Source : Daniel 8:21-22 ; cours 17/09, ligne 1164.

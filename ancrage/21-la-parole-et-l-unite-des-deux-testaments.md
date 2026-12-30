@@ -145,3 +145,16 @@ Source : Jean 4:7 et 4:22.
 
 ## Erreurs trouvées dans les cours
 Aucune. L'erreur sur Fauste (correction 14) était propre à l'initiation : le cours dit bien qu'Augustin répond à un livre.
+
+
+## Relecture
+Toutes les corrections ont été relues dans leur leçon, avec les cours et la Chérubin. Aucune ligne DOUTE à trancher. Le reste est gardé tel quel. Passé par humaniser. Corrigé :
+- Avant : Il prend l'Évangile retaillé par Marcion, au moment où Jésus ressuscité apparaît à ses disciples.
+  Après : Il ouvre l'Évangile retaillé par Marcion à la page où Jésus ressuscité apparaît à ses disciples.
+  Pourquoi : « prend… au moment où » se lisait mal : c'est une page du livre, non un moment.
+- Avant : Qui le ferme perd leur sens avec lui.
+  Après : Qui ferme l'Ancien Testament perd leur sens avec lui.
+  Pourquoi : « le » pouvait désigner le Nouveau Testament, sujet de la phrase d'avant ; texte d'origine remis.
+- Avant : et il touchait des lépreux, qu'elle déclare impurs.
+  Après : et il a touché un lépreux, un homme qu'elle déclare impur.
+  Pourquoi : Les Évangiles racontent un seul lépreux touché par Jésus (Matthieu 8:3, Marc 1:41, Luc 5:13) ; le pluriel et l'imparfait en faisaient une habitude.

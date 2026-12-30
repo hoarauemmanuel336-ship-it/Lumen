@@ -123,3 +123,10 @@ Source : Actes des Apôtres 2:3-4 et 2:16-17 ; cours 18/05.txt, l. 2386 et 2425.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 15 corrections ont été relues dans leur leçon ; faits et versets contrôlés dans les cours et la Chérubin. Aucune ligne DOUTE à trancher. Quatre retouches :
+- Leçon 11, « Attention » : après l'ajout sur la Genèse, « Elle dit que notre conduite… » renvoyait à la Genèse et non à la parabole. Texte posé : « La parabole dit que… ».
+- Leçon 8, définition du collecteur d'impôts : « fils du roi Hérode, qui gouvernait la Galilée » laissait croire que le roi gouvernait alors. Texte posé : « le fils du roi Hérode, alors à la tête de la Galilée ».
+- Leçon 14 : avec Judas en sujet, « l'embrasser » n'avait plus de nom proche ; « On vient arrêter Jésus » au lieu de « On vient l'arrêter ».
+- Leçon 3, Magnificat : « qui porte le nom de son premier mot » était maladroit ; retour à « nommé d'après son premier mot en latin, que l'Église reprend chaque soir ».

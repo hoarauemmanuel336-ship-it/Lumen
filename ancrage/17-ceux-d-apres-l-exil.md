@@ -138,3 +138,14 @@ CORRECTIONS : 20
 ## Erreurs trouvées dans les cours
 
 - Cours 17/18 (Joël), ligne 546 : « Le geste des pénitents est devenu celui de toute l'Église, qui se reconnaît tout entière pécheresse et appelée au retour. » L'Église est sainte et ses membres sont pécheurs : le cours 05/02 (ligne 940) et le cours 102/05 (ligne 56, d'après la profession de foi de Paul VI) le disent ainsi. Formule à reprendre, par exemple : « celui de toute l'Église, dont tous les membres se reconnaissent pécheurs et appelés au retour ». Le cours n'a pas été touché.
+
+## Relecture
+Vingt corrections relues dans leur leçon, versets confrontés à la Chérubin, faits aux cours. Cinq retouches :
+- Correction 8 (leçon 2, la vengeance) : « Dieu dit pourtant » opposait deux idées qui ne s'opposent pas. Devenu « Dieu promet de venger les innocents de Juda que des peuples voisins ont tués ».
+- Correction 15 (leçon 6, le transpercé) : la phrase sur la traduction grecque séparait « comme s'il s'agissait d'un autre » de « cette étrangeté », qui semblait alors désigner la traduction. L'étrangeté vient d'abord, puis l'embarras des traducteurs (cours 17/21, l. 957-964), puis ce que Zacharie laisse comprendre.
+- Correction 17 (leçon 7, la vallée) : « ouverte » revenait deux fois dans la phrase. Allégée.
+- Correction 19 (leçon 10, le Carmel) : deux phrases voisines commençaient par « Et ». Le premier est retiré.
+- Correction 20 (leçon 10, Hérode) : « Jésus y voit l'annonce de sa propre Passion » suivait le reproche fait au mariage, et non plus la mort de Jean. L'ordre est rétabli : le reproche, puis la mort (Marc 6:17-18 ; cours 46/02, l. 793 et 842).
+Les quinze autres : rien à corriger.
+
+COURS : 17/18 (Joël), ligne 546, « toute l'Église, qui se reconnaît tout entière pécheresse » : signalement confirmé. Le concile dit que l'Église « enferme des pécheurs dans son propre sein » et qu'elle est « à la fois sainte et toujours appelée à se purifier » (Lumen gentium 8, cité dans le cours 102/05, l. 55, et rappelé dans le cours 05/02, l. 940) : les pécheurs sont ses membres. Le cours n'a pas été touché.

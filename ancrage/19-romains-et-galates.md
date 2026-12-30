@@ -137,3 +137,14 @@ Source : cours 19/03.txt, l. 2262 ; 19/06.txt, l. 1412.
 Aucune.
 
 DOUTE : leçon 1, l'exercice 3 est relié à « ce que révèle le ton de la lettre » (objectif et « Je sais… »), mais son énoncé et son corrigé ne parlent que de l'autorité de l'Évangile. Le ton est bien enseigné dans la leçon ; rien n'a été changé, car ce n'est pas un défaut d'appui.
+
+## Relecture
+Les dix-neuf corrections sont justes et utiles, versets contrôlés dans la Chérubin et faits dans les cours. Retouches :
+- DOUTE de la leçon 1, tranché : l'exercice 3 est relié au ton de la lettre et ne le demandait pas. Ajout d'une question (« Et que révèle le ton si rude de la lettre aux Galates ? ») et de deux phrases au corrigé, tirées de la leçon.
+- Leçon 8 : « Les Galates suivaient déjà ce calendrier » devient « avaient déjà commencé à suivre », comme le dit le cours 19/06.
+- Leçon 12 : « Paul pense au jour où il croit à la promesse » : « il » se lisait comme Paul. Devient « où Abraham croit », puis « Il obéit ».
+- Leçon 14 : la définition de la Réforme coupait la phrase en deux. Elle a maintenant sa phrase : « la Réforme, un mouvement parti de Martin Luther, donnera naissance au protestantisme. Ses grands débats se feront […] ».
+- Leçon 2 : « Il monte […] et il a emmené » devient « Il y vient […] et il a emmené » ; « le compagnon de Paul », plus bas, est retiré, puisque Barnabé est désormais présenté avant.
+- Leçon 11 : dans l'énumération, Abraham, Isaac et Jacob semblaient s'ajouter aux patriarches. Devient « les patriarches, c'est-à-dire les ancêtres du peuple, Abraham, Isaac et Jacob ».
+- Leçon 5 : l'arche est le coffre « où l'on gardait les tables de la Loi, tout au fond du sanctuaire ».
+- Leçon 1 : « les conciles, les assemblées des évêques de l'Église, ont repris » devient « les conciles, qui sont des assemblées d'évêques, ont repris ».

@@ -59,3 +59,9 @@ Source : cours 23/12.txt, l. 239 et 279.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+
+## Relecture
+- Leçon 5, infaillibilité : il manquait des conditions : le pape parle comme pasteur suprême de tous les chrétiens, et la doctrine est à tenir par toute l'Église. Ajoutées. Source : cours 03, les quatre conditions de Pastor aeternus (plan.txt, l. 125).
+- Leçon 6, récit de la Genèse : Ève arrivait sans présentation ; « la première femme » ajouté.
+- Les autres corrections sont justes et utiles ; le choix entre dehors et dedans suit le corrigé du cours 23/12, l. 279. Aucun DOUTE à trancher.
