@@ -53,3 +53,48 @@ Corps : 11 730 mots avant, 21 660 après (x 1,85). Leçons : 9 avant, 19 après.
 ## Erreurs trouvées
 - `cours/45/04.txt`, ligne 105 (cours « Les deux volontés », leçon « Une réconciliation politique »). Texte réel : « leurs adversaires les nommaient « monophysites », d'après le grec *mia physis*, « une seule nature » ». Correction : « d'après le grec *monos*, « seul », et *physis*, « nature » ». Preuve : cours 45/02, leçon sur Eutychès, et le diagramme donnent *monos* et *phusis* ; *mia physis* est l'origine de « miaphysites ».
 - `cours/45/01.txt`, ligne 635, et `cours/45/02.txt`, ligne 37 : Nestorius meurt « vers 451 » dans l'un, « vers 450 » dans l'autre. Les deux sont approximatifs ; une seule date serait à retenir. L'initiation n'en donne pas.
+
+## Relecture
+**Redite de chaque leçon**
+1. Jésus dort dans la barque comme un homme et la mer lui obéit comme à Dieu ; il pardonne aussi les péchés en son propre nom. Il est donc vrai homme, vrai Dieu, et un seul. « Qui ? » n'a qu'une réponse, le Fils ; « quoi ? » en a deux.
+2. On se trompe en perdant le vrai homme, le vrai Dieu ou l'unité. En 451, Chalcédoine garde les trois : un seul Christ « en deux natures », avec quatre « sans ». Il est de même nature que le Père, et de même nature que nous, sauf le péché.
+3. La foi précède ses mots, comme l'enfant qui connaît sa mère. Arius fait du Fils une créature et Nicée répond « consubstantiel ». Apollinaire lui retire l'intelligence humaine et il est condamné en 381.
+4. Nestorius refuse « Mère de Dieu », Éphèse le dépose, la paix se fait en 433. Eutychès tombe dans l'excès inverse, l'assemblée de 449 le rétablit sous la menace. Chalcédoine lit la lettre de Léon et tranche.
+5. Pour unir l'Empire, on propose une seule volonté, puis on interdit d'en parler. Martin et Maxime refusent et le paient ; le concile de 681 leur donne raison. Honorius a été négligent, il n'a rien défini.
+6. Coptes et catholiques ne donnaient pas le même sens à « nature ». En 1973, puis en 1994 avec les Assyriens, on a reconnu la même foi. L'unité entière reste à retrouver.
+7. Ma main est réelle sans être quelqu'un : l'humanité de Jésus est réelle, et elle est au Fils. Il ne lui manque rien. Cette union commence à la conception et ne finit pas, même dans la mort.
+8. On dit tout de la même personne, comme du médecin violoniste, mais non d'une nature ce qui est à l'autre. Marie est mère de quelqu'un, et ce quelqu'un est Dieu. Dieu est donc mort pour nous, dans sa chair.
+9. Le Fils prend notre vie pour nous donner la sienne. Il est Fils par nature, nous le devenons par adoption. S'il était adopté, notre adoption ne tiendrait à rien.
+10. À Gethsémani, « ma volonté » est sa volonté d'homme. Elle recule devant la mort, puis elle accepte. Il a deux volontés parce qu'il a deux natures.
+11. Tenté trois fois au désert, il refuse. Il ne pouvait pas pécher, parce que ses actes sont ceux du Fils. Il est libre comme le maître au piano.
+12. À douze ans, il apprend, et il sait de qui il est le Fils. Saint Thomas distingue l'expérience, ce que Dieu donne et la vision du Père. Son autorité et sa prière montrent qu'il savait qui il était.
+13. Jésus dit que le Fils ne connaît pas la date de la fin. Selon l'Église, il n'ignorait rien de sa mission, et il n'avait pas à révéler cette date. Il demande de veiller, et il nous a connus chacun.
+14. Jésus est saint parce que son humanité est celle du Fils. Il est la source, les saints sont des vases. Sa grâce passe de la tête aux membres, par les sacrements.
+15. Il pleure Lazare, il se met en colère dans la synagogue, sans que l'émotion l'entraîne au mal. Il lave les pieds de ses disciples et demande d'en faire autant. Il donne la force de l'imiter.
+16. Pierre refuse qu'on se prosterne devant lui, Jésus l'accepte de Thomas. L'honneur va à la personne, et la sienne est divine. Marie et les saints sont vénérés, non adorés.
+17. On ne pouvait pas peindre un Dieu que personne n'avait vu ; il s'est fait voir. L'honneur rendu à l'image passe au modèle. C'est le Christ que l'on adore le Vendredi saint.
+18. Un soldat ouvre le côté de Jésus, il en sort du sang et de l'eau. Son cœur est le signe de trois amours. On l'adore parce que c'est le sien.
+19. Marguerite-Marie rapporte la plainte du Christ. On y répond en se donnant et en réparant ; il nous voyait déjà à Gethsémani. Sa vision n'est pas de foi, le culte ne repose pas sur elle.
+
+**Ce qui restait plus difficile à redire** : la leçon 13 (plusieurs lectures d'une phrase, puis un tableau de degrés d'autorité) et, dans la leçon 12, les trois sciences. Le chemin y est ; la matière est fine. Je les ai laissées.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- Mots employés avant d'être expliqués : les Apôtres (leçon 3), le Credo, les « actes », les « Pères » (4), « martyr » (5), saint Paul (8), le Temple (11), la Pâque et « Rome » au sens d'un service du pape (12).
+- Leçon 4 : Eutychès n'était pas relié au moine sans nom de la leçon 2 ; la goutte de miel fait le lien.
+- Leçon 5 : le décret de 648 « remplace » celui de 638 ; la peine des particuliers est un châtiment corporel suivi de l'exil (cours 45/04), « fouetté » en disait plus.
+- Leçon 6 : le nom « monophysites », que ces Églises refusent, est dit.
+- Leçon 14 : Jean 1:16, présent dans l'ancienne version, est remis à l'image de la source.
+- Leçon 15 : une phrase lourde sur la règle du sabbat récrite.
+- Leçon 16 : Corneille attendait « avec impatience », détail inventé ; Actes 10:24 dit qu'il avait réuni ses parents et ses amis.
+- Leçon 17 : la lettre à l'évêque de Marseille, hachée, liée en une phrase.
+- Humaniser passée sur l'ensemble : pas d'autre retouche nécessaire.
+
+**Points « À relire de près », tranchés**
+- Leçon 3 : gardé. L'argument « Dieu sans Parole » est dans le cours 28/02 (lignes 228 et 233), chez Alexandre d'Alexandrie, repris par ses successeurs ; le texte ne l'attribue à personne. Le sens donné à « Fils » par les amis d'Arius y est aussi (ligne 525).
+- Leçon 13 : gardé. Le cours 45/06 (ligne 239) donne le jour joyeux comme un tour de la langue courante, que Grégoire reprend ; le texte n'attribue pas l'exemple à Augustin.
+- Leçons 10 et 11 : gardés. Les deux mouvements viennent de saint Thomas (cours 45/04) ; le « raccourci » est une lecture prudente du récit.
+- Leçon 15 : gardé, faits de notoriété publique sur François, Vincent de Paul et Jérôme. Leçon 16 : l'ordre des scènes est annoncé, rien à changer.
+- Récits des leçons 4, 5, 6 et 19 comparés aux cours 45/01, 02, 04 et 08 : dates, nombres et enchaînements justes.
+
+COURS : `cours/45/04.txt`, ligne 105. Texte réel : « leurs adversaires les nommaient « monophysites », d'après le grec mia physis, « une seule nature » ». Correction : « d'après le grec monos, « seul », et physis, « nature » ». Preuve : cours 45/01 et diagramme de la paire (« Le monophysisme, du grec monos, « seul », et phusis, « nature » ») ; mia physis a donné « miaphysites ».
+COURS : mort de Nestorius « vers 451 » dans `cours/45/01.txt` (ligne 635) et « vers 450 » dans `cours/45/02.txt`. Correction : une seule date approximative, la même dans les deux. Preuve : les deux cours se contredisent ; l'initiation ne donne pas de date.

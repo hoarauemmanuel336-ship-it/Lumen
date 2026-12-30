@@ -57,3 +57,50 @@ Corps des leçons : 13 169 mots en 11 leçons, environ 23 600 en 20 leçons (x 1
 
 ## Erreurs trouvées
 Aucune erreur relevée dans les cours ni dans le diagramme.
+
+## Relecture
+**Redite, leçon par leçon**
+1. Un sacrement a eu lieu ou non, puis il est permis ou non. Il faut le bon signe, un ministre capable qui veut faire ce que fait l'Église, quelqu'un qui peut le recevoir, parfois une autorisation. Dans un vrai doute, on baptise sous condition.
+2. Le fidèle a droit au sacrement, et c'est le refus qui se justifie. Un baptême n'est différé que si aucun espoir d'éducation catholique n'existe. Pour communier, le fidèle juge de ses péchés secrets, le ministre ne regarde que les faits publics.
+3. Communier dit que l'on forme un seul corps, donc en règle générale entre catholiques. Un catholique isolé peut communier chez les orthodoxes, dont les prêtres sont vraiment prêtres. Un protestant reçoit la communion en danger de mort ou en nécessité grave, s'il partage cette foi.
+4. Le baptême caché est vrai et n'était pas permis. Le parrain partage la foi qu'il promet de transmettre. La messe du dimanche est un devoir, dont une raison sérieuse excuse, et une messe ne s'achète pas.
+5. Le secret de la confession n'a pas d'exception, car le prêtre écoute au nom du Christ. L'onction est pour le malade en danger, pas seulement pour le mourant. Un prêtre qui a quitté le ministère reste prêtre.
+6. L'Église prie sur les personnes par des signes qu'elle a institués. Un exorcisme demande un prêtre, la permission de l'évêque et une enquête. Tout baptisé a droit aux funérailles, même après un suicide ; les cendres reposent dans un lieu sacré.
+7. Le oui des époux fait le mariage. Il les engage pour la vie. Depuis 1563, un catholique le dit devant un ministre et deux témoins.
+8. On croit le oui prononcé, sauf preuve du contraire. Il est vide si la personne ne l'a pas voulu librement, a été trompée ou n'en était pas capable. Tout se juge au jour du mariage.
+9. Douze obstacles rendent un mariage nul, même ignorés. L'Église lève ceux qu'elle a posés, jamais ceux qui viennent de Dieu. Elle tient pour vrai le mariage des non-catholiques, et un divorce ne le défait pas.
+10. Avec un baptisé, une permission ; avec un non-baptisé, une dispense, sinon le mariage est nul. Seul le catholique promet, et il promet un effort.
+11. On peut partir quand on est en danger, et l'on reste marié. Le divorcé non remarié communie. Pour le remarié, Jean-Paul II demande la séparation ou la continence, François un examen de chaque cas, et la portée de ce texte est discutée.
+12. La nullité regarde le premier jour, le divorce la fin. Le tribunal cherche des traces, le défenseur du lien contredit, les juges doivent être certains. Les enfants restent légitimes.
+13. Un mariage nul se répare par un nouveau oui, ou sans lui si celui des deux demeure. Certains vrais mariages se dissolvent, jamais celui de deux baptisés une fois consommé.
+14. On parle, on avertit, on réprimande, puis on punit, pour la justice, pour le coupable et pour ceux que l'exemple a blessés. Depuis 2021, l'évêque n'a plus le choix. Tout péché n'est pas un délit.
+15. La censure cesse avec l'obstination ; la peine expiatoire peut durer après le repentir. L'excommunié reste baptisé et membre de l'Église.
+16. Quelques actes graves, souvent cachés, sont punis au moment même, pour atteindre la conscience. Il y en a huit, dont six réservés à Rome. L'abus d'un enfant demande un procès, parce qu'il y a une victime à entendre.
+17. Cette peine ne frappe que celui qui est pleinement responsable, donc rarement une femme comme Julie. Tout prêtre peut absoudre l'avortement. Pour une peine réservée, le confesseur la lève aussitôt si l'attente est dure, et l'on écrit à Rome dans le mois.
+18. La victime peut aller droit à la justice, elle est aidée sans attendre, et nul ne la fait taire. L'évêque enquête, écarte l'accusé et prévient Rome ; l'accusé reste présumé innocent. Celui qui couvre est punissable.
+19. Le tribunal juge sur preuves une question précise, et l'on peut faire appel. Contre une décision de l'évêque, on lui écrit d'abord, puis on s'adresse à Rome, dans des délais courts.
+20. La réputation vient des fidèles, l'Église attend cinq ans, enquête, puis demande un miracle. Serviteur de Dieu, vénérable, bienheureux, saint.
+Les plus chargées restent la 16 (huit délits, deux sens de « réservé ») et la 9 (douze empêchements, trois divorcés) : l'idée se redit, la liste ne se retient pas d'une lecture.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- 1 : « toute personne qui a cette intention », sans intention nommée ; elle est dite.
+- 4 : l'autoévaluation annonçait la communion et les jours de pénitence, que l'exercice n'éprouvait pas ; deux questions ajoutées, avec leur corrigé.
+- 7 : « ont discuté pendant un siècle » n'était pas dans le cours (98/10, lignes 400 et 1906 : un débat du XIIe siècle) ; le débat est dit en une phrase. « La tradition latine parle autrement » et « au premier récit de la Bible » éclaircis.
+- 8 et 10 : deux phrases obscures récrites (« ne plus la connaître », « et qu'elle touche pourtant »).
+- 15 : la condition perdue est revenue : une promesse sérieuse de réparer compte, et l'évêque peut attendre la réparation (canon 1361 ; 98/12, lignes 463 et 1345).
+- 16 : « elle » désignait tantôt la conscience, tantôt la peine ; la Fraternité Saint-Pie-X est présentée comme une communauté de prêtres.
+- 17 : la dureté de l'attente est nommée (rester en état de péché grave) ; une image embrouillée sur la porte récrite.
+- 18 : « Elle » suivait un encadré qui parle au lecteur : Cécile est nommée. Remis : le mot « prescription », correction acquise de l'ancrage ; le devoir de signaler aussi celui qui a empêché une enquête, dont l'exercice 4 a besoin ; la personne que le droit protège comme un mineur (canon 1398). Le paragraphe sur ceux qui savaient est remis en ordre.
+- 19 : le notaire est expliqué ; un exercice ajouté, « Raconter un procès », car aucun ne faisait suivre un procès jusqu'à l'appel.
+- 20 : Mère Teresa présentée. Bilan : le premier exercice renvoie aussi à la leçon 18, où l'on dit qu'un accusé n'est condamné que si les juges sont certains.
+- Humaniser passée sur l'ensemble : quatre phrases d'effet retirées ou simplifiées (14, 15, 18, 19).
+
+**Points « À relire de près » tranchés**
+- 11 : fidèle à 74/05 (lignes 959, 1047, 1055 à 1058 et 1077) ; « il propose toujours la continence d'abord » s'appuie sur les critères de Buenos Aires et la réponse du Dicastère de 2023.
+- 16 : dates, « les six », fin des facultés et déclaration de décembre 2026 (Gravis vulneris, 1er décembre) confirmés par 98/12 (1316), 98/13 (702, 743) et 33/09 (871). Les titres différents des deux évêques consécrateurs restent au cours.
+- 3 : la séparation « au Moyen Âge » convient (98/04, ligne 46).
+- 5, 6, 18 : cas imaginés plausibles, annoncés comme tels dans l'introduction ; la ligne à qui pense à mourir protège le lecteur et reste.
+- 19 et 20 : confrontées à 98/14 (appel, recours, causes des saints) : exactes. La dispense d'un miracle, rare, reste au cours.
+- Diagramme : tout ce qu'il montre est là, sauf le précepte pénal et les délits d'enregistrer une confession ou de simuler la messe, déjà absents de la version actuelle.
+
+Aucune erreur relevée dans les passages des cours et du diagramme que j'ai consultés (cours consultés par passages, non lus en entier).

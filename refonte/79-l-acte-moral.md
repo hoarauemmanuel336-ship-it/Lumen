@@ -68,3 +68,60 @@ Leçons : 13 → 23. Mots du corps : 17 275 → 28 804 (x 1,67). Sous le double,
 
 ## Erreurs trouvées
 Aucune erreur trouvée dans les cours ni dans le diagramme, dans ce que j'en ai lu.
+
+## Relecture
+**Redite, leçon par leçon, après la première lecture**
+1. L'homme au parapluie n'a pas volé tant qu'il ne savait pas ; le lendemain, il sait et il garde. Un acte est à moi quand je sais et que je veux. Une tentation devient une faute au consentement, et l'on répond dans la mesure où l'on y était.
+2. Le conducteur ivre n'a pas voulu la mort, il a voulu le verre. On répond de ce que l'on pouvait prévoir, pouvait éviter et devait éviter, et aussi de ce que l'on n'a pas fait. Derrière une machine ou un peuple, on cherche des personnes ; nos actes nous façonnent.
+3. On aime un bien, on le vise, on cherche comment, on choisit, on agit. David est coupable au plus tard quand il fait venir Bethsabée en sachant qui elle est. On revient par le même chemin, comme le fils prodigue.
+4. L'homme est libre parce que sa raison voit ce qui manque à chaque bien. Pouvoir mal faire est une fausse note, et non un pouvoir de plus. Le bien rend plus libre, le mal lie.
+5. Ce qui pèse n'est pas ce qui décide : deux frères, un même père brutal, deux vies. Celui qui nie la liberté en a besoin pour convaincre. Dieu agit du dedans et libère.
+6. Claire ne savait pas, Lucie a été forcée, Marc a eu peur. L'ignorance excuse si l'on ne pouvait pas savoir ; la victime n'a rien fait ; la peur diminue la faute sans rendre l'acte bon.
+7. Jésus a pleuré, s'est mis en colère, a eu peur : les passions ne sont pas des fautes. Celle qui surprend excuse en partie, celle que l'on nourrit accuse. On les éduque, on ne les commande pas.
+8. Deux hommes jurent : l'un garde son habitude, l'autre la combat, et ce n'est pas la même faute. La dépendance et la maladie diminuent la part de la personne. On juge l'acte, on confie la personne à Dieu.
+9. Le même virement, la même enveloppe peuvent être plusieurs actes. On demande quoi, pourquoi, dans quelles conditions, et d'abord quoi.
+10. Une mauvaise intention gâte un acte bon si c'est elle qui commande ; une bonne ne répare pas un vol. Les petits gestes reçoivent leur valeur du but.
+11. Les circonstances alourdissent, allègent, parfois ajoutent une seconde faute (le chandelier de l'autel). Il faut que tout soit bon, comme les pièces d'un pont.
+12. Caïphe veut un bon but par la mort d'un innocent, donc il veut cette mort. Dieu tire le bien du mal sans le commettre. Entre mentir et trahir, il y a une troisième voie.
+13. Tolérer, c'est laisser faire le mal d'un autre pour éviter pire ; le faire n'est jamais permis. Il reste toujours une issue qui n'est pas une faute.
+14. Certains actes disposent de quelqu'un comme d'une chose : aucun but ne les rend bons. Ce qui ressemble à une exception est un autre acte.
+15. On peut toujours s'abstenir, on ne peut pas tout faire : l'interdit oblige à chaque instant. Éléazar refuse de faire semblant, parce que son geste aurait menti.
+16. La mère qui veille prévoit sa fatigue et ne la veut pas. Quatre questions, dans l'ordre : l'acte, ce que l'on veut, le moyen, la raison.
+17. On peut opérer le cancer, on ne peut pas supprimer l'enfant pour soulager le cœur. On peut soulager un mourant, on ne peut pas le faire mourir.
+18. Quatre serruriers. Vouloir avec l'autre, jamais ; aider sans vouloir, parfois, à quatre conditions.
+19. On prend part à un mal en l'ordonnant, en le conseillant, en l'applaudissant, et en se taisant quand on devait parler. Couvrir n'est pas pardonner.
+20. Le shérif qui pend l'innocent devient un meurtrier ; l'enfant de la cave n'est compensé par rien. La raison proportionnée sert à tolérer un effet, et non à choisir un mal.
+21. « Je la comprends » n'est pas « elle a bien fait ». Le cœur se perd et se retrouve dans des actes.
+22. La raison découvre le bien comme elle découvre que deux et deux font quatre. Grecs et Indiens veulent honorer leurs morts : le principe est commun.
+23. Dieu ne commande ni au hasard ni sous une loi placée au-dessus de lui : il est le Bien. Être en règle ne suffit pas, l'Esprit Saint fait aimer.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- 7 : Lazare restait mort, sans suite. Une phrase dit que Jésus le rappelle à la vie. L'ordre du récit est remis : Jésus pleure quand on l'invite à venir voir, avant d'arriver au tombeau (Jean 11:34-38).
+- 7 : l'ancienne leçon 2 enseignait, au jardin des Oliviers, que reculer devant la souffrance n'est pas une faute tant que ce recul ne décide pas à la place de la raison. C'était perdu ; remis après Marc 14:36.
+- 8 : « c'est lui qui l'avait forgé » : on ne savait plus qui. Augustin est nommé.
+- 10 : Marie de Béthanie est reliée à Lazare, déjà rencontré en 7.
+- 11 : les sept questions sur les circonstances (diagramme et ancienne version) sont remises, en une phrase, avec le sens de « quoi ». La faute avec une personne mariée disait « en plus » sans dire de quoi.
+- 12 : « Le but de Caïphe est bon » devient « le but que donne Caïphe » : son vrai motif ne nous est pas dit.
+- 14 : von Galen, « Pendant la Seconde Guerre mondiale » (cours 5) au lieu des « années 1940 ». La phrase finale sur l'ambulance (« il n'y a personne à sauver ») était fausse et obscure : récrite.
+- 15 : « tout le monde se tait », devant Hérode, n'est ni dans Marc 6 ni dans le cours : retiré.
+- 16 et 17 : le pont et la femme malade sont des cas imaginés, annoncés maintenant comme tels.
+- 17 : sainte Gianna reçut plusieurs propositions, dont certaines seulement coûtaient la vie à l'enfant (cours 6). Pie XII, 1951 : l'urgence, qui est une condition de son texte, est remise.
+- 20 : « celle du vagabond sera le sien » ne se comprenait pas ; « s'il refuse » revenait trois fois.
+- 21 : « elle n'avait pas attendu ce livre » semblait parler de la mère ; « l'Occupation » et Urie sont situés.
+- 22 : « chez qui l'on mangeait ses morts » refait ; « autonomie absolue », mot clé, n'était pas employé dans la leçon.
+- Bilan, exercice 5 : la leçon 2 (l'omission) est ajoutée.
+- Humaniser : quelques « Voilà ce que » et la phrase de l'ambulance ; le reste sonnait juste.
+
+**« À relire de près », tranché**
+- 17 : comparé au cours 6 (cancer, 1951, 1957, 1993, 2018, Gianna) et à l'ancienne version : conforme, avec les deux corrections ci-dessus. Le mot aux femmes qui ont avorté reste ; « dans la confession » y est ajouté.
+- 18 : biens cédés sous la menace, vaccins et vote : mêmes degrés et mêmes conditions que l'ancienne version, déjà vérifiée. Gardé. Le serrurier ouvre le cours 7, avec ses variantes.
+- 19 et 8 : le ton est bon, rien n'accuse la personne blessée. Gardé.
+- 21 : récit conforme au cours 8 (Mme Bergmeier). Gardé.
+- 23 : « pas condamnée comme telle » est aussi dans le diagramme et l'ancienne version. Gardé, comme la comparaison du médecin, dont la limite est dite.
+- 12 : faute légère « de soi » : conforme au cours 5 et à l'ancienne version. Gardé.
+- 14 : Onésime, conforme à la lettre à Philémon. Gardé.
+- Découpage : les paires 10-11 et 14-15 restent séparées, chacune a sa question.
+
+**Limite de cette relecture** : les cours ont été consultés par recherche, passage par passage, pour les faits nouveaux ; ils n'ont pas été relus en entier. L'ancienne version et le diagramme l'ont été.
+
+Aucune erreur trouvée dans le diagramme, ni dans les passages des cours consultés.

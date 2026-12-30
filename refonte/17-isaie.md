@@ -53,3 +53,51 @@ Corps : 11 911 mots en 9 leçons, environ 24 770 en 22 leçons (x 2,08). La plus
 
 ## Erreurs trouvées
 Aucune dans les passages lus des cours et du diagramme.
+
+## Relecture
+### Ma redite, leçon par leçon
+1. Isaïe vit à Jérusalem, dans le petit royaume de Juda que menace l'Assyrie. Son nom, « le Seigneur sauve », est toute sa réponse aux rois qui cherchent un allié. Son livre parle aussi, après lui, aux exilés de Babylone et à ceux qui rentrent dans les ruines.
+2. Dieu se plaint comme un père : on le prie avec des mains pleines de sang, et il offre pourtant de tout blanchir. Isaïe chante une vigne soignée qui donne de mauvais raisins, et fait juger la vigne par ceux qui sont la vigne. Jésus reprend l'histoire, avec le fils que l'on tue.
+3. Isaïe voit le Dieu trois fois saint, se découvre impur, est pardonné, puis s'offre. On l'envoie à un peuple qui refusera d'entendre : Dieu le prévoit et ne le veut pas. De l'arbre abattu reste une souche.
+4. Deux rois attaquent Jérusalem, et Isaïe demande à Achaz de s'appuyer sur Dieu. Le roi refuse le signe par une phrase pieuse, car il a déjà payé l'Assyrie. Dieu donne quand même le signe : un enfant nommé « Dieu avec nous ».
+5. Matthieu raconte la conception de Jésus, puis cite Isaïe. La parole avait un sens pour Achaz, et Dieu y avait mis davantage. « Vierge » vient de traducteurs juifs, et la foi vient de l'événement, non d'un mot.
+6. À la Galilée conquise, Isaïe promet un enfant aux noms trop grands pour un roi, puis un rameau sur qui l'Esprit repose. Aucun roi de Juda n'y répond. Les chrétiens y reconnaissent Jésus.
+7. Au même endroit que son père, Ézékias porte à Dieu la lettre de l'ennemi, et la ville est sauvée. Puis il étale ses trésors devant Babylone. Isaïe lui annonce que tout y partira.
+8. Les peuples montent librement apprendre de Dieu, et la paix en vient. Dieu a voulu Sion pour abriter les pauvres : il la protège, et la juge quand elle les écrase.
+9. L'Assyrie est un bâton qui se croit libre ; l'astre du matin est un roi de Babylone, où les Pères ont vu l'orgueil de Satan. La clé passe de Shebna à Élyaqim. À la fin, Dieu bénit l'Égypte et l'Assyrie avec Israël.
+10. Ézékias pensait que la louange s'arrête à la tombe. D'autres pages du livre annoncent un festin où Dieu avale la mort, et des morts qui se lèvent. Paul y lit la résurrection.
+11. Les exilés se demandent si Dieu est encore puissant et s'il les aime. Le prophète répond que la peine est finie, que la parole demeure, et que le bras du vainqueur porte les agneaux.
+12. Dieu a fait les étoiles, il porte au lieu d'être porté, il annonce et accomplit : il est seul. Il se sert donc de Cyrus sans que celui-ci le sache, et il appelle tous les peuples.
+13. Le go'el est le parent qui rachète ; Dieu prend ce nom. Le retour est un nouvel Exode, plus modeste que le chant : la promesse a commencé, et elle s'achève dans le Christ.
+14. Dieu rappelle Jérusalem comme sa femme, offre à boire sans argent, étend à tous la promesse de David. « Mes pensées ne sont pas vos pensées » parle du pardon.
+15. Le Serviteur est doux, fatigué, frappé, puis tué. On le croyait puni, et il portait les fautes des autres. Il s'est livré lui-même, et après la mort il voit la lumière.
+16. L'Éthiopien demande de qui il s'agit : un peuple, un homme, ou un seul pour tout le peuple. Philippe répond Jésus, qui donne sa vie par amour, sans colère du Père contre lui. La lecture juive se respecte.
+17. On rentre dans des ruines, on jeûne en pressant ses ouvriers, et Dieu demande de partager le pain. Le peuple n'a plus à présenter que « tu es notre père ». Les cieux qu'il voulait voir s'ouvrir se déchirent au baptême de Jésus.
+18. Jésus lit Isaïe à Nazareth et dit que c'est lui, aujourd'hui. On veut le tuer quand il parle des étrangers. Le livre leur ouvrait déjà la maison de Dieu, sans rien ôter à Israël.
+19. Une ville pauvre reçoit une promesse plus grande qu'elle, que les mages accomplissent en allant vers un enfant. Le guerrier aux habits rouges dit que Dieu seul vaincra le mal.
+20. Dieu refera tout ; cela a commencé dans le Christ et n'est pas fini. L'Apocalypse ajoute que la mort ne sera plus. Le dernier verset rappelle que l'on peut refuser.
+21. On date une page d'après ceux à qui elle parle : trois époques, sans doute des disciples, un seul livre inspiré. En 1908, l'Église défendait la prophétie, et la question des auteurs est libre. Qumrân montre que le texte a été bien transmis.
+22. Jérôme trouvait qu'Isaïe raconte le Christ comme une chose passée. L'Église le lit de Noël à Pâques, chaque page à sa fête. Il apprend à attendre ce qui n'est pas encore achevé.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Introduction : « l'Ancien Testament que le Nouveau cite le plus » supposait la Bible connue. Les deux Testaments et les Psaumes sont dits en une phrase.
+- 1 : 538 n'arrivait que dans le tableau et l'essentiel ; la date est dans le récit. « Il aborde les rois sans être annoncé » n'est pas dans les sources : ramené à ses entrées au palais.
+- 2 : « se ressemblent presque à une lettre près » : « à une lettre près » (cours 17/02, chant de la vigne).
+- 3 : les Évangiles sont dits en trois mots à leur premier emploi.
+- 5 : le péché originel était « la blessure que tous les hommes portent en naissant », ce qui était imprécis : il est la séparation d'avec Dieu où naissent les hommes depuis la première faute.
+- 6 : « Tout à l'heure, l'épaule du peuple portait le joug », alors que le joug n'avait pas été raconté ; il l'est maintenant, d'après Isaïe 9:3. La Galilée n'est pas « le premier pays » pris par l'Assyrie, mais la première terre d'Israël.
+- 7 : « C'est le même » (le canal) ne se comprenait pas seul ; la raison de la suppression des petits sanctuaires est donnée (Isaïe 36:7).
+- 11 et 14 : « livre de la Consolation » servait à la leçon 14 sans avoir été dit dans le corps de la 11.
+- 17 et 20 : la leçon 17 disait la prière « restée longtemps sans réponse », et la 20 racontait la réponse du chapitre 65, à une question (« Vas-tu te taire ? ») que la 17 n'avait pas citée. La 17 cite Isaïe 64:11, dit la réponse, puis passe au baptême.
+- 18 : renvoi « vous connaissez déjà un homme » remplacé par une phrase qui tient seule ; le nom de « serviteurs » donné aux étrangers fidèles (Isaïe 56:6), enseigné par l'ancienne version, est remis.
+- 19 et 22 : le mot Passion est expliqué.
+- 15, 16, 22 : apostrophes droites partout. Humaniser : cinq retouches légères (7, 10, 11, 17, 19).
+
+### Points « À relire de près », tranchés
+- Vingt-deux leçons : gardées. Chacune porte une question, et aucune ne se redit mal ; les plus courtes ne gagneraient pas à être réunies.
+- Isaïe 1, 2, 5, 6, 7, 9, 11, 13-23, 24-27, 36-39, 40, 43, 44, 45, 54, 55, 56, 58 (le reproche), 60, 63-64, 65 (le début), 66:18-19, 63:1-6, 66:22-24 avec la coutume de la synagogue, Nazareth, Qumrân, 1908, Jérôme et l'Avent : comparés aux cours. Tout ce qui est nouveau s'y retrouve, sauf les points corrigés ci-dessus. Isaïe 57 et 59 : comparés à l'ancienne version, à la Chérubin et au diagramme seulement. Les leçons 15 et 16 (modèle déjà relu) : comparées au diagramme et à l'ancienne version.
+- Endurcissement, « Père éternel » et « Dieu fort », la clé et Pierre, Isaïe 45:7, la rançon, Isaïe 63, le dernier verset, l'inspiration : justes, avec leurs conditions.
+- Cas imaginés : tous annoncés.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée dans les passages lus.
