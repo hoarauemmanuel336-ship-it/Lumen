@@ -66,3 +66,52 @@ Corps : 13 179 mots avant, 21 639 après (x 1,64). Leçons : 10 avant, 19 après
 
 ## Erreurs trouvées
 Aucune, ni dans les cours lus ni dans le diagramme. Les cours n'ont pas tous été lus en entier : le cours 9 l'a été pour deux leçons seulement, les autres pour les leçons qui servent ici.
+
+## Relecture
+Le découpage passe à **dix-huit leçons** : les deux leçons des mystères (15 et 16) portaient une seule question, « que regarde-t-on dans les vingt mystères ? ». Elles forment la leçon 15, « Les vingt mystères » ; Lourdes, le jugement de l'Église et les trois autres apparitions deviennent les leçons 16, 17 et 18. Introduction, prérequis et bilan suivent. (Les numéros de la partie « Fait » sont ceux d'avant la relecture.)
+
+### Ma redite, leçon par leçon
+1. Marie, une fille de Nazareth, dit oui à l'ange sans tout voir. Elle porte Jésus chez Élisabeth, entend parler d'une épée, perd son fils trois jours et ne comprend pas sa réponse, mais garde tout dans son cœur. Quand Jésus semble l'écarter, il dit qu'elle est grande par sa foi.
+2. Sur la croix, Jésus donne à sa mère son disciple pour fils. Le mot « Femme », le disciple sans nom et l'ordre des paroles laissent voir plus qu'un geste de famille. Mère de la tête, elle est mère du corps ; Paul VI l'a nommée Mère de l'Église en 1964.
+3. Le concile a choisi de peu de parler d'elle à l'intérieur de l'Église. Elle en fait partie, car le Christ l'a sauvée en la préservant du péché ; elle en est le modèle par la foi, l'amour et l'union au Christ. Son Assomption montre ce que nous attendons.
+4. Paul dit que le Christ est le seul médiateur, et demande dans la même page de prier les uns pour les autres. Dieu fait agir les siens : Marie a dit oui à Nazareth et n'a pas repris ce oui à la croix. Aujourd'hui elle prie ; Dieu seul donne la grâce.
+5. La note de 2025 garde la coopération de Marie et écarte le mot « Corédemptrice », qui fait croire à deux sauveurs. « Médiatrice » demande de la prudence. Marie n'a pas pu transmettre la première grâce qu'elle a reçue.
+6. À Cana, Marie dit le manque, Jésus rappelle que son heure dépend du Père, puis il agit. Elle fait de même pour nous. Sa miséricorde vient de celle de Dieu, elle ne retient pas son bras.
+7. Marie est reine parce que son fils est roi, comme Bethsabée auprès de Salomon. Ce roi sert et porte des épines, elle règne donc en servant. Personne n'a vu son couronnement : l'image dit sa gloire.
+8. Adorer, c'est reconnaître le Créateur ; vénérer, c'est honorer ce que Dieu a fait dans quelqu'un. On évite la crédulité et l'émotion sans suite. On imite sa foi, non sa vie de villageoise.
+9. Les orthodoxes la prient mais contestent deux dogmes dans la forme donnée par Rome. Les protestants l'admirent sans la prier, pour garder à Dieu sa gloire. On leur accorde ce qui est juste, et l'on part du Magnificat.
+10. Ses fêtes se placent d'après celles du Christ : 1er janvier après Noël, 25 mars neuf mois avant, 15 septembre après la Croix. L'Immaculée Conception parle de Marie, non de Jésus. Samedi, mai et octobre sont des usages libres.
+11. On ne se consacre au sens strict qu'à Dieu ; se consacrer à Marie, c'est se confier à elle pour aller au Christ. Les papes ont confié ainsi des peuples. Une médaille n'agit pas toute seule.
+12. L'ange, Élisabeth, puis l'Église parlent dans le Je vous salue Marie. Un papyrus d'Égypte garde la plus ancienne prière connue, de date discutée. Le Magnificat s'adresse à Dieu.
+13. Le Salve Regina demande « montrez-nous Jésus ». Le Souvenez-vous dit que personne n'est abandonné, non que tout est accordé. Les images des litanies viennent de la Bible ; le Stabat Mater apprend à rester.
+14. Des frères qui ne lisaient pas disaient cent cinquante prières pour cent cinquante psaumes. Des chartreux y ont mis les dizaines et la vie de Jésus, les dominicains l'ont répandu. On répète pour garder les yeux sur le Christ.
+15. Quatre séries : Jésus vient, se montre, donne sa vie, entre dans la gloire avec sa mère. Les trois premiers mystères glorieux se lisent dans la Bible, les deux derniers reposent sur la foi de l'Église. Les scènes se répondent et rejoignent notre vie.
+16. Bernadette voit une Dame, trouve une source dans la boue et répète un nom qu'elle ne comprend pas. La foule ne voit rien, ce qui ne prouve ni pour ni contre. L'évêque permet de croire, il n'oblige pas.
+17. L'évêque regarde les personnes, le message et les fruits. Depuis 2024, on dit si l'on peut prier là sans danger, non si la Vierge est venue. Medjugorje a reçu cette réponse favorable.
+18. Guadalupe : une mère pour les vaincus. La Salette : une menace qui avertit, comme chez les prophètes. Fatima : un secret sans date, qui appelle à la pénitence.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « avait raison… se trompait de raison », jeu de mots obscur, récrit.
+- 4 : « Elle pourrait reprendre son oui » prêtait à Marie une pensée possible ; le texte dit seulement qu'elle ne le reprend pas.
+- 10 et 11 : une phrase de fin confuse, un passage haché.
+- 12 : « on l'a longtemps discuté faute de preuve » faisait attendre une preuve, alors que la date du papyrus reste ouverte.
+- 14 : « confrérie », employé dans l'essentiel sans avoir été dit ; le passage de cent cinquante à cinquante Je vous salue Marie ; ce que Jean-Paul II a ajouté.
+- 15 : « il aurait pu haïr », dit de Jésus, était faux en doctrine (il est sans péché et ne pouvait pas pécher) ; récrit.
+- 16 : un corrigé donnait des raisons de l'évêque que la leçon n'avait pas enseignées ; il dit maintenant ce qu'elle raconte de l'enquête.
+- 18 : « ne lit pas l'avenir » était trop fort pour un prophète. Le deuxième secret ne parlait pas de la Russie, alors que la leçon 11 en avait fait le point de départ. Le sens de Guadalupe est donné comme celui du récit.
+- Bilan : la question sur Fatima vise aussi la leçon 16, qui explique la révélation privée.
+
+### Points « À relire de près », tranchés
+- Les comparaisons et les cas imaginés se reconnaissent comme tels : gardés.
+- 5, « ce qu'ils veulent dire est donc vrai » : gardé, le sens précis vient d'être donné, et le cours et le diagramme disent que la doctrine demeure.
+- 9 : conforme au cours 04 (Luther en 1521, luthériens et anglicans, désaccord orthodoxe). Le protestant peut se reconnaître dans ses raisons.
+- 12 : dates conformes au cours 07. 13 : la réponse à la mère n'accuse personne et ne promet rien ; gardée.
+- 15, « sans doute est-il à bout de forces » : gardé, la phrase s'annonce comme une supposition.
+- 16 : soixante-douze miracles, vérifié en ligne le 30 décembre 2026 : je n'ai pas trouvé de soixante-treizième.
+- Les faits nouveaux principaux (votes, dates, noms, citations, jugements d'évêques) ont été recherchés un par un dans les cours 62 ; les cours n'ont pas été relus en entier.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus exigeantes sont la 5 (cinq titres, cinq poids différents), la 15 (vingt scènes, la plus longue : elle se redit série par série) et la 18, dont le tableau de huit lieux se consulte plus qu'il ne se retient. Le tableau reste, parce que le diagramme montre ces lieux.
+L'ensemble fait environ 1,6 fois l'ancienne version : rien d'important ne manque, il n'y avait pas lieu d'allonger.
+
+Aucune erreur trouvée dans les passages des cours et du diagramme que j'ai consultés.
