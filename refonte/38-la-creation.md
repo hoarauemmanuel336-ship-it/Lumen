@@ -36,7 +36,7 @@ Introduction, prérequis et bilan accordés aux quinze leçons ; un exercice de 
 - Leçon 2 : le verset sur la réponse de Jésus au sujet du mariage, résumé en une phrase.
 - Leçon 4 : le tableau des trois erreurs, que la prose raconte.
 - Leçon 5 : l'évêque de Paris, Aristote et les averroïstes ; les arguments de l'infini chez Bonaventure.
-- Leçon 6 : les Exercices de Bonaventure, la troisième étape (« la ressemblance »), la Pentecôte parmi les emplois du *Veni Creator*.
+- Leçon 6 : l'<i>Itinéraire</i> de Bonaventure et sa troisième étape (« la ressemblance »), la Pentecôte parmi les emplois du *Veni Creator*.
 - Leçon 7 : le Pseudo-Denys (« le bien se répand »), Spinoza, Duns Scot ; le détail du sabbat, dit en leçon 1.
 - Leçon 8 : Braga, les encratites ; les évolutions du mot « bon » chez les philosophes.
 - Leçon 11 : contrainte et nécessité sont distinguées sans leurs noms ; Jansénius et Luther restent au cours.
