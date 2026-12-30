@@ -53,3 +53,58 @@ Leçons : 14 avant, 17 après. Corps : 17 238 mots avant, environ 25 500 après 
 
 ## Erreurs trouvées
 Aucune, ni dans les cours ni dans le diagramme.
+
+## Relecture
+Faite le 30 décembre 2026 par un agent qui n'a pas écrit l'initiation : lecture entière sans source, puis comparaison avec l'ancienne version, le diagramme, les cours 47/01 à 47/05 (par recherche, sur les points nouveaux) et la Chérubin.
+
+### Ce que je redis de chaque leçon
+1. Jean plonge dans le fleuve ceux qui avouent leurs fautes ; Jésus, sans péché, s'y présente parce que Dieu le veut et pour porter les fautes des autres. Jean l'appelle l'Agneau, comme celui de la Pâque. Descendre dans l'eau et en remonter annonce sa mort, sa résurrection et notre baptême.
+2. Le ciel fermé s'ouvre, l'Esprit vient comme au premier jour et après le déluge, la voix dit que Jésus est à la fois le roi et le Serviteur. Père, Fils et Esprit sont là ensemble. Jésus est montré Fils, il ne le devient pas.
+3. Au désert, le diable propose le pain, le saut, les royaumes : trois façons de régner sans la croix. Israël avait cédé à la faim, à la soif et au veau d'or ; Jésus tient. Il choisit de servir, et il gagne en homme là où Adam était tombé.
+4. Une tentation se présente, plaît, puis on consent ; seul le oui fait le péché. En Jésus, elle reste dehors, et il ne pouvait pas pécher, mais le poids était réel, comme sur un pont. On combat avec une parole de Dieu, la prière, un refus bref, et chaque année pendant le Carême.
+5. « Royaume » veut dire que Dieu vient régner, et il vient avant que nous changions. À Nazareth, Jésus lit Isaïe et dit « aujourd'hui ». Ses voisins veulent le tuer parce que la grâce ne leur est pas réservée.
+6. Le Royaume est là où est Jésus, petit comme une graine. Il n'est pas achevé : le blé pousse avec l'ivraie, et Dieu attend que l'on se convertisse. Tout s'achèvera quand le Christ reviendra.
+7. Jésus s'invite chez Zachée, et Zachée change ensuite. Les pauvres et les pécheurs sont servis les premiers, parce qu'ils savent avoir besoin. On entre par la conversion et la foi, une main tendue et non un paiement.
+8. Jésus n'a pas donné de date, et « cette génération » vise la ruine du Temple. Le Royaume n'est ni un parti ni un simple idéal, mais il fait naître la justice. L'Église en est le germe.
+9. Jésus s'assied comme un nouveau Moïse, et plus que lui. Il promet le bonheur à huit sortes de gens parce que Dieu vient vers eux ; c'est son propre portrait. Ses disciples donnent du goût et de la lumière.
+10. La Loi s'ouvre comme un bouton de rose : la morale demeure, le culte et les lois civiles ont préparé le Christ. La justice va jusqu'au cœur. Jésus parle en son nom, là où un prophète parlait au nom de Dieu.
+11. Le meurtre commence par le mépris, l'adultère par un regard consenti, le mensonge par une parole double. Jésus demande de se réconcilier d'abord. Le mariage voulu par Dieu ne se défait pas, mais on peut se séparer d'un conjoint dangereux.
+12. L'autre joue est la mienne, jamais celle d'une victime. Aimer son ennemi, c'est lui faire du bien, comme relever son âne. On le fait parce que le Père fait lever son soleil sur tous.
+13. L'homme à la trompette a déjà touché sa récompense. On donne, on prie, on jeûne pour le Père. Demander ouvre notre désir, et aucune prière n'est perdue, même celle qui semble sans réponse.
+14. Trois demandes pour Dieu, quatre pour nous. Les dettes sont nos péchés. Le roi pardonne le premier, et le serviteur qui étrangle son compagnon se ferme à ce pardon.
+15. Le cœur suit son trésor. On travaille sans se ronger, on juge un acte sans condamner quelqu'un, on fait le premier ce que l'on voudrait recevoir.
+16. La porte étroite se passe par une décision, l'arbre se juge à ses fruits, « Seigneur » ne suffit pas. Deux hommes ont entendu, un seul a mis en pratique, et sa maison tient. Celui qui parle sera le juge.
+17. On a dit : c'est pour les moines, c'est impossible, il suffit de vouloir. Les deux dernières réponses oublient que Dieu donne la force. On avance comme un enfant qui apprend à marcher.
+
+### Ce qui m'avait arrêté, et que j'ai corrigé
+- 1 : « la mort allait passer dans les maisons » restait obscur ; dit maintenant le premier-né de chaque maison. Le mot clé « Justice » annonçait un don « dont on a faim et soif », enseigné seulement en 9 et 10 : retiré.
+- 2 : « l'Esprit saisissait un homme, puis se retirait » est vrai « souvent » (nuance du cours 47/01), rétablie. « Ces textes vont mal ensemble » visait trois textes alors que deux seulement s'opposent.
+- 5 : pourquoi Jean est en prison ; ajouté (Marc 6:17-18). Début de la scène de Nazareth haché ; recousu.
+- 6 : Jean mourait hors du récit ; sa mort est dite (Marc 6:27). « La hache à la main » mêlait deux images ; remis d'après Matthieu 3:10. « Il reconnaîtra » prêtait une pensée à Jean : « il peut reconnaître ». Prérequis de la leçon 1 ajouté.
+- 7 : « le soir » du repas chez Lévi n'est pas dans Marc ; retiré. L'enfant malade est décrit comme dans Marc 9.
+- 8 : une chute (« n'est pas une découverte ») remplacée par ce qu'elle voulait dire.
+- 9 : deux Hérode sans distinction ; le lien est dit. Jésus pleure Lazare avant d'arriver au tombeau (Jean 11:35.38) ; corrigé. Le rapport entre « les pauvres » de Luc et « les pauvres de cœur » de Matthieu, perdu, est remis.
+- 10 : « toute une journée » et « le soir », chez Neusner, ne sont pas dans le cours ; retirés.
+- 11 : « C'était un ravin » se rapportait à l'insulte ; phrase remise dans l'ordre. La colère de Jésus : on l'épiait, on ne l'empêchait pas (Marc 3:2-5). « A dû faire sourire » était une supposition ; retiré. Le remariage admis par d'autres chrétiens est précisé : après un adultère.
+- 12 : l'attente prêtée au soldat est retirée.
+- 13 : « Ce don s'appelle l'aumône », seul dans son paragraphe, remonte au premier emploi.
+- 15 : Salomon présenté ; les fleurs dites comme dans Matthieu 6:28-30.
+- 16 : l'image des deux voies chez Moïse, présente dans l'ancienne version et dans le diagramme, est remise. « Avisé » et « insensé » manquaient, alors que la leçon 17 s'appuie dessus.
+- 17 : « comparé à un fou » accordé avec Matthieu 7:26 ; le jeune homme riche a une fin (Matthieu 19:22).
+- Skill humaniser passée sur l'ensemble : peu de choses à reprendre, la prose est déjà naturelle.
+
+### Points « À relire de près », tranchés
+- Tous les cas imaginés sont annoncés ou évidents : gardés.
+- Le talent (6 000 deniers) et « des milliers de vies » : le calcul est juste, gardé.
+- Modalisme né du souci de l'unité de Dieu : juste, gardé. Péché originel et enfer : conformes au Catéchisme (n. 405 et 1033). Mites, étoffes, murs de terre : dans le cours 47/05.
+- Impeccabilité « proche de la foi », Constantinople 553, clause de Matthieu, indissolubilité, séparation et nullité, légitime défense, Hébreux 5:7, le Mal, le mérite des œuvres, Luther et ses héritiers, Tolstoï : conformes aux cours ou au texte déjà vérifié, avec leurs conditions. Rien à changer.
+- Les numéros d'aide (3919, 17, 112) viennent de l'ancienne version ; je ne les ai pas revérifiés en ligne.
+
+### Découpage et mesure
+Dix-sept leçons, en trois ensembles que l'introduction annonce (quatre du fleuve au désert, quatre sur le Royaume, neuf sur le Sermon). J'ai pesé les réunions possibles (3 et 4, 5 et 6, 13 et 14, 16 et 17) : chacune porte deux vraies questions et donnerait une leçon de 2 600 à 3 500 mots. Gardé tel quel. L'ensemble reste vers une fois et demie l'ancienne version, déjà riche ; je n'ai pas trouvé de maillon qui demande davantage.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus chargées sont la 1 (l'histoire d'Israël, les trois agneaux et les trois plongées à la suite) et la 2 (six pages de la Bible en une scène). La 11 demande de l'attention sur la clause de Matthieu. La 8, faite d'objections, est la moins racontée, mais elle se suit.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée sur les passages consultés.
