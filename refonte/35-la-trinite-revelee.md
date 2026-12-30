@@ -108,7 +108,7 @@ Aucune relevée dans les cours ni dans le diagramme, pour ce que j'en ai lu.
 - 19 : la date discutée du baptême aux trois questions est dite ; la parole et la prière de Polycarpe sont celles du cours 23/04 (l. 769 et 856).
 
 ### Découpage et mesure
-Dix-neuf leçons gardées : chacune porte une vraie question, aucune ne descend sous 1 100 mots, et l'introduction les range en cinq étapes que l'on voit d'un coup d'œil. Réunir deux voisines (5 et 6, 10 et 11, 12 et 13) ferait des leçons de 2 400 mots et plus. Un peu plus d'une fois et demie l'ancienne : je n'ai pas trouvé de trou qui demande davantage.
+Dix-neuf leçons gardées : chacune porte une vraie question, aucune ne descend sous 1 100 mots, et l'introduction les range en quelques étapes que l'on voit d'un coup d'œil. Réunir deux voisines (5 et 6, 10 et 11, 12 et 13) ferait des leçons de 2 400 mots et plus. Un peu plus d'une fois et demie l'ancienne : je n'ai pas trouvé de trou qui demande davantage.
 
 ### Jugement
 Un débutant peut redire presque toutes les leçons. Restent plus difficiles : la 3 (Hegel et Günther, gardés parce que le diagramme les montre), la 13 (l'article grec devant « Dieu ») et la 17 (l'origine éternelle de l'Esprit). La 18 se comprend, mais elle est la plus longue et lit beaucoup de textes : on en retient le « nom » et l'action unique plus que chaque passage.
