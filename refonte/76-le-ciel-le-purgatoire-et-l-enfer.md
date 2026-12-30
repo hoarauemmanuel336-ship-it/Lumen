@@ -30,7 +30,7 @@ Introduction, prérequis et numéros du bilan accordés aux treize leçons. Les 
 
 ## Laissé au cours complet
 - Leçon 1 : « Je suis la porte » comme exemple d'image (les deux images suffisent).
-- Leçon 2 : 1 Corinthiens 2:10, « c'est à nous que Dieu l'a révélé » ; les béghards ne sont pas nommés, leur idée reste.
+- Leçon 2 : les béghards ne sont pas nommés, leur idée reste.
 - Leçon 3 : la parabole du semeur (celle des ouvriers porte l'objection et sa réponse).
 - Leçon 5 : le tableau des trois textes, passé en prose avec la limite de chacun.
 - Leçon 6 : la définition de Lyon II et de Florence n'est plus en repères ; elle est dans l'histoire de l'union avec l'Orient.
@@ -39,3 +39,16 @@ Introduction, prérequis et numéros du bilan accordés aux treize leçons. Les 
 - Comme dans l'ancienne version, restent au seul cours : Jovinien, Grégoire de Nysse, Dinocrate, la condamnation par Léon X en 1520, le concile de Carthage, Pistoia, Bellarmin, l'attrition.
 
 ## Longueurs
+Corps : 11 831 mots avant, environ 17 900 après (x 1,51). Leçons : 7 avant, 13 après, de 1 100 à 1 750 mots chacune. `verifier.py` passe (58 versets justes).
+
+## À relire de près
+- Cas imaginés, annoncés comme tels : l'homme qui mentait à sa femme (4), les trois amis à l'enterrement (6), la femme qui rentre du cimetière (7), les deux nouveau-nés (12), les parents chez le prêtre (13). La mère et l'enfant qui demande ce que Jésus est allé faire aux enfers (8) sont aussi du professeur.
+- Comparaisons absentes des cours : le tableau et le peintre (2), la jambe cassée et les habits pleins de boue (4), les témoins dont les images ne s'accordent pas (9), les poumons et l'air (10, adaptée du cours), l'ami dont on ignore la décision (13). La mère de la leçon 10 remplace le père du cours, pour répondre à l'objection du début.
+- Leçon 6 : la réponse prêtée au catholique devant l'orthodoxe, et les trois raisons du protestant à la première personne, sont composées d'après le cours 2, leçons 5 et 6.
+- Leçon 8 : 1 Pierre 3:19 sert d'appui à la descente aux enfers, comme dans le cours et le diagramme. Le verset suivant parle des contemporains de Noé : un lecteur qui touche la référence peut s'en étonner.
+- Leçon 11 : la mort de Judas est racontée en quelques mots (Matthieu 27:3-5), juste avant le passage sur ceux qui se sont donné la mort. À peser pour un lecteur en deuil.
+- Leçon 13 : la phrase « Vous portez peut-être le souvenir d'un avortement » s'adresse directement à la lectrice.
+- Degrés d'autorité à garder tels quels si l'on retouche : tableaux des leçons 6, 10, 11 et 12.
+
+## Erreurs trouvées
+Aucune, dans les passages lus des cours 76/01 à 76/04 et dans le diagramme.
