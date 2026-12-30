@@ -53,7 +53,7 @@ L'introduction, les prérequis et le bilan sont accordés aux nouveaux numéros.
 - le dieu Pan et l'Hermon à Césarée, l'ordre des Évangiles dans les manuscrits, les commentaires anciens.
 
 ## Longueurs
-Corps : 16 437 mots, puis 26 787 (x 1,63). Leçons : 13, puis 20. La leçon la plus courte est la 15 (872 mots), la plus longue la 1 (1 743). Le double n'est pas atteint : les scènes sont racontées en entier, et allonger aurait ramené des détails du cours complet. Si 20 leçons paraissent trop, les couples 7 et 8, 11 et 12, 14 et 15 peuvent se réunir.
+Corps : 16 437 mots, puis 26 787 (x 1,63) ; après relecture, environ 27 000 (x 1,65). Leçons : 13, puis 20. La leçon la plus courte est la 15 (872 mots), la plus longue la 1 (1 743). Le double n'est pas atteint : les scènes sont racontées en entier, et allonger aurait ramené des détails du cours complet. Si 20 leçons paraissent trop, les couples 7 et 8, 11 et 12, 14 et 15 peuvent se réunir.
 
 ## À relire de près
 Doctrine :
@@ -83,3 +83,64 @@ La relecture de l'ensemble a été faite par l'auteur seul ; personne d'autre n'
 
 ## Erreurs trouvées
 Aucune nouvelle dans le cours ni dans le diagramme. Celles d'`erreurs-18-matthieu.md` restent à corriger ; la nouvelle version ne les reprend pas.
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. Dieu avait promis un roi à David et une bénédiction pour tous les peuples à Abraham. La liste des ancêtres dit que Jésus est l'un et l'autre. Joseph, homme juste, prend Marie chez lui et nomme l'enfant, conçu de l'Esprit Saint.
+2. Des étrangers cherchent le roi que les savants de Jérusalem laissent passer. L'enfant échappe à Hérode, va en Égypte et en revient, comme son peuple. Accomplir, c'est remplir : Osée parlait d'Israël, et sa phrase prend en Jésus tout son sens.
+3. Jésus se met avec les pécheurs, et le Père l'appelle son Fils. Au désert, le diable lui propose trois façons faciles de l'être, et il choisit la confiance, là où Israël était tombé. Il commence en Galilée et choisit lui-même ses disciples.
+4. Ceux qui attendent tout de Dieu sont heureux parce que Dieu s'en charge. C'est commencé, ce n'est pas fini. Jésus vit ainsi le premier, et les disciples éclairent pour les autres.
+5. La Loi est une graine, Jésus en fait l'arbre : derrière le meurtre, la colère. Il demande d'aimer jusqu'à l'ennemi, comme le Père. Le mariage revient à ce que Dieu voulait au commencement.
+6. On donne, on prie et on jeûne pour le Père. Le Notre Père met Dieu d'abord, nos besoins ensuite. Ce que le Sermon demande, la grâce donne la force de le faire, et Paul ne dit pas autre chose.
+7. Jésus touche le lépreux, guérit de loin, calme la mer. Il pardonne au paralysé, puis le fait marcher pour qu'on sache que le pardon est vrai. La foi s'en remet à lui, elle ne force pas la guérison.
+8. Douze hommes, comme les douze tribus, partent les mains vides vers Israël d'abord. Ils auront peur, et le Père compte leurs cheveux. L'épée est la coupure dans les familles.
+9. Jean s'interroge, Jésus montre ce qu'il fait. Il offre le repos ; des pharisiens l'accusent d'agir par le démon. Tout se pardonne, sauf le refus du pardon, et le seul signe promis est sa mort et sa Résurrection.
+10. Le Royaume est Dieu qui règne. Il est semé, petit et caché, mêlé d'ivraie jusqu'à la moisson. On le reçoit, et l'on y entre dès maintenant.
+11. Pierre coule et Jésus le rattrape. Il dit qui est Jésus, et Jésus le fait roc et intendant. L'Église voit la suite de cette charge dans le pape, par la promesse et la Tradition.
+12. Jésus annonce la Croix, Pierre refuse, et Jésus le remet derrière lui. Sur la montagne, trois amis voient sa lumière. Il est le prophète promis par Moïse, et le Fils.
+13. Le plus grand se fait petit. On va chercher celui qui part, on parle seul à seul à celui qui a fait du tort, on pardonne parce qu'une dette bien plus grande a été remise. Dieu est bon pour le dernier sans léser le premier.
+14. Un roi sans armée entre sur une ânesse et va au Temple. Trois histoires disent aux chefs qu'ils refusent Dieu. Trois pièges échouent, et la dernière question vient de lui.
+15. Jésus reproche à des guides de dire sans faire. « Malheur » est un cri de deuil. Il parle en Juif à des Juifs, et l'Église prend le reproche pour elle.
+16. Deux sommets vus de loin : le Temple tombe en 70, la fin n'a pas de date. Veiller, c'est tenir sa charge, garder l'amour, faire fructifier. Le Roi était dans celui qui avait faim.
+17. Jésus donne son corps et le sang de l'Alliance. Il a peur, dit oui au Père et refuse les anges. Pierre pleure et revient, Judas désespère.
+18. Pilate cède. Jésus ne descend pas, parce qu'il sauve les autres. Il crie un psaume, le voile se déchire, des païens le reconnaissent. On n'accuse pas les Juifs : les pécheurs en sont les auteurs.
+19. Le tombeau est vide, des femmes rencontrent Jésus. La rumeur suppose elle-même le tombeau vide. Une étrangère obtient les miettes avant l'heure, puis tous les peuples sont appelés, et Jésus reste.
+20. L'Église ancienne nomme Matthieu, l'Église enseigne que les Évangiles viennent des Apôtres, et les savants discutent du texte grec. Cinq discours alternent avec les récits.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « Joseph, lui, ne le sait pas », puis, trois paragraphes plus bas, une lecture où il sait Marie pure et recule devant le mystère. La leçon dit maintenant que le récit ne précise pas ce que Joseph en sait.
+- 2 : la phrase sur « Il sera appelé Nazaréen » était si serrée qu'on ne voyait ni la citation ni l'argument. Dépliée.
+- 3 : « le jour du Seigneur » n'était pas expliqué ; « plusieurs réponses » n'en annonçait que deux ; « compté avec eux » revenait lourdement.
+- 4 : la Syrie n'était pas située.
+- 6 : le Mal, avec sa majuscule, restait sans explication (ajout du Mauvais, CEC n. 2851, d'après les cours 47 et 94) ; Paul était « devenu apôtre » avant que le mot soit défini (leçon 8).
+- 7 : « communier » expliqué.
+- 8 et 10 : la leçon 4 annonce cinq grands discours, et l'on perdait le compte entre le premier et le quatrième. Le deuxième et le troisième sont nommés.
+- 9 : « absolution » et « confesseur » expliqués ; « il pourrait se décourager ou se fâcher », pensée prêtée à Jésus, retiré.
+- 10 et 11 : le concile Vatican II est présenté au premier emploi, hors de la parenthèse ; la définition n'est plus répétée à la leçon 11.
+- 12 : les anciens et les grands prêtres présentés ; le nom « Transfiguration » n'apparaissait que dans les objectifs et l'essentiel, il est donné dans le récit ; deux citations se suivaient sans lien ; le passage à la promesse de Moïse était cassé.
+- 13 : « correction fraternelle » était un mot clé absent de la leçon.
+- 14 : « on change les monnaies » expliqué, ce qui prépare l'impôt du Temple cité à la leçon 20.
+- 15 : « se séparer de la synagogue », alors que le mot désignait seulement une maison ; précisé.
+- 17 : « Dieu renouvelle l'Alliance » : remplacé par l'Alliance nouvelle promise par les prophètes (Jérémie 31:31 ; cours 18/03, leçon sur la Cène).
+- 19 : la dureté de Jésus envers la Cananéenne était racontée sans être expliquée, et c'est ce qui choque le plus un débutant. Ajout des chiens de la maison et de l'épreuve voulue (saint Jean Chrysostome ; cours 47/11). « Pâques » est maintenant nommé dans le récit ; « un chapitre de vingt versets » simplifié.
+- 20 : « la confession de Pierre » pouvait se prendre pour le sacrement ; remplacé dans le tableau.
+- Humaniser : trois phrases retouchées (10, 15) ; le reste se lisait bien et n'a pas bougé.
+
+### Découpage et mesure
+Vingt leçons gardées. J'ai regardé les trois réunions proposées (7 et 8, 11 et 12, 14 et 15) : chacune donnerait une leçon de 2 200 à 2 450 mots avec deux questions différentes. L'introduction groupe les leçons par étapes, et le sommaire suit le livre. Corps : 16 437 mots, puis environ 27 000 (x 1,65). Rien d'important de l'ancienne version ni du diagramme ne manque ; ce qui est laissé au cours complet l'est avec raison.
+
+### « À relire de près », tranché
+- 4, 5, 7, 9, 13, 15, 16 : justes, avec leurs conditions, conformes au cours 18/03 et aux numéros du Catéchisme qu'il donne. « Comme celui qui l'a écrite » (5) est gardé : c'est la conclusion que la leçon vient d'établir.
+- 11 : juste ; ce que le verset dit, ce que l'Église en tire et le degré (dogme) sont distingués.
+- 14, 15, 18 : conformes à *Nostra aetate* 4 et au CEC n. 597-598.
+- 17 : Judas n'est pas jugé au-delà du texte, et l'encadré sur le suicide est à sa place.
+- 18 : le CEC n. 615 parle bien de l'obéissance de Jésus jusqu'à la mort, à la place de notre désobéissance ; la phrase est gardée. Numéro contrôlé de mémoire, sans le texte ouvert.
+- Trois faits absents du cours (la forme du Notre Père à la messe, Pierre mort à Rome « selon la tradition », la croix réservée aux esclaves et aux rebelles) : exacts. Le premier se lit aussi dans un autre cours du parcours ; les deux autres sont des faits communément admis, que je n'ai pas recherchés à nouveau.
+
+### Erreurs présentes aussi dans le cours ou le diagramme
+COURS : 18/03, leçon « L'annonce à Joseph et l'Emmanuel », partie « Accordée en mariage » (ligne 430). Texte : « Joseph, lui, ne le sait pas. » Correction : « Le récit ne dit pas encore ce que Joseph en sait. » Preuve : la partie « Pourquoi Joseph voulait-il la renvoyer ? » du même cours (ligne 441) donne une lecture où « peut-être savait-il, par elle, que l'enfant venait de Dieu », et dit que l'Église n'a pas tranché.
+Diagramme : rien. Les anciennes formes signalées dans `erreurs-18-matthieu.md` que j'ai cherchées n'y sont plus.
+
+### Jugement
+Un débutant peut redire chaque leçon. La 6 est la plus chargée (le secret, le Notre Père, l'argent, la règle d'or, la grâce, saint Paul) : on en redit bien le début, moins bien la fin sur saint Paul. La 11 demande de l'attention dans ses deux dernières parties (les successeurs, la fondation de l'Église). La 14 fait défiler beaucoup de scènes, claires une à une, plus difficiles à redire toutes. Les autres se suivent sans effort.

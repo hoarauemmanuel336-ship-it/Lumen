@@ -68,3 +68,63 @@ Corps : 13 936 mots avant, environ 23 700 après (x 1,70). Leçons : 12 avant, 2
 
 ## Erreurs trouvées
 Aucune nouvelle dans les cours 11 et 12, ni dans le diagramme. Un manque déjà signalé demeure : le cours 12 ne traite pas 1 Timothée 2:8-15.
+
+
+## Relecture
+### Ma redite de chaque leçon
+1. Paul, ancien persécuteur, fonde une Église à Thessalonique, et une émeute l'en chasse au bout de quelques mois. Timothée lui apprend à Corinthe qu'elle tient bon, et il écrit vers 50-51. Vingt ans après Jésus, ces gens croient déjà qu'il est le Fils de Dieu, mort et ressuscité.
+2. Leur foi, leur charité et leur espérance se voient à ce qu'elles leur font faire. Paul n'a ni flatté ni profité : il s'est donné comme une mère et a exigé comme un père. Ils ont reçu sa parole comme celle de Dieu, et ses mots durs visent des persécuteurs, non le peuple juif.
+3. Être saint, c'est appartenir à Dieu : un don au baptême, une tâche ensuite. Cela touche le corps, le travail et la façon d'aider chacun. Dieu donne son Esprit pour y arriver.
+4. Prier sans relâche, c'est garder un désir de Dieu qui dure pendant le travail. On le remercie dans l'épreuve et non pour elle. On écoute ce qui se dit venir de l'Esprit, et on le vérifie comme une monnaie.
+5. Dieu fera pour les morts ce qu'il a fait pour Jésus. On ira au-devant du Christ comme une ville sort accueillir son roi. En attendant, ils sont avec lui, une fois purifiés, et il n'y a pas d'enlèvement secret.
+6. Le jour vient comme un voleur, sans date. Ceux qui ont calculé, comme Miller, se sont trompés. On tient la maison prête chaque jour, avec la foi, la charité et l'espérance.
+7. On disait la fin arrivée ; Paul répond que beaucoup abandonneront d'abord la foi et qu'un homme voudra la place de Dieu. Quelque chose le retient, nous ne savons plus quoi. Le Christ l'anéantira d'un souffle.
+8. Les Apôtres ont transmis de vive voix et par écrit, et l'on garde les deux. La Bible ne dit nulle part qu'elle suffit seule, et elle ne donne pas la liste de ses livres. La règle du travail vise celui qui ne veut pas travailler.
+9. Timothée est jeune, craintif et fidèle ; Tite est le Grec que l'on n'a pas circoncis. Paul leur confie Éphèse et la Crète en son nom. Deux lettres sont des manuels, la troisième un testament.
+10. À Éphèse, des maîtres promettent un savoir réservé et méprisent le corps. On juge un enseignement à l'amour qu'il produit. Son centre est le Christ venu pour les pécheurs.
+11. On prie même pour Néron, parce que Dieu veut sauver tous les hommes. Il ne damne personne d'avance et ne sauve personne de force. Le Christ est le seul médiateur, et les saints prient en lui.
+12. L'Église porte la vérité comme une colonne. Cette vérité est quelqu'un, que le chant raconte de la chair à la gloire.
+13. Paul cherche de bons pères de famille, intendants d'une maison qui est à Dieu. Épiscope et presbytre sont encore les mêmes hommes ; vers 110, il y a un évêque, des presbytres et des diacres. Un ministre accusé se juge avec des témoins, sans rien cacher.
+14. La règle sur les femmes vise la charge officielle d'enseigner, et la raison de l'ordination est le choix du Christ. Paul parle aux esclaves sans approuver leur condition et les appelle frères de leurs maîtres. L'Église a trop tardé et en a demandé pardon.
+15. La famille fait vivre ses veuves, l'Église celles qui n'ont personne. La liste réunit des femmes engagées, d'où l'âge demandé. C'est l'amour de l'argent qui est une racine des maux, et le riche doit partager.
+16. Dieu aime le premier, et la vie bonne en découle. Sa grâce élève l'homme comme un enfant. Le baptême est une naissance : on ne naît pas pour avoir bien vécu, mais celui qui est né agit.
+17. Paul, presque seul en prison, demande à Timothée de ranimer le don reçu par l'imposition des mains. La marque demeure, la grâce peut faiblir. On n'enchaîne pas la parole, et le Christ reste fidèle.
+18. Timothée a deux appuis, ceux qui l'ont instruit et l'Écriture soufflée par Dieu. Paul part comme un navire, sa course finie. La couronne est une récompense, et aussi un don.
+19. Pour la deuxième aux Thessaloniciens, les avis sont partagés ; pour les pastorales, la majorité pense à un disciple. Chaque raison a sa réponse. Que ces lettres viennent de Dieu est de foi, et ne dépend pas de la main.
+20. Une doctrine, une charge et un don passent de main en main. On garde le dépôt sans le changer et sans l'enterrer. Clément, Ignace et Irénée montrent que la chaîne a tenu.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : Rome récompensait la « fidélité » de la ville ; c'est en fait son choix du camp des vainqueurs dans une guerre civile (cours 19/11).
+- 2 : l'Église « modèle » pour toute la Grèce, que montrent l'ancienne version et le diagramme, est remise.
+- 3 : *Lumen gentium* était citée sans que l'on sache que c'est un texte du concile.
+- 4 : l'exemple de la mère de famille redisait la liste juste au-dessus et venait après une autre mère. Il est retiré, et ses gestes passent dans la liste.
+- 5 : la définition renvoyait à un mot, « Venue », absent des versets cités.
+- 6 : « pas même le Fils » laissait croire que Jésus, qui est Dieu, ignore. La question est posée et l'explication du Catéchisme (n. 474) donnée en clair (cours 01/05 et 106/02).
+- 7 : L'essentiel disait le mystère de l'iniquité « à l'œuvre » et « retenu » à la fois. C'est l'impie qui est retenu.
+- 9 : le souhait final n'a pas tout à fait les mêmes mots dans les trois lettres (Tite 3:15).
+- 10 : les faux maîtres « connaissaient » des choses ; ils disent les savoir.
+- 11 : « on prierait à la rigueur contre Néron » ne se comprenait pas.
+- 13 : le passage sur les diaconesses s'arrêtait à 2002 ; l'avis publié en décembre 2025 est ajouté, avec son degré (cours 73/04 et 102/05).
+- 17 et 18 : « il a froid », « Timothée tremble », « Timothée pense à sa grand-mère », Démas « de longue date » disaient plus que la lettre. Ramenés à ce qu'elle donne. L'Asie est située.
+- 19 : l'argument du Temple encore debout, présent dans le diagramme et le cours 19/11, manquait.
+- 20 : un renvoi aux leçons précédentes est retiré.
+- Humaniser : quelques consignes au lecteur (« Suivez », « Voyez », « Arrêtez-vous ») et deux chutes en moins.
+
+### Points « À relire de près »
+- Comparaisons du professeur : justes, et données comme telles. Gardées.
+- 5, « purifiée de ce qui l'en séparait encore » : juste (n. 1023 et 1030). Gardé.
+- 8, raisons protestantes : loyales. Gardées.
+- 11, Orange : le cours 103/05 confirme que ce concile condamne la prédestination au mal. Gardé.
+- 12, réunions dans des maisons : le cours 19/01 le dit des deux premiers siècles. Gardé.
+- 13, diacres « en chemin vers la prêtrise » : exact pour l'Occident, avec « plus guère ». Gardé.
+- 14 : appuis vérifiés dans les cours 19/07, 19/10 et 73/08. Gardé.
+- 16 et 18 : conséquence et définition justes. Gardées.
+- Découpage : vingt leçons gardées. 3 et 4 posent deux vraies questions (la sainteté pour qui ? comment prier toujours ?), et réunies elles referaient la leçon chargée dont on est parti, à plus de 2 000 mots. 12 est la plus courte, mais le chant et la charge des ministres n'ont pas la même question. L'introduction range les leçons en trois groupes (8, 10 et 2).
+- Mesure : x 1,70. Rien d'important de l'ancienne version ne manque ; je n'ai pas allongé pour atteindre le double.
+
+### Erreurs dans les cours ou le diagramme
+COURS : 19/12, leçon 6 (diaconesses). Le texte s'arrête au document de 2002 de la Commission théologique internationale. Correction : ajouter l'avis de la commission Petrocchi, publié le 4 décembre 2025, défavorable à l'admission des femmes au diaconat comme degré de l'ordre, sans jugement définitif. Preuve : cours 73/04, « Deux commissions d'étude », et cours 102/05. Déjà signalé dans `erreurs-19-les-thessaloniciens-et-les-pastorales.md`.
+Aucune erreur nouvelle dans le diagramme.
+
+### Jugement
+Oui, un débutant peut redire presque toutes les leçons : chacune part d'une scène ou d'une question et y répond. Trois demandent plus d'effort. La 7, parce que la page est obscure par elle-même : on redit bien l'ordre des événements, moins bien l'Antichrist. La 13, parce qu'elle porte beaucoup de choses (le choix, trois mots, les trois degrés, l'accusation). La 19, parce qu'elle aligne des arguments : on en retient deux ou trois, et surtout que la foi n'en dépend pas.

@@ -57,3 +57,52 @@ Six leçons avant, seize après. Corps : 10 020 mots avant, 19 055 après, soit 
 
 ## Erreurs trouvées
 Aucune dans le cours ni dans le diagramme.
+
+## Relecture
+Relue d'abord sans aucune source, puis contrôlée sur les cours 19/13 (et 02, 03, 04, 07, 10 pour Antioche, Augustin, les femmes, l'esclavage, Onésime), le diagramme, la Chérubin, l'ancienne version et les corrections d'ancrage, qui sont toutes conservées.
+
+### Ma redite de chaque leçon
+1. Saul persécute les disciples parce qu'un crucifié est pour lui un maudit. Sur la route de Damas, Jésus vivant lui parle ; Ananie le guérit et le baptise. Il tient l'essentiel du Christ, et les mots et les faits de ceux qui croyaient avant lui.
+2. L'hymne montre le Christ, égal à Dieu, qui descend jusqu'à la croix et que Dieu élève. « Seigneur » est le nom de Dieu dans la Bible grecque, et le genou qui fléchit vient d'une page sur le Dieu unique. Paul croit toujours en un seul Dieu, qui a un Fils.
+3. Un Messie crucifié choque les juifs et fait sourire les Grecs. Paul dit par quatre images comment cette mort nous sauve. Le Père aime le premier et le Fils se livre : personne n'apaise un Père en colère.
+4. Sans la Résurrection, la foi est vide. La Croix ôte le péché, Pâques donne la vie, et la première gerbe annonce la moisson. Nous ressusciterons dans notre corps, comme le gland devient chêne.
+5. Adam se méfie de Dieu et entraîne les siens en exil. Le Christ obéit et donne bien plus que ce qui était perdu. Le péché originel est un manque reçu en naissant, pas une faute commise.
+6. On veut circoncire les Galates ; Paul refuse, car le Christ suffit. La Loi dit le bien sans guérir celui qui ne peut pas le faire. Le Christ en est le terme et le but.
+7. Abraham croit la promesse avant d'être circoncis, et Dieu le tient pour juste. Quand Dieu déclare juste, il rend juste : c'est ce que Trente répond à Luther. Les œuvres sont les fruits d'un arbre guéri.
+8. Tout est reçu, même le premier pas. Dieu agit en nous, et c'est pourquoi nous pouvons agir. « Prédestinés » veut dire destinés à ressembler au Fils ; personne n'est destiné à l'enfer.
+9. On peut vivre dans le Christ parce qu'il est vivant. Je reste moi, comme le fer reste du fer dans le feu. Le centre de Paul est cette personne, dite dans le langage du tribunal et dans celui de l'union.
+10. La chair est l'homme replié sur lui-même, et le corps est bon. L'Esprit est quelqu'un ; il porte son fruit et prie en nous. Il fait de nous des fils, qui disent « Abba » avec Jésus.
+11. À Corinthe, les riches mangent sans les pauvres. Le baptême plonge dans la mort du Christ, et le pain partagé fait un seul corps. L'Église est ce corps, et le Christ en est la tête.
+12. Paul souffre de voir les siens refuser Jésus. Dieu n'a pas échoué : un reste a cru, et des païens sont greffés sur l'olivier, que la racine porte. Ses dons sont irrévocables, et le concile Vatican II l'a redit.
+13. Des Thessaloniciens pleurent leurs morts, qui ressusciteront. Personne ne connaît le jour, et Paul espérait seulement qu'il fût proche. Nous sommes entre la bataille décisive et la victoire.
+14. La charité est la plus grande parce qu'elle seule continue telle quelle au ciel. Le commandement vient après le don, par un « donc », comme pour l'enfant adopté. Tout homme en connaît déjà quelque chose dans sa conscience.
+15. On déforme Paul en isolant une phrase. Les femmes prient et prophétisent dans ses assemblées, et le mari doit aimer jusqu'à mourir. Onésime revient en frère, et il a fallu des siècles pour en tirer la conséquence.
+16. Paul est « l'Apôtre » parce qu'il a porté la foi aux nations et l'a fait comprendre. Chrysostome, Augustin et Thomas l'ont lu. On l'entend chaque dimanche à la messe.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « Chacune parle d'une chose différente » : on ne savait plus de quoi. « Les deux réponses sont vraies, car… ».
+- 2 : Athanase s'appuyait « d'abord » sur l'hymne ; le cours dit « en particulier ».
+- 3 : la phrase annonçait le nom du couvercle et ne le donnait pas. Le mot de Paul, « propitiatoire », est ajouté avec son sens.
+- 6 : « Pierre a peur de ce qu'ils vont dire » et ce que « comprennent » les païens n'étaient pas dans la lettre ; ramené à Galates 2:12-14. La raison de la lecture large des « œuvres de la Loi » (tous ont péché, Romains 3:23), donnée par l'ancienne, est remise.
+- 7 : le récit passait d'Abram à Abraham sans dire que c'est le même homme. « De sa tente » n'est pas dans Genèse 15:5. « Par la foi seule », le mot de Luther que porte le diagramme, est nommé.
+- 9 : « la Passion » n'était expliquée nulle part ; dit en clair.
+- 10 : l'Esprit qui donnera la vie à nos corps (Romains 8:11) est au diagramme et manquait.
+- 11 : « certains la prenaient sans doute pour un club » prêtait une pensée aux Corinthiens. Le vêtement « que l'on ne quitte plus » contredisait la leçon 14, où il faut le revêtir chaque jour. Le pied de Paul ne se dit pas inutile, il se croit hors du corps. « Présence réelle », mot clé, n'était pas dans la leçon. Remis : la nuit de Pâques et l'Esprit qui forme le corps. L'Église locale est dite « unie à ses pasteurs » (Lumen gentium 26).
+- 12 : « partout la plupart refusent » était trop fort (Actes 17:12).
+- 13 : « la guerre qu'il venait de vivre » n'est pas dans le cours. L'exercice « Consoler » disait que l'on peut prier pour le défunt sans que la leçon l'ait enseigné : elle le dit maintenant (Catéchisme, n. 1032).
+- 14 : « Il a voyagé, il a rencontré des païens droits et bons » était inventé ; remplacé par ce qu'écrit Romains 2. L'amour des voyageurs « commence vraiment » contredisait « la charité continue ».
+La skill humaniser a été passée sur l'ensemble : la prose était déjà naturelle, seules les phrases ci-dessus ont bougé.
+
+### Points « À relire de près », tranchés
+- Images et cas imaginés : gardés, aucun n'est prêté à Paul.
+- Doctrine des leçons 3, 5, 6, 7, 8, 11, 12 et 13 : conforme au cours 13 et au Catéchisme cité.
+- 15 : la phrase qui protège la femme battue reste. *Magnifica humanitas* 176 est confirmé par les extraits du texte publiés par Aleteia (26 mai 2026) : retard à condamner, Siège apostolique répondant aux souverains, « infidèles », pardon demandé au nom de l'Église.
+- Laissé au cours : d'accord avec toute la liste.
+- Seize leçons : gardées. Chacune répond à une question que les voisines ne portent pas, et l'introduction les range en quatre groupes. Réunir 13 et 14, ou 15 et 16, referait les leçons trop pleines de l'ancienne version.
+- Longueur : 1,91 fois l'ancienne. Rien à retirer.
+
+### Jugement
+Un débutant peut redire les seize leçons. Deux demandent plus d'attention : la 7 (Abraham, le tribunal, Luther et Trente, Jacques) et la 11, la plus longue après la première (baptême, eucharistie, Église) ; leur fil tient grâce à la question d'ouverture, reprise à la fin.
+
+### Erreurs dans les cours et le diagramme
+Aucune trouvée.

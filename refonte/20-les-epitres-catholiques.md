@@ -62,4 +62,53 @@ Corps : 17 221 mots avant, 26 672 après (x 1,55). Leçons : 12 avant, 19 après
 - Aucune recherche sur internet n'a été faite : tout vient des cours et de la Bible, sauf ce qui est signalé ici.
 
 ## Erreurs trouvées
-Aucune dans les cours ni dans le diagramme.
+Une dans le cours, trouvée à la relecture (voir « Relecture ») ; aucune dans le diagramme.
+
+## Relecture
+### Redite de chaque leçon
+1. Paul vient à Jérusalem exposer ce qu'il annonce aux païens ; Jacques, Pierre et Jean lui donnent la main. Sept lettres portent leurs noms et celui de Jude. « Catholiques » veut dire « universelles », et quatre soucis y reviennent.
+2. Jacques, parent de Jésus, ne croyait pas en lui, puis il a conduit l'Église de Jérusalem. L'épreuve peut fortifier la foi ; la tentation vient du désir, et l'on pèche quand on dit oui. L'homme partagé écoute la Parole et l'oublie comme son visage au miroir.
+3. Placer le riche et laisser le pauvre debout contredit la foi. Le salaire retenu crie vers Dieu. On attend le Seigneur comme le paysan attend la pluie, en travaillant.
+4. La langue allume des incendies, et la même bouche bénit Dieu et maudit l'homme fait à sa ressemblance. Le sage se voit à sa douceur. Les disputes viennent de désirs qui se battent dans le cœur, et la paix commence par l'humilité.
+5. Souhaiter d'avoir chaud sans donner de couverture, c'est une foi morte. Paul dit comment on devient juste, Jacques demande si la foi vit encore, et Abraham sert aux deux. L'entrée est un don gratuit, la suite grandit par une foi qui aime.
+6. Le malade appelle les presbytres, d'où l'onction, qui n'est pas réservée aux mourants. On s'avoue ses fautes entre frères ; la confession au prêtre repose sur la parole du Ressuscité. On va chercher seul à seul celui qui s'égare.
+7. Pierre avait renié par peur ; il écrit de Rome à des baptisés devenus étrangers dans leur rue. Ils sont nés une seconde fois, et leur espérance tient au Ressuscité. L'épreuve montre leur foi comme le feu montre l'or.
+8. La pierre rejetée est devenue la pierre d'angle, et les baptisés sont le temple. Tous offrent leur vie : c'est le sacerdoce commun. Les prêtres ordonnés ont reçu autre chose, au service de tous, et le troupeau reste à Dieu.
+9. On répond à la calomnie par une vie droite, on honore l'empereur sans l'adorer. Le Christ insulté est la ligne que l'on recopie. Ces pages ne demandent pas à une victime de se taire.
+10. Entre sa mort et sa résurrection, le Christ est allé chez les morts ouvrir le ciel aux justes. Les enfers ne sont pas l'enfer. L'eau du déluge engloutit et porte ; celle du baptême fait mourir le péché et donne la vie.
+11. Pierre fait ses adieux. Dieu nous donne part à sa vie, et nous restons des créatures, comme le fer dans le feu. Il a vu la gloire du Christ sur la montagne, et l'Écriture, écrite sous l'Esprit, se lit dans l'Église.
+12. Le faux maître écarte le Christ, vit des fidèles et promet une liberté qui rend esclave. Le Christ semble tarder parce que Dieu attend que tous se convertissent. On ne calcule pas la date, on attend une terre nouvelle.
+13. Des hommes font de la grâce une excuse. Israël, sauvé d'Égypte, s'est perdu au désert. La foi est donnée une fois pour toutes et se comprend mieux, comme un enfant grandit ; on la défend sans insulte, et Dieu garde.
+14. Une partie de la communauté est partie en niant que le Fils de Dieu ait eu une vraie chair. Jean répond qu'il l'a touché. Trois signes : croire en lui, garder ses commandements, aimer ses frères.
+15. L'antichrist est celui qui nie le Christ, et il y en a déjà beaucoup. Une parole inspirée s'éprouve à ce qu'elle dit du Christ, à l'accord avec les Apôtres, à ses fruits. On ferme sa porte au maître d'erreur, on l'ouvre aux missionnaires.
+16. Dieu est lumière : on ne vit pas avec lui volets fermés. Dieu est amour : il a envoyé son Fils le premier. On l'aime dans le frère que l'on voit, et cela peut se commander, car aimer engage la volonté.
+17. Nous sommes vraiment enfants de Dieu, et nous tombons encore, sans nous y installer. Le Christ est notre avocat. On prie pour tous, et vaincre le monde, c'est ne pas se laisser prendre.
+18. L'Église enseigne que les sept lettres sont inspirées ; qui a tenu la plume se discute. Un disciple qui fait parler son maître dans un testament ne ment pas.
+19. Cinq lettres ont attendu, par prudence. Jude cite une phrase juste d'un livre qui n'est pas dans la Bible. Une note en marge sur la Trinité est entrée dans le texte, puis on l'a retirée.
+
+### Ce qui m'avait arrêté, et ce qui a été corrigé
+- **Une scène racontée deux fois** : le bord du lac (« m'aimes-tu ? ») en 7, puis en 8. La 7 dit seulement que le Ressuscité a confié ses disciples à Pierre ; la 8 garde le récit.
+- **Des récits sans fin** : Balaam (12) s'arrêtait à l'ânesse, on sait maintenant qu'il ne put que bénir Israël (Nombres 24:10) ; Rahab (5) est épargnée avec les siens (Josué 6:25).
+- **Ordre des faits** : au désert (13), le peuple pleure la nuit, puis Josué et Caleb parlent, puis on veut les lapider (Nombres 14:1-10), et Josué et Caleb entrent dans le pays. Luther (5) avait déjà rompu avec le pape quand il publie son Nouveau Testament en 1522. Arius (13) enseignait avant 325. Polycarpe (9) : voir plus bas.
+- **Durci ou ajouté** : Pierre « a suivi Jésus jusqu'à la fin » (introduction), alors qu'il a renié ; « n'a cru en lui qu'après l'avoir vu ressuscité » (2), que la Bible ne dit pas ; « condamner cet ancien ennemi » (1), alors que Pierre connaissait déjà Paul (Galates 1:18) ; « leur égal » (8), pour le premier des Apôtres ; « Dieu n'écoute plus ses prières » (9), le verset dit « entraver » ; « aucun tribunal ne les entendra », « elles ne reviendront pas en arrière », « on raconte des horreurs » (7, 9).
+- **Mots qui arrêtaient** : « Par elles » en tête d'une citation (11) ; « Calvaire » et « le fleuve » (14) ; Hénoch écrit « Hénok » dans la Genèse (19) ; Antioche (11), Vincent de Lérins (13), le concile qui s'appuie « sur cette phrase » alors que c'est sur l'onction (15). Les « esclaves » sont les « domestiques » de la Chérubin (9). « Elle fait un acte de prêtre » devient « elle exerce son sacerdoce » (8).
+- **Remis ou ajouté** : saint Paul prend Dieu à témoin (4) ; le Catéchisme lit les « esprits en prison » avec les Pères (10) ; l'Apocalypse, à côté des Évangiles (1) ; le baptême d'un petit enfant, qui ne répond pas lui-même (10, cours 68). Le raisonnement des intrus de Jude est annoncé comme deviné (13).
+- **Exercice** : « Placer les invités » (3) fait maintenant raconter la scène, comme l'objectif le demande.
+- Humaniser : quelques phrases emphatiques ou répétées (« surprend », « étonne », « une des plus belles lignes de la Bible »).
+
+### « À relire de près », tranché
+- Cas imaginés : tous se voient comme tels (« imaginez », « supposons », « prenez », ou une situation d'aujourd'hui) ; gardés.
+- 5, « Dieu ne voulait pas la mort d'Isaac » : gardé, l'ange le dit. 8, les deux explications sur le prêtre : justes, gardées.
+- 9, les victimes : conforme au cours (03.txt, l. 741) ; gardé. 10 : les trois lectures et leur statut sont ceux du cours ; Abraham est parmi les justes d'avant le Christ ; gardé.
+- 11, « notre bien-aimé frère Paul » : la phrase parle de « la lettre de Pierre », ce qui reste vrai si un disciple l'a écrite ; gardé. « Émouvant » retiré.
+- 13, « inscrits depuis longtemps » : gardé. 17, le péché qui mène à la mort et la mère épuisée : conformes au Catéchisme ; gardés. « Il connaît aussi ce que nous avons aimé » n'était pas dans le texte ; la phrase s'appuie maintenant sur les versets voisins (1 Jean 3:18-19).
+- 18 et 19 : hypothèses et scène du copiste gardées, avec leur degré de certitude.
+
+### Découpage
+Dix-neuf leçons gardées. Paires pesées : 7 et 8, 11 et 12, 14 et 15, 16 et 17, 18 et 19. Chacune porte sa question, et réunies elles feraient 2 300 à 3 100 mots, comme les leçons chargées dont on est parti. Les titres, qui commencent par le nom de la lettre, laissent voir le chemin d'un coup d'œil.
+
+### Erreur présente aussi dans le cours
+COURS : 20/03.txt, l. 636. Texte réel : « l'évêque Polycarpe de Smyrne, vers 155, déclara au proconsul que les chrétiens ont appris à rendre aux autorités établies par Dieu l'honneur qui leur convient […] (Martyre de Polycarpe 10, 2), puis il refusa de jurer par le génie de l'empereur et fut livré au bûcher ». Correction : « refusa de jurer par le génie de l'empereur, puis déclara au proconsul que les chrétiens ont appris à rendre […] (Martyre de Polycarpe 10), et fut livré au bûcher ». Preuve : dans le Martyre, la demande de jurer et le refus sont aux chapitres 9 et 10, 1 ; la phrase sur l'honneur dû aux autorités vient ensuite, en 10, 2, et l'on ne lui demande plus de jurer après (texte lu par un outil qui résume : newadvent.org/fathers/0102.htm).
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : elles partent d'une scène, et l'argument avance pas à pas. Deux demandent plus d'attention. La 17 tient beaucoup de choses (l'enfant de Dieu, le péché, l'avocat, la crainte, le péché qui mène à la mort, le monde), et l'on en retient le mouvement plus que le détail. La 5 est claire jusqu'à Luther ; la dernière partie, sur la justification et le mérite, reste la plus abstraite, malgré l'arbre. La 10 garde une phrase obscure de Pierre, que le texte dit lui-même difficile.

@@ -27,7 +27,7 @@ Plan nouveau : vingt leçons. Trois pour l'origine des lettres, trois pour le c�
 3. Une lettre pour Rome : l'exil sous Claude, l'hiver à Corinthe, le voyage d'Espagne, puis Romains 1:16-17 mot à mot.
 4. Tous ont péché : la lettre écoutée dans une maison de Rome ; les accusés passent l'un après l'autre.
 5. Justifiés par la foi : le juge humain et Dieu, le propitiatoire dans l'ancien sanctuaire, la main ouverte, le pharisien et le collecteur d'impôts.
-6. Abraham : la nuit des étoiles, puis l'argument sur l'ordre du récit, le testament, Agar et Sara, la malédiction du bois, Isaac.
+6. Abraham : la nuit des étoiles, puis l'argument sur l'ordre du récit, le testament, la malédiction du bois, Agar et Sara, l'attente d'Isaac (ordre revu à la relecture).
 7. Adam et le Christ : la preuve de l'amour, le jardin raconté, les deux hommes face à face, le péché originel.
 8. Plongés dans la mort du Christ : l'objection, le geste du baptême, « Deviens ce que tu es », les deux maîtres.
 9. À quoi servait la Loi : le pédagogue suivi du début à la fin, la convoitise, l'homme divisé, ce qui cesse et ce qui demeure.
@@ -98,3 +98,65 @@ Le rapport reste sous le repère du double. Les leçons 8, 14 et 17 sont les plu
 
 ## Erreurs trouvées
 Aucune relevée dans les cours ni dans le diagramme.
+
+## Relecture
+
+### Redite de chaque leçon
+1. Paul, malade, est recueilli par les Galates, qui croient au Christ. D'autres chrétiens viennent leur demander la circoncision. Il s'emporte, car ajouter une condition au Christ, c'est dire que sa croix ne suffit pas.
+2. Le Christ se montre au persécuteur près de Damas, et l'Église lui apprend le reste. Les Apôtres lui donnent la main. À Antioche, Pierre change de table par peur, et Paul le reprend : faute de conduite, non de doctrine.
+3. Paul hiverne à Corinthe et veut aller en Espagne par Rome, où des Juifs et des païens convertis réapprennent à vivre ensemble. Il se présente en exposant son Évangile. La justice de Dieu y est celle qui sauve, et la conduite suit d'un « donc ».
+4. Trois accusés passent : le païen, celui qui juge, le Juif. Le premier pouvait connaître Dieu par ses œuvres, le deuxième se condamne lui-même, le troisième a la Loi sans l'accomplir. La Loi est une lampe : elle montre et ne guérit pas.
+5. Dieu acquitte un coupable et le change. Le Christ en croix est le couvercle d'or où Dieu pardonne. On reçoit cela la main ouverte, comme le collecteur d'impôts.
+6. Abraham croit sous les étoiles, il est tenu pour juste, et la circoncision ne vient qu'ensuite. La Loi, plus tardive encore, ne change pas le testament. Le Christ prend sur lui la malédiction, et l'on est fils comme Isaac, par la promesse.
+7. Le Christ est mort pour des ennemis. Un homme avait tout perdu, un autre donne davantage. Nous naissons comme en exil, privés de l'amitié de Dieu, sans être coupables de la faute d'Adam.
+8. On descend dans l'eau comme au tombeau, et l'on remonte vivant. Le péché n'est plus le maître, mais une pente reste. Sentir la tentation n'est pas pécher.
+9. La Loi est l'esclave qui mène l'enfant au maître. Elle dit le bien sans donner la force, d'où le cri « qui me délivrera ? ». Les règles du culte ont cessé, les dix commandements demeurent.
+10. L'héritier enfant vit comme un esclave, puis le Fils vient et nous sommes adoptés. L'Esprit nous fait dire « Abba » avec lui. La loi est au-dedans, et il n'y a pas d'enfants de second rang.
+11. Nous sommes sauvés et nous attendons, comme après les premiers épis. Le monde gémit d'une naissance. Dieu agit même dans le mal, sans que le mal devienne un bien, et rien ne nous arrache à lui.
+12. Paul souffre pour son peuple. Dieu a choisi Jacob avant sa naissance : il ne doit rien à personne, et cette liberté sert la miséricorde. Son dessein compte notre réponse, et il ne destine personne à l'enfer.
+13. On croit parce que quelqu'un a parlé. Le païen est un rameau greffé, que la racine porte. Dieu ne reprend pas ses dons à Israël, et le Christ est le sauveur de tous.
+14. « Chauffez-vous » sans rien donner, c'est une foi morte. Paul parle de la nuit des étoiles, Jacques du jour d'Isaac. La charité est elle aussi donnée.
+15. On perd la liberté en retournant au joug ou en s'en faisant une excuse. La mère qui veille est liée et libre. Les œuvres se fabriquent, le fruit pousse.
+16. Le sacrifice du chrétien est vivant : c'est lui. Il rend le bien pour le mal, obéit à l'autorité, et lui refuse ce qui est contre Dieu.
+17. Les forts ont raison, et c'est à eux que Paul demande de céder. Le faible qui mange en croyant mal faire pèche. On suit sa conscience, et on la forme.
+18. Augustin sait et remet à demain. « Prends, lis » : deux versets nomment ses chaînes et lui disent de se revêtir du Christ. Il défendra toute sa vie que tout est reçu.
+19. Luther craint la justice de Dieu, puis découvre qu'elle est donnée, ce qu'Augustin savait déjà. Il la voit comme un manteau posé sur le pécheur ; l'Église dit qu'elle change l'homme. « Foi seule » est vrai ou faux selon ce qu'on exclut.
+20. Dieu touche Claire le premier, elle dit oui, il la rend juste, elle grandit. Le mérite est le cadeau de l'enfant acheté avec l'argent du père. En 1999, accord sur l'essentiel, différences gardées.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « Où se trouvaient-elles ? » ne disait pas de qui l'on parlait. « Sans oser le dire » prêtait un motif aux visiteurs : retiré.
+- 3 : l'encadré sur Phœbé coupait le récit du voyage et parlait du diaconat sans l'expliquer. Il vient après le récit, et dit la méprise puis ce qui est vrai.
+- 4 : « ce juge » n'avait pas été présenté.
+- 6 : la leçon zigzaguait (testament, deux fils, malédiction, puis « Revenons à Abraham »). La malédiction suit maintenant le testament, comme dans Galates 3, et les deux fils viennent ensuite, comme dans Galates 4 ; la naissance d'Isaac mène à « espérer contre toute espérance ». L'essentiel suit le même ordre.
+- 6 et 14 : « Abraham n'avait rien fait » était inexact, puisqu'il avait quitté son pays à l'appel de Dieu. Le texte dit que l'Écriture ne mentionne là aucune œuvre (cours 19/03, « Paul et Jacques sur Abraham »).
+- 9 : les dix commandements et « convoiter » expliqués.
+- 10, 11, 20 : cas imaginés annoncés ; « six ans », que Paul ne dit pas, retiré en 10.
+- 11 : le mot clé « création nouvelle » n'était pas dans la leçon ; il y est. Les premiers épis se cueillent « au début de la moisson ».
+- 13 : les « mains encore tendues » de l'ancienne version, remises.
+- 14 : Jacques arrivait comme « un autre apôtre ». La leçon dit qui il est selon la tradition, le « frère du Seigneur » de la leçon 2 (cours 20/02) ; prérequis ajouté. « Vivre dans un péché grave » laissait croire qu'il faut un état : la charité se perd par un péché grave, su et voulu.
+- 15 : deux phrases hachées réunies. 18 : « à Pâques suivant ». 19 : la Tradition expliquée.
+- 20 : la liberté « affaiblie sans être éteinte » (Trente, chapitre 1) avait disparu : remise. « Rien de tout cela ne l'achète » ne disait pas quoi.
+- La skill humaniser a été passée en dernier : cinq phrases reprises. Les contrastes qui restent portent une distinction de doctrine.
+
+### Le découpage
+Vingt leçons gardées. J'ai pesé les réunions possibles (7 et 8, 12 et 13, 14 et 15, 16 et 17, 18 et 19). Chaque leçon a sa question et sa réponse, et chaque réunion donnerait 1 700 à 2 100 mots, plus que la plus longue d'aujourd'hui, avec quatre ou cinq objectifs. L'introduction les groupe en cinq ensembles, qu'on embrasse d'un coup d'œil. S'il fallait en réunir deux, ce serait 16 et 17, qui étaient ensemble dans l'ancienne version.
+
+### La mesure
+x 1,47, sous le repère du double. Je n'ai pas allongé : les leçons courtes (8, 14, 17) se redisent sans peine, et rien d'important de l'ancienne version ni du diagramme ne manque.
+
+### Points « À relire de près », tranchés
+- Cas et comparaisons du professeur : gardés, annoncés comme tels.
+- 4, homosexualité : comparé à l'ancienne version, sens et nuances identiques. Gardé.
+- 5, Luc 18 et saint Thomas : conformes à la Chérubin et au cours 19/03 (<i>Somme</i> III, q. 46, a. 1, ad 3). Gardé.
+- 6, le pendu maudit : le cours 19/06 le dit (« pour un juif comme Saul, c'était la preuve… »). Gardé.
+- 7 et 12, péché originel et prédestination : conditions et renvois au <i>Catéchisme</i> identiques à l'ancienne version. Gardé.
+- 10, Léon XIV : trois cours le portent (102/05, 19/07, 19/10). Une recherche en ligne montre que la presse de mai 2026 (PBS, EWTN, NCR…) annonce cette demande de pardon ; je n'ai pas lu le n. 176 lui-même. Gardé.
+- 13, Israël : les deux vérités sont tenues ensemble, le salut par le Christ seul est dit. Gardé.
+- 16 et 17, autorité et conscience : conformes au cours. Gardé.
+- 19, le raisonnement de Luther : annoncé comme une reconstruction, et loyal. Gardé.
+
+### Erreurs dans les cours ou le diagramme
+Aucune relevée dans les passages consultés. Les cours ont été vérifiés par passages, et non relus en entier.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons : elles partent d'une scène ou d'un objet, et l'argument y avance pas à pas. Deux restent difficiles, par leur sujet. La 5 aligne beaucoup de mots nouveaux (justification, grâce, rédemption, propitiatoire, foi, œuvres de la Loi) ; on redit la main ouverte, moins bien pourquoi la croix montre que Dieu est juste. La 12 demande de tenir ensemble un dessein éternel et des choix libres ; on redit Jacob, moins bien comment nos choix sont présents à Dieu. La 6 est longue, et se suit mieux dans son nouvel ordre.

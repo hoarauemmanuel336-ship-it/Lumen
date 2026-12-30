@@ -41,7 +41,7 @@ Comment ils sont nés (1 à 5), pourquoi ces quatre (6 à 8), pourquoi trois se 
 Le bilan garde six exercices, refaits sur ce qui a été enseigné.
 
 ## Laissé au cours complet
-- Les canons d'Eusèbe et la synopse de Griesbach comme objets : le diagramme les montre, et le lecteur peut suivre la leçon 9 sans eux.
+- La synopse de Griesbach comme objet (les canons d'Eusèbe sont revenus en leçon 7 à la relecture) : le diagramme la montre, et le lecteur peut suivre la leçon 9 sans elle.
 - Le procédé de Pierre nommé en premier et en dernier chez Marc : il demande une notion de composition littéraire pour un seul argument, discuté.
 - Caïphe et Tibériade parmi les confirmations archéologiques : quatre exemples suffisent à la démonstration.
 - Les réponses romaines de 1907 et 1911, le document de 1993 : l'évolution se comprend avec 1912, 1943, 1955 et 1964.
@@ -72,3 +72,54 @@ Le bilan garde six exercices, refaits sur ce qui a été enseigné.
 
 ## Erreurs trouvées
 Aucune dans ce que j'ai lu des cours et du diagramme.
+
+## Relecture
+
+**Jugement.** Un débutant peut redire toutes les leçons : chacune part d'une scène ou d'un cas et garde une seule question. Trois demandent plus d'effort, par leur matière. La 10 (qui a lu qui) : on redit sans peine les indices en faveur de Marc, moins bien le débat sur Q et les quatre hypothèses du tableau. La 12 : on redit Corinthe et le « sans hésiter », moins bien la partie sur le Jésus de l'histoire et le Christ de la foi. La 14 (Bultmann) : on redit la tempête et la circoncision, moins bien sa raison religieuse. Je ne les ai pas allongées, car le chemin y est entier.
+
+### Redite, leçon par leçon
+1. Un évangile est d'abord une nouvelle criée par un messager. Isaïe l'attend, Jésus dit à Nazareth qu'elle s'accomplit, les Apôtres annoncent Jésus lui-même. Les livres n'en prennent le nom qu'au IIe siècle, « selon » leurs quatre auteurs, et viennent en tête parce qu'ils montrent le Christ.
+2. Jésus choisit douze hommes pour vivre avec lui. Après Pâques, ils comprennent ce qu'ils avaient entendu, comme la phrase sur le sanctuaire. Les évangélistes choisissent, résument, expliquent : deux récits différents peuvent être fidèles au même sens.
+3. Pierre dit tout à Corneille en une minute. Paul cite une formule plus vieille que lui. Il fallait raconter comment le Messie était mort sur une croix, d'où la Passion en premier ; le reste s'est groupé par thèmes.
+4. Le jeu de la phrase chuchotée ne ressemble pas à ces années-là : on répétait tout haut, des phrases faites pour être retenues, devant des témoins vivants. Le détail est discuté par les savants. L'Église enseigne que la transmission a été fidèle.
+5. Un Évangile ressemble à une « vie » antique, mais son héros est vivant. Dans la tempête, Marc garde un reproche, Matthieu une prière. Éclairer un fait n'est pas l'inventer.
+6. Personne n'a trié les Évangiles un jour donné. Papias, Irénée et Sérapion montrent des Églises qui demandent d'où vient un livre, s'il s'accorde avec la foi, si on le lit partout. À la fin du IIe siècle, les quatre mêmes sont reçus de Lyon à Carthage ; Nicée n'en parle pas.
+7. Tatien a fondu les quatre en un ; on est revenu aux quatre pour garder les témoins. L'homme, le lion, le taureau et l'aigle viennent du début de chaque livre. À la messe, on se lève pour le Christ qui parle.
+8. On ouvre cinq livres : un enfant qui tue, un crucifié qui ne souffre pas, des paroles secrètes. Trois questions suffisent : quand, quel genre, que dit-il de Jésus ? L'Église a gardé Joachim et Anne, et n'a rien caché.
+9. Matthieu, Marc et Luc coupent la même phrase au même endroit : ils sont liés par l'écriture. On range leurs pages en trois tas. Marc est au milieu, ce qui ne dit pas encore qu'il est le premier.
+10. On améliore un brouillon : quatre indices font penser que Marc est le premier. Pour les paroles que les deux autres ont en commun, on hésite entre un recueil perdu, Q, et Luc lisant Matthieu.
+11. Un récit repris reste vrai, même s'il ne compte plus pour deux témoins. L'inspiration n'est pas une dictée. En 1912, Rome a freiné une hypothèse par prudence, puis elle l'a laissée aux savants ; ce qui touche la foi n'a pas bougé.
+12. Le débat porte sur la fidélité du portrait. Paul dit que la foi est vide sans la résurrection. Le concile affirme « sans hésiter » que les Évangiles rapportent ce que Jésus a réellement fait, et laisse les dates et les mots exacts à la recherche.
+13. Élisée nourrit cent hommes, Jésus cinq mille. Paulus retire le miracle, Strauss fait du récit un mythe né sans mensonge. Il a posé d'avance que le miracle est impossible, et le temps manquait pour une légende.
+14. Bultmann veut une foi qui ne dépende pas des faits. Mais elle finit par se passer de Jésus, et les communautés n'ont pas inventé la parole sur la circoncision dont elles avaient besoin. L'Église garde la méthode, pas l'idée admise d'avance.
+15. Les livres datent du temps des témoins, plus près de Jésus que nos sources sur Tibère ne le sont de lui. Des milliers de copies permettent de repérer les fautes. Cela garantit le texte, pas encore sa vérité.
+16. Marc nomme les fils de Simon parce qu'on les connaissait. Les fouilles ont retrouvé la piscine aux cinq galeries. Cela ne prouve pas un miracle, et le recensement de Quirinius reste sans solution.
+17. Quatre écriteaux, un même motif. Augustin donne quatre principes, puis la patience quand rien ne suffit. L'historien et le croyant lisent le même Jésus.
+
+### Ce qui m'avait arrêté, et ce qui est corrigé
+- 1 : la croix arrivait sans cause ; une phrase dit que des chefs religieux livrent Jésus à Pilate. « Le Christ » reçoit un premier sens.
+- 3 : Pierre « jure trois fois » ; chez Marc il nie trois fois et ne jure qu'à la dernière (14:68-71). Corrigé.
+- 5 : la conversation d'avant la tempête était résumée par « ce n'est pas si simple », et le verbe « suivre », dont dépend tout l'argument, n'y paraissait pas. Les deux hommes de Matthieu 8:19-22 sont dits, avec « Suis-moi ».
+- 6 : l'endroit où Polycarpe s'asseyait ne vient pas du cours ; remplacé par ce que le cours rapporte de la lettre d'Irénée (18/01, l. 221), qui sert mieux l'argument.
+- 7 : l'exemple de la tempête était donné comme un passage du livre de Tatien ; il vaut maintenant pour tout récit fondu. Ajout des tables d'Eusèbe, que montrent le diagramme et le cours (18/01, l. 1236) : la ligne « canons d'Eusèbe » de « Laissé au cours complet » ne vaut donc plus. Zacharie est présenté.
+- 10 : maillon manquant. Le lecteur pouvait croire que « qui t'a frappé ? » venait de Q ; une phrase dit que Q serait un recueil de paroles, sans récit des derniers jours.
+- 12 : le titre « Deux phrases d'historien » était faux pour la seconde ; « Deux phrases sur Jésus ».
+- 13 : le sac où chacun cachait ses provisions n'est pas dans ce que le cours dit de Paulus (18/07, l. 128) ; retiré. Grain « frais », comme dans 2 Rois 4:42.
+- 14 : « ne croyait pas à la résurrection » durcissait la position exposée plus haut ; la phrase dit maintenant ce que Bultmann niait (18/07, l. 335).
+- 16 : Cyrène (en Libye, géographie courante, absente des cours lus) et Bethléem situées ; l'homme de Bethzatha est malade depuis trente-huit ans (Jean 5:5), et n'attend pas là depuis ce temps ; la thèse de Bauckham sur Bartimée passe au conditionnel.
+- 17 : « possédé » expliqué dans l'exercice.
+- Humaniser : cinq phrases retouchées (5, 10, 12, 16) pour des répétitions ou un tour haché.
+
+### Points « À relire de près » tranchés
+- Cas imaginés : tous sont reconnaissables comme tels. Gardés.
+- 11 : 1912, 1943 et 1955 conformes au cours 18/02 (l. 1062-1107). Deux articles en 1955, du secrétaire et de son adjoint ; dire celui du secrétaire reste exact.
+- 12 : poids de *Dei Verbum* 19 conforme au cours 18/07 (l. 576) ; rôle des évêques et de Paul VI (l. 568) aussi. « Frère de Jésus » gardé.
+- 8, 14, 15 et 16 : docétisme, Évangile de Thomas, finale de Marc et femme adultère, Quirinius et Bauckham conformes aux cours, avec leur degré de certitude.
+- 13 : la prière quotidienne au Dieu unique (Deutéronome 6:4-7) est un fait établi. Gardée.
+- L'introduction, les prérequis, les mots clés et le bilan suivent les dix-sept leçons.
+
+### Découpage et mesure
+Dix-sept leçons, gardées. J'ai pesé 3 avec 4, 13 avec 14 et 15 avec 16. Chaque paire a deux vraies questions (que disait-on, comment l'a-t-on gardé ; est-ce inventé, la foi a-t-elle besoin des faits ; était-il trop tard, connaissaient-ils leur monde), et réunies elles dépasseraient 2 300 mots. L'introduction les range en quatre temps, ce qui aide le coup d'œil. L'ensemble fait 1,6 fois l'ancienne version ; rien d'important n'y manque, et je n'ai pas cherché à l'allonger.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée. Le diagramme a été lu en entier ; les cours 18/01, 18/02 et 18/07 l'ont été aux passages qui portent les faits nouveaux, et non d'un bout à l'autre.

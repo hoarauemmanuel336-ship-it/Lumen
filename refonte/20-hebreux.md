@@ -55,3 +55,46 @@ Corps : 13 723 mots avant, environ 21 740 après (x 1,58). Leçons : 12 avant, 1
 
 ## Erreurs trouvées
 Aucune nouvelle. Celle que signalait l'ancrage (« Communion des saints », cours 20/01, l. 1310) est déjà corrigée dans le fichier du cours.
+
+## Relecture
+Lue d'abord seule, dans l'ordre, puis comparée à l'ancienne version, au diagramme, au cours 20/01 (passages qui portent chaque leçon ; le reste par recherche), aux cours 14/03, 15/05, 31/01, 54/06 et 83/05 et aux chapitres de la Chérubin racontés ici.
+
+**Ce que je redis de chaque leçon, sans la regarder**
+1. Des Juifs devenus chrétiens ont tenu sous les coups, puis se sont lassés. Leur peuple avait une Alliance, un Temple, des prêtres ; eux n'ont plus rien de visible. L'auteur leur répond : vous avez un grand prêtre, Jésus.
+2. Cette « lettre » est un sermon, comme on en faisait à la synagogue. On ignore son auteur, sans doute un proche de Paul. L'Église l'a reçue comme Parole de Dieu, ce qui ne dépend pas du nom ; elle date d'avant 96.
+3. Dieu a tout dit en son Fils, lumière et empreinte du Père, adoré par les anges. Ce Fils s'est fait plus petit qu'eux en devenant homme et mortel. Il l'a fait pour nous délivrer de la peur de la mort et être notre prêtre.
+4. Moïse est le serviteur de la maison, le Christ en est le Fils. Israël, libéré, a eu peur d'entrer dans son pays et n'y est pas entré. Le vrai repos est celui de Dieu ; il reste ouvert aujourd'hui à qui croit.
+5. Un grand prêtre est un homme, appelé, qui comprend et qui offre. Jésus a supplié à Gethsémani et a été exaucé par la résurrection. N'ayant jamais cédé, il connaît la tentation mieux que nous : on peut s'approcher.
+6. Melchisédek, roi et prêtre inconnu, bénit Abraham. Un psaume promet à un roi d'être prêtre pour toujours à sa manière. Jésus l'est, par serment de Dieu et parce qu'il ne meurt plus.
+7. L'Alliance du Sinaï fut rompue aussitôt, parce que le cœur ne suivait pas. Jérémie en annonce une où la Loi est écrite dans le cœur ; Jésus la conclut à la Cène. L'ancien culte était une ombre fidèle, et Dieu n'a pas renié Israël.
+8. Une fois par an, un seul homme passait le voile avec du sang. Le Christ est entré auprès de Dieu, avec le sien, pour toujours. Le sang veut dire une vie donnée, et c'est l'amour qui sauve.
+9. On recommençait les sacrifices parce qu'ils ne guérissaient pas. Dieu attendait un oui, et le Christ le lui apporte, une fois pour toutes ; il est assis. Tous peuvent s'approcher, ensemble.
+10. L'avertissement vise celui qui rejette le Christ et s'y obstine ; celui qui regrette peut revenir, comme les chrétiens tombés sous Dèce. L'espérance est une ancre fixée au ciel.
+11. La foi est comme un acte de propriété signé par Dieu. Abraham part, attend, et croit que Dieu peut rendre la vie. Les uns sont délivrés, les autres tués ; tous nous entourent.
+12. L'épreuve peut être l'éducation d'un Père, jamais la preuve d'une faute. On avance au pas du boiteux. On ne va plus vers la montagne de feu, mais vers la cité en fête.
+13. Le culte se vit d'abord dans la maison. L'autel est la croix, hors des murs. Tout baptisé offre par le Christ sa louange et sa charité.
+14. Luther objecte : une seule fois. L'Église répond que la messe rend présent ce même sacrifice, comme la Pâque, parce que l'acte du Fils de Dieu ne passe pas. Nous nous y offrons avec lui.
+15. Le prêtre dit « mon corps », et c'est le Christ qui parle. Il ne succède pas au Christ, il le rend présent, au service des baptisés ; il reste un homme faible.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- Leçon 4 : la comparaison avec Moïse coupait en deux l'histoire du désert et du repos. Elle passe en premier, comme dans l'épître, et amène l'histoire. Le récit de Canaan suit maintenant l'ordre de Nombres 13-14 : Caleb, la nuit de pleurs, « Donnons-nous un chef », puis Josué et Caleb que l'on veut lapider (l'ancienne phrase « au matin » n'était pas dans le texte).
+- Leçon 7 : la promesse du peuple était citée d'après Exode 24:7, qui vient après les sacrifices ; c'est maintenant 24:3, qui les précède et porte « d'une seule voix ». Le titre « Nous le ferons », entre guillemets, n'était pas une parole de la Bible : changé. Ce que les Apôtres « entendent » à la Cène leur était prêté : c'est dit de la phrase elle-même.
+- Leçon 10 : une parole d'Ésaü entre guillemets n'était pas celle de la Chérubin ; récit au style indirect, celle de Jacob citée exactement. Le serment est placé après la promesse, « plus tard ».
+- Leçon 11 : Isaac est lié sur le bois, comme le dit la Genèse.
+- Leçon 2 : « des voyageurs » (Paul a plusieurs compagnons en Actes 13:13) ; Alexandrie située, Luther présenté.
+- Leçon 14 : l'autel était décrit sans être nommé (« prêtre, victime, autel ») ; « Cela domine tous les temps » disait mal de quoi l'on parle.
+- Leçon 15 : pour les fautes graves, la victime a droit à la justice ; l'exercice dit qui alerter, au lieu de « ceux qui peuvent agir ».
+- Remis, car perdu alors que l'ancienne version et le diagramme l'enseignent : le Fils héritier et soutien du monde (3), « la source d'un salut éternel » (5), le psaume 110, texte le plus cité, et son lien avec le Christ assis à la droite de Dieu (6).
+- Skill humaniser passée sur l'ensemble : quelques apostrophes au lecteur et phrases hachées retirées (7, 10, 12, 13, 14, 15).
+
+**Points « À relire de près », tranchés**
+- Cas imaginés : tous se lisent comme des comparaisons ; aucun ne passe pour un fait. Gardés.
+- Leçon 1 : la reconstitution reste prudente, avec « peut-être ». Gardée.
+- Leçon 7, le sang et la famille : gardé, introduit par « le sang, c'est la vie ».
+- Leçon 8, « pardonner d'un mot » : juste ; ne dit ni que Dieu était contraint, ni que le Père punit le Fils. Gardé.
+- Leçon 10 : exact (54/06, 83/05). Leçon 14 : les mille messes exactes (31/01), le discours des réformateurs fidèle au cours et annoncé comme reformulé. Leçon 15 : ton juste, complété.
+- Découpage : quinze leçons, chacune avec une vraie question. Les deux qui auraient pu se toucher (8 et 9) portent deux questions différentes ; aucune réunion. Longueur x 1,6 : suffisante, rien ne manque pour suivre.
+
+**Erreurs dans le cours ou le diagramme** : aucune trouvée.
+
+**Jugement.** Un débutant peut redire chaque leçon. Les plus exigeantes restent la 6 (l'argument tiré du silence de la Genèse et de la dîme de Lévi) et la 14 (comment un acte passé est rendu présent) : le chemin y est complet, la difficulté tient au sujet. La 2 est la moins vivante, à cause de l'histoire de la réception, mais elle se suit.

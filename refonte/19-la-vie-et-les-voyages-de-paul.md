@@ -51,3 +51,42 @@ Corps : 9 434 mots avant, 17 594 après (x 1,86). Leçons : 6 avant, 15 après.
 
 ## Erreurs trouvées
 Aucune dans le cours ni dans le diagramme.
+
+## Relecture
+**Ma redite de chaque leçon**
+1. Saul est un Juif de Tarse, citoyen romain, formé à Jérusalem chez les pharisiens. Il garde les manteaux de ceux qui lapident Étienne, puis jette les disciples en prison. Il croit défendre Dieu, parce qu'un Messie crucifié lui paraît une insulte.
+2. Sur la route de Damas, Jésus vivant lui demande : « pourquoi me persécutes-tu ? » Aveugle trois jours, il est accueilli par Ananie, qui l'appelle « mon frère », et baptisé. Sa foi se retourne et il reçoit une mission, d'où les deux mots, conversion et vocation.
+3. Il passe dix ans presque inconnu : l'Arabie, la corbeille, quinze jours chez Pierre, la région de Tarse. Barnabé le fait venir à Antioche, où Juifs et païens mangent ensemble. L'Esprit l'appelle, et cette Église l'envoie.
+4. Au premier voyage, il parle de David à la synagogue, puis de la pluie et des récoltes à Lystre, où on le prend pour un dieu avant de le lapider. Il part de ce que chacun connaît. Il repasse ensuite par les villes qui l'ont chassé.
+5. On se demande s'il faut devenir juif pour être chrétien, et les Apôtres répondent non : tous sont sauvés par la grâce. À Antioche, Pierre quitte pourtant la table des païens par peur. Paul lui reproche sa conduite, et non sa foi.
+6. Deux routes se ferment, une vision l'appelle en Macédoine. À Philippes, il chante en prison et le gardien est baptisé. Chassé de Thessalonique, il est bien reçu à Bérée, où l'on vérifie ce qu'il dit dans l'Écriture.
+7. À Athènes, il part du « dieu inconnu », et l'on rit quand il parle de résurrection. À Corinthe, un Messie crucifié choque Juifs et païens. Il l'annonce quand même, parce que Dieu a montré là sa puissance.
+8. À Éphèse, l'Évangile gagne toute une province, on brûle des livres de magie et les orfèvres soulèvent la ville. Ses lettres disent pourtant qu'il a cru mourir. Sa force lui vient du Seigneur : « Ma grâce te suffit. »
+9. Il réunit de l'argent pour les pauvres de Jérusalem : c'est une dette des nations, le signe d'une seule famille, à l'exemple du Christ. Il le porte lui-même, sachant qu'on l'arrêtera.
+10. Accusé à tort d'avoir fait entrer un païen dans le Temple, il est arrêté, puis gardé deux ans à Césarée. Pour échapper à un piège, il en appelle à l'empereur. Il a parlé devant son peuple et devant un roi, comme le Seigneur l'avait dit à Ananie.
+11. Le bateau dérive quatorze jours, et le prisonnier rend courage à tous. À Rome, il reçoit deux ans dans une chambre louée. Le livre s'arrête là, sans doute parce que l'Évangile est arrivé au cœur de l'Empire.
+12. La Bible ne dit pas sa mort, mais des témoins de plusieurs pays la rapportent : martyr à Rome, sous Néron. L'épée est très vraisemblable, l'Espagne vraisemblable, les trois sources une légende. Il voyait sa mort comme une offrande.
+13. Damas est raconté trois fois, pour trois publics, et le cœur reste le même. Une pierre de Delphes nomme Gallion, le gouverneur devant qui Paul a comparu : on sait donc qu'il était à Corinthe vers 50-51, et l'on compte à partir de là.
+14. Il dicte, un ami porte la lettre, on la lit devant tous. Il remplace « salut » par « grâce et paix ». La première aux Thessaloniciens, vingt ans après la mort de Jésus, l'appelle déjà Fils de Dieu ressuscité.
+15. Sept lettres sont reconnues par tous, six sont discutées, sans preuve d'un côté ni de l'autre. Mais qui a tenu la plume est une question, et la Parole de Dieu en est une autre : les treize sont inspirées.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- Leçons 9 et 10 : Paul fait prier pour que son offrande soit bien reçue, et le lecteur n'apprenait jamais la suite. La version d'avant la donnait, la refonte l'avait perdue. Remis dans la leçon 10 (les Actes n'en racontent pas la remise ; Actes des Apôtres 24:17).
+- Leçon 10 : « le commandant, le gouverneur et le roi arrivent à la même conclusion » n'avait été raconté pour aucun des deux premiers. La lettre du commandant (23:29) et le mot échangé à la sortie de l'audience (26:31) le sont maintenant.
+- Leçon 9 : « il s'est dit poussé par l'Esprit » renvoyait à une parole que la leçon n'avait pas rapportée. Elle est citée à Milet (Actes des Apôtres 20:22).
+- Leçon 9 : la règle du dimanche semblait donnée à la Macédoine comme aux autres ; la phrase distingue les Églises sollicitées et la consigne. « A quitté sa gloire » devient « s'est fait homme », plus exact.
+- Leçon 2 : « Fils de Dieu » n'était expliqué nulle part, alors que la foi des leçons 9 et 14 en dépend. Une phrase le dit. Remis aussi : aucun pécheur n'est hors d'atteinte de la grâce (version d'avant et diagramme).
+- Leçon 5 : remis que l'assemblée ne renie pas Israël.
+- Leçon 6 : rien ne disait que le deuxième voyage commençait.
+- Leçon 7 : l'épisode de Gallion venait après « À retenir », comme une rallonge. Il passe avant la partie sur la croix, qui termine la leçon.
+- Leçon 1 : une phrase très longue sur la Loi est coupée, et le sabbat expliqué à son premier emploi. Leçon 4 : « la Loi et les Prophètes » dit en mots simples.
+- Leçon 11 : Paul dit que « ce salut de Dieu » a été envoyé aux nations (28:28), et non « l'Évangile ».
+- Introduction : on ne lit pas Paul « chaque dimanche » à la messe (au temps pascal, par exemple, on lit d'autres livres) : « la plupart des dimanches ».
+
+**Découpage** : quinze leçons gardées. J'ai pesé la réunion des leçons 8 et 9, 11 et 12, 14 et 15 : chacune porte une vraie question et compte de 800 à 1 250 mots, si bien que la réunion ferait des leçons trop chargées. L'introduction les range en quatre groupes.
+
+**« À relire de près », tranché** : les cas imaginés sont annoncés comme tels. La doctrine (leçon 5, leçon 15) garde ses conditions. L'ignorance sur Philippes, les degrés de certitude de la leçon 12 et les dates correspondent au cours 19/02, dont j'ai relu le corps des leçons (exercices compris jusqu'au premier voyage et aux deux leçons qui suivent, corps seul après Corinthe). Le cours 19/01 (Athènes) et le cours 19/05 (l'écharde) ont été consultés par passages.
+
+**Jugement** : un débutant peut redire chaque leçon. La première reste la plus dense, car elle présente tout un monde (Jésus, les Apôtres, la Loi, le Temple, les pharisiens) avant l'histoire d'Étienne ; chaque mot y est expliqué, et le récit la porte. Dans la leçon 13, le raisonnement de Delphes demande d'être lu lentement. Aucune décision humaine à prendre.
+
+Aucune erreur trouvée dans le cours ni dans le diagramme.

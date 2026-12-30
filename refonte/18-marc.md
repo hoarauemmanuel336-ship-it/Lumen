@@ -53,3 +53,58 @@ Corps des leçons : 13 974 mots avant (10 leçons), 24 626 après (18 leçons), 
 
 ## Erreurs trouvées
 Aucune erreur trouvée dans les cours ni dans le diagramme.
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. Marc dit tout à la première ligne : Jésus est le Messie et le Fils de Dieu. Jean l'annonce, le Père l'appelle son Fils, Satan l'attaque. Le lecteur le sait, les gens de Galilée vont le chercher.
+2. Jésus annonce que Dieu vient régner et appelle quatre pêcheurs. En une journée, il enseigne, chasse un démon, relève une malade, prie et repart. Il touche un lépreux, et c'est la pureté qui passe.
+3. Cinq disputes : le pardon, la table, le jeûne, les épis, la main guérie. Chaque fois Jésus prend une place qui est à Dieu. Ou il blasphème, ou il est plus qu'un homme ; ses adversaires décident sa mort.
+4. Il choisit les Douze. Les siens le croient fou, les scribes le disent possédé, son village croit le connaître. Tout se pardonne, sauf le pardon qu'on refuse ; sa famille est ouverte à qui fait la volonté de Dieu.
+5. Un semeur, quatre terrains : la Parole est bonne, reste à savoir quel terrain je suis. On est « du dehors » tant qu'on ne s'approche pas. Le règne pousse par la force de Dieu.
+6. Il fait taire la mer, délivre un homme tenu par une armée de démons, guérit une femme en route vers une enfant morte, puis relève l'enfant. Les deux derniers récits s'éclairent. Qui est-il donc ?
+7. Du pain pour cinq mille, puis la mer sous ses pas, et les disciples ne comprennent pas. L'impureté vient du cœur, et une étrangère obtient les miettes. Il refuse un signe à qui le met à l'épreuve, et ses amis aussi peuvent avoir le cœur fermé.
+8. Un aveugle voit en deux temps, Pierre aussi : il dit « le Christ » et refuse la croix. Sur la montagne, le Père dit d'écouter le Fils. En bas, un père croit à moitié et il est exaucé.
+9. Jésus fait taire les démons, les guéris et les disciples, parce qu'on se tromperait sur le mot « Messie ». Le silence vaut jusqu'à la Résurrection. Wrede le croyait inventé ; mais il fuit de partout, et l'écriteau de la croix dit « roi ».
+10. Prendre sa croix, c'est partager le sort de Jésus : une vie gardée se perd, une vie donnée est gardée par Dieu. Le plus grand sert, et l'enfant au milieu le montre. Faire tomber un petit est très grave ; il faut rompre avec ce qui entraîne au mal, sans se blesser.
+11. On lui tend un piège sur le renvoi, il remonte à la création : Dieu unit, l'homme ne sépare pas. Un remariage est un adultère parce que le lien dure. L'Église ne parle pas de la même façon à l'époux battu, au conjoint quitté, à celui qui doute et au remarié.
+12. Les enfants tendent les mains, l'homme riche les a pleines. Jacques et Jean veulent les places, Jésus vient servir et donner sa vie pour tous. Bartimée jette son manteau, voit et suit.
+13. Un roi sur un ânon, un figuier sans fruit qui explique le Temple, des vignerons qui tuent le fils. La pièce va à César, l'homme à Dieu. Une veuve donne tout.
+14. Jésus voit ensemble la ruine du Temple et la fin du monde, comme deux montagnes. Il dit ignorer le jour, comme homme et selon sa mission. Veiller, c'est faire sa tâche.
+15. Un parfum, le pain et la coupe, l'angoisse au jardin, le baiser. En haut Jésus dit qui il est, en bas Pierre dit ne pas le connaître. Il a peur comme un homme et s'en remet au Père.
+16. Pilate cède, on se moque du roi, et les moqueurs disent vrai. Jésus crie un psaume au nom des pécheurs et meurt. Un officier païen dit alors ce que la première ligne annonçait.
+17. Les femmes voient la mort, le tombeau, puis la pierre roulée. Le message est pour les fuyards, et pour Pierre. Le livre s'arrête sur la crainte ; les douze versets de la fin ne sont sans doute pas de Marc, et l'Église les tient pour Parole de Dieu.
+18. Marc a lâché Paul, puis s'est retrouvé près de lui et de Pierre, dont il a mis par écrit la prédication. Il raconte simplement et compose avec soin. Rome, vers 65-70 ; un livre pour ceux qui se préparent au baptême.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « l'Esprit Saint » n'était expliqué nulle part ; il l'est, et le baptême dit d'un mot le Père, le Fils et l'Esprit (cours 18/03 et 46/05), ce dont la leçon 14 a besoin. Le *Catéchisme* est présenté à son premier emploi.
+- 4 : « les confesseurs » supposait connue la confession ; « la Vierge Marie » arrivait sans dire qu'il s'agit de sa mère.
+- 5 : « catéchiste » et « retraite » (qu'un novice entend comme la fin du travail) remplacés ; le sous-titre comptait les grains au lieu des terrains.
+- 6 : les porcs manquaient. Qui ouvre Marc 5 tombe dessus, et sans eux la peur des habitants ne se comprend pas : deux phrases, d'après Marc 5:11-17 et le cours 47/11.
+- 7 : « Il ne leur laisse rien emporter » contredisait Marc 6:8 (un bâton) ; la comparaison des deux tables est donnée au lecteur, et non à l'intention de Marc ; « elle voulait sa mort » nomme Hérodiade ; la messe est expliquée.
+- 8 : « Ces opinions sont flatteuses » restait en l'air ; la suite est dite (cours 18/04).
+- 9 : « l'évangile de Jean » pouvait se confondre avec Jean le Baptiste ou Jean le disciple.
+- 11 : « le pardon du prêtre » : c'est Dieu qui pardonne par le prêtre ; la communion est expliquée ; une formule à effet retirée dans l'ouverture.
+- 12 : l'apôtre Paul présenté ; « l'enfant le savait sans le savoir » retiré ; ce que sent l'homme riche est donné comme deviné.
+- 15 et 17 : la promesse « je vous précéderai en Galilée » (Marc 14:28) manquait, alors que le messager y renvoie (« comme il vous l'a dit »). Elle est faite en 15 et retrouvée en 17. « Rabbi » expliqué.
+- 16 : la fin de l'ouverture se comprenait mal ; « une prière que Jésus savait par cœur » n'est pas dans les sources ; « c'est le titre du livre » était inexact.
+- 17 : « Aucun reproche ne les attend » contredisait la finale, où Jésus reproche aux Onze leur manque de foi : c'est le message qui n'en contient aucun.
+- 18 : la dernière phrase disait « très probablement » et « toute sa vie », plus que l'encadré de prudence de la même leçon ; elle dit « si la tradition dit vrai ». Barnabé, cousin de Marc, ajouté.
+- Skill humaniser passée sur l'ensemble : quelques phrases courtes liées, quelques effets retirés ; le reste gardé.
+
+### Découpage et mesure
+Dix-huit leçons gardées. J'ai pesé 3 et 4, 8 et 9, 10 et 11, 13 et 14, 15 et 16 : chaque leçon a sa propre question, et réunies elles feraient 2 300 à 3 100 mots. S'il fallait réduire, 8 et 9 se réuniraient le plus facilement. L'introduction les range en groupes. Longueur : x 1,8, suffisante.
+
+### « À relire de près », tranché
+- Doctrine délicate : comparée à l'ancienne version, à ses corrections (`ancrage/`) et, pour les leçons 1, 2, 3, 5 à 9, 15, 16 et 17, au cours 18/04. Conditions et degrés d'autorité présents ; rien d'autre à changer que ce qui est dit plus haut.
+- Le mot des chiens errants (7) et le manteau du mendiant (12) : confirmés par le cours 47/11.
+- La caverne de brigands, refuge et non lieu du vol (13) : lecture juste de Jérémie 7:9-11. Le centurion « a pu voir » (16) : prudence conforme au cours, gardée.
+- « Personne ne peut la vérifier » (3) : gardé, c'est le sens de la question de Jésus.
+- Cas et images : tous se reconnaissent comme tels. Gardés.
+- Lu pour cette relecture : l'ancienne version sans ses exercices, le diagramme, les leçons du cours 18/04 sur le titre, Capharnaüm, les miracles, les controverses, les paraboles, Césarée, le secret, la Passion, le centurion et le tombeau (certaines en partie, sans tous leurs exercices), et le plan pour les autres ; les leçons 4, 10, 11, 12, 13 et 14 n'ont été comparées qu'à l'ancienne version vérifiée et à la Bible ; Bible : vérificateur, et Marc relu pour les scènes racontées.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée.
+
+### Jugement
+Un débutant peut redire chaque leçon ; les récits (2, 3, 6, 8, 12, 15, 16, 17) se suivent sans avoir ouvert la Bible. Trois demandent plus d'attention : la 7, qui enchaîne huit scènes, où l'on retient le pain mieux que les mains lavées et le sourd ; la 13, dont on redit le figuier, la vigne et la pièce, moins bien les sadducéens et la question sur David ; la 14, pour l'ignorance du jour. Aucune décision humaine n'est nécessaire.

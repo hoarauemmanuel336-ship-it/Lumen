@@ -56,3 +56,57 @@ Corps : 11 622 mots avant, 20 555 après (x 1,77). Leçons : 10 avant, 16 après
 
 ## Erreurs trouvées
 Aucune relevée dans le cours 19/01 ni dans le diagramme.
+
+## Relecture
+Relu par un autre agent : d'abord sans source, comme un lecteur qui ne connaît rien, puis face à l'ancienne version, au cours 19/01 (les passages qui portent chaque fait nouveau), au diagramme et aux Actes dans la Chérubin.
+
+### Ma redite de chaque leçon
+1. Jésus ressuscité quitte les siens. À leur question sur le royaume, il répond par une tâche : être ses témoins, de Jérusalem au bout du monde, avec la force de l'Esprit. Ils prient dix jours et remplacent Judas pour être douze, comme les tribus d'Israël.
+2. Un jour de fête, l'Esprit descend avec le vent et le feu, et chacun entend dans sa langue. Pierre explique que Jésus crucifié est ressuscité, par la tombe de David et par ce que la foule voit. Il demande la conversion et le baptême : trois mille personnes.
+3. Les premiers croyants écoutent les Apôtres, partagent, rompent le pain et prient. Ananie et Saphire meurent pour avoir menti, et non pour avoir gardé leur argent. On peut donc posséder, mais il faut partager.
+4. Pierre guérit un mendiant au nom de Jésus, et les prêtres qui nient la résurrection le font arrêter. On lui interdit de parler, il refuse. On n'obéit pas à un ordre qui va contre Dieu, on garde le respect de l'autorité et l'on en paie le prix.
+5. Sept hommes sont choisis pour les veuves. L'un d'eux, Étienne, accusé de mépriser le Temple et la Loi, répond par l'histoire d'Israël. Il meurt en pardonnant, et les croyants qui fuient portent l'Évangile dehors.
+6. Philippe baptise des Samaritains ; Pierre et Jean leur donnent l'Esprit pour qu'il n'y ait qu'une Église. Simon croit pouvoir acheter ce don. Un Éthiopien exclu par la Loi comprend Isaïe grâce à Philippe et reçoit le baptême.
+7. Saul poursuit les disciples pour défendre Dieu. Sur la route, il apprend que Jésus est vivant et uni aux siens. Un de ceux qu'il venait arrêter le baptise, et il devient l'envoyé vers les nations.
+8. Un Juif ne mangeait pas avec un païen. Par une vision, Dieu apprend à Pierre qu'aucun homme n'est impur, puis donne l'Esprit à Corneille avant le baptême. Pierre n'a fait que suivre.
+9. Un roi tue Jacques et enchaîne Pierre ; l'Église prie, un ange délivre Pierre. Le roi accepte qu'on l'appelle dieu et meurt. On ne sait pas pourquoi l'un est sauvé et l'autre non, et nul ne peut l'expliquer par une prière mal faite.
+10. À Antioche, Juifs et Grecs forment une Église, et on les appelle chrétiens. L'Esprit envoie Barnabé et Paul. À la synagogue, Paul part de David ; à Lystre, de la pluie.
+11. Des croyants veulent imposer la circoncision. Pierre répond que tous sont sauvés par grâce, Jacques l'appuie par l'Écriture. Cela demeure ; les règles de table ont passé.
+12. L'Esprit ferme deux routes et mène Paul en Grèce. À Philippes, une marchande et un geôlier croient ; à Athènes, Paul part du dieu inconnu et l'on rit de la résurrection. Il change de point de départ, jamais d'annonce.
+13. À Éphèse, on brûle des livres de magie et un orfèvre ameute la ville pour son commerce. À Troas, on célèbre déjà le dimanche. À Milet, Paul confie aux responsables un troupeau qui est à Dieu.
+14. Accusé à tort, Paul n'est condamné par personne, mais il en appelle à l'empereur. Tempête, naufrage, Rome. Son chemin ressemble à celui de Jésus, et le livre finit sur « sans aucun obstacle ».
+15. L'auteur est très probablement Luc, qui a voyagé avec Paul et s'est renseigné sur le reste. Il résume les discours sans les inventer. La date se discute, et les copies diffèrent sans toucher à la foi.
+16. L'Esprit conduit tout. Les Apôtres ont vu, les baptisés transmettent. Israël n'est pas remplacé, et l'Église d'alors sert de modèle jusque dans sa manière de traverser les crises.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **1** : « Jésus de Nazareth est l'un d'eux » suivait une phrase sur le Messie ; on ne savait pas de qui il était l'un. Devenu « un Juif de ce pays ».
+- **4** : « Paul, je sais qui il est » tombait avant que Paul soit entré dans l'histoire ; il est présenté en trois mots. La question de ceux qui ignorent le Christ était logée dans la partie sur la désobéissance, entre la réponse et l'encadré final : elle a sa partie, avant, et la leçon finit sur la réponse à sa question d'ouverture.
+- **5** : une formule d'annonce retirée (« en dit long »).
+- **6** : « toute sa vie, a été empêché » en disait plus que la source ; adouci.
+- **7** : « Ananie a peur, et il le dit » : il ne le dit pas, il objecte (Actes 9:13-14). Leçon et corrigé accordés.
+- **8** : la leçon s'ouvre sur un repas qu'elle ne racontait jamais. Pierre reste maintenant quelques jours et mange avec eux (Actes 10:48 et 11:3). La fin sur « une porte vient de s'ouvrir » est dite simplement.
+- **10** : la famine est annoncée par un prophète (Actes 11:28).
+- **13** : la « fraction du pain » était supposée retenue de la leçon 3 : elle est dans les prérequis. Saint Ignace : l'ancienne version précisait « à des Églises d'Asie Mineure » ; la précision revient (« de la même région »), et l'essentiel le nomme.
+- **14** : la forteresse surgissait sans avoir été montrée ; on y emmène Paul. « Jusqu'au mot nations » dit maintenant ce que Paul raconte (Actes 22:21). Félix « aime entendre Paul » et « espère surtout » de l'argent : ramené à ce que dit Actes 24:26.
+- **15** : « ces quatre passages » alors qu'on en compte trois en lisant : « quatre en tout ». Le tableau parlait de livre « inspiré » sans que le mot ait été expliqué : il l'est, et il entre dans les mots clés. Les deux récits de l'Ascension passent de la partie sur les manuscrits à celle sur la façon d'écrire de Luc, où ils ont leur place.
+- **16** : remis, d'après l'ancienne version et le diagramme, qu'aucun livre du Nouveau Testament ne nomme l'Esprit aussi souvent.
+
+### Le découpage
+Seize leçons gardées. Trois réunions pesées puis écartées : 3 et 4 (partager ses biens, désobéir), 8 et 9 (la barrière des païens, l'épreuve malgré la prière), 10 et 11 (l'annonce d'une ville à l'autre, la circoncision). Chacune répond à une vraie question, et les couples dépasseraient 2 000 mots. L'introduction groupe les seize en quatre étapes, ce qui permet d'embrasser le sommaire.
+
+### Points « À relire de près » tranchés
+- Comparaisons et cas imaginés : gardés. Ils éclairent et se reconnaissent comme tels.
+- Leçon 4 et l'ordre des chapitres : « dans les premiers temps de la communauté » est juste et suffit.
+- N. 847 : les conditions y sont toutes (sans faute, cœur sincère, aide de la grâce, conscience).
+- Impureté (mort, porc) : exemples exacts, Nombres 19:11 et Lévitique 11:7.
+- Leçon 9 : l'absence d'explication est celle du texte ; à garder, elle protège une personne en deuil.
+- Leçon 10, « ils pourraient éviter les villes » : remarque simple, qui n'attribue aucune pensée aux deux hommes ; gardée.
+- Leçon 11 : viandes des idoles, unions illégitimes et concile de Florence conformes au cours.
+- Leçon 14, mort de Paul entre 64 et 67 : donnée comme tradition ; gardée.
+- Leçon 16 : conforme à *Nostra aetate*, n. 4, et à Romains 11:29.
+
+### Erreurs dans le cours ou le diagramme
+Aucune relevée.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux demandent plus d'attention. La 14 est la plus longue (environ 1 770 mots) : les étapes du procès sont nombreuses, mais chacune a sa raison, et le premier exercice les fait reprendre. La 15 est moins vivante que les autres, puisqu'elle parle du livre et non de l'histoire ; elle vient au bon moment. Rien n'attend une décision humaine.
