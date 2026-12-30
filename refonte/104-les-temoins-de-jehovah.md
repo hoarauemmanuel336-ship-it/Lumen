@@ -61,3 +61,59 @@ Leçons : 8 avant, 21 après. Corps : 13 800 mots avant, environ 21 600 après (
 ## Erreurs trouvées
 - COURS, à préciser : `cours/104/08.txt`, leçon 1. Texte : « Il annonce le retour du Christ pour 1843, puis pour le 22 octobre 1844. » Correction : « Il annonce le retour du Christ pour 1843 ; ses disciples l'attendent ensuite le 22 octobre 1844. » Preuve : `cours/105/17.txt` (« William Miller annonce le retour du Christ pour 1843, puis ses disciples pour le 22 octobre 1844 ») et le diagramme de la paire (« ses fidèles l'attendent ensuite le 22 octobre 1844 »).
 - « Je Suis du buisson ardent » et la date du *Pugio fidei* : déjà notés dans `cours-a-corriger.md`.
+
+## Relecture
+
+**Ma redite de chaque leçon, faite de mémoire après une première lecture sans source**
+1. Des protestants américains attendent le Christ en 1844, et rien n'arrive. Russell, qui ne peut plus croire à l'enfer, reprend la Bible avec des amis et en tire une doctrine où le Père seul est Dieu. Rutherford en fait une organisation et lui donne en 1931 un nom pris à Isaïe.
+2. Denise prêche sans être payée, parce qu'elle croit la fin toute proche et veut prévenir ses voisins. Sa visite prépare un « cours biblique » qui mène au baptême. On la respecte, et l'on sait que sa foi n'est pas celle du Credo.
+3. Une dizaine d'hommes fixe ce que tous croient, parce que l'Église aurait perdu la vérité et que Jésus les aurait établis en 1919. La parabole du serviteur avertit pourtant tous ceux qui ont une charge. Jésus a promis d'être là tous les jours, et la charge des Apôtres est passée aux évêques.
+4. Un roi rêve d'un arbre abattu pour sept temps, et le songe s'accomplit sur lui. On en tire 2 520 ans, comptés depuis une date que les historiens refusent. La fin visible attendue en 1914 est devenue un règne invisible.
+5. On a attendu les patriarches en 1925, puis la fin en 1975. Les Témoins parlent d'une lumière qui grandit, mais elle montre autre chose. Jésus dit que le Père seul connaît le jour : on se tient prêt chaque jour.
+6. Leur Bible est honnête presque partout. Quelques mots suivent la doctrine : « s'incliner » devant Jésus, « toutes les autres choses ». On peut la lire avec eux en vérifiant ces passages.
+7. Dieu dit son nom à Moïse. Les Juifs cessent de le prononcer par respect, et « Jéhovah » naît d'un mélange de deux mots. L'Église dit « le Seigneur », comme Jésus.
+8. Aucun manuscrit du Nouveau Testament ne porte ce nom. Paul applique à Jésus la phrase de Joël sur le Seigneur qui sauve, et la Bible des Témoins coupe ce lien.
+9. Denise met le Fils juste au-dessous de la ligne qui sépare Dieu des créatures, l'Église le met au-dessus. Ses cinq versets se comprennent quand on lit la phrase entière.
+10. Rien n'a été fait sans le Verbe ; on ramasse des pierres quand Jésus dit « Je suis » ; Thomas l'appelle son Dieu. Il est engendré et non fabriqué, et ce n'est pas un ange, puisque les anges l'adorent.
+11. L'Esprit parle à Antioche et décide avec les Apôtres. Ananie lui ment, et c'est à Dieu qu'il a menti. L'eau et le souffle disent comment il se donne.
+12. « Quoi ? » : un seul Dieu. « Qui ? » : trois. Le mot est plus tardif que la foi, qui se vivait déjà au baptême ; si Dieu est amour, il aime avant d'avoir créé.
+13. Denise croit que sa mère n'existe plus. Jésus dit qu'on peut tuer le corps sans tuer l'âme. L'Église attend davantage que Platon : le corps aussi se relèvera.
+14. Le séjour des morts n'est pas l'enfer. L'enfer est un refus de Dieu tenu jusqu'au bout, sans fin, que Dieu ne veut pour personne.
+15. Denise laisse passer la coupe, parce qu'elle la croit réservée à 144 000 élus. L'Apocalypse montre la foule devant le trône, et Paul parle d'une seule espérance.
+16. L'interdit portait sur le fait de manger le sang. Depuis 2026, chaque Témoin décide pour les composants. On respecte le refus de Victor, on sauve Inès.
+17. Une fête se juge sur ce qu'on y célèbre. Un moqueur païen a dessiné une croix à traverse bien avant Constantin. Le serpent de bronze montre la différence entre regarder un signe et l'adorer.
+18. Des Témoins ont préféré les camps à une signature. Mais Jésus demande que ses amis soient gardés du mal, sans être retirés du monde.
+19. Martin a écrit qu'il partait, et presque tous les siens se sont tus. Paul écarte pour sauver, demande de pardonner, et veut qu'on parle au coupable comme à un frère.
+20. L'Église excommunie pour guérir, et ne demande à personne d'éviter celui qu'elle frappe. À Martin, on offre une amitié sans hâte.
+21. On écoute, on lit une seule page, on pose une seule question : qui est Jésus ? Et l'on annonce un don.
+
+**Mon jugement.** Oui, un débutant peut redire chaque leçon, et Denise, Julien et Martin tiennent le fil jusqu'au bout. La plus exigeante est la 9 : cinq versets à la suite, à relire un par un. La 5 contenait un paragraphe trop serré, repris ci-dessous. La 12 se redit bien, mais le mystère y reste un mystère, et la leçon l'avoue.
+
+**Ce qui m'avait arrêté, et ce que j'ai corrigé**
+- Leçon 2 : « le disent ensemble dans le même Credo » allait trop loin, car le Credo n'a pas partout le même texte. Il est dit que cette foi leur est commune et que le Credo la porte.
+- Leçon 5, ouverture : « a attendu la fin deux autres fois » était faux, le cours donne aussi 1918. Remplacé par « à des dates précises », dont deux ont surtout marqué les familles. Prérequis ajouté vers la leçon 3, pour « la nourriture que Dieu donne ».
+- Leçon 5, « Ce que Jésus a répondu » : les deux phrases, sur la génération et sur le jour, se démêlaient mal. Le paragraphe est récrit et coupé en deux ; les deux lectures catholiques restent (cours 77/01).
+- Leçon 6 : « la Cène », mot jamais présenté, devient « le dernier repas ».
+- Leçon 9 : la scène de David suit mieux 1 Samuel 16 : c'est Jessé qui présente ses fils, et David garde les brebis.
+- Leçon 10 : la messe en français dit aujourd'hui « consubstantiel au Père » ; c'est précisé à côté de « de même substance ».
+- Leçon 12 : la parole de Thomas est rendue en entier ; le voisin s'appelle Marc, « Paul » se confondait avec l'Apôtre ; « les païens avaient trois dieux » devient « des groupes de trois dieux ».
+- Leçon 15 : « marqués » est expliqué (le sceau de Dieu, Apocalypse 7:2-3).
+- Leçon 16 : c'est la règle « sur la nourriture » qui a cessé, et non l'interdit des unions illégitimes donné dans la même phrase.
+- Leçon 18 : on les pressait de signer, « parfois sous la torture » (cours) : le texte laissait croire à une simple offre.
+- Leçon 20 : l'excommunié vient à la messe « sans y tenir de rôle » (cours).
+- Leçon 21 : remis, « mieux vaut citer leurs propres publications, avec leur date », présent dans l'ancienne version et le diagramme, et perdu.
+- Humaniser : quelques phrases hachées liées (leçons 15, 18, 21). Le reste sonnait juste, et n'a pas été touché.
+
+**« À relire de près », tranché**
+- Cas imaginés et comparaisons : gardés, tous annoncés ou évidents.
+- Leçon 16, cas c : gardé et récrit. La carte de 2015 compte toujours pour ce qu'elle refuse ; le doute ne porte que sur les composants. Aucune source dans le cours : réponse de prudence.
+- Leçon 19, l'enfant qui parle : gardé, la phrase protège.
+- Leçon 13, la purification : gardée, conforme à la foi de l'Église.
+- Leçon 12, l'amour avant la création : gardé, avec son « il semble ».
+- Règle du sang de septembre 2026 : confirmée le 30/12 par une recherche (titres de l'AABB, 21/09, et de l'agence AP, 18/09 : décision personnelle pour les composants, sang total toujours interdit).
+- Nombre de leçons : 19 et 20, 13 et 14 restent séparées, chacune répond à une vraie question.
+- Mesure : x 1,58. L'ancienne version était déjà longue, et rien d'important ne manque : je n'ai pas rallongé.
+
+**Erreurs présentes aussi dans le cours ou le diagramme**
+COURS : `cours/104/08.txt`, leçon 1. Texte : « Il annonce le retour du Christ pour 1843, puis pour le 22 octobre 1844. » Correction : « Il annonce le retour du Christ pour 1843, et ses disciples l'attendent ensuite le 22 octobre 1844. » Preuve : `cours/105/17.txt` et le diagramme de la paire disent ainsi. (Relevée par l'auteur, confirmée.)
+Déjà inscrits dans `cours-a-corriger.md`, donc non répétés : le « Je Suis du buisson ardent » (cours et diagramme) et la date du *Pugio fidei*.

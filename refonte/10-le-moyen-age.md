@@ -1,0 +1,91 @@
+# Refonte : 10-le-moyen-age
+
+## Diagnostic (numéros de l'ancienne version, 14 leçons)
+Le fond est juste, et les corrections de l'ancrage étaient bonnes. Défaut général : chaque leçon résume trois à cinq leçons de cours. Les auteurs arrivent avec leur conclusion, sans leur vie, sans leur question et sans les étapes de leur raisonnement. Un débutant pouvait retenir des formules, et non les redire.
+
+1. Athènes et Jérusalem. Récit et auteurs. La raison prépare, la Révélation annonce. Le discours de Paul par bribes, puis Justin, Tertullien, Origène et Augustin à la suite. **Refaire, partager en trois** (1, 2 et 3).
+2. Ce que les Pères ont pris, laissé et transformé. Philosophie et doctrine. Trier. Basile, stoïciens, Épicure, Philon, Némésius, Nicée et la personne : sept sujets. **Refaire, partager en trois** (4, 5 et 6 ; Basile passe à la 3).
+3. Croire pour comprendre. Auteur. L'intelligence avant et après la foi. Augustin, Boèce et Philopon en une leçon. **Refaire, partager en quatre** (7, 8, 9 et 10).
+4. La foi qui cherche à comprendre. Auteur. Éclairer un mystère sans le démontrer. Érigène, Anselme (deux livres) et Saint-Victor. **Refaire, partager en quatre** (11, 12, 13 et 14).
+5. Les écoles. Texte et philosophie. Une méthode, puis la question des universaux. **Refaire, partager en trois** (15, 16 et 17).
+6. Arabes et Juifs. Récit et philosophie. Ce qu'on a reçu et corrigé. Quatre auteurs, dont les arguments tenaient en deux phrases. **Refaire, partager en quatre** (18, 19, 20 et 21).
+7. La nature a ses causes. Philosophie. Dieu agit par les causes qu'il a créées. **Refaire, partager en deux** (22 et 23).
+8. Thomas, une vie de maître. Auteur. La vie, la Bible et les deux sommes. **Refaire, partager en trois** (24, 25 et 26).
+9. Thomas, deux lumières. Doctrine et philosophie. L'accord de la foi et de la raison ; l'être y arrivait en fin de leçon, trop vite. **Refaire, partager en deux** (27 et 28).
+10. La crise de Paris. Récit et philosophie. On ne démontre que le vrai. **Refaire, partager en deux** (29 et 30).
+11. Bonaventure. Auteur. Lire le monde et monter à Dieu. **Refaire, partager en trois** (31, 32 et 33).
+12. Duns Scot. Auteur et doctrine. L'individu, la volonté, Marie et les deux écoles. **Refaire, partager en quatre** (34, 35, 36 et 37).
+13. Ockham. Philosophie. Trois idées et leur prix. **Refaire, partager en trois** (38, 39 et 40).
+14. L'accord se défait. Philosophie et histoire. Morale, séparation, Biel et Luther, suites modernes. **Refaire, partager en quatre** (41, 42, 43 et 44).
+Bilan et introduction : **accorder**.
+
+## Fait (numéros nouveaux, 44 leçons)
+1. Paul à Athènes : le récit entier, de la place publique au rire, puis Colossiens replacé dans sa situation.
+2. Justin : sa recherche racontée, puis la phrase sur Socrate expliquée par le mot <i>logos</i>, la semence, le pédagogue de Clément.
+3. L'or des Égyptiens : Tertullien et ses raisons, l'Exode raconté avant l'image, Basile et les abeilles.
+4. Deux écoles, un même tri : chaque école parle d'abord ; trois vérités pour juger ; destin et liberté ; Némésius.
+5. Philon : Abraham, l'architecte, puis la comparaison avec saint Jean.
+6. Des mots grecs : Arius et Nicée, le malentendu des hypostases, « quoi ? » et « qui ? ».
+7. Augustin, croire pour comprendre : manichéens, sceptiques, puis les deux moments de sa phrase.
+8. Augustin, le mal, la lumière et l'amour : chaque idée part d'un cas.
+9. Boèce : la prison racontée, la roue, l'éternité et la liberté.
+10. 529 : Justinien et Philopon ; créer et commencer distingués par la lampe.
+11. Érigène : le livre brûlé, le panthéisme et ce qu'il fait perdre.
+12. Anselme, la foi cherche : Bérenger, les moines du Bec, l'argument pas à pas et son objection.
+13. Anselme, l'Incarnation : la dette, celui qui doit et celui qui peut, les raisons de convenance.
+14. Saint-Victor : les trois yeux, l'amour et la Trinité, la limite.
+15. Abélard : les règles de lecture essayées sur les sages-femmes, puis sa vie et ses condamnations.
+16. La dispute : Lombard, une séance racontée, puis l'article « Dieu existe-t-il ? » lu en quatre temps.
+17. Les universaux : quatre réponses, puis ce que cela change pour la Trinité.
+18. Le voyage d'Aristote, les interdictions de Paris, saint Albert.
+19. Avicenne : essence et existence par les plans de la maison, la remontée à Dieu, l'homme suspendu.
+20. Averroès : la réponse du juge, les trois sortes d'hommes, l'intellect unique.
+21. Maïmonide : l'exil, les images de l'Écriture, les noms de Dieu ; tableau des trois penseurs.
+22. Chartres : la pluie, les causes secondes, la plume et la main, l'âme du monde.
+23. Oxford et saint Albert : géométrie, expérience, autruche, réponse au procès du Moyen Âge.
+24. La vie de Thomas, racontée dans l'ordre.
+25. Thomas, maître de la Bible : son premier discours, le sens littéral, pourquoi Aristote.
+26. Les deux sommes : à qui parle chacune, et pourquoi le Christ vient en dernier.
+27. Deux lumières : voir et croire, trois services, pourquoi Dieu a révélé ce que la raison peut trouver, la grâce et la nature.
+28. L'être : ce que Thomas change chez ses maîtres, acte et puissance, l'être reçu.
+29. « C'est cet homme-ci qui pense » : la double vérité mise à l'épreuve, le mur et la couleur.
+30. 1277 et 1567 : la condamnation, les anges, la canonisation, trois degrés d'autorité.
+31. Bonaventure : sa vie, vestige, image et ressemblance, la langue oubliée.
+32. L'<i>Itinéraire</i> : « par » et « dans », les six degrés, le passage par l'amour.
+33. Bonaventure et Thomas : certitude, commencement du monde, eau et vin.
+34. Duns Scot, l'individu : l'exil de 1303, l'eccéité.
+35. Duns Scot, la liberté : deux docteurs, deux élans, le ciel.
+36. Marie et le Christ : l'objection des saints, l'homme au bord du fossé, le motif de l'Incarnation.
+37. Deux écoles : l'être, la simplicité de Dieu, la carte des désaccords, se tromper sans perdre la foi.
+38. Ockham, sa vie et le nominalisme : l'excommunication séparée de la philosophie.
+39. Le rasoir : quand il sert, quand il ne prouve rien, l'Eucharistie.
+40. Puissance absolue et ordonnée, regardées depuis le crucifix.
+41. Le bien et le commandement : les deux portes, la troisième, Abraham, l'obligation.
+42. La foi sans appui : ce que la raison ne démontre plus, le musicien, la séparation, la réponse de l'Église.
+43. Biel et Luther : la phrase « faire ce qui est en soi », en quoi Luther a raison, où il va trop loin.
+44. Les suites discutées, le chemin en quatre étapes, la réponse à la question du cours.
+Bilan : les cinq exercices, renumérotés et accordés.
+
+## Laissé au cours complet
+- L'idée que les Grecs auraient copié Moïse ; Eusèbe : des épisodes sans suite pour le débutant.
+- Cléanthe et Aratos nommés : le vers cité par Paul suffit.
+- Les études de Némésius sur les facultés du cerveau.
+- La renaissance carolingienne en détail, la vie de Pierre Lombard, Joachim de Flore.
+- La condamnation d'Oxford (1277) et le détail des « correctoires » : Paris suffit à l'idée.
+- Les cinq voies de Thomas une à une : elles appartiennent à l'initiation sur Dieu connu par la raison.
+- Les termes techniques de Bonaventure et de Scot (contuition, univocité) : l'idée est dite sans le mot.
+- Buridan, Gerson, Grégoire de Rimini, l'édit de Louis XI, les mérites de convenance et de condignité, l'imputation chez Luther, Villey et Tierney : débats de spécialistes.
+
+## Longueurs
+Leçons 14 -> 44 ; corps 20516 -> 35140 mots environ (x 1,71). Leçons de 570 à 1310 mots.
+
+## À relire de près
+- **Nombre de leçons** : 44, c'est beaucoup. Si l'on veut réunir, les plus faciles : 34 et 35, 39 et 40, 12 et 13.
+- Aucune source en ligne n'a apporté de fait : tout vient des cours du thème 10. Une recherche sur <i>Fides et ratio</i> n° 74 n'a rien ajouté ; le cours de Bonaventure donne déjà la phrase.
+- Cas imaginés ou images qui sont de moi : l'homme en deuil et ses deux amis (4), le froid dans la neige (4), le violon (7), le trou dans la barque (8), l'homme qui traverse la place (9), les pièces en enfilade et la lampe (10), le fils qui a ruiné la maison (13), la file du livre prêté (19), la plume et la main (22), la pluie de la nuit (27), la femme la plus sage et la chanson (28), l'étudiant parisien, annoncé comme imaginé (29), la vieille lettre (31), le menuisier (33), la gravure (34), les photographies de la montagne et l'avocat (37), le lutin (39), les deux maisons sans porte (42), l'homme dans la rivière (43). Plusieurs sont proches d'un exemple du cours.
+- Doctrine délicate : la phrase sur Socrate et le salut des païens (2) ; personne et nature (6, 17) ; prescience et liberté (9) ; le péché d'Adam chez Abélard (15) ; le mensonge des sages-femmes (15) ; la grâce et la nature (27) ; l'Immaculée Conception et la position de saint Thomas (36) ; le sacrifice d'Abraham (41) ; le premier pas et la grâce, Luther (43).
+- Leçon 43 : l'image de la main tendue dit que le premier pas est un don ; vérifier qu'elle ne laisse pas croire que l'homme attrape la grâce par ses propres forces. Le texte le corrige aussitôt.
+- Leçon 44 : le discours de Ratisbonne et la thèse de Gilson sont présentés comme des interprétations, sans l'autorité d'un enseignement de l'Église.
+
+## Erreurs trouvées
+Aucune relevée dans les cours 10/05 à 10/09 ni dans le diagramme.

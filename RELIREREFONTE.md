@@ -11,6 +11,7 @@ Lis `refonte/<NOM>.md`. Compare ensuite à la version actuelle, `<NOM>.source.ht
 - rien d'inventé : une pensée, un motif, un détail que la source ne donne pas ; un cas imaginé est annoncé comme tel ;
 - rien d'important perdu : ce que l'ancienne enseignait, ce que montre le diagramme, une nuance, une condition, une correction notée dans `ancrage/<NOM>.md` ;
 - les leçons s'accordent entre elles ; l'introduction, les prérequis et le bilan suivent le nouveau découpage ;
+- le découpage : regarde le sommaire comme le lecteur, qui doit l'embrasser d'un coup d'œil ; beaucoup d'initiations ont été trop découpées. Deux petites leçons voisines qui portent au fond une seule question se réunissent (numéros, prérequis et bilan suivent) ; une leçon qui en porte deux vraies reste partagée ;
 - la mesure : autour du double pour l'ensemble. Ce qui alourdit sans aider se retire par choses entières ; ce qui manque s'ajoute.
 Tranche chaque point « À relire de près ».
 

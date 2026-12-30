@@ -60,3 +60,60 @@ De 11 302 à 23 250 mots environ (corps des leçons, x 2,06), de 8 à 21 leçons
 
 ## Erreurs trouvées
 Aucune erreur certaine relevée dans les cours ni dans le diagramme. Les cours n'ont pas tous été lus en entier : ce n'est pas un contrôle complet.
+
+## Relecture
+
+### Ma redite de chaque leçon
+1. La veille de sa mort, Jésus demande que tous ses disciples soient un, pour que le monde croie : cette unité doit donc se voir. Elle tient à la même foi, aux mêmes sacrements et aux mêmes pasteurs, et la variété y a sa place. L'œcuménisme cherche à la rétablir entre chrétiens.
+2. Le baptême fait des autres chrétiens des frères, dans une communion réelle et incomplète. L'Église du Christ demeure tout entière dans l'Église catholique, et des biens de cette Église vivent ailleurs. On dit « Église » là où la chaîne des évêques et l'eucharistie ont été gardées, « communauté ecclésiale » là où, selon Rome, elles ne l'ont pas été.
+3. Nestorius sépare trop l'homme et Dieu dans le Christ, Eutychès les confond ; deux conciles répondent, et deux groupes d'Églises refusent. Le mot « nature » n'avait pas le même sens pour tous. En 1973, le pape de Rome et celui des coptes ont confessé le même Christ.
+4. Les coptes ont donné les moines, les Arméniens un royaume chrétien et un alphabet pour la Bible, l'Église de Perse a atteint la Chine. Depuis 1915, massacres et guerres les ont dispersés. Leurs martyrs meurent pour le même Christ que nous.
+5. L'Orient et l'Occident ont cessé de se comprendre ; 1054 en est le symbole, le pillage de 1204 la blessure. Deux unions signées par politique ont été rejetées. En 1965, on a effacé les excommunications sans refaire la communion.
+6. Quatorze Églises égales, une seule foi, personne pour trancher quand elles se fâchent. Tous lisent les paroles de Jésus à Pierre ; les catholiques y voient une charge qui continue avec un vrai pouvoir, les orthodoxes une présidence. La charge est de foi, la manière de l'exercer peut changer.
+7. L'Occident a ajouté au Credo que l'Esprit procède aussi du Fils ; l'Église catholique garde cette doctrine, « comme d'un seul principe », et reconnaît le texte sans l'ajout. Marie et les morts nous rapprochent, sans accord complet. Les orthodoxes admettent parfois un second mariage, l'Église catholique croit ne pas en avoir le pouvoir.
+8. Luther ne trouve pas la paix, puis lit chez Paul que Dieu donne sa justice. Paul et Jacques visent deux erreurs différentes. La dispute passe ensuite du salut à l'autorité : qui dit le sens de la Bible ?
+9. Les protestants sont plusieurs familles. Calvin pense que Dieu a décidé le salut des uns et la perte des autres, ce qui le console de sa faiblesse. L'Église catholique croit que Dieu veut sauver tous les hommes et que l'on ne se perd que par son refus.
+10. On ne rebaptise pas Ingrid : elle avait déjà le Christ par le baptême. Sur le pain, quatre réponses, de Zwingli à l'Église catholique. La messe rend présente la croix sans la recommencer, et c'est l'absence du sacrement de l'ordre qui sépare encore les tables.
+11. Henri VIII rompt pour un mariage, sans toucher au reste ; la doctrine change sous son fils et sous Élisabeth. Rome juge que la chaîne des évêques s'est arrêtée quand on a changé exprès les paroles de l'ordination. Ce jugement porte sur le rite, pas sur les personnes.
+12. Newman veut prouver que son Église est celle des Pères, et trouve l'Église catholique. Une doctrine vivante grandit sans changer de nature. L'ordination des femmes pose la même question : qui peut dire ce que toute l'Église a reçu ?
+13. Les vieux-catholiques refusent le pape de 1870 et gardent de vrais évêques, venus d'Utrecht. Le pape peut pécher et se tromper ; il est gardé de l'erreur dans des conditions étroites. Sa charge sert à trancher quand un désaccord grave survient.
+14. Wesley passe d'une foi reçue à une foi à lui, et des foules après lui. Nicodème apprend qu'il faut naître de l'eau et de l'Esprit : l'Église y lit le baptême. Elle baptise les nourrissons parce que Dieu donne d'abord.
+15. Rue Azusa, des chrétiens veulent revivre la Pentecôte. L'Église croit aux charismes, les trie, et met la charité au-dessus. Beaucoup partent parce qu'on les accueille ailleurs, et la foi catholique dit aussi ce qu'ils y perdent.
+16. Le mouvement naît chez des missionnaires protestants gênés par leurs querelles. Pie XI interdit en 1928 une union au rabais, le concile engage les catholiques en 1964 : le principe est le même, la situation et le regard ont changé. L'Église ne peut plus revenir en arrière.
+17. Taire sa foi trompe l'ami, l'attaquer le ferme. On dit tout, en partant du Christ. Les vérités ont un ordre, et aucune n'est facultative.
+18. Trente et les luthériens avaient condamné chacun une erreur que l'autre n'enseigne pas. En 1999, ils disent la même phrase sur la grâce. Trente demeure, et l'Église, l'autorité et les sacrements restent en discussion.
+19. On se méfie de ceux dont on garde un mauvais souvenir. On établit les faits, on nomme les fautes, on demande pardon, on change de conduite. Catholiques et luthériens ont raconté ensemble la Réforme et prié à Lund.
+20. Wattson fait prier pour un retour à Rome ; Couturier pour l'unité que le Christ veut, et tous peuvent le dire. Une religieuse inconnue offre sa vie pour cela. On peut déjà prier et servir ensemble, sans jamais acheter une conversion.
+21. Communier, c'est dire oui à toute la foi de l'Église où l'on communie. Il y a des exceptions, plus larges avec les orthodoxes, à cinq conditions avec un protestant. Un couple mixte vit cette séparation, et peut déjà beaucoup partager.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- **8, un maillon manquait.** La fin disait que le désaccord portait « sur ce que ce don fait en nous », sans avoir dit ce qu'en pense Luther. Un paragraphe l'explique (déclarer juste, transformer), avec L'essentiel et un corrigé accordés (cours 103/04, « Une justice donnée du dehors » et le chapitre 7 de Trente). « Il suffit de s'en remettre à lui », suivi de « Jusque-là, l'Église catholique est d'accord », faisait approuver la foi seule : repris. La leçon 18 montre que la phrase de 1999 tient les deux idées.
+- **13, doctrine.** « En dehors de cela, on peut le contredire avec respect » était trop large : l'enseignement ordinaire du pape demande l'adhésion religieuse (cours 103/08, « L'infaillibilité ne veut pas dire… » ; le corrigé le disait déjà). La reprise porte maintenant sur ses actes, comme à Antioche. Le jansénisme est nommé.
+- **11, doctrine.** « On peut quitter Rome sans changer de foi, le premier jour » contredisait More et Fisher : l'autorité du pape est elle-même un point de foi. La réponse le dit.
+- **4.** L'« œcuménisme du sang » n'était pas expliqué ; « leurs Églises » supposait connue celle du Ghanéen.
+- **5.** « Il envoie » pouvait désigner le pape ; « mécontenté tout le monde » devient « mal reçu des deux côtés » ; le cardinal et la croisade sont présentés.
+- **3.** Les « conquêtes » n'étaient pas dites (celles des Arabes, au VIIe siècle) ; « patriarche » et « rite » sont expliqués.
+- **17.** Le catholique s'appelait Paul, à côté de saint Paul : il s'appelle Julien. Marie « montée au ciel » devient « élevée au ciel par Dieu ».
+- **19.** Les quatre pas tenaient en un bloc de phrases hachées : trois paragraphes liés.
+- **21.** Rien ne disait ce que Jean peut faire à la messe : prier, chanter, recevoir une bénédiction (cours 103/10).
+- **Mots expliqués** : Trinité (7), Calvaire, lettre aux Hébreux, ministère (10), évêque « consacré » (11, 13), sacerdoce (12), hostie (21).
+- **Cas imaginés** qui ne l'annonçaient pas : 3, 7, 13, 14, 15, 16, 21.
+- **12.** « Toute sa vie » et « presque tous ses amis » dépassaient la source.
+
+### Points « À relire de près », tranchés
+- Images : toutes gardées, elles aident et la leçon dit leur limite quand il le faut. Le gland et le chêne ne vient pas des cours, contrairement à ce qui est écrit plus haut ; la leçon ne l'attribue pas à Newman, il reste.
+- Doctrine : 2, 7, 9, 10, 12, 18 et 21 sont conformes aux cours, conditions comprises ; 8, 11 et 13 sont corrigés.
+- Faits récents : la reprise du dialogue copte (mai 2026) et Sarah Mullally sont conformes aux cours. Je n'ai pas fait de recherche hors des cours.
+- Les faits nouveaux (dates, noms, chiffres, citations) ont été cherchés un par un dans les cours, par sondage pour les plus connus ; aucun ne les contredit. La définition de l'indulgence (8) ne se trouve pas dans les cours du thème 103 ; elle est conforme au Catéchisme.
+
+### Rien d'important perdu
+L'ancienne version et le diagramme ont été comparés ; les onze corrections de l'ancrage sont conservées dans leur contenu.
+
+### Longueur
+Environ le double (x 2,09). Vingt et une leçons, c'est beaucoup, mais chacune porte une vraie question ; je n'en réunirais aucune.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux restent les plus exigeantes : la 7, qui traite quatre sujets et ouvre par le *Filioque*, et la 8, où la différence entre « déclarer juste » et « transformer » demande une seconde lecture. La 6 est dense, et se suit.
+
+### Erreurs dans les cours ou le diagramme
+Aucune erreur relevée dans les passages consultés. Ce n'est pas un contrôle complet : les cours ont été lus par passages.

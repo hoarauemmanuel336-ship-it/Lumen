@@ -72,3 +72,74 @@ Leçons 13 -> 30 ; corps 17808 -> 32500 mots environ (x 1,83). Leçons de 750 à
 
 ## Erreurs trouvées
 Aucune erreur nouvelle dans le cours ni dans le diagramme. Celles que l'on connaît sont dans `erreurs-10-l-antiquite.md` ; je ne les ai pas revérifiées une à une. La référence Confessions VII, 9, 14 (cours 4, leçon 10) paraît déjà corrigée dans le texte que j'ai lu.
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. La terre tremble : les poètes disent Poséidon, Thalès dit l'eau. Il se trompe, mais on peut discuter sa réponse, et ses voisins la discutent : illimité, puis air. Ils cherchent de quoi le monde est fait ; la Bible dit par qui il existe.
+2. La musique tient à des nombres, donc le monde aussi, pensent les disciples de Pythagore ; ils croient que l'âme change de corps, et la foi répond qu'on meurt une fois. Xénophane se moque des dieux faits à notre image et en cherche un plus grand. De mauvais portraits ne prouvent pas que le modèle n'existe pas.
+3. Un fleuve reste un fleuve parce que son eau passe : tout change selon une loi, dit Héraclite. Rien ne commence, dit Parménide, car de rien il ne vient rien. Créer n'est pas changer : Dieu donne tout l'être.
+4. Naître, c'est se mélanger : quatre éléments, une Intelligence qui range, ou des atomes sans personne. Que les corps soient faits d'atomes regarde la physique ; que rien d'autre n'existe est une idée de philosophie. Et une pensée qui ne serait qu'un choc ne serait pas vraie.
+5. Des maîtres vendent l'art de convaincre, et chacun aurait sa vérité ; l'idée se détruit elle-même. L'oracle dit Socrate le plus sage : il ne croit pas savoir ce qu'il ignore. Il questionne Lachès jusqu'à ce qu'il voie qu'un exemple n'est pas une définition.
+6. L'âme est ce que nous avons de plus précieux, donc celui qui frappe est plus à plaindre que celui qui est frappé. Socrate croit qu'on ne fait le mal que par ignorance. Le fumeur sait, et détourne les yeux : il faut une volonté guérie par la grâce.
+7. Accusé d'impiété, Socrate refuse de se taire, puis refuse de fuir, pour ne pas faire de tort à son tour. Saint Justin le cite pour défendre les chrétiens. Le Christ, lui, donne sa vie pour tous et ressuscite.
+8. Aucun cercle dessiné n'est parfait, et nous le voyons : nous connaissons donc le cercle parfait sans l'avoir vu. Platon en fait des Idées, à part des choses. Augustin les met dans l'intelligence de Dieu.
+9. Des prisonniers prennent des ombres pour le monde ; l'un sort, voit le soleil, redescend, et on le tuerait. Le soleil est le Bien, sans lequel rien ne vaut. Il n'aime pas ; Dieu descend dans la caverne.
+10. Un esclave trouve comment doubler un carré : souvenir d'une autre vie, dit Platon ; lumière donnée maintenant, répond Augustin. L'âme ne meurt pas. Mais le corps est un temple, promis à la résurrection, et non une prison.
+11. Aimer, c'est manquer de quelque chose ; on monte d'un beau corps aux belles âmes, puis au Beau. La foi garde la montée. Elle ajoute un Dieu qui aime le premier, et des personnes qui ne sont pas des barreaux.
+12. L'anneau rend invisible : pourquoi rester juste ? Parce que l'injuste est l'esclave de son désir, comme un malade que personne ne voit. Quatre vertus en viennent, et une cité dont on refuse le mensonge et la famille supprimée.
+13. Dieu est bon et ne change pas. Un train de wagons ne démarre pas sans locomotive : il faut une âme au départ du mouvement. L'artisan de Platon a besoin d'argile ; Dieu a fait l'argile.
+14. Justin aime Platon, puis un vieillard lui montre que cela ne suffit pas pour voir Dieu. Celse dit qu'un grand Dieu ne descend pas, que le corps ne vaut rien, que Dieu est pour les sages. On répond : il vient sans rien perdre, il transforme le corps, il se fait connaître à tous.
+15. Ce qui dirige le gland est dans le gland : c'est sa forme. Le bronze n'est pas encore une statue, mais il peut le devenir. Entre rien et être, il y a pouvoir être, et Parménide a sa réponse.
+16. Quatre passants disent pourquoi la statue est là, et tous ont raison. La nature aussi a une direction, comme les dents, sans y penser. Une œuvre reste hors de nous ; un acte fait de nous quelqu'un.
+17. Il manque au chien mort ce qui faisait de lui un vivant, l'âme, unie au corps comme l'empreinte à la cire. On veut tout pour être heureux, et le bonheur est de bien vivre selon la raison. Priam montre qu'on peut le perdre ; voir Dieu ne se perd pas.
+18. Le courage est entre la peur et la folie, et c'est un sommet. On devient maçon en maçonnant. La prudence voit quoi faire ici, et elle n'est pas l'habileté.
+19. On aime par intérêt, par agrément, ou l'autre pour lui-même. Aristote croyait impossible l'amitié avec un dieu ; Dieu a franchi la distance. L'homme parle, donc il vit en cité ; il n'y a pas d'esclave par nature.
+20. La main pousse le bâton qui pousse la pierre : sans une main, mille bâtons attendent. Le premier ne reçoit rien, donc demander qui le meut n'a pas de sens. Il attire comme un tableau que l'on aime.
+21. Une empreinte laissée depuis toujours viendrait encore du pied : créer, c'est donner l'être. La foi dit que le monde a commencé. Le passant dépend de la maison, l'architecte non : Dieu nous connaît parce qu'il nous fait.
+22. Une seule intelligence penserait pour tous, disait Averroès ; non, c'est moi qui comprends, et mon âme peut survivre. Une chose n'est pas vraie en philosophie et fausse pour la foi. Interdits à Paris, les livres d'Aristote y sont enseignés en 1255, triés par Albert et Thomas.
+23. Épicure soigne deux peurs : les dieux sont loin, la mort n'est rien. Il vit simplement, avec des amis. Mais celui qu'on écrase n'a alors plus personne ; et un mal permis ne prouve pas que Dieu n'aime pas.
+24. On peut tout prendre à un homme sauf sa vertu, qu'il soit esclave ou empereur. Le destin est une chaîne ; la providence, quelqu'un. Savoir que mon ami s'est assis ne l'a pas fait asseoir.
+25. Une maison en tas n'est plus une maison : il lui manque l'unité, et il faut remonter à l'Un. On dit de lui ce qu'il n'est pas. Il déborde comme une source : l'Intellect, l'Âme, la matière, et tout se retourne vers lui.
+26. L'âme rentre en elle-même et se dépouille comme une statue. Pour la foi, l'union à Dieu est un don, et l'on reste soi. Le mal est un manque, comme la cécité dans l'œil, et la matière est bonne.
+27. Augustin ne savait penser ni Dieu ni le mal ; les livres de Plotin dénouent les deux. Il voit la patrie sans la route, et la route est le Christ, humble. Porphyre avouait n'avoir trouvé aucune voie ouverte à tous.
+28. Denys emprunte les mots de Plotin pour prier la Trinité. Le rayon n'a pas été voulu, nous si. Les trois degrés de Plotin baissent, les trois Personnes sont égales.
+29. Paul part de l'autel au dieu inconnu et d'un poète grec, et on l'écoute. On rit quand il parle de résurrection : c'est un fait, que la réflexion ne trouve pas. Aux Colossiens, il se méfie d'une sagesse sans le Christ.
+30. Des graines, un guide pour enfant, l'or des Égyptiens : les chrétiens reçoivent, jugent, transforment. On calcule une montagne, on ne calcule pas le cœur d'un ami. Dieu devait parler pour qu'on le connaisse en lui-même.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 et 17 : deux renvois (« que nous rencontrerons plus loin », « aura sa place plus loin »), retirés.
+- 3 : « Dieu fait exister à côté de lui un monde » contredisait la leçon 8, où rien n'existe à côté de Dieu sans dépendre de lui : « un monde distinct de lui ».
+- 6 : la maxime « faisait rire » : le cours dit que Polos et Calliclès la trouvent absurde.
+- 7 : Justin meurt vers 165, soit une quinzaine d'années après sa lettre, et non « quelques années » ; « longtemps étudié Platon » n'est pas dans le cours, retiré.
+- 9 et 28 : « personne n'a jamais prié l'Idée du Bien », « on ne priait pas l'Un » : les cours ne le disent pas, et Plotin parle lui-même d'une prière de l'âme (Ennéades V, 1, 6 : cité de mémoire). Remplacé par ce qui est sûr, dans la leçon et le corrigé.
+- 10 : le garçon « voit », et le lecteur ne voyait rien. Les deux moitiés du carré et les quatre moitiés du nouveau sont dites (cours 2, leçon sur la réminiscence).
+- 14 : « c'est là que la foi commence » : une formule qui sonnait bien sans être exacte.
+- 20 : « il est unique » attribuait trop à Aristote, qui admet plusieurs moteurs immobiles sous le premier (cours 3, Λ 8) ; l'ancienne version ne le disait pas.
+- 22 : Boèce « peu avant 524 » : le cours dit au début du VIe siècle ; 524 est la date de sa mort.
+- 23 : trois refus annoncés, deux seulement recevaient une réponse. Le troisième, le Créateur, a la sienne. Que les atomes soient éternels pour Épicure est vérifié dans sa Lettre à Hérodote (traduction anglaise, site de Columbia).
+- 25 : l'éternité et le temps n'étaient que dans les cartes, sans explication : ils sont expliqués avant elles (cours 4, et diagramme).
+- 26 : le tableau redisait mot pour mot les quatre paragraphes du dessus : retiré.
+- 27 : « Il avait devant lui » : on ne savait plus qui. « C'est un fait, et il faut le dire » : retiré, remplacé par ce que cela a produit (l'ouvrage n'est connu que par ses adversaires).
+- 28 : la question du rayon était quittée sans transition pour le Pseudo-Denys ; une phrase les relie. « On y trouve l'image de Plotin, retournée » laissait croire à un emprunt, contre ce que dit la leçon ; le cours dit seulement que la même image s'y trouve. Le Credo a été complété en 381 : dit.
+- 29 : « On ne rit pas, on écoute » et « L'assemblée se disperse » ne sont pas dans les Actes ; Actes 17:33 dit que Paul se retire.
+- 30 : la phrase de l'ancienne version sur la foi qui ne se déduit pas de la philosophie est revenue.
+- Humaniser passée sur l'ensemble : une douzaine de passages hachés reliés, deux formules d'effet retirées.
+
+### Points « À relire de près », tranchés
+- Doctrine : création et commencement (21), Latran IV, Latran V, Vienne, Vatican I, prescience (24), mal permis (23), privation (26), grâce (26), immutabilité et Incarnation (14), Clément (30) : conformes aux cours et à l'ancienne version, avec leurs conditions.
+- Bougies et Trinité (28) : l'image dit elle-même sa limite, gardée.
+- Livres de Porphyre brûlés (27), peines des Lois (13) : conformes aux cours ; le ton est juste, avec ce que l'Église enseigne aujourd'hui.
+- L'argument du médecin et la phrase de Sénèque (24) étaient déjà dans l'ancienne version, vérifiée : gardés.
+- Cas imaginés : tous se comprennent comme tels, gardés.
+- Laissé au cours, en plus de la liste ci-dessus : les démons que Justin accuse d'avoir fait condamner Socrate (diagramme et cours), déjà absents de l'ancienne version.
+- Je n'ai pas relu les cours en entier : recherches ciblées sur les faits nouveaux.
+
+### Erreurs dans le cours ou le diagramme
+Aucune nouvelle.
+
+### Mesure
+Corps 17 808 mots avant, 32 600 environ après (1,83 fois). Rien d'autre à ajouter ni à retirer.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons ; les récits (7, 9, 14, 29) et les raisonnements partis d'un objet (1, 8, 15, 20, 21) sont les plus réussis. Trois restent difficiles, par leur sujet plus que par leur écriture. La 25 (Plotin) : on redit la maison et la source, moins bien pourquoi l'Un est au-delà de l'être et de la pensée, ni ce que sont l'Intellect et l'Âme. La 28 porte trois questions (Denys, la création libre, la Trinité) ; elle se suit, mais se redit en morceaux. La 22 passe d'Averroès à Paris, et l'on retient un des deux. Trente leçons font une longue initiation, qui se lit en plusieurs fois.

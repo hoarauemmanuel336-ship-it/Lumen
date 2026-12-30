@@ -49,7 +49,7 @@ L'introduction, les prérequis et le bilan suivent la nouvelle numérotation.
 - Les autres listes anciennes des livres saints et le classement d'Eusèbe.
 
 ## Longueurs
-10 leçons → 24. Corps : 15 361 → 26 174 mots (x 1,70).
+10 leçons → 24. Corps : 15 361 → 26 174 mots (x 1,70) ; après relecture, 26 450 environ (x 1,72).
 
 ## À relire de près
 - **Cas imaginés**, annoncés ou anonymes : le coffret confié (1), la marchande de Corinthe (2), le chirurgien (4), le voyageur de Lyon et les deux paroissiens (9), le malade et le fils au corban (10), la graine (12), l'intendant (13), le menuisier (14), la carte (15), la fosse, comparaison ajoutée à l'idée de Duns Scot (17), Paul et Claire (20), l'ami protestant (22 à 24).
@@ -60,3 +60,66 @@ L'introduction, les prérequis et le bilan suivent la nouvelle numérotation.
 
 ## Erreurs trouvées
 Aucune relevée dans les cours lus ni dans le diagramme.
+
+## Relecture
+
+### Redite de chaque leçon, sans la regarder
+1. Paul rappelle aux Corinthiens une formule qu'il a reçue et transmise. En remontant les maillons on arrive aux Apôtres, à Jésus, au Père. La foi est un dépôt : on la garde pour un autre, sans rien y ajouter ni en ôter, et on la transmet.
+2. Pendant vingt ans, l'Église a vécu sans livre chrétien, par la prédication, l'exemple et des institutions. Les Apôtres ont écrit pour les absents, pour affermir, pour après leur mort. Tout s'est dit en public, avec des formules et des gestes répétés : c'est le contraire d'une phrase chuchotée.
+3. Matthias remplace Judas ; Paul demande à Timothée de confier la foi à des hommes sûrs, en leur imposant les mains. Vers 96, Clément rappelle à Corinthe que les Apôtres l'avaient prévu. La charge passe aux évêques ; avoir vu le Ressuscité ne passe pas.
+4. Les gnostiques promettent un secret, donc invérifiable. Irénée répond que l'on connaît les évêques installés par les Apôtres, et que ceux-ci leur auraient confié le secret d'abord. Il n'y en avait pas.
+5. À Nagasaki, en 1865, des chrétiens cachés retrouvent un prêtre après deux siècles. Ils avaient gardé le baptême et la prière, il leur manquait l'Eucharistie. La foi est confiée à tous, et le peuple a besoin de ses pasteurs.
+6. La Tradition n'est pas dans un livre, elle est la vie de l'Église, et l'on interroge ses témoins. Pour le baptême des petits enfants, tous s'accordent et personne ne l'a introduit : il vient des Apôtres. Un Père seul peut se tromper, comme Cyprien, et le Magistère juge.
+7. Pline voit les chrétiens chanter au Christ comme à un dieu : la prière dit la foi. Basile prouve par la formule du baptême que l'Esprit est Dieu. Tout n'est pas des Apôtres dans une messe, et l'on ne crée pas une vérité en l'ajoutant à une prière.
+8. À Jérusalem, les Apôtres disent que l'on est sauvé par la grâce, et demandent de ne pas manger de sang. La première décision vient de Dieu, la seconde réglait un moment. L'Église peut changer ce qu'elle a établi, et sa règle oblige tant qu'elle tient.
+9. Pain levé ou non, chapelet ou non, Thomas ou Scot : une même foi. Celui qui fige tout et celui qui dissout tout font la même confusion. Les pasteurs jugent un usage d'après son origine, sa fidélité et son service de l'unité.
+10. Par le corban, un fils prive ses parents en ayant l'air pieux. Jésus condamne une règle d'homme qui annule celle de Dieu ; il suit lui-même les usages de son peuple, et Paul félicite ceux qui gardent les traditions des Apôtres.
+11. Une parole de Jésus a couru de vive voix avant d'entrer dans un livre : c'est la même Parole sous deux formes. L'Église a reconnu les livres saints à leur origine, à leur accord avec la foi et à leur lecture. Avec de vraies pierres on peut faire un renard : il faut connaître le visage du roi.
+12. Trente abandonne « en partie » et garde « et ». Tout est-il en germe dans la Bible ? On en discute. Suffit-elle seule à le faire reconnaître ? Non. Vatican II parle de la certitude, et se tait sur le reste.
+13. Arius et ses adversaires citent le même Évangile, il faut un interprète vivant. Le Magistère a une vraie autorité, celle d'un intendant : il écoute, garde, expose, et ne peut rien changer au Credo.
+14. Pierre a eu peur à Antioche, et sa foi était juste. L'Esprit aide à garder la foi et ne rend pas sans péché. Sur les « frères » de Jésus, l'Écriture rend la réponse probable, la Tradition l'atteste, le Magistère la déclare.
+15. La carte ne change pas, on la lit mieux. Bérenger parle de symbole, les théologiens cherchent les mots, Julienne prie, le concile dit « transsubstantié ». Trois chemins : étudier et contempler, vivre, prêcher avec autorité.
+16. Vincent : partout, toujours, par tous. Un enfant devient homme, c'est un progrès ; une troisième main serait une altération. À Nicée, le mot est neuf et la foi ancienne. On trahit en changeant le sens ou en arrêtant la vie.
+17. Marie a été préservée du péché originel. Bernard et Thomas craignaient qu'elle n'ait plus besoin du Christ ; Scot répond qu'on sauve mieux celui qu'on retient au bord de la fosse. Le peuple a fêté avant que l'on sache expliquer.
+18. Newman croit son Église au milieu, fidèle aux Pères. L'histoire lui montre qu'elle ressemble à celles qui se sont séparées. Il se demande si Rome a ajouté, conclut que la foi a grandi, et y laisse sa place et ses amis.
+19. Un gland pourri garde sa forme, un chêne la perd et reste lui-même. Newman pose sept questions à une doctrine et les essaie sur le pape, dont l'autorité s'est montrée quand on en a eu besoin. Elles convainquent ensemble, et l'Église juge.
+20. À Constantinople, la foule s'agite quand on refuse à Marie le titre de Mère de Dieu. L'Esprit donne à chacun une oreille, qui peut se tromper ; tout le chœur, évêques compris, ne le peut pas quand il s'accorde.
+21. Après Nicée, beaucoup d'évêques cèdent et une grande part du peuple tient. On consulte les fidèles comme un médecin consulte un pouls. Un sondage dit l'avis d'un mardi. Pasteurs et fidèles respirent ensemble.
+22. Luther proteste contre des abus, puis dit qu'un concile peut se tromper, puis ne se rend qu'à l'Écriture. Il garde les Credo et les Pères, sans le dernier mot. Un protestant veut que Dieu ait ce dernier mot.
+23. Aucun verset ne donne la liste des livres. À Marbourg, Luther et Zwingli se séparent sur « ceci est mon corps ». Il faut quelqu'un qui guide, comme Philippe, et qui tranche, comme à Jérusalem ; les divisions ne disent pas à elles seules qui.
+24. « Utile » n'est pas « seule », et Paul renvoie Timothée à une personne. Il demande de garder ce qui est dit de vive voix ou par lettre. On finit d'accord sur la Parole de Dieu au-dessus de tout, et on continue de lire ensemble.
+
+### Ce qui arrêtait, et ce qui a été corrigé
+- 3 : l'arrivée de Clément était hachée ; phrases liées.
+- 5 : une église à Nagasaki alors que le christianisme est interdit, sans explication. L'église servait surtout aux Français de la ville (office du tourisme du Japon, mlit.go.jp, « Revival (1865-) » ; l'interdit est levé en 1873). « Bientôt » remis devant la question sur le pape : le cours ne la place pas le même jour.
+- 6 : « une nouveauté, on la discute, on la combat », alors que Tertullien, vers 200, conseillait de retarder ce baptême. Un lecteur averti y aurait vu un silence gênant. Il est maintenant cité, avec ce que son conseil prouve (cours du baptême et de l'autorité de l'enseignement, qui le traitent ainsi). « Martyr » et « théologien » expliqués.
+- 7 : « se découvre » devient « ôte son chapeau » ; Trinité et Constantinople présentées ; « ces chrétiens » précisé.
+- 8 : « circoncision » n'était pas expliquée. La leçon ne disait rien des unions illégitimes, qui sont dans la même lettre des Apôtres (Actes 15:29) : on pouvait croire que cet interdit avait cessé aussi. Ajouté, avec la raison (cours 02/02). Les viandes offertes aux idoles restent au cours.
+- 9 et 17 : dominicains et franciscains présentés ; ce que « école » veut dire se voit mieux, et la dispute de la leçon 17 en découle.
+- 10 : le prophète est nommé (Isaïe) et le mot expliqué, car il revient à la leçon 23.
+- 11 : l'histoire de Sérapion et le trajet de la parole étaient en phrases trop courtes.
+- 12 : « le concile avait écarté » les deux coffres en disait trop : le « et » n'exclut pas ce sens, il ne l'impose pas (cours 02/03). Devient « n'avait pas gardé cette formule ». « Six ans plus tard » ne se rattachait plus à rien. « Hérétique » défini comme dans les mots clés.
+- 13 : « le concile » venait juste après Nicée, puis après Vatican I, et désignait Vatican II ; nommé les deux fois. Dernier paragraphe : « il » pouvait être le Credo.
+- 14 : le pape « principe visible de l'unité », dans l'ancienne version et le diagramme, avait disparu ; remis.
+- 15 : « au même siècle » suivait le concile de Trente ; devient « au XIIIe siècle encore ».
+- 16 : « ne pouvaient pas signer » : certains ont signé. Le mot « ne laissait plus de place à l'idée d'Arius ». L'argument des modernistes mêlait leurs phrases et la réponse ; démêlé.
+- 18 : l'Essai s'écrit en 1845 jusqu'en octobre, et non toute l'année. « Cardinal » expliqué.
+- 19 : le mot <i>logos</i> pris aux Grecs par saint Jean, que montre le diagramme, est remis. « Pas une ligne sur le culte des saints » en disait trop ; devient « pas encore de doctrine ».
+- 21 : « si l'on avait voté à Rimini » : les évêques y ont d'abord tenu pour Nicée, puis signé sous la pression. Devient « compté les signatures ».
+- 22 : l'indulgence n'est plus donnée « en échange » d'une bonne œuvre.
+- Bilan, « Suivre une vérité » : renvoie aux leçons 7, 13, 15, 19 et 20, qui l'enseignent.
+- Humaniser : une douzaine de passages hachés reliés (3, 6, 11, 13, 16, 18, 19, 20, 21, 23).
+
+### « À relire de près », tranché
+- Cas imaginés : tous annoncés ou reconnaissables comme tels. Gardés.
+- Ordination réservée aux hommes, deux suffisances, infaillibilité, 1988, Immaculée Conception, indulgences : conformes aux cours, avec leurs conditions et leur degré d'autorité (sauf la nuance de la leçon 12, corrigée).
+- Sondage : « dans certains cas » est gardé, la leçon reste mesurée.
+- Protestants : leurs raisons sont dites comme eux les disent, et leurs meilleures réponses sont présentes. Rien à changer.
+- Clément « évêque de Rome » : c'est ce que tiennent les cours et la liste d'Irénée. La leçon dit que l'organisation s'est précisée peu à peu. Gardé.
+- Perdu et laissé au cours : l'eau versée ou les trois plongées du baptême, comme exemple de ce qui peut changer. Le pain levé (leçon 9) porte la même idée.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée dans les passages consultés. Les cours ont été cherchés point par point, sans être relus en entier.
+
+### Jugement
+Un débutant peut redire chacune des leçons. Deux demandent plus d'effort. La 12 porte sur une distinction abstraite, et l'image de la graine la tient. La 19 donne sept notes : on retiendra le gland, le chêne et deux ou trois exemples, rarement la liste. La 16 est dense mais se suit. Rien ne demande une décision d'Emmanuel.

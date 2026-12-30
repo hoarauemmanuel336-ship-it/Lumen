@@ -24,7 +24,7 @@ Bilan : **accorder** les numéros, exercices gardés.
 1. Deux chemins vers le même Dieu (ancienne 1) : partagée ; cendres, livre sur la table, puis les mots.
 2. « Au dieu inconnu » (1) : la Sagesse, Romains, et Athènes racontée comme une scène.
 3. Ce que l'Église a défini (2) : quatre réponses entendues avant leurs noms, la phrase de 1870 lue mot à mot.
-4. Deux chrétiens qui se méfient de la raison (2) : le modernisme et Barth racontés avec leurs raisons.
+4. Des chrétiens qui se méfient de la raison (2) : le modernisme et Barth racontés avec leurs raisons.
 5. Une empreinte dans le sable (3) : évidence, preuve par les effets, Robinson.
 6. « Et qui a créé Dieu ? » (3) : le principe de causalité pas à pas, la réponse dans le texte, la maison et la chanson.
 7. Trois voies (4) : une voie à la fois, avec le cas du vivant.
@@ -65,7 +65,7 @@ Rien d'important de l'ancienne version n'est tombé. Huit anciens exercices ont 
 ## Longueurs
 ```
 42 versets justes, structure bonne
-leçons 15 -> 32 ; corps 19803 -> 37880 mots (x 1.91)
+leçons 15 -> 32 ; corps 19803 -> 37880 mots (x 1.91) ; après relecture 38158 (x 1.93)
    1  1422 Deux chemins vers le même Dieu
    2  1526 « Au dieu inconnu »
    3  1598 Ce que l'Église a défini
@@ -115,3 +115,73 @@ Paroles résumées, non citées (« dit-il à peu près ») : Épicure et Ivan K
 
 ## Erreurs trouvées
 Aucune erreur relevée dans les cours ni dans le diagramme en écrivant. Ils n'ont pas été vérifiés pour eux-mêmes.
+
+## Relecture
+### Redite de chaque leçon
+1. On sait que Dieu existe par ce qu'il a fait, comme on sait par des cendres que quelqu'un est passé. On connaît sa vie intime parce qu'il a parlé. Il a dit aussi ce que la raison pouvait trouver, sans quoi peu d'hommes l'auraient su.
+2. La Sagesse et saint Paul disent que les œuvres mènent à leur auteur. À Athènes, Paul parle d'abord du Créateur, que ses auditeurs peuvent reconnaître. Il annonce ensuite la résurrection, et là l'assemblée se divise.
+3. En 1870, l'Église définit que la raison peut connaître Dieu avec certitude à partir du monde. C'est un pouvoir : un homme honnête peut ne pas y être arrivé. Aucune preuve n'est imposée.
+4. Les modernistes gardaient Dieu dans le sentiment, mais un sentiment ne dit pas s'il est vrai. Barth refusait la raison parce qu'il voyait des chrétiens se fabriquer un dieu qui approuvait Hitler. L'Église répond que la raison est blessée, et non détruite.
+5. Dieu n'est pas évident pour nous, car nous ne le voyons pas. On remonte à lui par ses effets, comme Robinson devant l'empreinte : la certitude est entière, la connaissance limitée.
+6. Tout n'a pas une cause, seulement ce qui n'a pas en soi sa raison d'être. Mille bâtons sans main ne poussent rien : il faut une source qui ne reçoive pas. Le monde en dépend maintenant, comme une chanson dépend du chanteur.
+7. Ce qui change, ce qui est produit et ce qui pourrait ne pas être ont tous reçu. On remonte chaque fois à celui qui ne reçoit de personne.
+8. Le bien mesuré a une source, comme la lumière de la lune ; le gland est dirigé, comme la flèche. Le hasard suppose déjà des choses qui vont quelque part. Le Dieu trouvé est celui que l'on prie, connu de moins près.
+9. La nature explique comment les choses agissent. D'où tiennent-elles d'exister et d'agir ? C'est une autre question. La sonde de Newton garde son état, et tout changement d'état demande une cause.
+10. Darwin atteint l'horloger de Paley. Il n'atteint pas la cinquième voie, car la sélection a besoin d'une nature régulière. On peut critiquer une phrase de la troisième voie sans douter de Dieu.
+11. Anselme veut tirer Dieu de l'idée de Dieu. Gaunilon lui oppose une île, et il répond qu'une île a des limites. Saint Thomas répond qu'une idée reste une idée.
+12. Cent pièces pensées n'en mettent aucune dans la poche. Si Dieu est possible, il existe, mais il faudrait montrer qu'il est possible. L'Église laisse la question libre.
+13. Une vérité que nous ne faisons pas, un désir que rien ne comble, un devoir qui oblige sans témoin : trois chemins qui partent de nous.
+14. Un livre recopié depuis toujours ne dit pas pourquoi il y a ce livre. Dire « l'univers est là, c'est tout », c'est cesser de chercher. Des wagons sans moteur n'avancent pas, si nombreux soient-ils.
+15. Le réglage de l'univers est un argument probable. Saint Thomas croit que le monde a commencé, et il juge que la raison ne le prouve pas. Le Big Bang ne le prouve pas non plus.
+16. L'accord des peuples et les témoins sont des indices. Des fils séparés, tressés ensemble, font un câble ; dix copies d'une même nouvelle n'en font qu'une.
+17. On vit déjà avec Dieu ou sans lui, donc on ne peut pas s'abstenir. Le pari ne prouve pas Dieu, il met en route.
+18. En ôtant les limites, on trouve un Dieu sans parties, sans manque, hors du temps, unique, et qui est quelqu'un.
+19. Dieu ne change pas parce qu'il a toute la vie. La prière fait partie de ce qu'il veut, comme les semailles, et c'est nous qu'elle tourne vers lui.
+20. On affirme, on nie la façon étroite, on dépasse. « Bon » se dit au sens propre, « rocher » par image. Le silence vient après des paroles vraies.
+21. « Bon » n'a ni tout à fait le même sens pour Dieu et pour nous, ni un sens sans rapport. La ressemblance est vraie, la différence plus grande. Dieu est le modèle du père, et non la copie.
+22. Le mal est un manque, non une chose que Dieu aurait faite. Celui qui proteste sait que ce mal ne devrait pas être, donc qu'il y a un ordre du bien.
+23. Dieu permet le mal sans le vouloir ; Joseph montre qu'il peut en tirer un bien. Le plus souvent nous ne savons pas pourquoi. La foi montre la croix, et l'on se tait d'abord auprès de celui qui souffre.
+24. Savoir d'où vient une idée ne dit pas si elle est vraie. Feuerbach prend le modèle pour la copie. Marx a vu une vraie misère, mais l'homme est plus que sa condition.
+25. Le fou reproche aux incroyants de garder une morale dont ils ont ôté l'appui. Freud dit lui-même qu'une illusion peut être vraie. Le soupçon purifie la foi et ne remplace pas les raisons.
+26. La liberté n'est pas un gâteau à partager : Dieu la donne, comme le professeur rend l'élève capable de jouer. Sans Dieu, dit Lubac, la dignité de l'homme perd son appui.
+27. Comte confond deux questions. Dawkins imagine un Dieu fait de pièces. Le pêcheur prend son filet pour le lac.
+28. « Je ne sais pas » laisse chercher ; « personne ne peut savoir » doit se prouver. Les yeux ne voient pas la cause, l'intelligence la comprend.
+29. Hume pèse, mais il a vidé un plateau d'avance. Un miracle ajoute une cause, comme la main qui rattrape la pomme, et il fait signe.
+30. Pour Kant, nous voyons tout à travers nos lunettes, et Dieu n'est qu'une exigence du devoir. On répond que celui qui parle de lunettes a regardé par-dessus, et que les cinq voies partent de choses qui existent.
+31. « Athée » désigne des hommes très différents. L'Église juge l'idée et laisse la personne à Dieu. Des croyants ont caché son visage, ce qui ne prouve rien contre lui.
+32. L'indifférent se rejoint par l'amitié. La foi a besoin d'une raison qui puisse la recevoir. On donne ses raisons avec douceur, sans vouloir gagner ni se taire.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- 1 : « Elle nous apprend aussi » loin de son sujet. Le sujet est redit.
+- 4 : le titre annonçait deux chrétiens, et le premier refus est celui d'un courant. Titre : « Des chrétiens qui se méfient de la raison ». « Les plus sérieux ont été des chrétiens » disait plus que le cours : « deux refus sérieux sont venus de chrétiens ».
+- 6 : « ce qu'une chose n'a pas d'elle-même, elle le reçoit aussi longtemps qu'elle l'a » est faux de l'eau chaude retirée du feu, et le lecteur y pense. L'objection est posée et résolue comme chez saint Thomas (Somme de théologie I, q. 104, a. 1, relu sur newadvent.org : l'eau garde la chaleur, l'air ne garde pas la lumière).
+- 11 : erreur de fait. La demande des frères est à l'origine du premier livre (Monologion), non du Proslogion. La recherche de l'argument unique est racontée à la place (cours 09/03, lignes 58 et 162-163).
+- 15 : la beauté arrivait sans être annoncée. Le début l'annonce.
+- 16 : erreur de fait. Le père de Frossard « est un dirigeant communiste » en 1935 : le cours dit « fils du premier secrétaire du Parti communiste français » (09/04, ligne 862). Corrigé au passé.
+- 18 : une phrase boiteuse (« savoir ce qu'il est, mais ce qu'il n'est pas »), et l'unité des cinq termes affirmée sans sa raison. Ajoutée : aucun ne reçoit, donc aucun n'est limité.
+- 20 : « psaume » expliqué ; un accord fautif (« elles n'ont que… ») ; le déluge n'était pas raconté, si bien que « défait ce qu'il avait fait » restait obscur ; l'image de l'époux, que montre le diagramme, est remise.
+- 21 : la prière d'Abraham restait en suspens. La réponse de Dieu et la fin de Sodome tiennent en trois phrases (Genèse 18:26-32 ; 19:16.29).
+- 22 : « on demandait pourquoi Dieu avait fabriqué le mal », ce que personne n'avait demandé. Reformulé.
+- 23 : l'homme qui laisse un enfant se noyer ouvrait la leçon et ne revenait plus. La différence avec Dieu est dite, sans prétendre expliquer une souffrance.
+- 24 : Feuerbach a étudié la théologie protestante ; « pour devenir pasteur » n'est pas dans le cours. « Le patron l'écoute » : on ne savait plus qui.
+- 31 : la réponse de Dieu au riche est citée (Luc 12:20). Le refus de Dieu est nommé « péché », comme dans le Catéchisme (n. 2125 ; cours 09/08, ligne 145), la responsabilité de la personne restant à part.
+- 32 : la grâce, déjà définie à la leçon 4, est rappelée sans être mise en gras comme un mot nouveau.
+Humaniser : passée sur l'ensemble, presque rien à retoucher ; la prose est vivante et les contrastes corrigent de vraies méprises.
+
+### Points « À relire de près », tranchés
+- 3 et 4, degrés d'autorité : justes, d'accord avec le cours 09/01.
+- 7 et 10, troisième voie : juste ; la formule contestée n'est donnée que comme telle.
+- 19, prière et immutabilité : juste, rien n'est promis au père.
+- 23, mort et péché, mal permis, « le plus grand mal » : justes (CEC 312, 1008).
+- 24, Pie XI et Jean-Paul II : fidèles au cours 09/08, lignes 421 à 432.
+- 31 : juste, avec le mot « péché » ajouté.
+- Cas imaginés : ils servent tous l'idée. La lettre fermée (32) vient après une phrase sur Pascal, et « supposez que l'on vous dise » la distingue assez de lui.
+- 1, miroir antique où l'on se voyait moins bien : gardé ; un disque de métal poli reflète moins nettement qu'une glace, et la phrase ne sert qu'à éclairer « en énigme ».
+- Comparaison avec l'ancienne version et le diagramme : rien d'important de perdu, sauf l'époux, remis.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée aux endroits lus. Les neuf cours n'ont pas été relus en entier : j'y ai cherché les faits, dates et citations nouveaux.
+
+### Jugement
+Un débutant peut redire presque toutes les leçons. Restent difficiles, par leur sujet : la 12 (« s'il est possible, il existe »), la 30 (Kant, la plus chargée, à lire lentement) et, un peu, la troisième voie dans la 7. La longueur de l'ensemble (32 leçons, près du double) se justifie : chaque leçon porte une seule question.
+
