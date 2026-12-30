@@ -82,3 +82,10 @@ Source : leçon 9 ; cours 102/05 ; Actes 20:30, Chérubin.
 ## Erreurs trouvées dans les cours
 
 Aucune relevée dans les passages consultés (les cours n'ont pas été relus en entier).
+
+
+## Relecture
+
+- Leçon 4, corrigé « Au retour du cimetière » : la prière de Jésus était coupée avant « Cependant, non pas comme je veux, mais comme tu veux ». On perdait l'abandon au Père, qui fait comprendre la phrase suivante (« pas toujours par ce que nous demandons »). Verset complété ; « la souffrance qui venait » devient « qui l'attendait ». Source : Matthieu 26:39, Chérubin.
+- Leçon 6, « Des évangiles cachés par l'Église ? » : la définition des Pères de l'Église, glissée au milieu d'une phrase, la rendait lourde, et « dont elle tient la doctrine pour sûre » disait trop (le cours 102/06 précise qu'un Père pris isolément n'est pas infaillible). Deux phrases à part, « témoins sûrs de sa foi ». « À la même date, il » devient « Vers 180 aussi, Irénée », pour que l'on sache de qui l'on parle.
+- Les cinq autres corrections : vérifiées dans leur leçon et dans les cours, rien à corriger.

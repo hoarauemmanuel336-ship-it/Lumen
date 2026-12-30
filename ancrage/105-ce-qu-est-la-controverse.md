@@ -111,3 +111,11 @@ Source : la leçon elle-même, partie « La contrainte »
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+
+Dix corrections relues dans leurs leçons, avec leurs sources : sept gardées telles quelles, trois retouchées. Aucun doute n'était à trancher.
+
+- Leçon 2, « Rendre à chacun sa part » : l'explication du mot « hérétique » coupait la phrase en deux. Elle a maintenant la sienne, sans changement de sens.
+- Leçon 7, « Attention » sur l'Immaculée Conception : il manquait que Marie est préservée par grâce, à cause du Christ, ce que la définition de 1854 dit expressément. Après : « par une grâce qui lui vient du Christ ». Source : cours/105/06.txt, définition « Immaculée Conception ».
+- Leçon 13, « Nommer la trahison » : la phrase faisait passer la menace d'exil de 1598 pour une contrainte « discrète ». C'est celle du patron qui est discrète, et le corrigé le dit maintenant.

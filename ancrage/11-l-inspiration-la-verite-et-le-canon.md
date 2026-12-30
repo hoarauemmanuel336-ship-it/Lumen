@@ -76,3 +76,8 @@ Aucune.
 
 ## Doute
 Leçon 4 : « La Terre aurait donc six mille ans » ne dit pas d'où vient ce chiffre. Le cours 11/02.txt (lignes 977 et 1029) ne le dit pas non plus ; rien n'a été ajouté de mémoire.
+
+## Relecture
+
+- DOUTE tranché, leçon 4, « La Terre aurait donc six mille ans » : ajouté « un chiffre obtenu en additionnant les âges que donne la Bible ». Source : cours 14/02, encadré sur les généalogies et James Ussher.
+- Les neuf corrections sont justes et utiles, rien à y corriger. Vérifiés : Deutéronome 20:16-18, Josué 6:17, Luc 10:30-35, Tobie 3:7 ; cours 11/04 (titre complet de la Didachè) et 11/06 (la sage-femme du Protévangile).

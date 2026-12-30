@@ -98,3 +98,8 @@ Source : déplacement, rien d'ajouté.
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+
+## Relecture
+
+rien à corriger. Les cinq corrections ont été vérifiées dans leur leçon et dans le cours 104/05 (vie sur l'habitation, carême, vœu, Cavadee, destin) ; l'encadré déplacé en leçon 5 suit bien la liste des raisons du baptême, à laquelle il répond.

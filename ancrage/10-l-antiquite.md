@@ -42,3 +42,8 @@ Source : reformulation, avec les mots de l'encadré Attention de la même leçon
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+
+- Leçon 3, encadré sur « je sais que je ne sais rien » : à sa nouvelle place, il redisait la phrase qui le précède (« Lui, au moins, ne croit pas savoir ce qu'il ne sait pas »). La répétition est retirée, et l'encadré dit ce que la formule a de faux : « Elle ne se trouve pas telle quelle chez Platon, et elle va trop loin : Socrate est sûr de certaines choses, par exemple qu'il est mal de commettre l'injustice. » Source : cours 10/01, même encadré (« Il ne prétend d'ailleurs pas ne rien savoir du tout »).
+- Les autres corrections (théorème de Pythagore, « beau mensonge », « une chose qui serait le mal ») sont justes et utiles : rien à changer.

@@ -105,3 +105,8 @@ Source : reformulation, rien d'ajouté.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les treize corrections sont utiles ; aucune ligne `DOUTE :`. Deux retouches de fond :
+- Leçon 9, « Corédemptrice » : « elle a coopéré au salut avec son Fils, mais il risque » devient « elle a coopéré à l'œuvre de son Fils, mais le mot risque ». La première tournure mettait Marie sur le même plan que le Christ, et « il » pouvait désigner le Fils.
+- Leçon 11, corrigé « Conseiller une amie » : la confirmation, « le sacrement qui donne au baptisé le don de l'Esprit Saint », devient « le sacrement qui donne au baptisé une force particulière de l'Esprit Saint ». La première tournure laissait croire que le baptême ne donne pas l'Esprit, contre la leçon 12. Source : cours 101/01, ligne 1107 (« enrichis d'une force spéciale de l'Esprit Saint ») et cours 51/06, ligne 962.

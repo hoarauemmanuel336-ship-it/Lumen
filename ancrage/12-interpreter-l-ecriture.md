@@ -208,3 +208,7 @@ Source : cours 12/04, ligne 339.
 
 ## Erreurs trouvées dans les cours
 Aucune nouvelle. La date de l'oracle à Achaz (« vers 735 » dans le cours 12, « vers 734 » ici) est déjà consignée dans `clair/12-interpreter-l-ecriture.erreurs.md`.
+
+## Relecture
+- Leçon 14, encadré « Attention » : « imposer une réponse à Dieu » restait obscur. Le texte dit maintenant : « c'est tirer une réponse au sort et la prêter à Dieu, au lieu de l'écouter. » Même sens que le cours 12/10.
+- Les seize autres corrections sont exactes (versets relus dans la Chérubin, faits retrouvés dans les cours) et utiles : gardées telles quelles. Aucun doute à trancher.

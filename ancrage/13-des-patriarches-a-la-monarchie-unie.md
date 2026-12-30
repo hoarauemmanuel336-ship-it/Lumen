@@ -166,3 +166,7 @@ Source : accord avec la leçon 12, partie 2.
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+- Leçon 7, paragraphe ajouté sur le culte : placé après le pardon du veau d'or, il commençait par « L'Alliance donne aussi à Israël un culte », sans lien avec ce qui précède. Il commence maintenant par « Le peuple pardonné bâtit alors le lieu de son culte. Dieu l'avait demandé à Moïse sur la montagne », ce qui suit l'ordre de l'Exode (demande au chapitre 25, veau d'or au 32, construction aux chapitres 35 à 40).
+- Les douze autres corrections sont exactes et utiles : gardées telles quelles. « Holocauste », dans la carte sur Jephté, est expliqué à la leçon 3. Aucun doute à trancher.

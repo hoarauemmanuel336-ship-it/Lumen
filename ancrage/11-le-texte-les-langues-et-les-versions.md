@@ -106,3 +106,9 @@ Source : cours 104/08, « Mortalité de l'âme » et le paragraphe sur la résur
 ## Erreurs trouvées dans les cours
 
 Aucune dans les passages consultés. Les cours n'ont pas été relus en entier.
+
+## Relecture
+
+- Leçon 2, premier encadré « Attention » : les deux dernières phrases réunies (« Quand l'Église y lit la Passion du Christ, elle s'appuie sur le Nouveau Testament et la Tradition, et non sur la seule grammaire »). Coupées en deux, elles perdaient le lien avec la mise en garde.
+- Leçon 16, tableau, Sacy : « dans la belle prose du siècle de Racine » remis à côté de « Traduite de la Vulgate ». L'explication de Port-Royal l'en avait séparé, et la prose semblait se rapporter aux jansénistes.
+- Les quatre autres corrections sont justes et utiles. Vérifiés : Ézéchiel 36:26 ; cours 20/04 (Osée et Deus caritas est 9-10), 11/10 (Olivétan, cousin de Calvin), 103/05 (Calvin à Genève à partir de 1536), 104/08 (la mort selon les Témoins de Jéhovah).

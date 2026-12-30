@@ -127,3 +127,9 @@ Source : cours 17/02 (fête de l'Annonciation) et 105/06 (le « Je vous salue Ma
 ## Erreurs trouvées dans les cours
 
 Aucune relevée dans les passages consultés.
+
+## Relecture
+
+- Leçon 3, carte « Le sacrifice » : « tous les sacrifices d'animaux qu'Israël offrait à Dieu » devient « tous les sacrifices qu'Israël offrait à Dieu ». La correction restreignait la portée : le cours 106/05 dit que le Christ accomplit « tous les sacrifices de l'ancienne Loi », et tous n'étaient pas des animaux.
+- Bilan, « Regarder une phrase de cinq côtés » : « le salut de l'ange » devient « la salutation de l'ange ». Dans ce cours, « salut » veut dire partout que Dieu sauve.
+- Les six autres corrections sont justes et utiles. Les « derniers temps » ouverts à la Pentecôte : cours 106/03, d'après le Catéchisme, n. 732.

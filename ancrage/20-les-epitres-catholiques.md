@@ -42,7 +42,7 @@ Source : Jérémie 31:31-33.
 ## 5. Leçon 2, « Vérifiez » sur la messe et l'aide aux autres
 Défaut : la réponse parle des « presbytres », mot qui n'est expliqué qu'à la leçon 4.
 Avant : <verifie>Une personne dit : « Je ne vais plus à la messe, la vraie religion est d'aider les autres. » Est-ce la pensée de Jacques ?<reponse>Il ne sépare pas les deux. Il demande de visiter les veuves et les orphelins, et sa lettre fait prier, chanter et appeler les presbytres. Il refuse un culte sans charité ; il ne propose pas une charité qui remplacerait le culte.</reponse></verifie>
-Après : <verifie>Une personne dit : « Je ne vais plus à la messe, la vraie religion est d'aider les autres. » Est-ce la pensée de Jacques ?<reponse>Il ne sépare pas les deux. Il demande de visiter les veuves et les orphelins, et sa lettre demande aussi de prier, de chanter et d'appeler les responsables de l'Église auprès du malade. Il refuse un culte sans charité ; il ne propose pas une charité qui remplacerait le culte.</reponse></verifie>
+Après : <verifie>Une personne dit : « Je ne vais plus à la messe, la vraie religion est d'aider les autres. » Est-ce la pensée de Jacques ?<reponse>Il ne sépare pas les deux. Il demande de visiter les veuves et les orphelins, et sa lettre invite aussi à prier, à chanter et à appeler les responsables de l'Église auprès du malade. Il refuse un culte sans charité ; il ne propose pas une charité qui remplacerait le culte.</reponse></verifie>
 Source : Jacques 5:13-14 ; définition « Presbytres » de la leçon 4.
 
 ## 6. Leçon 2, encadré « Deux malentendus »
@@ -66,7 +66,7 @@ Source : Job 1:1 ; 1:13-19 ; 2:7 ; cours 20/02.txt, l. 1024.
 ## 9. Leçon 4, « Le malade et les presbytres »
 Défaut : Luther et Calvin objectent sans avoir été présentés, et rien ne dit ce qu'ils contestaient. Luther n'est introduit qu'à la leçon 5.
 Avant : <p>Au seizième siècle, Luther objectait qu'un apôtre ne peut pas créer un sacrement, et Calvin que Jacques parlait d'un don de guérison réservé aux premiers temps. L'Église accorde au premier que le Christ seul institue les sacrements : Jacques fait connaître celui-ci, il ne l'invente pas. Au second, elle répond que Jacques envoie chercher les presbytres, dont la charge demeure, et qu'il promet le pardon des péchés, ce qu'un don de guérison ne fait pas.</p>
-Après : <p>Au seizième siècle, les réformateurs protestants ont refusé d'y voir un sacrement. Luther objectait qu'un apôtre ne peut pas créer un sacrement, et Calvin que Jacques parlait d'un don de guérison réservé aux premiers temps. L'Église accorde au premier que le Christ seul institue les sacrements : Jacques fait connaître celui-ci, il ne l'invente pas. Au second, elle répond que Jacques envoie chercher les presbytres, dont la charge demeure, et qu'il promet le pardon des péchés, ce qu'un don de guérison ne fait pas.</p>
+Après : <p>Au seizième siècle, les réformateurs protestants ont contesté l'onction des malades. Luther objectait qu'un apôtre ne peut pas créer un sacrement, et Calvin que Jacques parlait d'un don de guérison réservé aux premiers temps. L'Église accorde au premier que le Christ seul institue les sacrements : Jacques fait connaître celui-ci, il ne l'invente pas. Au second, elle répond que Jacques envoie chercher les presbytres, dont la charge demeure, et qu'il promet le pardon des péchés, ce qu'un don de guérison ne fait pas.</p>
 Source : cours 20/02.txt, l. 1131.
 
 ## 10. Leçon 5, « Les mêmes mots, un autre sens »
@@ -108,7 +108,7 @@ Source : cours 01/05.txt, l. 162 ; cours 02/01.txt, l. 1050 ; cours 20/01.txt, l
 ## 16. Leçon 10, « Ce que nos mains ont touché »
 Défaut : « le Verbe de vie », puis « le Père, le Verbe et l'Esprit » dans la dernière partie : le mot « Verbe » n'est expliqué nulle part, et la phrase ajoutée sur la Trinité ne se comprend pas sans lui.
 Avant : <p>Jean répond d'abord en témoin. Il annonce {1 Jean 1:1|ce que nous avons entendu, ce que nous avons vu de nos yeux, ce que nous avons contemplé et que nos mains ont touché du Verbe de vie}. Les verbes se rapprochent de plus en plus : on entend de loin, on voit, on s'arrête pour contempler, on touche. Un esprit ne se touche pas. Le Fils de Dieu a eu un vrai corps.</p>
-Après : <p>Jean répond d'abord en témoin. Il annonce {1 Jean 1:1|ce que nous avons entendu, ce que nous avons vu de nos yeux, ce que nous avons contemplé et que nos mains ont touché du Verbe de vie}. « Verbe » veut dire « parole » : Jean nomme ainsi le Fils de Dieu, Parole éternelle du Père, et avec lui le message qui donne sa vie. Les verbes se rapprochent de plus en plus : on entend de loin, on voit, on s'arrête pour contempler, on touche. Un esprit ne se touche pas. Le Fils de Dieu a eu un vrai corps.</p>
+Après : <p>Jean répond d'abord en témoin. Il annonce {1 Jean 1:1|ce que nous avons entendu, ce que nous avons vu de nos yeux, ce que nous avons contemplé et que nos mains ont touché du Verbe de vie}. Les verbes se rapprochent de plus en plus : on entend de loin, on voit, on s'arrête pour contempler, on touche. Un esprit ne se touche pas. Le Fils de Dieu a eu un vrai corps. C'est lui que Jean appelle le Verbe, c'est-à-dire la Parole éternelle du Père.</p>
 Source : cours 20/04.txt, l. 336-338.
 
 ## 17. Leçon 10, « L'eau, le sang et une phrase ajoutée »

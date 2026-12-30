@@ -65,3 +65,7 @@ Source : cours/105/04.txt, lignes 1549 et 1585
 
 ## Erreurs trouvées dans les cours
 Aucune relevée dans les passages consultés (les cours n'ont pas été relus en entier).
+
+## Relecture
+Les cinq corrections sont justes et utiles ; aucune ligne `DOUTE :`.
+- Leçon 2, partie 2 : « une foi « autre » que celle de Nicée, c'est-à-dire du Credo voté… » devient « c'est-à-dire celle du Credo voté au concile de Nicée en 325 ». La phrase était bancale : le lecteur ne voyait pas à quoi se rattachait « du Credo ».

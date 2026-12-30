@@ -90,3 +90,10 @@ Source : cours/100/08.txt, lignes 172 et 576 ; cours/99/06.txt, ligne 185 ; cour
 
 ## Erreurs trouvées dans les cours
 Aucune parmi les passages consultés (recherches ciblées, le cours n'a pas été relu en entier).
+
+## Relecture
+
+Les 8 corrections sont utiles et exactes ; une seule est retouchée.
+
+- Leçon 10, encadré sur l'indécision : « On se trompe aussi en restant toujours indécis » supposait encore une première erreur, le défaut même que l'on réparait. Devenu « Rester toujours indécis est une erreur fréquente » (cours 100/07, l. 644-652).
+- Aucun DOUTE à trancher.

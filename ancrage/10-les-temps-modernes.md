@@ -67,3 +67,12 @@ CORRECTIONS : 7
 ## Erreurs trouvées dans les cours
 
 Aucune relevée dans les passages consultés (les cours n'ont pas été relus en entier).
+
+## Relecture
+
+Les 7 corrections sont utiles et exactes ; trois sont retouchées, les autres restent telles quelles.
+
+- Leçon 11, encadré sur le Syllabus : l'enseignement de Vatican II était coupé en deux. Il manquait « ni empêché d'agir selon elle, dans de justes limites », condition que donnent les cours (cours 01/06, l. 625 ; cours 04/01, l. 811), et sans laquelle on ne voit pas la difficulté avec la proposition 77. Ajouté.
+- Leçon 12, Kierkegaard : le lecteur ne savait ni que Dieu arrête Abraham (Genèse 22:11-12), ni ce qu'Abraham aurait cru « en vertu de l'absurde ». Le texte dit maintenant que Dieu l'arrête au dernier moment, et que, selon ce livre, il croyait que son fils lui serait rendu (cours 10/14, l. 475) ; la réponse de l'épître aux Hébreux porte alors sur le même point.
+- Leçon 8, encadré : « cette preuve. Ses propres preuves » se répétait ; devenu « Les siennes ».
+- Aucun DOUTE à trancher.

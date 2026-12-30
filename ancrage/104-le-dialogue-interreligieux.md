@@ -107,3 +107,10 @@ Source : leçons 5 et 6 de l'initiation ; cours/104/04.txt, lignes 365 et 390
 
 ## Erreurs trouvées dans les cours
 Aucune parmi les passages ouverts pour ce contrôle.
+
+## Relecture
+
+Dix corrections relues dans leurs leçons, avec leurs sources : huit gardées telles quelles, deux retouchées. Aucun doute n'était à trancher.
+
+- Leçon 7, « Attention » sur les deux mots : le mot « animisme » y était expliqué sans que rien dise que l'idée est fausse, et un débutant pouvait la prendre pour un fait. Après : « suppose à tort que leurs fidèles prêtent une âme à toute chose et adorent les arbres et les pierres ». Source : cours/104/07.txt, ligne 27.
+- Bilan, « Situer chacun » : on demande ce qui sépare, et un « Seigneur personnel dont le monde sort » ne le disait pas. Après : « pour eux le monde sort le plus souvent du divin, absolu sans visage ou Seigneur personnel selon les écoles, au lieu d'être créé de rien ». Source : leçon 5 de l'initiation, « Le monde », dont la nuance « le plus souvent » est reprise.

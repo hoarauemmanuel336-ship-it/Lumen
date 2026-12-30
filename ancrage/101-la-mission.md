@@ -171,3 +171,11 @@ Source : cours 102/02 (« des abus commis par des clercs et couverts par des res
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+
+Les 11 corrections sont utiles et exactes ; deux sont retouchées, pour la langue seulement.
+
+- Leçon 2 : « à Antioche, en Syrie » était redit deux paragraphes plus loin (« Antioche de Syrie, une très grande ville »). Devenu « à la ville d'Antioche ».
+- Leçon 9, fils prodigue : « au loin » et « de loin » se suivaient dans la même phrase, et « Et Jésus raconte » s'enchaînait mal. Phrase allégée, sens inchangé (Luc 15:11-20).
+- Aucun DOUTE à trancher.

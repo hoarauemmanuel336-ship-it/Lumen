@@ -86,3 +86,10 @@ Source : cours 104/08, corrigé du même exercice (« personne ne peut mériter 
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+
+Cinq corrections relues dans leurs leçons, avec leurs sources : trois gardées telles quelles, deux retouchées. Aucun doute n'était à trancher.
+
+- Leçon 2, repère « 1975 » : la leçon vient de dire que le Christ règne déjà au ciel depuis 1914, et ce second règne paraissait la contredire. Il est maintenant situé « sur une terre devenue paradis ». On ne voyait toujours pas pourquoi le septième millénaire comptait : le texte donne la raison, le repos du septième jour de la création. Sources : cours/77/02.txt, ligne 980 ; cours/105/17.txt, partie « Six mille ans et un septième millénaire ».
+- Leçon 6, repère « 1974 à 2000 » : le repère nommait deux produits et taisait que tous les autres avaient suivi en 2000, ce que suppose la réponse du « Vérifiez ». Après : « les sérums d'abord, l'albumine ensuite, puis tous les autres ». Source : cours/104/08.txt, ligne 1255.

@@ -106,3 +106,9 @@ Source : cours 09/04, lignes 522 et 523 (l'argument de Paley est « un raisonnem
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+
+- Leçon 8, tableau de la force des chemins : « L'ordre du monde comparé à celui d'une machine, comme chez Paley » devient « La nature comparée à une machine, comme chez Paley ». Dans la leçon 5, Paley compare à une montre l'œil et les organes des vivants, non l'ordre du monde ; la nouvelle ligne n'est donc plus en désaccord avec elle (cours 09/04, tableau « Cinquième voie / Argument de Paley » : « la nature ressemble aux œuvres humaines », conclusion probable).
+- Leçon 7, corrigé « Deux preuves trop rapides » : « ceux qui ne croient pas en rient, et ils pensent que notre foi repose sur eux » se lisait mal (« croient pas en rient ») et « eux » pouvait désigner les incroyants. Devient : « ils font rire ceux qui ne croient pas, et qui pensent alors que notre foi n'a pas d'autre appui ». Même sens (Somme de théologie I, q. 46, a. 2, cours 09/04).
+- Les autres corrections (ontologisme, exercice « Mesurer une définition », saint Bonaventure, corrigé « Compter les fils ») sont justes et utiles : rien à changer.

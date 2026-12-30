@@ -162,3 +162,9 @@ Source : leçon 7 de l'initiation (limbes, lieu des enfants morts sans baptême)
 ## Erreurs dans les cours
 
 Aucune erreur nouvelle. Celles de 104/08 (le nom révélé à Moïse appliqué à Jean 8:58) et de 105/17 (« deux ans » de 519 à 518) sont déjà notées dans `clair/105-face-aux-temoins-de-jehovah.erreurs.md`.
+
+## Relecture
+Les dix corrections sont justes et utiles ; aucune ligne `DOUTE :`. Trois retouches :
+- Leçon 13, « Avant qu'Abraham fût » : « et le nom y est « Celui qui est » » devient « et le nom qu'elle donne à Dieu est « Celui qui est », et non « Je suis » ». Le lecteur ne voyait pas en quoi ce fait servait l'argument des Témoins. Source : cours 105/18, ligne 552.
+- Leçon 14, pétition de principe : la définition, isolée entre deux phrases sur la traduction, est rattachée à la phrase d'avant (« Ce défaut, supposer déjà vrai ce que l'on doit prouver, s'appelle… »).
+- Leçon 16, ouverture : « le malfaiteur crucifié avec Jésus, à qui il promet » devient « l'un des deux malfaiteurs crucifiés avec Jésus, et à la promesse qu'il en reçoit : le paradis, « aujourd'hui » ». Ils étaient deux (Luc 23:33), et « il » était ambigu.

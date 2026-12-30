@@ -103,3 +103,8 @@ Source : reformulation, rien d'ajouté
 ## Erreurs trouvées dans les cours
 
 Aucune dans les passages consultés (cours 10/05, 10/06, 10/07, 10/09).
+
+## Relecture
+
+- Leçon 3, encadré « Être créé et avoir commencé » : « on part du fait qu'il ne tient pas l'être de lui-même » donnait comme point de départ ce que la preuve doit établir. Devient : « il suffit de montrer qu'il ne tient pas l'être de lui-même ». Source : cours 10/05, encadré « Ne confondez pas créer et commencer ».
+- Les autres corrections (sages-femmes de l'Exode, vérifiées sur Exode 1:15-19 ; exercice « Lire un article » ; Roger Bacon, vérifié dans le cours 10/06 ; la lune et le soleil ; le rasoir) sont justes et utiles : rien à changer.

@@ -184,3 +184,15 @@ Source : cours/105/plan-105-face-a-l-hindouisme.txt, ligne 358 ; cours/105/16.tx
 
 ## Erreurs trouvées dans les cours
 Aucune parmi les passages consultés (recherches ciblées, les cours n'ont pas été relus en entier).
+
+## Relecture
+
+- Leçon 2, tableau (erreur de fait) : le mouvement Hare Krishna n'a pas été fondé « par des fidèles », mais par A. C. Bhaktivedânta Swâmî Prabhupâda (cours 105/13, ligne 159). Devient « fondé à New York en 1966 et voué au culte de Krishna » ; « ce dernier » devient « ce dieu ».
+- Leçon 11, initiation (doctrine) : « Dans les deux cas, un rite agit vraiment », joint à la nouvelle phrase sur l'action de Shiva, faisait reconnaître au chrétien que l'initiation shivaïte opère. Devient « Dans les deux religions, on croit que le rite agit vraiment » ; « Chez les shivaïtes » devient « Pour les shivaïtes ».
+- Leçon 10, corrigé « Rendre justice » : l'Incarnation, enseignée dès la leçon 2, avait disparu avec le pardon. Rétablie : « l'origine des âmes et l'Incarnation, la venue de Dieu dans l'histoire ».
+- Leçon 13, Cavadee : après la définition du carême, « Certains » semblait désigner les hindous de l'île. Devient « Certains pénitents ».
+- Leçon 13, Malbars : phrase trop chargée, coupée en deux.
+- Leçon 15, carte « Renouveau » : « Il connaît » était séparé du titre auquel il renvoie. Devient « Celui qui les suit connaît ».
+- Les autres corrections sont justes et utiles. Aucun DOUTE à trancher.
+
+COURS : 105/15, réponse à « Votre baptême et votre confession ne sont-ils pas nos initiations sous d'autres noms ? » (cours/105/15.txt, ligne 2286) : « On accorde que les deux traditions passent par des rites qui opèrent vraiment. » La phrase concède que l'initiation shivaïte produit réellement son effet (brûler un karma), ce que la foi ne peut pas accorder et que le reste du cours nie. Écrire plutôt que les deux traditions croient leurs rites efficaces.

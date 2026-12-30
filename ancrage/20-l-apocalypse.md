@@ -104,7 +104,7 @@ Source : cours 20/07.txt, l. 704 à 706 ; Apocalypse 9:1-4 et 9:15-18 ; pour l'a
 Défaut : Harmaguédon n'apparaissait que dans la question du « Vérifiez » : la leçon n'avait jamais raconté la sixième coupe, alors que c'est un objectif et la matière d'un exercice.
 Avant : <p>Un Dieu que le meurtre des innocents laisserait calme ne serait pas un Dieu bon. Il est saint, et il ne s'habitue pas au mal. Sa colère n'empêche pas la miséricorde, puisque la conversion est possible jusqu'au bout. Le chapitre répète avec tristesse que les hommes frappés blasphèment {Apocalypse 16:11|sans se convertir de leurs œuvres}. Le refus vient d'eux.</p>
 Après : <p>Un Dieu que le meurtre des innocents laisserait calme ne serait pas un Dieu bon. Il est saint, et il ne s'habitue pas au mal. Sa colère n'empêche pas la miséricorde, puisque la conversion est possible jusqu'au bout. Le chapitre répète avec tristesse que les hommes frappés blasphèment {Apocalypse 16:11|sans se convertir de leurs œuvres}. Le refus vient d'eux.</p>
-<p>À la sixième coupe, le Dragon et les deux Bêtes envoient des esprits mauvais vers les rois du monde entier, pour les réunir en vue d'une guerre contre Dieu. Les rois se rassemblent {Apocalypse 16:16|au lieu appelé, en hébreu, Harmaguédon}.</p>
+<p>À la sixième coupe, le Dragon et les Bêtes envoient des esprits mauvais vers les rois du monde entier, pour les réunir en vue d'une guerre contre Dieu. Les rois se rassemblent {Apocalypse 16:16|au lieu appelé, en hébreu, Harmaguédon}.</p>
 Source : Apocalypse 16:13-16 ; cours 20/07.txt, l. 1095 à 1099.
 
 ## 16. Leçon 7, corrigé « Comparer deux effets »

@@ -70,3 +70,9 @@ Source : la leçon 8 (« Votre Bible aussi est violente ») et la leçon 10 (« 
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+
+- Leçon 2, encadré sur Genèse 1:26 (nuance de doctrine) : « Certains chrétiens croient y trouver la Trinité » donnait pour une méprise une lecture que de nombreux Pères ont faite depuis le IIe siècle (cours 35/02, lignes 3 et 113). Devient « Depuis les premiers siècles, des chrétiens y lisent une trace de la Trinité. Laissez pourtant ce verset de côté ». Le conseil de ne pas s'en servir dans la discussion reste.
+- Bilan, corrigé « Un seul poids » : dans « et lui refuse pour Mahomet », « lui » se lisait comme un complément. Devient « ; lui, il détache » et « ; lui, il refuse ».
+- Les autres corrections sont justes et utiles, versets conformes à la Chérubin. Aucun DOUTE à trancher.

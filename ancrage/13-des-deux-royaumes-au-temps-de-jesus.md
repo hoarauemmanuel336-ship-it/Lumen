@@ -126,3 +126,10 @@ Source : Luc 1:5-13 et 2:25-38.
 
 ## Erreurs trouvées dans les cours
 Cours 13/08, leçon sur les Samaritains (tableau « Le refus | Vers 520 », phrase de résumé et corrigé des étapes de la séparation) : le refus de Zorobabel y est daté « vers 520 ». Le livre d'Esdras le place avant l'arrêt du chantier : l'opposition qui le suit dure « durant tout le règne de Cyrus, roi de Perse, et jusqu'au règne de Darius » (Esdras 4:5), et le travail reste suspendu jusqu'à la deuxième année de Darius (Esdras 4:24), soit 520. Le même cours le dit ainsi dans sa partie « Les adversaires et l'arrêt du chantier ». À nuancer : le cours remarque aussi que le livre d'Esdras rassemble en une scène des commencements étalés de Cyrus à 520, si bien qu'un historien peut défendre 520. Cours laissé tel quel.
+
+## Relecture
+- Leçon 2, violence des récits : la phrase nouvelle ne parlait que du culte de Baal, alors que l'éloge explicite de 2 Rois 10:30 porte sur ce que Jéhu a fait à la maison d'Achab (cours 13/06, ligne 610). Le texte dit maintenant : « Il loue Jéhu d'avoir exécuté ce jugement sur la famille d'Achab et fait disparaître d'Israël le culte de Baal. » Les réserves qui suivent sont inchangées.
+- Leçon 16, définition des pauvres du Seigneur : « la prophétesse Anne » (Luc 2:36), car le seul Anne rencontré jusque-là est l'ancien grand prêtre de la leçon 12.
+- Les neuf autres corrections sont exactes et utiles : gardées telles quelles. Aucun doute à trancher. Pour le refus de Zorobabel, « au retour de l'exil » suit le récit d'Esdras 4 et la leçon 8.
+
+COURS : 13/08, lignes 742 à 799 (chronologie, tableau, résumé et corrigé sur les Samaritains), date le refus de Zorobabel « vers 520 ». Esdras 4:1-5 et 4:24 le place avant l'arrêt du chantier, qui dure jusqu'à la deuxième année de Darius, en 520 ; le même cours le dit ligne 242. La ligne 221 note que le livre d'Esdras rassemble plusieurs commencements : la date de 520 peut se défendre comme reconstruction, elle ne peut pas être donnée sans le dire.

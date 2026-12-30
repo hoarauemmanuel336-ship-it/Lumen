@@ -157,3 +157,11 @@ Source : définitions des leçons 1 et 2 ; cours 105/19 (le scientisme fort).
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+
+- Leçon 9, Hitchens (faute de sens) : « Quant aux régimes communistes, c'étaient des religions déguisées » faisait dire au cours ce que Hitchens soutenait. Devient « il y voyait des religions déguisées » (cours 105/20).
+- Leçon 9, Inquisition : « exécutés » avait effacé les bûchers de l'ancien texte. Devient « brûlés » (cours 102/05).
+- Leçon 5, responsabilité : l'ajout séparait la liberté définie à Trente du verset du Deutéronome qui l'illustre. Le verset suit de nouveau la liberté, le n. 1735 du Catéchisme vient après.
+- Leçon 2, Galilée : « pour qui la Terre tournait » laissait entendre une simple opinion. Devient « qui soutenait que la Terre tourne autour du Soleil » (cours 102/05).
+- Les autres corrections sont justes et utiles, sources vérifiées dans les cours. Aucun DOUTE à trancher.

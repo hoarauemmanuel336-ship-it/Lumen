@@ -172,3 +172,13 @@ Aucune dans les passages consultés (les cours n'ont pas été relus en entier).
 ## Vu hors des encadrés, laissé tel quel
 
 Leçon 5, « À quoi sert la charge de Pierre » (texte suivi) : « saint Paul lui-même a repris saint Pierre en public » suppose connu l'épisode d'Antioche (Galates 2:11 ; cours 103/08 : Pierre avait cessé de manger avec les païens convertis). Aucun encadré ni exercice n'en dépend.
+
+
+## Relecture
+
+- Leçon 3, « La charge de l'évêque de Rome » : le paragraphe ajouté donnait la lecture catholique des faits sans la réponse orthodoxe, alors que l'exercice demande de dire deux positions. Une phrase ajoutée (cours 103/02, document de Chieti, n. 19, et le corrigé qui le reprend). « Ces siècles » devient « du premier millénaire », car le paragraphe précédent finit en 2007 ; « par sa bouche » devient « par la bouche de Léon » ; la lettre porte « sur les deux natures du Christ » (cours 103/08).
+- Leçon 7, « Attention » : « en vue du salut apporté par lui » pouvait se lire comme un but. « Grâce au salut qu'il allait apporter » dit la cause, comme le cours (« en vue des mérites du Christ », 103/01).
+- Leçon 2, corrigé « Répondre à l'indifférence » : « les massacres de 1915 » effaçait le mot génocide, que la leçon emploie pour les Arméniens. Rétabli ; les Syriaques gardent « des massacres semblables », les mots de la leçon.
+- Leçon 1, carte « Des orthodoxes » : l'explication de la prière du cœur coupait l'énumération ; mise entre parenthèses.
+- Leçon 5, « À quoi sert la charge de Pierre » : l'épisode d'Antioche, laissé de côté par le premier relecteur, était supposé connu dans le texte suivi. Une phrase le raconte (Galates 2:11-14 ; cours 103/08).
+- Les autres corrections : vérifiées, rien à corriger.
