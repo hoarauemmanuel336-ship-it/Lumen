@@ -85,3 +85,72 @@ Corps : 20 534 mots avant, environ 32 300 après (x 1,57). Leçons : 19 avant, 2
 
 ## Erreurs trouvées
 Aucune dans les cours ni dans l'ancienne initiation.
+
+## Relecture
+### Jugement
+Un débutant peut redire chaque leçon : presque toutes partent d'une scène, gardent une seule question et y répondent à la fin. Trois demandent plus d'attention, par leur matière : la 22 (Syllabus : lire une phrase condamnée, deux sens de « libéral », thèse et hypothèse, puis 1965), la 27 (conditions, Honorius, « irréformables », enseignement ordinaire) et la 25 (fidéisme, semi-rationalisme, raison, signes). Elles se suivent, mais on ne les redit pas sans les relire. La 15 se redit par ses quatre personnes plus que par un seul fil.
+
+### Redite de chaque leçon
+1. Kant veut des adultes qui pensent par eux-mêmes. Les guerres de religion et Newton ont donné raison à ce projet. L'Église aime la raison ; elle refuse celle qui n'écoute personne, comme un voyageur qui ne croirait rien de ce que dit son voisin.
+2. Le Dieu de Voltaire a fait l'horloge et se tait. Injustice, miracles, mystères : trois raisons de penser qu'il n'a rien dit. L'Église répond qu'un don ne se devine pas, qu'un juge ouvre le dossier, et que dépasser n'est pas contredire.
+3. Calas meurt innocent, et Voltaire obtient justice. Les juges étaient au roi, des clercs avaient poussé. Voltaire tolère parce que rien n'est sûr ; l'Église, parce que la vérité ne s'accueille que librement.
+4. L'Encyclopédie met la foi sous la raison, Rousseau sous l'État, les loges parmi les opinions. Tous gardent Dieu à une petite place. On cesse alors de l'écouter.
+5. Benoît XIV examine les miracles, Muratori nettoie la piété, Guénée et Bergier répondent avec courtoisie. Ils perdent pourtant les élites. La mode, la censure et leurs divisions l'expliquent, et ils montraient trop peu la beauté de la foi.
+6. Un avocat ruiné par une faute devient le prêtre des bergers. Il cherche entre le confesseur qui écrase et celui qui excuse tout. Dans un vrai doute, on pèse les raisons ; jamais quand une vie est en jeu.
+7. Trois royaumes chassent les jésuites, trop liés à Rome. Un pape sous la menace les supprime sans les dire coupables. Ils survivent en Russie, et un autre pape les rétablit.
+8. Les curés de campagne sont pauvres dans une Église riche, et rejoignent le peuple. L'Assemblée prend les biens de l'Église. Elle ouvre les couvents, et les religieuses veulent rester.
+9. L'État fait élire les évêques et leur donne leur mission sans le pape. Un serment coupe le clergé en deux, avec de bons prêtres des deux côtés. Le pape tranche après huit mois : l'État ne peut pas organiser l'Église seul.
+10. Aux Carmes, on demande à chacun s'il jure ; aucun ne le fait, et environ cent quinze meurent. Un martyr meurt à cause de sa foi, et l'accepte. Sur les pontons, on en meurt lentement.
+11. On supprime le dimanche, et la foi se réfugie dans les maisons. L'État fabrique deux religions, qui durent quelques mois. Seize carmélites meurent en chantant.
+12. Des curés chassés, des terres vendues, puis l'enrôlement : la Vendée se soulève. Après sa défaite, on massacre des civils. Le mot de génocide se discute, les faits non ; l'Église honore des victimes sans juger la guerre.
+13. Pie VI meurt prisonnier. Pie VII s'accorde avec Bonaparte et garde le pouvoir d'envoyer les évêques. Prisonnier à son tour, il résiste avec ce seul pouvoir, cède une fois, et se reprend.
+14. Chateaubriand rend la foi belle, ce qui fait poser la question sans y répondre. Un paysan mauvais en latin devient curé d'Ars. Il prie, visite, confesse, et la France vient.
+15. Jeanne Jugan donne son lit, et les congrégations envoient des sœurs partout. Guéranger rend la prière de l'Église, Lacordaire parle aux étudiants et réclame la liberté de tous. L'école libre est gagnée grâce à des hommes qui avaient peur.
+16. Ozanam porte du pain et découvre que la misère a des causes. Il faut le pain ce soir et la justice demain. Don Bosco vit avec les garçons pour prévenir la faute.
+17. Un sou par semaine fait vivre les missions. Des Africains reçoivent la foi et meurent pour elle avant toute colonie. Des missionnaires ont trop compté sur leur pays, d'autres ont dénoncé ses abus.
+18. Newman veut prouver que son Église est restée au milieu. Il se reconnaît dans ceux qui s'étaient séparés. Il comprend qu'une foi vivante grandit comme un enfant, et devient catholique.
+19. Sans roi, les catholiques regardent vers Rome. Trois amis défendent « Dieu et la liberté », et le pape condamne la liberté fondée sur l'idée que tout se vaut. Deux restent, un s'en va.
+20. L'Italie prend Pie IX pour un chef de guerre. Il répond qu'il est le père des deux armées, et on le chasse. Ailleurs, on accroche son portrait dans la cuisine.
+21. Marie a été sauvée comme on retient quelqu'un au bord d'un trou. Pie IX interroge les évêques, puis définit seul. Lourdes aide à croire, sans obliger.
+22. La phrase sur le progrès vient d'un discours où l'on appelait « progrès » la fermeture des couvents. Les papes refusaient une liberté pour laquelle rien n'est vrai, et aussi des libertés jugées autrement depuis. Vatican II fonde la liberté sur la dignité de la personne.
+23. L'État du pape le protégeait comme un arbitre que personne ne paie. Il a aussi pris un enfant à ses parents. L'Italie le défait morceau par morceau, et Pie IX fait cesser le combat dès la brèche.
+24. Une liberté donnée par une loi peut être reprise par une loi : le pape refuse et ne sort plus. Privé de terres, il est mieux écouté. En 1929, un traité et quarante-quatre hectares suffisent.
+25. Un concile réunit tous les évêques. La raison peut trouver Dieu, et ne pouvait pas deviner son invitation. On le croit comme un ami dont on connaît la droiture.
+26. La plupart veulent définir l'infaillibilité, d'autres jugent que c'est imprudent. Quatre-vingt-huit disent non, puis presque tous partent pour ne pas le dire en face. Tous acceptent ensuite ; des professeurs s'en vont.
+27. Le pape ne se trompe pas quand quatre conditions sont réunies, et c'est très rare. Cela vient de la prière du Christ pour Pierre. Honorius n'avait rien défini ; le reste de l'enseignement se reçoit avec respect.
+28. Bismarck dit que les évêques sont des fonctionnaires. Ils répondent qu'ils tiennent leur charge du Christ, et Pie IX les approuve. Vatican II dit la suite : un collège avec le pape, jamais sans lui.
+
+### Ce qui m'avait arrêté, et ce qui est corrigé
+- Mots sans explication : clerc (3), sacrement (4), cardinaux et diocèse (7), abbé d'abbaye (8), Credo et vicaires (9), laïc et psaume (11), prieuré, novice, « dom », chaire, lois laïques (15), sacristie (16), pages d'un roi (17), prélat (20), « en vue des mérites du Christ » (21), hérétique (25), primauté (26), « docteur » (27).
+- 1 : « Sur quoi porte-t-il ? » renvoyait à un encadré ; la question est posée en entier.
+- 3 : l'affaire de La Barre était datée de l'année qui suit la réhabilitation de Calas ; elle est de la même année, 1765 (cours 32/05). Corrigé.
+- 4 : les articles écrits contre l'Église (miracles, moines, intolérance) avaient disparu, et l'on ne voyait plus bien ce que Rome reprochait à l'ouvrage. Remis.
+- 9 : « bon prêtre » et « intrus » étaient annoncés sans suite. Remis à leur place ; remis aussi : le serment n'a pas créé les différences entre régions.
+- 10 : « en quatre jours » contre « jusqu'au 6 » : c'est « du 2 au 6 septembre ». La phrase finale prêtait la question du commissaire aux cent quatre-vingt-onze martyrs ; elle dit maintenant pourquoi on les a tués.
+- 11 : Napoléon arrivait sans être présenté ; « personne n'est mort pour l'Être suprême » était invérifiable.
+- 12 : la région n'était pas située ; « les cent soixante-dix mille morts ne se discutent pas » contredisait la marge d'incertitude donnée plus haut.
+- 13 : « des dizaines de diocèses » dans un corrigé : vingt-sept.
+- 19 : le Concordat, cause du mouvement vers Rome selon le cours, le diagramme et le bilan, manquait. Remis.
+- 22 : une allusion obscure (« le siècle suivant en verra les effets ») est retirée.
+- 23 : le départ des Français, la promesse de 1864 et leur retour en 1867 manquaient au récit de Mentana. Remis dans l'ordre.
+- 25 : Möhler, Scheeben et les théologiens de Rome, que montre le diagramme, sont remis en un paragraphe ; de même l'expansion de l'Église parmi les signes, et l'origine européenne des évêques de mission.
+- 27 : le patriarche de Constantinople est « l'un des » grands évêques d'Orient.
+- 28 : « Tout, répond le même texte » disait trop ; le motif de la primauté suit de nouveau le concile (l'unité des évêques et des fidèles) ; Bismarck est présenté par sa fonction.
+- Sept titres disent maintenant leur sujet dans le sommaire (4, 5, 14, 17, 19, 25, 26).
+- Skill humaniser passée sur l'ensemble : quelques paragraphes hachés liés (6, 13, 21, 24, 27), quelques chutes et formules simplifiées (2, 10, 28).
+
+### Découpage et mesure
+Vingt-huit leçons, gardées. Les paires les plus proches (2 et 3, 10 et 11, 14 et 15, 23 et 24) portent chacune deux vraies questions, et les réunir donnerait des leçons de plus de deux mille mots, celles que la refonte devait défaire. L'introduction les range en six groupes. S'il fallait en réunir, je commencerais par 14 et 15. Corps : x 1,6 ; l'ancienne version était déjà dense, et rien ne manque pour comprendre.
+
+### Points « À relire de près », tranchés
+- Images et paroles mises en scène : gardées. Elles s'annoncent comme telles, ou viennent du cours (dîme de Lorraine, abbaye au faux parchemin, arbitre).
+- 16 : le constat d'Ozanam est celui que le cours lui prête. Gardé.
+- 19 : « personne à Rome ne le lui reprochera » s'accorde avec l'ancienne version. Gardé.
+- 22 : *Quanta cura* et 1965 sont dits sans rien cacher de l'écart, avec les mots de Benoît XVI. Gardé.
+- 23 : l'affaire Mortara est juste et digne. Gardé.
+- 27 : l'adhésion religieuse est dite comme *Lumen gentium* 25. Gardé.
+- 28 : la phrase sur les orthodoxes suit le cours 32/10. Gardé.
+
+### Erreurs trouvées
+COURS : cours/32/08.txt, ligne 584 (corrigé d'un exercice sur la fuite de Pie IX). Texte : « Hors de la ville, il rejoint la voiture du comte Spaur, ministre de Bavière, et de son épouse, et gagne le lendemain Gaète ». Correction : « Un peu plus loin dans Rome, il monte dans la voiture du comte Spaur, ministre de Bavière, dont l'épouse les rejoint hors de la ville, et il gagne le lendemain Gaète ». Preuve : la leçon elle-même, ligne 541, dit cela ; et l'histoire de la révolution de Rome (Wikisource italien, « Storia della rivoluzione di Roma », vol. III, chap. I) place la voiture du comte près de l'église des Saints-Marcellin-et-Pierre, dans Rome, et la comtesse près d'Ariccia. L'initiation est juste.
+Aucune erreur relevée dans le diagramme.
