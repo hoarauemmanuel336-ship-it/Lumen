@@ -42,15 +42,15 @@ La skill humaniser a été ouverte, puis la prose des 18 leçons relue et corrig
 - Restent aux cours : les sept esprits de l'Apocalypse, la séquence de la Pentecôte, la grâce capitale, Benoît XIV, Topeka et Los Angeles, CHARIS, Maciel et les Légionnaires.
 
 ## Longueurs
-Leçons : 9 avant, 18 après. Corps : 13 384 mots avant, environ 21 850 après (x 1,63). Aucune leçon ne dépasse 1 500 mots.
+Leçons : 9 avant, 18 après. Corps : 13 384 mots avant, environ 21 850 après (x 1,63). La plus longue leçon fait 1 501 mots.
 
 ## À relire de près
 - **Cas imaginés**, annoncés comme tels : les trois personnes de la leçon 1, Claire (4), la maison héritée développée (5 ; le cours a les deux héritiers, la brouille avec les frères est ajoutée), le voisin (11), le visiteur de Corinthe (12, à partir de 1 Corinthiens 14:23 et 11:21), le pays à faire découvrir et les deux commentateurs du fils prodigue (14 ; le second vient du cours), les trois visites (16), Anne (17, d'après l'exemple du cours sur l'évêque). Le facteur, le sceau, l'échafaudage, les premières fleurs, la branche et le cheval sont des images du professeur (le cheval et le sceau sont dans les cours).
-- **Leçon 6, Jeanne d'Arc** : les cours donnent la question, la réponse, l'année et son âge. Ajoutés : la guerre, ses voix, sa capture, le tribunal d'Église favorable aux Anglais (vérifié sur justice.gouv.fr, à travers un outil qui résume). La condamnation, l'annulation « vingt-cinq ans plus tard » (1456) et la canonisation en 1920 sont dites de mémoire pour les deux dernières.
+- **Leçon 6, Jeanne d'Arc** : les cours donnent la question, la réponse, l'année et son âge. Ajoutés : la guerre, ses voix, sa capture, le tribunal d'Église favorable aux Anglais (vérifié sur justice.gouv.fr, à travers un outil qui résume). La condamnation, l'annulation « vingt-cinq ans plus tard » (1456) et la canonisation en 1920 sont écrites de mémoire (seules la condamnation et la mort ont été vues sur ce site).
 - **Leçon 4** : le regret né de l'amour de Dieu qui rend les dons avant la confession. Le cours dit « une contrition parfaite jointe au désir de ce sacrement » ; je l'ai rendu par « si l'on est décidé à se confesser dès que possible ».
 - **Leçon 16** : « Pourquoi Dieu guérit-il l'un et pas l'autre ? Nous ne le savons pas. » Phrase ajoutée, dans la ligne du cours. L'onction « sur le front et sur les mains » n'est pas dans les cours lus.
 - **Leçon 18** : la parole adressée aux victimes d'abus est de moi, comme la précision sur la conscience dans l'obéissance sans limite.
-- **Leçon 10** : « on apprend à ne plus souffrir en ne s'attachant à rien » résume les stoïciens comme le fait le cours.
+- **Leçon 10** : la phrase sur les stoïciens résume le cours en une ligne.
 - **Leçon 3** : « quelques-uns l'ont contesté » vise Duns Scot et des auteurs d'avant saint Thomas.
 - **Lecture des cours** : le corps des leçons des cours 6 à 9 lu, sans les exercices ; quelques paragraphes en fin de bloc ont été coupés à l'affichage.
 - Dix-huit leçons : si c'est trop, les paires à réunir seraient 3 et 4, puis 7 et 8.
