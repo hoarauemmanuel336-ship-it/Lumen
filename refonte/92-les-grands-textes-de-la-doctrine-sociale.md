@@ -4,16 +4,16 @@
 | Leçon d'avant | Genre | Idée centrale | Ce qui manque au lecteur | Décision |
 |---|---|---|---|---|
 | 1. 1891, l'ouvrier et son salaire | vie de l'Église, doctrine sociale | le contrat ne suffit pas à faire un salaire juste | toute la misère des usines, les deux systèmes et les catholiques sociaux tenaient en quelques phrases avant l'encyclique | refaire, en deux leçons |
-| 2. Le pouvoir et la liberté | doctrine sociale | l'autorité vient de Dieu, l'homme désigne celui qui l'exerce | quatre encycliques résumées par leurs conclusions | refaire, une leçon, chaque question avec son image |
-| 3. Pie XI devant l'argent et l'État | doctrine sociale, histoire | l'argent, puis l'État, veulent tout | la crise de 1929 et les trois régimes dans la même leçon ; la justice sociale définie avant tout cas | refaire, en deux leçons |
-| 4. Pie XII dans la guerre | doctrine sociale | une loi au-dessus de l'État | la destination des biens et les migrants arrivaient au milieu des messages de guerre | refaire, en deux leçons |
-| 5. Jean XXIII et le concile : l'entreprise, la campagne, la cité | doctrine sociale | la personne, but des institutions | deux textes et six sujets ; la méthode énoncée sans être suivie | refaire, en deux leçons |
-| 6. La paix | doctrine sociale | la paix, œuvre de la justice | *Pacem in terris* résumé, la guerre et l'ONU en listes | refaire, en deux leçons |
-| 7. Les peuples pauvres et leur libération | doctrine sociale | tout l'homme et tous les hommes | développement, idéologies et théologie de la libération à la suite | refaire, en deux leçons |
-| 8. Le travail et la solidarité | doctrine sociale | le travail pour l'homme | deux encycliques sans autre lien que leur auteur ; les structures de péché affirmées sans montrer comment elles naissent | refaire, en deux leçons |
-| 9. De la chute du mur à la crise financière | doctrine sociale | des règles, une vérité, de l'amour | trois encycliques et neuf idées, souvent une phrase chacune | refaire, en trois leçons |
-| 10. François | doctrine sociale, texte | la terre et les pauvres, un même cri | quatre textes ; les quatre principes en tableau, la parabole en une phrase | refaire, en trois leçons |
-| 11. Léon XIV, lire ces textes | doctrine sociale, méthode | ce qui demeure et ce qui passe | six sujets, de Babel au *Compendium* | refaire, en trois leçons |
+| 2. 1881-1901, le pouvoir et la liberté | doctrine sociale | l'autorité vient de Dieu, l'homme désigne celui qui l'exerce | quatre encycliques résumées par leurs conclusions | refaire, une leçon, chaque question avec son image |
+| 3. 1931-1937, l'argent et l'État tout-puissants | doctrine sociale, histoire | l'argent, puis l'État, veulent tout | la crise de 1929 et les trois régimes dans la même leçon ; la justice sociale définie avant tout cas | refaire, en deux leçons |
+| 4. 1939-1958, la famille humaine et l'État | doctrine sociale | une loi au-dessus de l'État | la destination des biens et les migrants arrivaient au milieu des messages de guerre | refaire, en deux leçons |
+| 5. 1961-1965, l'Église dans le monde de ce temps | doctrine sociale | la personne, but des institutions | deux textes et six sujets ; la méthode énoncée sans être suivie | refaire, en deux leçons |
+| 6. 1963-1965, sur quoi bâtir la paix | doctrine sociale | la paix, œuvre de la justice | *Pacem in terris* résumé, la guerre et l'ONU en listes | refaire, en deux leçons |
+| 7. 1961-1986, les peuples pauvres et leur libération | doctrine sociale | tout l'homme et tous les hommes | développement, idéologies et théologie de la libération à la suite | refaire, en deux leçons |
+| 8. 1981-1987, le travail et la solidarité | doctrine sociale | le travail pour l'homme | deux encycliques sans autre lien que leur auteur ; les structures de péché affirmées sans montrer comment elles naissent | refaire, en deux leçons |
+| 9. 1991-2009, la liberté, le marché et l'amour | doctrine sociale | des règles, une vérité, de l'amour | trois encycliques et neuf idées, souvent une phrase chacune | refaire, en trois leçons |
+| 10. 2013-2023, les pauvres, la terre et le frère | doctrine sociale, texte | la terre et les pauvres, un même cri | quatre textes ; les quatre principes en tableau, la parabole en une phrase | refaire, en trois leçons |
+| 11. Aujourd'hui, lire ces textes | doctrine sociale, méthode | ce qui demeure et ce qui passe | six sujets, de Babel au *Compendium* | refaire, en trois leçons |
 
 ## Fait
 | Leçon | Ce qui est montré | Reprend l'ancienne |
@@ -43,7 +43,7 @@
 | 23. Ce qui demeure et ce qui passe | un lecteur gêné devant une page de 1891 | 11 |
 | 24. À qui de jouer ? | l'infirmière au conseil municipal, la boulangère | 11 |
 
-Introduction et numéros du bilan refaits. Quinze des seize corrections de l'ancrage visent des passages réécrits ; leur contenu est repris (le sens de l'Est et de l'Ouest, le mur, les veuves, l'auberge, le grand imam, le lien avec l'Incarnation, la traductrice du bilan).
+Introduction et numéros du bilan refaits. Les corrections de l'ancrage visaient des passages aujourd'hui réécrits ; leur contenu est repris (le sens de l'Est et de l'Ouest, le mur, les veuves, l'auberge, le grand imam, le lien avec l'Incarnation, la traductrice du bilan).
 
 ## Laissé au cours complet
 - L'Union de Fribourg en détail, Léon Harmel, les degrés du libéralisme, le contrat social, le toast d'Alger : l'histoire autour de Léon XIII, que la réponse ne demande pas.
@@ -56,11 +56,11 @@ Introduction et numéros du bilan refaits. Quinze des seize corrections de l'anc
 - L'histoire du *Compendium* après Van Thuân, son plan détaillé, le DOCAT ; le degré des doctrines définitives (l'euthanasie) : la leçon garde la foi et l'assentiment religieux.
 
 ## Longueurs
-11 leçons → 24. Corps : 16 759 → LONGUEUR mots (× RATIO). Leçons de 860 à 1 900 mots.
+11 leçons → 24. Corps : 16 759 → 29 506 mots (× 1,76). Leçons de 860 à 1 900 mots.
 
 ## À relire de près
 - Cas imaginés, annoncés ou évidents : le mineur, la veuve, l'homme du chalet, l'éleveur, la rue et le passant, la maire, l'infirmière, la boulangère (cours 10), la ville où tout se paie, les deux chefs. Aucun n'est attribué à un pape.
-- Leçon 11 : la seconde condition citée du *Catéchisme* 2309 (des maux plus graves) n'est pas dans le cours 92 ; elle est écrite de mémoire du *Catéchisme*, à confirmer sur le texte.
+- Leçon 11 : la seconde condition citée du *Catéchisme* 2309 (des maux plus graves) n'est pas dans le cours 92 ; elle est donnée dans un autre cours du parcours (cours/106/14.txt).
 - Leçon 24 : la formule du progrès social depuis 1840 (retraite, travail des enfants, syndicat) est de moi ; les syndicats de 1884 sont dans la leçon 1.
 - Leçon 22 : les traductions des titres *Magnifica humanitas* (« la magnifique humanité ») et *Dilexi te* (« je t'ai aimé ») sont de moi, le cours ne les donne pas ; de même, dans l'encyclique, « des gens trient des images et des textes » explique le « travail invisible » dont parle le cours.
 - Points délicats : « guerre juste » et légitime défense (11), jugement sur la peine de mort de 2018 (24), travail des femmes (2 et 23), origine humaine du réchauffement et degré d'adhésion (20), silence de Pie XII (6).
