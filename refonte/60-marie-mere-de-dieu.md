@@ -52,3 +52,47 @@ Corps : 13 402 mots avant, environ 21 180 après (x 1,58). Leçons : 11 avant, 1
 
 ## Erreurs trouvées
 Aucune nouvelle dans les parties lues des cours et du diagramme. Celles de `erreurs-60-marie-mere-de-dieu.md` (la date de 734, « dans le Nouveau Testament ») paraissent déjà corrigées dans les textes actuels.
+
+## Relecture
+**Jugement.** Un débutant peut redire chaque leçon. La plus chargée est la 2 (quatre annonces différentes : le serpent, Achaz, la fille de Sion, Judith et Esther) : chacune se redit, l'ensemble demande un effort. La 14, réunie, est la plus longue (environ 2 000 mots), mais elle suit une seule question. La 10 demande de retenir une suite d'événements ; la frise l'y aide.
+
+**Découpage : 16 leçons deviennent 15.** Les deux leçons sur les « frères de Jésus » portaient une seule question (Marie a-t-elle eu d'autres enfants ? sinon, qui étaient-ils ?) et se répétaient. Elles forment la leçon 14 : les textes, le mot « frère », les deux indices, « premier-né » et « jusqu'à ce que », les trois réponses, la limite de la foi. Deux exercices réunis en un. Un héritage partagé devient la leçon 15 ; introduction, prérequis et bilan suivent. La numérotation des parties « Fait » et « À relire de près » plus haut est celle d'avant cette réunion. La leçon 8, courte, reste seule : sa question (la Femme de l'Apocalypse) n'est pas celle de la 7.
+
+**Ma redite, leçon par leçon**
+1. Marie est une jeune Juive de Nazareth, mère de Jésus, que la Bible montre aux moments décisifs. Joachim et Anne viennent d'un récit du IIe siècle. On demande donc à chaque affirmation d'où elle vient et ce qu'elle vaut.
+2. Dieu annonce qu'un fils de la femme écrasera le serpent ; Isaïe promet une vierge qui enfante. Jérusalem est appelée à la joie comme une femme, Judith et Esther sauvent leur peuple. Une fois Jésus venu, l'Église y reconnaît sa mère, sans en faire des preuves.
+3. L'ange annonce un fils à Zacharie, qui doute et devient muet, puis à Marie, qui croit et demande comment. L'enfant sera le roi promis et le Fils de Dieu, conçu par l'Esprit Saint. Elle dit oui.
+4. Dieu a voulu attendre la réponse libre de Marie. La grâce la rendait capable de se donner entière. Elle répond pour tous, là où Ève s'était méfiée, et sans savoir la suite, comme Abraham.
+5. Élisabeth reconnaît la mère de son Seigneur et la dit heureuse d'avoir cru. Marie est comme l'arche devant laquelle David dansait. Elle chante, avec les mots d'Anne, le Dieu qui élève les humbles.
+6. Un roi promis naît dans une mangeoire, Siméon annonce une épée, Jésus à douze ans dit une parole que ses parents ne comprennent pas. Marie garde tout dans son cœur. Ne pas comprendre n'est pas douter.
+7. À Cana, Marie dit ce qui manque et Jésus parle de son heure. Il dit heureux ceux qui gardent la parole, et elle est la première. À la croix, il la donne pour mère au disciple, et à tous.
+8. Marie prie avec les Apôtres avant la Pentecôte. L'Apocalypse montre une Femme qui enfante le Messie devant le Dragon. C'est le peuple de Dieu, et c'est Marie, en qui ce peuple a enfanté son Sauveur.
+9. Une mère enfante quelqu'un. Celui que Marie a mis au monde est le Fils de Dieu en personne. Elle est donc Mère de Dieu, sans lui avoir donné sa divinité.
+10. Nestorius refuse le titre pour mettre Dieu à l'abri. Cyrille demande qui est né de Marie. Éphèse, en 431, lui donne raison, et la paix se fait en 433 ; la déesse Artémis n'y est pour rien.
+11. Marie a donné au Fils de Dieu son humanité, après l'avoir accueilli par la foi. Ses autres grâces préparent cette maternité, la signifient ou la suivent. On l'honore, on n'adore que Dieu.
+12. Marie est restée vierge avant, pendant et après la naissance. L'Évangile dit le premier moment, la Tradition les deux autres. Ceux qui l'ont contesté défendaient la vraie naissance de Jésus ou le mariage, et l'Église tient tout ensemble.
+13. Joseph prend Marie chez lui et donne son nom à l'enfant : il est vraiment époux, et père selon la Loi. La virginité de Marie est le signe que Jésus vient de Dieu seul, et d'une vie toute donnée. Elle ne juge pas les couples.
+14. L'Évangile nomme quatre frères de Jésus, jamais fils de Marie, et le mot est large. Deux d'entre eux ont sans doute une autre mère. Fils de Joseph ou cousins, c'est libre ; enfants de Marie, c'est contraire à la foi.
+15. Les orthodoxes et les premiers réformateurs tenaient Marie pour Mère de Dieu et toujours vierge. L'accord s'est perdu ensuite avec beaucoup de protestants. La question est celle de la Tradition.
+
+**Ce qui m'avait arrêté, et la correction**
+- Leçon 3 : la foule qui prie est dehors, le tableau la mettait devant l'autel. « Il ne sera pas un roi que Dieu adopte, puisque sa vie vient de Dieu » n'expliquait rien : récrit.
+- Leçon 4 : « ni les soupçons » n'avait pas été annoncé : on dit lesquels.
+- Leçon 5 : un homme touchait l'arche et mourait sans raison. La raison y est (nul ne devait la toucher, Nombres 4:15 ; les bœufs font un faux pas, 2 Samuel 6:6-7).
+- Leçon 7 : la scène commençait chez Marc et la réponse était celle de Luc, sans le dire ; « dans cet évangile » devenait obscur.
+- Leçon 9 : « sauvée comme il nous sauve » contredisait la leçon 11 (préservée, et non relevée). Devenu « sauvée, elle aussi, par son Fils ».
+- Leçon 11 : « d'où tout le reste est venu » allait contre l'encadré (on ne déduit pas ces vérités). Devenu « à laquelle tout le reste se rattache ».
+- Leçon 12 : le concile de 553 « qui réunissait l'Orient et l'Occident » : inexact ; les deux l'ont reçu (diagramme). « On n'invente guère une croyance dont tout le monde rit » dépassait la source ; remplacé par ce que dit le cours : cette foi ne venait pas des croyances d'alentour.
+- Leçon 13 : le lien entre la conception de Jésus et le baptême était obscur : récrit.
+- Leçon 14 : la difficulté tirée d'Hégésippe (« frère » pour Jacques, « cousin » pour un autre fils de Clopas) est gardée, parce que le diagramme la montre, mais ramenée à une phrase.
+
+**Points « À relire de près », tranchés**
+- Contrôlés dans les cours et justes : saint Bernard, Grégoire de Nysse, Irénée, le prêtre de 428, les soixante-huit évêques, juillet 431, l'emploi du titre au début des années 320, Grégoire de Nazianze, l'« enfant de deux ou trois mois », saint Épiphane, l'épitaphe d'Arsinoé, Flavius Josèphe, Luther (1521), Zwingli (1522), Calvin, la Formule de Concorde, la déclaration de 1994.
+- Les récits bibliques des leçons 3, 5, 6, 7, 8, 13 et 14 ont été comparés à la Chérubin sur leurs versets principaux.
+- Cas imaginés : gardés, tous reconnaissables comme tels. Le récit de la Passion (7) et de la Pentecôte (8) : gardés, conformes aux évangiles et aux Actes.
+- Doctrine : liberté sous la grâce, rachat par avance, absence de péché, virginité dans la naissance, « dogme » pour la virginité perpétuelle avec sa précision, vie consacrée et mariage : justes, avec leurs conditions. « Mère dans l'ordre de la grâce » : court, mais exact.
+- Longueur : 1,58 fois l'ancienne ; rien d'important ne manque, je n'ai pas allongé.
+
+**Limites de cette relecture.** Les cinq cours n'ont pas été relus en entier : j'y ai cherché chaque fait nouveau que je voulais contrôler. L'ancienne version (les parties, sans les exercices) et le diagramme ont été comparés à la nouvelle.
+
+Aucune erreur trouvée dans les cours ni dans le diagramme. Humaniser passée sur l'ensemble : très peu de retouches.

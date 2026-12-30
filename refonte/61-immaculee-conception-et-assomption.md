@@ -46,3 +46,50 @@ Corps : 8 947 mots avant, 15 007 après (x 1,68). Leçons : 8 avant, 11 après. 
 
 ## Erreurs trouvées
 Aucune, dans les leçons des cours que j'ai lues et dans le diagramme. Leçons des cours non lues : 61/01 leçons 5 et 6, 61/05 leçon 6, 61/06 leçons 1, 4, 5 et 6. Lues sans leur toute fin (sortie coupée) : 61/02 leçon 2, 61/03 leçons 4 et 10, 61/04 leçon 9, 61/06 leçon 3 ; et sans leurs questions « Vérifiez » : la plupart des cours 61/05 et 61/06.
+
+## Relecture
+
+### Ce que je redis de chaque leçon, sans la regarder
+1. La nouvelle Ève. Ève croit le serpent, désobéit et perd l'amitié de Dieu ; Marie croit l'ange et consent à devenir la mère du Fils de Dieu. Paul avait comparé Adam et le Christ ; Justin et Irénée comparent les deux femmes, et Irénée dit que Marie défait le nœud. Elle est « cause du salut » parce qu'elle a accueilli celui qui sauve, lui seul.
+2. La mère des vivants. Le Fils de Dieu naît d'une femme pour être vraiment de notre famille : sa victoire est alors la nôtre. « La vie par Marie » veut dire que le Christ est venu par elle. À Cana et à la croix, il l'appelle « Femme » et lui confie le disciple : elle est mère de ceux qui vivent de lui.
+3. L'Immaculée Conception. Elle parle de Marie, et non de Jésus. Le péché originel est l'amitié de Dieu perdue, que personne ne peut plus transmettre ; Marie en a été gardée dès son premier instant. Le Christ l'a sauvée en la retenant au bord du ravin, par la croix à venir.
+4. Ce que Marie a reçu. Dieu prépare ceux qu'il choisit, et cela convenait sans être obligé. Marie a la grâce du baptême, mais sans avoir jamais été sans elle, à la différence du baptisé et de Jean le Baptiste. Elle a souffert, cru et cherché comme nous.
+5. Où la Bible le dit-elle ? Nulle part en toutes lettres ; mais l'ange la nomme « comblée de grâce », et Dieu met une hostilité entière entre la femme et le serpent. Aux protestants : tous ont besoin de la grâce, elle aussi. Le vrai désaccord porte sur l'Écriture seule, ou avec la Tradition.
+6. Des saints qui disaient non. Une fête venue d'Orient oblige l'Occident à se demander si Marie était sainte dès sa conception. Bernard pense à l'union des parents ; Thomas craint que le Christ ne soit plus le Sauveur de tous. Duns Scot répond que garder quelqu'un du mal est la meilleure façon de le sauver.
+7. Le 8 décembre 1854. Deux siècles de querelle, des papes qui calment, Pie IX qui interroge les évêques puis définit. Définir, c'est déclarer révélé ce que l'Église portait déjà. Les orthodoxes refusent, pour l'héritage d'Adam et pour le pouvoir du pape ; Lourdes vient après et ne fonde rien.
+8. Sans péché, toute sa vie. C'est un second don, distinct du premier, puisque Ève est tombée. Elle était libre, car être libre est vouloir le bien soi-même. Au Temple, elle ne comprend pas son fils, et elle garde sa parole : ce n'est pas un péché.
+9. Le chemin d'une croyante. Elle a cru l'ange, puis vingt ans de vie ordinaire, puis la croix ; le samedi, l'Église la voit espérer encore. Elle a aimé jusqu'à consentir à l'offrande de son fils, et son humilité dit la vérité sur ce qu'elle a reçu. Ses privilèges ne s'imitent pas, sa foi oui.
+10. L'Assomption. Les saints voient Dieu mais attendent leur corps ; Marie n'attend plus. Pie XII l'a défini en 1950, sans dire si elle est morte. Ce qu'elle a reçu, tous les sauvés le recevront.
+11. D'où vient cette foi. Personne ne connaît la fin de Marie, les récits qui la racontent sont des légendes. La foi paraît dans une fête, à Jérusalem ; toute l'Église la partage, l'Esprit Saint garde cet accord de l'erreur, et la raison seule n'aurait pu l'inventer. Quatre raisons l'éclairent.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Introduction et leçon 3 : « révélées par Dieu » n'était pas expliqué. Dit en mots simples.
+- Leçon 1 : « comblée de grâce », « péché » et « le Saint-Siège » arrivaient sans un mot d'explication. Ajouté.
+- Leçon 2 : « le premier de ses signes » et « Lumen gentium » n'étaient pas présentés. Ajouté.
+- Leçon 3 : « dans la première… dans la seconde » se lisait à l'envers (la conception virginale venait d'être nommée en premier) : les deux noms sont remis. Le Catéchisme est présenté ici, où il est cité pour la première fois, et non plus en leçon 7. Abraham est présenté ; Moïse passe en leçon 5, où l'on en a besoin.
+- Leçon 4 : « Elle n'en savait rien » ne vient d'aucun cours. Retiré. Jean le Baptiste : la promesse de l'ange (Luc 1:15), que donne le diagramme et sur laquelle s'appuie la tradition, manquait. Ajoutée.
+- Leçon 5 : le Temple, la Loi de Moïse et la circoncision étaient supposés connus. Expliqués. Une nuance de l'ancienne version était perdue : l'étude de la langue et de l'histoire ne suffit pas à tirer le dogme de ces textes. Remise.
+- Leçon 6 : « les savants en ont privés » les gens simples, sans que l'on sache quand ni comment. La suppression après la conquête normande est racontée (cours 61/03, leçon 2). « Il se dit proche des gens simples » dépassait le cours : « il prend le parti des gens simples ». « Sanctifiée » expliqué.
+- Leçon 7 : la « médaille miraculeuse » est présentée ; « en communion » devient « unies à Rome ».
+- Leçon 8 : le paragraphe sur Origène et Chrysostome disait que Marie « avait vacillé », sans relier ce doute à l'épée de Siméon, et ne répondait que trois phrases plus loin. Deux paragraphes, chacun avec sa réponse.
+- Leçon 9 : « une promesse, que rien autour d'elle ne confirmait » était faux à cet endroit, puisque Marie vient de voir le signe donné par l'ange, Élisabeth enceinte. Corrigé. « La charité dit ce qu'elle a eu » arrivait avant que le mot soit expliqué, et contredisait la leçon 4, où les privilèges sont aussi une présence. Récrit.
+- Leçon 10 : la guerre est nommée.
+- Leçon 11 : les demandes arrivaient « après la définition de 1854 » ; elles vont de 1849 à 1940 (cours 61/05, diagramme). Corrigé. « Il ne prétend pas l'avoir appris d'un témoin » (Jean Damascène) était imprudent, sa deuxième homélie portant un récit de ce genre, sans doute ajouté après lui (cours 61/06, leçon 7). Retiré.
+
+### Points « À relire de près », tranchés
+- Images du professeur (duel, maison perdue, voisin veuf, homme honnête, tableau prêté…) : gardées. Aucune ne passe pour un fait, et la limite de la maison perdue est dite.
+- Péché originel dit comme un manque : juste, puisque la leçon 3 ajoute la nature affaiblie et l'emprise de l'ennemi.
+- Dates de Vatican II (1962-1965) et fondation des franciscains au début du treizième siècle : exactes ; connues, non recherchées dans une source.
+- « L'Écriture est la seule règle sûre » pour la plupart des protestants : bon résumé.
+
+### Le découpage
+Onze leçons, gardées. J'ai pesé la réunion des leçons 1 et 2, puis 3 et 4 : elles font de 1 100 à 1 500 mots et chacune répond à une vraie question ; réunies, elles seraient les plus longues et les plus chargées. Le sommaire va du deuxième siècle à la gloire de Marie sans retour en arrière.
+
+### Contrôles
+Lus en entier : la nouvelle version, l'ancienne et `ancrage/`. Le diagramme a été lu par morceaux dont deux ont été coupés à l'affichage : ses lignes 113 à 130 et 225 à 260 ne sont pas relues. Les cours ont été consultés par recherche sur les faits nouveaux, et non lus en entier. Versets : `verifier.py`. Humaniser passée : peu de retouches, la prose se tenait.
+
+### Erreurs dans les cours ou le diagramme
+Aucune trouvée dans ce que j'ai lu.
+
+### Jugement
+Un débutant peut redire chaque leçon. Les plus exigeantes sont la 7, qui enchaîne la querelle, l'infaillibilité, les orthodoxes et Lourdes, et la 11, dont le raisonnement en trois pas demande une lecture lente. Elles se suivent toutes deux.
