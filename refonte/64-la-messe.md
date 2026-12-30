@@ -103,14 +103,14 @@ Aucune dans les cours lus ni dans le diagramme.
 
 ### Points « À relire de près », tranchés
 - Points non lus par l'auteur : les faits nouveaux et les passages délicats ont été contrôlés par recherche dans les cours 64 et 84, sans relire ces cours en entier. Un seul écart, la mort des martyrs d'Abitène.
-- « C'est notre loi » : confirmé, Jean-Paul II, <i>Dies Domini</i> 46. « Sous peine de mort », quarante-neuf : confirmé, Benoît XVI, homélie de Bari, 29 mai 2005.
+- « C'est notre loi » : confirmé, Jean-Paul II, Dies Domini 46. « Sous peine de mort », quarante-neuf : confirmé, Benoît XVI, homélie de Bari, 29 mai 2005.
 - Cas imaginés : tous annoncés. Comparaisons : gardées, chacune sert l'idée qu'elle suit.
 - Doctrine : dimanche, transsubstantiation, épiclèse, mémorial, purgatoire, conditions pour communier, ordination, « différence essentielle » : justes, avec leurs conditions. Le raisonnement de Luther répond aux cours 64/01 (l. 1148) et 64/04 (l. 978).
 - 1988 et 2026 : conformes au cours 64/10 (l. 763 à 799) ; non vérifiés ailleurs.
 - Éphésiens écrite de prison : l'auteur s'y dit prisonnier dans la lecture de ce dimanche. Corinthe : la scène est celle du cours 64/01 (l. 262).
 
 ### Découpage et mesure
-Seize leçons gardées. Aucune paire voisine ne porte une seule question ; les réunir ferait des leçons de 2 300 mots et plus. L'introduction les groupe, et le chemin se voit. Longueur : environ × 1,54, suffisante, rien d'important n'est perdu.
+Seize leçons gardées. Aucune paire voisine ne porte une seule question ; les réunir ferait des leçons de 2 300 mots et plus. L'introduction les groupe, et le chemin se voit. Longueur : × 1,53, suffisante, rien d'important n'est perdu.
 
 ### Jugement
 Un débutant peut redire chaque leçon. Les plus exigeantes restent la 7 (ce qui change et ce qui demeure) et la 8 (comment un acte passé est présent), à cause du sujet ; le chemin y est complet. La 3 est la plus longue et porte beaucoup de rites, mais elle suit l'ordre de la scène. La 12 est dense à l'endroit des ministères et de l'ordination des femmes. La 16 demande d'avoir bien lu la 14 et la 15.

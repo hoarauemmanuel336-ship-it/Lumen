@@ -53,3 +53,48 @@ Corps des leçons : 16 466 mots avant (13 leçons), 23 216 après (15 leçons), 
 
 ## Erreurs trouvées
 Aucune dans les leçons du cours que j'ai lues, ni dans le diagramme.
+
+## Relecture
+
+### Redite de chaque leçon
+1. Une malade touche le manteau de Jésus et une force sort de lui ; un sourd, un paralysé : un geste, et une parole qui dit ce que le geste fait. Depuis l'Ascension, ce qui se voyait en lui est passé dans ses sacrements, et leur force vient de sa mort et de sa résurrection. « Mystère » dit ce que Dieu donne, « sacrement » que l'on s'engage.
+2. Jeanne naît, grandit, se nourrit, tombe, guérit, se marie, meurt : un sacrement chaque fois. Tous donnent la vie de Dieu, chacun avec son aide, et l'un ne remplace pas l'autre. Tous mènent à l'eucharistie, où le Christ est là lui-même ; le plus nécessaire est le baptême.
+3. Le passant voit de l'eau, la grand-mère une naissance. La parole fait de l'eau un sacrement, et ce signe agit comme le « oui » des époux, non comme un panneau : Saul devait être lavé par l'eau. D'où la définition du Catéchisme.
+4. Pierre et Jean vont en Samarie donner un geste qu'ils tenaient du Christ, car Dieu seul peut attacher sa vie à un signe. L'Évangile ne dit pas tout, et l'Église dit ce qui est défini, certain ou libre. On ne se baptise pas seul : l'Église est l'intendante.
+5. On faisait les sept gestes sans les compter ; Pierre Lombard réserve le mot à ceux qui donnent la grâce. Luther demande que tout soit dans la Bible et en garde deux ; Trente répond avec les textes et la pratique des Apôtres. Le patriarche de Constantinople, brouillé avec Rome, en compte sept aussi.
+6. Une chose ou un geste, et des paroles qui en fixent le sens, faits par la même personne en une seule action. L'Église change la langue et les cérémonies, pas ce que le Christ a établi : pas de messe avec du riz.
+7. L'acteur ne baptise pas, l'infirmière musulmane si : il faut vouloir faire ce que fait l'Église. Le prêtre prête sa voix au Christ. Valide : cela a eu lieu ; licite : c'était permis.
+8. Les donatistes refusaient les sacrements des traîtres. Augustin : c'est le Christ qui baptise, même par Judas. Un ministre indigne donne le sacrement, un incapable non ; de là viennent le regard de l'Église sur les autres chrétiens, et la gravité de la faute, qui reste entière.
+9. Une plume n'écrit que dans une main ; Dieu se sert de l'eau de même. Le sacrement agit « par l'œuvre accomplie », pas seulement en réveillant la foi. Ne rien sentir ne veut rien dire.
+10. Samuel croit, Bruno non : tous deux sont baptisés, un seul reçoit la grâce. Il faut vouloir, croire, se repentir ; un refus ferme la porte, une distraction non. Comme la veuve, on peut apporter plus de vases.
+11. Le déserteur garde sa marque. Trois sacrements marquent pour toujours, parce qu'ils donnent une place dans le culte du Christ, comme un nom dans une famille. Celui qui revient n'est pas rebaptisé.
+12. Le rite passe, la marque reste, la grâce peut manquer. Bruno se convertit : la vanne s'ouvre, on ne recommence rien. Dans le doute sérieux, on baptise sous condition.
+13. La foi mène à l'eau, comme l'Éthiopien. Le baptême est le bateau, d'autres choses sont le gilet ; tous les sacrements ne sont pas nécessaires à chacun.
+14. Leïla meurt avant son baptême : Dieu a lié le salut au baptême sans être lié lui-même, et le désir a suffi. Pour les enfants, l'Église espère sans prétendre savoir. Corneille montre que le désir conduit encore à l'eau.
+15. Dieu n'était pas obligé, mais c'était sage : l'homme a un corps, il est blessé, il vit de gestes. Les sacrements vont de la Pentecôte au retour du Christ, puis on verra face à face.
+
+### Ce qui m'avait arrêté, et ce que j'ai corrigé
+- Leçon 2 : le mari s'appelait Paul, et saint Paul parlait dans la phrase suivante : il s'appelle Antoine. Saint Pierre est présenté. « Pas égaux » avait perdu son degré d'autorité (Trente, canon 3) : « l'Église a défini ». La « grâce sanctifiante », que montre le diagramme, manquait : elle est dite et expliquée avec la vie de Jeanne.
+- Leçon 4 : « on ne donne que ce que l'on a » était l'argument même des donatistes et de Cyprien, réfuté à la leçon 8 : phrase refaite.
+- Leçon 5 : la lettre au patriarche n'est pas venue « quelques années » après 1547, mais une trentaine (1574-1576). Zwingli ne « suit » pas Luther. Éphèse situé. « Cette parole » renvoyait à un verset que la leçon ne cite pas.
+- Leçon 6 : on pouvait croire que les baptêmes « au nom du Créateur » étaient donnés partout dans l'Église : « dans certaines communautés » (cours 67/04, ligne 466). Une phrase sur Paul VI et la confirmation, d'après le diagramme.
+- Leçon 7 : Paul « se moque » de ses partisans : plus que le texte ; « reprend ».
+- Leçon 8 : la phrase qui passait d'Augustin à Vatican II était embrouillée, et oubliait que, pour lui, le fruit venait au retour dans l'Église. L'exercice prêtait une « messe » à une luthérienne.
+- Leçon 12 : la Samarie était présentée comme si la leçon 4 ne l'avait pas racontée : rappel bref. L'essentiel parlait de la confirmation et de l'ordre sous condition, que la leçon n'avait pas dits : ajouté.
+- Leçon 13 : manquer la messe « par mépris » restreignait trop la faute grave : « délibérément, sans raison sérieuse » (<i>Catéchisme</i>, n. 2181).
+- Leçon 14 : « on pense que » devient « on peut penser que » (n. 1260 : une supposition permise).
+- Leçon 15 : deux Thomas sans le dire ; pourquoi l'homme n'avait pas besoin de sacrements avant le péché, alors qu'il avait déjà un corps, était un maillon perdu ; « habits de fête » n'est pas dans 2 Rois 5:5.
+- Bilan : la leçon 2, où la grâce est expliquée, ajoutée au premier exercice.
+- Skill humaniser passée sur l'ensemble : quelques suites de phrases courtes liées (leçons 7, 8, 10, 11, 14), deux annonces inutiles et une chute retirées.
+
+### Découpage et mesure
+Quinze leçons gardées. J'ai pesé la réunion de la 13 et de la 14 : elles portent deux vraies questions (de quoi a-t-on besoin ; qu'arrive-t-il à qui ne peut pas recevoir), et ensemble elles feraient la plus longue leçon, d'un bon tiers au-dessus des autres. Le sommaire se lit en quatre temps, que l'introduction annonce. Longueur × 1,42 : l'ancienne était déjà longue, et je n'ai pas trouvé de manque qui demande davantage.
+
+### « À relire de près », tranché
+Cas imaginés : annoncés ou reconnaissables, ils aident. Images : la source et l'écriteau, les deux voisins, le barrage sont aussi dans le cours ou l'ancienne version. Institution (4), ordination des hommes (6), autres chrétiens (8), trois explications (9), reviviscence (12), Jean 6:53 (13), désir et enfants (14) : conformes au cours, avec leur degré d'autorité. L'infirmière musulmane : cours 67/05, ligne 361. L'Éthiopien, Simon, Corneille, Saul, Naaman, la veuve : relus dans la Chérubin.
+
+### Erreurs dans le cours ou le diagramme
+Aucune trouvée. Je n'ai pas relu les cours en entier : j'y ai cherché les passages qui portent les faits nouveaux.
+
+### Jugement
+Un débutant peut redire chaque leçon. Deux demandent plus d'attention : la 9, qui fait suivre l'instrument, la formule latine, les réformateurs et les trois explications ; la 10, la plus longue, qui aligne trois dispositions, deux familles de sacrements et l'obstacle, tenues ensemble par Samuel et Bruno. Dans la 11, la « place dans le culte » reste l'idée la plus abstraite, malgré l'image du nom et du repas.
