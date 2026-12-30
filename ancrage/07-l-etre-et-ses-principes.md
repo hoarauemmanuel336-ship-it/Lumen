@@ -89,3 +89,10 @@ Source : cours 07/09, l'un et la multitude (« un » dit l'essence, « trois » 
 
 ## Erreurs trouvées dans les cours
 Aucune.
+
+## Relecture
+Les 6 corrections ont été relues dans leur leçon entière, avec les cours ; les deux encadrés déplacés sont mieux à leur nouvelle place ; aucune ligne DOUTE à trancher. Quatre passages retouchés :
+- Leçon 4, exemple des sacrements : « La matière du sacrement est une chose comme l'eau » s'entendait de tous les sacrements, alors que les actes du pénitent n'en sont que « comme la matière » et que le concile de Florence n'en nomme pas pour le mariage (cours 07/03) ; la phrase ne parle plus que du baptême.
+- Leçon 10, Darwin : il manquait que les différences se transmettent, sans quoi la sélection n'explique rien (cours 07/08 : « des variations héréditaires ») ; ajouté. « Elle évite de supposer » devient « qui dispense de supposer ».
+- Leçon 10, corrigé « Trouver le responsable » : dans « Si quelqu'un lui a mis les clés…, il n'a pas conduit », « il » pouvait désigner le conducteur ; phrase remise au conditionnel, avec un seul sujet.
+- Leçon 1, encadré du gland : la dernière phrase répond maintenant à l'idée fausse (« Or le gland a seulement la capacité… : il n'en est pas encore un »).

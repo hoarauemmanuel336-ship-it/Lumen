@@ -57,3 +57,10 @@ CORRECTIONS : 6
 
 ## Erreurs trouvées dans les cours
 Aucune nouvelle. Celles déjà relevées sont dans `erreurs-05-les-symboles-de-foi.md`.
+
+## Relecture
+- Leçon 4, encadré « Attention » : « ont ensuite accusé » devient « Pendant des siècles, des prédicateurs chrétiens ont accusé », selon le cours, et la phrase est coupée en deux. La source est le cours 104/01 (l. 19 et 33), et non 04/01 comme l'écrit le compte rendu.
+- Leçon 6, partie 3 : « pour qu'il s'impose » devient « pour que le mot s'impose », car « il » désignait désormais Athanase ; le paragraphe, devenu trop long, est coupé à « Les amis d'Arius ».
+- Leçon 6, encadré « Attention » : « disait seulement le Fils « semblable » » devient « disait seulement que le Fils est « semblable » », plus clair.
+- Leçon 12, partie 4 : la phrase sur le père de l'enfant malade est allégée.
+- Leçon 1 (Tradition) et leçon 8 (rite byzantin) : rien à corriger.

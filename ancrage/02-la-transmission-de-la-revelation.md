@@ -104,3 +104,10 @@ Aucune relevée dans les passages consultés (les cours ont été cherchés poin
 
 ## Laissé tel quel, hors des blocs à contrôler
 Leçon 4, « Penser la foi » : le texte suivi nomme l'Immaculée Conception (1854) sans l'expliquer ; elle l'est à la leçon 7.
+
+## Relecture
+Les quatorze corrections ont été lues dans leur leçon ; faits et versets contrôlés dans les cours et dans la Chérubin, humaniser passée sur les lignes nouvelles.
+- Leçon 5, repère 1546 : « tiennent l'Écriture seule pour la règle de la foi » devient « tiennent l'Écriture pour la seule règle infaillible de la foi ». La leçon 10 définit ainsi le principe et précise que les Réformateurs recevaient les Credo et les Pères comme autorités secondes.
+- Leçon 4, dévotion : dans « Ce qu'elle prie », « elle » ne renvoyait plus à rien de clair après l'ajout sur le chapelet, et la suite ne vaut que pour le rosaire. Devient « Ce que l'on médite dans le rosaire ».
+- Leçon 4, « Penser la foi » : l'Immaculée Conception, laissée sans explication dans le compte rendu, est présentée en une phrase (Marie préservée du péché originel, venu de la faute d'Adam, dès le premier instant de son existence). Source : leçon 7 et cours 02/02.
+- Leçon 10, exemple des deux amis : la définition d'« évangélique » coupait le sujet de son verbe ; phrase scindée en deux, même contenu.

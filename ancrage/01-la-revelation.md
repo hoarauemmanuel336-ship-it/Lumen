@@ -123,3 +123,8 @@ Source : cours 01/08
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (recherches ciblées, cours non relus en entier).
+
+## Relecture
+Les douze corrections ont été lues dans leur leçon ; faits et versets contrôlés dans les cours et dans la Chérubin, humaniser passée sur les lignes nouvelles.
+- Leçon 7, « Un message reçu après les Apôtres » : « au Portugal » retiré, parce que le repère « 1917, Fatima, au Portugal » le dit quelques lignes plus bas. Texte : « Le message de Fatima appelle à la conversion et à la prière, et il a fait le tour du monde ».
+- Le reste : rien à corriger. La source donnée pour 2 Samuel 23:5 est la Chérubin seule (le cours 01/04 traite de l'Alliance avec David, sans citer ce verset).

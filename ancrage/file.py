@@ -9,6 +9,11 @@ if a=='prendre':
     if n: d[n]='en cours'
     print(n or 'RIEN')
 if a=='fini': d[sys.argv[2]]='fait'
+if a=='prendre-relire':
+    l=[k for k in d if d[k]=='fait'][:3]
+    for k in l: d[k]='en relecture'
+    print('\n'.join(l) or 'RIEN')
+if a=='relu': d[sys.argv[2]]='relu'
 if a=='rouvrir': d[sys.argv[2]]='ouvert'
 if a=='etat':
     from collections import Counter; print(Counter(d.values())); print([k for k in d if d[k]=='en cours'])

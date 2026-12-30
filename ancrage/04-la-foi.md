@@ -53,3 +53,10 @@ Aucune. Les passages des cours qui portent les faits des encadrés ont été che
 
 ## Laissé tel quel, à signaler
 - Leçon 7, partie « Croire n'est pas être crédule » : le texte suivi cite la parole de Jésus à Thomas sans raconter que Thomas avait refusé de croire à la Résurrection avant d'avoir vu. Aucun encadré ni exercice ne s'appuie dessus, et je n'y ai pas touché.
+
+## Relecture
+- Leçon 3, baptême des petits enfants : « un espoir sérieux qu'ils le fassent » devient « un espoir sérieux qu'il y soit élevé ». La condition porte sur l'éducation catholique de l'enfant (canon 868, cours 04/03, l. 601), et non sur les seuls parents : la nuance avait été perdue.
+- Leçon 4, dogmes : « ceux dont il n'a jamais entendu parler » devient « les dogmes dont… », car la définition ajoutée éloignait le mot repris.
+- Leçon 10, encadré « Attention » : « beaucoup de protestants de ce siècle » devient « du dix-neuvième siècle ». Depuis que le texte nomme la Réforme du seizième siècle, « ce siècle » trompait (cours 04/05, l. 182 et 243).
+- Leçon 13, repère 1623 : l'argument d'Urbain VIII retrouve « nécessairement », que porte le cours (04/08, l. 622), et la phrase est coupée en trois.
+- Leçon 12, Giordano Bruno : rien à corriger.

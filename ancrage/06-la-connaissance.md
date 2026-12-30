@@ -137,3 +137,9 @@ Source : cours 06/01, l. 872-874 ; Jean 2:1-11.
 ## Erreurs trouvées dans les cours
 
 Aucune.
+
+## Relecture
+- Leçon 5, Isaac et Jacob : « Il a les mains couvertes » se lisait d'Isaac, nommé juste avant. Le récit est remis dans l'ordre, avec Jacob pour sujet (cours 06/03, l. 520-522 ; Genèse 27:15-23).
+- Leçon 11, les six jours : « un horaire » devient « une durée exacte », et la géologie « compte l'histoire de la Terre en milliards d'années » : « étudie l'histoire de la Terre » ne disait pas où était le conflit. Le chiffre n'est pas dans le cours ; il est vérifié sur le web (environ 4,5 milliards d'années).
+- Leçon 11, Cana : la phrase est allégée ; elle répétait trois fois « vin » et refaisait la fin de la phrase précédente.
+- Les six autres corrections (roulette, Newman, consécration, homélie, Marie, Paul à Athènes) : rien à corriger.

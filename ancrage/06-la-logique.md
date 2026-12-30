@@ -136,3 +136,9 @@ Source : cours/102/05.txt, ligne 461 ; cours 06/11, ligne 613
 
 ## Erreurs trouvées dans les cours
 Aucune dans les passages consultés (les cours ont été ouverts par recherche, non lus en entier).
+
+## Relecture
+Les 13 corrections ont été relues dans leur leçon entière, avec les cours et la Chérubin ; aucune erreur de fond, aucune ligne DOUTE à trancher. Trois passages retouchés :
+- Leçon 7, carte « Passer entre les cornes » : la question étant devenue indirecte (« s'il faut payer »), « Oui, c'était… ; non, c'était… » n'avait plus d'appui ; devient « Répondre oui, c'était… ; répondre non, c'était… ». Et « choisir entre les deux, et l'on peut » devient « alors que l'on peut », car la fin s'oppose au piège.
+- Leçon 11, « La question piégée » : « la chute de la tour de Siloé » donnait la tour pour connue ; devient « la chute d'une tour, la tour de Siloé ».
+- Leçon 11, corrigé « Reconnaître la faute de pensée » : « que la Terre tourne » pouvait s'entendre de la Terre sur elle-même ; devient « qui défendait l'idée de Copernic », et l'annonce « Il y a eu aussi un conflit grave » est liée au fait qu'elle annonçait (cours 06/11 et 102/05).

@@ -133,3 +133,8 @@ Source : cours 62/08, l. 2 et 94
 ## Erreurs trouvées dans les cours
 
 Aucune erreur relevée. Les cours n'ont été consultés que sur les points vérifiés, pas relus en entier.
+
+## Relecture
+Les onze corrections ont été lues dans leur leçon ; faits contrôlés dans les cours, humaniser passée sur les lignes nouvelles.
+- Leçon 3, exemple de saint Thomas (faute de sens) : « préservée dès le premier instant du péché originel » se lisait comme le premier instant du péché, et « la sainteté dans laquelle tout homme naît » disait l'inverse de la doctrine. Devient : « préservée du péché originel dès le premier instant. Ce péché est l'état dans lequel tout homme naît depuis la faute d'Adam, privé de la sainteté que Dieu avait donnée au premier homme. » Source : cours 03/03, définition du péché originel.
+- Leçon 9, règles que l'Église peut changer : après l'ajout, « Tant qu'elles sont en vigueur » ne renvoyait plus clairement aux règles. Devient « Tant que ces règles sont en vigueur ».

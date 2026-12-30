@@ -96,3 +96,9 @@ Source : cours 08/07, exercice « Le juste milieu mal compris ».
 ## Erreurs trouvées dans les cours
 
 Aucune dans les passages consultés.
+
+## Relecture
+Les 5 corrections ont été relues dans leur leçon entière, avec les cours et la Chérubin ; aucune erreur de fond, aucune ligne DOUTE à trancher. Trois passages retouchés :
+- Leçon 2, corrigé « Lire saint Paul » : la parole à Samuel arrivait sans circonstance, et la phrase suivante répétait le verset ; la circonstance est donnée (1 Samuel 16:6-7), la répétition retirée.
+- Leçon 3, « Se connaître soi-même » : « au verset suivant » renvoyait à un verset non cité ; Jérémie 17:10 est maintenant cité.
+- Leçon 8, « Onze mouvements du cœur » : l'encadré déplacé séparait le tableau de « L'amour vient en premier, et toutes les autres… » ; « De ces onze passions » refait le lien.
