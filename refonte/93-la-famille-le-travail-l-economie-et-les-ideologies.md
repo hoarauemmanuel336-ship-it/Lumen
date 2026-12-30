@@ -56,9 +56,9 @@ Corps : 13145 -> 20031 mots (x 1.52). Leçons : 10 avant, 15 après. C'est moins
 - Leçon 12 : la distinction entre Mirari vos (1832) et la liberté religieuse de 1965.
 - Leçon 13 : le paragraphe sur la propriété est un développement, fait à partir de la formule du cours sur l'État seul propriétaire, seul employeur et seul éducateur.
 - Leçon 15 : la phrase « Au bout de cinquante ans… n'ont peut-être jamais ouvert un livre de Marx » est une supposition, dite comme telle.
-- Cas imaginés, repris du cours : le car scolaire, les deux ouvriers, la mère à mi-temps, le premier salaire, la laiterie, l'association, l'écran.
-- Cas imaginés, ajoutés : les deux communes (1), la grand-mère et la femme qui soigne sa mère (3), le magasin et la semaine de famille (6), le rachat de la boulangerie (8), les deux grèves (13), l'artisan sans facture (9, à comparer au cours).
+- Cas imaginés, repris du cours : le car scolaire, les deux ouvriers, la mère à mi-temps, le premier salaire, la laiterie, l'artisan sans facture, l'association, l'écran.
+- Cas imaginés, ajoutés : les deux communes (1), la grand-mère et la femme qui soigne sa mère (3), le magasin et la semaine de famille (6), le rachat de la boulangerie (8), les deux grèves (13).
 
 ## Erreurs trouvées
 
-Aucune relevée dans le cours ni dans le diagramme.
+Aucune relevée dans les leçons du cours, lues en entier. Le diagramme n'a pas été contrôlé ligne à ligne.
