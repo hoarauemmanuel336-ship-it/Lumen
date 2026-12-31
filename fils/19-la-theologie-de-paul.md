@@ -1,6 +1,6 @@
 # 19 · La théologie de Paul : les fils laissés ouverts
 
-Trois réels, cinq légers, tous réparés. Contrôle passé (corps : 19 184 → 19 294 mots). Sources : cours 19 (`cours/19/*.txt`) et la Chérubin.
+Trois réels, cinq légers, tous réparés. Contrôle passé (corps : 19 184 → 19 295 mots). Sources : cours 19 (`cours/19/*.txt`) et la Chérubin.
 
 ## Fils réels
 
