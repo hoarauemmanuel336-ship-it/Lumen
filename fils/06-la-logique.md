@@ -1,6 +1,6 @@
 # 06 · La logique : les fils laissés ouverts
 
-Quatre fils réels et neuf légers, tous réparés. Sources : cours 06, 07, 25, 26, 42, 83, 102 et 106, et la Chérubin. Contrôle passé.
+Quatre fils réels et dix légers, tous réparés. Sources : cours 06, 07, 25, 26, 42, 83, 102 et 106, et la Chérubin. Contrôle passé.
 
 ## Fils réels
 
@@ -63,8 +63,8 @@ Quatre fils réels et neuf légers, tous réparés. Sources : cours 06, 07, 25, 
 - **Avant** :
   > <p>Les croyants, de leur côté, tombent souvent dans la troisième ligne. « Si Dieu existe, le monde est ordonné. Or le monde est ordonné. Donc Dieu existe. » C'est la rue mouillée. La conclusion est vraie, et ce chemin-là n'y mène pas. Pour qu'il y mène, il faudrait montrer que l'ordre du monde ne peut venir que d'une intelligence, comme on montrerait que seule la pluie a pu mouiller cette rue-là. Saint Thomas s'y emploie dans l'une de ses preuves.</p>
 - **Après** :
-  > <p>Les croyants, de leur côté, tombent souvent dans la troisième ligne. « Si Dieu existe, le monde est ordonné. Or le monde est ordonné. Donc Dieu existe. » C'est la rue mouillée. La conclusion est vraie, et ce chemin-là n'y mène pas. Pour qu'il y mène, il faudrait montrer que l'ordre du monde ne peut venir que d'une intelligence, comme on montrerait que seule la pluie a pu mouiller cette rue-là. Saint Thomas s'y emploie dans l'une de ses preuves. Des êtres qui ne connaissent rien, remarque-t-il, vont pourtant avec constance vers un but, et il faut qu'une intelligence les y dirige, comme l'archer dirige la flèche.</p>
-- **Source** : cours 06/09, lignes 661 et 981 ; cours 07/08, ligne 847.
+  > <p>Les croyants, de leur côté, tombent souvent dans la troisième ligne. « Si Dieu existe, le monde est ordonné. Or le monde est ordonné. Donc Dieu existe. » C'est la rue mouillée. La conclusion est vraie, et ce chemin-là n'y mène pas. Pour qu'il y mène, il faudrait montrer que l'ordre du monde ne peut venir que d'une intelligence, comme on montrerait que seule la pluie a pu mouiller cette rue-là. Saint Thomas s'y emploie dans l'une de ses preuves. Une graine ne connaît rien, et elle tend pourtant à devenir une plante. Ce qui va ainsi vers un but sans le connaître, dit-il, y est dirigé par une intelligence, comme la flèche par l'archer.</p>
+- **Source** : cours 06/09, lignes 661 et 981 ; cours 07/08, lignes 833 (la graine) et 847 (la flèche).
 
 ### 6. Une preuve citée et jamais présentée
 - **Où** : leçon 23, exercice « Revenir au sujet », ligne 1726.
@@ -113,7 +113,7 @@ Quatre fils réels et neuf légers, tous réparés. Sources : cours 06, 07, 25, 
 - **Avant** :
   > <attention><p>Catholiques et luthériens ont longtemps répété leurs formules les uns contre les autres. Avant de rejeter la phrase d'un autre chrétien, on lui demande ce qu'il y met. On découvre parfois qu'il en défend la moitié vraie.</p></attention>
 - **Après** :
-  > <attention><p>Catholiques et luthériens ont longtemps répété leurs formules les uns contre les autres. En 1999, l'Église catholique et la Fédération luthérienne mondiale ont signé un accord sur les vérités fondamentales de la justification, et des différences demeurent. Avant de rejeter la phrase d'un autre chrétien, on lui demande ce qu'il y met. On découvre parfois qu'il en défend la moitié vraie.</p></attention>
+  > <attention><p>Catholiques et luthériens ont longtemps répété leurs formules les uns contre les autres. En 1999, l'Église catholique et la Fédération luthérienne mondiale ont signé un accord sur les vérités fondamentales de la justification, qui laisse ouvertes des différences. Avant de rejeter la phrase d'un autre chrétien, on lui demande ce qu'il y met. On découvre parfois qu'il en défend la moitié vraie.</p></attention>
 - **Source** : cours 83/03, ligne 977 ; cours 106/08, lignes 1106 et 1112.
 
 ### 11. La dialectique de Hegel et de Marx
@@ -123,7 +123,7 @@ Quatre fils réels et neuf légers, tous réparés. Sources : cours 06, 07, 25, 
 - **Avant** :
   > <p>Vous rencontrerez ce mot avec un tout autre sens chez des philosophes du XIXe siècle, Hegel et Marx. Laissez-le de côté pour l'instant.</p>
 - **Après** :
-  > <p>Vous rencontrerez ce mot avec un tout autre sens chez des philosophes du XIXe siècle, Hegel et Marx. Ce n'est pas celui dont nous parlons ici.</p>
+  > <p>Vous rencontrerez ce mot avec un tout autre sens chez des philosophes du XIXe siècle, Hegel et Marx. Ce sens-là ne nous servira pas.</p>
 - **Source** : cours 06/10, ligne 722.
 
 ### 12. Nathanaël
@@ -133,7 +133,7 @@ Quatre fils réels et neuf légers, tous réparés. Sources : cours 06, 07, 25, 
 - **Avant** :
   > <p>Ce procédé prend plusieurs visages. On vise la situation : « Vous défendez le célibat des prêtres parce que vous êtes prêtre. » On renvoie le reproche : « Et toi, tu fais bien pareil. » On vise l'origine. Un disciple de Jésus, Philippe, annonce à Nathanaël qu'il a trouvé le Messie, et que c'est Jésus de Nazareth. L'autre lui réplique : {Jean 1:46|De Nazareth peut-il sortir quelque chose de bon ?} Nazareth était un petit village sans renom. Philippe pourrait se fâcher, ou plaider pour Nazareth. Il répond en trois mots : {Jean 1:46|Viens, et vois.} Il le ramène à la chose même, et personne n'a trouvé de meilleure réponse à ce genre d'attaque.</p>
 - **Après** :
-  > <p>Ce procédé prend plusieurs visages. On vise la situation : « Vous défendez le célibat des prêtres parce que vous êtes prêtre. » On renvoie le reproche : « Et toi, tu fais bien pareil. » On vise l'origine. Un disciple de Jésus, Philippe, annonce à Nathanaël qu'il a trouvé le Messie, et que c'est Jésus de Nazareth. L'autre lui réplique : {Jean 1:46|De Nazareth peut-il sortir quelque chose de bon ?} Nazareth était un petit village sans renom. Philippe pourrait se fâcher, ou plaider pour Nazareth. Il répond en trois mots : {Jean 1:46|Viens, et vois.} Il le ramène à la chose même. Nathanaël y va, et il reconnaît en Jésus le Fils de Dieu. Personne n'a trouvé de meilleure réponse à ce genre d'attaque.</p>
+  > <p>Ce procédé prend plusieurs visages. On vise la situation : « Vous défendez le célibat des prêtres parce que vous êtes prêtre. » On renvoie le reproche : « Et toi, tu fais bien pareil. » On vise l'origine. Un disciple de Jésus, Philippe, annonce à Nathanaël qu'il a trouvé le Messie, et que c'est Jésus de Nazareth. L'autre lui réplique : {Jean 1:46|De Nazareth peut-il sortir quelque chose de bon ?} Nazareth était un petit village sans renom. Philippe pourrait se fâcher, ou plaider pour Nazareth. Il répond en trois mots : {Jean 1:46|Viens, et vois.} Il le ramène à la chose même, et personne n'a trouvé de meilleure réponse à ce genre d'attaque. Nathanaël y va, et il reconnaît en Jésus le Fils de Dieu.</p>
 - **Source** : Jean 1:47-49 ; cours 06/11, ligne 756.
 
 ### 13. Job
@@ -146,6 +146,16 @@ Quatre fils réels et neuf légers, tous réparés. Sources : cours 06, 07, 25, 
   > <p>La Bible a consacré un livre entier à cette erreur. Job, un homme juste, perd ses biens, ses enfants et sa santé. Ses amis viennent le consoler, et ils lui expliquent avec beaucoup de science qu'il a forcément péché. À la fin du livre, c'est à eux que Dieu donne tort, et il relève Job de son malheur.</p>
 - **Source** : Job 42:7-12. Le texte ne parle pas de récompense, pour ne pas ramener l'idée que la leçon combat.
 
+### 14. Les Juifs de Bérée (trouvé à la relecture)
+- **Où** : leçon 19, « Faut-il tout prouver ? », ligne 1387.
+- **Ce que le lecteur attend** : ils vérifient si ce que Paul annonce est exact : qu'ont-ils conclu ?
+- **Gêne** : légère.
+- **Avant** :
+  > <p>C'est ici que la raison a son travail à faire, et la Bible elle-même l'y encourage. Le livre des Actes raconte que saint Paul arrive un jour à Bérée, une ville du nord de la Grèce, et annonce aux Juifs de l'endroit que Jésus est le Messie promis par leurs Écritures. Ils l'écoutent avec empressement, et ils vont vérifier : {Actes des Apôtres 17:11|chaque jour ils scrutaient les Écritures pour voir si ce qu’on leur disait était exact}. L'auteur ne leur reproche pas de manquer de foi. Il les loue.</p>
+- **Après** :
+  > <p>C'est ici que la raison a son travail à faire, et la Bible elle-même l'y encourage. Le livre des Actes raconte que saint Paul arrive un jour à Bérée, une ville du nord de la Grèce, et annonce aux Juifs de l'endroit que Jésus est le Messie promis par leurs Écritures. Ils l'écoutent avec empressement, et ils vont vérifier : {Actes des Apôtres 17:11|chaque jour ils scrutaient les Écritures pour voir si ce qu’on leur disait était exact}. L'auteur ne leur reproche pas de manquer de foi. Il les loue, et ajoute que beaucoup d'entre eux devinrent croyants.</p>
+- **Source** : Actes des Apôtres 17:11-12 (Chérubin) : « Beaucoup d’entre eux devinrent croyants ».
+
 ## Fils légers laissés
 
 - **L'homme riche** (leçon 10) : on ne dit pas ce qu'il demandait ni qu'il repart triste. La leçon ne lit que la phrase de Jésus ; raconter la scène l'en éloignerait.
@@ -155,3 +165,15 @@ Quatre fils réels et neuf légers, tous réparés. Sources : cours 06, 07, 25, 
 ## À décider par Emmanuel
 
 Rien.
+
+## Relecture
+
+Chaque ajout a été contrôlé dans la source indiquée, ouverte. Les « avant / après » ci-dessus donnent le texte final.
+
+- **Fil 5, la preuve par l'ordre du monde** : « des êtres qui ne connaissent rien » laissait chercher de quels êtres il s'agit. La phrase part maintenant de la graine, exemple du cours 07/08.
+- **Fil 10, l'accord de 1999** : « et des différences demeurent » était posé au bout de la phrase ; c'est maintenant l'accord qui les laisse ouvertes, comme le dit le cours 83/03.
+- **Fil 11, Hegel et Marx** : la phrase redisait « un tout autre sens ». Elle dit maintenant que l'on s'arrête là.
+- **Fil 12, Nathanaël** : la suite du récit séparait la réponse de Philippe de l'éloge qu'en fait la leçon. Elle passe à la fin du paragraphe.
+- **Fil 14, Bérée** : fil léger oublié, réparé en quelques mots.
+- Les autres réparations sont gardées telles quelles. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+- Rien à décider par Emmanuel.
