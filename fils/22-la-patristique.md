@@ -1,6 +1,6 @@
 # 22 · La patristique : les fils laissés ouverts
 
-Sept réels et six légers, tous réparés. Sources : la Chérubin et les cours 22, 23, 24, 25 et 26. Contrôle passé.
+Sept réels et sept légers, tous réparés (le quatorzième à la relecture). Sources : la Chérubin et les cours 22, 23, 24, 25 et 26. Contrôle passé.
 
 ## Fils réels
 
@@ -21,7 +21,7 @@ Sept réels et six légers, tous réparés. Sources : la Chérubin et les cours 
 - **Avant** (ligne 104) :
   > <p>Une dizaine d'années plus tard, sans doute, des soldats emmènent Ignace, l'évêque d'Antioche, vers Rome, où il doit mourir dévoré par les bêtes. Il écrit en chemin sept lettres aux Églises, pour leur demander de rester unies autour de leur évêque. Il leur demande aussi de ne rien faire pour le sauver.</p>
 - **Après** (ligne 104) :
-  > <p>Une dizaine d'années plus tard, sans doute, des soldats emmènent Ignace, l'évêque d'Antioche, vers Rome, où il doit mourir dévoré par les bêtes. Il écrit en chemin sept lettres, où il demande aux Églises de rester unies autour de leur évêque. Il désire mourir pour le Christ, et il mourra en effet à Rome. Dans l'une de ces lettres, il supplie les chrétiens de la ville de ne rien faire pour le sauver.</p>
+  > <p>Une dizaine d'années plus tard, sans doute, des soldats emmènent Ignace, l'évêque d'Antioche, vers Rome, où il doit mourir dévoré par les bêtes. Il écrit en chemin sept lettres, où il demande aux Églises de rester unies autour de leur évêque. Dans celle qu'il envoie aux chrétiens de Rome, il les supplie de ne rien faire pour le sauver : il désire mourir pour le Christ, et il mourra en effet dans leur ville.</p>
 - **Source** : cours/22/02.txt, l. 494 et 517 ; cours/22/01.txt, l. 416. La demande ne figure que dans la lettre aux chrétiens de Rome : le texte la prêtait à toutes, c'est corrigé.
 
 ### 3. Comment finit la dispute d'Arius
@@ -31,7 +31,7 @@ Sept réels et six légers, tous réparés. Sources : la Chérubin et les cours 
 - **Avant** (ligne 118) :
   > <p>La dispute ne s'arrête pas là. Elle descend même dans la rue. Un demi-siècle plus tard, à Constantinople, la nouvelle capitale de l'Empire d'Orient, Grégoire de Nysse s'en amuse : demandez le prix du pain, dit-il à peu près, et l'on vous répond que le Père est plus grand que le Fils. D'autres questions suivent, et d'autres conciles. En 381, à Constantinople, on confesse que l'Esprit Saint, que les chrétiens nomment avec le Père et le Fils quand ils baptisent, est Dieu lui aussi. En 431, à Éphèse, et en 451, à Chalcédoine, on dit comment le Christ est à la fois Dieu et homme. Entre ces dates vivent presque tous les Pères que l'on cite d'abord : Athanase, Basile et son ami Grégoire de Nazianze, Jean Chrysostome, Ambroise, Jérôme, Augustin. Les historiens parlent d'<b>âge d'or</b>.</p>
 - **Après** (ligne 118) :
-  > <p>La dispute ne s'arrête pas là. Elle descend même dans la rue. Un demi-siècle plus tard, à Constantinople, la nouvelle capitale de l'Empire d'Orient, Grégoire de Nysse s'en amuse : demandez le prix du pain, dit-il à peu près, et l'on vous répond que le Père est plus grand que le Fils. D'autres questions suivent, et d'autres conciles. En 381, à Constantinople, un concile redit que le Fils est Dieu comme le Père, et confesse que l'Esprit Saint, que les chrétiens nomment avec le Père et le Fils quand ils baptisent, est Dieu lui aussi. En 431, à Éphèse, et en 451, à Chalcédoine, on dit comment le Christ est à la fois Dieu et homme. Entre ces dates vivent presque tous les Pères que l'on cite d'abord : Athanase, Basile et son ami Grégoire de Nazianze, Jean Chrysostome, Ambroise, Jérôme, Augustin. Les historiens parlent d'<b>âge d'or</b>.</p>
+  > <p>La dispute ne s'arrête pas là. Elle descend même dans la rue. Un demi-siècle plus tard, à Constantinople, la nouvelle capitale de l'Empire d'Orient, Grégoire de Nysse s'en amuse : demandez le prix du pain, dit-il à peu près, et l'on vous répond que le Père est plus grand que le Fils. D'autres questions suivent, et d'autres conciles. En 381, à Constantinople, on redit que le Fils est Dieu comme le Père, et l'on confesse que l'Esprit Saint, que les chrétiens nomment avec le Père et le Fils quand ils baptisent, est Dieu lui aussi. En 431, à Éphèse, et en 451, à Chalcédoine, on dit comment le Christ est à la fois Dieu et homme. Entre ces dates vivent presque tous les Pères que l'on cite d'abord : Athanase, Basile et son ami Grégoire de Nazianze, Jean Chrysostome, Ambroise, Jérôme, Augustin. Les historiens parlent d'<b>âge d'or</b>.</p>
 - **Source** : cours/22/05.txt, l. 222 (le concile de 381 « achève de confesser la divinité du Fils et confesse celle de l'Esprit Saint »).
 
 ### 4. Comment finit la dispute de Jérôme et d'Augustin
@@ -61,7 +61,7 @@ Sept réels et six légers, tous réparés. Sources : la Chérubin et les cours 
 - **Avant** (ligne 677) :
   > <p>Un homme qui parle à une foule ne parle pas comme un livre. Il se répète, pour que ceux du fond comprennent. Il grossit le trait, pour réveiller ceux qui rêvent. Et il parle à des gens précis, un jour précis. En 387, à Antioche, une foule en colère contre un nouvel impôt renverse les statues de l'empereur et les traîne dans les rues. C'est un crime, et la ville attend un châtiment terrible. Jean Chrysostome, qui y est prêtre, prêche pendant tout le Carême, les semaines qui préparent à Pâques. « Le moment présent appelle les larmes, et non les paroles », dit-il pour commencer. Puis il console, il fait réfléchir les riches, qui tremblent comme les autres, à ce que vaut une fortune, il donne des nouvelles de l'évêque parti supplier l'empereur. Sorties de cette ville et de ces semaines, ses phrases ne se comprennent qu'à moitié.</p>
 - **Après** (ligne 677) :
-  > <p>Un homme qui parle à une foule ne parle pas comme un livre. Il se répète, pour que ceux du fond comprennent. Il grossit le trait, pour réveiller ceux qui rêvent. Et il parle à des gens précis, un jour précis. En 387, à Antioche, une foule en colère contre un nouvel impôt renverse les statues de l'empereur et les traîne dans les rues. C'est un crime, et la ville attend un châtiment terrible. Jean Chrysostome, qui y est prêtre, prêche pendant tout le Carême, les semaines qui préparent à Pâques. « Le moment présent appelle les larmes, et non les paroles », dit-il pour commencer. Puis il console, il fait réfléchir les riches, qui tremblent comme les autres, à ce que vaut une fortune, il donne des nouvelles de l'évêque parti supplier l'empereur. Le vieil évêque revient avant Pâques avec le pardon, et Jean raconte à la ville comment il l'a obtenu. Sorties de cette ville et de ces semaines, ses phrases ne se comprennent qu'à moitié.</p>
+  > <p>Un homme qui parle à une foule ne parle pas comme un livre. Il se répète, pour que ceux du fond comprennent. Il grossit le trait, pour réveiller ceux qui rêvent. Et il parle à des gens précis, un jour précis. En 387, à Antioche, une foule en colère contre un nouvel impôt renverse les statues de l'empereur et les traîne dans les rues. C'est un crime, et la ville attend un châtiment terrible. Jean Chrysostome, qui y est prêtre, prêche pendant tout le Carême, les semaines qui préparent à Pâques. « Le moment présent appelle les larmes, et non les paroles », dit-il pour commencer. Puis il console, il fait réfléchir les riches, qui tremblent comme les autres, à ce que vaut une fortune, il donne des nouvelles de l'évêque parti supplier l'empereur. L'évêque revient avant Pâques avec le pardon, et Jean en fait le récit à la ville. Sorties de cette ville et de ces semaines, ses phrases ne se comprennent qu'à moitié.</p>
 - **Source** : cours/24/08.txt, l. 214 et 218.
 
 ### 7. La formule que Cyrille emprunte sans le savoir
@@ -71,7 +71,7 @@ Sept réels et six légers, tous réparés. Sources : la Chérubin et les cours 
 - **Avant** (ligne 867) :
   > <p>L'erreur peut coûter cher. Apollinaire, un évêque du IVe siècle, avait été condamné pour avoir enseigné que le Christ n'a pas d'intelligence humaine. Ses disciples ont fait passer certains de ses textes sous le nom d'Athanase. Au siècle suivant, saint Cyrille d'Alexandrie y prend de bonne foi une formule sur le Christ. Il l'entend dans un sens juste. Mais elle a nourri ensuite bien des malentendus entre chrétiens.</p>
 - **Après** (ligne 868) :
-  > <p>L'erreur peut coûter cher. Apollinaire, un évêque du IVe siècle, avait été condamné pour avoir enseigné que le Christ n'a pas d'intelligence humaine. Ses disciples ont fait passer certains de ses textes sous le nom d'Athanase. Au siècle suivant, saint Cyrille d'Alexandrie y prend de bonne foi une formule sur le Christ : « une seule nature incarnée du Dieu Verbe ». Il l'entend dans un sens juste, celui d'un seul Christ, le Fils de Dieu devenu homme. Mais quand le concile de Chalcédoine a confessé le Christ « en deux natures », la formule a paru dire le contraire, et elle a nourri bien des malentendus entre chrétiens.</p>
+  > <p>L'erreur peut coûter cher. Apollinaire, un évêque du IVe siècle, avait été condamné pour avoir enseigné que le Christ n'a pas d'intelligence humaine. Ses disciples ont fait passer certains de ses textes sous le nom d'Athanase. Au siècle suivant, saint Cyrille d'Alexandrie y prend de bonne foi une formule sur le Christ : « une seule nature incarnée du Dieu Verbe ». Il l'entend dans un sens juste, celui d'un seul Christ, le Fils de Dieu devenu homme. Mais quand le concile de Chalcédoine a confessé le Christ « en deux natures », la formule a paru dire le contraire, et elle a nourri bien des malentendus avec les Églises d'Orient qui n'ont pas reçu ce concile.</p>
 - **Source** : cours/22/04.txt, l. 979 et 998-1000. La leçon 7 entre dans les prérequis de la leçon 13.
 
 ## Fils légers réparés
@@ -93,7 +93,7 @@ Sept réels et six légers, tous réparés. Sources : la Chérubin et les cours 
 - **Avant** (ligne 265) :
   > <p>Ce titre n'est pas un reproche, et il ne veut pas dire hérétique. Arius, qui a maintenu sa doctrine contre le jugement de l'Église, ne le reçoit pas.</p>
 - **Après** (ligne 265) :
-  > <p>Ce titre n'est pas un reproche, et il ne veut pas dire hérétique. On le donne aussi, le plus souvent, à Clément d'Alexandrie, dont le cas est discuté. Arius, qui a maintenu sa doctrine contre le jugement de l'Église, ne le reçoit pas.</p>
+  > <p>Ce titre n'est pas un reproche, et il ne veut pas dire hérétique. On le donne aussi d'ordinaire à Clément d'Alexandrie, dont le cas est discuté. Arius, qui a maintenu sa doctrine contre le jugement de l'Église, ne le reçoit pas.</p>
 - **Source** : cours/22/01.txt, l. 443.
 
 ### 10. Les disciples d'Emmaüs
@@ -145,3 +145,25 @@ Sept réels et six légers, tous réparés. Sources : la Chérubin et les cours 
 - **Galilée** (leçon 5) : exemple cité pour la condition « de foi ou de mœurs », il a rempli son rôle.
 
 Aucune décision à demander à Emmanuel.
+
+## Relecture
+
+Les treize réparations comblent bien une attente et tiennent dans leurs sources, rouvertes une à une. Cinq sont reprises, un fil oublié est refermé ; les « après » ci-dessus sont à jour.
+
+- **2, Ignace** : l'annonce de sa mort passait avant sa demande. L'ordre du récit est rétabli : la lettre aux chrétiens de Rome, sa demande, la raison, puis sa mort dans leur ville (cours/22/02.txt, l. 494 et 517 ; cours/22/01.txt, l. 416).
+- **3, le concile de 381** : « d'autres conciles […] un concile » se répétait ; la phrase reprend le « on » des deux conciles suivants.
+- **6, Antioche** : « comment il l'a obtenu » faisait attendre la manière, que le texte ne donne pas. La phrase dit le retour et le pardon, sans rouvrir de question (cours/24/08.txt, l. 218).
+- **7, la formule de Cyrille** : « entre chrétiens » ne disait pas lesquels, et le lien avec la leçon 7 manquait encore. Les Églises d'Orient qui n'ont pas reçu Chalcédoine sont nommées (cours/22/04.txt, l. 979 et 1000).
+- **9, Clément d'Alexandrie** : tournure allégée, même sens.
+
+### 14. Ce que le concile d'Éphèse décide de Nestorius (fil oublié)
+- **Où** : leçon 5, « Une limite, et une nourriture ».
+- **Ce que le lecteur attend** : On juge Nestorius, on lit douze Pères « avant de décider », et la décision ne vient qu'à la leçon 7.
+- **Gêne** : légère ; un mot suffit.
+- **Avant** (ligne 338) :
+  > En 431, au concile d'Éphèse, on juge l'évêque Nestorius, qui refuse d'appeler Marie « Mère de Dieu ». Il cite la Bible, et ses adversaires aussi. Avant de décider, le concile fait lire des pages de douze Pères, pour voir comment on avait compris la foi avant lui.
+- **Après** (ligne 338) :
+  > En 431, au concile d'Éphèse, on juge l'évêque Nestorius, qui refuse d'appeler Marie « Mère de Dieu ». Il cite la Bible, et ses adversaires aussi. Avant de le condamner, le concile fait lire des pages de douze Pères, pour voir comment on avait compris la foi avant lui.
+- **Source** : cours/22/03.txt, l. 803.
+
+Les fils légers laissés le restent. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Aucune décision à demander à Emmanuel.
