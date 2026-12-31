@@ -92,3 +92,60 @@ Initiation relue en entier, chaque ajout contrôlé dans sa source ouverte (cour
 - **Vendredi saint** (leçon 18) : ajout retiré. Le lecteur s'en passait, et il affaiblissait « un tabernacle vide ».
 - **Gardés tels quels** : Élie (1 Rois 19:9-15), la Divine Liturgie (cours 70/01), Monique mourante (cours 70/04), Ignace.
 - **Fils oubliés** : aucun trouvé. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Texte entier passé par la skill ; 26 phrases ou groupes de phrases retouchés.
+
+- **Avant** : « Celui qui n'a vu que la façade ne connaît pas encore la maison. Ici, ce que l'on cherche à nommer est le Christ lui-même, et un seul mot n'en fait pas le tour. »
+  **Après** : « Ce que l'on cherche à nommer est le Christ lui-même, et un seul mot n'en fait pas le tour. »
+- **Avant** : « L'un de ces noms d'avenir surprend. »
+  **Après** : « Un autre nom d'avenir surprend. »
+- **Avant** : « Regardez à qui ce pain est donné. Élie n'a plus de courage, et il se juge bon à rien. »
+  **Après** : « Celui qui reçoit ce pain n'a plus de courage, et il se juge bon à rien. »
+- **Avant** : « Cana montre donc du doigt une autre table. Quand l'heure sera venue, Jésus donnera à ses amis un autre vin, devenu son sang. »
+  **Après** : « Cana annonce donc une autre table. Quand l'heure sera venue, Jésus y donnera à ses amis un vin devenu son sang. »
+- **Avant** : « Il ajoute une phrase, et tout bascule : »
+  **Après** : « Mais il ajoute une phrase : »
+- **Avant** : « Retire-t-il donc tout ce qu'il vient d'affirmer ? Regardez les mots de près. Il disait »
+  **Après** : « Retire-t-il donc tout ce qu'il vient d'affirmer ? Il disait »
+- **Avant** : « et il explique qu'il est mort. Ici, rien. »
+  **Après** : « et il explique qu'il est mort. Ici, il ne corrige personne. »
+- **Avant** : « de le leur remettre. Et voici ce qui se passe alors. »
+  **Après** : « de le leur remettre. Saint Marc raconte la suite : »
+- **Avant** : « Vous entendez l'écho. Cette nuit-là, Jésus a donné deux ordres. »
+  **Après** : « Cette nuit-là, Jésus a donc donné deux ordres. »
+- **Avant** : « Alors, demandons-nous qui offre, et qui est offert. Le concile de Trente répond »
+  **Après** : « Qui offre alors, et qui est offert ? Le concile de Trente répond »
+- **Avant** : « Il reste une difficulté, et elle est sérieuse. »
+  **Après** : « Il reste une difficulté sérieuse. »
+- **Avant** : « Regardons ce qu'il voyait. En ce temps-là, »
+  **Après** : « En ce temps-là, »
+- **Avant** : « Toute la question est donc là : est-ce un autre ? Luther raisonne »
+  **Après** : « En est-elle donc un autre ? Luther raisonne »
+- **Avant** : « Remarquez qu'ils étaient logiques. »
+  **Après** : « Ils étaient logiques. »
+- **Avant** : « La question est sérieuse. Jésus a donné »
+  **Après** : « Jésus a donné »
+- **Avant** : « L'Église a-t-elle compliqué une chose simple ? Regardez ce qui était arrivé. Tant que »
+  **Après** : « L'Église a-t-elle compliqué une chose simple ? Tant que »
+- **Avant** : « On n'y nie rien. On laisse de côté. On ne parle plus de sacrifice, »
+  **Après** : « On n'y nie rien, mais on laisse de côté : on ne parle plus de sacrifice, »
+- **Avant** : « Mais posez-vous la question : sur quoi repose-t-elle ? »
+  **Après** : « Mais sur quoi repose-t-elle ? »
+- **Avant** : « Voyons ce que cela veut dire dans la vie. Imaginons que, »
+  **Après** : « Imaginons que, »
+- **Avant** : « et leur vie avec lui. On ne peut pas dire qu'ils n'ont rien fait. »
+  **Après** : « et leur vie avec lui. »
+- **Avant** : « peut communier comme tout le monde, et aux mêmes conditions que tout le monde. »
+  **Après** : « peut communier, aux mêmes conditions que tout le monde. »
+- **Avant** : « Restons près de ce feu, car il aide à comprendre un point qui étonne souvent. »
+  **Après** : « Ce feu aide à comprendre un point qui étonne souvent. »
+- **Avant** : « Elle a donné l'occasion de cette fête. La fête repose sur autre chose, sur la foi de l'Église en la présence du Christ. »
+  **Après** : « Elle a donné l'occasion de cette fête, qui repose sur autre chose : la foi de l'Église en la présence du Christ. »
+- **Avant** : « Vous n'êtes pas en désaccord sur l'adoration. Vous l'êtes sur ce qui est là. »
+  **Après** : « Votre désaccord ne porte pas sur l'adoration, mais sur ce qui est là. »
+- **Avant** : « Prenons cette phrase par morceaux. « Ce que vous voyez » »
+  **Après** : « « Ce que vous voyez » »
+- **Avant** : « répondre à la question du début, et sans rien confondre. »
+  **Après** : « répondre à la question du début. »

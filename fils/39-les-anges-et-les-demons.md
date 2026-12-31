@@ -90,3 +90,15 @@ Initiation relue en entier, chaque ajout contrôlé dans la Chérubin et le cour
 - **Les sept anges (6)** : déplacé de la question à la réponse. « Le reste des sept anges » laissait croire que Michel et Gabriel en font partie, ce que l'Écriture ne dit pas, et ajoutait une question sans réponse directe. On dit maintenant que Raphaël n'a pas nommé les autres (Tobie 12:15), ce qui prépare la phrase sur Uriel.
 - **Fils oubliés** : aucun autre fil réel. Les fils légers laissés le restent à bon droit.
 - **Accord** : exercices, corrigés, essentiel et mots clés disent la même chose que le texte (le corrigé « La part de l'ange » disait déjà que Pierre parlera de Jésus à Corneille).
+
+## Humaniser
+
+Changements passés par humaniser : 2 phrases retouchées.
+
+- **Avant** : « Raphaël se disait l'un des sept anges qui se tiennent devant le Seigneur, et il n'a pas nommé les autres. »
+  **Après** : « Raphaël s'est présenté comme l'un des sept anges qui se tiennent devant le Seigneur, sans nommer les autres. »
+  (« se disait » laissait entendre un doute)
+
+- **Avant** : « il va demander des comptes à Dieu, et Dieu finira par lui répondre, sans lui dire pourquoi il a souffert. »
+  **Après** : « il va demander des comptes à Dieu, qui finira par lui répondre sans lui dire pourquoi il a souffert. »
+  (« à Dieu, et Dieu »)

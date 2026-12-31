@@ -79,3 +79,7 @@ Les deux fils réels tenaient ; leurs réparations sont gardées et resserrées.
 - **Accord** : exercices, corrigés, essentiel et mots clés des leçons 6 et 7 n'avaient rien à suivre.
 
 Contrôle et assemblage passés (57 versets justes, corps : +55 mots). Aucune décision d'Emmanuel.
+
+## Humaniser
+
+Changements passés par humaniser : 0 phrase retouchée.

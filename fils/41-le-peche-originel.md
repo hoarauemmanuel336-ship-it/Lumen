@@ -81,3 +81,11 @@ Chaque ajout a été contrôlé dans la Chérubin et dans les cours cités : tou
 - **Fil 7 (la réponse de l'ange)** : gardé tel quel.
 
 Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Aucune décision à demander à Emmanuel.
+
+## Humaniser
+
+Changements passés par humaniser : 1 phrase retouchée.
+
+- **Avant** : « L'humanité dont parle la foi ne serait donc pas forcément celle que comptent les généticiens. »
+  **Après** : « L'humanité dont parle la foi ne serait alors pas forcément celle que comptent les généticiens. »
+  (« donc » revient dans la phrase suivante)

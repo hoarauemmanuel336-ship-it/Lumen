@@ -90,3 +90,38 @@ Chaque réparation a été relue dans sa leçon et contrôlée dans les cours 13
 - **1, 3 et 6** : retouches de langue (« d'ailleurs », le « même » n'enchaînant plus ; « respecter quelques règles » ; le Temple fut achevé en 515, donc « après » le retour).
 - **5 et 9** : gardés tels quels.
 - **Fils oubliés** : aucun fil réel trouvé en suivant les annonces et les questions des dix-neuf leçons. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+Texte entier passé par la skill ; 31 retouches de phrases (une par ligne ci-dessous), sans changement de sens.
+
+- **Leçon 1** : « La raison peut donc montrer que cette foi n'a rien d'absurde. Elle s'arrête là. Elle ne voit pas comment » → « La raison peut donc montrer que cette foi n'a rien d'absurde. Mais elle ne voit pas comment »
+- **Leçon 3** : « Voilà deux Personnes. Pourquoi trois ? C'est ici que Richard a son idée la plus belle. Il y a deux sortes d'amitiés. » → « Voilà deux Personnes. Pourquoi trois ? Il y a, remarque Richard, deux sortes d'amitiés. »
+- **Leçon 3** : « Le croyant n'est donc pas condamné à répéter une formule. Il peut la comprendre un peu, et ce peu le fait vivre. » → « Le croyant n'est donc pas condamné à répéter une formule : il peut la comprendre un peu, et en vivre. »
+- **Leçon 4** : « Pierre ne fait pas un exposé sur Dieu. Il raconte ce qui vient d'arriver. » → « Pierre raconte ce qui vient d'arriver, sans faire d'exposé sur Dieu. »
+- **Leçon 4** : « Il n'est pas devenu Trinité à cause de nous. C'est nous qui avons fini par le savoir. » → « Il n'est pas devenu Trinité à cause de nous : c'est nous qui avons fini par le savoir. »
+- **Leçon 5** : « La seconde leçon ne contredit pas la première. Elle la suppose. » → « La seconde leçon ne contredit pas la première, elle la suppose. »
+- **Leçon 5** : « et il trouve une image que l'on n'oublie pas : comme un potier » → « et il prend une image : comme un potier »
+- **Leçon 6** : « L'hésitation est presque une réponse : le peintre les a faits si semblables qu'aucun signe ne décide. » → « Le peintre les a faits si semblables qu'aucun signe ne décide. »
+- **Leçon 6** : « Ils acclament un seul Seigneur. Trois fois saint, un seul Seigneur : on ne saurait mieux chanter la Trinité. » → « Ils acclament un seul Seigneur, et l'on ne saurait mieux chanter la Trinité. »
+- **Leçon 7** : « Mais quelle image ! Une Sagesse qui vient de Dieu, qui était là avant le monde, et qui travaille avec lui. » → « Mais cette image montre une Sagesse qui vient de Dieu, qui était là avant le monde et qui travaille avec lui. »
+- **Leçon 7** : « Cette fois, le rapprochement ne vient pas seulement des Pères. Il vient du Nouveau Testament lui-même. » → « Cette fois, le rapprochement ne vient pas seulement des Pères, il vient du Nouveau Testament lui-même. »
+- **Leçon 8** : « Israël aurait pu conclure que Dieu l'avait oubliée. Il a fait le contraire. Il a relu les anciens psaumes et compris que » → « Israël aurait pu conclure que Dieu l'avait oubliée. Il a au contraire relu les anciens psaumes et compris que »
+- **Leçon 9** : « le prophète Osée fait alors parler Dieu. On attendrait les reproches d'un juge, et l'on entend un père qui se souvient : » → « le prophète Osée fait alors parler Dieu, et l'on entend, au lieu d'un juge, un père qui se souvient : »
+- **Leçon 9** : « Et il donne une raison à laquelle on ne s'attend pas : {Osée 11:9| » → « Et il en donne la raison : {Osée 11:9| »
+- **Leçon 9** : « Tout est dans ces deux petits mots, « et pourtant ». Pensez à un enfant qui a fait une très grosse bêtise et qui craint d'être chassé. » → « Ce « et pourtant » est celui d'un enfant qui a fait une très grosse bêtise et qui craint d'être chassé. »
+- **Leçon 9** : « Osée avait fait entendre la voix du père, et voici celle du fils. Ils disent la même chose. Cette paternité repose » → « Osée avait fait entendre la voix du père, et voici celle du fils. Ils disent la même chose : cette paternité repose »
+- **Leçon 9** : « Dieu se met à la place vide. Il se fait leur père. » → « Dieu se met à la place vide, et il se fait leur père. »
+- **Leçon 10** : « Il sait qu'on va l'arrêter. Il se rend dans un domaine proche de la ville, qui s'appelle Gethsémani. Il emmène un peu à l'écart Pierre, Jacques et Jean, et il leur dit » → « Il sait qu'on va l'arrêter. Dans un domaine proche de la ville, qui s'appelle Gethsémani, il emmène un peu à l'écart Pierre, Jacques et Jean, et il leur dit »
+- **Leçon 10** : « Et il ajoute une phrase dont il faut peser chaque mot : » → « Et il ajoute : »
+- **Leçon 11** : « On prend les choses dans l'autre sens. D'ordinaire, nous imaginons Dieu d'après les pères que nous avons connus. Jésus nous fait connaître un Père fidèle » → « D'ordinaire, nous imaginons Dieu d'après les pères que nous avons connus. Il faut prendre les choses dans l'autre sens. Jésus nous fait connaître un Père fidèle »
+- **Leçon 12** : « Le roi attendu régnera donc d'une façon que personne n'attendait. » → « Ce roi régnera donc d'une façon que personne n'attendait. »
+- **Leçon 12** : « Il se place ailleurs. Il est le fils, le seul, celui que le maître aime. » → « Il se place ailleurs : il est le fils, le seul, celui que le maître aime. »
+- **Leçon 13** : « on retrouve toujours les deux mêmes affirmations. Jésus n'est pas le Père. Et il est ce qu'est le Père. » → « on retrouve toujours les deux mêmes affirmations : Jésus n'est pas le Père, et il est ce qu'est le Père. »
+- **Leçon 14** : « Ou bien ils sont devenus idolâtres, ou bien » → « Ou bien ils étaient devenus idolâtres, ou bien »
+- **Leçon 14** : « Jésus ne relève pas Thomas. Il ne lui dit pas qu'il exagère. Il accepte » → « Jésus ne relève pas Thomas et ne lui dit pas qu'il exagère. Il accepte »
+- **Leçon 16** : « Beaucoup de chrétiens, s'ils sont francs, pensent à lui comme » → « Beaucoup de chrétiens, s'ils sont francs, avoueront qu'ils pensent à lui comme »
+- **Leçon 17** : « Une phrase de Jésus ouvre la porte : » → « Une phrase de Jésus permet de répondre : »
+- **Leçon 18** : « et il leur donne une raison qui surprend : » → « et il leur dit pourquoi : »
+- **Leçon 19** : « Quelqu'un demande le baptême. Il descend dans l'eau. Celui qui le baptise lui demande : croit-il » → « Quelqu'un demande le baptême et descend dans l'eau. Celui qui le baptise l'interroge : croit-il »
+- **Leçon 19** : « « Je crois. » Une troisième fois. » → « « Je crois », et on le plonge une troisième fois. »
+- **Leçon 19** : « Son argument est d'une grande simplicité. On croit comme » → « Son argument est très simple : on croit comme »
