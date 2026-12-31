@@ -1,6 +1,6 @@
 # 15 · La conquête et les Juges : les fils laissés ouverts
 
-Deux réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
+Deux réels et quatre légers réparés (après relecture ; une cinquième réparation légère a été retirée). Contrôle passé.
 
 ## Fils réels
 
@@ -21,7 +21,7 @@ Deux réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 532) :
   > Que fait-il de cette force ? Il veut épouser une Philistine, contre l'avis de ses parents. En repassant près du lion mort, il trouve du miel dans la carcasse et en mange, lui qui devait rester loin des cadavres. Aux noces, des Philistins menacent sa femme pour gagner un pari contre lui ; il perd, et va tuer trente hommes dans une de leurs villes. On donne sa femme à un autre ; il met le feu à leurs champs. Ils se vengent à leur tour, et lui de nouveau. Les hommes de Juda, qui se sont faits à leurs maîtres philistins, viennent eux-mêmes le ligoter pour le leur livrer. Samson rompt ses cordes et se bat encore, tout seul. Il ne rassemble jamais son peuple. Il règle ses comptes. Le livre dit pourtant que Dieu se sert de lui contre les Philistins. Samson n'en est pas excusé, mais ses faiblesses n'empêchent pas Dieu de secourir son peuple.
 - **Après** (ligne 532) :
-  > Que fait-il de cette force ? Il veut épouser une Philistine, contre l'avis de ses parents. En repassant près du lion mort, il trouve du miel dans la carcasse et en mange, lui qui devait rester loin des cadavres. Aux noces, il en tire une énigme et parie trente habits que les invités philistins ne la résoudront pas. Ils menacent sa femme pour avoir la réponse ; il perd, et va tuer trente hommes dans une de leurs villes, dont il prend les habits pour payer. On donne sa femme à un autre ; il met le feu à leurs champs. Ils se vengent à leur tour, et lui de nouveau. Les hommes de Juda, qui se sont faits à leurs maîtres philistins, viennent eux-mêmes le ligoter pour le leur livrer. Samson rompt ses cordes et se bat encore, tout seul. Il ne rassemble jamais son peuple. Il règle ses comptes. Le livre dit pourtant que Dieu se sert de lui contre les Philistins. Samson n'en est pas excusé, mais ses faiblesses n'empêchent pas Dieu de secourir son peuple.
+  > Que fait-il de cette force ? Il veut épouser une Philistine, contre l'avis de ses parents. En repassant près du lion mort, il trouve du miel dans la carcasse et en mange, lui qui devait rester loin des cadavres. Aux noces, il en tire une énigme et parie trente habits que les invités philistins ne la résoudront pas. Ils menacent sa femme pour avoir la réponse ; il perd et, pour payer, il va tuer trente hommes dans une de leurs villes et prend leurs habits. On donne sa femme à un autre ; il met le feu à leurs champs. Ils se vengent à leur tour, et lui de nouveau. Les hommes de Juda, qui se sont faits à leurs maîtres philistins, viennent eux-mêmes le ligoter pour le leur livrer. Samson rompt ses cordes et se bat encore, tout seul. Il ne rassemble jamais son peuple. Il règle ses comptes. Le livre dit pourtant que Dieu se sert de lui contre les Philistins. Samson n'en est pas excusé, mais ses faiblesses n'empêchent pas Dieu de secourir son peuple.
 - **Source** : Juges 14:12-19 ; cours 15/03, partie « Timna : un mariage et une énigme ».
 
 ## Fils légers, réparés
@@ -33,7 +33,7 @@ Deux réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 545) :
   > Un charisme peut donc être vrai chez un homme dont la vie est mauvaise. Il ne l'excuse pas, et il ne suffit pas à le sauver. Samson en est la preuve la plus triste : de tous les juges, il est le plus fort, et celui qui délivre le moins. Après lui, le livre ne raconte plus aucun juge.
 - **Après** (ligne 545) :
-  > Un charisme peut donc être vrai chez un homme dont la vie est mauvaise. Il ne l'excuse pas, et il ne suffit pas à le sauver. Samson en est la preuve la plus triste : de tous les juges, il est le plus fort, et celui qui délivre le moins. Il n'a fait que commencer, et c'est le roi David, bien plus tard, qui soumettra les Philistins. Après Samson, le livre ne raconte plus aucun juge.
+  > Un charisme peut donc être vrai chez un homme dont la vie est mauvaise. Il ne l'excuse pas, et il ne suffit pas à le sauver. Samson en est la preuve la plus triste : de tous les juges, il est le plus fort, et celui qui délivre le moins. Il n'a fait que commencer : c'est le roi David, plus tard, qui soumettra les Philistins. Après Samson, le livre ne raconte plus aucun juge.
 - **Source** : Juges 13:5 ; 2 Samuel 8:1 ; cours 15/05, ligne 1261.
 
 ### 4. La tribu de Dan sans territoire
@@ -63,21 +63,12 @@ Deux réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 689) :
   > Dieu leur donne un fils, Obed. Noémi prend l'enfant sur son sein, elle qui se disait les mains vides. Les femmes de Bethléem lui montrent ce qu'elle n'avait pas vu le jour de son retour : Ruth est {Ruth 4:15|celle qui t'aime et qui vaut pour toi mieux que sept fils}.
 - **Après** (ligne 689) :
-  > Dieu leur donne un fils, Obed. Noémi prend l'enfant sur son sein, elle qui se disait les mains vides. {Ruth 4:17|Un fils est né à Noémi !}, disent les voisines : l'enfant est compté pour la famille qui allait s'éteindre. Les femmes de Bethléem lui montrent aussi ce qu'elle n'avait pas vu le jour de son retour : Ruth est {Ruth 4:15|celle qui t'aime et qui vaut pour toi mieux que sept fils}.
+  > Dieu leur donne un fils, Obed. Noémi prend l'enfant sur son sein, elle qui se disait les mains vides. {Ruth 4:17|Un fils est né à Noémi !}, disent les femmes de Bethléem, car l'enfant est compté pour la famille qui allait s'éteindre. Elles lui montrent aussi ce qu'elle n'avait pas vu le jour de son retour : Ruth est {Ruth 4:15|celle qui t'aime et qui vaut pour toi mieux que sept fils}.
 - **Source** : Ruth 4:14-17 ; cours 15/04, ligne 676 (« L'enfant est compté pour la famille d'Élimélek et de Noémi »).
-
-### 7. Balaam payé pour maudire Israël
-- **Où** : leçon 11, « Ruth : où est Dieu dans cette histoire ? ».
-- **Ce que le lecteur attend** : si la malédiction a eu lieu.
-- **Gêne** : légère.
-- **Avant** (ligne 752) :
-  > La Loi donne la raison de cette exclusion. Quand Israël, sorti d'Égypte, passait près de leur pays, ces peuples n'étaient pas venus au-devant de lui avec du pain et de l'eau. Ils avaient même payé un homme, Balaam, pour qu'il le maudisse. L'interdiction répond donc à une hostilité envers Israël et son Dieu. La tradition juive l'a ensuite limitée aux hommes.
-- **Après** (ligne 752) :
-  > La Loi donne la raison de cette exclusion. Quand Israël, sorti d'Égypte, passait près de leur pays, ces peuples n'étaient pas venus au-devant de lui avec du pain et de l'eau. Ils avaient même payé un homme, Balaam, pour qu'il le maudisse, et Dieu avait changé la malédiction en bénédiction. L'interdiction répond donc à une hostilité envers Israël et son Dieu. La tradition juive l'a ensuite limitée aux hommes.
-- **Source** : Deutéronome 23:5-6 ; Nombres 24:10.
 
 ## Fils légers laissés
 
+- Leçon 11 : Balaam payé pour maudire Israël. Le détail sert à montrer l'hostilité de Moab, et il a dit ce qu'il avait à dire (réparation retirée à la relecture).
 - Leçon 1 puis 2 : la maison de Rahab est bâtie dans la muraille, et la muraille s'écroule. La Bible ne dit pas comment la maison a tenu, et le lecteur sait que Rahab est sauvée.
 - Leçon 2 : le sort des cinq rois après leur défaite (Josué 10:16-27). L'épisode sert à montrer d'où vient la victoire ; il a dit ce qu'il avait à dire.
 - Leçon 4 : Josué demande au peuple de se défaire de ses dieux étrangers. La Bible rapporte seulement sa promesse de servir le Seigneur (Josué 24:23-24), et la leçon 6 montre la suite.
@@ -86,3 +77,15 @@ Deux réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Chaque ajout a été lu dans sa leçon et contrôlé dans la Chérubin et les cours. L'initiation a été relue en entier en suivant ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+- **Gardés tels quels** : la question d'ouverture de la leçon 3, la tribu de Dan (leçon 9), « Benjamin survit, à ce prix » (leçon 9).
+- **Leçon 8, le pari** : « une de leurs villes, dont il prend les habits » laissait croire que les habits étaient ceux de la ville. La phrase est redressée (Juges 14:19).
+- **Leçon 8, David** : « bien plus tard » n'est dit par aucune source, et l'initiation place la fin des Juges vers 1030, tout près de David. Il reste « plus tard » (2 Samuel 8:1 ; cours 15/03, ligne 892, et 15/05, ligne 1261).
+- **Leçon 10, l'enfant de Noémi** : « les voisines », puis « les femmes de Bethléem », faisaient croire à deux groupes. Un seul suffit, et la phrase raccourcit (Ruth 4:14-17).
+- **Leçon 11, Balaam** : ajout retiré, le texte d'origine est revenu. Le fait était exact (Deutéronome 23:6), mais il séparait l'hostilité de Moab de la conclusion qu'en tire la phrase suivante, et le lecteur s'en passait.
+
+Les « après » ci-dessus sont à jour.
