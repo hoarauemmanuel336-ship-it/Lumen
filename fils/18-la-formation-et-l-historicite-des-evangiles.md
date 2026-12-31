@@ -1,6 +1,6 @@
 # 18 · La formation et l'historicité des Évangiles : les fils laissés ouverts
 
-Cinq réels, deux légers, tous réparés dans `18-la-formation-et-l-historicite-des-evangiles.source.html`. Sources : cours 18 (`cours/18/*.txt`) et la Chérubin.
+Après relecture : six fils réparés (cinq réels, un léger), deux légers rendus au texte d'origine, dans `18-la-formation-et-l-historicite-des-evangiles.source.html`. Sources : cours 18 (`cours/18/*.txt`) et la Chérubin.
 
 ## Fils réels
 
@@ -25,7 +25,7 @@ Cinq réels, deux légers, tous réparés dans `18-la-formation-et-l-historicite
 - **Ce que le lecteur attend** : la leçon s'ouvre sur « la vérité que l'Église a cachée » ; Judas est « le seul à avoir compris », et l'on ne dit ni quoi, ni pourquoi il livre alors Jésus.
 - **Gêne** : réelle.
 - **Avant** : « Ici, il devient le seul à l'avoir compris. Jésus le prend à part et lui révèle une doctrine que les autres ignorent. »
-- **Après** : « Ici, il devient le seul à l'avoir compris. Jésus le prend à part et lui révèle une doctrine que les autres ignorent. En le livrant, Judas ne le trahit plus : il libère son esprit du corps qui l'enfermait. »
+- **Après** : « Ici, il devient le seul à l'avoir compris. Jésus le prend à part et lui révèle une doctrine que les autres ignorent. S'il le livre, c'est pour libérer l'esprit de Jésus du corps qui l'enferme. »
 - **Source** : cours 18/01, ligne 1134. L'idée rejoint le mépris de la matière, dit des gnostiques en leçon 6.
 
 ### 4. La seule scène de l'enfance chez Luc
@@ -33,7 +33,7 @@ Cinq réels, deux légers, tous réparés dans `18-la-formation-et-l-historicite
 - **Ce que le lecteur attend** : laquelle. On lui dit qu'il y en a une seule, et on passe.
 - **Gêne** : réelle.
 - **Avant** : « Sur ses années d'enfance, saint Luc raconte une seule scène, puis il écrit sobrement : {Luc 2:52|…} »
-- **Après** : « Sur ses années d'enfance, saint Luc raconte une seule scène : à douze ans, Jésus reste au Temple, assis au milieu des maîtres, à les écouter et à les interroger. Puis l'évangéliste écrit sobrement : {Luc 2:52|…} » (le verset n'a pas changé)
+- **Après** : « Sur ses années d'enfance, saint Luc raconte une seule scène, où Jésus, à douze ans, écoute et interroge les maîtres dans le Temple. Puis l'évangéliste écrit sobrement : {Luc 2:52|…} » (le verset n'a pas changé)
 - **Source** : Luc 2:41-52 (Chérubin).
 
 ### 5. Les deux généalogies qui ne s'accordent pas
@@ -41,26 +41,21 @@ Cinq réels, deux légers, tous réparés dans `18-la-formation-et-l-historicite
 - **Ce que le lecteur attend** : en quoi les deux listes diffèrent, et ce que l'on en dit. La leçon 17, sur les différences, n'y revient pas.
 - **Gêne** : réelle.
 - **Avant** : « Matthieu et Luc donnent chacun une liste des ancêtres de Jésus, et ces deux généalogies ne se laissent pas réunir en une seule. Tatien les a retirées toutes les deux. Or elles disent quelque chose d'important : Jésus est né dans une vraie famille humaine, celle du roi David, comme Dieu l'avait promis. »
-- **Après** : « Matthieu et Luc donnent chacun une liste des ancêtres de Jésus, et ces deux généalogies ne se laissent pas réunir en une seule : entre le roi David et Joseph, l'époux de Marie, les noms ne sont presque jamais les mêmes. On en a proposé dès l'Antiquité plusieurs explications, dont aucune n'est certaine. Tatien a retiré les deux listes. Or elles disent toutes deux quelque chose d'important : Jésus est né dans une vraie famille humaine, celle de David, comme Dieu l'avait promis. »
+- **Après** : « Matthieu et Luc donnent chacun une liste des ancêtres de Jésus, et ces deux généalogies ne se laissent pas réunir en une seule : entre le roi David et Joseph, l'époux de Marie, les noms ne sont presque jamais les mêmes, et aucune des explications proposées depuis l'Antiquité n'est certaine. Tatien a retiré les deux listes. Or elles disent quelque chose d'important : Jésus est né dans une vraie famille humaine, celle de David, comme Dieu l'avait promis. »
 - **Source** : cours 18/03, lignes 371 à 374.
 
-## Fils légers réparés
+## Fil léger réparé
 
-### 6. Le remplaçant de Judas
-- **Où** : leçon 2, partie « Des hommes choisis pour voir et entendre ».
-- **Ce que le lecteur attend** : qui a été choisi.
-- **Avant** : « il faut remplacer Judas. Pierre pose une condition. »
-- **Après** : « il faut remplacer Judas. Avant que Matthias soit désigné, Pierre pose une condition. »
-- **Source** : Actes 1:15-26 (Chérubin).
-
-### 7. La maison de Corneille
-- **Où** : leçon 3, partie « Chez un officier romain ».
-- **Ce que le lecteur attend** : l'effet du discours sur ceux qui l'attendaient.
-- **Avant** : « Il n'a pas fallu une minute. Le livre des Actes des Apôtres, qui rapporte la scène, est de saint Luc. »
-- **Après** : « Il n'a pas fallu une minute, et Pierre fait baptiser Corneille avec tous les siens. Le livre des Actes des Apôtres, qui rapporte la scène, est de saint Luc. »
-- **Source** : Actes 10:44-48 (Chérubin).
+### 6. Ce que Nicée a répondu
+- **Où** : leçon 6, partie « Reconnus, et non choisis », encadré.
+- **Ce que le lecteur attend** : la question « le Fils de Dieu est-il vraiment Dieu ? » est posée, un concile se réunit pour elle, et sa réponse n'est dite nulle part.
+- **Avant** : « le Fils de Dieu est-il vraiment Dieu ? Ses textes ne parlent pas de la liste des livres saints »
+- **Après** : « le Fils de Dieu est-il vraiment Dieu ? Le concile répondit que oui. Ses textes ne parlent pas de la liste des livres saints »
+- **Source** : cours 18/01, lignes 1038 et 1071 (la divinité du Christ, contre Arius).
 
 ## Fils légers laissés
+- **Leçon 2, le remplaçant de Judas** : on ne dit pas qui est choisi. La scène sert à donner la condition posée par Pierre, et elle la donne.
+- **Leçon 3, la maison de Corneille** : on ne dit pas l'effet du discours. La leçon l'emploie pour montrer l'annonce en quelques phrases.
 - **Leçon 1, les prédicateurs de Galatie** : on ne dit pas ce qu'ils enseignaient. La phrase sert à montrer qu'il n'y a qu'un Évangile, et elle suffit.
 - **Leçon 5, l'homme qui voudrait enterrer son père** : on ne dit pas s'il suit Jésus. Seul le verbe « suivre » compte ici, et Matthieu ne le dit pas non plus.
 - **Leçon 8, la croix qui parle** : le cours ne dit pas ses paroles. Le détail montre l'étrangeté du livre.
@@ -69,3 +64,13 @@ Cinq réels, deux légers, tous réparés dans `18-la-formation-et-l-historicite
 - **Leçon 15, la fin de Marc** : son contenu n'est pas dit. L'encadré ne parle que de sa présence dans les manuscrits.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+- **Retiré, leçon 2** : « Avant que Matthias soit désigné ». Le nom arrivait sans présentation et ne servait plus ensuite.
+- **Retiré, leçon 3** : le baptême de Corneille. Cet épilogue coupait « Il n'a pas fallu une minute », qui répond à la question d'ouverture, et laissait croire que la minute comptait aussi pour le baptême.
+- **Récrit, leçon 8, Judas** : on ne savait pas de l'esprit de qui il s'agissait ; la phrase le dit, et suit de plus près le cours (18/01, ligne 1134).
+- **Raccourci, leçon 8, Jésus à douze ans** : « reste au Temple » faisait demander pourquoi il y restait.
+- **Raccourci, leçon 7, les généalogies** : une seule phrase suffit pour dire que l'explication manque, et l'on revient plus vite à Tatien.
+- **Ajouté, leçon 6** : la réponse du concile de Nicée, oubliée à la première lecture (fil 6).
+- **Gardés tels quels** : la décision des Apôtres sur la circoncision et l'apparition à Paul, contrôlées dans la Chérubin (Actes 9 et 15, 1 Corinthiens 15:8) et le cours 18/05.
+- Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.

@@ -56,7 +56,7 @@ Un réel, quatre légers, tous réparés. Contrôle passé (corps : 24 876 → 2
 - **Gêne** : légère.
 - **Avant** (ligne 720) :
   > <p>Ce qu'Isaïe avait dit à Ézékias s'est accompli. L'Assyrie est tombée, Babylone a pris sa place, et Juda s'est révolté contre elle. En 597, les Babyloniens emmènent le roi et les notables. En 587, ils reviennent, brûlent le Temple, abattent les murailles et déportent une grande partie de ceux qui restent.</p>
-- **Après** (ligne 722) :
+- **Après** (ligne 721) :
   > <p>Ce qu'Isaïe avait dit à Ézékias s'est accompli. L'Assyrie est tombée, Babylone a pris sa place, et Juda s'est révolté contre elle. En 597, les Babyloniens emmènent le roi et les notables, avec les trésors du palais et du Temple. En 587, ils reviennent, brûlent le Temple, abattent les murailles et déportent une grande partie de ceux qui restent.</p>
 - **Source** : 2 Rois 24:13 (« comme le Seigneur l'avait annoncé ») ; cours 17/07, ligne 328.
 
