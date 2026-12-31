@@ -139,7 +139,7 @@ Texte entier passé par la skill, prose, encadrés, exercices, corrigés, essent
 - Avant : Lisez bien la seconde moitié. Elle ne parle pas de celui qui n'aura pas été baptisé. Ce qui condamne, c'est de refuser de croire.
   Après : La seconde moitié ne parle pas de celui qui n'aura pas été baptisé : ce qui condamne, c'est de refuser de croire.
 - Avant : Tout tient au mot « empêché ». Celui qui pourrait
-  Après : Encore faut-il en être empêché. Celui qui pourrait
+  Après : Encore faut-il que l'on soit empêché de recevoir le sacrement. Celui qui pourrait
 - Avant : Lisez la dernière colonne de haut en bas. Le langage devient plus prudent à chaque ligne,
   Après : Dans la dernière colonne, le langage devient plus prudent à chaque ligne,
 - Avant : Suivez son raisonnement. L'Église baptise « pour le pardon des péchés », et elle emploie
