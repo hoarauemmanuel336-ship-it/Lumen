@@ -7,7 +7,7 @@ Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils r�
 - **Leçon** : 3, « Le pape, successeur de Pierre », ligne 184.
 - **Ce que le lecteur attend** : Paul reprend Pierre devant tout le monde. On veut savoir ce que Pierre a répondu ; le récit s'arrête au reproche.
 - **Avant** : <p>Pierre n'avait enseigné aucune erreur. Il croyait que païens et Juifs étaient égaux dans le Christ ; il avait seulement cessé, par peur, de vivre comme il croyait. Paul avait raison de le reprendre, et Pierre n'en a pas perdu sa charge. On peut donc faire à un pape un reproche juste sans nier qu'il soit le pape.</p>
-- **Après** : <p>Pierre n'avait enseigné aucune erreur. Il croyait que païens et Juifs étaient égaux dans le Christ ; il avait seulement cessé, par peur, de vivre comme il croyait. Paul avait raison de le reprendre, et Pierre n'en a pas perdu sa charge. On ne sait pas comment l'affaire se termina ; mais une lettre qui porte le nom de Pierre parle ensuite de {2 Pierre 3:15|notre bien-aimé frère Paul}. On peut donc faire à un pape un reproche juste sans nier qu'il soit le pape.</p>
+- **Après** : <p>Pierre n'avait enseigné aucune erreur. Il croyait que païens et Juifs étaient égaux dans le Christ ; il avait seulement cessé, par peur, de vivre comme il croyait. Paul avait raison de le reprendre, et Pierre n'en a pas perdu sa charge. On peut donc faire à un pape un reproche juste sans nier qu'il soit le pape.</p>
 - **Source** : cours/19/02.txt, ligne 878 (« On ne sait pas comment se termina l'incident », puis 2 Pierre 3:15) ; Chérubin, Galates 2:11-21 et 2 Pierre 3:15
 
 ## 2. Döllinger après son excommunication — gêne réelle
@@ -23,7 +23,7 @@ Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils r�
 - **Leçon** : 27, « L'erreur n'est pas toujours une faute », ligne 1786.
 - **Ce que le lecteur attend** : Samuel cherche parmi plusieurs frères celui que Dieu a choisi, et Dieu écarte l'aîné. Qui est le roi ?
 - **Avant** : <p>Quant à savoir ce qui se passe au fond de sa conscience, cela ne vous appartient pas. Dans l'Ancien Testament, le prophète Samuel cherche un jour, parmi plusieurs frères, celui que Dieu a choisi pour roi. Il se fie à la belle allure de l'aîné, et Dieu l'arrête : {1 Samuel 16:7|l'homme regarde l'apparence, mais le Seigneur regarde le cœur}.</p>
-- **Après** : <p>Quant à savoir ce qui se passe au fond de sa conscience, cela ne vous appartient pas. Dans l'Ancien Testament, le prophète Samuel cherche un jour, parmi plusieurs frères, celui que Dieu a choisi pour roi. Il se fie à la belle allure de l'aîné, et Dieu l'arrête : {1 Samuel 16:7|l'homme regarde l'apparence, mais le Seigneur regarde le cœur}. Le roi sera David, le plus jeune, que l'on avait laissé garder les brebis.</p>
+- **Après** : <p>Quant à savoir ce qui se passe au fond de sa conscience, cela ne vous appartient pas. Dans l'Ancien Testament, le prophète Samuel cherche un jour, parmi plusieurs frères, celui que Dieu a choisi pour roi. Ce sera David, le plus jeune. Mais Samuel se fie d'abord à la belle allure de l'aîné, et Dieu l'arrête : {1 Samuel 16:7|l'homme regarde l'apparence, mais le Seigneur regarde le cœur}.</p>
 - **Source** : Chérubin, 1 Samuel 16:6-13
 
 ## 4. Faut-il baptiser les petits enfants ? — gêne réelle
@@ -47,7 +47,7 @@ Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils r�
 - **Leçon** : 4, « Les évêques, ensemble et chacun », ligne 257.
 - **Ce que le lecteur attend** : Cinq exils, et rien sur ses retours.
 - **Avant** : <p>Au quatrième siècle, un prêtre d'Alexandrie, en Égypte, nommé Arius, enseigne que le Fils de Dieu a été créé, et qu'il n'est pas Dieu comme le Père. En 325, un concile réuni à Nicée le condamne. Mais dans les années qui suivent, beaucoup d'évêques d'Orient se rallient un temps à son erreur. Saint Athanase, l'évêque d'Alexandrie, leur résiste. On l'envoie cinq fois en exil, et le pape Jules le soutient. Que devait faire un chrétien dont l'évêque était passé du côté d'Arius ? Il n'avait pas à le suivre. L'évêque ne lui transmettait plus la foi de toute l'Église, celle que Nicée avait proclamée.</p>
-- **Après** : <p>Au quatrième siècle, un prêtre d'Alexandrie, en Égypte, nommé Arius, enseigne que le Fils de Dieu a été créé, et qu'il n'est pas Dieu comme le Père. En 325, un concile réuni à Nicée le condamne. Mais dans les années qui suivent, beaucoup d'évêques d'Orient se rallient un temps à son erreur. Saint Athanase, l'évêque d'Alexandrie, leur résiste. On l'envoie cinq fois en exil, le pape Jules le soutient, et il revient chaque fois. Que devait faire un chrétien dont l'évêque était passé du côté d'Arius ? Il n'avait pas à le suivre. L'évêque ne lui transmettait plus la foi de toute l'Église, celle que Nicée avait proclamée.</p>
+- **Après** : <p>Au quatrième siècle, un prêtre d'Alexandrie, en Égypte, nommé Arius, enseigne que le Fils de Dieu a été créé, et qu'il n'est pas Dieu comme le Père. En 325, un concile réuni à Nicée le condamne. Mais dans les années qui suivent, beaucoup d'évêques d'Orient se rallient un temps à son erreur. Saint Athanase, l'évêque d'Alexandrie, leur résiste. On l'envoie cinq fois en exil, et il revient chaque fois. Le pape Jules le soutient. Que devait faire un chrétien dont l'évêque était passé du côté d'Arius ? Il n'avait pas à le suivre. L'évêque ne lui transmettait plus la foi de toute l'Église, celle que Nicée avait proclamée.</p>
 - **Source** : cours/24/01.txt, lignes 221-227, 238, 250, 327 et 363
 
 ## 7. Ceux qui ne pouvaient pas signer à Nicée — gêne légère
@@ -79,7 +79,7 @@ Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils r�
 - **Leçon** : 14, « Une définition vaut par elle-même », ligne 924.
 - **Ce que le lecteur attend** : Rome annule le texte ; ce que fait le roi n'est pas dit.
 - **Avant** : <p>Ce courant, qui voulait borner l'autorité du pape au profit du roi, des évêques ou des conciles, s'appelle le <b>gallicanisme</b>, du nom latin de la France, <i>Gallia</i>. Les gallicans ne quittaient pas l'Église ; ils priaient pour le pape et le tenaient pour le premier. Rome déclara le texte sans valeur en 1690. Les idées, elles, restèrent en circulation pendant près de deux siècles.</p>
-- **Après** : <p>Ce courant, qui voulait borner l'autorité du pape au profit du roi, des évêques ou des conciles, s'appelle le <b>gallicanisme</b>, du nom latin de la France, <i>Gallia</i>. Les gallicans ne quittaient pas l'Église ; ils priaient pour le pape et le tenaient pour le premier. Rome déclara le texte sans valeur en 1690, et trois ans plus tard le roi renonça à le faire enseigner. Les idées, elles, restèrent en circulation pendant près de deux siècles.</p>
+- **Après** : <p>Ce courant, qui voulait borner l'autorité du pape au profit du roi, des évêques ou des conciles, s'appelle le <b>gallicanisme</b>, du nom latin de la France, <i>Gallia</i>. Les gallicans ne quittaient pas l'Église ; ils priaient pour le pape et le tenaient pour le premier. Rome déclara le texte sans valeur en 1690, et trois ans plus tard le roi renonça à l'imposer. Les idées, elles, restèrent en circulation pendant près de deux siècles.</p>
 - **Source** : cours/03/05.txt, lignes 749 et 789
 
 ## 11. L'étude sur le diaconat des femmes — gêne légère
@@ -87,7 +87,7 @@ Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils r�
 - **Leçon** : 18, « Quand le pape confirme », ligne 1198.
 - **Ce que le lecteur attend** : Rome « a fait étudier » la question ; on attend le résultat.
 - **Avant** : <p>La lettre parle des prêtres et des évêques. Elle ne règle pas la question d'un diaconat des femmes, que Rome a fait étudier à part. Les diacres sont ordonnés pour servir, sans être prêtres.</p>
-- **Après** : <p>La lettre parle des prêtres et des évêques. Elle ne règle pas la question d'un diaconat des femmes, que Rome a fait étudier à part. En 2025, la commission chargée de cette étude ne l'a pas jugé possible en l'état des recherches, sans donner cet avis pour définitif. Les diacres sont ordonnés pour servir, sans être prêtres.</p>
+- **Après** : <p>La lettre parle des prêtres et des évêques. Elle ne règle pas la question d'un diaconat des femmes, que Rome a fait étudier à part. Les diacres sont ordonnés pour servir, sans être prêtres. Un rapport publié en 2025 écarte cette possibilité dans l'état actuel des recherches, sans donner son jugement pour définitif.</p>
 - **Source** : cours/56/07.txt, partie « Les diaconesses » (rapport publié le 4 décembre 2025)
 
 ## 12. La contestation de 1968 — gêne légère
@@ -95,7 +95,7 @@ Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils r�
 - **Leçon** : 25, « La conscience et la contestation », ligne 1647.
 - **Ce que le lecteur attend** : Des centaines de signatures contre l'encyclique ; on ne sait pas si l'Église a cédé.
 - **Avant** : <p>L'Église distingue avec soin cette contestation de la difficulté personnelle (<i>Donum veritatis</i> 32). Elle y voit un mal. Elle pense aux fidèles qui ne sont pas théologiens : ils entendent des voix savantes contredire leurs pasteurs, et ils ne savent plus à qui se fier. L'unité pour laquelle le Christ a prié en est blessée.</p>
-- **Après** : <p>L'Église a maintenu son enseignement. Elle distingue avec soin cette contestation de la difficulté personnelle (<i>Donum veritatis</i> 32). Elle y voit un mal. Elle pense aux fidèles qui ne sont pas théologiens : ils entendent des voix savantes contredire leurs pasteurs, et ils ne savent plus à qui se fier. L'unité pour laquelle le Christ a prié en est blessée.</p>
+- **Après** : <p>L'Église a maintenu l'enseignement de l'encyclique. Elle distingue avec soin cette contestation de la difficulté personnelle (<i>Donum veritatis</i> 32). Elle y voit un mal. Elle pense aux fidèles qui ne sont pas théologiens : ils entendent des voix savantes contredire leurs pasteurs, et ils ne savent plus à qui se fier. L'unité pour laquelle le Christ a prié en est blessée.</p>
 - **Source** : cours/03/04.txt, ligne 611 (doctrine « enseignée constamment par le Magistère »)
 
 ## 13. Julien l'Apostat — gêne légère
