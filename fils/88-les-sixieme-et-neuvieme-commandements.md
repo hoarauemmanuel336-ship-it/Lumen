@@ -60,7 +60,7 @@ Lu en entier (19 leçons et le bilan). Trois fils réels et six légers, tous r�
 - **Gêne** : légère
 - **Avant** (ligne 1148) : <p>Qu'arrive-t-il quand un homme polygame demande le baptême ? L'Église reconnaît que sa situation est un drame. Il ne pourra garder qu'une épouse, mais il n'a pas le droit d'abandonner les autres : elles ont partagé sa vie, souvent sans avoir choisi la polygamie. La justice l'oblige gravement à tenir ses engagements envers elles et envers tous ses enfants (<i>Catéchisme</i>, n. 2387).</p>
 - **Après** : <p>Qu'arrive-t-il quand un homme polygame demande le baptême ? L'Église reconnaît que sa situation est un drame. Il ne pourra garder qu'une épouse, en principe la première, mais il n'a pas le droit d'abandonner les autres : elles ont partagé sa vie, souvent sans avoir choisi la polygamie. La justice l'oblige gravement à tenir ses engagements envers elles et envers tous ses enfants (<i>Catéchisme</i>, n. 2387).</p>
-- **Source** : `cours/74/05.txt`, ligne 455 (canon 1148). « En principe » garde la place de l'exception prévue par ce canon ; même formule que dans l'initiation « Le mariage ».
+- **Source** : `cours/88/08.txt`, lignes 949 et 992 ; `cours/74/05.txt`, ligne 455 (canon 1148). « En principe » garde la place de l'exception prévue par ce canon ; même formule que dans l'initiation « Le mariage ».
 
 ## 8. Anne et Peninna
 - **Leçon** : leçon 15, renoué avec la leçon 8
