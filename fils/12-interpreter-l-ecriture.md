@@ -11,7 +11,7 @@ Cinq réels et quatre légers, tous réparés. Texte lu en entier. Sources : cou
 - **Avant** (ligne 507) :
   > La parole s'adresse donc à un roi effrayé, à propos d'une guerre en cours. Une précision de langue a son importance. Le mot hébreu désigne une jeune femme en âge d'être mariée, sans dire par lui-même qu'elle est vierge. Quelques siècles plus tard, bien avant Jésus, des Juifs traduisent la Bible en grec. Ils emploient à cet endroit le mot « vierge ».
 - **Après** (ligne 507) :
-  > La parole s'adresse donc à un roi effrayé, à propos d'une guerre en cours. Les deux rois échouent en effet devant Jérusalem, et l'Assyrie, la grande puissance du temps, envahit bientôt leurs terres. Qui était l'enfant, pour les gens de cette époque ? Le texte ne le dit pas. Une précision de langue a son importance. Le mot hébreu désigne une jeune femme en âge d'être mariée, sans dire par lui-même qu'elle est vierge. Quelques siècles plus tard, bien avant Jésus, des Juifs traduisent la Bible en grec. Ils emploient à cet endroit le mot « vierge ».
+  > La parole s'adresse donc à un roi effrayé, à propos d'une guerre en cours. Les deux rois échouent en effet devant Jérusalem, et l'Assyrie, la grande puissance du temps, envahit bientôt leurs terres. Le texte ne dit pas qui était l'enfant pour les gens de l'époque. Une précision de langue a son importance. Le mot hébreu désigne une jeune femme en âge d'être mariée, sans dire par lui-même qu'elle est vierge. Quelques siècles plus tard, bien avant Jésus, des Juifs traduisent la Bible en grec. Ils emploient à cet endroit le mot « vierge ».
 - **Source** : Isaïe 7:1 ; 2 Rois 15:29 et 16:5-9 ; cours 13/06, ligne 142 (chute de Damas, 734-732) ; cours 17/02, ligne 31. L'initiation sur Isaïe dit de même que le texte ne nomme pas l'enfant (`17-isaie.source.html`, ligne 267).
 
 ### 2. Le calcul des cent cinquante-trois poissons
@@ -31,7 +31,7 @@ Cinq réels et quatre légers, tous réparés. Texte lu en entier. Sources : cou
 - **Avant** (ligne 923) :
   > Moïse a fait sortir Israël d'Égypte et lui a fait passer la mer. Au désert, sur une montagne, le Sinaï, Dieu lui donne pour le peuple la Loi, avec les Dix Commandements. Mais pendant qu'il est là-haut, le peuple s'impatiente et se fabrique un veau d'or à adorer. Moïse redescend, et sa colère est terrible. Puis il remonte vers Dieu et parle pour les coupables : {Exode 32:32|Et maintenant, veuille pardonner leur péché ! Sinon, efface-moi du livre que tu as écrit.}
 - **Après** (ligne 923) :
-  > Moïse a fait sortir Israël d'Égypte et lui a fait passer la mer. Au désert, sur une montagne, le Sinaï, Dieu lui donne pour le peuple la Loi, avec les Dix Commandements. Mais pendant qu'il est là-haut, le peuple s'impatiente et se fabrique un veau d'or à adorer. Moïse redescend, et sa colère est terrible. Puis il remonte vers Dieu et parle pour les coupables : {Exode 32:32|Et maintenant, veuille pardonner leur péché ! Sinon, efface-moi du livre que tu as écrit.} La faute est punie, mais Dieu accepte de marcher encore avec ce peuple, et il renouvelle son Alliance avec lui.
+  > Moïse a fait sortir Israël d'Égypte et lui a fait passer la mer. Au désert, sur une montagne, le Sinaï, Dieu lui donne pour le peuple la Loi, avec les Dix Commandements. Mais pendant qu'il est là-haut, le peuple s'impatiente et se fabrique un veau d'or à adorer. Moïse redescend, et sa colère est terrible. Puis il remonte vers Dieu et parle pour les coupables : {Exode 32:32|Et maintenant, veuille pardonner leur péché ! Sinon, efface-moi du livre que tu as écrit.} Dieu punit la faute, mais il écoute Moïse et accepte de marcher encore avec ce peuple.
 - **Avant** (ligne 924) :
   > Regardez où il se tient. Il porte au peuple la parole de Dieu, et il porte à Dieu la prière du peuple. On appelle <b>médiateur</b> celui qui se tient ainsi entre deux et les unit. C'est le trait que Moïse annonce.
 - **Après** (ligne 924) :
@@ -45,12 +45,8 @@ Cinq réels et quatre légers, tous réparés. Texte lu en entier. Sources : cou
 - **Avant** (ligne 1333) :
   > Leur raisonnement est simple. Dieu est juste. Or tu souffres. Tu as donc péché : avoue-le. L'un d'eux lui demande : {Job 4:7|Souviens-toi : quel innocent a jamais péri ?} Job refuse. Il crie sa douleur, il réclame que Dieu s'explique, et il ne s'invente pas des fautes pour faire plaisir à ses visiteurs. La discussion occupe presque tout le livre. À la fin, Dieu prend la parole, et il dit à l'un des amis qu'il est en colère contre eux trois : {Job 42:7|vous n’avez pas parlé de moi avec droiture, comme l’a fait mon serviteur Job}.
 - **Après** (ligne 1333) :
-  > Leur raisonnement est simple. Dieu est juste. Or tu souffres. Tu as donc péché : avoue-le. L'un d'eux lui demande : {Job 4:7|Souviens-toi : quel innocent a jamais péri ?} Job refuse. Il crie sa douleur, il réclame que Dieu s'explique, et il ne s'invente pas des fautes pour faire plaisir à ses visiteurs. La discussion occupe presque tout le livre. À la fin, Dieu prend la parole. Il ne dit pas à Job pourquoi il a souffert. Il lui fait voir la grandeur de sa création, et Job, qui a enfin rencontré celui qu'il appelait, s'incline. Puis Dieu dit à l'un des amis qu'il est en colère contre eux trois : {Job 42:7|vous n’avez pas parlé de moi avec droiture, comme l’a fait mon serviteur Job}. Job prie pour eux, et Dieu lui donne de nouveau des enfants, et le double des biens qu'il avait perdus.
-- **Avant** (ligne 1334) :
-  > Mesurez ce que cela signifie. Pendant des pages, la Bible rapporte des discours pieux, bien tournés, pleins du nom de Dieu, et elle finit par nous dire qu'ils avaient tort. Dans un débat, chacun parle en son nom. L'enseignement se dégage du livre entier.
-- **Après** (ligne 1334) :
-  > Mesurez ce que signifie ce reproche fait aux amis. Pendant des pages, la Bible rapporte des discours pieux, bien tournés, pleins du nom de Dieu, et elle finit par nous dire qu'ils avaient tort. Dans un débat, chacun parle en son nom. L'enseignement se dégage du livre entier.
-- **Source** : Job 38 à 42, surtout 42:5-13 ; cours 16/02, lignes 925, 1196, 1213 et 1449.
+  > Leur raisonnement est simple. Dieu est juste. Or tu souffres. Tu as donc péché : avoue-le. L'un d'eux lui demande : {Job 4:7|Souviens-toi : quel innocent a jamais péri ?} Job refuse. Il crie sa douleur, il réclame que Dieu s'explique, et il ne s'invente pas des fautes pour faire plaisir à ses visiteurs. La discussion occupe presque tout le livre. À la fin, Dieu prend la parole. Il ne dit pas à Job pourquoi il a souffert. Il lui fait voir la grandeur de sa création, et Job, qui a enfin rencontré celui qu'il appelait, s'incline. Puis Dieu dit à l'un des amis qu'il est en colère contre eux trois : {Job 42:7|vous n’avez pas parlé de moi avec droiture, comme l’a fait mon serviteur Job}.
+- **Source** : Job 38 à 42, surtout 42:5-7 ; cours 16/02, lignes 925, 1196, 1213 et 1449.
 
 ### 5. David devant Natan
 - **Où** : leçon 29, « Lire depuis sa propre vie ».
@@ -59,7 +55,7 @@ Cinq réels et quatre légers, tous réparés. Texte lu en entier. Sources : cou
 - **Avant** (ligne 1997) :
   > Si Natan avait commencé par là, David se serait défendu. Un roi trouve toujours des raisons. L'histoire l'a pris par un autre côté. Il croyait regarder par une fenêtre le crime d'un inconnu. Il avait devant lui un miroir, et il s'est condamné lui-même.
 - **Après** (ligne 1997) :
-  > Si Natan avait commencé par là, David se serait défendu. Un roi trouve toujours des raisons. L'histoire l'a pris par un autre côté. Il croyait regarder par une fenêtre le crime d'un inconnu. Il avait devant lui un miroir, et il s'est condamné lui-même. Il ne se défend plus : {2 Samuel 12:13|J’ai péché contre le Seigneur.} Natan lui annonce alors que Dieu lui pardonne, et qu'il ne mourra pas.
+  > David avoue : {2 Samuel 12:13|J’ai péché contre le Seigneur.} Natan lui annonce que Dieu lui pardonne, et qu'il ne mourra pas. Si le prophète l'avait accusé d'emblée, David se serait défendu. Un roi trouve toujours des raisons. L'histoire l'a pris par un autre côté. Il croyait regarder par une fenêtre le crime d'un inconnu. Il avait devant lui un miroir, et il s'est condamné lui-même.
 - **Source** : 2 Samuel 12:13.
 
 ## Fils légers, réparés
@@ -71,7 +67,7 @@ Cinq réels et quatre légers, tous réparés. Texte lu en entier. Sources : cou
 - **Avant** (ligne 1217) :
   > Que veut donc dire celle-ci ? Matthieu l'annonce dans sa première phrase : {Matthieu 1:1|Généalogie de Jésus Christ, fils de David, fils d’Abraham.} Fils de David : il est le roi promis. Fils d'Abraham : par lui s'accomplit la promesse que toutes les nations seraient bénies. Puis il range les siècles en trois périodes de quatorze générations : jusqu'au grand roi, jusqu'à la catastrophe de l'exil, jusqu'au Christ. L'histoire d'Israël avait un sens, et elle menait à quelqu'un.
 - **Après** (ligne 1217) :
-  > Que veut donc dire celle-ci ? Matthieu l'annonce dans sa première phrase : {Matthieu 1:1|Généalogie de Jésus Christ, fils de David, fils d’Abraham.} Fils de David : il est le roi promis. Fils d'Abraham : par lui s'accomplit la promesse que toutes les nations seraient bénies. Puis il range les siècles en trois périodes de quatorze générations : jusqu'au grand roi, jusqu'à la catastrophe de l'exil, jusqu'au Christ. C'est pour garder ce compte qu'il a passé des rois. Quatorze rappelle peut-être David : en hébreu, les lettres servaient aussi de chiffres, et celles de son nom font quatorze. L'histoire d'Israël avait un sens, et elle menait à quelqu'un.
+  > Que veut donc dire celle-ci ? Matthieu l'annonce dans sa première phrase : {Matthieu 1:1|Généalogie de Jésus Christ, fils de David, fils d’Abraham.} Fils de David : il est le roi promis. Fils d'Abraham : par lui s'accomplit la promesse que toutes les nations seraient bénies. Puis il range les siècles en trois périodes de quatorze générations, et c'est pour garder ce compte qu'il a passé des rois. Quatorze rappelle peut-être David : en hébreu, les lettres servaient aussi de chiffres, et celles de son nom font quatorze. La liste va ainsi jusqu'au grand roi, jusqu'à la catastrophe de l'exil, jusqu'au Christ. L'histoire d'Israël avait un sens, et elle menait à quelqu'un.
 - **Source** : cours 12/04, lignes 168 et 204 (« peut-être » : le cours le donne comme une hypothèse répandue).
 
 ### 7. L'homme qui meurt en touchant l'arche
@@ -91,7 +87,7 @@ Cinq réels et quatre légers, tous réparés. Texte lu en entier. Sources : cou
 - **Avant** (ligne 1766) :
   > Le service n'est pas apprécié. Bossuet, le plus grand théologien français de l'époque, lit l'ouvrage avec effroi. Que deviendra la foi des simples gens si on leur dit que Moïse n'a pas tout écrit ? Il obtient du roi que l'on détruise le livre. Environ mille trois cents exemplaires disparaissent, et Simon doit quitter sa congrégation.
 - **Après** (ligne 1766) :
-  > Le service n'est pas apprécié. Bossuet, le plus grand théologien français de l'époque, lit l'ouvrage avec effroi. Que deviendra la foi des simples gens si on leur dit que Moïse n'a pas tout écrit ? Il obtient du roi que l'on détruise le livre. Environ mille trois cents exemplaires disparaissent, et Simon doit quitter sa congrégation. Le livre reparaît pourtant, à partir de copies, et une édition revue sort en Hollande en 1685.
+  > Le service n'est pas apprécié. Bossuet, le plus grand théologien français de l'époque, lit l'ouvrage avec effroi. Que deviendra la foi des simples gens si on leur dit que Moïse n'a pas tout écrit ? Il obtient du roi que l'on détruise le livre. Environ mille trois cents exemplaires disparaissent, et Simon doit quitter sa congrégation. Le livre reparaît pourtant, à partir de copies.
 - **Source** : cours 12/05, ligne 68.
 
 ### 9. L'exemple promis pour la critique des formes
@@ -102,6 +98,10 @@ Cinq réels et quatre légers, tous réparés. Texte lu en entier. Sources : cou
   > La troisième remonte plus haut encore, avant l'écriture. C'est la <b>critique des formes</b>. Elle prend une petite unité, un miracle, une parabole, un chant, et demande à quoi elle servait quand on se la transmettait de vive voix. Ce chant de victoire, qui le chantait, et quand ? Ce récit de guérison, le racontait-on à ceux qui se préparaient au baptême ?
 - **Après** (ligne 1851) :
   > La troisième remonte plus haut encore, avant l'écriture. C'est la <b>critique des formes</b>. Elle prend une petite unité, un miracle, une parabole, un chant, et demande à quoi elle servait quand on se la transmettait de vive voix. Prenez le psaume 13. Il commence par une plainte, passe à une demande et finit dans la confiance, et d'autres psaumes suivent le même chemin. On y reconnaît la prière d'un fidèle dans l'épreuve, que la communauté a reprise et chantée.
+- **Avant** (ligne 1852) :
+  > Elle nous rappelle une chose que l'on oublie devant un livre relié : avant d'être lue, la Bible a été vécue, racontée et chantée.
+- **Après** (ligne 1852) :
+  > Cette étape nous rappelle une chose que l'on oublie devant un livre relié : avant d'être lue, la Bible a été vécue, racontée et chantée.
 - **Source** : cours 12/05, ligne 557 ; psaume 13.
 
 ## Fils légers laissés
@@ -114,3 +114,18 @@ Cinq réels et quatre légers, tous réparés. Texte lu en entier. Sources : cou
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Initiation relue en entier par un agent qui n'a pas écrit. Les faits et les versets ajoutés ont été contrôlés dans les cours et la Chérubin : tous exacts. Aucun autre fil réel trouvé. Les « après » ci-dessus donnent le texte final. Ce qui a été corrigé :
+
+- **1, Achaz** : la question posée puis fermée (« Qui était l'enfant ? Le texte ne le dit pas ») devient une seule phrase, pour ne pas rouvrir une attente.
+- **3, Moïse** : la réponse de Dieu est raccourcie et dit qu'il écoute Moïse, ce qui prépare le mot « médiateur ». Le renouvellement de l'Alliance est retiré : le paragraphe n'avait pas encore parlé d'Alliance.
+- **4, Job** : la réponse de Dieu reste. Les enfants et les biens rendus sont retirés : c'était un épilogue, posé après la phrase forte (« vous n'avez pas parlé de moi avec droiture ») dont dépend la suite. Le paragraphe suivant retrouve son texte d'origine.
+- **5, David** : l'aveu et le pardon passent au début du paragraphe, juste après « Cet homme, c'est toi ! ». La phrase « il s'est condamné lui-même » le ferme de nouveau.
+- **6, Matthieu** : l'explication du compte vient avant l'énumération, qui mène de nouveau droit à « elle menait à quelqu'un ».
+- **8, Richard Simon** : l'édition de 1685 en Hollande est retirée ; il suffit de savoir que le livre reparaît.
+- **9, critique des formes** : « Elle nous rappelle » ne disait plus clairement de quoi l'on parlait ; c'est maintenant « Cette étape nous rappelle ».
+- **2 et 7** : gardés tels quels.
+
+Accord vérifié avec les exercices, les corrigés, l'essentiel et les mots clés : rien à changer. Skill humaniser passée sur les phrases ajoutées ou changées. Décision d'Emmanuel : aucune.
