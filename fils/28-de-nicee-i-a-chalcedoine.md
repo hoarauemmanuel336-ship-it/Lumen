@@ -85,3 +85,7 @@ Gardés tels quels : 3 (le pape Libère), 6 (« cherche en vain ») et 7 (les Wi
 Annonces et questions suivies dans les treize leçons et le bilan : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
 
 Décision d'Emmanuel : aucune.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. Aucune phrase retouchée.

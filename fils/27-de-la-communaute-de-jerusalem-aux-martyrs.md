@@ -117,3 +117,68 @@ Les faits ajoutés ont été contrôlés dans les cours 27/01, 03, 04, 05 et 06,
 - **Accord** : exercices, corrigés, essentiel, mots clés et bilan disent la même chose que le texte réparé ; rien à y changer.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Texte entier passé, encadrés, exercices, corrigés et bilan compris ; 20 endroits retouchés, tout le reste gardé tel quel.
+
+- **Leçon 1, ouverture**
+  - **Avant** : « et lui dit ce qu'il refusait d'avouer. Entre les deux, il s'est passé quelque chose. »
+  - **Après** : « et lui dit ce qu'il refusait d'avouer. »
+- **Leçon 3, un seul ordre refusé**
+  - **Avant** : « Regardez de près ce que font ces hommes. Quand on les convoque, ils viennent. Quand on les interroge, ils répondent. Quand on les frappe, ils ne rendent pas les coups. Ils reconnaissent »
+  - **Après** : « Ces hommes viennent quand on les convoque, répondent quand on les interroge et ne rendent pas les coups quand on les frappe. Ils reconnaissent »
+- **Leçon 7, les judaïsants**
+  - **Avant** : « Il serait trop facile de les croire bornés. Ils ont de bonnes raisons »
+  - **Après** : « Ils ont de bonnes raisons »
+- **Leçon 7, la lettre**
+  - **Avant** : « La formule est étonnante. Ces hommes viennent de discuter longuement, et ils nomment l'Esprit Saint avant eux. »
+  - **Après** : « Ces hommes viennent de discuter longuement, et ils nomment pourtant l'Esprit Saint avant eux. »
+- **Leçon 8, quatre demandes**
+  - **Avant** : « Cette liste surprend. Si la Loi de Moïse »
+  - **Après** : « Mais si la Loi de Moïse »
+- **Leçon 8, Pierre à Antioche**
+  - **Avant** : « Mais son geste parlait plus fort que lui. En quittant la table des païens, il leur »
+  - **Après** : « Mais en quittant la table des païens, il leur »
+- **Leçon 9, après 70**
+  - **Avant** : « tournait autour d'un lieu. Plus de sacrifices, plus de prêtres au travail, plus de pèlerinages. »
+  - **Après** : « tournait autour d'un lieu : il n'a plus ni sacrifices ni pèlerinages, et ses prêtres sont sans travail. »
+- **Leçon 10, Athènes**
+  - **Avant** : « selon ceux qui l'écoutent. Il va les chercher là où ils sont. Mais le message reste le même »
+  - **Après** : « selon ceux qui l'écoutent, mais le message reste le même »
+- **Leçon 10, la phrase aux Romains**
+  - **Avant** : « Sa phrase aux Romains devient claire. Il n'a pas parlé à tout le monde. Il a allumé »
+  - **Après** : « Sa phrase aux Romains devient claire : sans avoir parlé à tout le monde, il a allumé »
+- **Leçon 10, corrigé de la méthode**
+  - **Avant** : « S'il restait partout, il n'aurait »
+  - **Après** : « S'il s'était installé pour de bon dans une ville, il n'aurait »
+- **Leçon 11, ouverture**
+  - **Avant** : « avant les Apôtres, et ce quelqu'un n'a pas laissé son nom. »
+  - **Après** : « avant les Apôtres, sans laisser son nom. »
+- **Leçon 13, la tombe de Pierre**
+  - **Avant** : « Il y a aussi un silence qui parle. »
+  - **Après** : « Un silence compte aussi. »
+- **Leçon 14, Paul avant de partir**
+  - **Avant** : « Il ne nomme pas un chef au hasard. Il prie avec »
+  - **Après** : « Il prie avec »
+- **Leçon 15, la lettre de Rome**
+  - **Avant** : « La conclusion s'impose. La communauté peut approuver »
+  - **Après** : « La communauté peut donc approuver »
+- **Leçon 16, le mot d'Irénée**
+  - **Avant** : « Voici ce qu'il veut dire. Si toutes les Églises »
+  - **Après** : « Autrement dit, si toutes les Églises »
+- **Leçon 18, Calliste**
+  - **Avant** : « Remarquez au passage qui l'on vient de croiser. Un ancien esclave, failli et condamné aux mines, est devenu pape. »
+  - **Après** : « Un ancien esclave, failli et condamné aux mines, est donc devenu pape. »
+- **Leçon 20, la réponse de Trajan**
+  - **Avant** : « est brève. Elle va décider »
+  - **Après** : « est brève, et elle va décider »
+- **Leçon 21, corrigé de l'édit**
+  - **Avant** : « Ce qui change est ailleurs : le nom de chrétien n'est plus un crime. »
+  - **Après** : « Ce qui change, c'est que le nom de chrétien n'est plus un crime. »
+- **Leçon 22, ouverture**
+  - **Avant** : « Voilà, en peu de mots, l'histoire du mot « martyr ». »
+  - **Après** : « C'est, en bref, l'histoire du mot « martyr ». »
+- **Leçon 25, le gril**
+  - **Avant** : « Le gril, lui, a contre lui davantage de choses. »
+  - **Après** : « Pour le gril, les raisons de douter sont plus nombreuses. »

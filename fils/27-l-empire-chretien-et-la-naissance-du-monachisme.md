@@ -144,3 +144,11 @@ Chaque ajout a été contrôlé dans sa source, ouverte, et l'initiation relue e
 - **Maxime (leçons 13 et 16)** : « tué Gratien », comme à la leçon 12, au lieu de « renversé ». « Les deux hommes » pouvait désigner Théodose et Maxime depuis que celui-ci est nommé : c'est maintenant « Ambroise et lui ».
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. 1 phrase retouchée.
+
+- raccord :
+  - avant : et qui règne alors sur la Gaule, à Trèves.
+  - après : et qui règne alors sur la Gaule depuis Trèves.

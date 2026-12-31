@@ -139,3 +139,8 @@ Les onze fils tiennent et leurs sources ont été ouvertes. Huit réparations so
 - **11, Nazareth** : on redit que c'est Élisée qui avait guéri Naaman, onze leçons plus tôt.
 
 Fil léger laissé en plus : Moïse « sait qu'il n'y entrera pas » (leçon 2), sans la raison. La phrase sert à demander qui parlera après lui, et la raison demanderait un récit à part. Exercices, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « David verra pourtant l'un de ses fils en tuer un autre, puis se révolter contre lui. Les suites du mal, elles, demeurent. »
+  **Après** : « Les suites du mal, elles, demeurent : David verra l'un de ses fils en tuer un autre, puis se révolter contre lui. »

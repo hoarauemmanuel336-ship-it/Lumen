@@ -72,3 +72,15 @@ Chaque ajout a été contrôlé dans les cours 28/06, 28/07 et 28/08, l'initiati
 - **Repris**, leçon 16 : « On l'exile, on le bat. » retrouve sa phrase courte.
 - **Gardés tels quels** : la prière de Martin (leçon 9) et le concile de 787 (leçon 15).
 - Aucun autre fil réel trouvé. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. 2 phrases retouchées.
+
+- deux phrases de suite bâties sur un deux-points :
+  - avant : La dernière est juste : pour trancher, il faudra un concile et l'accord du pape.
+  - après : La dernière est juste, et il faudra, pour trancher, un concile et l'accord du pape.
+
+- phrase embarrassée, « en » loin de son mot :
+  - avant : En Occident, l'Afrique, dont des évêques avaient excommunié Vigile, finit par céder : on en a déposé ou exilé plusieurs.
+  - après : En Occident, des évêques d'Afrique avaient excommunié Vigile. On en dépose ou on en exile plusieurs, et l'Afrique finit par céder.

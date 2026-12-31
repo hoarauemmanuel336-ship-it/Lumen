@@ -87,3 +87,6 @@ Initiation relue en entier, sources rouvertes (Matthieu 21, Isaïe 22, 36 et 37,
 - **Fil 5** : oublié, réparé en quatre mots.
 - Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
 - Rien à décider.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

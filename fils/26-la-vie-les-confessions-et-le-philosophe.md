@@ -102,3 +102,15 @@ Exercices, corrigés, essentiel et mots clés des leçons touchées : en accord,
 
 ### À savoir
 Le résultat d'ensemble de l'enquête sur les clercs (tous vivaient sans rien en propre, sauf quelques-uns que la loi empêchait encore de se défaire de leurs biens) manque au cours 26/02, ligne 315. Il est donné par une étude des Sermons 355 et 356 (revue *Concept*, université Villanova), consultée en ligne et non dans le texte d'Augustin. Il n'est donc pas entré dans l'initiation ; il la compléterait en une phrase, une fois vérifié dans le *Sermon* 356.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. 2 phrases retouchées.
+
+- « confirmer » à deux phrases d'écart :
+  - avant : demandent au pape Innocent de confirmer leur décision. Il la confirme, et Augustin
+  - après : demandent au pape Innocent de confirmer leur décision. Il le fait, et Augustin
+
+- phrase alourdie par l'ajout :
+  - avant : Isaïe vient lui dire que la ville ne sera pas prise et qu'il doit se fier à Dieu, et il termine ainsi :
+  - après : Isaïe vient lui dire que la ville ne sera pas prise. Il lui demande de se fier à Dieu, et il termine ainsi :

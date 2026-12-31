@@ -68,3 +68,8 @@ Les seize leçons, les exercices et le bilan ont été relus en suivant les anno
 - **Accord** : objectif, essentiel, exercice « Suivre les survivants » et bilan disent la même chose ; rien à y changer.
 - **Les mères du quatrième poème** (leçon 12) : le silence voulu est laissé, la décision reste à Emmanuel. Mon avis : le dire. La phrase annonce « le pire » et « sans détour », et le lecteur reste sans savoir quoi. La phrase proposée plus haut est exacte (Lamentations 4:10).
 - Humaniser passée sur chaque phrase ajoutée ou changée.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Le livre ne dit pas ce qu'ils sont devenus, et il ne raconte pas non plus la mort de Jérémie. »
+  **Après** : « Le livre ne dit ni ce qu'ils sont devenus, ni comment Jérémie est mort. »

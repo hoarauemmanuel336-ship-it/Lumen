@@ -175,3 +175,85 @@ Repris :
 - **13, Gélase** : phrase allégée, même fait.
 
 À décider par Emmanuel : rien.
+
+## Humaniser
+Texte entier passé ; 26 passages retouchés.
+
+- **Introduction**
+  - Avant : En quelques siècles, la carte de l'Église a été redessinée. Ce cours raconte comment, et ce que les chrétiens ont fait, en bien et en mal.
+  - Après : Ce cours raconte comment la carte de l'Église a été ainsi redessinée, et ce que les chrétiens ont fait, en bien et en mal.
+- **Leçon 1**
+  - Avant : Puis il fait une chose étonnante. Il ne se proclame pas empereur. Il renvoie
+  - Après : Puis, chose étonnante, il ne se proclame pas empereur. Il renvoie
+- **Leçon 1**
+  - Avant : Il se retrouve à négocier des trêves, à payer les soldats et à nourrir Rome avec le blé des terres de l'Église, parce que personne d'autre ne le fait.
+  - Après : Il lui faut négocier des trêves, payer les soldats et nourrir la ville avec le blé des terres de l'Église, parce que personne d'autre ne le fait.
+- **Leçon 2**
+  - Avant : Entrons dans un royaume germanique, au Ve siècle. Les guerriers et leur roi y sont peu nombreux, et ils sont ariens.
+  - Après : Dans un royaume germanique du Ve siècle, les guerriers et leur roi sont peu nombreux, et ils sont ariens.
+- **Leçon 4**
+  - Avant : L'histoire pourrait s'arrêter là. Mais il voit en songe
+  - Après : Mais il voit en songe
+- **Leçon 4**
+  - Avant : Dans leurs bagages, ces moines emportent une habitude qui va changer la vie de tous les chrétiens.
+  - Après : Ces moines emportent avec eux une habitude qui va changer, pour tous les chrétiens, la façon de demander pardon à Dieu.
+- **Leçon 4**
+  - Avant : Ces moines ne cherchaient pas à changer l'Europe. Ils avaient quitté ce qu'ils aimaient
+  - Après : Ces moines avaient quitté ce qu'ils aimaient
+- **Leçon 5**
+  - Avant : La réponse du roi fait sourire. Il voulait aussi la paix dans son royaume. Mais il avait saisi quelque chose de juste. Personne, à Whitby, ne discutait de la foi. Pâques est pourtant la plus grande fête
+  - Après : La réponse du roi fait sourire, et il voulait aussi la paix dans son royaume. Elle touche pourtant juste. Personne, à Whitby, ne discutait de la foi, mais Pâques est la plus grande fête
+- **Leçon 7**
+  - Avant : L'histoire continue plus au sud. Les Bulgares sont des cavaliers venus des steppes, qui gouvernent une population slave au sud du Danube.
+  - Après : Au sud du Danube, une population slave obéit aux Bulgares, des cavaliers venus des steppes.
+- **Leçon 8**
+  - Avant : Nous sommes en Bohême, un petit pays slave autour de Prague
+  - Après : La Bohême est un petit pays slave autour de Prague
+- **Leçon 8**
+  - Avant : Mais regardez aussi la carte. À l'ouest
+  - Après : Mais la politique y a sa part aussi. À l'ouest
+- **Leçon 9**
+  - Avant : Le chef des chrétiens a une idée inattendue. Il propose que le gardien
+  - Après : Le chef des chrétiens propose alors, contre toute attente, que le gardien
+- **Leçon 9**
+  - Avant : et l'on se met à le regretter.
+  - Après : et on le regrette.
+- **Leçon 9**
+  - Avant : Les Lituaniens connaissent bien les chrétiens. Mais regardez leurs voisins. À l'ouest
+  - Après : Les Lituaniens connaissent bien les chrétiens, et ils ont deux raisons de se méfier de leur baptême. À l'ouest
+- **Leçon 9**
+  - Avant : Et l'Ordre teutonique ? Il prétend que
+  - Après : L'Ordre teutonique, lui, prétend que
+- **Leçon 9**
+  - Avant : En reconnaissant un saint, l'Église dit autre chose. Elle dit que cet homme
+  - Après : En reconnaissant un saint, l'Église dit que cet homme
+- **Leçon 10**
+  - Avant : Il se met à prêcher. Il n'y a qu'un seul Dieu. Il jugera tous les hommes. Il faut le prier et donner aux pauvres.
+  - Après : Il se met à prêcher : il n'y a qu'un seul Dieu, qui jugera tous les hommes ; il faut le prier et donner aux pauvres.
+- **Leçon 10**
+  - Avant : Un chrétien qui ouvre le Coran a une surprise : il y rencontre Jésus. Le Coran l'honore. Il l'appelle le Messie
+  - Après : Un chrétien qui ouvre le Coran est surpris d'y rencontrer Jésus. Le Coran l'honore et l'appelle le Messie
+- **Leçon 11**
+  - Avant : Allons voir en Égypte, d'où l'idée est venue.
+  - Après : L'idée est venue d'Égypte.
+- **Leçon 11**
+  - Avant : Mais écoutez un autre copte, l'évêque Jean de Nikiou, qui écrit quelques dizaines d'années après. Il parle de villes prises
+  - Après : Mais un autre copte, l'évêque Jean de Nikiou, qui écrit quelques dizaines d'années après, parle de villes prises
+- **Leçon 12**
+  - Avant : Ils se sont révoltés, ils ont été écrasés, ils sont devenus une minorité. Et ils sont toujours là. Que s'est-il passé ?
+  - Après : Ils se sont révoltés, ont été écrasés et sont devenus une minorité, mais ils sont toujours là. D'où vient la différence ?
+- **Leçon 12**
+  - Avant : Regardez d'abord qui priait, et dans quelle langue. L'Église d'Afrique
+  - Après : Il y a d'abord la langue de la prière. L'Église d'Afrique
+- **Leçon 13**
+  - Avant : C'est dans cette ville, entre la séduction et la crainte, que des chrétiens choisissent de parler.
+  - Après : (phrase retirée : elle annonçait la suite sans rien ajouter)
+- **Leçon 13**
+  - Avant : L'histoire est moins simple. Pélage défendait sa montagne.
+  - Après : Mais Pélage défendait sa montagne.
+- **Leçon 14**
+  - Avant : Remarquez pourtant ce qu'il ne dit pas. Il ne l'appelle pas prophète, et il en donne
+  - Après : Il ne l'appelle pourtant pas prophète, et il en donne
+- **Bilan**
+  - Avant : Il ne serait pas honnête de lui cacher le deuil : une Église perdue est une vraie perte.
+  - Après : Il ne serait pas honnête de lui cacher que la perte de l'Église d'Afrique est un deuil.

@@ -93,3 +93,8 @@ Versets et faits ajoutés contrôlés dans la Chérubin (Osée 11:11 ; 2 Rois 17
   - **Après** : « Ninive se convertit et elle est épargnée, jusqu'à ce qu'elle revienne à sa violence. »
 - **Fils 2, 5 et 7** : gardés tels quels.
 - Aucun fil réel oublié dans la lecture suivie des annonces et des questions. Aucune décision à prendre.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « et la page s'achève sur l'annonce »
+  **Après** : « et le texte s'achève sur l'annonce »

@@ -76,7 +76,7 @@ Texte entier passé, 15 retouches ; aucun fait, verset ni suite d'un fil touché
 
 - Leçon 4
   - Avant : La première question porte sur l'essentiel : quel commandement vient en premier ? Basile reprend
-  - Après : Ils demandent d'abord quel commandement passe avant les autres. Basile reprend
+  - Après : Les frères demandent d'abord quel commandement passe avant les autres. Basile reprend
 - Leçon 4
   - Avant : Basile a cette réponse étonnante : « L'amour
   - Après : Basile répond : « L'amour
@@ -100,7 +100,7 @@ Texte entier passé, 15 retouches ; aucun fait, verset ni suite d'un fil touché
   - Après : La dispute paraît mince. Mais on rend gloire à Dieu, et non à une créature : si l'on glorifie
 - Leçon 14
   - Avant : Diviniser est un mot fort. Il veut dire que, par le baptême, Dieu nous fait participer à sa propre vie. Nous ne devenons pas des dieux, nous recevons en cadeau une part à sa vie.
-  - Après : Diviniser veut dire que, par le baptême, Dieu nous fait participer à sa propre vie : nous la recevons en cadeau, sans devenir des dieux.
+  - Après : Diviniser veut dire que, par le baptême, Dieu nous fait participer à sa propre vie : c'est un cadeau, et nous ne devenons pas des dieux.
 - Leçon 15
   - Avant : Tirons-en la conséquence. Dans l'Empire romain
   - Après : Dans l'Empire romain
