@@ -12,7 +12,8 @@
        "diagramme": "01-la-revelation.html",
        "video": null,
        "desc": "Dieu qui se fait connaître, de la création au Christ.",
-       "abrege": "01-la-revelation.html"
+       "abrege": "01-la-revelation.html",
+       "cours": "lcneprbd"
       }
      ],
      "texte": "Dieu ne reste pas caché : il se fait connaître. La vue montre d’un regard les étapes de cette Révélation, de la création au Christ, et ce qui la distingue de ce que la raison seule peut savoir."
@@ -26,7 +27,8 @@
        "diagramme": "02-la-transmission-de-la-revelation.html",
        "video": null,
        "desc": "La Tradition, l’Écriture et le Magistère, et la foi qui se comprend toujours mieux.",
-       "abrege": "02-la-transmission-de-la-revelation.html"
+       "abrege": "02-la-transmission-de-la-revelation.html",
+       "cours": "ltemvnsr"
       }
      ],
      "texte": "Comment la Révélation arrive-t-elle jusqu’à nous ? La vue fait voir les trois réalités qui la portent ensemble, la Tradition, l’Écriture et le Magistère, et la manière dont la foi se comprend toujours mieux sans changer."
@@ -40,7 +42,8 @@
        "diagramme": "03-l-autorite-de-l-enseignement.html",
        "video": null,
        "desc": "Qui enseigne, le dogme, l’infaillibilité et les degrés d’adhésion.",
-       "abrege": "03-l-autorite-de-l-enseignement.html"
+       "abrege": "03-l-autorite-de-l-enseignement.html",
+       "cours": "ldmoiantbcv"
       }
      ],
      "texte": "Toutes les affirmations de l’Église n’ont pas le même poids. On y voit qui enseigne, ce qu’est un dogme, quand l’enseignement est infaillible et quelle adhésion chaque degré demande."
@@ -54,7 +57,8 @@
        "diagramme": "04-la-foi.html",
        "video": null,
        "desc": "L’acte de foi, ses motifs et l’accord de la foi et de la raison.",
-       "abrege": "04-la-foi.html"
+       "abrege": "04-la-foi.html",
+       "cours": "lvfmresb"
       }
      ],
      "texte": "Croire, c’est faire confiance à Dieu qui parle. La vue montre ce qu’est l’acte de foi, pourquoi il est raisonnable, et comment la foi et la raison s’accordent."
@@ -68,7 +72,8 @@
        "diagramme": "05-les-symboles-de-foi.html",
        "video": null,
        "desc": "Le Credo et les autres résumés de la foi.",
-       "abrege": "05-les-symboles-de-foi.html"
+       "abrege": "05-les-symboles-de-foi.html",
+       "cours": "lsndpc"
       }
      ],
      "texte": "Les Symboles sont les résumés de la foi qu’on récite, comme le Credo. La vue fait voir d’où ils viennent, ce qu’ils contiennent et comment ils sont construits."
@@ -88,14 +93,16 @@
        "desc": "La vérité, les sens, l’intelligence, et ce que l’homme peut connaître.",
        "diagramme": "06-la-connaissance.html",
        "video": null,
-       "abrege": "06-la-connaissance.html"
+       "abrege": "06-la-connaissance.html",
+       "cours": "lvcia"
       },
       {
        "titre": "La logique",
        "desc": "Le concept, le jugement, le raisonnement et les pièges du raisonnement.",
        "diagramme": "06-la-logique.html",
        "video": null,
-       "abrege": "06-la-logique.html"
+       "abrege": "06-la-logique.html",
+       "cours": "topjrds"
       }
      ],
      "texte": "Avant de raisonner sur Dieu, il faut savoir comment on connaît et comment on raisonne. Les deux vues montrent la connaissance humaine, puis les règles du raisonnement juste."
@@ -164,7 +171,8 @@
          ]
         ]
        },
-       "abrege": "07-l-etre-et-ses-principes.html"
+       "abrege": "07-l-etre-et-ses-principes.html",
+       "cours": "lamsdeqptno"
       }
      ],
      "texte": "L’être, l’essence, la substance, la cause : ces notions servent partout en théologie. La vue les met en place et montre comment elles s’articulent."
@@ -178,7 +186,8 @@
        "diagramme": "08-la-personne-humaine.html",
        "video": null,
        "desc": "Le corps et l’âme, l’intelligence, la volonté et la liberté.",
-       "abrege": "08-la-personne-humaine.html"
+       "abrege": "08-la-personne-humaine.html",
+       "cours": "laivbohsd"
       }
      ],
      "texte": "Qu’est-ce qu’un homme ? On y voit l’unité du corps et de l’âme, l’intelligence et la volonté, la liberté, et ce qui fait de chacun une personne."
@@ -192,7 +201,8 @@
        "diagramme": "09-dieu-connu-par-la-raison.html",
        "video": null,
        "desc": "Les voies qui mènent à Dieu et ce que la raison peut en dire.",
-       "abrege": "09-dieu-connu-par-la-raison.html"
+       "abrege": "09-dieu-connu-par-la-raison.html",
+       "cours": "lcavtdpmg"
       }
      ],
      "texte": "La raison peut-elle savoir que Dieu existe ? La vue montre les grandes voies qui conduisent à Dieu et ce qu’elles permettent d’en dire."
@@ -206,21 +216,24 @@
        "diagramme": "10-l-antiquite.html",
        "video": null,
        "desc": "Des premiers philosophes à Plotin : ce que la pensée grecque a préparé.",
-       "abrege": "10-l-antiquite.html"
+       "abrege": "10-l-antiquite.html",
+       "cours": "lpan"
       },
       {
        "titre": "Le Moyen Âge, des Pères à Ockham",
        "diagramme": "10-le-moyen-age.html",
        "video": null,
        "desc": "Des Pères à Ockham : la foi et la raison au Moyen Âge.",
-       "abrege": "10-le-moyen-age.html"
+       "abrege": "10-le-moyen-age.html",
+       "cours": "cmsbg"
       },
       {
        "titre": "Les Temps modernes, de la seconde scolastique au personnalisme",
        "diagramme": "10-les-temps-modernes.html",
        "video": null,
        "desc": "De la scolastique des XVIe et XVIIe siècles aux philosophes de la personne.",
-       "abrege": "10-les-temps-modernes.html"
+       "abrege": "10-les-temps-modernes.html",
+       "cours": "edikxor"
       }
      ],
      "texte": "Les philosophes ont posé les questions que la foi rencontre. Les trois vues suivent leur histoire, de l’Antiquité aux Temps modernes, et la manière dont la pensée chrétienne s’est formée à leur contact."
@@ -311,7 +324,8 @@
          ]
         ]
        },
-       "abrege": "11-l-inspiration-la-verite-et-le-canon.html"
+       "abrege": "11-l-inspiration-la-verite-et-le-canon.html",
+       "cours": "lvcnda"
       },
       {
        "titre": "Le texte, les langues et les versions",
@@ -389,7 +403,8 @@
          ]
         ]
        },
-       "abrege": "11-le-texte-les-langues-et-les-versions.html"
+       "abrege": "11-le-texte-les-langues-et-les-versions.html",
+       "cours": "tebi"
       }
      ],
      "texte": "Pourquoi dit-on que la Bible est la Parole de Dieu ? Les deux vues montrent ce que sont l’inspiration, la vérité de l’Écriture et la liste de ses livres, puis le chemin du texte, de ses langues d’origine jusqu’à nos traductions."
@@ -458,7 +473,8 @@
          ]
         ]
        },
-       "abrege": "12-interpreter-l-ecriture.html"
+       "abrege": "12-interpreter-l-ecriture.html",
+       "cours": "lstgmacedv"
       }
      ],
      "texte": "Lire la Bible demande une méthode. La vue fait voir les sens de l’Écriture et les règles que l’Église donne pour l’interpréter avec justesse."
@@ -472,14 +488,16 @@
        "diagramme": "13-des-patriarches-a-la-monarchie-unie.html",
        "video": null,
        "desc": "Des patriarches à David et Salomon.",
-       "abrege": "13-des-patriarches-a-la-monarchie-unie.html"
+       "abrege": "13-des-patriarches-a-la-monarchie-unie.html",
+       "cours": "lpeim"
       },
       {
        "titre": "Des deux royaumes au temps de Jésus",
        "diagramme": "13-des-deux-royaumes-au-temps-de-jesus.html",
        "video": null,
        "desc": "Des deux royaumes à l’exil, puis jusqu’au temps de Jésus.",
-       "abrege": "13-des-deux-royaumes-au-temps-de-jesus.html"
+       "abrege": "13-des-deux-royaumes-au-temps-de-jesus.html",
+       "cours": "dbrgcj"
       }
      ],
      "texte": "La Bible est née dans l’histoire d’un peuple. Les deux vues suivent cette histoire, des patriarches aux rois David et Salomon, puis des deux royaumes jusqu’au temps de Jésus."
@@ -493,7 +511,8 @@
        "diagramme": "14-la-genese.html",
        "video": null,
        "desc": "La création, la chute, le déluge et les patriarches.",
-       "abrege": "14-la-genese.html"
+       "abrege": "14-la-genese.html",
+       "cours": "lgp"
       },
       {
        "titre": "De l’Exode au Deutéronome, avec la formation du Pentateuque",
@@ -559,7 +578,8 @@
          ]
         ]
        },
-       "abrege": "14-de-l-exode-au-deuteronome.html"
+       "abrege": "14-de-l-exode-au-deuteronome.html",
+       "cours": "eindf"
       }
      ],
      "texte": "Les cinq premiers livres de la Bible fondent tout le reste. Une vue est consacrée à la Genèse, l’autre aux livres de l’Exode au Deutéronome et à la manière dont cet ensemble s’est formé."
@@ -624,21 +644,24 @@
          ]
         ]
        },
-       "abrege": "15-la-conquete-et-les-juges.html"
+       "abrege": "15-la-conquete-et-les-juges.html",
+       "cours": "ljir"
       },
       {
        "titre": "La royauté",
        "desc": "Samuel, les Rois et les Chroniques.",
        "diagramme": "15-la-royaute.html",
        "video": null,
-       "abrege": "15-la-royaute.html"
+       "abrege": "15-la-royaute.html",
+       "cours": "svc"
       },
       {
        "titre": "Après l’exil",
        "desc": "Esdras et Néhémie, Tobie, Judith, Esther, les Maccabées.",
        "diagramme": "15-apres-l-exil.html",
        "video": null,
-       "abrege": "15-apres-l-exil.html"
+       "abrege": "15-apres-l-exil.html",
+       "cours": "etuhpm"
       }
      ],
      "texte": "Les livres historiques racontent l’histoire d’Israël, de l’entrée en Canaan jusqu’aux Maccabées. Les trois vues suivent la conquête et les Juges, la royauté, puis les livres de l’après-exil et du peuple dispersé."
@@ -703,14 +726,16 @@
          ]
         ]
        },
-       "abrege": "16-les-psaumes.html"
+       "abrege": "16-les-psaumes.html",
+       "cours": "pf"
       },
       {
        "titre": "Les livres de sagesse",
        "desc": "Job, Proverbes, Qohélet, le Cantique, la Sagesse et le Siracide.",
        "diagramme": "16-les-livres-de-sagesse.html",
        "video": null,
-       "abrege": "16-les-livres-de-sagesse.html"
+       "abrege": "16-les-livres-de-sagesse.html",
+       "cours": "ljiqcsv"
       }
      ],
      "texte": "Prière, poésie et sagesse : ces livres parlent de la vie humaine devant Dieu. Une vue est consacrée aux Psaumes, l’autre aux livres de sagesse."
@@ -724,42 +749,48 @@
        "diagramme": "17-le-prophetisme.html",
        "video": null,
        "desc": "Ce qu’est un prophète et sa mission.",
-       "abrege": "17-le-prophetisme.html"
+       "abrege": "17-le-prophetisme.html",
+       "cours": "l"
       },
       {
        "titre": "Isaïe",
        "diagramme": "17-isaie.html",
        "video": null,
        "desc": "Le prophète du Messie et de la consolation.",
-       "abrege": "17-isaie.html"
+       "abrege": "17-isaie.html",
+       "cours": "ica"
       },
       {
        "titre": "Jérémie, les Lamentations et Baruch",
        "diagramme": "17-jeremie-les-lamentations-et-baruch.html",
        "video": null,
        "desc": "Le prophète de la nouvelle Alliance, avec les Lamentations et Baruch.",
-       "abrege": "17-jeremie-les-lamentations-et-baruch.html"
+       "abrege": "17-jeremie-les-lamentations-et-baruch.html",
+       "cours": "jmb"
       },
       {
        "titre": "Ézéchiel",
        "diagramme": "17-ezechiel.html",
        "video": null,
        "desc": "Le prophète de l’exil et de la gloire de Dieu.",
-       "abrege": "17-ezechiel.html"
+       "abrege": "17-ezechiel.html",
+       "cours": "e"
       },
       {
        "titre": "Daniel",
        "diagramme": "17-daniel.html",
        "video": null,
        "desc": "Les visions et l’espérance du Royaume.",
-       "abrege": "17-daniel.html"
+       "abrege": "17-daniel.html",
+       "cours": "d"
       },
       {
        "titre": "Les petits prophètes du temps assyrien",
        "desc": "Amos, Osée, Michée et Jonas.",
        "diagramme": "17-les-petits-prophetes-du-temps-assyrien.html",
        "video": null,
-       "abrege": "17-les-petits-prophetes-du-temps-assyrien.html"
+       "abrege": "17-les-petits-prophetes-du-temps-assyrien.html",
+       "cours": "poshq"
       },
       {
        "titre": "Ceux du temps babylonien",
@@ -829,14 +860,16 @@
          ]
         ]
        },
-       "abrege": "17-ceux-du-temps-babylonien.html"
+       "abrege": "17-ceux-du-temps-babylonien.html",
+       "cours": "nufg"
       },
       {
        "titre": "Ceux d’après l’exil",
        "desc": "Les petits prophètes d’après l’exil : Joël, Aggée, Zacharie et Malachie.",
        "diagramme": "17-ceux-d-apres-l-exil.html",
        "video": null,
-       "abrege": "17-ceux-d-apres-l-exil.html"
+       "abrege": "17-ceux-d-apres-l-exil.html",
+       "cours": "krzt"
       }
      ],
      "texte": "Les prophètes sont la voix de Dieu au milieu de son peuple. Les vues montrent d’abord ce qu’est un prophète, puis les grands prophètes un à un et les petits prophètes groupés selon leur époque."
@@ -850,21 +883,24 @@
        "diagramme": "18-la-formation-et-l-historicite-des-evangiles.html",
        "video": null,
        "desc": "Comment les Évangiles se sont formés, et pourquoi ils sont fiables.",
-       "abrege": "18-la-formation-et-l-historicite-des-evangiles.html"
+       "abrege": "18-la-formation-et-l-historicite-des-evangiles.html",
+       "cours": "lqh"
       },
       {
        "titre": "Matthieu",
        "diagramme": "18-matthieu.html",
        "video": null,
        "desc": "L’Évangile du Messie et du Royaume.",
-       "abrege": "18-matthieu.html"
+       "abrege": "18-matthieu.html",
+       "cours": "e"
       },
       {
        "titre": "Marc",
        "diagramme": "18-marc.html",
        "video": null,
        "desc": "L’Évangile du Fils de Dieu qui se révèle peu à peu.",
-       "abrege": "18-marc.html"
+       "abrege": "18-marc.html",
+       "cours": "s"
       },
       {
        "titre": "Luc",
@@ -922,14 +958,16 @@
          ]
         ]
        },
-       "abrege": "18-luc.html"
+       "abrege": "18-luc.html",
+       "cours": "v"
       },
       {
        "titre": "Jean",
        "diagramme": "18-jean.html",
        "video": null,
        "desc": "L’Évangile du Verbe fait chair.",
-       "abrege": "18-jean.html"
+       "abrege": "18-jean.html",
+       "cours": "j"
       }
      ],
      "texte": "Les quatre Évangiles racontent Jésus. Une vue montre comment ils se sont formés et pourquoi ils sont fiables, puis une vue est consacrée à chacun, avec ce qui le rend unique."
@@ -943,21 +981,24 @@
        "diagramme": "19-les-actes.html",
        "video": null,
        "desc": "La naissance de l’Église, de Jérusalem à Rome.",
-       "abrege": "19-les-actes.html"
+       "abrege": "19-les-actes.html",
+       "cours": "l"
       },
       {
        "titre": "La vie et les voyages de Paul",
        "diagramme": "19-la-vie-et-les-voyages-de-paul.html",
        "video": null,
        "desc": "La conversion de Paul et ses voyages.",
-       "abrege": "19-la-vie-et-les-voyages-de-paul.html"
+       "abrege": "19-la-vie-et-les-voyages-de-paul.html",
+       "cours": "v"
       },
       {
        "titre": "Romains et Galates",
        "diagramme": "19-romains-et-galates.html",
        "video": null,
        "desc": "La justification par la foi au Christ, sans les œuvres de la Loi, et la liberté chrétienne.",
-       "abrege": "19-romains-et-galates.html"
+       "abrege": "19-romains-et-galates.html",
+       "cours": "eg"
       },
       {
        "titre": "Les épîtres aux Corinthiens",
@@ -1043,28 +1084,32 @@
          ]
         ]
        },
-       "abrege": "19-les-epitres-aux-corinthiens.html"
+       "abrege": "19-les-epitres-aux-corinthiens.html",
+       "cours": "pd"
       },
       {
        "titre": "Les lettres de captivité",
        "desc": "Éphésiens, Philippiens, Colossiens et Philémon.",
        "diagramme": "19-les-lettres-de-captivite.html",
        "video": null,
-       "abrege": "19-les-lettres-de-captivite.html"
+       "abrege": "19-les-lettres-de-captivite.html",
+       "cours": "itcr"
       },
       {
        "titre": "Les Thessaloniciens et les pastorales",
        "diagramme": "19-les-thessaloniciens-et-les-pastorales.html",
        "video": null,
        "desc": "Les lettres aux Thessaloniciens, à Timothée et à Tite.",
-       "abrege": "19-les-thessaloniciens-et-les-pastorales.html"
+       "abrege": "19-les-thessaloniciens-et-les-pastorales.html",
+       "cours": "sa"
       },
       {
        "titre": "La théologie de Paul",
        "diagramme": "19-la-theologie-de-paul.html",
        "video": null,
        "desc": "Les grands thèmes de la pensée de Paul.",
-       "abrege": "19-la-theologie-de-paul.html"
+       "abrege": "19-la-theologie-de-paul.html",
+       "cours": "h"
       }
      ],
      "texte": "Les Actes racontent la naissance de l’Église, et saint Paul en est la grande figure missionnaire. Les vues suivent les Actes, la vie de Paul, ses lettres par groupes, et les grandes lignes de sa pensée."
@@ -1078,14 +1123,16 @@
        "diagramme": "20-hebreux.html",
        "video": null,
        "desc": "Le Christ grand prêtre de la nouvelle Alliance.",
-       "abrege": "20-hebreux.html"
+       "abrege": "20-hebreux.html",
+       "cours": "l"
       },
       {
        "titre": "Les épîtres catholiques",
        "diagramme": "20-les-epitres-catholiques.html",
        "video": null,
        "desc": "Les lettres de Jacques, Pierre, Jean et Jude, dites catholiques, c’est-à-dire universelles, parce qu’elles s’adressent à toute l’Église.",
-       "abrege": "20-les-epitres-catholiques.html"
+       "abrege": "20-les-epitres-catholiques.html",
+       "cours": "epji"
       },
       {
        "titre": "L’Apocalypse",
@@ -1143,7 +1190,8 @@
          ]
         ]
        },
-       "abrege": "20-l-apocalypse.html"
+       "abrege": "20-l-apocalypse.html",
+       "cours": "av"
       }
      ],
      "texte": "La fin du Nouveau Testament réunit des écrits très différents. Les trois vues montrent l’épître aux Hébreux, les lettres de Jacques, Pierre, Jean et Jude, puis l’Apocalypse."
@@ -1157,21 +1205,24 @@
        "desc": "Les alliances, l’élection, le Messie et le Royaume.",
        "diagramme": "21-le-dessein-de-dieu.html",
        "video": null,
-       "abrege": "21-le-dessein-de-dieu.html"
+       "abrege": "21-le-dessein-de-dieu.html",
+       "cours": "larp"
       },
       {
        "titre": "Le culte",
        "desc": "Le Temple, la Pâque et le sacrifice.",
        "diagramme": "21-le-culte.html",
        "video": null,
-       "abrege": "21-le-culte.html"
+       "abrege": "21-le-culte.html",
+       "cours": "tes"
       },
       {
        "titre": "La Parole et l’unité des deux Testaments",
        "diagramme": "21-la-parole-et-l-unite-des-deux-testaments.html",
        "video": null,
        "desc": "Comment l’Ancien Testament prépare le Nouveau, et le Nouveau accomplit l’Ancien.",
-       "abrege": "21-la-parole-et-l-unite-des-deux-testaments.html"
+       "abrege": "21-la-parole-et-l-unite-des-deux-testaments.html",
+       "cours": "du"
       }
      ],
      "texte": "Certains fils traversent toute la Bible. Les trois vues les suivent : le dessein de Dieu et ses Alliances, le culte rendu à Dieu, et l’unité des deux Testaments."
@@ -1191,7 +1242,8 @@
        "diagramme": "22-la-patristique.html",
        "video": null,
        "desc": "Qui sont les Pères et pourquoi les lire.",
-       "abrege": "22-la-patristique.html"
+       "abrege": "22-la-patristique.html",
+       "cours": "lpaecfgr"
       }
      ],
      "texte": "Qui sont les Pères de l’Église, et pourquoi les lire encore ? La vue montre ce qu’est la patristique, ses grandes écoles et ce qui fait l’autorité des Pères."
@@ -1205,21 +1257,24 @@
        "diagramme": "23-les-peres-apostoliques.html",
        "video": null,
        "desc": "Les écrits des disciples des Apôtres, de la Didachè à la Lettre à Diognète.",
-       "abrege": "23-les-peres-apostoliques.html"
+       "abrege": "23-les-peres-apostoliques.html",
+       "cours": "lciphaed"
       },
       {
        "titre": "Les apologistes et la gnose",
        "desc": "Les défenseurs de la foi face aux païens et à la gnose, un courant qui promettait le salut par un savoir secret.",
        "diagramme": "23-les-apologistes-et-la-gnose.html",
        "video": null,
-       "abrege": "23-les-apologistes-et-la-gnose.html"
+       "abrege": "23-les-apologistes-et-la-gnose.html",
+       "cours": "gjnrb"
       },
       {
        "titre": "L’Afrique et Alexandrie",
        "desc": "L’Afrique latine (Carthage) et Alexandrie : Tertullien, Cyprien, Clément et Origène.",
        "diagramme": "23-l-afrique-et-alexandrie.html",
        "video": null,
-       "abrege": "23-l-afrique-et-alexandrie.html"
+       "abrege": "23-l-afrique-et-alexandrie.html",
+       "cours": "tyomvs"
       }
      ],
      "texte": "Les premiers témoins écrivent quand l’Église est encore jeune et souvent persécutée. Les trois vues les présentent : les Pères apostoliques, les défenseurs de la foi face aux païens et à la gnose, puis les grands auteurs d’Afrique et d’Alexandrie."
@@ -1233,28 +1288,32 @@
        "diagramme": "24-athanase-eusebe-cyrille-de-jerusalem-et-ephrem.html",
        "video": null,
        "desc": "Le défenseur de Nicée, le premier historien de l’Église, un catéchiste et un poète.",
-       "abrege": "24-athanase-eusebe-cyrille-de-jerusalem-et-ephrem.html"
+       "abrege": "24-athanase-eusebe-cyrille-de-jerusalem-et-ephrem.html",
+       "cours": "lecs"
       },
       {
        "titre": "Les Cappadociens",
        "desc": "Basile, Grégoire de Nazianze et Grégoire de Nysse.",
        "diagramme": "24-les-cappadociens.html",
        "video": null,
-       "abrege": "24-les-cappadociens.html"
+       "abrege": "24-les-cappadociens.html",
+       "cours": "bgn"
       },
       {
        "titre": "Jean Chrysostome et Cyrille d’Alexandrie",
        "diagramme": "24-jean-chrysostome-et-cyrille-d-alexandrie.html",
        "video": null,
        "desc": "Le grand prédicateur de Constantinople et le défenseur de Marie Mère de Dieu.",
-       "abrege": "24-jean-chrysostome-et-cyrille-d-alexandrie.html"
+       "abrege": "24-jean-chrysostome-et-cyrille-d-alexandrie.html",
+       "cours": "ja"
       },
       {
        "titre": "Le Pseudo-Denys, Maxime le Confesseur et Jean Damascène",
        "diagramme": "24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene.html",
        "video": null,
        "desc": "La mystique, la défense des deux volontés du Christ et une synthèse de la foi.",
-       "abrege": "24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene.html"
+       "abrege": "24-le-pseudo-denys-maxime-le-confesseur-et-jean-damascene.html",
+       "cours": "pmd"
       }
      ],
      "texte": "En Orient, les Pères ont défendu la foi des grands conciles et donné à l’Église des prédicateurs et des mystiques. Les quatre vues les présentent par groupes, d’Athanase à Jean Damascène."
@@ -1268,14 +1327,16 @@
        "diagramme": "25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue.html",
        "video": null,
        "desc": "Les grands évêques et docteurs latins du IVe et du Ve siècle.",
-       "abrege": "25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue.html"
+       "abrege": "25-hilaire-ambroise-jerome-leon-le-grand-et-pierre-chrysologue.html",
+       "cours": "lajgp"
       },
       {
        "titre": "Boèce, Cassiodore, Grégoire le Grand, Isidore et Bède",
        "diagramme": "25-boece-cassiodore-gregoire-le-grand-isidore-et-bede.html",
        "video": null,
        "desc": "Ceux qui transmettent la culture chrétienne au Moyen Âge naissant.",
-       "abrege": "25-boece-cassiodore-gregoire-le-grand-isidore-et-bede.html"
+       "abrege": "25-boece-cassiodore-gregoire-le-grand-isidore-et-bede.html",
+       "cours": "bcriv"
       }
      ],
      "texte": "En Occident, les Pères ont formé la culture chrétienne latine. Les deux vues les présentent, d’Hilaire et Ambroise à Grégoire le Grand et Bède."
@@ -1289,14 +1350,16 @@
        "diagramme": "26-la-vie-les-confessions-et-le-philosophe.html",
        "video": null,
        "desc": "Sa vie, sa conversion racontée dans les Confessions, et sa pensée philosophique.",
-       "abrege": "26-la-vie-les-confessions-et-le-philosophe.html"
+       "abrege": "26-la-vie-les-confessions-et-le-philosophe.html",
+       "cours": "lacp"
       },
       {
        "titre": "Les combats et les grandes œuvres",
        "diagramme": "26-les-combats-et-les-grandes-oeuvres.html",
        "video": null,
        "desc": "Ses combats contre les manichéens, les donatistes et Pélage, et la Cité de Dieu.",
-       "abrege": "26-les-combats-et-les-grandes-oeuvres.html"
+       "abrege": "26-les-combats-et-les-grandes-oeuvres.html",
+       "cours": "mdutier"
       }
      ],
      "texte": "Saint Augustin est le plus influent des Pères latins. Une vue suit sa vie et sa conversion, l’autre ses combats et ses grandes œuvres."
@@ -1316,14 +1379,16 @@
        "diagramme": "27-de-la-communaute-de-jerusalem-aux-martyrs.html",
        "video": null,
        "desc": "Les premières communautés, l’expansion et les persécutions.",
-       "abrege": "27-de-la-communaute-de-jerusalem-aux-martyrs.html"
+       "abrege": "27-de-la-communaute-de-jerusalem-aux-martyrs.html",
+       "cours": "lampro"
       },
       {
        "titre": "L’Empire chrétien et la naissance du monachisme",
        "diagramme": "27-l-empire-chretien-et-la-naissance-du-monachisme.html",
        "video": null,
        "desc": "La paix de l’Église sous Constantin et la naissance des moines.",
-       "abrege": "27-l-empire-chretien-et-la-naissance-du-monachisme.html"
+       "abrege": "27-l-empire-chretien-et-la-naissance-du-monachisme.html",
+       "cours": "ctn"
       }
      ],
      "texte": "Les premiers siècles vont de la petite communauté de Jérusalem à un Empire devenu chrétien. Les deux vues suivent ce chemin, des martyrs à la naissance des moines."
@@ -1337,14 +1402,16 @@
        "diagramme": "28-de-nicee-i-a-chalcedoine.html",
        "video": null,
        "desc": "Nicée, Constantinople I, Éphèse, Chalcédoine : la divinité du Fils et de l’Esprit, Marie Mère de Dieu, les deux natures du Christ.",
-       "abrege": "28-de-nicee-i-a-chalcedoine.html"
+       "abrege": "28-de-nicee-i-a-chalcedoine.html",
+       "cours": "lcieo"
       },
       {
        "titre": "De Constantinople II à Nicée II",
        "diagramme": "28-de-constantinople-ii-a-nicee-ii.html",
        "video": null,
        "desc": "Constantinople II et III, Nicée II : les deux volontés du Christ et le culte des images.",
-       "abrege": "28-de-constantinople-ii-a-nicee-ii.html"
+       "abrege": "28-de-constantinople-ii-a-nicee-ii.html",
+       "cours": "nsa"
       }
      ],
      "texte": "Les sept premiers conciles, reconnus par les catholiques comme par les orthodoxes, ont fixé ce que l’Église croit du Christ et de la Trinité, et défendu le culte des images. Les deux vues les montrent dans l’ordre, chacun avec la question qu’il a tranchée."
@@ -1358,14 +1425,16 @@
        "diagramme": "29-la-conversion-des-peuples-et-l-islam.html",
        "video": null,
        "desc": "La conversion des peuples, la fin de l’Occident romain et la rencontre de l’islam.",
-       "abrege": "29-la-conversion-des-peuples-et-l-islam.html"
+       "abrege": "29-la-conversion-des-peuples-et-l-islam.html",
+       "cours": "lcsi"
       },
       {
        "titre": "La papauté, les Carolingiens, Cluny et le schisme de 1054",
        "diagramme": "29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054.html",
        "video": null,
        "desc": "La papauté, les Carolingiens, Cluny et la rupture de 1054.",
-       "abrege": "29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054.html"
+       "abrege": "29-la-papaute-les-carolingiens-cluny-et-le-schisme-de-1054.html",
+       "cours": "pemh"
       }
      ],
      "texte": "Le haut Moyen Âge voit naître l’Europe chrétienne. Les deux vues montrent la conversion des peuples et la rencontre avec l’islam, puis la papauté, l’empire carolingien et la rupture avec l’Orient en 1054."
@@ -1379,21 +1448,24 @@
        "diagramme": "30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vienne.html",
        "video": null,
        "desc": "La papauté, les croisades et les grands conciles.",
-       "abrege": "30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vienne.html"
+       "abrege": "30-la-papaute-les-croisades-et-les-conciles-du-latran-de-lyon-et-de-vienne.html",
+       "cours": "lpcnv"
       },
       {
        "titre": "Le renouveau religieux",
        "desc": "Cîteaux, les ordres mendiants, les universités, les mystiques, les hérésies et l’Inquisition.",
        "diagramme": "30-le-renouveau-religieux.html",
        "video": null,
-       "abrege": "30-le-renouveau-religieux.html"
+       "abrege": "30-le-renouveau-religieux.html",
+       "cours": "souhmi"
       },
       {
        "titre": "La crise",
        "desc": "Avignon, le Grand Schisme et les conciles du XVe siècle.",
        "diagramme": "30-la-crise.html",
        "video": null,
-       "abrege": "30-la-crise.html"
+       "abrege": "30-la-crise.html",
+       "cours": "ageb"
       }
      ],
      "texte": "Du XIe au XVe siècle, l’Église est au sommet de son influence, puis traverse une grave crise. Les trois vues suivent la papauté et les croisades, le renouveau religieux, puis la crise de la fin du Moyen Âge."
@@ -1407,14 +1479,16 @@
        "diagramme": "31-les-reformes-protestantes.html",
        "video": null,
        "desc": "Luther, Calvin, l’Angleterre et les autres Réformes.",
-       "abrege": "31-les-reformes-protestantes.html"
+       "abrege": "31-les-reformes-protestantes.html",
+       "cours": "luzrcag"
       },
       {
        "titre": "Trente et la Réforme catholique",
        "diagramme": "31-trente-et-la-reforme-catholique.html",
        "video": null,
        "desc": "Le concile de Trente et le renouveau catholique.",
-       "abrege": "31-trente-et-la-reforme-catholique.html"
+       "abrege": "31-trente-et-la-reforme-catholique.html",
+       "cours": "tdefs"
       }
      ],
      "texte": "Au XVIe siècle, l’Église d’Occident se divise. Une vue montre les Réformes protestantes, l’autre la réponse catholique du concile de Trente."
@@ -1428,14 +1502,16 @@
        "diagramme": "32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme.html",
        "video": null,
        "desc": "L’Évangile porté au monde, et les querelles qui divisent l’Église en Europe.",
-       "abrege": "32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme.html"
+       "abrege": "32-les-missions-la-querelle-des-rites-le-jansenisme-et-le-gallicanisme.html",
+       "cours": "lqjg"
       },
       {
        "titre": "Des Lumières à Vatican I",
        "diagramme": "32-des-lumieres-a-vatican-i.html",
        "video": null,
        "desc": "Des Lumières au concile Vatican I.",
-       "abrege": "32-des-lumieres-a-vatican-i.html"
+       "abrege": "32-des-lumieres-a-vatican-i.html",
+       "cours": "urxpfc"
       }
      ],
      "texte": "Des grandes découvertes au XIXe siècle, l’Église se répand dans le monde et affronte de nouveaux défis. Les deux vues suivent les missions et les querelles internes, puis le chemin des Lumières jusqu’au concile Vatican I."
@@ -1449,14 +1525,16 @@
        "diagramme": "33-de-leon-xiii-a-pie-xii.html",
        "video": null,
        "desc": "De Léon XIII à Pie XII.",
-       "abrege": "33-de-leon-xiii-a-pie-xii.html"
+       "abrege": "33-de-leon-xiii-a-pie-xii.html",
+       "cours": "lscbpt"
       },
       {
        "titre": "Vatican II et après",
        "diagramme": "33-vatican-ii-et-apres.html",
        "video": null,
        "desc": "Le concile Vatican II et ce qui a suivi.",
-       "abrege": "33-vatican-ii-et-apres.html"
+       "abrege": "33-vatican-ii-et-apres.html",
+       "cours": "vdrae"
       }
      ],
      "texte": "Depuis la fin du XIXe siècle, l’Église affronte un monde nouveau. Une vue va de Léon XIII à Pie XII, l’autre est consacrée au concile Vatican II et à ce qui a suivi, jusqu’à aujourd’hui."
@@ -1514,7 +1592,8 @@
          ]
         ]
        },
-       "abrege": "34-le-dieu-unique.html"
+       "abrege": "34-le-dieu-unique.html",
+       "cours": "lneascvpmt"
       }
      ],
      "texte": "Il n’y a qu’un seul Dieu. La vue montre ce que l’Écriture révèle de lui : son Nom, ce qu’il est, et ses attributs, sa sainteté, sa science, sa toute-puissance et son amour."
@@ -1528,7 +1607,8 @@
        "diagramme": "35-la-trinite-revelee.html",
        "video": null,
        "desc": "Le Père, le Fils et l’Esprit dans l’Écriture.",
-       "abrege": "35-la-trinite-revelee.html"
+       "abrege": "35-la-trinite-revelee.html",
+       "cours": "lapfer"
       }
      ],
      "texte": "Dieu s’est révélé Père, Fils et Esprit Saint. La vue fait voir comment ce mystère apparaît dans l’Écriture, de l’Ancien Testament au Nouveau."
@@ -1593,7 +1673,8 @@
          ]
         ]
        },
-       "abrege": "36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs.html"
+       "abrege": "36-l-histoire-du-dogme-son-vocabulaire-le-filioque-et-les-erreurs.html",
+       "cours": "lvfe"
       },
       {
        "titre": "Les processions, les relations et les Personnes",
@@ -1655,7 +1736,8 @@
          ]
         ]
        },
-       "abrege": "36-les-processions-les-relations-et-les-personnes.html"
+       "abrege": "36-les-processions-les-relations-et-les-personnes.html",
+       "cours": "prncaigd"
       }
      ],
      "texte": "Au fil des siècles, l’Église a trouvé les mots précis pour dire la Trinité. Une vue suit l’histoire du dogme et ses mots, l’autre montre comment les trois Personnes se distinguent par leur origine tout en étant un seul Dieu."
@@ -1669,7 +1751,8 @@
        "diagramme": "37-la-trinite-a-l-oeuvre.html",
        "video": null,
        "desc": "Les trois Personnes dans la création, le salut et la vie du croyant.",
-       "abrege": "37-la-trinite-a-l-oeuvre.html"
+       "abrege": "37-la-trinite-a-l-oeuvre.html",
+       "cours": "lmaic"
       }
      ],
      "texte": "Les trois Personnes divines agissent toujours ensemble. On y voit leur œuvre commune dans la création, le salut et la vie du croyant."
@@ -1689,7 +1772,8 @@
        "diagramme": "38-la-creation.html",
        "video": null,
        "desc": "La création à partir de rien, sa bonté et la providence.",
-       "abrege": "38-la-creation.html"
+       "abrege": "38-la-creation.html",
+       "cours": "ltfbcpgs"
       }
      ],
      "texte": "Dieu a créé le monde à partir de rien, par amour. La vue montre ce que la foi dit de la création, de sa bonté et de la manière dont Dieu continue de la porter."
@@ -1703,7 +1787,8 @@
        "diagramme": "39-les-anges-et-les-demons.html",
        "video": null,
        "desc": "Les anges, les démons et leur rôle.",
-       "abrege": "39-les-anges-et-les-demons.html"
+       "abrege": "39-les-anges-et-les-demons.html",
+       "cours": "lhsgcde"
       }
      ],
      "texte": "Les anges sont des créatures spirituelles ; certains ont refusé Dieu. La vue fait voir ce que l’Église enseigne des anges et des démons, et leur rôle dans l’histoire du salut."
@@ -1717,7 +1802,8 @@
        "diagramme": "40-l-homme-image-de-dieu.html",
        "video": null,
        "desc": "L’image de Dieu, le corps et l’âme, l’homme et la femme.",
-       "abrege": "40-l-homme-image-de-dieu.html"
+       "abrege": "40-l-homme-image-de-dieu.html",
+       "cours": "lahjdv"
       }
      ],
      "texte": "L’homme est créé à l’image de Dieu. On y voit ce que cela veut dire : l’unité du corps et de l’âme, la dignité de chacun, l’homme et la femme."
@@ -1731,7 +1817,8 @@
        "diagramme": "41-le-peche-originel.html",
        "video": null,
        "desc": "La chute, ce qu’elle a fait perdre, sa transmission et la promesse d’un Sauveur.",
-       "abrege": "41-le-peche-originel.html"
+       "abrege": "41-le-peche-originel.html",
+       "cours": "lnctbshp"
       }
      ],
      "texte": "Le péché d’Adam a blessé toute l’humanité. On y voit ce qu’est le péché originel, ce qu’il a fait perdre, comment il se transmet, et la promesse d’un Sauveur."
@@ -1745,7 +1832,8 @@
        "diagramme": "42-le-mystere-du-mal.html",
        "video": null,
        "desc": "Ce que la foi répond à la question du mal.",
-       "abrege": "42-le-mystere-du-mal.html"
+       "abrege": "42-le-mystere-du-mal.html",
+       "cours": "lpmrbs"
       }
      ],
      "texte": "Pourquoi Dieu permet-il le mal ? La vue rassemble ce que la foi répond à cette question, sans prétendre tout expliquer."
@@ -1765,7 +1853,8 @@
        "diagramme": "43-jesus-dans-l-histoire-et-ses-titres.html",
        "video": null,
        "desc": "Jésus dans l’histoire et les titres qu’on lui donne.",
-       "abrege": "43-jesus-dans-l-histoire-et-ses-titres.html"
+       "abrege": "43-jesus-dans-l-histoire-et-ses-titres.html",
+       "cours": "lchrktam"
       }
      ],
      "texte": "Jésus a vraiment existé, et il porte de nombreux titres. La vue fait voir ce que l’histoire sait de lui et ce que disent les noms de Christ, Seigneur ou Fils de Dieu."
@@ -1838,7 +1927,8 @@
          ]
         ]
        },
-       "abrege": "44-l-incarnation.html"
+       "abrege": "44-l-incarnation.html",
+       "cours": "lrmvk"
       }
      ],
      "texte": "Le Fils de Dieu s’est fait homme. On y voit ce qu’est l’Incarnation et pourquoi Dieu l’a voulue."
@@ -1852,7 +1942,8 @@
        "diagramme": "45-le-dogme-christologique.html",
        "video": null,
        "desc": "Vrai Dieu et vrai homme : les conciles et les erreurs écartées.",
-       "abrege": "45-le-dogme-christologique.html"
+       "abrege": "45-le-dogme-christologique.html",
+       "cours": "lcuvistha"
       }
      ],
      "texte": "Comment Jésus peut-il être à la fois Dieu et homme ? La vue montre comment l’Église l’a dit, concile après concile, et les erreurs qu’elle a écartées."
@@ -1866,7 +1957,8 @@
        "diagramme": "46-les-mysteres-de-l-enfance-et-de-la-vie-cachee.html",
        "video": null,
        "desc": "De Jean-Baptiste et la naissance de Jésus à la vie cachée à Nazareth.",
-       "abrege": "46-les-mysteres-de-l-enfance-et-de-la-vie-cachee.html"
+       "abrege": "46-les-mysteres-de-l-enfance-et-de-la-vie-cachee.html",
+       "cours": "lpncetfvr"
       }
      ],
      "texte": "La vie cachée de Jésus a aussi un sens. La vue rassemble les mystères de son enfance, de Jean-Baptiste et la naissance de Jésus au recouvrement au Temple, en passant par la vie cachée à Nazareth."
@@ -1880,7 +1972,8 @@
        "desc": "Le baptême, les tentations, l’annonce du Royaume et le Sermon sur la montagne.",
        "diagramme": "47-les-debuts-et-le-royaume.html",
        "video": null,
-       "abrege": "47-les-debuts-et-le-royaume.html"
+       "abrege": "47-les-debuts-et-le-royaume.html",
+       "cours": "ltrjd"
       },
       {
        "titre": "Les paraboles et les miracles",
@@ -1930,14 +2023,16 @@
          ]
         ]
        },
-       "abrege": "47-les-paraboles-et-les-miracles.html"
+       "abrege": "47-les-paraboles-et-les-miracles.html",
+       "cours": "pkmvnse"
       },
       {
        "titre": "Les disciples et la montée vers Jérusalem",
        "desc": "Les controverses, les Douze, Pierre, la Transfiguration et l’entrée à Jérusalem.",
        "diagramme": "47-les-disciples-et-la-montee-vers-jerusalem.html",
        "video": null,
-       "abrege": "47-les-disciples-et-la-montee-vers-jerusalem.html"
+       "abrege": "47-les-disciples-et-la-montee-vers-jerusalem.html",
+       "cours": "coaufh"
       }
      ],
      "texte": "Le ministère public est le temps où Jésus annonce le Royaume. Les trois vues le suivent : ses débuts, ses paraboles et ses miracles, puis la montée vers Jérusalem."
@@ -1993,7 +2088,8 @@
          ]
         ]
        },
-       "abrege": "48-la-passion.html"
+       "abrege": "48-la-passion.html",
+       "cours": "lcgpxsr"
       }
      ],
      "texte": "La Passion est le cœur des Évangiles. La vue suit les derniers jours de Jésus, du dernier repas à la croix, et ce qu’ils signifient."
@@ -2070,7 +2166,8 @@
          ]
         ]
        },
-       "abrege": "49-le-sacrifice-de-la-croix-et-le-salut.html"
+       "abrege": "49-le-sacrifice-de-la-croix-et-le-salut.html",
+       "cours": "lvsmu"
       },
       {
        "titre": "Le triple office du Christ et notre participation à la Croix",
@@ -2140,7 +2237,8 @@
          ]
         ]
        },
-       "abrege": "49-le-triple-office-du-christ-et-notre-participation-a-la-croix.html"
+       "abrege": "49-le-triple-office-du-christ-et-notre-participation-a-la-croix.html",
+       "cours": "tphrc"
       }
      ],
      "texte": "Par sa mort sur la croix, le Christ nous rachète. Une vue montre le sacrifice de la Croix et le salut qu’il apporte, l’autre la mission du Christ prêtre, prophète et roi, et notre part à son œuvre."
@@ -2209,7 +2307,8 @@
          ]
         ]
        },
-       "abrege": "50-la-resurrection-et-la-gloire.html"
+       "abrege": "50-la-resurrection-et-la-gloire.html",
+       "cours": "ldracsep"
       }
      ],
      "texte": "Le Christ est ressuscité, puis il est monté au ciel. La vue suit le chemin qui va du tombeau à l’Ascension, et montre pourquoi toute la foi repose sur la Résurrection."
@@ -2229,14 +2328,16 @@
        "diagramme": "51-l-esprit-dans-l-histoire-du-salut.html",
        "video": null,
        "desc": "L’Esprit de la création à la Pentecôte.",
-       "abrege": "51-l-esprit-dans-l-histoire-du-salut.html"
+       "abrege": "51-l-esprit-dans-l-histoire-du-salut.html",
+       "cours": "lsavpe"
       },
       {
        "titre": "Les dons, les fruits et les charismes",
        "diagramme": "51-les-dons-les-fruits-et-les-charismes.html",
        "video": null,
        "desc": "Les sept dons de l’Esprit, ses fruits, et les grâces données pour le bien de tous.",
-       "abrege": "51-les-dons-les-fruits-et-les-charismes.html"
+       "abrege": "51-les-dons-les-fruits-et-les-charismes.html",
+       "cours": "dfck"
       }
      ],
      "texte": "L’Esprit Saint est la troisième Personne de la Trinité. Une vue suit son action dans toute l’histoire du salut, l’autre montre ses dons, ses fruits et ses charismes, des grâces données pour le bien de tous."
@@ -2250,14 +2351,16 @@
        "diagramme": "52-ce-qu-est-la-grace-et-ses-formes.html",
        "video": null,
        "desc": "La grâce qui sanctifie, la grâce qui aide à agir, et leurs formes.",
-       "abrege": "52-ce-qu-est-la-grace-et-ses-formes.html"
+       "abrege": "52-ce-qu-est-la-grace-et-ses-formes.html",
+       "cours": "lnsac"
       },
       {
        "titre": "Les grandes controverses",
        "desc": "Le pélagianisme, la prédestination, le jansénisme et la querelle sur l’accord de la grâce et de la liberté.",
        "diagramme": "52-les-grandes-controverses.html",
        "video": null,
-       "abrege": "52-les-grandes-controverses.html"
+       "abrege": "52-les-grandes-controverses.html",
+       "cours": "edpjr"
       }
      ],
      "texte": "La grâce est la vie de Dieu donnée à l’homme. Une vue montre ce qu’elle est et ses formes, l’autre les grandes controverses qu’elle a suscitées."
@@ -2271,7 +2374,8 @@
        "diagramme": "53-la-justification-et-le-merite.html",
        "video": null,
        "desc": "La justification, la coopération de l’homme et le mérite.",
-       "abrege": "53-la-justification-et-le-merite.html"
+       "abrege": "53-la-justification-et-le-merite.html",
+       "cours": "lpifcmd"
       }
      ],
      "texte": "Comment un pécheur devient-il juste devant Dieu ? La vue montre ce qu’est la justification, comment l’homme y coopère sous la grâce, et ce que veut dire mériter."
@@ -2291,7 +2395,8 @@
        "diagramme": "54-le-mystere-de-l-eglise.html",
        "video": null,
        "desc": "Le dessein de Dieu, les images de la Bible et Lumen gentium.",
-       "abrege": "54-le-mystere-de-l-eglise.html"
+       "abrege": "54-le-mystere-de-l-eglise.html",
+       "cours": "liesphc"
       }
      ],
      "texte": "L’Église est le Corps du Christ et le peuple de Dieu. On y voit ce qu’elle est dans le dessein de Dieu, les images de la Bible, son visage visible et spirituel, et la manière dont le concile Vatican II la présente."
@@ -2305,7 +2410,8 @@
        "diagramme": "55-les-notes-de-l-eglise.html",
        "video": null,
        "desc": "Une, sainte, catholique et apostolique.",
-       "abrege": "55-les-notes-de-l-eglise.html"
+       "abrege": "55-les-notes-de-l-eglise.html",
+       "cours": "luscae"
       }
      ],
      "texte": "On reconnaît l’Église à quatre marques : une, sainte, catholique et apostolique. La vue montre ce que veut dire chacune."
@@ -2319,7 +2425,8 @@
        "diagramme": "56-la-constitution-hierarchique-de-l-eglise.html",
        "video": null,
        "desc": "Le pape, les évêques, les prêtres et les diacres.",
-       "abrege": "56-la-constitution-hierarchique-de-l-eglise.html"
+       "abrege": "56-la-constitution-hierarchique-de-l-eglise.html",
+       "cours": "lpjcerdt"
       }
      ],
      "texte": "L’Église a une structure voulue par le Christ. La vue fait voir le pape, les évêques, les prêtres et les diacres, et la manière dont ils servent l’ensemble."
@@ -2333,7 +2440,8 @@
        "diagramme": "57-laics-et-vie-consacree.html",
        "video": null,
        "desc": "La vocation des laïcs et celle des consacrés.",
-       "abrege": "57-laics-et-vie-consacree.html"
+       "abrege": "57-laics-et-vie-consacree.html",
+       "cours": "lsvcfg"
       }
      ],
      "texte": "Tous les baptisés sont appelés à la sainteté, chacun à sa manière. On y voit la vocation des laïcs et celle des personnes consacrées."
@@ -2347,7 +2455,8 @@
        "diagramme": "58-l-eglise-et-le-salut.html",
        "video": null,
        "desc": "Le rôle de l’Église dans le salut de tous.",
-       "abrege": "58-l-eglise-et-le-salut.html"
+       "abrege": "58-l-eglise-et-le-salut.html",
+       "cours": "laedsfn"
       }
      ],
      "texte": "Que veut dire « hors de l’Église, point de salut » ? La vue montre comment l’Église comprend son rôle dans le salut de tous les hommes."
@@ -2361,7 +2470,8 @@
        "diagramme": "59-la-communion-des-saints-et-le-culte-des-saints.html",
        "video": null,
        "desc": "La communion des saints et l’honneur qu’on leur rend.",
-       "abrege": "59-la-communion-des-saints-et-le-culte-des-saints.html"
+       "abrege": "59-la-communion-des-saints-et-le-culte-des-saints.html",
+       "cours": "ldicsro"
       }
      ],
      "texte": "Les saints du ciel, les âmes du purgatoire et les fidèles sur terre forment une seule famille. La vue montre cette communion, et l’honneur rendu aux saints, distinct de l’adoration due à Dieu seul."
@@ -2375,7 +2485,8 @@
        "diagramme": "60-marie-mere-de-dieu.html",
        "video": null,
        "desc": "La maternité divine et la virginité de Marie.",
-       "abrege": "60-marie-mere-de-dieu.html"
+       "abrege": "60-marie-mere-de-dieu.html",
+       "cours": "latvf"
       }
      ],
      "texte": "Marie est la Mère de Dieu. On y voit ce que veut dire ce titre, sa virginité, et la place de Marie dans le plan de Dieu."
@@ -2389,7 +2500,8 @@
        "diagramme": "61-immaculee-conception-et-assomption.html",
        "video": null,
        "desc": "L’Immaculée Conception et l’Assomption.",
-       "abrege": "61-immaculee-conception-et-assomption.html"
+       "abrege": "61-immaculee-conception-et-assomption.html",
+       "cours": "lihsad"
       }
      ],
      "texte": "Marie a été préservée du péché originel dès le premier instant de sa conception, et élevée au ciel avec son corps. On y voit ces deux dogmes, leur histoire, et Marie, nouvelle Ève."
@@ -2403,7 +2515,8 @@
        "diagramme": "62-marie-dans-l-eglise.html",
        "video": null,
        "desc": "Marie dans la prière et la vie de l’Église.",
-       "abrege": "62-marie-dans-l-eglise.html"
+       "abrege": "62-marie-dans-l-eglise.html",
+       "cours": "lcimrygav"
       }
      ],
      "texte": "Marie accompagne l’Église. La vue fait voir sa place dans la prière et la vie des chrétiens, et la juste manière de l’honorer."
@@ -2423,7 +2536,8 @@
        "diagramme": "75-la-mort-et-le-jugement-particulier.html",
        "video": null,
        "desc": "La mort et le jugement de chaque âme.",
-       "abrege": "75-la-mort-et-le-jugement-particulier.html"
+       "abrege": "75-la-mort-et-le-jugement-particulier.html",
+       "cours": "lmajp"
       }
      ],
      "texte": "Que se passe-t-il à la mort ? On y voit ce que la foi enseigne de la mort et du jugement particulier de chaque âme."
@@ -2437,7 +2551,8 @@
        "diagramme": "76-le-ciel-le-purgatoire-et-l-enfer.html",
        "video": null,
        "desc": "Le ciel, l’enfer, le purgatoire et la question des limbes.",
-       "abrege": "76-le-ciel-le-purgatoire-et-l-enfer.html"
+       "abrege": "76-le-ciel-le-purgatoire-et-l-enfer.html",
+       "cours": "lpei"
       }
      ],
      "texte": "Après la mort, il y a deux destins éternels, le ciel ou l’enfer ; le purgatoire purifie ceux qui vont au ciel. La vue montre ce que l’Église enseigne de chacun, et ce qu’il faut penser de l’hypothèse des limbes."
@@ -2451,7 +2566,8 @@
        "diagramme": "77-la-fin-des-temps.html",
        "video": null,
        "desc": "Le retour du Christ, la résurrection et le jugement dernier.",
-       "abrege": "77-la-fin-des-temps.html"
+       "abrege": "77-la-fin-des-temps.html",
+       "cours": "lmprcjte"
       }
      ],
      "texte": "L’histoire aura une fin. La vue fait voir le retour du Christ, la résurrection des morts, le jugement dernier et la création nouvelle."
@@ -2471,14 +2587,16 @@
        "diagramme": "63-le-mystere-celebre.html",
        "video": null,
        "desc": "Le mystère pascal du Christ, célébré sur terre avec la liturgie du ciel.",
-       "abrege": "63-le-mystere-celebre.html"
+       "abrege": "63-le-mystere-celebre.html",
+       "cours": "lumterg"
       },
       {
        "titre": "Les signes de la célébration",
        "desc": "Les symboles, les gestes, le chant, les lieux, l’art, les objets et les vêtements.",
        "diagramme": "63-les-signes-de-la-celebration.html",
        "video": null,
-       "abrege": "63-les-signes-de-la-celebration.html"
+       "abrege": "63-les-signes-de-la-celebration.html",
+       "cours": "spciaov"
       }
      ],
      "texte": "La liturgie est l’Église qui prie avec le Christ. Une vue montre ce qui s’y célèbre, l’autre les signes par lesquels elle le célèbre : gestes, chants, lieux, objets."
@@ -2492,7 +2610,8 @@
        "diagramme": "64-la-messe.html",
        "video": null,
        "desc": "Le déroulement de la messe et ce qui s’y accomplit.",
-       "abrege": "64-la-messe.html"
+       "abrege": "64-la-messe.html",
+       "cours": "lrpdemciav"
       }
      ],
      "texte": "La messe est la source et le sommet de la vie chrétienne. La vue en suit le déroulement et montre ce qui s’accomplit à chaque partie."
@@ -2506,21 +2625,24 @@
        "diagramme": "65-l-annee-liturgique.html",
        "video": null,
        "desc": "Les temps et les fêtes de l’année.",
-       "abrege": "65-l-annee-liturgique.html"
+       "abrege": "65-l-annee-liturgique.html",
+       "cours": "latceodu"
       },
       {
        "titre": "La Semaine sainte et le Triduum pascal",
        "diagramme": "65-la-semaine-sainte-et-le-triduum-pascal.html",
        "video": null,
        "desc": "Des Rameaux au dimanche de Pâques : le Triduum pascal et la Vigile.",
-       "abrege": "65-la-semaine-sainte-et-le-triduum-pascal.html"
+       "abrege": "65-la-semaine-sainte-et-le-triduum-pascal.html",
+       "cours": "spv"
       },
       {
        "titre": "La Liturgie des Heures",
        "diagramme": "65-la-liturgie-des-heures.html",
        "video": null,
        "desc": "La prière de l’Église au fil des heures.",
-       "abrege": "65-la-liturgie-des-heures.html"
+       "abrege": "65-la-liturgie-des-heures.html",
+       "cours": "hm"
       }
      ],
      "texte": "L’Église sanctifie le temps : l’année, la semaine et chaque journée. Les trois vues montrent l’année liturgique, la Semaine sainte, et la prière des heures."
@@ -2534,7 +2656,8 @@
        "diagramme": "66-les-rites-les-sacramentaux-et-la-piete.html",
        "video": null,
        "desc": "Les rites de l’Église, les sacramentaux et la piété populaire.",
-       "abrege": "66-les-rites-les-sacramentaux-et-la-piete.html"
+       "abrege": "66-les-rites-les-sacramentaux-et-la-piete.html",
+       "cours": "lresfp"
       }
      ],
      "texte": "Une même foi se célèbre selon des rites différents, latins et orientaux, et s’entoure d’autres gestes de prière. On y voit cette diversité des rites, les sacramentaux comme les bénédictions, et la piété populaire."
@@ -2548,7 +2671,8 @@
        "diagramme": "67-les-sacrements-en-general.html",
        "video": null,
        "desc": "Ce qu’est un sacrement et ce qu’ont en commun les sept.",
-       "abrege": "67-les-sacrements-en-general.html"
+       "abrege": "67-les-sacrements-en-general.html",
+       "cours": "lsemiocn"
       }
      ],
      "texte": "Les sept sacrements ont des traits communs. La vue montre ce qu’est un sacrement, d’où il tire son efficacité, et comment les sept se répartissent."
@@ -2562,7 +2686,8 @@
        "diagramme": "68-le-bapteme.html",
        "video": null,
        "desc": "Le rite du baptême et ce qu’il donne.",
-       "abrege": "68-le-bapteme.html"
+       "abrege": "68-le-bapteme.html",
+       "cours": "lmcevnbs"
       }
      ],
      "texte": "Le baptême fait entrer dans la vie chrétienne. La vue fait voir son rite, ce qu’il donne et pourquoi il est nécessaire."
@@ -2631,7 +2756,8 @@
          ]
         ]
        },
-       "abrege": "69-la-confirmation.html"
+       "abrege": "69-la-confirmation.html",
+       "cours": "lremi"
       }
      ],
      "texte": "La confirmation achève le baptême par une effusion particulière de l’Esprit Saint. La vue montre son rite et ce qu’elle donne."
@@ -2645,7 +2771,8 @@
        "diagramme": "70-l-eucharistie.html",
        "video": null,
        "desc": "Le sacrifice et la présence réelle.",
-       "abrege": "70-l-eucharistie.html"
+       "abrege": "70-l-eucharistie.html",
+       "cours": "lfdsptceur"
       }
      ],
      "texte": "L’eucharistie est le Christ lui-même, réellement présent. La vue montre ce que la foi dit de ce sacrement, du sacrifice et de la présence réelle."
@@ -2659,7 +2786,8 @@
        "diagramme": "71-la-penitence.html",
        "video": null,
        "desc": "Les étapes du sacrement et le pardon reçu.",
-       "abrege": "71-la-penitence.html"
+       "abrege": "71-la-penitence.html",
+       "cours": "lhcpsaei"
       }
      ],
      "texte": "La pénitence pardonne les péchés commis après le baptême et réconcilie avec Dieu et avec l’Église. La vue montre les étapes de ce sacrement et ce qu’il opère."
@@ -2673,7 +2801,8 @@
        "diagramme": "72-l-onction-des-malades.html",
        "video": null,
        "desc": "Le sacrement des fidèles gravement malades ou affaiblis par l’âge.",
-       "abrege": "72-l-onction-des-malades.html"
+       "abrege": "72-l-onction-des-malades.html",
+       "cours": "lsev"
       }
      ],
      "texte": "L’onction des malades fortifie les fidèles gravement malades ou affaiblis par l’âge. La vue montre ce sacrement, qui peut le recevoir et ce qu’il donne."
@@ -2687,7 +2816,8 @@
        "diagramme": "73-l-ordre.html",
        "video": null,
        "desc": "Les évêques, les prêtres et les diacres.",
-       "abrege": "73-l-ordre.html"
+       "abrege": "73-l-ordre.html",
+       "cours": "lepdrsco"
       }
      ],
      "texte": "Le sacrement de l’ordre fait les évêques, les prêtres et les diacres. La vue montre ses trois degrés et la mission de chacun."
@@ -2752,7 +2882,8 @@
          ]
         ]
        },
-       "abrege": "74-le-mariage.html"
+       "abrege": "74-le-mariage.html",
+       "cours": "lmcuife"
       }
      ],
      "texte": "Le mariage unit un homme et une femme devant Dieu. La vue montre ce qu’est ce sacrement, son unité et son indissolubilité, et ce qu’il engage."
@@ -2772,7 +2903,8 @@
        "diagramme": "78-la-fin-de-l-homme.html",
        "video": null,
        "desc": "Le bonheur en Dieu, fin de toute la vie humaine.",
-       "abrege": "78-la-fin-de-l-homme.html"
+       "abrege": "78-la-fin-de-l-homme.html",
+       "cours": "lbfes"
       }
      ],
      "texte": "Vers quoi tend la vie de l’homme ? La vue montre la fin de toute sa vie, le bonheur en Dieu, et comment elle éclaire toute la morale."
@@ -2786,7 +2918,8 @@
        "diagramme": "79-l-acte-moral.html",
        "video": null,
        "desc": "L’objet, l’intention, les circonstances, et la liberté.",
-       "abrege": "79-l-acte-moral.html"
+       "abrege": "79-l-acte-moral.html",
+       "cours": "leosidcr"
       }
      ],
      "texte": "Qu’est-ce qui rend un acte bon ou mauvais ? La vue montre les éléments de l’acte moral et la liberté qui le rend responsable."
@@ -2800,7 +2933,8 @@
        "diagramme": "80-la-loi.html",
        "video": null,
        "desc": "La loi éternelle, la loi naturelle, la loi ancienne et la loi nouvelle.",
-       "abrege": "80-la-loi.html"
+       "abrege": "80-la-loi.html",
+       "cours": "lenpaogcj"
       }
      ],
      "texte": "La loi morale guide l’homme vers le bien. On y voit ses formes, de la loi éternelle à la loi nouvelle de l’Évangile."
@@ -2860,7 +2994,8 @@
          ]
         ]
        },
-       "abrege": "81-la-conscience.html"
+       "abrege": "81-la-conscience.html",
+       "cours": "lerdfv"
       }
      ],
      "texte": "La conscience est la voix intérieure qui juge nos actes. On y voit comment elle fonctionne, comment on la forme et ce qu’on lui doit."
@@ -2874,14 +3009,16 @@
        "diagramme": "82-les-vertus-cardinales-et-leurs-annexes.html",
        "video": null,
        "desc": "La prudence, la justice, la force et la tempérance, et leurs annexes.",
-       "abrege": "82-les-vertus-cardinales-et-leurs-annexes.html"
+       "abrege": "82-les-vertus-cardinales-et-leurs-annexes.html",
+       "cours": "licpjafntm"
       },
       {
        "titre": "Les vertus théologales",
        "diagramme": "82-les-vertus-theologales.html",
        "video": null,
        "desc": "La foi, l’espérance et la charité.",
-       "abrege": "82-les-vertus-theologales.html"
+       "abrege": "82-les-vertus-theologales.html",
+       "cours": "hoerv"
       }
      ],
      "texte": "Les vertus sont des forces qui rendent le bien facile. Une vue montre les quatre vertus cardinales et celles qui en dépendent, l’autre la foi, l’espérance et la charité."
@@ -2895,7 +3032,8 @@
        "diagramme": "83-le-peche.html",
        "video": null,
        "desc": "Le péché, sa gravité et les péchés capitaux.",
-       "abrege": "83-le-peche.html"
+       "abrege": "83-le-peche.html",
+       "cours": "ldmcesv"
       }
      ],
      "texte": "Le péché est un refus de l’amour de Dieu. On y voit ce qu’il est, ses formes, sa gravité et les péchés capitaux."
@@ -2915,7 +3053,8 @@
        "diagramme": "84-le-decalogue-et-les-commandements-envers-dieu.html",
        "video": null,
        "desc": "Le Décalogue et les trois commandements envers Dieu.",
-       "abrege": "84-le-decalogue-et-les-commandements-envers-dieu.html"
+       "abrege": "84-le-decalogue-et-les-commandements-envers-dieu.html",
+       "cours": "lxpcdt"
       }
      ],
      "texte": "Les dix commandements résument la loi de Dieu. La vue fait voir le Décalogue dans son ensemble, puis les trois premiers commandements, envers Dieu."
@@ -2929,7 +3068,8 @@
        "diagramme": "85-le-quatrieme-commandement.html",
        "video": null,
        "desc": "La famille, les parents et la société.",
-       "abrege": "85-le-quatrieme-commandement.html"
+       "abrege": "85-le-quatrieme-commandement.html",
+       "cours": "lepsa"
       }
      ],
      "texte": "« Honore ton père et ta mère. » On y voit ce que ce commandement demande dans la famille et la société."
@@ -2943,7 +3083,8 @@
        "diagramme": "86-le-cinquieme-commandement-la-vie-humaine.html",
        "video": null,
        "desc": "La vie humaine, de sa conception à sa fin, et la paix.",
-       "abrege": "86-le-cinquieme-commandement.html"
+       "abrege": "86-le-cinquieme-commandement.html",
+       "cours": "lhaesitpg"
       }
      ],
      "texte": "« Tu ne tueras pas. » On y voit comment ce commandement protège la vie humaine, de sa conception à sa fin, et dans la paix entre les hommes."
@@ -2957,7 +3098,8 @@
        "diagramme": "87-la-bioethique.html",
        "video": null,
        "desc": "L’embryon, la procréation, la génétique et le don d’organes.",
-       "abrege": "87-la-bioethique.html"
+       "abrege": "87-la-bioethique.html",
+       "cours": "lprdgox"
       }
      ],
      "texte": "La médecine pose des questions nouvelles. On y voit les repères que l’Église donne, surtout au commencement de la vie : l’embryon, la procréation, la génétique, et aussi le don d’organes."
@@ -2971,7 +3113,8 @@
        "diagramme": "88-les-sixieme-et-neuvieme-commandements.html",
        "video": null,
        "desc": "La chasteté et la pureté du cœur.",
-       "abrege": "88-les-sixieme-et-neuvieme-commandements.html"
+       "abrege": "88-les-sixieme-et-neuvieme-commandements.html",
+       "cours": "lcphtamuq"
       }
      ],
      "texte": "Ces deux commandements touchent la sexualité et la pureté du cœur. On y voit ce qu’ils demandent et ce qu’ils protègent."
@@ -2985,7 +3128,8 @@
        "diagramme": "89-les-septieme-et-dixieme-commandements.html",
        "video": null,
        "desc": "La justice, la propriété et le partage.",
-       "abrege": "89-les-septieme-et-dixieme-commandements.html"
+       "abrege": "89-les-septieme-et-dixieme-commandements.html",
+       "cours": "lvjcmp"
       }
      ],
      "texte": "Ces commandements touchent les biens et le désir d’avoir. La vue montre ce qu’ils demandent pour la justice et le partage."
@@ -2999,7 +3143,8 @@
        "diagramme": "90-le-huitieme-commandement.html",
        "video": null,
        "desc": "La vérité et la parole.",
-       "abrege": "90-le-huitieme-commandement.html"
+       "abrege": "90-le-huitieme-commandement.html",
+       "cours": "lmrsca"
       }
      ],
      "texte": "« Tu ne porteras pas de faux témoignage. » La vue fait voir ce que ce commandement demande pour la vérité et la parole."
@@ -3019,7 +3164,8 @@
        "diagramme": "91-les-principes-de-la-doctrine-sociale.html",
        "video": null,
        "desc": "Dignité, bien commun, subsidiarité et solidarité.",
-       "abrege": "91-les-principes-de-la-doctrine-sociale.html"
+       "abrege": "91-les-principes-de-la-doctrine-sociale.html",
+       "cours": "ldbuosapv"
       }
      ],
      "texte": "La doctrine sociale repose sur quelques grands principes. On y voit la dignité de la personne, le bien commun, la subsidiarité, la solidarité, et la manière dont ils s’articulent."
@@ -3033,7 +3179,8 @@
        "diagramme": "92-les-grands-textes-de-la-doctrine-sociale.html",
        "video": null,
        "desc": "De Rerum novarum à aujourd’hui.",
-       "abrege": "92-les-grands-textes-de-la-doctrine-sociale.html"
+       "abrege": "92-les-grands-textes-de-la-doctrine-sociale.html",
+       "cours": "lrqpjvtbfc"
       }
      ],
      "texte": "La doctrine sociale s’est formée par de grands textes des papes. La vue les montre dans l’ordre, de Rerum novarum, l’encyclique de Léon XIII en 1891, à aujourd’hui."
@@ -3047,14 +3194,16 @@
        "diagramme": "93-la-famille-le-travail-l-economie-et-les-ideologies.html",
        "video": null,
        "desc": "La famille, le travail, l’économie et les idéologies.",
-       "abrege": "93-la-famille-le-travail-l-economie-et-les-ideologies.html"
+       "abrege": "93-la-famille-le-travail-l-economie-et-les-ideologies.html",
+       "cours": "ltei"
       },
       {
        "titre": "La communauté politique, la liberté religieuse, la culture, la communauté internationale, les migrations, l’écologie et la paix",
        "diagramme": "93-la-communaute-politique-la-culture-et-la-paix.html",
        "video": null,
        "desc": "La politique, la liberté religieuse, la culture, les migrations, l’écologie et la paix.",
-       "abrege": "93-la-communaute-politique-la-culture-et-la-paix.html"
+       "abrege": "93-la-communaute-politique-la-culture-et-la-paix.html",
+       "cours": "prcnmoa"
       }
      ],
      "texte": "La doctrine sociale s’applique à tous les domaines de la vie en société. Une vue montre la famille, le travail et l’économie, l’autre la vie politique, la culture, les migrations, l’écologie et la paix."
@@ -3116,7 +3265,8 @@
          ]
         ]
        },
-       "abrege": "94-la-priere.html"
+       "abrege": "94-la-priere.html",
+       "cours": "lefxdnc"
       }
      ],
      "texte": "Prier, c’est entrer en relation avec Dieu. La vue montre ce qu’est la prière, comment la Bible la fait découvrir, les manières de prier, le Notre Père et le combat de la prière."
@@ -3169,7 +3319,8 @@
          ]
         ]
        },
-       "abrege": "95-l-ascese-et-le-combat-spirituel.html"
+       "abrege": "95-l-ascese-et-le-combat-spirituel.html",
+       "cours": "lpvndr"
       }
      ],
      "texte": "La vie chrétienne demande un effort contre ce qui éloigne de Dieu. La vue fait voir ce qu’est l’ascèse, les tentations et les moyens du combat spirituel."
@@ -3183,7 +3334,8 @@
        "diagramme": "96-les-etapes-de-la-vie-spirituelle.html",
        "video": null,
        "desc": "Le chemin de la conversion à l’union à Dieu.",
-       "abrege": "96-les-etapes-de-la-vie-spirituelle.html"
+       "abrege": "96-les-etapes-de-la-vie-spirituelle.html",
+       "cours": "ltcndp"
       }
      ],
      "texte": "La vie spirituelle avance par étapes. On y voit le chemin qui va du début de la conversion à l’union à Dieu."
@@ -3197,21 +3349,24 @@
        "diagramme": "97-le-desert-l-orient-et-saint-benoit.html",
        "video": null,
        "desc": "Les Pères du désert, l’Orient et saint Benoît.",
-       "abrege": "97-le-desert-l-orient-et-saint-benoit.html"
+       "abrege": "97-le-desert-l-orient-et-saint-benoit.html",
+       "cours": "ldeob"
       },
       {
        "titre": "Le Moyen Âge",
        "desc": "Bernard, François d’Assise, les mystiques et l’Imitation.",
        "diagramme": "97-le-moyen-age.html",
        "video": null,
-       "abrege": "97-le-moyen-age.html"
+       "abrege": "97-le-moyen-age.html",
+       "cours": "cfmi"
       },
       {
        "titre": "De saint Ignace au XXe siècle",
        "diagramme": "97-de-saint-ignace-au-xxe-siecle.html",
        "video": null,
        "desc": "Ignace de Loyola, Thérèse d’Avila, Jean de la Croix, François de Sales et les maîtres plus récents.",
-       "abrege": "97-de-saint-ignace-au-xxe-siecle.html"
+       "abrege": "97-de-saint-ignace-au-xxe-siecle.html",
+       "cours": "gajsrtx"
       }
      ],
      "texte": "Les grands maîtres spirituels ont tracé des chemins vers Dieu. Les trois vues les présentent par époques, des Pères du désert aux maîtres du XXe siècle."
@@ -3231,14 +3386,16 @@
        "diagramme": "98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise.html",
        "video": null,
        "desc": "Ce qu’est le droit de l’Église, ses codes, les droits des fidèles et l’organisation de l’Église.",
-       "abrege": "98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise.html"
+       "abrege": "98-le-droit-ses-codes-les-fideles-et-la-structure-de-l-eglise.html",
+       "cours": "lhcofspv"
       },
       {
        "titre": "Les sacrements, le mariage, les sanctions et les procès",
        "diagramme": "98-les-sacrements-le-mariage-les-sanctions-et-les-proces.html",
        "video": null,
        "desc": "Ce que le droit dit des sacrements et du mariage, les peines et les tribunaux.",
-       "abrege": "98-les-sacrements-le-mariage-les-sanctions-et-les-proces.html"
+       "abrege": "98-les-sacrements-le-mariage-les-sanctions-et-les-proces.html",
+       "cours": "ameidt"
       }
      ],
      "texte": "L’Église a son droit, le droit canonique. Une vue montre ses sources, les fidèles et la structure de l’Église, l’autre les sacrements, le mariage, les sanctions et les procès."
@@ -3252,7 +3409,8 @@
        "diagramme": "99-la-catechese.html",
        "video": null,
        "desc": "Le but, les étapes et les moyens de la catéchèse.",
-       "abrege": "99-la-catechese.html"
+       "abrege": "99-la-catechese.html",
+       "cours": "lcgeafd"
       }
      ],
      "texte": "La catéchèse transmet la foi. La vue montre son but, ses étapes et ses grands moyens."
@@ -3266,7 +3424,8 @@
        "diagramme": "100-la-theologie-pastorale.html",
        "video": null,
        "desc": "Les domaines et les principes de l’action pastorale.",
-       "abrege": "100-la-theologie-pastorale.html"
+       "abrege": "100-la-theologie-pastorale.html",
+       "cours": "lbphmfac"
       }
      ],
      "texte": "La pastorale est l’action de l’Église auprès des personnes. La vue fait voir ses domaines et les principes qui la guident."
@@ -3280,7 +3439,8 @@
        "diagramme": "101-la-mission.html",
        "video": null,
        "desc": "Le fondement et la pratique de la mission.",
-       "abrege": "101-la-mission.html"
+       "abrege": "101-la-mission.html",
+       "cours": "ltgdnrivem"
       }
      ],
      "texte": "L’Église est envoyée annoncer l’Évangile à tous. On y voit le fondement de la mission et la manière dont elle se vit."
@@ -3300,7 +3460,8 @@
        "diagramme": "102-l-apologetique.html",
        "video": null,
        "desc": "Les grandes questions et les réponses de l’apologétique.",
-       "abrege": "102-l-apologetique.html"
+       "abrege": "102-l-apologetique.html",
+       "cours": "ldocea"
       }
      ],
      "texte": "L’apologétique rend raison de la foi. La vue montre les questions qu’on lui pose et les grandes réponses qu’elle donne."
@@ -3314,7 +3475,8 @@
        "diagramme": "103-l-oecumenisme.html",
        "video": null,
        "desc": "Les divisions des chrétiens et le chemin vers l’unité.",
-       "abrege": "103-l-oecumenisme.html"
+       "abrege": "103-l-oecumenisme.html",
+       "cours": "lorufaevtp"
       }
      ],
      "texte": "Les chrétiens sont divisés. La vue fait voir ce que l’Église catholique dit de ces divisions et du chemin vers l’unité."
@@ -3328,21 +3490,24 @@
        "diagramme": "104-le-dialogue-interreligieux.html",
        "video": null,
        "desc": "Le regard de l’Église sur les autres religions.",
-       "abrege": "104-le-dialogue-interreligieux.html"
+       "abrege": "104-le-dialogue-interreligieux.html",
+       "cours": "ljihbnsd"
       },
       {
        "titre": "Les Témoins de Jéhovah",
        "diagramme": "104-les-temoins-de-jehovah.html",
        "video": null,
        "desc": "Leur histoire, leur doctrine et la réponse de la foi catholique, la Bible en main.",
-       "abrege": "104-les-temoins-de-jehovah.html"
+       "abrege": "104-les-temoins-de-jehovah.html",
+       "cours": "t"
       },
       {
        "titre": "L’hindouisme réunionnais",
        "diagramme": "104-l-hindouisme-reunionnais.html",
        "video": null,
        "desc": "La religion des Malbars : son histoire dans l’île, sa pratique, et ce que la foi y reconnaît et lui répond.",
-       "abrege": "104-l-hindouisme-reunionnais.html"
+       "abrege": "104-l-hindouisme-reunionnais.html",
+       "cours": "r"
       }
      ],
      "texte": "Comment l’Église regarde-t-elle les autres religions ? On y voit ce qu’elle y reconnaît de vrai et ce qu’elle annonce, puis deux rencontres fréquentes dans l’île : les Témoins de Jéhovah et l’hindouisme réunionnais."
@@ -3356,49 +3521,56 @@
        "diagramme": "105-ce-qu-est-la-controverse.html",
        "video": null,
        "desc": "Ce qu’est la controverse, sa méthode et ses grands maîtres.",
-       "abrege": "105-ce-qu-est-la-controverse.html"
+       "abrege": "105-ce-qu-est-la-controverse.html",
+       "cours": "lmg"
       },
       {
        "titre": "Face aux orthodoxes",
        "diagramme": "105-face-aux-orthodoxes.html",
        "video": null,
        "desc": "Les reproches orthodoxes, ce que l’Église répond et ce qu’elle concède.",
-       "abrege": "105-face-aux-orthodoxes.html"
+       "abrege": "105-face-aux-orthodoxes.html",
+       "cours": "hq"
       },
       {
        "titre": "Face aux protestants",
        "diagramme": "105-face-aux-protestants.html",
        "video": null,
        "desc": "L’Écriture seule, la foi seule et les objections protestantes, jusqu’au monde évangélique.",
-       "abrege": "105-face-aux-protestants.html"
+       "abrege": "105-face-aux-protestants.html",
+       "cours": "ebfv"
       },
       {
        "titre": "Face à l’islam",
        "diagramme": "105-face-a-l-islam.html",
        "video": null,
        "desc": "Les griefs musulmans, le Coran et Mahomet examinés, et la manière d’en parler.",
-       "abrege": "105-face-a-l-islam.html"
+       "abrege": "105-face-a-l-islam.html",
+       "cours": "icp"
       },
       {
        "titre": "Face à l’hindouisme",
        "diagramme": "105-face-a-l-hindouisme.html",
        "video": null,
        "desc": "Les doctrines hindoues examinées par leurs propres textes, et la conduite à tenir dans l’île.",
-       "abrege": "105-face-a-l-hindouisme.html"
+       "abrege": "105-face-a-l-hindouisme.html",
+       "cours": "odsr"
       },
       {
        "titre": "Face aux Témoins de Jéhovah",
        "diagramme": "105-face-aux-temoins-de-jehovah.html",
        "video": null,
        "desc": "L’autorité de leur organisation et leur Bible examinées, et comment leur parler.",
-       "abrege": "105-face-aux-temoins-de-jehovah.html"
+       "abrege": "105-face-aux-temoins-de-jehovah.html",
+       "cours": "tn"
       },
       {
        "titre": "Face à l’athéisme",
        "diagramme": "105-face-a-l-atheisme.html",
        "video": null,
        "desc": "Les arguments athées examinés, ce qu’il faut leur concéder, et comment converser.",
-       "abrege": "105-face-a-l-atheisme.html"
+       "abrege": "105-face-a-l-atheisme.html",
+       "cours": "au"
       }
      ],
      "texte": "La controverse réfute une doctrine contraire à la foi : elle examine la position adverse, en montre les failles et établit où est la vérité. Les vues donnent d’abord la méthode et les grands maîtres, puis l’examen de six interlocuteurs : orthodoxes, protestants, islam, hindouisme, Témoins de Jéhovah et athéisme."
@@ -3467,7 +3639,8 @@
          ]
         ]
        },
-       "abrege": "105-la-synthese.html"
+       "abrege": "105-la-synthese.html",
+       "cours": "lhiuct"
       }
      ],
      "texte": "Pour finir, toute la foi d’un seul regard. La vue montre comment chaque partie du parcours se rattache aux autres et au Christ."

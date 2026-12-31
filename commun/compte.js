@@ -7,7 +7,7 @@
    (le mot de passe, ou Google), puis efface :
    · tout l'espace du compte dans la base (users/<uid>/…), collection par
      collection, avec leurs tranches et leurs messages ;
-   · ce que l'appareil gardait pour ce compte (Étude, Bible) ;
+   · ce que l'appareil gardait pour ce compte (Étude, Bible, saints) ;
    · le compte lui-même, chez Firebase.
    Un second lien mène à la page de confidentialité et des mentions légales.
    Le compte d'Emmanuel ne voit pas le lien de suppression : le serveur le reconnaît
@@ -67,7 +67,7 @@
     fen.innerHTML='<div class="modal">'
       +'<button type="button" class="feuille-x lv-suppr-x" aria-label="Fermer">'+IC_X+'</button>'
       +'<h2 class="modal-titre" id="lv-suppr-t">Supprimer mon compte</h2>'
-      +'<p class="modal-txt">Votre compte et tout ce qu’il contient seront effacés pour toujours : les notes, surlignages et signets de la Bible, vos versets et leur progression dans Mémoriser, votre progression dans Étude, vos conversations avec l’IA et sa mémoire. Cela ne peut pas être annulé.</p>'
+      +'<p class="modal-txt">Votre compte et tout ce qu’il contient seront effacés pour toujours : les notes, surlignages et signets de la Bible, vos versets et leur progression dans Mémoriser, votre progression dans Étude, votre place dans les vies des saints, vos conversations avec l’IA et sa mémoire. Cela ne peut pas être annulé.</p>'
       +'<p class="modal-txt lv-suppr-id"></p>'
       +'<input class="champ lv-suppr-mdp" type="password" autocomplete="current-password" placeholder="Votre mot de passe" aria-label="Votre mot de passe">'
       +'<p class="lv-suppr-msg" role="status"></p>'
@@ -125,7 +125,7 @@
       var k=[],i;
       for(i=0;i<localStorage.length;i++){
         var c=localStorage.key(i);
-        if(c.indexOf('lv_etu_'+uid+'_')===0||c.indexOf('lv-au:')===0||c==='lv_memo_rec_'+uid||(c.indexOf('lv_bible_')===0&&localStorage.getItem('lv_bible_uid')===uid))k.push(c);
+        if(c.indexOf('lv_etu_'+uid+'_')===0||c.indexOf('lv-au:')===0||c==='lv_memo_rec_'+uid||(c==='lv_saints_uid'&&localStorage.getItem(c)===uid)||(c.indexOf('lv_bible_')===0&&localStorage.getItem('lv_bible_uid')===uid))k.push(c);
       }
       k.forEach(function(c){localStorage.removeItem(c);});
       sessionStorage.removeItem('lv_proprio_'+uid);

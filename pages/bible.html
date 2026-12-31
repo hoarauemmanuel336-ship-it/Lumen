@@ -88,7 +88,7 @@ a.b-r:hover b,.b-r:hover b,.b-r.kact b{color:var(--or-pale)}
 @media print{
   body{background:#fff;color:#000}
   .barre,nav.menu,.ctx,.hero,#sel-barre,.b-ov,#note-voile,#auth-voile,
-  #nd-voile,.ch-texte .nd,#bacct-voile,#cat-voile,#conf-voile,#menu-flot,.nt-menu,.nz-tri-b,.notes-btn,.notes-rech,.surl-oter,footer,.ch-nav{display:none!important}
+  #nd-voile,.ch-texte .nd,#bacct-voile,#cat-voile,#conf-voile,#menu-flot,.nt-menu,.nz-tri-b,.notes-btn,.notes-rech,.surl-oter,.ch-nav{display:none!important}
   .notes-cat{position:static!important;background:none!important}
   .wrap{padding-bottom:0!important}
   .vst,.vn,.ch-titre,.livre-titre,h1,h2{color:#000}
@@ -98,15 +98,14 @@ a.b-r:hover b,.b-r:hover b,.b-r.kact b{color:var(--or-pale)}
 
 /* — Cadre général — */
 .wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 28px 90px}
-/* pied de page collé en bas sur les pages courtes : le corps est une colonne, le contenu prend la place libre */
+/* le corps est une colonne, le contenu prend la place libre sur les pages courtes */
 body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 main.wrap{flex:1 0 auto}
-body>footer{flex-shrink:0}
 .hero{text-align:center;padding:74px 0 26px;animation:rise .7s ease both}
-/* ═══ MODE PANNEAU ═══ Aucune fonction n'est retirée : la barre et le pied, qui
-   appartiennent à la page et non à la lecture, disparaissent, et les marges se
+/* ═══ MODE PANNEAU ═══ Aucune fonction n'est retirée : la barre, qui
+   appartient à la page et non à la lecture, disparaît, et les marges se
    resserrent pour une colonne étroite. */
-html.panneau header,html.panneau footer{display:none!important}
+html.panneau header{display:none!important}
 html.panneau .wrap{max-width:none;padding:0 20px 40px}
 html.panneau .hero{padding:26px 0 14px}
 html.panneau h1.titre{font-size:32px}
@@ -621,9 +620,6 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     </span>
   </div>
 
-  <footer>
-    <div class="verset-pied">« Le peuple qui marchait dans les ténèbres a vu une grande lumière ; sur ceux qui habitaient au pays de l’ombre de la mort, une lumière a resplendi » <span class="ref-pied">Isaïe 9:1</span></div>
-  </footer>
   <div class="b-ov" id="brech-voile">
     <div class="b-boite" role="dialog" aria-modal="true" aria-label="Recherche">
       <div class="b-tete"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="6.5"/><line x1="15" y1="15" x2="21" y2="21" stroke-linecap="round"/></svg><textarea class="b-champ champ-ligne" id="brech-champ" rows="1" placeholder="Rechercher…" autocomplete="off" spellcheck="false"></textarea><span class="b-fermer" id="brech-fermer" role="button" tabindex="0" aria-label="Fermer"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span></div>

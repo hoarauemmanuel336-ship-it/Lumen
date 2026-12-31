@@ -40,7 +40,7 @@ Emmanuel, devant un encadré « Attention » sur l'ordre de tuer les nourrissons
 
 ## Où elles vivent
 
-Le fichier assemblé vit dans le coffre, dans `abreges/`, et se sert à `/parcours/abreges/` ; le catalogue `parcours/diagrammes.json` le nomme à sa paire (`"abrege": "<fichier>.html"`). Elle s'envoie et se reprend par le robot, espèce « abrege » (`donnees.md`). Dans Étude, elle s'ouvre par le premier bouton de la page des vues d'un thème (« Initiation », « Diagramme », « Vidéo », « Audio »), en plein écran comme un cours, à l'adresse `#ab/<fichier>`, avec sa propre mémoire de lecture ; un petit livre, dans l'onglet « Vues d'ensemble », dit quels blocs et quels thèmes en ont une.
+Le fichier assemblé vit dans le coffre, dans `abreges/`, et se sert à `/parcours/abreges/` ; le catalogue `parcours/diagrammes.json` le nomme à sa paire (`"abrege": "<fichier>.html"`). Elle s'envoie et se reprend par le robot, espèce « abrege » (`donnees.md`). Dans Étude, elle vit dans l'onglet « Cours », et non dans les vues d'ensemble (Emmanuel : « je voudrais les mettre directement dans “cours” ») : sur la page du choix d'un thème, elle est la grande carte noire, devant les cours, et ses cours se déroulent sous elle (« Approfondir »). La paire dit lesquels, par leur lettre (`"cours": "lecs"`) : chaque cours du thème est rangé sous une initiation et une seule, et la fabrication s'arrête sinon. Elle s'ouvre en plein écran comme un cours, à l'adresse `#ab/<fichier>`, avec sa propre mémoire de lecture, et « Reprendre » la rouvre comme un cours.
 
 ## La méthode
 

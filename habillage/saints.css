@@ -21,7 +21,7 @@ html body :is(.st,.vs) sup{font-size:.62em;line-height:0}
    (Emmanuel) : le titre reste pour les lecteurs d'écran et les moteurs.
    Pas de champ de recherche non plus : la loupe de la barre du haut trouve
    les saints (Emmanuel). */
-html body .st{--ec:64px;display:flow-root;overflow-x:clip;max-width:1136px;margin:0 auto;padding:30px 0 24px;font-family:var(--h-ui)}
+html body .st{--ec:64px;display:flow-root;overflow-x:clip;max-width:1136px;margin:0 auto;padding:30px 0 88px;font-family:var(--h-ui)}
 html body .st-epoques{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin:0 0 40px;border-bottom:1px solid var(--h-l2)}
 html body .st-epoques button{min-height:48px;margin:0 0 -1px;padding:0;border:0;border-bottom:1px solid transparent;border-radius:0;background:none;font-family:var(--h-ui);font-size:19px;color:var(--h-t2);cursor:pointer;transition:color .25s}
 html body .st-epoques button:is(:hover,:focus-visible){color:#fff;outline:none}
@@ -66,7 +66,7 @@ html body .st-l:focus-visible{outline:none}
 html body .st-l-q{display:block;margin-top:3px;font-size:calc(16px*var(--lvz,1));line-height:1.3;color:var(--h-t3)}
 
 @media(max-width:900px){
-  html body .st{display:block;padding:20px 0 8px}
+  html body .st{display:block;padding:20px 0 64px}
   html body .st-epoques{display:none}
   html body .st-jour{float:none;width:auto;margin:0;min-height:222px}
   html body .st-epoque ul{margin:0}
@@ -99,7 +99,7 @@ html body .st-l-q{display:block;margin-top:3px;font-size:calc(16px*var(--lvz,1))
    lecture, l'image et la fiche en haut à droite, les titres centrés comme
    dans un livre, les autres images au bord droit du texte, qui passe autour.
    Le blanc seul sépare, sans cadre ni filet. */
-html body .vs{max-width:720px;margin:0 auto;padding:30px 0 10px}
+html body .vs{max-width:720px;margin:0 auto;padding:30px 0 88px}
 html body .vs-longue{max-width:1180px;display:grid;grid-template-columns:minmax(150px,208px) minmax(0,1fr);gap:46px;align-items:start}
 html body .vs-page{min-width:0}
 html body .vs-retour{display:inline-block;font-family:var(--h-ui);font-size:16px;color:var(--h-or);text-decoration:none;transition:color .25s}
@@ -174,6 +174,22 @@ html body .vs-suite .vs-apres{margin-left:auto;text-align:right}
   html body .vs-longue :is(.vs-img,.vs-image){width:210px;margin-left:24px}
   html body .vs-longue .vs-som{font-size:14px}
 }
+/* LE TEXTE ET SES IMAGES AU MILIEU DE LA PAGE, dès que l'écran d'ordinateur
+   le permet (Emmanuel : « le tout doit être centré ») : le sommaire tient
+   dans la marge de gauche, et celle de droite, vide, a la même largeur. Le
+   texte passe toujours autour des images et dessous (Emmanuel : « que ça
+   forme un L, doit rester là »). Dans une fenêtre plus petite, deux marges
+   égales serreraient trop le texte : il prend toute la place à droite du
+   sommaire. */
+@media(min-width:1180px) and (not (pointer:coarse)){
+  html body .vs-longue{max-width:none;grid-template-columns:minmax(150px,1fr) minmax(0,680px) minmax(150px,1fr);gap:22px}
+  html body .vs-longue :is(.vs-img,.vs-image){width:214px;margin-left:26px}
+  html body .vs-longue .vs-som{font-size:14px}
+}
+@media(min-width:1180px) and (max-width:1380px) and (not (pointer:coarse)){
+  html body .vs-longue{grid-template-columns:minmax(132px,1fr) minmax(0,680px) minmax(132px,1fr);gap:18px}
+  html body .vs-longue :is(.vs-img,.vs-image){width:190px;margin-left:22px}
+}
 /* Téléphone, tablette et toute petite fenêtre : pas de sommaire dans la page,
    ni sous le nom du saint (Emmanuel) ; la ligne sous la barre du haut l'ouvre
    (pages/saint-vie.js), et le haut de la page lui garde sa place. */
@@ -199,7 +215,7 @@ html body .vs-lieu{display:none}
   html body .vs-longue .vs-texte :is(h2,h3){scroll-margin-top:122px}
 }
 @media(max-width:720px){
-  html body .vs{padding-top:14px}
+  html body .vs{padding-top:14px;padding-bottom:64px}
   html body .vs-longue{padding-top:54px}
   html body .vs h1{font-size:34px;margin-top:20px}
   html body .vs :is(.vs-img,.vs .vs-image,.vs-image){float:none;width:auto;margin:0 0 26px}

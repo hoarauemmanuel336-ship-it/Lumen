@@ -397,7 +397,7 @@ export default async (req, context) => {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/diagrammes/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'diagrammes/');
   }
-  /* les initiations des vues d'ensemble d'Étude (abreges/ du coffre) */
+  /* les initiations d'Étude (abreges/ du coffre) */
   if (url.pathname.startsWith('/parcours/abreges/')) {
     try { cle = decodeURIComponent(url.pathname.slice('/parcours/abreges/'.length)); } catch (_) { return new Response('Introuvable.', { status: 404 }); }
     return sertCours(req, cle, () => new Response('Introuvable.', { status: 404 }), 'abreges/');

@@ -23,8 +23,8 @@ html body .quatre .q-lien:hover{background:color-mix(in srgb,var(--h-or) 70%,#ff
    du site, et elle vaut pour ces pastilles, la frise de l'année et la
    couleur du jour dans son explication. */
 html body{--lit-V:#2ee59d;--lit-P:#b46bff;--lit-B:#ffffff;--lit-R:#ff3b5c;--lit-O:#ff5bd6;--lit-N:#8a8a8a}
-/* la mention de la version bêta, dans le pied de l'accueil, sous le verset */
-html body footer .beta{margin:14px 0 0;font-family:var(--h-ui);font-size:14px;letter-spacing:.02em;color:var(--h-t3);text-align:center}
+/* la mention de la version bêta, dans le pied de l'accueil */
+html body footer .beta{margin:0;font-family:var(--h-ui);font-size:14px;letter-spacing:.02em;color:var(--h-t3);text-align:center}
 html body footer .beta b{font-weight:500;color:var(--h-t2)}
 html body footer .beta a{color:var(--h-or);text-decoration:none}
 html body footer .beta a:hover{color:#fff}

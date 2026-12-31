@@ -2,7 +2,7 @@
    LUMEN : fabrication du site
    Fabrique l'accueil et la page 404 (leur CSS de base vient de
    pages/accueil.html) et la page Étude, complète les autres pages
-   (Bible, Mémoriser) avec la barre, le pied et
+   (Bible, Mémoriser) avec la barre et
    l'habillage communs, découpe les deux Bibles par livre, puis passe la
    main à publication.js.
    ============================================================ */
@@ -43,7 +43,7 @@ try { COMMUN_CSS = fs.readFileSync('habillage/lumen-commun.css', 'utf8'); } catc
 const COMMUN_TAG = COMMUN_CSS ? '<style id="lumen-commun">' + COMMUN_CSS + '</style>' : '';
 /* ── L'HABILLAGE ──
    habillage/commun.css pour ce qui se retrouve sur chaque page (barre,
-   navigation, fenêtres, boutons, cartes, champs, pied), puis une feuille par
+   navigation, fenêtres, boutons, cartes, champs, pied de l’accueil), puis une feuille par
    page. Il est posé en dernier dans chaque page : il a le dernier mot sur
    l'apparence. La couleur d'accent (--or) vient de contenu/settings.json ;
    l'habillage en tire ses nuances. */
@@ -171,11 +171,6 @@ const BARRE_CSS = `
 
 a:focus-visible,button:focus-visible,[role="button"]:focus-visible,[tabindex]:focus-visible,summary:focus-visible{outline:1px solid var(--or,#e6d0a0);outline-offset:3px}
 .ll-mob{display:none}
-footer{border-top:1px solid rgba(231,224,207,.14);margin-top:40px;padding:48px 32px 56px;text-align:center;background:none}
-footer .marque{font-family:'Cormorant Garamond',serif;letter-spacing:.34em;text-transform:uppercase;font-size:18px;padding-left:.34em;color:var(--parchemin,#ffffff)}
-footer .verset-pied{margin-top:18px;font-style:italic;color:rgba(255,255,255,.55);font-size:17px;max-width:640px;margin-left:auto;margin-right:auto;line-height:1.7}
-footer .verset-pied .ref-pied{font-style:normal;font-weight:600;color:rgba(255,255,255,.55)}
-footer .copy{margin-top:22px;font-size:13px;letter-spacing:.08em;color:rgba(255,255,255,.45);font-family:'Cormorant Garamond',serif}
 @media(max-width:720px){
   /* une fenêtre sans champ à remplir (information, confirmation) se centre ;
      un formulaire reste en haut, où le clavier ne le recouvre pas */
@@ -240,12 +235,8 @@ const NAV_BAS = [
   /* un visage et son auréole */
   ['/saints.html', 'Saints', SVGB('<ellipse cx="12" cy="4.6" rx="4.8" ry="1.7"/><circle cx="12" cy="11" r="3.2"/><path d="M5.5 20.5a6.5 5.6 0 0 1 13 0"/>')]
 ];
-/* le verset en version courte, sur toutes les pages (choix d'Emmanuel) */
-const VERSET_PIED = '« Le peuple qui marchait dans les ténèbres a vu une grande lumière » <span class="ref-pied">Isaïe 9:1</span>';
-
-/* Une seule barre, un seul pied, donc sans dérive possible : mêmes
-   balises, mêmes identifiants, mêmes libellés sur toutes les pages (le
-   pied de l'accueil reçoit en plus la mention de la version bêta).
+/* Une seule barre, donc sans dérive possible : mêmes balises, mêmes
+   identifiants, mêmes libellés sur toutes les pages.
    Chaque page branche ses propres ouvertures sur les identifiants gelés
    « rech-ouvrir » et « auth-ouvrir ». */
 function barreCanon() {
@@ -265,13 +256,12 @@ function barreCanon() {
   ${NAV_BAS.map(l => `<a href="${l[0]}"${l[0] === '/bible.html' ? ' id="nav-bas-bible"' : ''}>${l[2]}<span>${l[1]}</span></a>`).join('\n  ')}
 </nav>`;
 }
-function piedCanon(plus = '') {
-  /* le pied ne porte que le verset (choix d'Emmanuel) : ni « Lumen »,
-     ni « © année Lumen » ; l'accueil seul y ajoute la mention de la
-     version bêta (Emmanuel : « que sur l'accueil ») */
-  return `<footer>
-  <div class="verset-pied">${VERSET_PIED}</div>${plus}
-</footer>`;
+function piedCanon(contenu) {
+  /* les pages n'ont pas de pied (Emmanuel a retiré le verset qu'il portait) ;
+     l'accueil seul en a un, pour la mention de la version bêta (Emmanuel :
+     « que sur l'accueil ») */
+  return contenu ? `<footer>${contenu}
+</footer>` : '';
 }
 
 /* Câblage commun de la barre : champs de recherche qui s'agrandissent,
@@ -557,10 +547,6 @@ function compteCanon(html, nom) {
   html = html.replace('<!--LV_COMPTE_REGLAGES-->', () => COMPTE_REGLAGES);
   return injecteAvant(html, '</body>', '<script>' + COMPTE_JS + '</scr' + 'ipt>');
 }
-function footer(plus) {
-  return piedCanon(plus);
-}
-
 /* le fonctionnement des deux interrupteurs de « Mon compte » (voir COMPTE_REGLAGES) */
 const COMPTE_JS = `(function(){
   /* onglet Bible à gauche : préférence enregistrée par appareil (pc / mobile),
@@ -951,7 +937,7 @@ ${header(lang)}
 <main id="app">
 ${main}
 </main>
-${footer(pied)}
+${piedCanon(pied)}
 <script>
 window.LUMEN={base:${JSON.stringify(base)},lang:${JSON.stringify(lang)},empty:${JSON.stringify(u.search_empty)}};
 </script>
@@ -970,8 +956,7 @@ function mainAccueil() {
      Le contenu est écrit par pages/accueil.js, d'après /liturgie/ et
      /api/liturgie. La mention de la version bêta (le texte choisi par
      Emmanuel) et son lien vers « Nouveautés et projets »
-     (racine/nouveautes.html) se tiennent dans le pied, sous le verset :
-     voir BETA_PIED. */
+     (racine/nouveautes.html) se tiennent dans le pied : voir BETA_PIED. */
   /* les deux images du chapelet, faites par fabrication/chapelet/ : leur nom
      porte leur empreinte, que le script reçoit ici */
   const image = nom => { const f = fs.readdirSync(RACINE + 'images').filter(x => x.startsWith(nom)); if (f.length !== 1) throw new Error(`racine/images : une seule image « ${nom}… » attendue, ${f.length} trouvée(s)`); return f[0]; };
@@ -1078,10 +1063,7 @@ function themesDesCours() {
       if (!u) continue;
       const [f, an] = u.split('#');
       fichier = f;
-      /* section : le nom de la section repliable où le cours se range sur
-         la page du choix des cours (pages/etude.js, LES SECTIONS DU CHOIX) */
-      const sec = attr(su, 'section');
-      c.push(sec ? [(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc'), sec] : [(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc')]);
+      c.push([(an || '').replace(/^ouverture-/, ''), attr(su, 'titre'), attr(su, 'desc')]);
     }
     if (fichier) {
       const tete = th.slice(0, th.indexOf('>') + 1);
@@ -1152,6 +1134,15 @@ function diagrammesDuParcours() {
     if (!/^[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.html$/.test(p.abrege)) throw new Error('initiations : nom de fichier refusé, ' + p.abrege);
     if (vuesAb.has(p.abrege)) throw new Error('initiations : fichier nommé deux fois, ' + p.abrege);
     vuesAb.add(p.abrege);
+  }
+  /* « cours » : les lettres des cours que prolonge l'initiation d'une paire,
+     rangés sous elle sur la page du choix (pages/etude.js, LE CHOIX DES
+     COURS). Chaque cours du thème y est une fois et une seule. */
+  const coursDe = {};
+  for (const v of Object.values(themesDesCours())) coursDe[v.n] = v.c.map(c => c[0]).sort().join('');
+  for (const b of d.blocs || []) for (const t of b.themes || []) if (coursDe[t.n]) {
+    const l = (t.paires || []).map(p => p.cours || '').join('').split('').sort().join('');
+    if (l !== coursDe[t.n]) throw new Error('initiations : les cours du thème ' + t.n + ' ne sont pas tous rangés sous une initiation, une fois chacun (« cours », parcours/diagrammes.json)');
   }
   const vuesV = new Set();
   for (const b of d.blocs || []) for (const t of b.themes || []) for (const p of t.paires || []) {
@@ -1271,12 +1262,12 @@ const VIES = require('./saints.js')((() => {
 if (VIES) {
   fs.mkdirSync(`${OUT}/gabarits`, { recursive: true });
   fs.mkdirSync(`${OUT}/vies`, { recursive: true });
-  const gabarit = (hab, script) => page({
+  const gabarit = (hab, ...scripts) => page({
     lang: 'fr', title: '@@LV_TITRE@@', description: '@@LV_DESCRIPTION@@', chemin: '/@@LV_CHEMIN@@', base: '/', hab, familles: 'saints.html',
-    main: `@@LV_CONTENU@@\n<script>${fs.readFileSync(PAGES + script, 'utf8')}</script>`
+    main: '@@LV_CONTENU@@' + scripts.map(s => `\n<script>${fs.readFileSync(PAGES + s, 'utf8')}</scr` + 'ipt>').join('')
   });
   ecrire('gabarits/saints.html', gabarit('saints', 'saints.js'));
-  ecrire('gabarits/saint.html', gabarit('saints vie', 'saint-vie.js'));
+  ecrire('gabarits/saint.html', gabarit('saints vie', 'saint-vie.js', 'saint-place.js'));
   ecrire('vies/liste.json', JSON.stringify({
     titre: 'Les saints : leurs vies · Lumen Veritatis',
     description: 'La vie des saints racontée simplement, des Apôtres à aujourd’hui, avec le saint du jour.',
@@ -1399,14 +1390,12 @@ if (fs.existsSync(PAGES + 'memoriser.html')) {
   }
   {
     const hOld = mh.match(/<header>[\s\S]*?<\/header>/);
-    const fOld = mh.match(/<footer[^>]*>[\s\S]*?<\/footer>/);
-    if (!hOld || !fOld) throw new Error('memoriser.html : header ou footer introuvable');
+    if (!hOld) throw new Error('memoriser.html : header introuvable');
     mh = mh.replace(hOld[0], barreCanon());
-    mh = mh.replace(fOld[0], piedCanon());
     mh = injecteAvant(mh, '</head>', '<style>' + BARRE_CSS + '</style>' + BARRE_TETE);
     mh = metaCopie(mh, 'Apprenez des versets de la Bible par cœur, par séries de questions à choix multiple.');
     mh = injecteAvant(mh, '</body>', '<script>' + BARRE_JS + '</scr' + 'ipt>');
-    console.log('Mémoriser : barre et pied canoniques injectés');
+    console.log('Mémoriser : barre canonique injectée');
   }
   mh = compteCanon(mh, 'memoriser.html');
   mh = injecteAvant(mh, '</body>', '<script src="/bible-panneau.js?v=' + PAN_V + '" defer><' + '/script>');
@@ -1627,14 +1616,12 @@ if (fs.existsSync(PAGES + 'bible.html')) {
   }
   {
     const hOld = bh.match(/<header>[\s\S]*?<\/header>/);
-    const fOld = bh.match(/<footer[^>]*>[\s\S]*?<\/footer>/);
-    if (!hOld || !fOld) throw new Error('bible.html : header ou footer introuvable');
+    if (!hOld) throw new Error('bible.html : header introuvable');
     bh = bh.replace(hOld[0], barreCanon());
-    bh = bh.replace(fOld[0], piedCanon());
     bh = injecteAvant(bh, '</head>', '<style>' + BARRE_CSS + '</style>' + BARRE_TETE);
     bh = metaCopie(bh, 'La Sainte Bible, traduction Chérubin. Lecture en ligne, Ancien et Nouveau Testament.');
     bh = injecteAvant(bh, '</body>', '<script>' + BARRE_JS + '</scr' + 'ipt>');
-    console.log('Bible : barre et pied canoniques injectés');
+    console.log('Bible : barre canonique injectée');
   }
   bh = compteCanon(bh, 'bible.html');
   /* l'onglet Bible au bord gauche, sur la page Bible aussi (Emmanuel) */
@@ -2221,12 +2208,12 @@ function poseVersSeraphin(livre) {
   console.log(`Référencement : ${Object.keys(ref.cours).length} fichiers de cours, plan du site (${adresses.length} adresses), moteurs ${REF.ouvert ? 'ouverts' : 'fermés'}`);
 }
 
-/* Garde-fou : la barre et le pied sont identiques sur toutes les pages. La
-   fabrication échoue si l'un d'eux dérive. La mention de la version bêta,
-   que l'accueil seul ajoute au pied, est retirée avant la comparaison. */
+/* Garde-fou : la barre est identique sur toutes les pages, et l'accueil seul
+   a un pied, qui porte la mention de la version bêta. La fabrication échoue
+   si une page s'en écarte. */
 {
   const surfaces = ['index.html', 'bible.html', 'memoriser.html', 'etude.html', '404.html', ...(VIES ? ['gabarits/saints.html', 'gabarits/saint.html'] : [])];
-  const ref = { h: null, f: null };
+  const ref = { h: null };
   let vues = 0;
   for (const f of surfaces) {
     const p = `${OUT}/${f}`;
@@ -2234,10 +2221,10 @@ function poseVersSeraphin(livre) {
     vues++;
     const t = fs.readFileSync(p, 'utf8');
     const h = (t.match(/<header>[\s\S]*?<\/header>/) || [''])[0];
-    const pied = (t.match(/<footer[^>]*>[\s\S]*?<\/footer>/) || [''])[0].replace(BETA_PIED, '');
-    if (ref.h === null) { ref.h = h; ref.f = pied; ref.nom = f; continue; }
+    const pied = (t.match(/<footer[^>]*>[\s\S]*?<\/footer>/) || [''])[0];
+    if (pied !== piedCanon(f === 'index.html' ? BETA_PIED : '')) throw new Error('Pied de page inattendu dans ' + f);
+    if (ref.h === null) { ref.h = h; ref.nom = f; continue; }
     if (h !== ref.h) throw new Error('Barre du haut différente entre ' + ref.nom + ' et ' + f);
-    if (pied !== ref.f) throw new Error('Barre du bas différente entre ' + ref.nom + ' et ' + f);
   }
   /* « Mon compte » porte les mêmes réglages sur chaque page (COMPTE_REGLAGES) :
      une fenêtre à laquelle il en manque un arrête la fabrication */
