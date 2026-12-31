@@ -1,6 +1,6 @@
 # 17 · Isaïe : les fils laissés ouverts
 
-Un réel, trois légers, tous réparés. Contrôle passé (corps : 24 876 → 24 959 mots). Sources : cours 17 (`cours/17/*.txt`) et la Chérubin.
+Un réel, quatre légers, tous réparés. Contrôle passé (corps : 24 876 → 24 959 mots). Sources : cours 17 (`cours/17/*.txt`) et la Chérubin.
 
 ## Fil réel
 
@@ -32,10 +32,12 @@ Un réel, trois légers, tous réparés. Contrôle passé (corps : 24 876 → 24
 - **Gêne** : légère.
 - **Avant** (ligne 600) :
   > <p>L'intendant portait cette clé sur l'épaule, comme l'insigne de sa charge. Il ouvrait et fermait l'accès au roi. Il n'était pas le roi, mais il parlait en son nom, et ce qu'il décidait tenait.</p>
+- **Avant**, paragraphe suivant :
+  > <p>Le Nouveau Testament a repris l'image. Le livre de l'Apocalypse la donne au Christ, […]</p>
 - **Après** (ligne 601) :
-  > <p>Quand l'envoyé assyrien se présente sous les remparts, en 701, Élyaqim est en effet l'intendant du palais, et Shebna n'est plus que secrétaire.</p>
-- **Après** (ligne 602) :
-  > <p>L'intendant portait cette clé sur l'épaule, comme l'insigne de sa charge. Il ouvrait et fermait l'accès au roi. Il n'était pas le roi, mais il parlait en son nom, et ce qu'il décidait tenait.</p>
+  > <p>L'intendant portait cette clé sur l'épaule, comme l'insigne de sa charge. Il ouvrait et fermait l'accès au roi. Il n'était pas le roi, mais il parlait en son nom, et ce qu'il décidait tenait. En 701, quand l'envoyé assyrien arrive sous les remparts, c'est Élyaqim qui remplit cette charge, et Shebna n'est plus que secrétaire.</p>
+- **Après**, paragraphe suivant :
+  > <p>Le Nouveau Testament a repris l'image de la clé. Le livre de l'Apocalypse la donne au Christ, […]</p>
 - **Source** : Isaïe 36:3, 36:22 et 37:2 (Élyaqim, « l'intendant du palais » ; Shebna, « le secrétaire »).
 
 ### 3. La sentence des auditeurs de Jésus
@@ -45,8 +47,8 @@ Un réel, trois légers, tous réparés. Contrôle passé (corps : 24 876 → 24
 - **Avant** (ligne 124) :
   > <p>Jésus demande alors ce que le maître fera d'eux, et ses auditeurs, comme ceux d'Isaïe, prononcent leur propre sentence. Le Dieu qui demandait « qu'y avait-il encore à faire pour ma vigne ? » avait encore une chose à faire : envoyer son Fils.</p>
 - **Après** (ligne 124) :
-  > <p>Jésus demande alors ce que le maître fera d'eux. Il les fera périr, répondent ses auditeurs, et il louera la vigne à d'autres. Comme ceux d'Isaïe, ils viennent de prononcer leur propre sentence. Le Dieu qui demandait « qu'y avait-il encore à faire pour ma vigne ? » avait encore une chose à faire : envoyer son Fils.</p>
-- **Source** : Matthieu 21:40-41 ; cours 17/02, ligne 659.
+  > <p>Jésus demande alors ce que le maître fera d'eux. Il les fera périr, répondent les chefs du peuple. Or les vignerons, c'est eux : comme les auditeurs d'Isaïe, ils viennent de prononcer leur propre sentence. Le Dieu qui demandait « qu'y avait-il encore à faire pour ma vigne ? » avait encore une chose à faire : envoyer son Fils.</p>
+- **Source** : Matthieu 21:40-41 et 21:45 (les grands prêtres et les pharisiens « comprirent que Jésus parlait d'eux ») ; cours 17/02, ligne 659 (les vignerons sont « les chefs à qui elle a été confiée »).
 
 ### 4. Les trésors qui partiront à Babylone
 - **Où** : annonce dans la leçon 7, suite dans la leçon 11, « Consolez mon peuple ».
@@ -58,6 +60,16 @@ Un réel, trois légers, tous réparés. Contrôle passé (corps : 24 876 → 24
   > <p>Ce qu'Isaïe avait dit à Ézékias s'est accompli. L'Assyrie est tombée, Babylone a pris sa place, et Juda s'est révolté contre elle. En 597, les Babyloniens emmènent le roi et les notables, avec les trésors du palais et du Temple. En 587, ils reviennent, brûlent le Temple, abattent les murailles et déportent une grande partie de ceux qui restent.</p>
 - **Source** : 2 Rois 24:13 (« comme le Seigneur l'avait annoncé ») ; cours 17/07, ligne 328.
 
+### 5. Ce que font là les deux scènes de combat (trouvé à la relecture)
+- **Où** : leçon 19, « Lève-toi, resplendis ».
+- **Ce que le lecteur attend** : L'ouverture dit que deux scènes de combat encadrent la promesse et que « l'on se demande ce qu'elles font là ». Chaque scène est expliquée, et rien ne dit d'emblée pour quoi Dieu combat.
+- **Gêne** : légère.
+- **Avant** (ligne 1339) :
+  > <p>Juste avant ces trois chapitres et juste après, le ton change du tout au tout : Dieu part en guerre. La première scène se comprend sans peine. À Jérusalem, l'innocent se fait dépouiller, et le droit est par terre. Dieu regarde si quelqu'un va intervenir. Personne. Alors il se lève lui-même :</p>
+- **Après** (ligne 1339) :
+  > <p>Juste avant ces trois chapitres et juste après, le ton change du tout au tout : Dieu part en guerre pour sauver son peuple. La première scène se comprend sans peine. À Jérusalem, l'innocent se fait dépouiller, et le droit est par terre. Dieu regarde si quelqu'un va intervenir. Personne. Alors il se lève lui-même :</p>
+- **Source** : cours 17/04, ligne 277 (Dieu combat « pour sauver son peuple et rétablir la justice »).
+
 ## Fils légers laissés
 - **Le second fils d'Isaïe** (leçon 1) : « au moins deux fils », un seul nommé. Donner l'autre nom obligerait à expliquer le pillage de Damas et de Samarie avant que ces villes soient présentées.
 - **Tyr** (leçon 9) : citée dans la liste d'ouverture, elle ne revient pas. La liste dit seulement l'étendue de ces chapitres.
@@ -66,3 +78,12 @@ Un réel, trois légers, tous réparés. Contrôle passé (corps : 24 876 → 24
 
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Initiation relue en entier, sources rouvertes (Matthieu 21, Isaïe 22, 36 et 37, 2 Rois 24, cours 17/02, 17/04 et 17/07). Les « avant / après » ci-dessus sont à jour.
+- **Fil 1 (la paix)** et **fil 4 (les trésors)** : gardés tels quels, exacts et courts.
+- **Fil 2 (Élyaqim)** : la phrase ajoutée séparait le verset de la clé de son explication (« cette clé »). Elle passe après l'explication, fondue dans le paragraphe, et la suite dit « l'image de la clé » pour rester claire.
+- **Fil 3 (la sentence)** : « leur propre sentence » restait obscur, car rien ne disait que les vignerons sont ceux qui répondent. Le texte le dit maintenant. « Il louera la vigne à d'autres » est retiré : le lecteur se serait demandé à qui.
+- **Fil 5** : oublié, réparé en quatre mots.
+- Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+- Rien à décider.
