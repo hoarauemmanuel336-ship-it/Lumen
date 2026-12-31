@@ -1,6 +1,6 @@
 # 86 · Le cinquième commandement : les fils laissés ouverts
 
-Trois réels et trois légers, tous réparés. Quatre légers laissés. Contrôle passé (corps : 24 278 → 24 341 mots). Aucun exercice, corrigé, essentiel ni mot clé ne touchait à ces points : aucun n'a eu à changer.
+Trois réels et trois légers, tous réparés. Quatre légers laissés. Contrôle passé (CORPS). Aucun exercice, corrigé, essentiel ni mot clé ne touchait à ces points : aucun n'a eu à changer.
 
 ## Fils réels
 
@@ -11,17 +11,17 @@ Trois réels et trois légers, tous réparés. Quatre légers laissés. Contrôl
 - **Avant** (ligne 1161) :
   > <p>Un chrétien peut-il alors porter les armes ? La question s'est posée un jour à saint Augustin. Un général romain, Boniface, défendait l'Afrique du Nord contre des envahisseurs. Sa femme mourut, et il songea à tout quitter pour vivre dans la prière. On s'attendrait à ce qu'un évêque l'en félicite. Augustin lui conseilla de rester à son poste. Des villes entières comptaient sur lui.</p>
 - **Après** (ligne 1161) :
-  > <p>Un chrétien peut-il alors porter les armes ? La question s'est posée un jour à saint Augustin. Un général romain, Boniface, défendait l'Afrique du Nord contre des envahisseurs. Sa femme mourut, et il songea à tout quitter pour vivre dans la prière. On s'attendrait à ce qu'un évêque l'en félicite. Augustin lui conseilla de garder son poste, et Boniface resta général. Des villes entières comptaient sur lui.</p>
+  > <p>Un chrétien peut-il alors porter les armes ? La question s'est posée un jour à saint Augustin. Un général romain, Boniface, défendait l'Afrique du Nord contre des envahisseurs. Sa femme mourut, et il songea à tout quitter pour vivre dans la prière. On s'attendrait à ce qu'un évêque l'en félicite. Augustin lui conseilla de rester à son poste, et il y resta. Des villes entières comptaient sur lui.</p>
 - **Source** : cours 86/09, lignes 307-308 et 321 ; cours 26/02, lignes 725 et 764 (il est encore le chef militaire de l'Afrique en 429 et en 430).
 
 ### 2. Élie et le « chemin trop long »
 - **Où** : leçon 11, « “Aide-moi à en finir” ».
-- **Ce que le lecteur attend** : quel est ce chemin, et ce que devient cet homme qui fuyait la mort et la demandait. Le récit s'arrêtait sur la phrase de l'ange. Élie, Achab et Jézabel revenaient aussi sans que rien ne les relie à l'histoire de Naboth (leçon 3) : quelques mots renouent. Le futur « dénoncera » garde l'ordre de la Bible, où la fuite (1 Rois 19) vient avant la vigne (1 Rois 21).
+- **Ce que le lecteur attend** : quel est ce chemin, et ce que devient cet homme qui fuyait la mort et la demandait. Le récit s'arrêtait sur la phrase de l'ange. Élie, Achab et Jézabel revenaient aussi sans que rien ne les relie à l'histoire de Naboth (leçon 3) : quelques mots renouent. « Avant le meurtre de Naboth » garde l'ordre de la Bible, où la fuite (1 Rois 19) vient avant la vigne (1 Rois 21).
 - **Gêne** : réelle.
 - **Avant** (ligne 852) :
   > <p>La Bible raconte une demande de ce genre. Le prophète Élie avait tenu tête au roi Achab. La reine Jézabel a juré sa mort, et il s'enfuit dans le désert. Épuisé, il s'assied sous un arbuste et dit à Dieu : {1 Rois 19:4|C’est assez, Seigneur ! Prends maintenant ma vie}. Puis il s'endort. Dieu ne lui prend pas la vie, et il ne lui fait pas non plus la leçon. Un ange le touche : {1 Rois 19:5|Lève-toi, mange.} Il y a là du pain et de l'eau. Élie mange, boit et se recouche. L'ange revient une seconde fois : {1 Rois 19:7|Lève-toi, mange, car le chemin est trop long pour toi.} Une présence, du repos, de quoi reprendre des forces, et une parole qui reconnaît que c'est trop dur. Dieu a pris au sérieux sa fatigue, sans prendre au mot sa demande.</p>
 - **Après** (ligne 852) :
-  > <p>La Bible raconte une demande de ce genre. Le prophète Élie, celui qui dénoncera le meurtre de Naboth, avait tenu tête au roi Achab. La reine Jézabel a juré sa mort, et il s'enfuit dans le désert. Épuisé, il s'assied sous un arbuste et dit à Dieu : {1 Rois 19:4|C’est assez, Seigneur ! Prends maintenant ma vie}. Puis il s'endort. Dieu ne lui prend pas la vie, et il ne lui fait pas non plus la leçon. Un ange le touche : {1 Rois 19:5|Lève-toi, mange.} Il y a là du pain et de l'eau. Élie mange, boit et se recouche. L'ange revient une seconde fois : {1 Rois 19:7|Lève-toi, mange, car le chemin est trop long pour toi.} Élie se relève, mange, et trouve la force de marcher quarante jours, jusqu'à la montagne où Dieu lui parlera. Une présence, du repos, de quoi reprendre des forces, et une parole qui reconnaît que c'est trop dur. Dieu a pris au sérieux sa fatigue, sans prendre au mot sa demande.</p>
+  > <p>La Bible raconte une demande de ce genre. Avant le meurtre de Naboth, le prophète Élie avait déjà tenu tête au roi Achab. La reine Jézabel a juré sa mort, et il s'enfuit dans le désert. Épuisé, il s'assied sous un arbuste et dit à Dieu : {1 Rois 19:4|C’est assez, Seigneur ! Prends maintenant ma vie}. Puis il s'endort. Dieu ne lui prend pas la vie, et il ne lui fait pas non plus la leçon. Un ange le touche : {1 Rois 19:5|Lève-toi, mange.} Il y a là du pain et de l'eau. Élie mange, boit et se recouche. L'ange revient une seconde fois : {1 Rois 19:7|Lève-toi, mange, car le chemin est trop long pour toi.} Élie se relève, et il marche quarante jours, jusqu'à la montagne où Dieu lui parlera. Il a reçu une présence, du repos, de quoi reprendre des forces, et une parole qui reconnaît que c'est trop dur. Dieu a pris au sérieux sa fatigue, sans prendre au mot sa demande.</p>
 - **Source** : 1 Rois 19:1-13 et 21:17-19 ; cours 86/05, ligne 944.
 
 ### 3. Le père de famille qui sombre
@@ -35,7 +35,7 @@ Trois réels et trois légers, tous réparés. Quatre légers laissés. Contrôl
 - **Avant** (ligne 930) :
   > <p>Et que dit-elle de la personne ? Que des troubles psychiques graves, l'angoisse ou la crainte peuvent diminuer sa responsabilité (n. 2282), parfois jusqu'à la supprimer. Le père de famille qui croit, à tort, rendre service aux siens, est-il libre ? Personne ne peut le dire. Dieu seul voit un cœur à ce moment-là.</p>
 - **Après** (ligne 930) :
-  > <p>Et que dit-elle de la personne ? Que des troubles psychiques graves, l'angoisse ou la crainte peuvent diminuer sa responsabilité (n. 2282), parfois jusqu'à la supprimer. Si ce père de famille se donnait la mort en croyant, à tort, rendre service aux siens, aurait-il été libre ? Personne ne pourrait le dire. Dieu seul voit un cœur à ce moment-là.</p>
+  > <p>Et que dit-elle de la personne ? Que des troubles psychiques graves, l'angoisse ou la crainte peuvent diminuer sa responsabilité (n. 2282), parfois jusqu'à la supprimer. Si ce père de famille se donnait la mort en croyant, à tort, rendre service aux siens, agirait-il librement ? Personne ne pourrait le dire. Dieu seul voit un cœur à ce moment-là.</p>
 - **Source** : cours 86/05, ligne 653.
 
 ## Fils légers, réparés
@@ -67,7 +67,7 @@ Trois réels et trois légers, tous réparés. Quatre légers laissés. Contrôl
 - **Avant** (ligne 439) :
   > <p>La même règle sert à juger le soin d'une mère gravement malade, le soulagement d'un mourant et la mort de civils que l'on n'a pas visés.</p>
 - **Après** (ligne 439) :
-  > <p>La même règle sert à juger l'opération nécessaire à laquelle un malade pourrait ne pas survivre, le soin d'une mère gravement malade, le soulagement d'un mourant et la mort de civils que l'on n'a pas visés.</p>
+  > <p>La même règle sert à juger l'opération risquée mais nécessaire, le soin d'une mère gravement malade, le soulagement d'un mourant et la mort de civils que l'on n'a pas visés.</p>
 - **Source** : leçon 3 elle-même, qui range déjà cette opération parmi les morts prévues et voulues ni comme but ni comme moyen ; cours 86/02, lignes 580 à 585 (raison proportionnée).
 
 ## Fils légers, laissés
@@ -78,3 +78,14 @@ Trois réels et trois légers, tous réparés. Quatre légers laissés. Contrôl
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Les six réparations répondent à une vraie attente et sont gardées ; quatre ont été reprises (les « après » ci-dessus sont à jour). Chaque fait a été contrôlé dans sa source, ouverte.
+- **Boniface** : « et Boniface resta général » s'intercalait entre le conseil et sa raison (« Des villes entières comptaient sur lui »), et le « Il » du paragraphe suivant semblait alors désigner Boniface. La phrase d'origine est rendue, avec « et il y resta », et le paragraphe suivant commence maintenant par « Augustin avait une raison prise dans l'Évangile » (avant : « Il avait une raison… »).
+- **Élie, le lien avec Naboth** : « celui qui dénoncera le meurtre de Naboth » annonçait au futur ce que le lecteur a déjà lu. Remplacé par « Avant le meurtre de Naboth, le prophète Élie avait déjà tenu tête au roi Achab », qui renoue et donne l'ordre des faits.
+- **Élie, le chemin** : la marche de quarante jours coupait la liste (« Une présence, du repos… ») de la parole de l'ange qu'elle commente. La marche est raccourcie, et la liste reprend par « Il a reçu ». La phrase forte ferme toujours le paragraphe.
+- **Le père de famille** : « aurait-il été libre ? » s'accordait mal avec « se donnait » ; devenu « agirait-il librement ? ».
+- **L'opération** : « à laquelle un malade pourrait ne pas survivre » alourdissait la liste ; « l'opération risquée mais nécessaire » suffit à renouer avec la leçon 3 (cours 86/02, ligne 580 : « une intervention risquée, mais nécessaire »).
+- **David et Tobit** : gardés tels quels (2 Samuel 12:10 ; Tobie 1:21-22 et 2:1-8). L'enfant de David, que le récit mentionne et dont la mort est annoncée au verset 14, reste laissé de côté : fil léger, qu'on ne pourrait refermer sans ouvrir une question plus lourde que la leçon.
+- **Fils oubliés** : aucun fil réel trouvé en parcourant les annonces et les questions des seize leçons et du bilan. Les quatre légers laissés le restent.
+- **Accord** : aucun exercice, corrigé, essentiel ni mot clé ne contredit les passages réparés.
