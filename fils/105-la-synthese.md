@@ -25,7 +25,7 @@ Un réel, quatre légers, tous réparés. Les 32 leçons et le bilan ont été l
   > L'eucharistie en est le centre. À la messe, le pain et le vin deviennent le corps et le sang du Christ, que l'on reçoit en nourriture. Le concile Vatican II, réuni de 1962 à 1965, dit que l'Église elle-même est comme un sacrement : elle est le signe et le moyen de l'union des hommes avec Dieu et entre eux.
 - **Après** (ligne 761) :
   > L'eucharistie en est le centre. À la messe, le pain et le vin deviennent le corps et le sang du Christ, que l'on reçoit en nourriture. C'est ce que Jésus annonçait le jour où il a promis de donner sa chair à manger, et où beaucoup l'ont quitté. Le concile Vatican II, réuni de 1962 à 1965, dit que l'Église elle-même est comme un sacrement : elle est le signe et le moyen de l'union des hommes avec Dieu et entre eux.
-- **Source** : Jean 6:51-66 ; cours 106/06, lignes 663 à 718.
+- **Source** : Jean 6:51-66 ; cours 105/06, lignes 663 à 718.
 
 ### 3. Le concile qui « allait bientôt définir »
 - **Où** : leçon 24, « La même chose, crue, célébrée, vécue et priée ».
