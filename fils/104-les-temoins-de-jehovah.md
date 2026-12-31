@@ -124,3 +124,10 @@ Initiation relue en entier, réparations contrôlées dans `cours/104/08.txt`, `
 - Fils 6, 7 (l'Égypte), 8 (les exilés) et 9 (le jeune homme) : gardés tels quels.
 
 Exercices, corrigés, essentiel et mots clés : en accord, rien à changer. Aucune décision à prendre.
+
+## Humaniser
+
+Changements passés par humaniser ; 1 phrase retouchée.
+
+- Avant : « Un enfant annoncé par le prophète Isaïe, en qui l'Église reconnaît Jésus, y est appelé »
+  Après : « Un enfant qu'annonce le prophète Isaïe, et en qui l'Église reconnaît Jésus, y est appelé »

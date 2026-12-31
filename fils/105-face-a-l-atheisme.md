@@ -79,3 +79,7 @@ Initiation relue en entier, faits et versets contrôlés dans les cours 105 et 3
 - **Leçon 21, Mère Teresa** : la phrase sur les calmants et les dons est placée avant la distinction entre la personne et son œuvre, qui y répond. Elle attribue le reproche à Hitchens, puisque le cours ne dit pas s'il est fondé. « D'autres sont injustes » est gardé.
 - **Leçon 14, « une raison »** : gardé tel quel.
 - **Autres fils** : aucun oublié. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés par humaniser ; 0 phrase retouchée.

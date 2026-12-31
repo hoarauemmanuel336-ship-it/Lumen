@@ -151,3 +151,7 @@ Les douze réparations relues dans leur leçon, chaque ajout contrôlé dans la 
 - **Donatistes (10)** : réduit à « presque tous se dérobent ». La conférence imposée par l'empereur s'accordait mal avec la leçon 30, qui condamne le débat imposé, et elle séparait les rencontres du chant (393).
 
 Annonces et questions des trente et une leçons et du bilan suivies une à une : aucun autre fil réel. Exercices, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Changements passés par humaniser ; 0 phrase retouchée.

@@ -129,3 +129,74 @@ Les dix réparations tiennent, et chaque fait a été retrouvé dans les cours e
 - **L'autre Credo (7)** : le mot « Symbole » n'était expliqué nulle part dans l'initiation ; il l'est en quelques mots. Le texte « vient » du Credo du baptême de Rome, il ne se confond pas avec lui (`cours/05/01.txt`, lignes 688 et 702 ; plus court : ligne 792).
 
 L'initiation a été relue en entier en suivant ses annonces et ses questions : aucun autre fil réel. Les quatre fils légers laissés peuvent le rester. Exercices, corrigés, essentiels, mots clés et bilan (« Suivre Pierre ») s'accordent avec le texte réparé. Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Texte entier passé par la skill, prose, encadrés, exercices, corrigés, essentiels, mots clés et bilan compris : 33 passages retouchés. Aucun fait, verset, nuance ni suite d'un fil n'a bougé.
+
+- Avant : Un dernier point évitera bien des malentendus. On dit « elle a une foi profonde »
+  Après : On dit « elle a une foi profonde »
+- Avant : L'Évangile note qu'ils ne comprirent pas cette parole. Il ajoute : {Luc 2:51|Sa mère gardait tous ces événements dans son cœur.} Elle garde ce qu'elle ne comprend pas encore.
+  Après : L'Évangile note qu'ils ne comprirent pas cette parole, mais que Marie n'en laisse rien perdre : {Luc 2:51|Sa mère gardait tous ces événements dans son cœur.}
+- Avant : Regardons de plus près ce que Lydie fait, elle. Car elle fait quelque chose, et l'on peut même y distinguer deux pas.
+  Après : Lydie, elle aussi, fait quelque chose, et l'on peut même y distinguer deux pas.
+- Avant : que rien ne permet de vérifier. Vous n'en avez aucune preuve. Vous le croyez pourtant
+  Après : que rien ne permet de vérifier. Vous le croyez pourtant
+- Avant : La seconde phrase ne suit pas de la première. Cette liberté
+  Après : La conclusion ne suit pas. Cette liberté
+- Avant : Une pratique de l'Église devient alors compréhensible. Un couple présente
+  Après : Un couple présente
+- Avant : Commençons par nous demander d'où viennent les mots de la foi. Dès les premiers siècles, celui qui demande le baptême est interrogé.
+  Après : Les mots de la foi viennent d'abord du baptême. Dès les premiers siècles, celui qui le demande est interrogé.
+- Avant : Comment l'expliquer ? Aucun accord n'avait été négocié. Si des gens
+  Après : Comment l'expliquer ? Si des gens
+- Avant : Nous allons chercher la réponse en deux temps : pourquoi la foi est nécessaire, puis ce qu'il en est de lui.
+  Après : Il faut d'abord voir pourquoi la foi est nécessaire, puis ce qu'il en est de lui.
+- Avant : Remarquez ce que dit cette réponse. Polycarpe ne défend pas une idée. Il refuse de trahir quelqu'un. Et il est sûr
+  Après : Polycarpe répond comme on refuse de trahir quelqu'un. Et il est sûr
+- Avant : Relisez maintenant la phrase de Jésus. Il ne dit pas « si tu reviens », il dit « quand tu seras revenu ».
+  Après : Jésus n'avait pas dit « si tu reviens », mais « quand tu seras revenu ».
+- Avant : Commençons par les miracles. Une scène de l'Évangile montre comment ils fonctionnent.
+  Après : Pour les miracles, une scène de l'Évangile montre comment ils fonctionnent.
+- Avant : Écoutons-le dans toute sa force. L'humanité entière constate, depuis toujours, que
+  Après : L'humanité entière, observe-t-il, constate depuis toujours que
+- Avant : Un dernier trait surprend. Des adversaires
+  Après : Des adversaires
+- Avant : Regardez pourtant la situation de Thomas. Il avait une raison : ses
+  Après : Thomas avait pourtant une raison : ses
+- Avant : Il faut donc regarder de près ce qu'elle a de signe, et regarder ensuite ce qui le cache.
+  Après : Il faut donc regarder de près ce qu'elle a de signe, et ensuite ce qui le cache.
+- Avant : Rien qui flatte, rien qui rapporte. Le pouvoir, lui, les poursuit par vagues pendant près de trois siècles. Pendant tout ce temps, être chrétien pouvait coûter la vie.
+  Après : Leur message ne flatte personne et ne rapporte rien. Le pouvoir, lui, les poursuit par vagues. Pendant près de trois siècles, être chrétien peut coûter la vie.
+- Avant : L'Évangile de Luc raconte une histoire de regard. Jésus est mort depuis trois jours. Deux de ses disciples quittent Jérusalem, découragés, et marchent vers
+  Après : Dans l'Évangile de Luc, Jésus est mort depuis trois jours. Deux de ses disciples quittent Jérusalem, découragés, et marchent vers
+- Avant : Passons au croyant qui préfère ne pas chercher. Le premier concile du Vatican lui répond que
+  Après : Au croyant qui préfère ne pas chercher, le premier concile du Vatican répond que
+- Avant : On demandera peut-être dans quel ordre il faut faire les choses. Faut-il comprendre
+  Après : Faut-il comprendre
+- Avant : Ce canon-là ne visait pas seulement des incroyants. Il visait aussi des catholiques.
+  Après : Ce canon-là visait des incroyants, et aussi des catholiques.
+- Avant : Arrêtons-nous sur ce « puisque ». Renan n'a pas examiné les récits un à un pour conclure que les miracles n'ont pas eu lieu. Il sait déjà qu'un récit de miracle est faux, avant de l'ouvrir. La question est réglée avant l'enquête.
+  Après : Ce « puisque » règle la question avant l'enquête. Renan n'a pas examiné les récits un à un pour conclure que les miracles n'ont pas eu lieu. Il sait déjà qu'un récit de miracle est faux, avant de l'ouvrir.
+- Avant : Suivons leur raisonnement, car il se tient.
+  Après : Leur raisonnement se tient.
+- Avant : Il a laissé une question que l'on entend toujours
+  Après : Le modernisme a laissé une question que l'on entend toujours
+- Avant : L'un de nous deux se trompe, et ce n'est pas une raison pour se fâcher. C'est une raison pour chercher ensemble, et pour se respecter en cherchant.
+  Après : L'un de nous deux se trompe : mieux vaut chercher ensemble que se fâcher, et se respecter en cherchant.
+- Avant : Revenons à l'histoire du début, où Dieu recule. Elle imagine Dieu comme une force à côté des autres.
+  Après : L'histoire du début, où Dieu recule, le prend pour une force à côté des autres.
+- Avant : Une dernière question se pose. Imaginez une biologiste
+  Après : Imaginez une biologiste
+- Avant : Reste ce que l'Église refuse. Elle refuse que l'on fasse de l'évolution
+  Après : L'Église refuse en revanche que l'on fasse de l'évolution
+- Avant : Un dernier savant répond mieux que tous les discours. Georges Lemaître
+  Après : Georges Lemaître
+- Avant : Commençons par reconnaître ce qui est vrai : des autorités
+  Après : L'objection a une part de vrai : des autorités
+- Avant : Mais regardez ce que Bellarmin tenait déjà pour acquis. Pour lui,
+  Après : Mais Bellarmin tenait déjà une chose pour acquise. Pour lui,
+- Avant : Voyons ce qui s'est passé en 1616 et en 1633. Des livres ont été interdits
+  Après : En 1616 et en 1633, des livres ont été interdits
+- Avant : L'histoire est plus lente à raconter, et plus instructive.
+  Après : La correction a commencé bien plus tôt, et elle s'est faite par étapes.
