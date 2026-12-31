@@ -158,3 +158,56 @@ Initiation relue en entier, chaque ajout contrôlé dans le cours cité ou la Ch
 - **Leçon 27, l'interdiction** : la fin en 2014 affaiblissait « Des milliers de fidèles passèrent alors à l'orthodoxie ». Elle passe au paragraphe suivant, parmi les torts que l'Église a réparés, et y sert la réponse au reproche de ruse (cours 98/04, lignes 1284 et 1287).
 
 Humaniser passé sur les phrases ajoutées ou changées. Contrôle et assemblage passés.
+
+## Humaniser
+
+Texte entier passé ; 24 retouches.
+
+- **Avant** : Cent cinquante ans plus tard, tout change de nature. En 1204, des croisés, des chevaliers
+  **Après** : Cent cinquante ans plus tard, en 1204, des croisés, des chevaliers
+- **Avant** : Vous rencontrerez chacun de ces points dans la suite, avec le temps qu'il lui faut. Pour l'instant, retenez surtout la méthode.
+  **Après** : Vous rencontrerez chacun de ces points dans la suite. Pour l'instant, retenez surtout la méthode.
+- **Avant** : On voit que la discussion a changé de sujet sans qu'on s'en aperçoive.
+  **Après** : La discussion a changé de sujet sans qu'on s'en aperçoive.
+- **Avant** : Une part seulement. Il serait trop simple de dire à Andreï que tout était un malentendu.
+  **Après** : Une part seulement : on ne peut pas dire à Andreï que tout était un malentendu.
+- **Avant** : Il les approuva publiquement.
+  **Après** : Il leur donna raison publiquement.
+- **Avant** : Pie IX, qui avait approuvé le dogme, les approuva.
+  **Après** : Pie IX, qui avait approuvé le dogme, leur donna raison.
+- **Avant** : et il le reste quand le pape intervient. Quand le pape intervient-il ? Quand l'unité de la foi ou la communion entre les Églises le demande.
+  **Après** : et il le reste quand le pape intervient, ce que celui-ci fait lorsque l'unité de la foi ou la communion entre les Églises le demande.
+- **Avant** : La plupart des spectateurs n'ont rien compris. Voici l'histoire qu'il fallait leur raconter.
+  **Après** : La plupart des spectateurs n'ont rien compris, faute de connaître l'histoire que ce mot résume.
+- **Avant** : Allons un peu plus loin. Quand toute l'Église accueille
+  **Après** : Quand toute l'Église accueille
+- **Avant** : L'image a une limite, et le point important est là. La lumière
+  **Après** : L'image a pourtant une limite. La lumière
+- **Avant** : et dont la lumière nous atteint pourtant.
+  **Après** : et dont la lumière nous atteint.
+- **Avant** : sont purifiés après leur mort par des peines qui purifient.
+  **Après** : passent après leur mort par des peines qui les purifient.
+- **Avant** : Vous pouvez donc poser au diacre une autre question
+  **Après** : Vous pouvez alors poser au diacre une autre question
+- **Avant** : La question de l'autorité, que l'on avait rencontrée à propos d'un mot du Credo, attendait aussi au bout de ce chemin.
+  **Après** : La question de l'autorité, que l'on avait rencontrée à propos d'un mot du Credo, se pose donc ici aussi.
+- **Avant** : On était baptisé. Puis on recevait une onction d'huile, par laquelle Dieu donne l'Esprit Saint. Puis on communiait pour la première fois.
+  **Après** : On était baptisé, on recevait une onction d'huile, par laquelle Dieu donne l'Esprit Saint, puis on communiait pour la première fois.
+- **Avant** : C'est une prière exaucée : l'homme demande, et Dieu donne. Personne ne met la main sur le Christ.
+  **Après** : L'homme demande, et Dieu donne : personne ne met la main sur le Christ.
+- **Avant** : Il préside, il invite, il parle en premier. Il ne gouverne pas les autres.
+  **Après** : Il préside, invite et parle en premier, mais il ne gouverne pas les autres.
+- **Avant** : Mais une différence compte. Ils reconnaissent tous le même pape
+  **Après** : Mais il y a une différence : ils reconnaissent tous le même pape
+- **Avant** : Votre ami a la règle, il a la condamnation, il a la bonne volonté.
+  **Après** : Votre ami a la règle, la condamnation et la bonne volonté.
+- **Avant** : par un seul homme. On ne juge pas une Église par la politique de son patriarche.
+  **Après** : par la politique d'un seul homme.
+- **Avant** : Ces questions-là ne se règlent pas avec un livre d'histoire. Elles ont pourtant des réponses.
+  **Après** : Chacune de ces questions a sa réponse.
+- **Avant** : comme on se rend visite en famille.
+  **Après** : comme on le fait en famille.
+- **Avant** : Vous pensiez peut-être, au début, que la question était de savoir ce que Nikos pourrait recevoir de vous. Regardez ce que
+  **Après** : Vous vous demandiez peut-être, au début, ce que Nikos pourrait recevoir de vous. Regardez maintenant ce que
+- **Avant** : dans ses prières eucharistiques. Elle parle davantage de l'homme appelé à partager la vie de Dieu. Elle voit mieux la valeur
+  **Après** : dans ses prières eucharistiques, et parle davantage de l'homme appelé à partager la vie de Dieu. Elle voit mieux aussi la valeur

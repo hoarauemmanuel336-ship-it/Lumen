@@ -96,3 +96,6 @@ Chaque ajout a été contrôlé dans la Chérubin et dans les cours cités. Rest
 - **Achaz (leçon 9)** : « les deux royaumes » pouvait se comprendre d'Israël et de Juda (leçon 3), et la phrase laissait croire que l'appel à l'Assyrie, blâmé par Isaïe, n'avait rien coûté. Elle dit maintenant qu'il l'a appelée, et à quel prix.
 
 Aucune décision à prendre.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.

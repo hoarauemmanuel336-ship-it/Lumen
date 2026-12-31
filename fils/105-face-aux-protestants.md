@@ -161,7 +161,7 @@ Texte entier passé par la skill ; 14 passages retouchés.
 - **Avant** : « La Bible n'est pas un livre écrit d'un seul trait. C'est une bibliothèque : des récits, »
   **Après** : « La Bible est une bibliothèque : des récits, »
 - **Avant** : « La formule est franche, et il faut le reconnaître. Mais on voit ce qu'elle coûte. On croit alors que la lettre aux Hébreux »
-  **Après** : « La formule est franche, mais on voit ce qu'elle coûte : on croit alors que la lettre aux Hébreux »
+  **Après** : « La formule est franche. On voit pourtant ce qu'elle coûte : on croit alors que la lettre aux Hébreux »
 - **Avant** : « Reste un mot qui fait peur, et qui est souvent mal compris. »
   **Après** : « Le mot « infaillible » fait peur, et il est souvent mal compris. »
 - **Avant** : « Mais la charité n'est pas une performance. C'est l'Esprit Saint, dit Paul, qui la répand dans nos cœurs. Elle aussi est reçue. »

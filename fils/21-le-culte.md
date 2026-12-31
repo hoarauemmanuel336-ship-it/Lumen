@@ -92,3 +92,8 @@ Les huit réparations restent : chacune répond à une attente réelle ou tient 
 - 3 et 7 : inchangés.
 
 Initiation parcourue en entier par ses annonces et ses questions : aucun autre fil réel. Les fils légers laissés le restent. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Dieu lui donnera {Luc 1:32|le trône de David, son père} »
+  **Après** : « Dieu donnera à ce fils {Luc 1:32|le trône de David, son père} »

@@ -84,3 +84,6 @@ Initiation relue en entier, chaque ajout contrôlé dans sa source. Les « avant
 - Humaniser passée sur les phrases ajoutées ; vérification et assemblage passés.
 
 Aucune décision à demander à Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.

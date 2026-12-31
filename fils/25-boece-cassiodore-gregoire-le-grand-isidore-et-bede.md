@@ -128,7 +128,7 @@ Texte entier passé : 13 endroits retouchés, sens inchangé.
 
 - **Leçon 13**
   - Avant : Grégoire ajoute une condition, qu'il ne faut pas oublier. Cette purification ne remplace pas une vie bonne. Elle ne profite qu'à celui
-  - Après : Grégoire y met une condition. Cette purification ne remplace pas une vie bonne, et elle ne profite qu'à celui
+  - Après : Grégoire ajoute une condition. Cette purification ne remplace pas une vie bonne, et elle ne profite qu'à celui
 
 - **Leçon 14**
   - Avant : L'Église elle-même fait le tri. Essayons avec elle.
