@@ -10,10 +10,12 @@ Un réel, trois légers, tous réparés ; quatre petits manques laissés. Texte 
 - **Gêne** : réelle.
 - **Avant** :
   > Et l'on y reconnaît, presque mot pour mot, les trois promesses de Jacques : le pardon des péchés, « qu'Il vous sauve », « et vous relève ».
-- **Après** (un court paragraphe ajouté à la suite) :
-  > Et l'on y reconnaît, presque mot pour mot, les trois promesses de Jacques : le pardon des péchés, « qu'Il vous sauve », « et vous relève ».
+- **Après** (un court paragraphe placé avant celui des deux phrases) :
+  > C'est une prière. Il pose l'huile, et il demande au Seigneur d'agir.
   >
-  > L'huile dit la même chose sans un mot. Au temps de la Bible, elle soignait les plaies, elle fortifiait les lutteurs, et elle disait que l'Esprit de Dieu était donné à un roi comme David. Sur le front d'André, elle garde ces trois sens : elle montre que le Seigneur prend soin de lui, le rend fort et lui donne son Esprit.
+  > L'huile parle, elle aussi. Au temps de la Bible, elle soignait les plaies, fortifiait les lutteurs et disait que l'Esprit de Dieu était donné à un roi comme David. Posée sur André, elle garde ces trois sens : elle dit que le Seigneur prend soin de lui, le rend fort et lui donne son Esprit.
+  >
+  > Les deux phrases du prêtre n'en font qu'une. Celle du front demande un secours, la grâce de l'Esprit Saint. […] Et l'on y reconnaît, presque mot pour mot, les trois promesses de Jacques : le pardon des péchés, « qu'Il vous sauve », « et vous relève ».
 - **Source** : cours 72/02 (« Dans le sacrement, l'huile garde ce sens de soin et de force, et elle le porte plus loin : elle signifie la grâce de l'Esprit Saint ») et les trois sens de l'huile donnés dans le cours (« L'huile soulage, fortifie et consacre »). Le corrigé « La question d'un enfant » (leçon 2) disait déjà la même chose : il s'accorde.
 
 ## Fils légers réparés
@@ -24,7 +26,7 @@ Un réel, trois légers, tous réparés ; quatre petits manques laissés. Texte 
 - **Avant** :
   > André fronce les sourcils : « Je ne vais pas mourir. » Le prêtre, venu prendre un café, lui répond que le sacrement ne suppose pas qu'il va mourir ; il suppose que sa maladie est sérieuse, et elle l'est. André demande quelques jours pour réfléchir. Puis il dit oui.
 - **Après** :
-  > André fronce les sourcils : « Je ne vais pas mourir. » C'est ce que Cécile redoutait. Le prêtre, venu prendre un café, répond que le sacrement ne suppose pas qu'il va mourir ; il suppose que sa maladie est sérieuse, et elle l'est. André demande quelques jours pour réfléchir. Puis il dit oui.
+  > André fronce les sourcils : « Je ne vais pas mourir. » C'est la réaction que Cécile redoutait. Le prêtre, venu prendre un café, répond que le sacrement ne suppose pas qu'il va mourir ; il suppose que sa maladie est sérieuse, et elle l'est. André demande quelques jours pour réfléchir. Puis il dit oui.
 - **Source** : la leçon elle-même (famille imaginée, annoncée comme telle dans l'introduction).
 
 ### 3. La seconde onction d'André, et son retour de l'hôpital
@@ -37,7 +39,7 @@ Un réel, trois légers, tous réparés ; quatre petits manques laissés. Texte 
 - **Avant** (leçon 9) :
   > C'est l'hiver. André, l'ancien menuisier au cœur malade, ne quitte presque plus le lit que l'on a installé dans le salon.
 - **Après** (leçon 9) :
-  > C'est l'hiver. André, l'ancien menuisier au cœur malade, est rentré de l'hôpital, et il ne quitte presque plus le lit que l'on a installé dans le salon.
+  > C'est l'hiver. André, l'ancien menuisier au cœur malade, est rentré de l'hôpital. Il ne quitte presque plus le lit que l'on a installé dans le salon.
 - **Source** : la leçon 11 de l'initiation (« Il a reçu l'onction quand sa maladie est devenue grave, puis une seconde fois quand elle a empiré »).
 
 ### 4. Ce que Dieu va dire à Élie
@@ -46,7 +48,7 @@ Un réel, trois légers, tous réparés ; quatre petits manques laissés. Texte 
 - **Avant** :
   > Avec la force de cette nourriture, il marche quarante jours jusqu'à la montagne où Dieu va lui parler.
 - **Après** :
-  > Avec la force de cette nourriture, il marche quarante jours jusqu'à la montagne où il va rencontrer Dieu.
+  > Avec la force de cette nourriture, il marche quarante jours jusqu'à la montagne où il rencontrera Dieu.
 - **Source** : cours 72/04 (« la nourriture suffit pour toute la route, jusqu'à la montagne où Dieu se révèle ») ; 1 Rois 19:8-13.
 
 ## Laissés, avec la raison
@@ -54,3 +56,12 @@ Un réel, trois légers, tous réparés ; quatre petits manques laissés. Texte 
 - **Leçon 8, Trophime laissé malade à Milet** : la lettre de Paul ne dit pas ce qu'il devient, et le cours non plus. L'exemple tient à ce qu'il est resté malade.
 - **Leçon 10, le serviteur de l'officier romain** : sa guérison n'est pas racontée. La scène est là pour la phrase que l'on dit avant de communier, et le paragraphe se ferme sur elle.
 - **Leçon 11, Vincent aux urgences** : son sort n'est pas dit. Le cas sert à ranger les sacrements selon le temps qui reste, avec ses variantes.
+
+## Relecture
+Initiation relue en entier, les quatre réparations gardées, trois reprises dans leur forme et une déplacée. Les « après » ci-dessus sont à jour.
+- **Fil 1, l'huile** : le paragraphe séparait « et vous relève » de l'encadré qui l'explique (« “Qu'Il vous relève” ne promet pas une guérison immédiate »). Il passe avant les deux phrases, où son dernier mot, l'Esprit, mène à celle du front. « L'huile dit la même chose » était inexact : les paroles demandent aussi le pardon, que l'huile ne disait pas dans les trois sens donnés. Phrase allégée ; « Les deux phrases du prêtre » pour que la reprise soit claire.
+- **Fil 2, Cécile** : « C'est la réaction que Cécile redoutait », car elle craignait que son père se croie mourant, et André dit l'inverse ; c'est sa réaction qui répond à cette crainte.
+- **Fil 3, la seconde onction** : juste, et accordée à la leçon 11. À la leçon 9, la phrase, devenue longue, est coupée en deux.
+- **Fil 4, Élie** : « où il rencontrera Dieu », plus simple. 1 Rois 19:8-13 vérifié dans la Chérubin (l'Horeb, où le Seigneur passe et lui parle).
+- **Sources ouvertes** : cours 72/01 (les lutteurs), 72/02 (soin, force, grâce de l'Esprit Saint), 72/03 (l'huile soulage, fortifie, consacre), 72/04 (Élie) ; 1 Samuel 16:13.
+- **Annonces et questions suivies d'un bout à l'autre** : aucun autre fil réel. Les quatre manques laissés le restent, pour les raisons données. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
