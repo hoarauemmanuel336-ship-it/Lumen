@@ -50,3 +50,6 @@ Les deux réparations tiennent, sources ouvertes (cours 16/04, lignes 1853 et 19
   - Source : cours 16/03, lignes 1593 à 1601.
 
 Rien à décider pour Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

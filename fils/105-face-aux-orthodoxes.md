@@ -164,7 +164,7 @@ Humaniser passé sur les phrases ajoutées ou changées. Contrôle et assemblage
 Texte entier passé ; 24 retouches.
 
 - **Avant** : Cent cinquante ans plus tard, tout change de nature. En 1204, des croisés, des chevaliers
-  **Après** : Cent cinquante ans plus tard, en 1204, des croisés, des chevaliers
+  **Après** : Cent cinquante ans plus tard, en 1204, des croisés, chevaliers
 - **Avant** : Vous rencontrerez chacun de ces points dans la suite, avec le temps qu'il lui faut. Pour l'instant, retenez surtout la méthode.
   **Après** : Vous rencontrerez chacun de ces points dans la suite. Pour l'instant, retenez surtout la méthode.
 - **Avant** : On voit que la discussion a changé de sujet sans qu'on s'en aperçoive.
@@ -176,7 +176,7 @@ Texte entier passé ; 24 retouches.
 - **Avant** : Pie IX, qui avait approuvé le dogme, les approuva.
   **Après** : Pie IX, qui avait approuvé le dogme, leur donna raison.
 - **Avant** : et il le reste quand le pape intervient. Quand le pape intervient-il ? Quand l'unité de la foi ou la communion entre les Églises le demande.
-  **Après** : et il le reste quand le pape intervient, ce que celui-ci fait lorsque l'unité de la foi ou la communion entre les Églises le demande.
+  **Après** : et il le reste quand le pape intervient. Le pape le fait quand l'unité de la foi ou la communion entre les Églises le demande.
 - **Avant** : La plupart des spectateurs n'ont rien compris. Voici l'histoire qu'il fallait leur raconter.
   **Après** : La plupart des spectateurs n'ont rien compris, faute de connaître l'histoire que ce mot résume.
 - **Avant** : Allons un peu plus loin. Quand toute l'Église accueille

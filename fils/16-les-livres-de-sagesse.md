@@ -92,3 +92,12 @@ Les cinq fils tiennent, et leurs sources ont été ouvertes (Cantique 6:1-3, 1 M
 - Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
 
 Aucune décision à demander à Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 3 phrases retouchées.
+- **Avant** : « Où est-il parti, demandent-elles encore ? Elle qui l'avait cherché en vain peut enfin répondre : { »
+  **Après** : « Où est-il parti, demandent-elles encore ? Elle l'avait cherché en vain, et maintenant elle peut répondre : { »
+- **Avant** : « Ce jardin, dans le poème, c'est elle. Il n'était donc pas loin. »
+  **Après** : « Ce jardin, dans le poème, c'est elle : il n'était donc pas loin. »
+- **Avant** : « jusqu'à sa mort, et il en reste quatre-vingt-six sermons. Il y donne une clé. Ce chant se lit, dit-il, « au livre de l'expérience ». »
+  **Après** : « jusqu'à sa mort. Dans les quatre-vingt-six sermons qui en restent, il donne une clé : ce chant se lit « au livre de l'expérience ». »

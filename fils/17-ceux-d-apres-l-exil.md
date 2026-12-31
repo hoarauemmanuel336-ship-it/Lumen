@@ -95,3 +95,8 @@ Initiation relue en entier, ses annonces et ses questions suivies une à une. Le
 - **Leçon 19, la dîme** : Néhémie adresse ses reproches aux magistrats, et non « aux Juifs » (Néhémie 13:11). Corrigé et raccourci ; « tout Juda » vient de Néhémie 13:12. Son titre de gouverneur est retiré, « réformateur » suffit à renouer avec la leçon 16.
 
 Les deux fils légers laissés (les trônes renversés, le nombre des baptisés) peuvent le rester. Rien ne demande de décision.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Un roi, Ozias, qui avait voulu prendre la place des prêtres au Temple, en avait été frappé de lèpre. »
+  **Après** : « Un roi, Ozias, avait voulu prendre la place des prêtres au Temple, et il avait été frappé de lèpre. »

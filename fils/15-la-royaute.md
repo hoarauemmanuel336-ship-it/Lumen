@@ -104,3 +104,10 @@ Chaque ajout a été contrôlé dans la Chérubin et dans les cours 15/05 et 15/
 - **Fil 7, leçon 27** : ajouté, trois mots.
 
 Fils 2 et 4, et leçon 16 du fil 1 : gardés tels quels. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé. Skill humaniser passée sur chaque phrase ajoutée ou changée. Aucune décision à demander à Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « David avait demandé à Salomon de ne pas laisser impunis Joab, qui avait tué deux chefs d'armée en temps de paix, et l'homme qui l'avait maudit, à qui il avait lui-même juré de laisser la vie. Joab est exécuté. L'autre reçoit »
+  **Après** : « David avait aussi demandé à son fils de ne pas laisser impunis Joab, qui avait tué deux chefs d'armée en temps de paix, et l'homme qui l'avait maudit. À celui-ci, David avait pourtant juré de laisser la vie. Joab est mis à mort. L'autre reçoit »
+- **Avant** : « Dès le temps de Jéhu, dit le livre, Dieu commence à réduire »
+  **Après** : « Il ajoute que, dès le temps de Jéhu, Dieu commence à réduire »

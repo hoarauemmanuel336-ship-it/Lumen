@@ -64,9 +64,7 @@ Initiation relue en entier, sources rouvertes. Les quatre réparations restent, 
 Aucun fil réel oublié ; les fils légers laissés le restent à bon droit. Exercices, essentiel et mots clés s'accordent avec le texte réparé. Aucune décision à prendre.
 
 ## Humaniser
-Texte entier relu, encadrés, exercices, corrigés, essentiel et bilan compris ; 21 passages retouchés. Aucun fait, verset ni nuance de doctrine touché.
-- Ligne 184. Avant : Cela change la façon de se corriger. Mani conseillait de fuir les choses, la viande, le vin, le corps.
-  Après : Pour se corriger, Mani conseillait de fuir les choses, la viande, le vin, le corps.
+Texte entier relu, encadrés, exercices, corrigés, essentiel et bilan compris ; 20 passages retouchés. Aucun fait, verset ni nuance de doctrine touché.
 - Ligne 217. Avant : Il ne s'agit donc pas de détester le travail ou l'approbation, mais de les remettre à leur place.
   Après : Ils n'ont pas à détester le travail ou l'approbation : il leur suffit de les remettre à leur place.
 - Ligne 262. Avant : Ainsi les terres promises à Israël, que Fauste trouvait bien pauvres. C'étaient de vraies terres, et elles annonçaient aussi des biens qui ne passent pas. De même l'histoire de Noé.
@@ -92,7 +90,7 @@ Texte entier relu, encadrés, exercices, corrigés, essentiel et bilan compris ;
 - Ligne 1091. Avant : Regardons cette charité. On y trouve trois termes : celui qui aime, celui qui est aimé, et l'amour qui les unit. Trois ! L'image
   Après : On trouve dans cette charité trois termes : celui qui aime, celui qui est aimé, et l'amour qui les unit. L'image
 - Ligne 1108. Avant : Elle dit pourtant une chose qu'il a dite lui-même dans un sermon :
-  Après : Elle rejoint pourtant ce qu'il a dit lui-même dans un sermon :
+  Après : Elle rejoint pourtant ce qu'Augustin a dit lui-même dans un sermon :
 - Ligne 1226. Avant : Et il n'y en a, au fond, que deux.
   Après : Et il n'y en a que deux.
 - Ligne 1300. Avant : et il a remarqué une chose surprenante. Aucun d'eux n'aime la guerre pour elle-même. Ils veulent tous la paix.
@@ -100,7 +98,7 @@ Texte entier relu, encadrés, exercices, corrigés, essentiel et bilan compris ;
 - Ligne 1306. Avant : On ne fait pas la paix en faisant taire. On la fait en réparant.
   Après : Pour faire la paix, il faut donc réparer l'injustice ; faire taire n'y suffit pas.
 - Ligne 1320. Avant : Il faut rendre à Augustin ce qui lui revient, et ne pas lui donner davantage. Il a vu que l'esclavage était contraire à ce que Dieu voulait. Il n'a pas vu qu'il fallait donc y mettre fin.
-  Après : Augustin a donc vu que l'esclavage était contraire à ce que Dieu voulait, et il n'a pas vu qu'il fallait y mettre fin.
+  Après : Augustin a vu que l'esclavage était contraire à ce que Dieu voulait, sans voir qu'il fallait donc y mettre fin.
 - Ligne 1474. Avant : Une image ne dit pas moins que le sens propre, elle le dit autrement.
   Après : (phrase retirée, elle redisait « Elle garde toute sa force »)
 - Ligne 1629. Avant : On l'entend comme une permission. Puisque j'aime, tout m'est permis. Voyons d'où elle vient.

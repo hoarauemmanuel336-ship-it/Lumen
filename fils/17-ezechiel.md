@@ -112,3 +112,10 @@ Les faits ajoutés ont été contrôlés dans la Chérubin et dans les cours cit
 - **N° 7, l'aveugle guéri** : gardé (Jean 9:35).
 
 Exercices, corrigés, essentiels et mots clés s'accordent avec le texte. Skill humaniser passée sur chaque phrase ajoutée ou changée. Contrôle et assemblage passés. Aucune décision à demander à Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « un roi de son choix, son oncle Sédécias. »
+  **Après** : « un roi de son choix, Sédécias, l'oncle de Joachin. »
+- **Avant** : « Ils sont rentrés, et leur cœur n'a pas changé d'un coup. »
+  **Après** : « Le retour n'a pas changé d'un coup le cœur du peuple. »
