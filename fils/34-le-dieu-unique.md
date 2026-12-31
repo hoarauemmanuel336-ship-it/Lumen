@@ -1,6 +1,6 @@
 # 34 · Le Dieu unique : les fils laissés ouverts
 
-Trois réels et trois légers réparés (relecture comprise). Sources : cours 34 (`cours/34/*.txt`) et la Chérubin. Contrôle passé (corps : 32 413 → 32 523 mots).
+Trois réels et trois légers réparés (relecture comprise). Sources : cours 34 (`cours/34/*.txt`) et la Chérubin. Contrôle passé (corps : 32 413 → 32 511 mots).
 
 ## Fils réels
 

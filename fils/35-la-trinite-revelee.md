@@ -18,7 +18,7 @@ Trois réels et cinq légers réparés, un léger laissé après relecture (n° 
 - **Gêne** : réelle.
 - **Avant** : « Un fils, au contraire, est ce qu'est son père. Le mot est encore dans le Credo que l'on dit à la messe : « engendré, non pas créé, consubstantiel au Père ». »
 - **Après** : « Un fils, au contraire, est ce qu'est son père. Le concile condamna la doctrine d'Arius, qui fut exilé. La dispute dura pourtant plus de cinquante ans encore, jusqu'à ce que le concile de Constantinople, en 381, confirme celui de Nicée. Le mot est encore dans le Credo que l'on dit à la messe : « engendré, non pas créé, consubstantiel au Père ». »
-- **Source** : cours 28/02, lignes 446 et 459 (exil d'Arius), 1106 et 1139 (381) ; cours 35/02, ligne 801 (condamnation). La leçon 16 y revient, et le rappelle : « En 381, un concile réuni à Constantinople a rejeté leur doctrine. » devient « En 381, le concile de Constantinople, qui confirma celui de Nicée, a aussi rejeté leur doctrine. »
+- **Source** : cours 28/02, lignes 446 et 459 (exil d'Arius), 1106 et 1139 (381) ; cours 35/02, ligne 801 (condamnation). La leçon 16 y revient, et le rappelle : « En 381, un concile réuni à Constantinople a rejeté leur doctrine. » devient « En 381, le concile de Constantinople, qui a confirmé celui de Nicée, a aussi rejeté leur doctrine. »
 
 ### 3. Ce que les Apôtres décident à Jérusalem
 - **Où** : leçon 17, partie « Une porte que Pierre n'osait pas franchir ».
