@@ -11,21 +11,17 @@ Trois réels et quatre légers, tous réparés. Sources : cours 31 (`cours/31/*.
 - **Avant** (ligne 57) :
   > <p>Revenons à la question du début. Tout le monde voulait la réforme, mais elle devait commencer par ceux qui vivaient du désordre, et ils craignaient l'assemblée capable de la leur imposer. L'Église la fera pourtant, au concile de Trente, qui s'ouvre en 1545. Il arrivera après la rupture.</p>
 - **Après** (ligne 57) :
-  > <p>Revenons à la question du début. Tout le monde voulait la réforme, mais elle devait commencer par ceux qui vivaient du désordre, et ils craignaient l'assemblée capable de la leur imposer. L'Église la fera pourtant, au concile de Trente, qui s'ouvre en 1545 : il obligera les évêques et les curés à vivre parmi leurs fidèles, et leur interdira de cumuler les charges. Mais il arrivera après la rupture.</p>
+  > <p>Revenons à la question du début. Tout le monde voulait la réforme, mais elle devait commencer par ceux qui vivaient du désordre, et ils craignaient l'assemblée capable de la leur imposer. L'Église la fera pourtant, au concile de Trente, qui s'ouvre en 1545 : il obligera les évêques et les curés à vivre parmi leurs fidèles, et ne permettra plus à un même homme de tenir deux diocèses ou deux paroisses. Mais il arrivera après la rupture.</p>
 - **Source** : cours 31, `01.txt` (« Le concile de Trente s'y attaquera en imposant la résidence, en interdisant le cumul et en créant les séminaires ») ; `plan-31-trente-et-la-reforme-catholique.txt`, 10.1 et 10.2.
 
 ### 2. L'alliance que cherchait Philippe de Hesse
-- **Où** : leçon 15 (« Ceci est mon corps »), récit et corrigé de « Raconter Marbourg ».
+- **Où** : leçon 15 (« Ceci est mon corps »).
 - **Ce que le lecteur attend** : le prince réunit Luther et Zwingli pour une alliance de tous les protestants. On apprend qu'ils se séparent, jamais ce que devient l'alliance.
 - **Gêne** : réelle.
 - **Avant** (ligne 1079) :
   > <p>Deux ans plus tard, Zurich et Berne coupent les vivres aux cantons suisses restés catholiques, pour qu'ils laissent entrer leurs prédicateurs. Les vallées souffrent, ne cèdent pas, et finissent par déclarer la guerre. Le 11 octobre 1531, à Kappel, l'armée de Zurich est battue en moins d'une heure. Zwingli l'accompagnait, casqué et armé. Il est tué. La paix laisse chaque canton libre de sa religion, et la Suisse reste partagée.</p>
 - **Après** (ligne 1079) :
   > <p>L'alliance que voulait Philippe se fera donc sans les Suisses. Deux ans plus tard, Zurich et Berne coupent les vivres aux cantons suisses restés catholiques, pour qu'ils laissent entrer leurs prédicateurs. Les vallées souffrent, ne cèdent pas, et finissent par déclarer la guerre. Le 11 octobre 1531, à Kappel, l'armée de Zurich est battue en moins d'une heure. Zwingli l'accompagnait, casqué et armé. Il est tué. La paix laisse chaque canton libre de sa religion, et la Suisse reste partagée.</p>
-- **Avant** (ligne 1119) :
-  > <corrige><p>Un prince les réunit pour unir tous les protestants. Ils s'accordent sur quatorze articles. Mais Luther prend à la lettre « ceci est mon corps », et Zwingli y lit une figure. Aucun juge reconnu des deux ne peut trancher, et Luther refuse de l'appeler son frère. De là viennent les luthériens d'un côté, et de l'autre les réformés, unis à Calvin par l'accord de 1549.</p></corrige>
-- **Après** (ligne 1119) :
-  > <corrige><p>Un prince les réunit pour unir tous les protestants. Ils s'accordent sur quatorze articles. Mais Luther prend à la lettre « ceci est mon corps », et Zwingli y lit une figure. Aucun juge reconnu des deux ne peut trancher, et Luther refuse de l'appeler son frère ; l'alliance se fera sans les Suisses. De là viennent les luthériens d'un côté, et de l'autre les réformés, unis à Calvin par l'accord de 1549.</p></corrige>
 - **Source** : cours 31, `03.txt` (« la ligue de Smalkalde, en 1531, se fait sans les Suisses »).
 
 ### 3. Les protestants restés en France après 1685
@@ -35,20 +31,20 @@ Trois réels et quatre légers, tous réparés. Sources : cours 31 (`cours/31/*.
 - **Avant** (ligne 1956) :
   > <p>À Versailles, on lit au roi des listes magnifiques. Il ne reste presque plus de protestants, lui dit-on. À quoi bon l'édit de Nantes ? Il le supprime en octobre 1685. Les temples doivent être démolis. Les pasteurs ont quinze jours pour partir. Les autres n'ont pas le droit de les suivre, sous peine des galères. Au moins cent cinquante mille personnes s'enfuient quand même, par la montagne ou cachées dans des bateaux. Ceux qui restent prient la nuit, dans les bois et les grottes. Une femme, Marie Durand, passera trente-huit ans enfermée dans une tour pour n'avoir pas voulu renier sa foi.</p>
 - **Après** (ligne 1956) :
-  > <p>À Versailles, on lit au roi des listes magnifiques. Il ne reste presque plus de protestants, lui dit-on. À quoi bon l'édit de Nantes ? Il le supprime en octobre 1685. Les temples doivent être démolis. Les pasteurs ont quinze jours pour partir. Les autres n'ont pas le droit de les suivre, sous peine des galères. Au moins cent cinquante mille personnes s'enfuient quand même, par la montagne ou cachées dans des bateaux. Ceux qui restent prient la nuit, dans les bois et les grottes. Il faudra attendre 1787 pour qu'un autre roi, Louis XVI, leur permette de se marier sans passer par l'Église catholique, et la Révolution pour que leur culte redevienne public. Une femme, Marie Durand, passera trente-huit ans enfermée dans une tour pour n'avoir pas voulu renier sa foi.</p>
-- **Source** : cours 31, `07.txt` (édit de Versailles, novembre 1787 : état civil sans passer par l'Église catholique ; « Il ne leur rend pas le culte public, que la Révolution leur accordera »).
+  > <p>À Versailles, on lit au roi des listes magnifiques. Il ne reste presque plus de protestants, lui dit-on. À quoi bon l'édit de Nantes ? Il le supprime en octobre 1685. Les temples doivent être démolis. Les pasteurs ont quinze jours pour partir. Les autres n'ont pas le droit de les suivre, sous peine des galères. Au moins cent cinquante mille personnes s'enfuient quand même, par la montagne ou cachées dans des bateaux. Ceux qui restent prient la nuit, dans les bois et les grottes. Leur culte ne redeviendra public qu'à la Révolution, un siècle plus tard. Une femme, Marie Durand, passera trente-huit ans enfermée dans une tour pour n'avoir pas voulu renier sa foi.</p>
+- **Source** : cours 31, `07.txt` (édit de Versailles, novembre 1787 : « Il ne leur rend pas le culte public, que la Révolution leur accordera »).
 
 ## Fils légers réparés
 
-### 4. Grebel et Blaurock
+### 4. Georg Blaurock
 - **Où** : leçon 16 (« Les anabaptistes »).
-- **Ce que le lecteur attend** : ils sont au centre de la soirée du 21 janvier, et seul le sort de Manz était raconté. « Deux ans plus tard » devient « En 1529 », pour que la date reste claire après la phrase ajoutée.
+- **Ce que le lecteur attend** : il est au centre de la soirée du 21 janvier, et seul le sort de Manz était raconté. « Deux ans plus tard » devient « En 1529 », pour que la date reste claire après la phrase ajoutée.
 - **Gêne** : légère.
 - **Avant** (ligne 1156) :
   > <p>Zurich la fait revivre et choisit la noyade. Le 5 janvier 1527, on conduit Felix Manz en barque sur la rivière, les mains liées autour des genoux, et on le jette à l'eau. Deux ans plus tard, à la diète de Spire, celle-là même où les princes luthériens protestent contre la majorité catholique, les deux camps votent ensemble sur un point : la peine de mort contre les anabaptistes, dans tout l'Empire. Au XVIe siècle, on en exécute au moins deux mille, peut-être plusieurs milliers, en terre catholique surtout, et aussi en terre protestante.</p>
 - **Après** (ligne 1156) :
-  > <p>Zurich la fait revivre et choisit la noyade. Grebel est déjà mort de la peste. Le 5 janvier 1527, on conduit Felix Manz en barque sur la rivière, les mains liées autour des genoux, et on le jette à l'eau. Blaurock, chassé de la ville le même jour, sera brûlé dans les Alpes, au Tyrol. En 1529, à la diète de Spire, celle-là même où les princes luthériens protestent contre la majorité catholique, les deux camps votent ensemble sur un point : la peine de mort contre les anabaptistes, dans tout l'Empire. Au XVIe siècle, on en exécute au moins deux mille, peut-être plusieurs milliers, en terre catholique surtout, et aussi en terre protestante.</p>
-- **Source** : cours 31, `04.txt` (Grebel meurt de la peste pendant l'été 1526 ; Blaurock, chassé de Zurich le 5 janvier 1527, est brûlé à Klausen, au Tyrol, en septembre 1529).
+  > <p>Zurich la fait revivre et choisit la noyade. Le 5 janvier 1527, on conduit Felix Manz en barque sur la rivière, les mains liées autour des genoux, et on le jette à l'eau. Blaurock, chassé de la ville le même jour, sera brûlé au Tyrol, dans les Alpes. En 1529, à la diète de Spire, celle-là même où les princes luthériens protestent contre la majorité catholique, les deux camps votent ensemble sur un point : la peine de mort contre les anabaptistes, dans tout l'Empire. Au XVIe siècle, on en exécute au moins deux mille, peut-être plusieurs milliers, en terre catholique surtout, et aussi en terre protestante.</p>
+- **Source** : cours 31, `04.txt` (Blaurock, chassé de Zurich le 5 janvier 1527, est brûlé à Klausen, au Tyrol, en septembre 1529).
 
 ### 5. Catherine d'Aragon
 - **Où** : leçon 21, puis leçon 23 (« Deux enfants d'Henri VIII »).
@@ -57,7 +53,7 @@ Trois réels et quatre légers, tous réparés. Sources : cours 31 (`cours/31/*.
 - **Avant** (ligne 1670) :
   > <p>Marie a trente-sept ans et une longue peine derrière elle. À dix-sept ans, on lui avait appris qu'elle n'était plus princesse, puisque ses parents n'avaient jamais été mariés. On l'avait séparée de sa mère. On l'avait mise au service de sa demi-sœur Élisabeth, encore au berceau. Elle avait fini par signer, sous la pression, que son père était chef de l'Église, et elle ne se l'est jamais pardonné. Quand elle rétablit la messe, bien des paroisses ressortent avec joie les objets qu'elles avaient cachés.</p>
 - **Après** (ligne 1670) :
-  > <p>Marie a trente-sept ans et une longue peine derrière elle. À dix-sept ans, on lui avait appris qu'elle n'était plus princesse, puisque ses parents n'avaient jamais été mariés. On l'avait séparée de sa mère, qui est morte sans avoir jamais reconnu la sentence de Cranmer. On l'avait mise au service de sa demi-sœur Élisabeth, encore au berceau. Elle avait fini par signer, sous la pression, que son père était chef de l'Église, et elle ne se l'est jamais pardonné. Quand elle rétablit la messe, bien des paroisses ressortent avec joie les objets qu'elles avaient cachés.</p>
+  > <p>Marie a trente-sept ans et une longue peine derrière elle. À dix-sept ans, on lui avait appris qu'elle n'était plus princesse, puisque ses parents n'avaient jamais été mariés. On l'avait séparée de sa mère. On l'avait mise au service de sa demi-sœur Élisabeth, encore au berceau. Catherine était morte sans avoir jamais admis que son mariage était nul. Marie, elle, avait fini par signer, sous la pression, que son père était chef de l'Église, et elle ne se l'est jamais pardonné. Quand elle rétablit la messe, bien des paroisses ressortent avec joie les objets qu'elles avaient cachés.</p>
 - **Source** : cours 31, `06.txt` (« Catherine meurt le 7 janvier 1536 […] sans avoir jamais reconnu la sentence de Cranmer » ; Marie signe après cette mort).
 
 ### 6. Les catholiques anglais après Élisabeth
@@ -67,7 +63,7 @@ Trois réels et quatre légers, tous réparés. Sources : cours 31 (`cours/31/*.
 - **Avant** (ligne 1749) :
   > <p>La loi disait « traîtres ». L'Église les honore comme martyrs, parce que la plupart n'avaient rien fait d'autre que dire la messe, la demander ou ouvrir leur porte. Elle ne met pas dans leurs rangs ceux qui ont réellement comploté.</p>
 - **Après** (ligne 1749) :
-  > <p>La loi disait « traîtres ». L'Église les honore comme martyrs, parce que la plupart n'avaient rien fait d'autre que dire la messe, la demander ou ouvrir leur porte. Elle ne met pas dans leurs rangs ceux qui ont réellement comploté. Le courage des martyrs a soutenu les autres catholiques. Restés une petite minorité, ils vivront sous des lois sévères jusqu'en 1829.</p>
+  > <p>La loi disait « traîtres ». L'Église les honore comme martyrs, parce que la plupart n'avaient rien fait d'autre que dire la messe, la demander ou ouvrir leur porte. Elle ne met pas dans leurs rangs ceux qui ont réellement comploté. Les catholiques anglais, restés une petite minorité, vivront sous des lois sévères jusqu'en 1829.</p>
 - **Source** : cours 31, `06.txt` (« une minorité catholique a survécu en Angleterre pendant deux siècles et demi de lois pénales, jusqu'à l'émancipation de 1829 »).
 
 ### 7. Les biens d'Église réclamés par l'empereur
@@ -81,6 +77,7 @@ Trois réels et quatre légers, tous réparés. Sources : cours 31 (`cours/31/*.
 - **Source** : cours 31, `07.txt` (« Cette date annule de fait l'édit de Restitution »).
 
 ## Fils légers laissés
+- **La mort de Grebel** (leçon 16) : il meurt de la peste pendant l'été 1526. Le passage explique pourquoi on tuait les anabaptistes, et cette mort n'y a pas de part.
 - **La disgrâce de Wolsey** (leçon 1) : l'exemple sert à montrer un évêque absent, et il a dit ce qu'il avait à dire. La cause de sa chute appartient au récit du mariage d'Henri VIII.
 - **La promesse de sécurité faite à Hus** (leçon 5) : on ne lit pas pourquoi elle n'a pas été tenue. Le texte dit le fait et le regrette ; l'expliquer demanderait un développement de droit étranger à la leçon.
 - **Les cinq prisonniers de Lyon** (leçon 20) : ils furent brûlés. Le texte dit déjà qu'ils attendent de l'être, et que Calvin ne leur promet pas la délivrance.
@@ -90,3 +87,13 @@ Trois réels et quatre légers, tous réparés. Sources : cours 31 (`cours/31/*.
 
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Les sept réparations ont été relues dans leur leçon et contrôlées dans les cours. Les textes « après » ci-dessus sont ceux de la version relue. Deux sont gardées telles quelles : le récit de Marbourg (2) et la date de 1624 (7).
+- **Leçon 1, Trente** : « leur interdira de cumuler les charges » contredisait presque la même leçon, où le droit l'interdit déjà et où l'on paie pour y échapper. Le texte dit maintenant ce que le concile n'admet plus, deux diocèses ou deux paroisses pour un même homme (`plan-31-trente-et-la-reforme-catholique.txt`, 10.2 : « une charge d'âmes, un pasteur »).
+- **Leçon 15, corrigé de Marbourg** : ajout retiré. La question ne porte pas sur l'alliance, et il séparait « De là viennent » du désaccord dont il parle.
+- **Leçon 16** : la mort de Grebel est retirée. Placée entre la loi et l'exécution de Manz, elle coupait l'élan, et elle laissait croire qu'il était mort quand Zurich choisit la noyade, alors que la décision est de mars 1526 et sa mort de l'été.
+- **Leçon 23** : la mort de Catherine passe après les humiliations de Marie, à sa vraie date, et s'oppose à la signature de sa fille, qui vient ensuite (`06.txt` : Marie cède en 1536, après la mort de Catherine). « La sentence de Cranmer » devient « son mariage était nul », plus clair pour qui a oublié le nom.
+- **Leçon 24** : une phrase au lieu de deux. Le soutien apporté par les martyrs n'était pas attendu.
+- **Leçon 27** : l'édit de 1787 et Louis XVI sont retirés. Ils ouvraient une question nouvelle (pourquoi ne pouvaient-ils pas se marier ?) et éloignaient Marie Durand des assemblées de nuit. Reste la seule réponse attendue : leur culte redevient public à la Révolution.
+- **Autres fils** : l'initiation relue en entier d'après ses annonces et ses questions n'en montre pas d'autre.
