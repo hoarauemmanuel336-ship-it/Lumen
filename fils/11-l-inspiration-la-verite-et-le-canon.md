@@ -13,7 +13,7 @@ Trois fils réels et onze fils légers, tous réparés. Les leçons renvoient à
 ### 2. Ce que David répond à Natan (leçon 13, et corrigé de l'exercice 1)
 - **Ce que le lecteur attend** : la scène s'arrête sur « Cet homme, c'est toi ! », sans la réaction du roi.
 - **Avant** : « Natan répond : {2 Samuel 12:7|Cet homme, c’est toi !} »
-- **Après** : « Natan répond : {2 Samuel 12:7|Cet homme, c’est toi !} David ne se défend pas : {2 Samuel 12:13|J’ai péché contre le Seigneur.} Et Natan lui annonce que Dieu lui pardonne. »
+- **Après** : « Natan répond : {2 Samuel 12:7|Cet homme, c’est toi !} », fin du paragraphe, puis un paragraphe court : « David ne se défend pas : {2 Samuel 12:13|J’ai péché contre le Seigneur.} Natan lui annonce alors que Dieu lui pardonne. »
 - **Avant, corrigé** : « Le prophète Natan vient même le lui dire en face. »
 - **Après, corrigé** : « Le prophète Natan vient même le lui dire en face, et le roi reconnaît son péché. »
 - **Source** : Chérubin, 2 Samuel 12:13. La mort de l'enfant (12:14-18) est laissée de côté : elle ouvrirait une question que la leçon ne traite pas.
@@ -21,7 +21,7 @@ Trois fils réels et onze fils légers, tous réparés. Les leçons renvoient à
 ### 3. Jacob épouse-t-il Rachel ? (leçon 13)
 - **Ce que le lecteur attend** : Jacob travaille sept ans pour Rachel, on lui donne sa sœur, et l'on ne sait pas s'il l'obtient.
 - **Avant** : « Au matin, Jacob découvre la ruse et s'écrie : {Genèse 29:25|Pourquoi m’as-tu trompé ?} Celui qui avait trompé son père […] »
-- **Après** : « Au matin, Jacob découvre la ruse et s'écrie : {Genèse 29:25|Pourquoi m’as-tu trompé ?} Il n'obtiendra Rachel que contre sept nouvelles années de travail. Celui qui avait trompé son père […] »
+- **Après** : « Au matin, Jacob découvre la ruse et s'écrie : {Genèse 29:25|Pourquoi m’as-tu trompé ?} Il n'épousera Rachel qu'en promettant sept nouvelles années de travail. Celui qui avait trompé son père […] »
 - **Source** : Chérubin, Genèse 29:27-30.
 
 ## Fils légers réparés
@@ -36,8 +36,8 @@ Trois fils réels et onze fils légers, tous réparés. Les leçons renvoient à
 
 ### 5. Ce que devient Job (leçon 10)
 - **Ce que le lecteur attend** : Job a tout perdu, le livre est raconté jusqu'à la fin, et son sort n'est pas dit.
-- **Avant** : « […] comme l’a fait mon serviteur Job}. Le livre a rapporté longuement leur discours pour montrer qu'il est faux. »
-- **Après** : « […] comme l’a fait mon serviteur Job}. Quant à Job, Dieu le relève de son malheur et bénit la fin de sa vie. Le livre a rapporté longuement le discours des trois amis pour montrer qu'il est faux. »
+- **Avant** : « Il faut aller jusqu'à la fin du livre. Dieu y parle à Éliphaz, et il est en colère contre lui et ses deux amis : […] »
+- **Après** : « Il faut aller jusqu'à la fin du livre, où Dieu relève Job de son malheur. Il y parle aussi à Éliphaz, et il est en colère contre lui et ses deux amis : […] »
 - **Source** : Chérubin, Job 42:10-13.
 
 ### 6. Jonas, un signe de quoi ? (leçon 10)
@@ -63,13 +63,13 @@ Trois fils réels et onze fils légers, tous réparés. Les leçons renvoient à
 
 ### 10. « À un livre près » : lequel ? (leçon 19)
 - **Avant** : « À un livre près, c'est celle de la Bible hébraïque. »
-- **Après** : « À un livre près, celui d'Esther, c'est celle de la Bible hébraïque. »
+- **Après** : « C'est celle de la Bible hébraïque, sans le livre d'Esther. »
 - **Source** : `cours/11/03.txt`, l. 415-416.
 
 ### 11. Les trois jeunes gens dans le feu (leçon 23)
 - **Ce que le lecteur attend** : s'ils en sortent.
 - **Avant** : « L'Église reprend ce chant le dimanche matin dans sa prière. »
-- **Après** : « Ils sortent du feu sans une brûlure, et l'Église reprend leur chant le dimanche matin dans sa prière. »
+- **Après** : « Ils sortent du feu sans une brûlure. L'Église reprend leur chant le dimanche matin dans sa prière. »
 - **Source** : Chérubin, Daniel 3:93-94.
 
 ### 12. L'histoire de Suzanne (leçons 19 et 23)
@@ -80,8 +80,8 @@ Trois fils réels et onze fils légers, tous réparés. Les leçons renvoient à
 
 ### 13. Les mille ans de l'Apocalypse (leçon 21)
 - **Ce que le lecteur attend** : une lecture est écartée, et l'on ne dit pas comment lire ces mille ans.
-- **Avant** : « L'un d'eux, un fin lecteur, remarque de plus que son style n'est pas celui de l'Évangile de Jean, et doute qu'il soit du même Jean. »
-- **Après** : la même phrase, puis « Plus tard, saint Augustin lira dans ces mille ans le temps de l'Église, depuis la venue du Christ. »
+- **Avant** : « L'Église a écarté cette attente. Certains évêques se mettent alors à craindre le livre lui-même. »
+- **Après** : « L'Église a écarté cette attente. Saint Augustin expliquera que ces mille ans sont le temps de l'Église, depuis la venue du Christ. Entre-temps, certains évêques se mettent à craindre le livre lui-même. »
 - **Source** : `cours/11/04.txt`, l. 506.
 
 ### 14. Comment l'Orient achève la liste (leçons 20 et 21)
@@ -105,3 +105,16 @@ Trois fils réels et onze fils légers, tous réparés. Les leçons renvoient à
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les quatorze réparations ont été contrôlées dans la Chérubin et les cours : tous les faits ajoutés s'y trouvent. L'initiation relue en entier n'a pas montré d'autre fil réel. Les exercices, l'essentiel et les mots clés s'accordent avec le texte. Six réparations ont été reprises (les « après » ci-dessus sont à jour) :
+
+- **David (leçon 13)** : la réponse du roi passe dans un court paragraphe à part, pour que « Cet homme, c'est toi ! » ferme de nouveau la scène.
+- **Rachel (leçon 13)** : « n'obtiendra que contre » ne disait pas qu'il l'épouse, et laissait croire qu'il devait d'abord finir les sept ans. Selon Genèse 29:27-30, il l'épouse aussitôt et sert ensuite.
+- **Job (leçon 10)** : la phrase ajoutée coupait le raisonnement entre la parole de Dieu et ce que l'on en tire. Le sort de Job est dit en quelques mots, avant.
+- **Esther absente chez Méliton (leçon 19)** : « à un livre près » ne disait pas si le livre manquait ou s'ajoutait.
+- **Les trois jeunes gens (leçon 23)** : deux faits sans rapport étaient liés par « et ».
+- **Les mille ans (leçon 21)** : placée à la fin, la phrase sur Augustin séparait les doutes de l'Orient de leur conclusion (« Chaque moitié de l'Église garde ainsi un livre dont l'autre se méfie »). Elle suit maintenant l'attente que l'Église a écartée.
+
+Aucune décision à prendre.
