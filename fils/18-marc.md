@@ -1,6 +1,6 @@
 # L'Évangile selon saint Marc : fils laissés ouverts
 
-Trois fils réels et six légers réparés.
+Trois fils réels et cinq légers réparés (le n° 4 a été retiré à la relecture).
 
 ## 1. Le complot des pharisiens et des partisans d'Hérode (réelle)
 - **Où** : ouvert à la leçon 3, renoué à la leçon 13 (« Une pièce et une image »).
@@ -8,7 +8,7 @@ Trois fils réels et six légers réparés.
 - **Avant**
   > On lui envoie alors des gens chargés de le faire trébucher. Ils commencent par des compliments, puis demandent :
 - **Après**
-  > On lui envoie alors des pharisiens et des partisans d'Hérode, les deux camps qui s'étaient unis contre lui en Galilée. Ils sont chargés de le faire trébucher. Ils commencent par des compliments, puis demandent :
+  > Pour le faire trébucher, on lui envoie alors des pharisiens et des partisans d'Hérode, les deux camps qui s'étaient unis contre lui en Galilée. Ils commencent par des compliments, puis demandent :
 - **Source** : Marc 3:6 et 12:13.
 
 ## 2. Ce que fait le maître de la vigne (réelle)
@@ -17,7 +17,7 @@ Trois fils réels et six légers réparés.
 - **Avant**
   > Il ne s'arrête pas à la mort du fils. Il cite un psaume : {Marc 12:10|La pierre qu'ont rejetée les bâtisseurs est devenue la pierre d'angle}, celle qui tient tout l'édifice.
 - **Après**
-  > Il ne s'arrête pas à la mort du fils. Que fera le maître de la vigne ? {Marc 12:9|Il viendra, fera périr ces vignerons et donnera la vigne à d'autres.} Le jugement tombe sur les chefs, et la vigne n'est pas détruite : elle sera confiée aux disciples de Jésus, des Juifs et des païens ensemble. Quant au fils, un psaume dit ce qu'il devient : {Marc 12:10|La pierre qu'ont rejetée les bâtisseurs est devenue la pierre d'angle}, celle qui tient tout l'édifice.
+  > Il ne s'arrête pas à la mort du fils. Que fera le maître de la vigne ? {Marc 12:9|Il viendra, fera périr ces vignerons et donnera la vigne à d'autres.} Le jugement tombe sur les chefs. La vigne, elle, sera confiée aux disciples de Jésus, Juifs et païens ensemble. Quant au fils, un psaume dit ce qu'il devient : {Marc 12:10|La pierre qu'ont rejetée les bâtisseurs est devenue la pierre d'angle}, celle qui tient tout l'édifice.
 - **Le corrigé « De quel droit ? » suit**. Avant :
   > puis tuent son fils pour prendre l'héritage. La vigne est Israël
 
@@ -31,21 +31,11 @@ Trois fils réels et six légers réparés.
 - **Avant**
   > Matthieu et Luc racontent d'ailleurs qu'elles ont porté la nouvelle aux disciples.
 - **Après**
-  > Matthieu et Luc racontent d'ailleurs qu'elles ont porté la nouvelle aux disciples, et Matthieu montre ensuite ceux-ci en Galilée, sur une montagne, devant Jésus vivant.
+  > Matthieu et Luc racontent d'ailleurs qu'elles ont porté la nouvelle aux disciples, et chez Matthieu, ceux-ci retrouvent Jésus vivant en Galilée, sur une montagne.
 - **Source** : Matthieu 28:16-17.
 
-## 4. Pourquoi les disciples ont échoué (légère)
-- **Où** : leçon 8 (« En bas de la montagne »).
-- **Ce que le lecteur attend** : les disciples n'ont pas pu délivrer l'enfant, et l'on ne savait pas pourquoi.
-- **Avant**
-  > Et Jésus délivre l'enfant.
-  >
-  > Cette prière a deux moitiés qui semblent se contredire.
-- **Après**
-  > Et Jésus délivre l'enfant. Quand ses disciples lui demandent pourquoi ils avaient échoué, il répond : {Marc 9:29|Cette espèce-là, rien ne peut la faire sortir, sinon la prière.}
-  >
-  > Celle de ce père a deux moitiés qui semblent se contredire.
-- **Source** : Marc 9:28-29.
+## 4. Pourquoi les disciples ont échoué (légère) : réparation retirée
+- **Où** : leçon 8 (« En bas de la montagne »). Le texte en ligne est rétabli ; la raison est dans la relecture.
 
 ## 5. À quel signe le saura-t-on ? (légère)
 - **Où** : leçon 14.
@@ -93,10 +83,22 @@ Trois fils réels et six légers réparés.
 - **Source** : Marc 1:8 ; cours 35/06, lignes 182 et 184 (« l'Esprit lui est donné » ; Catéchisme, n. 537).
 
 ## Fils légers laissés
+- **L'échec des disciples devant l'enfant possédé** (leçon 8) : il explique seulement pourquoi le père n'ose plus croire, et la leçon porte sur sa prière.
 - **L'homme riche** (leçon 12) : Marc ne dit pas s'il est revenu. Le texte montre déjà que l'on s'arrête là : « Jésus le laisse aller. »
 - **Jean, le frère de Jacques** (leçon 12) : on dit comment la parole de Jésus s'accomplit pour Jacques, pas pour lui. La leçon porte sur le service, et le cours sur Marc s'en tient à Jacques.
 - **La question des sadducéens** (leçon 13) : elle n'est pas rapportée. La raconter (la femme aux sept maris) demanderait aussi sa réponse, et la leçon ne garde que la phrase sur le Dieu des vivants.
 - **L'homme des tombeaux envoyé parler** (leçons 6 et 9), quand les autres doivent se taire : la leçon 9 relève l'exception, et le cours n'en donne pas la raison.
 - **La foule qui veut faire Jésus roi** (leçon 9) : exemple cité en passant, qui a rempli son rôle.
+
+Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+Toute l'initiation a été relue en suivant ses annonces et ses questions ; aucun autre fil réel. Versets et passages de cours cités ont été rouverts : ils disent bien ce que le texte ajoute.
+
+- **N° 4 retiré.** La réponse de Jésus (« Cette espèce-là, rien ne peut la faire sortir, sinon la prière ») posait une nouvelle question (quelle espèce ? pourquoi n'avaient-ils pas prié ?), coupait l'élan entre le cri du père et son explication, et obligeait à ouvrir le paragraphe suivant par « Celle de ce père ». Le lecteur s'en passait. Retour à : « Et Jésus délivre l'enfant. » puis « Cette prière a deux moitiés qui semblent se contredire. »
+- **N° 1 raccourci** : deux phrases fondues en une.
+- **N° 2 allégé** : « la vigne n'est pas détruite » écartait une idée que personne n'avait eue ; on dit directement à qui elle est confiée. Le corrigé reste d'accord.
+- **N° 3 rendu plus clair** : « ceux-ci retrouvent Jésus vivant en Galilée » répond mot pour mot au rendez-vous.
+- **N° 5 à 9 gardés tels quels.**
 
 Rien ne demande une décision d'Emmanuel.
