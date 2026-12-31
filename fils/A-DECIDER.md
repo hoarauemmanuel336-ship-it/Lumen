@@ -1,0 +1,4 @@
+# Points relevés en chemin, à trancher à la fin
+- 105-face-a-l-islam, leçon 23 : Khomeini « appela à tuer » Salman Rushdie ; la suite (attaqué et grièvement blessé en 2022, il a survécu) n'est pas dans les cours.
+- 105-face-a-l-atheisme : deux reproches faits à Mère Teresa (calmants, argent de dictateurs) rapportés sans examen dans les cours ; répondre sur le fond demande une source.
+- 10-l-antiquite, leçon 30 (hors des fils) : « Il ne faut pas avoir lu Platon pour croire en Dieu » se lit comme une interdiction ; proposition : « On n'a pas besoin d'avoir lu Platon pour croire en Dieu ».
