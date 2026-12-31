@@ -17,7 +17,7 @@ Aucun.
 - **Avant** (ligne 1166) :
   > Après lui, les chrétiens ont réuni sept psaumes pour les gens qui voudraient demander pardon et ne savent comment s'y prendre : les Psaumes 6, 32, 38, 51, 102, 130 et 143. On les appelle les psaumes de la pénitence. La Bible ne les range pas ensemble, et ils n'ont pas tous la même forme. Mais lus l'un près de l'autre, ils tracent un chemin.
 - **Après** (ligne 1166) :
-  > Après lui, les chrétiens ont réuni sept psaumes pour les gens qui voudraient demander pardon et ne savent comment s'y prendre : les Psaumes 6, 32, 38, 51, 102, 130 et 143. On les appelle les psaumes de la pénitence. La Bible ne les range pas ensemble, et ils n'ont pas tous la même forme. Deux d'entre eux, les Psaumes 6 et 102, n'avouent même aucune faute ; on y a entendu la plainte de celui qui souffre de son péché. Lus l'un près de l'autre, les cinq autres tracent un chemin.
+  > Après lui, les chrétiens ont réuni sept psaumes pour les gens qui voudraient demander pardon et ne savent comment s'y prendre : les Psaumes 6, 32, 38, 51, 102, 130 et 143. On les appelle les psaumes de la pénitence. La Bible ne les range pas ensemble, et ils n'ont pas tous la même forme. Deux d'entre eux, les Psaumes 6 et 102, n'avouent aucune faute ; on y a entendu la plainte de celui qui souffre de son péché. Les cinq autres, lus l'un près de l'autre, tracent un chemin.
 - **Source** : cours 16/04, ligne 1853 (les Psaumes 6 et 102 « ne contiennent même pas d'aveu explicite de faute : c'est la tradition qui les a lus comme la prière de celui qui souffre de son péché »).
 
 ### 2. Le refrain chanté sur les fondations du Temple
@@ -35,3 +35,18 @@ Aucun.
 - **La fuite devant Absalom** (leçon 1) : le texte ne dit pas comment finit la révolte. La scène montre ce qu'un titre change à un psaume, et elle a rempli son rôle ; un épilogue affaiblirait « c'est l'enfant de celui qui prie ».
 - **L'enfant de Bethsabée** (leçon 17) : « Elle attend bientôt un enfant » explique pourquoi David veut cacher sa faute. Dire sa mort ouvrirait une question plus lourde (pourquoi l'enfant, après le pardon ?), que « La royauté » traite à sa place. Dire seulement sa naissance laisserait croire qu'il a vécu.
 - **La foule après le discours de Pierre** (leçon 21) : la leçon suit son raisonnement sur le Psaume 16, et l'accueil de la foule n'y change rien.
+
+## Relecture
+
+Les deux réparations tiennent, sources ouvertes (cours 16/04, lignes 1853 et 1920 à 1930 ; Esdras 3:11 et Psaume 136:1 dans la Chérubin). Les trois fils légers laissés le restent, pour les raisons données. Trois retouches :
+
+- **Leçon 18, les sept psaumes** : phrase allégée (« même » retiré, « les cinq autres » placé en tête, pour que l'on compte sans effort). L'« après » ci-dessus est à jour.
+- **Leçon 18, à retenir** : il disait encore que les sept mènent du poids de la faute à la vie nouvelle, alors que le texte réparé n'en place que cinq sur ce chemin.
+  - Avant : > Les sept psaumes de la pénitence mènent du poids de la faute à l'aveu, au pardon attendu et à une vie nouvelle.
+  - Après : > Les psaumes de la pénitence mènent du poids de la faute à l'aveu, au pardon attendu et à une vie nouvelle.
+- **Leçon 23, fil léger oublié** : le texte cite deux phrases de saint Augustin et annonce « Prenons-les l'une après l'autre », puis n'explique que les trois membres de la première. L'annonce dit maintenant ce qui suit ; le sens de la seconde phrase vient dans la partie « Prêter sa voix ».
+  - Avant : > Prenons-les l'une après l'autre. Il prie pour nous : comme un prêtre, il se tient devant le Père et parle en notre faveur.
+  - Après : > Prenons ces trois prières l'une après l'autre. Il prie pour nous : comme un prêtre, il se tient devant le Père et parle en notre faveur.
+  - Source : cours 16/03, lignes 1593 à 1601.
+
+Rien à décider pour Emmanuel.
