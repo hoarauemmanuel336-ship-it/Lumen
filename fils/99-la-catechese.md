@@ -12,7 +12,7 @@ Deux réels, trois légers réparés. Initiation lue en entier. Sources : cours 
   > <p>Au bout de ce temps vient un second examen. On s'attendrait à des questions sur ce qu'il a appris. On demande à ceux qui l'accompagnent s'il a visité les malades, s'il a honoré les veuves, s'il a bien agi. Sa charité dira si l'enseignement a porté du fruit.</p>
 - **Après** (ligne 217) :
   > <p>Au bout de ce temps vient un second examen. On s'attendrait à des questions sur ce qu'il a appris. On demande à ceux qui l'accompagnent s'il a visité les malades, s'il a honoré les veuves, s'il a bien agi : sa charité dira si l'enseignement a porté du fruit. Si l'on répond oui, il est choisi. On lui impose alors les mains chaque jour en priant pour lui, et il est baptisé, de préférence dans la nuit de Pâques.</p>
-- **Source** : cours 99/02, lignes 326 à 337 (le second examen, puis l'imposition des mains chaque jour), 520 (la même imposition quotidienne) et 730 (dès le début du IIIe siècle, de préférence la nuit de Pâques).
+- **Source** : cours 99/02, lignes 318 à 323 (le second examen, puis l'imposition des mains chaque jour), 520 (la même imposition quotidienne) et 730 (dès le début du IIIe siècle, de préférence la nuit de Pâques).
 
 ### 2. La question de Lucie
 - **Où** : leçon 7, « Et Marc ? ».
@@ -34,7 +34,7 @@ Deux réels, trois légers réparés. Initiation lue en entier. Sources : cours 
   > <p>Un livre montra le danger. En 1966 paraît aux Pays-Bas un catéchisme pour adultes, écrit comme un récit. Des centaines de milliers de lecteurs l'aiment pour sa chaleur et pour la place qu'il fait à la Bible. Le pape Paul VI le fait examiner par une commission de cardinaux, ses proches conseillers. Elle reconnaît ces qualités, et elle demande de corriger une dizaine de points laissés dans l'ombre ou devenus ambigus. Ainsi, le lecteur ne savait plus très bien si le pain de la messe devient vraiment le Corps du Christ. Un catéchisme peut choisir son ton et son ordre, mais il doit transmettre toute la foi, et la dire clairement.</p>
 - **Après** (ligne 420) :
   > <p>Un livre montra le danger. En 1966 paraît aux Pays-Bas un catéchisme pour adultes, écrit comme un récit. Des centaines de milliers de lecteurs l'aiment pour sa chaleur et pour la place qu'il fait à la Bible. Le pape Paul VI le fait examiner par une commission de cardinaux, ses proches conseillers. Elle reconnaît ces qualités, et elle demande de corriger une dizaine de points laissés dans l'ombre ou devenus ambigus. Ainsi, le lecteur ne savait plus très bien si le pain de la messe devient vraiment le Corps du Christ. Les corrections paraissent en 1969, dans un supplément joint à certaines éditions. Un catéchisme peut choisir son ton et son ordre, mais il doit transmettre toute la foi, et la dire clairement.</p>
-- **Source** : cours 99/03, ligne 1342 environ (supplément de Dhanis et Visser, publié en 1969 et joint à certaines éditions et traductions).
+- **Source** : cours 99/03, ligne 1342 (supplément de Dhanis et Visser, publié en 1969 et joint à certaines éditions et traductions).
 
 ### 4. Un père avait deux fils
 - **Où** : leçon 8, « Un père qui court ».
@@ -53,7 +53,7 @@ Deux réels, trois légers réparés. Initiation lue en entier. Sources : cours 
 - **Avant** (ligne 903) :
   > <li>Quelles questions vont-ils poser ? « Est-ce que ça brûlait ? »</li>
 - **Après** (ligne 903) :
-  > <li>Quelles questions vont-ils poser ? « Est-ce que ça brûlait ? » Elle répondra qu'on aurait dit du feu, et que c'était le signe de l'Esprit Saint qui venait sur eux.</li>
+  > <li>Quelles questions vont-ils poser ? « Est-ce que ça brûlait ? » Elle répondra qu'on aurait dit du feu, et que c'était le signe de l'Esprit Saint qui venait sur les disciples.</li>
 - **Source** : Actes 2:3-4 (Chérubin).
 
 ## Fils légers laissés
