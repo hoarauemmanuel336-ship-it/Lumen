@@ -153,7 +153,7 @@ Texte entier passé par la skill, prose, encadrés, exercices, corrigés, essent
 - Avant : Nous allons chercher la réponse en deux temps : pourquoi la foi est nécessaire, puis ce qu'il en est de lui.
   Après : Il faut d'abord voir pourquoi la foi est nécessaire, puis ce qu'il en est de lui.
 - Avant : Remarquez ce que dit cette réponse. Polycarpe ne défend pas une idée. Il refuse de trahir quelqu'un. Et il est sûr
-  Après : Polycarpe répond comme on refuse de trahir quelqu'un. Et il est sûr
+  Après : Ce que Polycarpe refuse, c'est de trahir quelqu'un. Et il est sûr
 - Avant : Relisez maintenant la phrase de Jésus. Il ne dit pas « si tu reviens », il dit « quand tu seras revenu ».
   Après : Jésus n'avait pas dit « si tu reviens », mais « quand tu seras revenu ».
 - Avant : Commençons par les miracles. Une scène de l'Évangile montre comment ils fonctionnent.
