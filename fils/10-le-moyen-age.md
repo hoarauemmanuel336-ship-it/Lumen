@@ -16,7 +16,7 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 
   **Avant** : Il y a donc quelqu'un, au bout ou plutôt au fond de tout cela, qui n'a pas reçu l'existence. Pour lui, les deux questions n'ont qu'une seule réponse : exister est ce qu'il est. Il ne peut pas ne pas être. Avicenne l'appelle l'être nécessaire par soi. C'est Dieu. Saint Thomas refera ce chemin dans l'une des cinq voies par lesquelles, selon lui, la raison remonte jusqu'à Dieu.
 
-  **Après** : Il y a donc quelqu'un, au bout ou plutôt au fond de tout cela, qui n'a pas reçu l'existence. Pour lui, les deux questions n'ont qu'une seule réponse : exister est ce qu'il est. Il ne peut pas ne pas être. Avicenne l'appelle l'être nécessaire par soi. C'est Dieu. Saint Thomas refera ce chemin dans la troisième de ses cinq voies, celles que nous avions aperçues dans sa page sur l'existence de Dieu.
+  **Après** : Il y a donc quelqu'un, au bout ou plutôt au fond de tout cela, qui n'a pas reçu l'existence. Pour lui, les deux questions n'ont qu'une seule réponse : exister est ce qu'il est. Il ne peut pas ne pas être. Avicenne l'appelle l'être nécessaire par soi. C'est Dieu. Saint Thomas refera ce chemin dans la troisième des cinq voies de sa page sur l'existence de Dieu.
 
 - **Source** : `cours/09/02.txt`, leçon « Le chemin commun des cinq voies » ; `cours/10/06.txt`, l. 758 (Avicenne et la troisième voie).
 
@@ -28,7 +28,7 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 
   **Avant** : On lui répond de deux façons. Un moine italien, saint Pierre Damien, estime que Dieu n'est pas tenu d'obéir à nos règles de logique. Si elle sert à parler de Dieu, qu'elle le fasse « comme une servante sa maîtresse ». Lanfranc, un maître du Bec, choisit un autre chemin. Bérenger se sert mal d'un bon outil, pense-t-il : il faut distinguer plus finement ce qui change, dans l'Eucharistie, et ce qui demeure. Le premier protège le mystère de la raison. Le second le défend par la raison.
 
-  **Après** : On lui répond de deux façons. Un moine italien, saint Pierre Damien, estime que Dieu n'est pas tenu d'obéir à nos règles de logique. Si elle sert à parler de Dieu, qu'elle le fasse « comme une servante sa maîtresse ». Lanfranc, un maître du Bec, choisit un autre chemin. Bérenger se sert mal d'un bon outil, pense-t-il : il faut distinguer plus finement ce qui change, dans l'Eucharistie, et ce qui demeure. L'Église le dira plus tard ainsi : ce que le pain est devient le corps du Christ, et ce que l'on en voit et en goûte demeure. Le premier protège le mystère de la raison. Le second le défend par la raison.
+  **Après** : On lui répond de deux façons. Un moine italien, saint Pierre Damien, estime que Dieu n'est pas tenu d'obéir à nos règles de logique. Si elle sert à parler de Dieu, qu'elle le fasse « comme une servante sa maîtresse ». Lanfranc, un maître du Bec, choisit un autre chemin. Bérenger se sert mal d'un bon outil, pense-t-il : il faut distinguer plus finement ce qui change, dans l'Eucharistie, et ce qui demeure. L'Église le dira plus tard ainsi : ce que le pain est devient le corps du Christ, et ce que l'on en voit et en goûte demeure. Pierre Damien protège le mystère de la raison. Lanfranc le défend par la raison.
 
   **Avant** : <li>Au XIe siècle, Bérenger nie, au nom de la logique, que le pain devienne le corps du Christ ; Lanfranc lui répond en raisonnant mieux.</li>
 
@@ -40,7 +40,7 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 
   **Avant** : Un exemple montre ce qui change avec Ockham dans la façon de croire. L'Église enseigne que, dans l'Eucharistie, le pain devient le corps du Christ. On voit encore du pain, on goûte encore du pain, et ce que cette chose est a changé. Les théologiens disent que sa substance a changé.
 
-  **Après** : Un exemple montre ce qui change avec Ockham dans la façon de croire. L'Église enseigne que, dans l'Eucharistie, le pain devient le corps du Christ. On voit encore du pain, on goûte encore du pain, et ce que cette chose est a changé. Les théologiens disent que sa substance a changé. C'est la distinction que Bérenger n'avait pas faite.
+  **Après** : Un exemple montre ce qui change avec Ockham dans la façon de croire. L'Église enseigne que, dans l'Eucharistie, le pain devient le corps du Christ. On voit encore du pain, on goûte encore du pain, et ce que cette chose est a changé. Les théologiens disent que sa substance a changé. C'est la distinction que Lanfranc opposait à Bérenger.
 
 - **Source** : `cours/10/09.txt`, l. 220 (toute la substance change, les apparences demeurent ; Latran IV) ; `cours/10/06.txt`, l. 138. Le cours ne rapporte pas les mots de Lanfranc : la formule est donc donnée à l'Église.
 
@@ -54,7 +54,7 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 
   **Après** : Quelques semaines plus tard vient le texte qui le rend célèbre : quatre-vingt-quinze thèses contre la manière dont on prêchait alors les indulgences, par lesquelles l'Église remet la peine qui reste due pour des péchés déjà pardonnés. Le débat s'élargit vite à la grâce, aux sacrements et à l'autorité du pape. Luther est excommunié en 1521. Des princes et des villes d'Allemagne suivent ses idées, et l'Église d'Occident se divise.
 
-  Dans cette rupture, a-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
+  Luther a-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
 
   **Avant** : <li>Luther, formé dans cette école, rejette Biel en 1517, et avec lui toute la théologie des écoles.</li>
 
@@ -88,7 +88,7 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 
   **Avant** : Enfin les solutions. Il revient à chaque objection et lui répond. Le mal ? Dieu, dit-il avec saint Augustin, ne le permettrait pas s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien. La nature ? Elle agit en vue d'un but qu'elle ne s'est pas donné, et tout ce qui change dépend d'un premier principe qui ne change pas.
 
-  **Après** : Enfin les solutions. Il revient à chaque objection et lui répond. Le mal ? En lisant saint Augustin, nous avions laissé une question ouverte : pourquoi Dieu le permet-il ? Thomas trouve la réponse chez Augustin lui-même. Dieu ne le permettrait pas s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien. La nature ? Elle agit en vue d'un but qu'elle ne s'est pas donné, et tout ce qui change dépend d'un premier principe qui ne change pas.
+  **Après** : Enfin les solutions. Il revient à chaque objection et lui répond. Le mal ? Avec saint Augustin, nous avions laissé ouverte la question de savoir pourquoi Dieu le permet. Thomas trouve la réponse chez Augustin lui-même : Dieu ne le permettrait pas s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien. La nature ? Elle agit en vue d'un but qu'elle ne s'est pas donné, et tout ce qui change dépend d'un premier principe qui ne change pas.
 
 - **Source** : l'initiation elle-même (leçon 8) ; `cours/10/07.txt`, l. 433.
 
@@ -124,7 +124,7 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 
   **Avant** : Dès 1270, l'évêque de Paris, Étienne Tempier, avait condamné treize idées des disciples d'Averroès, dont l'intelligence unique et le monde éternel. Cela n'avait pas suffi. Au début de 1277, le pape s'inquiète et demande à l'évêque une enquête. L'évêque fait bien plus. Il réunit des théologiens et, en quelques semaines, il publie une longue liste, sans ordre, où l'on trouve de tout. La plupart des phrases visent les maîtres qui suivaient Aristote contre la foi. Mais dans la précipitation, on a ratissé large.
 
-  **Après** : Dès 1270, l'évêque de Paris, Étienne Tempier, avait condamné treize idées des disciples d'Averroès, dont l'intelligence unique et le monde éternel. Cela n'avait pas suffi. Au début de 1277, le pape s'inquiète et demande à l'évêque une enquête. L'évêque fait bien plus. Il réunit des théologiens et, en quelques semaines, il publie une longue liste, sans ordre, où l'on trouve de tout. La plupart des phrases visent les maîtres qui suivaient Aristote contre la foi, comme Siger de Brabant, qui a déjà quitté Paris et qui, dans ses derniers écrits, semble avoir nuancé ses positions. Mais dans la précipitation, on a ratissé large.
+  **Après** : Dès 1270, l'évêque de Paris, Étienne Tempier, avait condamné treize idées des disciples d'Averroès, dont l'intelligence unique et le monde éternel. Cela n'avait pas suffi. Au début de 1277, le pape s'inquiète et demande à l'évêque une enquête. L'évêque fait bien plus. Il réunit des théologiens et, en quelques semaines, il publie une longue liste, sans ordre, où l'on trouve de tout. La plupart des phrases visent les maîtres qui suivaient Aristote contre la foi, Siger de Brabant et les siens. Mais dans la précipitation, on a ratissé large.
 
 - **Source** : `cours/10/07.txt`, l. 911. Le cours ne dit pas si quelqu'un a répondu au défi : le texte ne le dit pas non plus.
 
@@ -136,7 +136,7 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 
   **Avant** : Thomas le croyait, et il cherchait comment cette doctrine s'accorde avec ce que la raison sait des choses. Ockham le croit aussi. Mais il remarque qu'il serait plus facile, pour la raison, de penser que le pain reste du pain. S'il ne le pense pas, c'est que l'Église a décidé. Regardez bien la différence. La raison penche d'un côté, la foi commande de l'autre, et l'on obéit sans plus voir comment les deux se rejoignent.
 
-  **Après** : Thomas le croyait, et il cherchait comment cette doctrine s'accorde avec ce que la raison sait des choses. Comment la couleur et le goût du pain peuvent-ils rester sans le pain ? Ils tiennent à son étendue, répondait-il, et Dieu, par sa puissance, fait subsister cette étendue. Ockham croit aussi que le pain devient le corps du Christ. Mais il remarque qu'il serait plus facile, pour la raison, de penser que le pain reste du pain. S'il ne le pense pas, c'est que l'Église a décidé. Regardez bien la différence. La raison penche d'un côté, la foi commande de l'autre, et l'on obéit sans plus voir comment les deux se rejoignent.
+  **Après** : Thomas le croyait, et il cherchait comment cette doctrine s'accorde avec ce que la raison sait des choses. Comment la couleur et le goût du pain peuvent-ils rester sans le pain ? Ils tiennent à ses dimensions, répondait-il, et Dieu, par sa puissance, les fait subsister. Ockham croit aussi que le pain devient le corps du Christ. Mais il remarque qu'il serait plus facile, pour la raison, de penser que le pain reste du pain. S'il ne le pense pas, c'est que l'Église a décidé. Regardez bien la différence. La raison penche d'un côté, la foi commande de l'autre, et l'on obéit sans plus voir comment les deux se rejoignent.
 
   **Avant** : <corrige><p>Thomas cherche comment cette vérité s'accorde avec ce que la raison sait des choses. Ockham remarque que la raison pencherait plutôt pour l'autre explication, et il croit parce que l'Église l'enseigne. La foi est la même, mais chez lui la raison ne l'accompagne plus.</p><p>Devant l'ami, Ockham pourrait surtout dire : « Je le crois. » Thomas pourrait ajouter pourquoi ce n'est pas absurde. On n'aura rien démontré, et l'on aura pu parler ensemble.</p></corrige>
 
