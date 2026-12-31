@@ -11,7 +11,7 @@ Un réel, six légers, tous réparés. Sources : cours 18 (`cours/18/*.txt`) et 
 - **Avant** (ligne 655) :
   > Jean-Baptiste est toujours en prison. Il avait annoncé quelqu'un qui viendrait faire le tri, comme on sépare le blé de la paille, et brûler la paille au feu. Or il entend parler d'un homme qui guérit, qui pardonne et qui mange avec des pécheurs. Il lui envoie demander : {Matthieu 11:3|Es-tu celui qui doit venir, ou devons-nous en attendre un autre ?}
 - **Après** (ligne 655) :
-  > Jean-Baptiste est toujours en prison. Il a reproché à celui qui gouverne la Galilée, un fils d'Hérode, d'avoir pris la femme de son frère. Il ne sortira pas de sa prison : cet homme l'y fera décapiter. Jean avait annoncé quelqu'un qui viendrait faire le tri, comme on sépare le blé de la paille, et brûler la paille au feu. Or il entend parler d'un homme qui guérit, qui pardonne et qui mange avec des pécheurs. Il lui envoie demander : {Matthieu 11:3|Es-tu celui qui doit venir, ou devons-nous en attendre un autre ?}
+  > Jean-Baptiste est toujours en prison, pour avoir reproché à un fils d'Hérode, qui gouverne la Galilée, d'avoir pris la femme de son frère. Il n'en sortira pas : cet homme le fera décapiter. Jean avait annoncé quelqu'un qui viendrait faire le tri, comme on sépare le blé de la paille, et brûler la paille au feu. Or il entend parler d'un homme qui guérit, qui pardonne et qui mange avec des pécheurs. Il lui envoie demander : {Matthieu 11:3|Es-tu celui qui doit venir, ou devons-nous en attendre un autre ?}
 - **Source** : Matthieu 14:3-12 ; cours 18/02, ligne 692, et 18/07, lignes 979-982 (Hérode Antipas, fils d'Hérode le Grand, gouverne la Galilée). La suite est dite dès la leçon 9, pour ne pas couper le récit sur Pierre dans la leçon 11.
 
 ## Fils légers, réparés
@@ -33,7 +33,7 @@ Un réel, six légers, tous réparés. Sources : cours 18 (`cours/18/*.txt`) et 
 - **Avant** (ligne 1069) :
   > Les grands prêtres et les chefs du peuple viennent lui demander de quel droit il agit ainsi. Il leur répond par trois paraboles.
 - **Après** (ligne 1069) :
-  > Les grands prêtres et les chefs du peuple viennent lui demander de quel droit il agit ainsi. Jésus leur pose à son tour une question : le baptême de Jean venait-il de Dieu ou des hommes ? Ils n'osent pas se prononcer. Il ne leur dira donc pas d'où vient son autorité, mais il leur raconte trois paraboles.
+  > Les grands prêtres et les chefs du peuple viennent lui demander de quel droit il agit ainsi. Jésus leur répond par une question : le baptême de Jean venait-il de Dieu ou des hommes ? Ils n'osent pas se prononcer. Il ne leur dira donc pas d'où vient son autorité, mais il leur raconte trois paraboles.
 - **Source** : Matthieu 21:23-27 ; cours 18/03, ligne 1706.
 
 ### 4. Les sept « Malheur à vous »
@@ -77,7 +77,7 @@ Un réel, six légers, tous réparés. Sources : cours 18 (`cours/18/*.txt`) et 
 - **Avant** (ligne 1461) :
   > Arrêtons-nous sur les paroles du baptême, que l'Église prononce encore sur chaque nouveau chrétien. Être baptisé « au nom » de quelqu'un, c'est lui être consacré et lui appartenir. Le baptisé entre dans la vie du Père, du Fils et de l'Esprit, qui s'étaient manifestés ensemble au Jourdain. Remarquez que « nom » est au singulier. Les trois sont nommés chacun, et ils n'ont qu'un nom, parce qu'il y a un seul Dieu.
 - **Après** (ligne 1461) :
-  > Arrêtons-nous sur les paroles du baptême, que l'Église prononce encore sur chaque nouveau chrétien. Être baptisé « au nom » de quelqu'un, c'est lui être consacré et lui appartenir. Le baptisé entre dans la vie du Père, du Fils et de l'Esprit, qui s'étaient manifestés ensemble au Jourdain. C'est le baptême « dans l'Esprit Saint » que Jean y annonçait. Remarquez que « nom » est au singulier. Les trois sont nommés chacun, et ils n'ont qu'un nom, parce qu'il y a un seul Dieu.
+  > Arrêtons-nous sur les paroles du baptême, que l'Église prononce encore sur chaque nouveau chrétien. Être baptisé « au nom » de quelqu'un, c'est lui être consacré et lui appartenir. Le baptisé entre dans la vie du Père, du Fils et de l'Esprit, qui s'étaient manifestés ensemble au Jourdain. C'est le baptême « dans l'Esprit Saint » que Jean avait annoncé. Remarquez que « nom » est au singulier. Les trois sont nommés chacun, et ils n'ont qu'un nom, parce qu'il y a un seul Dieu.
 - **Source** : Matthieu 3:11 et 28:19 ; cours 18/03, lignes 749 et 814.
 
 ## Fils légers laissés
@@ -91,3 +91,15 @@ Un réel, six légers, tous réparés. Sources : cours 18 (`cours/18/*.txt`) et 
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les sept réparations sont gardées, et chaque fait ajouté a été contrôlé dans la Chérubin (Matthieu 11:1 ; 14:3-10 ; 21:23-27 ; 27:26 ; 28:16) et dans le cours 18. Trois phrases ont été reprises ; les « après » ci-dessus donnent le texte final.
+
+- **La mort de Jean-Baptiste** : trois phrases ramenées à deux, « prison » n'y est plus dit deux fois, et la raison de l'emprisonnement suit aussitôt son annonce.
+- **« De quel droit agis-tu ? »** : « Jésus leur pose à son tour une question » devient « Jésus leur répond par une question ». Plus bas dans la même leçon, « À son tour, Jésus interroge » ouvre la question sur le fils de David, et garde ainsi sa force.
+- **Le baptême « dans l'Esprit Saint »** : « que Jean y annonçait » devient « que Jean avait annoncé », plus clair (l'annonce précède la venue de Jésus au Jourdain).
+
+L'initiation a été relue en entier en suivant ses annonces et ses questions : aucun autre fil réel. Les fils légers laissés restent laissés. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
+
+Aucune décision à prendre.
