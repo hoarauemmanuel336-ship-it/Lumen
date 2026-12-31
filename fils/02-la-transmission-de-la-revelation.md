@@ -1,6 +1,6 @@
 # Fils laissés ouverts : 02, la transmission de la Révélation
 
-RÉELS : 4 réparés. LÉGERS : 9 réparés, 4 laissés. Aucune décision à demander à Emmanuel.
+RÉELS : 4 réparés. LÉGERS : 10 réparés, 4 laissés. Aucune décision à demander à Emmanuel.
 
 Lu en entier, lignes 1 à 1672.
 
@@ -33,7 +33,7 @@ Ce que le lecteur attend : en quoi Pierre va faiblir. Le reniement n'est racont�
 
 Avant : Le même soir, il annonce à Pierre qu'il va faiblir, et il ajoute : {Luc 22:32|j'ai prié pour toi, afin que ta foi ne défaille pas. Et toi, quand tu seras revenu, affermis tes frères.}
 
-Après : Le même soir, il sait que Pierre va faiblir, et que dans la nuit il niera trois fois le connaître. Il lui dit pourtant : {Luc 22:32|j'ai prié pour toi, afin que ta foi ne défaille pas. Et toi, quand tu seras revenu, affermis tes frères.}
+Après : Le même soir, il sait que Pierre va faiblir, et nier trois fois dans la nuit qu'il le connaît. Il lui dit pourtant : {Luc 22:32|j'ai prié pour toi, afin que ta foi ne défaille pas. Et toi, quand tu seras revenu, affermis tes frères.}
 
 Source : Chérubin, Luc 22:34 et 22:54-62.
 
@@ -42,7 +42,7 @@ Ce que le lecteur attend : le sort de Luther. On vient de lire que Jean Hus, à 
 
 Avant : De ce refus est née la Réforme protestante, un grand mouvement qui rompit avec l'Église catholique et d'où viennent les communautés protestantes.
 
-Après : L'empereur le met hors la loi, mais son prince le protège. De son refus est née la Réforme protestante, un grand mouvement qui rompit avec l'Église catholique et d'où viennent les communautés protestantes.
+Après : L'empereur le met hors la loi, mais le prince de son pays le protège. Du refus de Worms est née la Réforme protestante, un grand mouvement qui rompit avec l'Église catholique et d'où viennent les communautés protestantes.
 
 Source : cours/31/02.txt, l. 155, 626, 635 et 658.
 
@@ -51,11 +51,11 @@ Source : cours/31/02.txt, l. 155, 626, 635 et 658.
 ### 5. Leçon 1, « Une lettre à Corinthe » : la réponse à ceux qui nient la résurrection
 Ce que le lecteur attend : Paul « commence par » un rappel ; on attend ce qu'il en tire pour ceux qui ne croient plus que les morts ressusciteront.
 
-Avant : « Céphas » est l'autre nom de Pierre, le premier des Douze.
+Avant : Il leur écrit donc, et il commence par leur rappeler ce qu'il leur avait enseigné :
 
-Après : « Céphas » est l'autre nom de Pierre, le premier des Douze. Et voici où Paul veut en venir : si le Christ est ressuscité, on ne peut plus dire que les morts ne ressusciteront pas.
+Après : Il leur écrit donc que, si Jésus est ressuscité, les morts ressusciteront aussi. Et il commence par leur rappeler ce qu'il leur avait enseigné :
 
-Source : Chérubin, 1 Corinthiens 15:12-13.
+Source : Chérubin, 1 Corinthiens 15:12-13 et 15:20.
 
 ### 6. Leçon 3, « Corinthe, quarante ans plus tard » : l'accueil de la lettre de Clément
 Ce que le lecteur attend : ce que Corinthe a fait de la lettre. Les cours ne disent pas si les responsables furent rétablis, seulement que la lettre y était encore lue vers 170 ; la réparation s'arrête là.
@@ -89,7 +89,7 @@ La leçon 9 l'avait présenté face à Thomas ; rien ne le rappelait.
 
 Avant : Un franciscain y parvient, Jean Duns Scot, mort en 1308.
 
-Après : Un franciscain y parvient, Jean Duns Scot, mort en 1308, que nous avons déjà vu penser autrement que Thomas.
+Après : Un franciscain y parvient, Jean Duns Scot, mort en 1308, qui s'écartait déjà de Thomas sur la venue du Fils de Dieu.
 
 Source : leçon 9 de l'initiation.
 
@@ -127,9 +127,30 @@ Source : Chérubin, Actes 8:35-38.
 
 
 
+### 14. Leçon 19, « Sept questions » : Polycarpe, déjà rencontré (ajouté à la relecture)
+La leçon 4 l'avait présenté comme le vieillard qu'Irénée écoutait ; la leçon 19 racontait sa mort comme celle d'un inconnu.
+
+Avant : Vers 155, à Smyrne, le vieil évêque Polycarpe meurt sur un bûcher pour sa foi.
+
+Après : Vers 155, à Smyrne, le vieil évêque Polycarpe, le maître d'Irénée, meurt sur un bûcher pour sa foi.
+
+Source : leçon 4 de l'initiation ; cours/84/01.txt, l. 844.
+
 ## Fils légers laissés
 
 - Leçon 7, Pline écrit à l'empereur : on ne lit pas la réponse (ne pas rechercher les chrétiens, punir ceux que l'on dénonce : cours/06/09.txt, l. 844). La leçon regarde ce que Pline a vu ; la réponse en détournerait.
 - Leçon 15, Bérenger de Tours : on ne dit pas ce qu'il devient (Rome lui fait signer une formule : cours/05/05.txt, l. 35). Le paragraphe suit le mot, et l'homme n'y sert qu'à poser la question.
 - Leçon 16, les évêques ordonnés en 1988 : la suite n'est pas dite. Le passage ne retient que le jugement du pape sur l'idée de Tradition, et il est complet.
 - Leçon 18, l'Église d'Afrique à laquelle répond Augustin est celle des donatistes, nommés à la leçon 16. La phrase se comprend sans le nom.
+
+## Relecture
+
+Initiation relue en entier, chaque ajout contrôlé dans sa source ouverte (cours et Chérubin) : tous les faits ajoutés sont exacts. Corrections faites :
+
+- Leçon 1 : la réponse de Paul était glissée dans le paragraphe qui explique les mots, et séparait la citation de « Lisez maintenant ces lignes à voix haute ». Elle est maintenant dite avant la citation, là où naît l'attente, et en moins de mots.
+- Leçon 14 : dans « il niera trois fois le connaître », « il » pouvait désigner Jésus. Phrase resserrée.
+- Leçon 17 : « que nous avons déjà vu penser autrement » était lourd et ne disait pas sur quoi. Le rappel nomme maintenant le sujet du désaccord, celui de la leçon 9.
+- Leçon 22 : après « son prince le protège », « son refus » pouvait être celui du prince, et « son prince » n'était pas présenté.
+- Leçon 19 : Polycarpe relié à Irénée (fil 14).
+
+Les autres réparations restent telles quelles. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Les quatre fils légers laissés le restent, pour les raisons données. Aucune décision à demander.
