@@ -24,7 +24,7 @@ Gêne : légère.
 
 **Avant** : D'abord parce que l'Évangile ne dit pas cela. Dans le récit du dernier repas de Jésus, on apprend au passage un détail pratique : {Jean 13:29|Judas tenait la bourse}. Les disciples avaient donc une caisse commune, pour acheter de quoi manger et aider les pauvres. Ensuite à cause de ce qui s'ensuivrait. Si ne rien avoir du tout était la seule façon sainte de suivre Jésus, alors un paysan avec son champ, un artisan avec ses outils, une mère avec sa maison seraient en faute. En 1323, Jean XXII déclare hérétique celui qui affirme avec obstination que le Christ et les Apôtres n'ont rien possédé, même en commun, et qu'ils n'avaient aucun droit sur ce dont ils se servaient.
 
-**Après** : D'abord parce que l'Évangile ne dit pas cela. Dans le récit du dernier repas de Jésus, on apprend au passage un détail pratique : {Jean 13:29|Judas tenait la bourse}. Les disciples avaient donc une caisse commune, pour acheter de quoi manger et aider les pauvres. Ensuite à cause de ce qui s'ensuivrait. Si ne rien avoir du tout était la seule façon sainte de suivre Jésus, alors un paysan avec son champ, un artisan avec ses outils, une mère avec sa maison seraient en faute. En 1323, Jean XXII déclare hérétique celui qui affirme avec obstination que le Christ et les Apôtres n'ont rien possédé, même en commun, et qu'ils n'avaient aucun droit sur ce dont ils se servaient. Le chef des franciscains refuse de céder et s'enfuit ; presque tous les frères restent fidèles au pape et élisent un autre chef.
+**Après** : D'abord parce que l'Évangile ne dit pas cela. Dans le récit du dernier repas de Jésus, on apprend au passage un détail pratique : {Jean 13:29|Judas tenait la bourse}. Les disciples avaient donc une caisse commune, pour acheter de quoi manger et aider les pauvres. Ensuite à cause de ce qui s'ensuivrait. Si ne rien avoir du tout était la seule façon sainte de suivre Jésus, alors un paysan avec son champ, un artisan avec ses outils, une mère avec sa maison seraient en faute. En 1323, Jean XXII déclare hérétique celui qui affirme avec obstination que le Christ et les Apôtres n'ont rien possédé, même en commun, et qu'ils n'avaient aucun droit sur ce dont ils se servaient. Le chef des franciscains tient tête, puis s'enfuit en 1328 ; presque tous les frères restent fidèles au pape et élisent un autre chef.
 
 Source : cours 30/05.txt, ligne 587 (Michel de Césène).
 
@@ -48,7 +48,7 @@ Gêne : réelle.
 
 **Avant** : Il n'a pas fini, car l'opposant attend toujours. Thomas revient à ses objections. Il ne dit pas que le mal est une illusion. Il répond, avec saint Augustin, que Dieu ne permettrait aucun mal s'il n'était assez puissant et assez bon pour tirer du mal même un bien.
 
-**Après** : Il n'a pas fini, car l'opposant attend toujours. Thomas revient à ses objections. Il ne dit pas que le mal est une illusion. Il répond, avec saint Augustin, que Dieu ne permettrait aucun mal s'il n'était assez puissant et assez bon pour tirer du mal même un bien. À la seconde objection, il accorde que la nature et l'homme agissent vraiment. Mais ils changent et peuvent faillir, ils ne se suffisent donc pas : il faut une cause première, qui leur donne d'être et d'agir.
+**Après** : Il n'a pas fini, car l'opposant attend toujours. Thomas revient à ses objections. Il ne dit pas que le mal est une illusion. Il répond, avec saint Augustin, que Dieu ne permettrait aucun mal s'il n'était assez puissant et assez bon pour tirer du mal même un bien. À la seconde objection, il accorde que la nature et l'homme agissent vraiment. Mais ils ne se suffisent pas : ce qui change et peut faillir dépend d'une cause première, qui lui donne d'être et d'agir.
 
 Source : cours 09/02.txt, « La réponse à la nature qui se suffirait » (Somme de théologie I, q. 2, a. 3, réponse 2).
 
@@ -60,7 +60,7 @@ Gêne : légère.
 
 **Avant** : En 1210, une assemblée d'évêques tranche : personne ne lira à Paris, dans les cours, les livres d'Aristote sur la nature. En 1215, on ajoute à la liste celui où il parle de Dieu et de l'être, la <i>Métaphysique</i>. On dit souvent que l'Église a interdit Aristote. La réalité est plus étroite. Sa logique reste au programme, les théologiens continuent de lire le reste pour en discuter, et la règle ne vaut que pour Paris. À Oxford, on n'interdit rien.
 
-**Après** : En 1210, une assemblée d'évêques condamne les disciples d'Amaury, puis tranche pour Aristote : personne ne lira à Paris, dans les cours, les livres d'Aristote sur la nature. En 1215, on ajoute à la liste celui où il parle de Dieu et de l'être, la <i>Métaphysique</i>. On dit souvent que l'Église a interdit Aristote. La réalité est plus étroite. Sa logique reste au programme, les théologiens continuent de lire le reste pour en discuter, et la règle ne vaut que pour Paris. À Oxford, on n'interdit rien.
+**Après** : En 1210, une assemblée d'évêques condamne les disciples d'Amaury. Elle décide aussi que personne ne lira à Paris, dans les cours, les livres d'Aristote sur la nature. En 1215, on ajoute à la liste celui où il parle de Dieu et de l'être, la <i>Métaphysique</i>. On dit souvent que l'Église a interdit Aristote. La réalité est plus étroite. Sa logique reste au programme, les théologiens continuent de lire le reste pour en discuter, et la règle ne vaut que pour Paris. À Oxford, on n'interdit rien.
 
 Source : cours 30/06.txt, ligne 802.
 
@@ -72,7 +72,7 @@ Gêne : réelle.
 
 **Avant** : Tout le monde n'a pas la patience de Thomas. En 1277, trois ans après sa mort, le pape s'inquiète de ce qu'on enseigne à Paris et demande à l'évêque une enquête. L'évêque va beaucoup plus loin. En trois semaines, de sa propre autorité, il dresse une liste de deux cent dix-neuf phrases et les condamne en bloc.
 
-**Après** : Tout le monde n'a pas la patience de Thomas. En 1276, le juge chargé de poursuivre l'hérésie s'en prend à Siger, qui en appelle au pape et finira ses jours en Italie. On discute encore pour savoir s'il avait corrigé ses idées. En 1277, trois ans après la mort de Thomas, le pape s'inquiète de ce qu'on enseigne à Paris et demande à l'évêque une enquête. L'évêque va beaucoup plus loin. En trois semaines, de sa propre autorité, il dresse une liste de deux cent dix-neuf phrases et les condamne en bloc.
+**Après** : Tout le monde n'a pas la patience de Thomas. En 1276, le juge chargé de poursuivre l'hérésie s'en prend à Siger, qui en appelle au pape et finira ses jours en Italie ; certains pensent qu'il avait corrigé ses idées avant de mourir. En 1277, trois ans après la mort de Thomas, le pape s'inquiète de ce qu'on enseigne à Paris et demande à l'évêque une enquête. L'évêque va beaucoup plus loin. En trois semaines, de sa propre autorité, il dresse une liste de deux cent dix-neuf phrases et les condamne en bloc.
 
 Source : cours 30/06.txt, ligne 1093 (inquiété en 1276, appel au pape, mort à Orvieto vers 1284, débat sur une correction de ses positions).
 
@@ -84,7 +84,7 @@ Gêne : réelle.
 
 **Avant** : Puis un nouvel archevêque de Lyon leur ordonne de se taire. Valdès refuse. On rapporte qu'il répondit par les mots des Apôtres : {Actes 5:29|Il faut obéir à Dieu plutôt qu’aux hommes.} On chasse les vaudois de la ville, et ils se dispersent en prêchant. En 1184, le pape Lucius III les condamne, surtout pour avoir prêché sans mission.
 
-**Après** : Puis un nouvel archevêque de Lyon leur ordonne de se taire. Valdès refuse. On rapporte qu'il répondit par les mots des Apôtres : {Actes 5:29|Il faut obéir à Dieu plutôt qu’aux hommes.} On chasse les vaudois de la ville, et ils se dispersent en prêchant. En 1184, le pape Lucius III les condamne, surtout pour avoir prêché sans mission. Valdès meurt au début du siècle suivant, on ne sait ni où ni quand au juste.
+**Après** : Puis un nouvel archevêque de Lyon leur ordonne de se taire. Valdès refuse. On rapporte qu'il répondit par les mots des Apôtres : {Actes 5:29|Il faut obéir à Dieu plutôt qu’aux hommes.} On chasse les vaudois de la ville, et ils se dispersent en prêchant. Valdès mourra au début du siècle suivant, on ne sait pas où. Dès 1184, le pape Lucius III condamne les vaudois, surtout pour avoir prêché sans mission.
 
 Source : cours 30/07.txt, ligne 767.
 
@@ -108,7 +108,7 @@ Gêne : légère.
 
 **Avant** : Un autre représentant du pape, qui marche avec l'armée, Arnaud Amaury, abbé de Cîteaux, écrit à Rome qu'on a tué près de vingt mille personnes. Les historiens jugent le chiffre très exagéré et parlent de plusieurs milliers.
 
-**Après** : Un autre des trois envoyés que Diègue avait conseillés, le légat Arnaud Amaury, abbé de Cîteaux, marche avec l'armée. Il écrit à Rome qu'on a tué près de vingt mille personnes. Les historiens jugent le chiffre très exagéré et parlent de plusieurs milliers.
+**Après** : Un autre des trois envoyés de Montpellier, le légat Arnaud Amaury, abbé de Cîteaux, marche avec l'armée. Il écrit à Rome qu'on a tué près de vingt mille personnes. Les historiens jugent le chiffre très exagéré et parlent de plusieurs milliers.
 
 Source : cours 30/07.txt, lignes 430 et 498.
 
@@ -132,7 +132,7 @@ Gêne : réelle.
 
 **Avant** : Peu à peu, on ne sait plus très bien contre qui l'on se bat. En 1213, le roi d'Aragon, catholique irréprochable qui venait de vaincre les musulmans en Espagne, passe les Pyrénées pour défendre les seigneurs du Midi. Le pape avait lui-même reproché à Simon d'attaquer des terres où il n'y avait pas d'hérétiques. Simon bat le roi, qui est tué. Puis Toulouse se soulève, et Simon meurt à son tour sous ses murs, en 1218, frappé par une pierre. Son fils cède ses droits au roi de France. En 1229, la paix est signée, et le Languedoc est promis à la couronne.
 
-**Après** : Peu à peu, on ne sait plus très bien contre qui l'on se bat. En 1213, le roi d'Aragon, catholique irréprochable qui venait de vaincre les musulmans en Espagne, passe les Pyrénées pour défendre les seigneurs du Midi. Le pape avait lui-même reproché à Simon d'attaquer des terres où il n'y avait pas d'hérétiques. Simon bat le roi, qui est tué. En 1215, Raymond VI, toujours accusé d'avoir protégé les cathares, est déclaré déchu, et Simon reçoit les terres conquises. Puis Toulouse se soulève et rouvre ses portes à son comte, et Simon meurt à son tour sous ses murs, en 1218, frappé par une pierre. Son fils cède ses droits au roi de France. En 1229, la paix est signée, et le Languedoc est promis à la couronne.
+**Après** : Peu à peu, on ne sait plus très bien contre qui l'on se bat. En 1213, le roi d'Aragon, catholique irréprochable qui venait de vaincre les musulmans en Espagne, passe les Pyrénées pour défendre les seigneurs du Midi. Le pape avait lui-même reproché à Simon d'attaquer des terres où il n'y avait pas d'hérétiques. Simon bat le roi, qui est tué. En 1215, Raymond VI, toujours accusé d'avoir protégé les cathares, est déclaré déchu, et Simon reçoit les terres conquises. Puis Toulouse se soulève et rouvre ses portes à son comte. Simon meurt à son tour sous les murs de la ville, en 1218, frappé par une pierre. Son fils cède ses droits au roi de France. En 1229, la paix est signée, et le Languedoc est promis à la couronne.
 
 Source : cours 30/07.txt, lignes 551 et 552 ; cours 30/10.txt, ligne 333.
 
@@ -148,3 +148,19 @@ Source : cours 30/07.txt, lignes 551 et 552 ; cours 30/10.txt, ligne 333.
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les onze réparations ont été relues dans leur leçon et contrôlées dans les cours ; toutes restent. Les « après » ci-dessus donnent le texte définitif. Corrigé :
+
+- Leçon 8 (fil 2) : la fuite du chef des franciscains suivait 1323 sans date ; le cours la place en mai 1328 (30/05.txt, ligne 587). La question qui ouvre le paragraphe suivant disait « A-t-il condamné… », et « il » pouvait désigner ce chef. **Avant** : A-t-il condamné la pauvreté de François ? **Après** : Jean XXII a-t-il condamné la pauvreté de François ?
+- Leçon 11 (fil 4) : la réponse à la seconde objection tient en une phrase plus simple, au plus près de Thomas : ce qui change et peut faillir dépend d'une cause première (09/02.txt, lignes 855 à 859).
+- Leçon 12 (fil 5) : « tranche pour Aristote » se lisait « en sa faveur », le contraire du sens.
+- Leçon 13 (fil 6) : le cours ne dit pas que l'on discute de la correction de Siger ; il dit que certains la supposent, à propos de Dante (30/06.txt, ligne 1093). La phrase le dit ainsi.
+- Leçon 17 (fil 7) : la mort de Valdès passe avant la condamnation de 1184, pour que le paragraphe finisse sur « prêché sans mission », dont part la suite.
+- Leçon 19 (fil 9) : « les trois envoyés que Diègue avait conseillés » répétait la présentation de Pierre de Castelnau ; « de Montpellier » suffit.
+- Leçon 19 (fil 11) : phrase coupée en deux, et « ses murs » précisé.
+
+Annonces et questions suivies dans les vingt-neuf leçons : aucun fil réel oublié. Les fils légers laissés le restent. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
+
+Décision d'Emmanuel : aucune.
