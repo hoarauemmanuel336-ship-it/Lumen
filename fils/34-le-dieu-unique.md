@@ -1,6 +1,6 @@
 # 34 · Le Dieu unique : les fils laissés ouverts
 
-Trois réels, quatre légers, tous réparés. Sources : cours 34 (`cours/34/*.txt`) et la Chérubin. Contrôle passé (corps : 32 413 → 32 523 mots).
+Trois réels et trois légers réparés (relecture comprise). Sources : cours 34 (`cours/34/*.txt`) et la Chérubin. Contrôle passé (corps : 32 413 → 32 523 mots).
 
 ## Fils réels
 
@@ -11,7 +11,7 @@ Trois réels, quatre légers, tous réparés. Sources : cours 34 (`cours/34/*.tx
 - **Avant** (ligne 528) :
   > <p>Rien, et vous avez maintenant de quoi comprendre. Sanctifier le Nom de Dieu, c'est faire paraître aux yeux de tous la sainteté qu'il a toujours eue. Nous lui demandons de se faire connaître tel qu'il est, et de commencer par nous, qui portons son Nom.</p>
 - **Après** (ligne 528) :
-  > <p>Rien, et vous avez maintenant de quoi comprendre. Sanctifier le Nom de Dieu, c'est faire paraître aux yeux de tous la sainteté qu'il a toujours eue. Il l'avait promis aux exilés, par Ézéchiel. Leur retour au pays n'y a pas suffi, et l'Église voit la promesse s'accomplir dans le Christ : au baptême, il donne l'Esprit Saint et le cœur nouveau. Nous demandons donc à Dieu de se faire connaître tel qu'il est, et de commencer par nous, qui portons son Nom.</p>
+  > <p>Rien, et vous avez maintenant de quoi comprendre. Sanctifier le Nom de Dieu, c'est faire paraître aux yeux de tous la sainteté qu'il a toujours eue. Il l'avait promis aux exilés, et l'Église voit cette promesse s'accomplir dans le Christ : au baptême, il donne l'Esprit Saint et un cœur nouveau. Nous demandons à Dieu de se faire connaître tel qu'il est, et de commencer par nous, qui portons son Nom.</p>
 - **Source** : cours 34, 02.txt (leçon sur Ézéchiel 36, « Du prophète à l'Église ») : la promesse n'est pas pleinement accomplie par le retour de 538 ; l'Église la lit accomplie dans le Christ, par le don de l'Esprit et le baptême.
 
 ### Pierre après le coq
@@ -21,7 +21,7 @@ Trois réels, quatre légers, tous réparés. Sources : cours 34 (`cours/34/*.tx
 - **Avant** (ligne 1137) :
   > <p>Quant à Pierre, son histoire n'est pas finie avec le coq. Jésus savait qu'il le renierait. Il savait aussi qu'il reviendrait, et il l'a attendu.</p>
 - **Après** (ligne 1137) :
-  > <p>Quant à Pierre, son histoire n'est pas finie avec le coq. C'est à lui que Jésus, après la Résurrection, a demandé trois fois s'il l'aimait. Jésus savait qu'il le renierait. Il savait aussi qu'il reviendrait, et il l'a attendu.</p>
+  > <p>Quant à Pierre, son histoire n'est pas finie avec le coq. Après la Résurrection, Jésus lui a demandé trois fois s'il l'aimait, et Pierre a répondu oui. Jésus savait qu'il le renierait. Il savait aussi qu'il reviendrait, et il l'a attendu.</p>
 - **Source** : Jean 21:15-17 (Chérubin) ; cours 34, 09.txt (Jésus interroge Pierre après la Résurrection).
 
 ### Joseph, ses frères et leur père
@@ -35,16 +35,6 @@ Trois réels, quatre légers, tous réparés. Sources : cours 34 (`cours/34/*.tx
 - **Source** : Genèse 45:1-15 ; 46:6 et 29-30 ; 50:15-20 (Chérubin) ; cours 34, 07.txt et 08.txt (il sauve sa famille ; il parle quand ses frères craignent sa vengeance).
 
 ## Fils légers réparés
-
-### Le retour d'exil annoncé
-- **Où** : leçon 3 (« Hors moi, pas de Dieu »), partie « Le procès des dieux ».
-- **Ce que le lecteur attend** : La deuxième preuve repose sur une annonce tenue : le retour a-t-il eu lieu ? La réponse n'arrivait qu'à la leçon 5, en passant.
-- **Gêne** : légère.
-- **Avant** (ligne 173) :
-  > <p>La deuxième est l'histoire. Que ces dieux annoncent donc ce qui va arriver ! Ils se taisent. Le Seigneur, lui, avait prévenu son peuple, par ses prophètes, que ses infidélités le mèneraient à la ruine. La défaite n'est pas la preuve de sa faiblesse : elle accomplit ce qu'il avait dit. Et il annonce à présent le retour.</p>
-- **Après** (ligne 173) :
-  > <p>La deuxième est l'histoire. Que ces dieux annoncent donc ce qui va arriver ! Ils se taisent. Le Seigneur, lui, avait prévenu son peuple, par ses prophètes, que ses infidélités le mèneraient à la ruine. La défaite n'est pas la preuve de sa faiblesse : elle accomplit ce qu'il avait dit. Et il annonce à présent le retour, qui viendra lui aussi.</p>
-- **Source** : cours 34, 01.txt et 02.txt (édit de Cyrus, 538 : les exilés peuvent rentrer).
 
 ### Le retour de Jacob
 - **Où** : leçon 14 (« Où est Dieu ? »), carte « Présent à toute créature ».
@@ -73,10 +63,11 @@ Trois réels, quatre légers, tous réparés. Sources : cours 34 (`cours/34/*.tx
 - **Avant** (ligne 1873) :
   > <p>Il pouvait en parler. Il avait poursuivi les chrétiens et approuvé qu'on les mette à mort. Le Christ était mort pour lui, et lui le combattait encore. Il écrit plus tard qu'il vit dans la foi au Fils de Dieu, {Galates 2:20|qui m’a aimé et s’est livré lui-même pour moi.} « Pour nous » est devenu « pour moi ».</p>
 - **Après** (ligne 1873) :
-  > <p>Il pouvait en parler. Il avait poursuivi les chrétiens et approuvé qu'on les mette à mort. Le Christ était mort pour lui, et lui le combattait encore. Puis il a rencontré le Christ ressuscité, et il écrit désormais qu'il vit dans la foi au Fils de Dieu, {Galates 2:20|qui m’a aimé et s’est livré lui-même pour moi.} « Pour nous » est devenu « pour moi ».</p>
+  > <p>Il pouvait en parler. Il avait poursuivi les chrétiens et approuvé qu'on les mette à mort. Le Christ était mort pour lui, et lui le combattait encore. Puis il a rencontré le Christ ressuscité, et il écrit plus tard qu'il vit dans la foi au Fils de Dieu, {Galates 2:20|qui m’a aimé et s’est livré lui-même pour moi.} « Pour nous » est devenu « pour moi ».</p>
 - **Source** : cours 34, 01.txt (« il a rencontré le Christ ressuscité ») ; Galates 1:13-16 (Chérubin).
 
 ## Fils légers laissés
+- **Le retour d'exil annoncé** (leçon 3) : la suite est deux paragraphes plus bas, dans la même partie (« Peu après, en 539, le roi de Perse, Cyrus, s'empare de Babylone, et il laisse les exilés rentrer chez eux »). Le texte d'origine est rendu.
 - **Sodome** (leçon 16) : le sort de la ville n'est pas dit. L'exemple sert à montrer que Dieu ne juge pas sans connaître la cause, et il a rempli son rôle.
 - **Le père d'Osée** (leçon 27) : « Dieu n'a pas renoncé à son fils » reste sans récit de la suite. L'oracle annonce un retour (Osée 11:11), mais dire comment il s'accomplit pour le royaume du Nord ouvrirait un nouveau fil, que le cours ne traite pas.
 - **Lazare** (leçon 29), **Nicodème** (leçon 28), **l'homme qui court vers Jésus** (leçon 12) : cités en passant pour éclairer une idée ; un épilogue n'ajouterait rien.
@@ -84,3 +75,12 @@ Trois réels, quatre légers, tous réparés. Sources : cours 34 (`cours/34/*.tx
 
 ## Décisions d'Emmanuel
 Aucune.
+
+## Relecture
+Initiation relue en entier, chaque ajout contrôlé dans la Chérubin et les cours 34. Les « après » ci-dessus sont à jour.
+- **Retour d'exil (leçon 3)** : ajout retiré. « Qui viendra lui aussi » disait d'avance ce que la même partie raconte deux paragraphes plus loin, et la phrase courte qui fermait le paragraphe retrouve sa place.
+- **Cœur nouveau (leçon 8)** : raccourci. Le retour qui « n'a pas suffi » ouvrait une question que la leçon ne traite pas ; la promesse et son accomplissement dans le Christ, au baptême, suffisent. « Donc » retiré : la demande ne se déduisait pas de l'accomplissement.
+- **Pierre (leçon 17)** : phrase rendue plus directe, avec sa réponse (Jean 21:15-17), pour que le rappel ne laisse pas une question sans réponse à qui n'a pas la scène en tête.
+- **Paul (leçon 28)** : « désormais » remplacé par « plus tard », le mot du texte d'origine ; la lettre aux Galates ne suit pas aussitôt la rencontre.
+- **Joseph (leçon 18), Jacob (leçon 14), Isaïe (leçon 22)** : gardés tels quels, exacts (Genèse 45:1-4, 46:5-7, 50:15-20 ; 28:15, 33:4 et 18 ; Isaïe 6:8-9).
+- **Fils oubliés** : aucun. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
