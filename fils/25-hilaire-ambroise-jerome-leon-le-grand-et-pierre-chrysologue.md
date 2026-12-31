@@ -9,7 +9,7 @@
 <p>La menace se précise. En janvier 386, une loi autorise les homéens à se réunir et punit de mort celui qui s'y opposerait. Tout le monde comprend qu'elle vise Ambroise. Puis la cour l'invite à venir débattre de la foi avec l'évêque homéen, devant des juges qu'elle aura choisis. Il refuse encore. Quand il s'agit de la foi, dit-il, ce sont les évêques qui jugent.</p>
 
 **Après**
-<p>La menace se précise. En janvier 386, une loi autorise les homéens à se réunir et punit de mort celui qui s'y opposerait. Tout le monde comprend qu'elle vise Ambroise. Puis la cour l'invite à venir débattre de la foi avec l'évêque homéen, qui a pris le nom d'Auxence, celui de l'ancien évêque de la ville, devant des juges qu'elle aura choisis. Il refuse encore. Quand il s'agit de la foi, dit-il, ce sont les évêques qui jugent.</p>
+<p>La menace se précise. En janvier 386, une loi autorise les homéens à se réunir et punit de mort celui qui s'y opposerait. Tout le monde comprend qu'elle vise Ambroise. Puis la cour l'invite à venir débattre de la foi avec l'évêque homéen, devant des juges qu'elle aura choisis. Cet évêque se fait appeler Auxence, comme celui dont Ambroise a pris la place. Ambroise refuse encore. Quand il s'agit de la foi, dit-il, ce sont les évêques qui jugent.</p>
 
 **Source** : cours/25/02.txt (la crise des basiliques) : l'évêque homéen Mercurinus « s'est installé à Milan sous le nom d'Auxence, celui de l'ancien évêque arien de la ville ».
 
@@ -24,12 +24,6 @@
 **Après**
 <p>L'homme le plus puissant du monde accepte. Il vient à l'église sans les insignes de son pouvoir, et il pleure son péché devant tout le peuple. Ambroise le réconcilie, et l'empereur peut de nouveau communier. Cinq ans plus tard, à ses funérailles, Ambroise dira qu'il a aimé cet homme, qui préférait celui qui le reprenait à celui qui le flattait.</p>
 
-**Avant**
-<corrige><p>À Callinicum, des chrétiens avaient brûlé une synagogue. L'empereur voulait punir les coupables et faire payer la reconstruction à l'évêque du lieu. Ambroise a refusé de célébrer la messe devant lui jusqu'à ce qu'il renonce : des incendiaires ont échappé à leur peine, et une communauté juive n'a pas reçu la réparation qui lui était due. Après Thessalonique, il a parlé pour des innocents massacrés sur l'ordre de l'empereur. Il lui a demandé ce qu'il aurait demandé à tout baptisé coupable de meurtre, et Théodose a pleuré son péché devant tous. La phrase regarde qui a gagné et oublie la cause. La liberté de l'Église lui est donnée pour annoncer la foi et servir la justice. Employée contre la justice, elle se trahit.</p></corrige>
-
-**Après**
-<corrige><p>À Callinicum, des chrétiens avaient brûlé une synagogue. L'empereur voulait punir les coupables et faire payer la reconstruction à l'évêque du lieu. Ambroise a refusé de célébrer la messe devant lui jusqu'à ce qu'il renonce : des incendiaires ont échappé à leur peine, et une communauté juive n'a pas reçu la réparation qui lui était due. Après Thessalonique, il a parlé pour des innocents massacrés sur l'ordre de l'empereur. Il lui a demandé ce qu'il aurait demandé à tout baptisé coupable de meurtre, et Théodose a pleuré son péché devant tous avant d'être réconcilié. La phrase regarde qui a gagné et oublie la cause. La liberté de l'Église lui est donnée pour annoncer la foi et servir la justice. Employée contre la justice, elle se trahit.</p></corrige>
-
 **Source** : cours/25/02.txt : l'empereur « est écarté de l'eucharistie et réconcilié après une pénitence publique » ; définition de la pénitence publique.
 
 ## Leçon 7, « Ambroise et Augustin »
@@ -41,7 +35,7 @@
 <p>Pendant l'été 386, Augustin se convertit. Dans la nuit de Pâques 387, à Milan, Ambroise le baptise, avec son fils et un ami. « Nous fûmes baptisés, écrit Augustin, et l'inquiétude de notre vie passée s'enfuit loin de nous. » Il deviendra à son tour évêque, et l'un des plus grands Pères de l'Église.</p>
 
 **Après**
-<p>Pendant l'été 386, dans un jardin de Milan, Augustin ouvre les lettres de saint Paul. Il en lit quelques lignes, ses derniers doutes tombent, et il se convertit. Dans la nuit de Pâques 387, à Milan, Ambroise le baptise, avec son fils et un ami. « Nous fûmes baptisés, écrit Augustin, et l'inquiétude de notre vie passée s'enfuit loin de nous. » Il deviendra à son tour évêque, et l'un des plus grands Pères de l'Église.</p>
+<p>Pendant l'été 386, dans un jardin de Milan, Augustin ouvre les lettres de saint Paul. Il en lit quelques lignes, ses derniers doutes tombent, et il se convertit. Dans la nuit de Pâques 387, Ambroise le baptise, avec son fils et un ami. « Nous fûmes baptisés, écrit Augustin, et l'inquiétude de notre vie passée s'enfuit loin de nous. » Il deviendra à son tour évêque, et l'un des plus grands Pères de l'Église.</p>
 
 **Source** : cours/25/02.txt (« dans un jardin de Milan, Augustin se convertit ») ; cours/26/01.txt, la scène du jardin (Romains 13:13-14 ; « toutes les ténèbres du doute se dissipèrent »).
 
@@ -73,7 +67,7 @@
 <p>Mais Rufin traduit un livre d'Origène et laisse entendre, dans la préface, que Jérôme pensait comme lui. Alors tout se défait. Les deux amis de jeunesse, tous deux moines, se répondent livre contre livre et s'accusent en public d'hérésie et de parjure. Augustin écrit à Jérôme sa tristesse : si de tels amis ont pu devenir ennemis, qui peut encore compter sur ses amitiés ? Même après la mort de Rufin, Jérôme parle durement de lui. Lui qui avait expliqué l'Évangile savait pourtant ce que le Christ demande : {Matthieu 5:24|va d’abord te réconcilier avec ton frère}.</p>
 
 **Après**
-<p>Mais Rufin traduit un livre d'Origène et laisse entendre, dans la préface, que Jérôme pensait comme lui. Alors tout se défait. Les deux amis de jeunesse, tous deux moines, se répondent livre contre livre et s'accusent en public d'hérésie et de parjure : Rufin lui rappelle la promesse faite en songe de ne plus lire les païens. Augustin écrit à Jérôme sa tristesse : si de tels amis ont pu devenir ennemis, qui peut encore compter sur ses amitiés ? Même après la mort de Rufin, Jérôme parle durement de lui. Lui qui avait expliqué l'Évangile savait pourtant ce que le Christ demande : {Matthieu 5:24|va d’abord te réconcilier avec ton frère}.</p>
+<p>Mais Rufin traduit un livre d'Origène et laisse entendre, dans la préface, que Jérôme pensait comme lui. Alors tout se défait. Les deux amis de jeunesse, tous deux moines, se répondent livre contre livre et s'accusent en public d'hérésie et de parjure. Rufin rappelle à Jérôme sa promesse, faite en songe, de ne plus lire d'auteurs païens. Augustin écrit à Jérôme sa tristesse : si de tels amis ont pu devenir ennemis, qui peut encore compter sur ses amitiés ? Même après la mort de Rufin, Jérôme parle durement de lui. Lui qui avait expliqué l'Évangile savait pourtant ce que le Christ demande : {Matthieu 5:24|va d’abord te réconcilier avec ton frère}.</p>
 
 **Source** : cours/25/03.txt : Rufin « l'accusera de parjure » ; Jérôme « répondra qu'on ne peut tenir pour un serment ce que l'on promet en rêve ».
 
@@ -92,7 +86,7 @@
 <p>Il quitte enfin le désert. On l'ordonne prêtre, et il demande à rester moine. À Constantinople, un grand évêque, Grégoire de Nazianze, lui fait découvrir Origène, le plus savant interprète de la Bible au siècle précédent.</p>
 
 **Après**
-<p>La réponse tarde, et il quitte le désert. À Antioche, il est ordonné prêtre par Paulin, celui des trois évêques que Rome soutient, et il demande à rester moine. À Constantinople, un grand évêque, Grégoire de Nazianze, lui fait découvrir Origène, le plus savant interprète de la Bible au siècle précédent.</p>
+<p>La réponse tarde, et ces querelles finissent par le chasser du désert. À Antioche, il est ordonné prêtre par Paulin, celui des trois évêques que Rome soutient, et il demande à rester moine. À Constantinople, un grand évêque, Grégoire de Nazianze, lui fait découvrir Origène, le plus savant interprète de la Bible au siècle précédent.</p>
 
 **Source** : cours/25/03.txt : il demande « avec quel évêque d'Antioche communier » ; « Damase ne répond pas tout de suite » ; Paulin est « soutenu par Rome et Alexandrie » et ordonne Jérôme.
 
@@ -105,7 +99,7 @@
 <p>Il lui raconte ce qui s'est passé dans une ville d'Afrique. On lisait à l'église, dans la nouvelle traduction, l'histoire du prophète Jonas. À un endroit, le peuple attendait un mot qu'il connaissait depuis toujours, et il en entendit un autre. Les gens protestèrent si fort que l'évêque dut reprendre l'ancienne version.</p>
 
 **Après**
-<p>Il lui raconte ce qui s'est passé dans une ville d'Afrique. On lisait à l'église, dans la nouvelle traduction, l'histoire du prophète Jonas. Une plante y donne de l'ombre au prophète. Le peuple attendait une courge, le mot qu'il connaissait depuis toujours, et il entendit « lierre ». Les gens protestèrent si fort que l'évêque dut reprendre l'ancienne version.</p>
+<p>Il lui raconte ce qui s'est passé dans une ville d'Afrique. On lisait à l'église, dans la nouvelle traduction, l'histoire du prophète Jonas. Une plante y donne de l'ombre au prophète. Le peuple attendait le mot « courge », qu'il connaissait depuis toujours, et il entendit « lierre ». Les gens protestèrent si fort que l'évêque dut reprendre l'ancienne version.</p>
 
 **Source** : cours/11/03.txt : « la plante qui abrite le prophète devenait un lierre au lieu d'une courge » (de même cours/11/08.txt, 12/08.txt et 17/19.txt).
 
@@ -118,13 +112,13 @@
 <p>Pendant un an, Léon n'obtient rien. Puis, en juillet 450, l'empereur meurt d'une chute de cheval. Sa sœur, Pulchérie, partage la foi de Léon. Elle épouse un officier, Marcien, qui devient empereur, et ils convoquent un nouveau concile.</p>
 
 **Après**
-<p>Pendant un an, Léon n'obtient rien. Puis, en juillet 450, l'empereur meurt d'une chute de cheval. Sa sœur, Pulchérie, partage la foi de Léon. Elle épouse un officier, Marcien, qui devient empereur. Le corps de Flavien est ramené dans sa ville et enseveli avec honneur, et un nouveau concile est convoqué.</p>
+<p>Pendant un an, Léon n'obtient rien. Puis, en juillet 450, l'empereur meurt d'une chute de cheval. Sa sœur, Pulchérie, partage la foi de Léon. Elle épouse un officier, Marcien, qui devient empereur. Le corps de Flavien est ramené dans sa ville et enseveli avec honneur. Puis Marcien convoque un nouveau concile.</p>
 
 **Avant**
 <p>Plusieurs centaines d'évêques, presque tous d'Orient, se réunissent à Chalcédoine, en face de Constantinople. Les envoyés du pape siègent au premier rang. Cette fois, on lit la lettre de Léon. À la fin, des voix s'élèvent dans l'assemblée, et les actes les ont gardées : « C'est la foi des Pères, c'est la foi des apôtres ! […] Pierre a parlé ainsi par Léon ! […] Cyrille a enseigné ainsi ! » Cyrille, mort quelques années plus tôt, avait été l'évêque d'Alexandrie et le grand adversaire de Nestorius.</p>
 
 **Après**
-<p>Plusieurs centaines d'évêques, presque tous d'Orient, se réunissent à Chalcédoine, en face de Constantinople. Les envoyés du pape siègent au premier rang. Dioscore est assis au milieu, en accusé. Il sera déposé, et le concile annulera ce qu'il avait fait décider à Éphèse, le retour d'Eutychès dans sa charge comme le reste. Cette fois, on lit la lettre de Léon. À la fin, des voix s'élèvent dans l'assemblée, et les actes les ont gardées : « C'est la foi des Pères, c'est la foi des apôtres ! […] Pierre a parlé ainsi par Léon ! […] Cyrille a enseigné ainsi ! » Cyrille, mort quelques années plus tôt, avait été l'évêque d'Alexandrie et le grand adversaire de Nestorius.</p>
+<p>Plusieurs centaines d'évêques, presque tous d'Orient, se réunissent à Chalcédoine, en face de Constantinople. Les envoyés du pape siègent au premier rang. Dioscore est assis au milieu, en accusé. Il sera déposé, et le concile annulera ce qu'il avait imposé à Éphèse. Cette fois, on lit la lettre de Léon. À la fin, des voix s'élèvent dans l'assemblée, et les actes les ont gardées : « C'est la foi des Pères, c'est la foi des apôtres ! […] Pierre a parlé ainsi par Léon ! […] Cyrille a enseigné ainsi ! » Cyrille, mort quelques années plus tôt, avait été l'évêque d'Alexandrie et le grand adversaire de Nestorius.</p>
 
 **Source** : cours/25/04.txt : le corps de Flavien « est ramené à Constantinople et enseveli avec honneur » ; à Chalcédoine, « Dioscore doit s'asseoir au milieu, en accusé », il « est déposé » le 13 octobre ; « le concile de Chalcédoine a cassé ces décisions ».
 
@@ -150,7 +144,7 @@
 <p>Près de Poitiers, un disciple l'attend. Martin est un ancien soldat, que l'Église connaîtra sous le nom de saint Martin de Tours. Avant l'exil, Hilaire avait voulu l'ordonner diacre, c'est-à-dire l'attacher au service de l'évêque et des pauvres. Martin s'en était jugé indigne. Vers 361, avec l'accord d'Hilaire, il fonde non loin de la ville une communauté de moines, ces chrétiens qui quittent tout pour prier. C'est le plus ancien monastère que l'on connaisse en Gaule, et la tradition le place à Ligugé.</p>
 
 **Après**
-<p>Près de Poitiers, un disciple l'attend. Martin est un ancien soldat, qui sera un jour évêque de Tours et que l'Église connaîtra sous le nom de saint Martin. Avant l'exil, Hilaire avait voulu l'ordonner diacre, c'est-à-dire l'attacher au service de l'évêque et des pauvres. Martin s'en était jugé indigne. Vers 361, avec l'accord d'Hilaire, il fonde non loin de la ville une communauté de moines, ces chrétiens qui quittent tout pour prier. C'est le plus ancien monastère que l'on connaisse en Gaule, et la tradition le place à Ligugé.</p>
+<p>Près de Poitiers, un disciple l'attend. Martin est un ancien soldat, que l'Église connaîtra sous le nom de saint Martin de Tours, la ville dont il sera un jour l'évêque. Avant l'exil, Hilaire avait voulu l'ordonner diacre, c'est-à-dire l'attacher au service de l'évêque et des pauvres. Martin s'en était jugé indigne. Vers 361, avec l'accord d'Hilaire, il fonde non loin de la ville une communauté de moines, ces chrétiens qui quittent tout pour prier. C'est le plus ancien monastère que l'on connaisse en Gaule, et la tradition le place à Ligugé.</p>
 
 **Source** : cours/25/01.txt : « Martin devient évêque de Tours en 371 ».
 
@@ -169,7 +163,7 @@
 <p>Un sacrement est un geste que l'Église a reçu du Christ, et par lequel Dieu agit : le baptême et l'eucharistie en sont deux.</p>
 
 **Après**
-<p>Un sacrement est un geste que l'Église a reçu du Christ, et par lequel Dieu agit : le baptême et l'eucharistie en sont deux. De tous les gestes qu'Ambroise explique, voici ces deux-là.</p>
+<p>Un sacrement est un geste que l'Église a reçu du Christ, et par lequel Dieu agit : le baptême et l'eucharistie en sont deux. Voici ce qu'Ambroise en dit.</p>
 
 **Source** : cours/25/02.txt : l'évêque touche les oreilles « en disant le mot araméen Ephphata, « ouvre-toi » ».
 
@@ -186,15 +180,43 @@
 
 **Source** : cours/25/04.txt : « Ceux qui se repentent sont admis à la pénitence après avoir condamné Mani et sa doctrine par écrit. »
 
+## Leçon 11, le maître juif qui vient la nuit (ajouté à la relecture)
+**Ce que le lecteur attend.** Pourquoi la nuit ?
+
+**Gêne** : légère.
+
+**Avant**
+<p>Il se fait aider par des maîtres juifs. L'un d'eux vient lui donner ses leçons la nuit.</p>
+
+**Après**
+<p>Il se fait aider par des maîtres juifs. L'un d'eux vient lui donner ses leçons la nuit, de peur d'être vu par les siens.</p>
+
+**Source** : cours/11/08.txt : Bar Anina « vient le voir la nuit, dit-il, de peur d'être vu par les siens ».
+
 ## Fils légers laissés
 - Leçon 1, le pape Libère, arrêté « parce qu'il a dit non » : il a fini par céder sous la contrainte (cours/24/01.txt). Le dire ouvrirait la question d'un pape qui signe, étrangère à la leçon.
 - Leçon 3, le livre contre Constance : la réaction de l'empereur n'est pas dite. Le cours dit la date discutée et le livre diffusé sans doute après sa mort ; la leçon n'y gagnerait rien.
 - Leçon 6, Valentinien II disparaît après le siège de 386 : simple décor, la suite tourne autour de Théodose.
 - Leçon 9, le père qui doit vendre un enfant : la scène s'arrête exprès sur le prix que l'on discute.
-- Leçon 11, le maître juif qui vient « la nuit » : les cours ne disent pas pourquoi.
 - Leçon 12, « une histoire absurde » racontée à Jésus : elle ne sert qu'à amener sa réponse.
 - Leçon 14, la querelle des deux chefs en Gaule et les captifs emmenés par les Vandales : les cours ne disent pas la suite.
 - Leçon 19, la réponse d'Eutychès à la lettre de Pierre : les cours n'en disent rien, et la leçon porte sur ce que Pierre a répondu.
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Les « avant / après » ci-dessus portent le texte final. Faits, dates et verset (1 Rois 21:19) contrôlés dans les cours 11, 24, 25 et 26 et dans la Chérubin.
+
+- Leçon 6, Auxence : l'incise coupait la phrase entre l'évêque et les juges. Elle devient une phrase à part.
+- Leçon 6, corrigé sur Théodose : « avant d'être réconcilié » retiré. La leçon le dit, et le corrigé n'en avait pas besoin.
+- Leçon 7 : « à Milan » était dit deux fois en trois phrases ; le second est retiré.
+- Leçon 4, Martin : « que l'Église connaîtra sous le nom de saint Martin » ne disait plus rien ; le nom « saint Martin de Tours » revient, avec sa raison.
+- Leçon 8 : la phrase qui annonce les deux sacrements est raccourcie.
+- Leçon 10, le désert : le cours dit que ce sont les tracasseries des moines qui chassent Jérôme, et non le silence du pape. Le texte le dit.
+- Leçon 11, Jonas : « attendait une courge, le mot » mêlait la plante et le mot.
+- Leçon 11, le maître juif : fil léger laissé parce que « les cours ne disent pas pourquoi » ; le cours 11 le dit. Refermé en quelques mots.
+- Leçon 13 : « lui » pouvait désigner l'un ou l'autre des deux amis ; Jérôme est nommé.
+- Leçon 16 : la phrase sur l'annulation des décisions d'Éphèse est allégée, et l'on redit qui convoque le concile, puisque l'ouverture de la leçon et un exercice s'appuient sur ce point.
+- Gardés tels quels : Élie devant Achab (l'histoire est au centre de la leçon, et le verset ferme le paragraphe), Athanase, le jardin de Milan, l'« ouvre-toi » du baptême, les manichéens repentis.
+- Relu en ne suivant que les annonces et les questions : aucun autre fil réel. Exercices, essentiels et mots clés s'accordent avec le texte.
