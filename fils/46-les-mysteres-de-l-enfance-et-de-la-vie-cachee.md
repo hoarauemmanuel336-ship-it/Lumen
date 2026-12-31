@@ -1,0 +1,64 @@
+# Fils laissés ouverts : 46, Les mystères de l'enfance et de la vie cachée
+
+Trois fils réels et trois légers, tous réparés dans `46-les-mysteres-de-l-enfance-et-de-la-vie-cachee.source.html`.
+
+## 1. Comment l'enfant reçoit le trône de David (gêne réelle)
+
+- **Où** : annonces dans les leçons 2 (« le trône de David », un règne sans fin), 7 (Michée : « celui qui doit gouverner Israël » ; Marie, devant la mangeoire, « attend de comprendre ») et 11 (« le roi des Juifs ») ; réparé dans la leçon 11, « L'or, l'encens et la myrrhe », par un paragraphe ajouté.
+- **Ce que le lecteur attend** : l'ange promet un trône et un règne sans fin, et le texte ne dit nulle part comment Jésus est devenu roi ni en quoi consiste ce règne.
+- **Avant** : <p>L'étrangeté de ces cadeaux a frappé très tôt les lecteurs. Au IIe siècle déjà, saint Irénée y voyait une façon de dire qui est l'enfant. On offre l'or à un roi, l'encens à Dieu, et la myrrhe à un homme qui devra mourir. On la retrouve en effet à la fin de l'Évangile. Au moment de crucifier Jésus, on lui tend du vin mêlé de myrrhe, et un ami en apporte pour l'ensevelir. Matthieu n'explique pas lui-même les présents. Mais ce que les Pères y ont lu, l'Église le croit du Christ : il est roi, il est Dieu, et il est un homme, qui mourra pour nous.</p>
+- **Après** : <p>L'étrangeté de ces cadeaux a frappé très tôt les lecteurs. Au IIe siècle déjà, saint Irénée y voyait une façon de dire qui est l'enfant. On offre l'or à un roi, l'encens à Dieu, et la myrrhe à un homme qui devra mourir. On la retrouve en effet à la fin de l'Évangile. Au moment de crucifier Jésus, on lui tend du vin mêlé de myrrhe, et un ami en apporte pour l'ensevelir. Matthieu n'explique pas lui-même les présents. Mais ce que les Pères y ont lu, l'Église le croit du Christ : il est roi, il est Dieu, et il est un homme, qui mourra pour nous.</p> <p>Roi, il ne le sera pas à la façon d'Hérode. Dans l'Évangile de Matthieu, le titre que lui donnaient les mages ne reparaît qu'à la fin, quand on le juge et qu'on le met à mort. Au-dessus de sa tête, sur la croix, on écrit : {Matthieu 27:37|Celui-ci est Jésus, le roi des Juifs.} Voilà comment il reçoit le trône de David, que l'ange avait promis à Marie pour son fils : il règne en donnant sa vie, et parce qu'il est ressuscité, son règne n'aura pas de fin.</p>
+- **Source** : `cours/46/05.txt`, lignes 138 à 140 (le titre ne reparaît que dans la Passion) et ligne 179 (« Le roi que les mages adorent est le roi qui règne par la croix ») ; `cours/46/01.txt`, ligne 757 (ressuscité, assis à la droite du Père) ; Matthieu 27:37 et Luc 1:32-33 (Chérubin).
+
+## 2. Le jugement que Jean avait annoncé (gêne réelle)
+
+- **Où** : annonces dans la leçon 4 (la hache, le feu, « il les jugera ») ; réparé dans la leçon 5, « La question de la prison », et dans le corrigé de « La foi dans l'épreuve ».
+- **Ce que le lecteur attend** : Jean annonce un jugement tout proche, et l'on apprend seulement qu'il « attendra » : le lecteur se demande jusqu'à quand, et si Jean s'est trompé.
+- **Avant** : <p>Jésus ne se fâche pas. Il dit aux envoyés : {Matthieu 11:4-5|Allez rapporter à Jean ce que vous entendez et voyez : les aveugles retrouvent la vue, les boiteux marchent, les lépreux sont purifiés, les sourds entendent, les morts ressuscitent, et la Bonne Nouvelle est annoncée aux pauvres.} Jean connaissait bien les prophètes. Il pouvait reconnaître dans ces mots ce qu'Isaïe avait promis pour le jour où Dieu viendrait. La réponse est donc oui. Mais celui qui devait venir commence par la miséricorde, et le jugement attendra.</p>
+- **Après** : <p>Jésus ne se fâche pas. Il dit aux envoyés : {Matthieu 11:4-5|Allez rapporter à Jean ce que vous entendez et voyez : les aveugles retrouvent la vue, les boiteux marchent, les lépreux sont purifiés, les sourds entendent, les morts ressuscitent, et la Bonne Nouvelle est annoncée aux pauvres.} Jean connaissait bien les prophètes. Il pouvait reconnaître dans ces mots ce qu'Isaïe avait promis pour le jour où Dieu viendrait. La réponse est donc oui. Mais celui qui devait venir commence par la miséricorde, et le jugement attendra le jour où il reviendra, à la fin des temps.</p>
+- **Avant** : <corrige><p>C'est aller trop vite. Beaucoup de Pères pensent qu'il interroge pour ses disciples. Même s'il traverse lui-même une épreuve, comme le pensent beaucoup de spécialistes aujourd'hui, il s'adresse à Jésus et attend de lui la réponse. On ne confie pas sa question à quelqu'un en qui l'on ne croit plus.</p><p>Jésus lui répond par ses œuvres : les aveugles voient, la Bonne Nouvelle est annoncée aux pauvres. C'est ce qu'Isaïe avait promis. Il est donc bien celui qui doit venir, mais il commence par guérir et pardonner, alors que Jean avait annoncé le jugement.</p></corrige>
+- **Après** : <corrige><p>C'est aller trop vite. Beaucoup de Pères pensent qu'il interroge pour ses disciples. Même s'il traverse lui-même une épreuve, comme le pensent beaucoup de spécialistes aujourd'hui, il s'adresse à Jésus et attend de lui la réponse. On ne confie pas sa question à quelqu'un en qui l'on ne croit plus.</p><p>Jésus lui répond par ses œuvres : les aveugles voient, la Bonne Nouvelle est annoncée aux pauvres. C'est ce qu'Isaïe avait promis. Il est donc bien celui qui doit venir, mais il commence par guérir et pardonner. Le jugement que Jean avait annoncé viendra plus tard.</p></corrige>
+- **Source** : `cours/46/02.txt`, lignes 726 et 764 (« Le jugement viendra ; le temps présent est celui de la miséricorde ») ; `cours/46/05.txt`, ligne 29 (« le retour glorieux du Christ à la fin des temps ») ; Matthieu 25:31-32 (Chérubin).
+
+## 3. La mort de Charles de Foucauld (gêne réelle)
+
+- **Où** : leçon 16, « Un homme qui a voulu vivre là ».
+- **Ce que le lecteur attend** : il soigne et reçoit les Touaregs, puis « il est tué » : on ne sait ni par qui ni dans quelles circonstances, et l'on pourrait croire que ce sont eux.
+- **Avant** : <p>Il revient au village et se fait domestique chez des religieuses. Il loge dans une cabane au fond de leur jardin, fait les courses, balaie, répare une porte, et prie de longues heures. Puis il comprend que Nazareth peut se vivre ailleurs. Devenu prêtre, il s'installe au Sahara, chez les Touaregs, un peuple musulman que presque aucun chrétien n'allait voir. Il apprend leur langue, il les soigne, il les reçoit. Toute notre existence, dit-il, « doit crier l'Évangile », et pour lui la bonté le crie mieux que les discours. Quand il est tué, en 1916, il n'a pas un seul disciple. Des communautés sont nées après lui, et l'Église l'a déclaré saint en 2022.</p>
+- **Après** : <p>Il revient au village et se fait domestique chez des religieuses. Il loge dans une cabane au fond de leur jardin, fait les courses, balaie, répare une porte, et prie de longues heures. Puis il comprend que Nazareth peut se vivre ailleurs. Devenu prêtre, il s'installe au Sahara, chez les Touaregs, un peuple musulman que presque aucun chrétien n'allait voir. Il apprend leur langue, il les soigne, il les reçoit. Toute notre existence, dit-il, « doit crier l'Évangile », et pour lui la bonté le crie mieux que les discours. En 1916, pendant la Première Guerre mondiale, une bande armée vient le prendre, et le jeune homme chargé de le garder le tue d'une balle. Il n'a pas alors un seul disciple. Des communautés sont nées après lui, et l'Église l'a déclaré saint en 2022.</p>
+- **Source** : `cours/46/08.txt`, ligne 884.
+
+## 4. Le berger promis (gêne légère)
+
+- **Où** : leçon 7, « Des hommes qui veillaient ».
+- **Ce que le lecteur attend** : les prophètes promettent un berger comme David, et rien ne dit que Jésus s'est donné ce nom.
+- **Avant** : <p>Près de là, des bergers passent la nuit dehors avec leurs troupeaux. C'est un métier rude, et ces hommes comptent peu. Mais sur ces mêmes collines, David avait gardé les brebis de son père, et les prophètes disaient que Dieu donnerait un jour à son peuple un berger comme lui.</p>
+- **Après** : <p>Près de là, des bergers passent la nuit dehors avec leurs troupeaux. C'est un métier rude, et ces hommes comptent peu. Mais sur ces mêmes collines, David avait gardé les brebis de son père, et les prophètes disaient que Dieu donnerait un jour à son peuple un berger comme lui. L'enfant qui vient de naître dira plus tard : {Jean 10:11|Je suis le bon pasteur}, c'est-à-dire le bon berger.</p>
+- **Source** : `cours/46/03.txt`, ligne 747 (« Jésus se dira lui-même “le bon pasteur” ») ; Jean 10:11 (Chérubin).
+
+## 5. Jésus apprend la mort de Jean (gêne légère)
+
+- **Où** : leçon 5, « Le festin ».
+- **Ce que le lecteur attend** : les disciples « vont l'annoncer à Jésus », et le texte passe à autre chose sans dire comment il reçoit la nouvelle.
+- **Avant** : <p>La jeune fille sort demander conseil à sa mère, qui répond : {Marc 6:24|La tête de Jean le Baptiste.} Elle revient en hâte et la réclame, tout de suite, sur un plat. Antipas est profondément attristé. Il sait que cet homme est innocent. Mais il a juré, ses invités le regardent, et il n'ose pas se dédire. Il envoie un garde à la prison. Les disciples de Jean viennent chercher le corps, le mettent au tombeau, et vont l'annoncer à Jésus.</p>
+- **Après** : <p>La jeune fille sort demander conseil à sa mère, qui répond : {Marc 6:24|La tête de Jean le Baptiste.} Elle revient en hâte et la réclame, tout de suite, sur un plat. Antipas est profondément attristé. Il sait que cet homme est innocent. Mais il a juré, ses invités le regardent, et il n'ose pas se dédire. Il envoie un garde à la prison. Les disciples de Jean viennent chercher le corps, le mettent au tombeau, et vont l'annoncer à Jésus, qui se retire à l'écart, vers un lieu désert.</p>
+- **Source** : Matthieu 14:12-13 (Chérubin).
+
+## 6. La trahison de Judas (gêne légère)
+
+- **Où** : leçon 13, « “Alors”, et non “pour que” ».
+- **Ce que le lecteur attend** : Judas n'est présenté nulle part dans l'initiation, et le lecteur débutant se demande de quelle trahison il s'agit.
+- **Avant** : <p>Or, quand il raconte le massacre des enfants, il change ses mots. Au lieu de « pour que s'accomplisse », il écrit : {Matthieu 2:17|Alors s’accomplit la parole dite par le prophète Jérémie}. Il dit à quel moment on entend de nouveau la plainte de Rachel. Il ne dit pas que ce crime était un but. Dans tout son livre, il ne reprendra cette tournure qu'une fois, pour la trahison de Judas, un autre crime. Il ne veut pas laisser croire que Dieu aurait fait mourir des enfants afin qu'un texte se réalise.</p>
+- **Après** : <p>Or, quand il raconte le massacre des enfants, il change ses mots. Au lieu de « pour que s'accomplisse », il écrit : {Matthieu 2:17|Alors s’accomplit la parole dite par le prophète Jérémie}. Il dit à quel moment on entend de nouveau la plainte de Rachel. Il ne dit pas que ce crime était un but. Dans tout son livre, il ne reprendra cette tournure qu'une fois, pour un autre crime, la trahison de Judas, le disciple qui livra Jésus contre trente pièces d'argent. Il ne veut pas laisser croire que Dieu aurait fait mourir des enfants afin qu'un texte se réalise.</p>
+- **Source** : `cours/46/07.txt`, ligne 343 ; Matthieu 26:14-15 (Chérubin).
+
+## Fils légers laissés
+
+- **Leçon 5, la réponse portée à Jean** : on ne sait pas comment Jean l'a reçue. L'Évangile et le cours se taisent, et la leçon conclut déjà sur la confiance de Jean.
+- **Leçon 5, ce que deviennent Antipas et Hérodiade** : le cours raconte la défaite d'Antipas et son exil, mais la scène a rempli son rôle avec la mort de Jean. L'ajouter détournerait du martyre.
+- **Leçon 8, « les grandes épreuves » de la fin de vie de Thérèse** : simple mention, qui montre que la petite voie vaut aussi dans la souffrance.
+- **Leçon 16, les voisins « stupéfaits » de Nazareth et l'homme qui demande si quelque chose de bon peut en sortir** : tous deux éclairent l'obscurité du village, et ils ont dit ce qu'ils avaient à dire.
+
+## Décision d'Emmanuel
+
+Aucune.
