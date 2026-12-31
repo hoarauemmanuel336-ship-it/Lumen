@@ -7,10 +7,10 @@ jobs:
     steps:
       - run: |
           S=https://lumenveritatis.net
-          for p in etude saints/therese-d-avila.html saints.html bible memoriser index.html heures.html; do
+          for p in etude; do
             c=$(curl -sSL -m 60 -w '%{http_code}' -o p.html $S/$p); : > tout.txt
             for u in $(grep -oE '(src|href)="/[^"]+\.(js|css)[^"]*"' p.html | cut -d'"' -f2 | sort -u); do curl -sSL -m 30 "$S$u" >> tout.txt; done; cat p.html >> tout.txt
-            echo "PAGE $p $c taille=$(wc -c < p.html) approfondir=$(grep -c 'Approfondir' tout.txt) etini=$(grep -c 'et-ini' tout.txt) place=$(grep -c 'lv_saints_uid' tout.txt) centre=$(grep -c 'minmax(150px,1fr) minmax(0,680px)' tout.txt) footer=$(grep -c '<footer' p.html) verset=$(grep -c 'saïe' p.html)"
+            echo "PAGE $p $c taille=$(wc -c < p.html) chevron=$(grep -c 'et-ini-v' tout.txt) bouton=$(grep -c 'et-ini-b' tout.txt) etini=$(grep -c 'et-ini' tout.txt) place=$(grep -c 'lv_saints_uid' tout.txt) centre=$(grep -c 'minmax(150px,1fr) minmax(0,680px)' tout.txt) footer=$(grep -c '<footer' p.html) verset=$(grep -c 'saïe' p.html)"
           done
           curl -sSL -m 60 $S/donnees-etude.json | python3 -c "import json,sys;d=json.load(sys.stdin);P=[p for b in d['diagrammes']['blocs'] for t in b['themes'] for p in t['paires']];print('DONNEES',len(P),sum(1 for p in P if p.get('cours')))"
           curl -sSL -m 60 $S/nouveautes.html | grep -c 'passent dans l’onglet' | sed 's/^/NOUV /'
