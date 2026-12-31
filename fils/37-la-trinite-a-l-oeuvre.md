@@ -47,3 +47,11 @@ Les trois réparations comblent bien l'attente et restent ; les sources indiqué
 - **Leçon 8, les ariens** : gardé tel quel, la phrase redit elle-même ce qu'ils enseignaient.
 
 L'initiation relue en entier par ses annonces et ses questions (questions d'ouverture, images reprises en fin de leçon, la tante, le menuisier, les deux questions de l'introduction, les trois craintes) : aucun autre fil réel. Les quatre fils légers laissés peuvent le rester. Exercices, corrigés, essentiels, mots clés et bilan s'accordent avec le texte réparé. Aucune décision à prendre.
+
+## Humaniser
+
+Changements passés par humaniser : 1 phrase retouchée.
+
+- **Avant** : « Ses partisans, les ariens, ne cédèrent pas. »
+  **Après** : « Les partisans d'Arius, les ariens, ne cédèrent pas. »
+  (depuis l'ajout sur Nicée, « ses » était loin d'Arius)

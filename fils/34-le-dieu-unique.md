@@ -84,3 +84,7 @@ Initiation relue en entier, chaque ajout contrôlé dans la Chérubin et les cou
 - **Paul (leçon 28)** : « désormais » remplacé par « plus tard », le mot du texte d'origine ; la lettre aux Galates ne suit pas aussitôt la rencontre.
 - **Joseph (leçon 18), Jacob (leçon 14), Isaïe (leçon 22)** : gardés tels quels, exacts (Genèse 45:1-4, 46:5-7, 50:15-20 ; 28:15, 33:4 et 18 ; Isaïe 6:8-9).
 - **Fils oubliés** : aucun. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Changements passés par humaniser : 0 phrase retouchée.

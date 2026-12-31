@@ -102,3 +102,58 @@ Versets ajoutés ou invoqués contrôlés dans la Chérubin (Daniel 2:24, 7:24, 
 - **Leçon 16, la fin d'Antiochus** : « La vérité du chapitre 11 n'est donc pas… : c'est que… » tranchait au nom de l'Église et opposait pour l'effet. La phrase dit maintenant que la vérité du chapitre ne dépend pas du lieu de la mort, et rappelle l'annonce que le cours retient, la chute du tyran (17/09, leçon 2).
 - **Gardés tels quels** : le rappel de Daniel au second juge, les dix rois, les vases rendus, la mère des sept frères.
 - **Fils oubliés** : aucun trouvé en suivant les annonces et les questions des dix-huit leçons et du bilan. Exercices, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+Texte entier passé par la skill ; 26 phrases retouchées.
+- **Avant** : « La limite passe donc là. Daniel peut recevoir de Babylone tout ce qui ne le sépare pas de Dieu, et il ne peut rien en recevoir qui l'en sépare. »
+  **Après** : « La limite passe donc là : Daniel peut recevoir de Babylone tout ce qui ne le sépare pas de Dieu, et rien de ce qui l'en sépare. »
+- **Avant** : « un souffle suffit à la chasser. Voilà ce que devient le colosse. »
+  **Après** : « un souffle suffit à la chasser. »
+- **Avant** : « Nabuchodonosor vient d'entendre que son empire passera. Il pourrait faire tuer Daniel. Il tombe la face contre terre : »
+  **Après** : « Nabuchodonosor vient d'entendre que son empire passera, et il tombe la face contre terre : »
+- **Avant** : « Il aurait pu garder l'honneur pour lui. Le roi, lui, apprend au même moment que »
+  **Après** : « Le roi apprend au même moment que »
+- **Avant** : « Écoutez leur réponse en entier : »
+  **Après** : « Voici leur réponse en entier : »
+- **Avant** : « quand le four chauffait et que personne n'en savait la fin. »
+  **Après** : « quand le four chauffait et que personne ne savait comment cela finirait. »
+- **Avant** : « Le chant, lui, revient le dimanche »
+  **Après** : « Le chant revient le dimanche »
+- **Avant** : « a brûlé le Temple et déporté son peuple. Il pourrait se réjouir, et il dit : »
+  **Après** : « a brûlé le Temple et déporté son peuple. Daniel pourrait se réjouir, et il dit : »
+- **Avant** : « « Alors que tu savais tout cela » : le reproche est là. Balthazar n'a pas l'excuse de l'ignorance. »
+  **Après** : « « Alors que tu savais tout cela » : Balthazar n'a pas l'excuse de l'ignorance. »
+- **Avant** : « Une différence demeure. Daniel a échappé à la mort. Jésus est mort, et il s'est relevé. »
+  **Après** : « Une différence demeure : Daniel a échappé à la mort, tandis que Jésus est mort et s'est relevé. »
+- **Avant** : « On ne juge pas quelqu'un sur le rang de son accusateur, mais sur des faits examinés. »
+  **Après** : « On juge quelqu'un sur des faits examinés, quel que soit le rang de son accusateur. »
+- **Avant** : « Vous voyez pourquoi ces histoires comptaient tant pour les persécutés. On leur »
+  **Après** : « Vous voyez pourquoi ces histoires comptaient tant pour les persécutés : elles parlaient d'eux. On leur »
+- **Avant** : « et ses jours étaient comptés. Raconter Babylone, c'était parler d'eux. »
+  **Après** : « et ses jours étaient comptés. »
+- **Avant** : « et ici tout est calme. Personne ne se bat. Dieu s'assied. »
+  **Après** : « et ici tout est calme. Dieu s'assied. »
+- **Avant** : « tout ce que l'on dirait d'un homme. Il vient avec les nuées. »
+  **Après** : « tout ce que l'on dirait d'un homme : il vient avec les nuées. »
+- **Avant** : « Reste le plus important. Qui est celui qui vient avec les nuées ? »
+  **Après** : « Reste la question la plus importante : qui est celui qui vient avec les nuées ? »
+- **Avant** : « Ceux qui souffrent injustement ne demandent pas toujours pourquoi. Ils demandent souvent combien de temps encore. »
+  **Après** : « Ceux qui souffrent injustement demandent souvent combien de temps cela va encore durer. »
+- **Avant** : « Il n'a rien à faire valoir, aucun mérite à présenter. Il compte seulement sur la tendresse de Dieu. »
+  **Après** : « Il n'a aucun mérite à faire valoir, et il compte seulement sur la tendresse de Dieu. »
+- **Avant** : « Mais que l'on regarde de nouveau la promesse. »
+  **Après** : « Mais regardez de nouveau la promesse. »
+- **Avant** : « et il entend ce que nous croyons perdu. »
+  **Après** : « et il entend les prières que nous croyons perdues. »
+- **Avant** : « L'attente n'était donc pas du vide. »
+  **Après** : « L'attente n'était donc pas vide. »
+- **Avant** : « On peut suivre la lumière qui monte. »
+  **Après** : « On peut en suivre les étapes dans la Bible. »
+- **Avant** : « Ce que l'Église enseigne porte sur autre chose. Ce livre »
+  **Après** : « Ce que l'Église enseigne porte sur autre chose, et elle l'a dit au concile Vatican II, une assemblée des évêques du monde entier. Ce livre »
+- **Avant** : « (concile Vatican II, <i>Dei Verbum</i>, n. 11 et 12). Un concile est une assemblée des évêques du monde entier. Au chapitre 11 »
+  **Après** : « (<i>Dei Verbum</i>, n. 11 et 12). Au chapitre 11 »
+- **Avant** : « Revenons une dernière fois à la vision des bêtes. Daniel a vu la petite corne »
+  **Après** : « Dans la vision des bêtes, Daniel a vu la petite corne »
+- **Avant** : « Il est commencé et n'est pas achevé, et l'on y règne en servant. »
+  **Après** : « Il est commencé sans être achevé, et l'on y règne en servant. »

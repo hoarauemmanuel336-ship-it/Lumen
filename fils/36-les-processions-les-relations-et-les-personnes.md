@@ -56,3 +56,7 @@ Initiation relue en entier, sources ouvertes (cours 36/01, 03, 11 et 12, Chérub
 - **De Nicée à 381 (n° 4)** : gardé. « Encore plus d'un demi-siècle » se lisait mal ; « pendant un demi-siècle » est le mot du cours (36/01, ligne 604).
 - **David (n° 5)** : retiré. Le paragraphe le présente d'emblée comme « le grand roi d'Israël » et finit sur « la première place » : la suite était déjà dite, et la phrase d'origine est plus vive.
 - **Fils oubliés** : aucun. Les questions d'ouverture reçoivent toutes leur réponse, et la recherche inachevée d'Augustin (leçon 15) reprend à la leçon 16. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés par humaniser : 0 phrase retouchée.

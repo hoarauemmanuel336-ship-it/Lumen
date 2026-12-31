@@ -70,3 +70,7 @@ Les cinq fils sont confirmés, et chaque ajout a été contrôlé dans la Chéru
 - **4, le rêve des gerbes** : gardé tel quel (Genèse 42:6-9).
 
 L'initiation relue en entier sur ses annonces et ses questions n'a pas d'autre fil réel. Les fils légers laissés le restent. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés par humaniser : 0 phrase retouchée.

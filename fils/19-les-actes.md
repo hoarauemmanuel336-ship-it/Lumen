@@ -139,7 +139,7 @@ Sur le sens, une seule à signaler : « reçu des mêmes mains » (leçon 6, Sam
 - **Avant** : Luc ne dit pas que la violence soit bonne. Il montre que Dieu ne l'a pas laissée avoir le dernier mot.
   **Après** : La violence reste un mal, mais Luc montre que Dieu ne l'a pas laissée avoir le dernier mot.
 - **Avant** : celle qui repose sur les Douze. Le même Esprit, reçu des mêmes mains, fait des deux un seul peuple.
-  **Après** : celle qui repose sur les Douze, et les deux ne font plus qu'un seul peuple.
+  **Après** : celle qui repose sur les Douze, et les deux peuples n'en font plus qu'un.
 - **Avant** : Sa réponse dit une chose que l'Église n'a cessé de rappeler : l'Écriture
   **Après** : L'Église n'a cessé de le rappeler : l'Écriture
 - **Avant** : Il faut entendre ces mots dans la bouche d'un homme qui a déjà été empêché. À Jérusalem, la Loi
@@ -177,7 +177,7 @@ Sur le sens, une seule à signaler : « reçu des mêmes mains » (leçon 6, Sam
 - **Avant** : Ils étaient là, ils ont, dit Pierre chez Corneille,
   **Après** : Ils étaient là. Ils ont, comme le dit Pierre chez Corneille,
 - **Avant** : et des Juifs en ont souffert. Relisons.
-  **Après** : et des Juifs en ont souffert. Ce n'est pas ce que dit le livre.
+  **Après** : et des Juifs en ont souffert. Le livre dit autre chose.
 - **Avant** : la promesse faite à Israël s'élargit. Elle ne lui est pas retirée.
   **Après** : la promesse faite à Israël s'élargit, sans lui être retirée.
 - **Avant** : Ces quatre mots ont un visage dans les Actes.

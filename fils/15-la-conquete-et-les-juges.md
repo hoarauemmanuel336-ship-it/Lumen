@@ -89,3 +89,6 @@ Chaque ajout a été lu dans sa leçon et contrôlé dans la Chérubin et les co
 - **Leçon 11, Balaam** : ajout retiré, le texte d'origine est revenu. Le fait était exact (Deutéronome 23:6), mais il séparait l'hostilité de Moab de la conclusion qu'en tire la phrase suivante, et le lecteur s'en passait.
 
 Les « après » ci-dessus sont à jour.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.

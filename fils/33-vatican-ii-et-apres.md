@@ -98,3 +98,7 @@ Chaque fait ajouté a été relu dans les cours indiqués ; l'initiation a été
 - **Fils 3, 6 et 7** : gardés tels quels, conformes aux cours.
 - **Fil léger vu et laissé** : des évêques souhaitaient une condamnation du communisme (leçon 3), et le concile n'en dit rien. L'introduction annonce qu'il n'a condamné personne, et la leçon 10 dit quelle fut sa seule condamnation.
 - Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Changements passés par humaniser : 0 phrase retouchée.
