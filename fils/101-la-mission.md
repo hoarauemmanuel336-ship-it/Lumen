@@ -1,6 +1,6 @@
 # 101 · La mission : les fils laissés ouverts
 
-Cinq fils réels et sept légers, tous réparés dans `101-la-mission.source.html`. Sources : cours 101 et la Chérubin. Avant et après donnent le paragraphe entier. `verifier.py` passe (corps 26450 -> 26616 mots).
+Six fils réels et cinq légers, réparés dans `101-la-mission.source.html` (état après relecture). Sources : cours 101 et la Chérubin. Avant et après donnent le paragraphe entier. `verifier.py` passe.
 
 ## Fils réels
 
@@ -53,6 +53,16 @@ Cinq fils réels et sept légers, tous réparés dans `101-la-mission.source.htm
 - **Après** :
   > Des missionnaires reviennent l'année suivante, et ils trouvent une île qui a changé. Meitala et d'autres demandent le baptême. En deux ans environ, presque toute la population devient chrétienne. D'autres causes ont joué : une guerre et des troubles avaient ébranlé l'ordre ancien, celui du roi et de ses dieux. On ne peut pas mesurer la part de cette mort. Mais les habitants ont lu leur histoire dans une parole de Jésus : {Jean 12:24|si le grain de blé tombé en terre ne meurt pas, il demeure seul ; mais s’il meurt, il porte beaucoup de fruit.}
 - **Source** : cours 101/10.txt, partie « Le grain de blé » (la guerre et les troubles ont ébranlé l'ancien ordre). Le cours ne dit pas ce que devient Niuliki lui-même : rien n'est ajouté là-dessus.
+
+### 11. Le mot japonais pour « Dieu » (trouvé à la relecture)
+- **Leçon** : 16, « Ce que le Japon lui apprend ».
+- **Ce que le lecteur attend** : « Comment dit-on « Dieu » en japonais ? » Xavier abandonne le mauvais mot, et l'on ne savait pas lequel il prenait à la place.
+- **Gêne** : réelle.
+- **Avant** :
+  > En 1549, il débarque au Japon, un pays raffiné dont il admire la politesse et le goût de raisonner. Comment dit-on « Dieu » en japonais ? Un ami lui propose un mot, et Xavier se met à prêcher. L'accueil le surprend : les moines bouddhistes sont enchantés. Au bout de quelque temps, il découvre pourquoi. Le mot désigne un de leurs bouddhas. Ces moines croient que l'étranger annonce leur propre religion, et lui, depuis des mois, dit autre chose que ce qu'il pense. Il abandonne le mot aussitôt, et les moines cessent de lui sourire.
+- **Après** :
+  > En 1549, il débarque au Japon, un pays raffiné dont il admire la politesse et le goût de raisonner. Comment dit-on « Dieu » en japonais ? Un ami lui propose un mot, et Xavier se met à prêcher. L'accueil le surprend : les moines bouddhistes sont enchantés. Au bout de quelque temps, il découvre pourquoi. Le mot désigne un de leurs bouddhas. Ces moines croient que l'étranger annonce leur propre religion, et lui, depuis des mois, dit autre chose que ce qu'il pense. Il abandonne aussitôt le mot pour le latin <i>Deus</i>, et les moines cessent de lui sourire.
+- **Source** : cours 101/10.txt, ligne 448.
 
 ## Fils légers réparés
 
@@ -111,7 +121,25 @@ Cinq fils réels et sept légers, tous réparés dans `101-la-mission.source.htm
 - **Philéas Jaricot** (leçon 24) : il « veut devenir prêtre et partir en Chine », et l'on ne sait pas s'il est parti. Le cours 101 (04.txt, lignes 791 et 807) ne le dit pas non plus. Son rôle dans la leçon est de faire connaître à Pauline les besoins des missions, et il est rempli.
 - **L'homme riche** (leçon 9) : il s'en va tout triste, et l'Évangile s'arrête là. Le texte finit exprès sur son départ, qui est le sens de la leçon.
 - **La femme de quarante ans** (leçon 20) : personnage imaginé pour poser la question. La leçon répond à la question ; elle n'a pas à raconter la suite.
+- **L'homme délivré** (leçon 25) : on ne dit pas qu'il a obéi. L'exemple sert à dire « rentre chez toi », et « Vous êtes envoyé dans votre famille » doit suivre aussitôt.
+- **Nathanaël** (leçon 25) : le conseil est d'inviter sans discuter. « Viens, et vois » a tout dit et reste le dernier mot.
 
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Chaque ajout a été contrôlé dans le cours 101 (10.txt) et la Chérubin ; toute l'initiation a été relue en suivant ses annonces.
+
+- **1, troisième cercle** : raccourci. La fin rend sa force à l'image des chaînes ; « est ouvert » était inexact, puisque Paul prêchait déjà loin de la Judée.
+- **2, bandes du Brésil** : « ils les repoussent » était ambigu ; la phrase nomme la victoire et les bandes.
+- **3, Coroticus** : la remarque sur « ses écrits » coupait l'élan ; « On ne sait pas s'ils obéirent. » suffit.
+- **4, compagnon de Chanel** : son absence se dit au début de la phrase, et « Il avait trente-sept ans » redevient la fin.
+- **5, l'île après le meurtre** : la guerre était donnée une fois comme changement, puis annoncée de nouveau par « D'autres causes ont joué ». Elle est maintenant dite à cet endroit seulement.
+- **9, Comboni** : les maisons du Caire passent avant « L'idée paraissait folle… Elle est aujourd'hui une évidence », que l'ajout avait affaibli.
+- **10, Goa** : phrase trop longue, coupée en deux.
+- **L'homme délivré et Nathanaël** : ajouts retirés, des épilogues dont le lecteur se passait (voir les fils légers laissés).
+- **11, le mot « Dieu » au Japon** : fil oublié, réparé.
+- **6, 7 et 8** : gardés tels quels, justes et courts.
+- **Accord** : exercices, corrigés, essentiel et mots clés relus ; rien à y changer.
