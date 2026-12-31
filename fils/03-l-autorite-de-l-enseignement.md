@@ -1,13 +1,13 @@
 # Fils laissés ouverts : 03-l-autorite-de-l-enseignement
 
-Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils réels et 9 légers, tous réparés.** Exercices, corrigés, essentiel et mots clés relus : aucun ne contredit les ajouts.
+Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils réels et 10 légers réparés** (le dixième à la relecture). Exercices, corrigés, essentiel et mots clés relus : aucun ne contredit les ajouts.
 
 ## 1. L'affaire de Pierre et de Paul à Antioche — gêne réelle
 
-- **Leçon** : 3, « Le pape, successeur de Pierre », ligne 184.
+- **Leçon** : 3, « Le pape, successeur de Pierre », ligne 183.
 - **Ce que le lecteur attend** : Paul reprend Pierre devant tout le monde. On veut savoir ce que Pierre a répondu ; le récit s'arrête au reproche.
-- **Avant** : <p>Pierre n'avait enseigné aucune erreur. Il croyait que païens et Juifs étaient égaux dans le Christ ; il avait seulement cessé, par peur, de vivre comme il croyait. Paul avait raison de le reprendre, et Pierre n'en a pas perdu sa charge. On peut donc faire à un pape un reproche juste sans nier qu'il soit le pape.</p>
-- **Après** : <p>Pierre n'avait enseigné aucune erreur. Il croyait que païens et Juifs étaient égaux dans le Christ ; il avait seulement cessé, par peur, de vivre comme il croyait. Paul avait raison de le reprendre, et Pierre n'en a pas perdu sa charge. On peut donc faire à un pape un reproche juste sans nier qu'il soit le pape.</p>
+- **Avant** : <p>Un jour arrivent de Jérusalem des hommes attachés aux anciens usages. Pierre a peur de leur jugement. Il se met à l'écart et ne mange plus avec les chrétiens venus du paganisme. D'autres l'imitent. Ceux que l'on quitte ainsi pouvaient comprendre qu'ils étaient des chrétiens de second rang. Paul, qui est là, ne le supporte pas : {Galates 2:11|Mais quand Céphas vint à Antioche, je lui résistai en face, car il était dans son tort.} « Céphas » est le nom de Pierre en araméen, la langue qu'ils parlaient. Et Paul lui fait ce reproche devant toute l'assemblée.</p>
+- **Après** : <p>Un jour arrivent de Jérusalem des hommes attachés aux anciens usages. Pierre a peur de leur jugement. Il se met à l'écart et ne mange plus avec les chrétiens venus du paganisme. D'autres l'imitent. Ceux que l'on quitte ainsi pouvaient comprendre qu'ils étaient des chrétiens de second rang. Paul, qui est là, ne le supporte pas : {Galates 2:11|Mais quand Céphas vint à Antioche, je lui résistai en face, car il était dans son tort.} « Céphas » est le nom de Pierre en araméen, la langue qu'ils parlaient. Et Paul lui fait ce reproche devant toute l'assemblée. On ne sait pas comment l'affaire se termina, mais une lettre de la Bible qui porte le nom de Pierre parle plus tard de {2 Pierre 3:15|notre bien-aimé frère Paul}.</p>
 - **Source** : cours/19/02.txt, ligne 878 (« On ne sait pas comment se termina l'incident », puis 2 Pierre 3:15) ; Chérubin, Galates 2:11-21 et 2 Pierre 3:15
 
 ## 2. Döllinger après son excommunication — gêne réelle
@@ -87,7 +87,7 @@ Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils r�
 - **Leçon** : 18, « Quand le pape confirme », ligne 1198.
 - **Ce que le lecteur attend** : Rome « a fait étudier » la question ; on attend le résultat.
 - **Avant** : <p>La lettre parle des prêtres et des évêques. Elle ne règle pas la question d'un diaconat des femmes, que Rome a fait étudier à part. Les diacres sont ordonnés pour servir, sans être prêtres.</p>
-- **Après** : <p>La lettre parle des prêtres et des évêques. Elle ne règle pas la question d'un diaconat des femmes, que Rome a fait étudier à part. Les diacres sont ordonnés pour servir, sans être prêtres. Un rapport publié en 2025 écarte cette possibilité dans l'état actuel des recherches, sans donner son jugement pour définitif.</p>
+- **Après** : <p>La lettre parle des prêtres et des évêques. Elle ne règle pas la question d'un diaconat des femmes, que Rome a fait étudier à part. Les diacres sont ordonnés pour servir, sans être prêtres. Un rapport publié en 2025 écarte la possibilité d'ordonner des femmes diacres, dans l'état actuel des recherches, sans donner son jugement pour définitif.</p>
 - **Source** : cours/56/07.txt, partie « Les diaconesses » (rapport publié le 4 décembre 2025)
 
 ## 12. La contestation de 1968 — gêne légère
@@ -112,10 +112,31 @@ Lecture entière de la source (2274 lignes, 33 leçons et le bilan). **4 fils r�
 
 - Leçon 7, Arius lui-même après Nicée (rappelé d'exil, mort en 336) : la leçon parle du mot « consubstantiel », et l'exil suffit.
 - Leçon 14, la querelle d'argent entre Louis XIV et le pape : elle explique seulement pourquoi le roi réunit l'assemblée.
-- Leçon 24, les idées de Congar qui inquiétaient Rome : les dire demanderait un paragraphe, et la leçon porte sur sa manière d'attendre.
 - Leçon 25, le sort des signataires de 1968 (Charles Curran perdit en 1986 le droit d'enseigner la théologie catholique, cours/03/11.txt) : il faudrait présenter un homme de plus, et le retrait d'une permission est raconté plus loin avec Hans Küng.
 - Leçon 33, la « vieille hérésie » que l'assemblée de Pistoie croyait revoir dans les limbes (celle de Pélage) : la nommer demanderait de l'expliquer.
 
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les faits ajoutés sont vérifiés un à un dans les cours et dans la Chérubin ; aucun n'est faux. Corrigé (les « après » plus haut sont à jour) :
+
+- **Fil 1, Antioche** : la suite coupait le raisonnement (« n'en a pas perdu sa charge… On peut donc… »). Elle passe à la fin du récit, au paragraphe d'avant ; et l'on dit que la lettre est dans la Bible.
+- **Fil 3, Samuel** : David est nommé avant le verset, qui reste la fin du paragraphe et sa leçon. Le détail des brebis est retiré.
+- **Fil 6, Athanase** : les retours suivent les exils ; le soutien du pape a sa phrase.
+- **Fil 10, Louis XIV** : « renonça à l'imposer » au lieu de « à le faire enseigner », car le texte n'avait pas parlé d'un ordre d'enseigner (cours/03/05.txt, lignes 749 et 789).
+- **Fil 11, diaconat** : l'explication du mot « diacre » revient à côté du mot ; c'est le rapport qui date de 2025 (publié le 4 décembre, cours/56/07.txt, ligne 505).
+- **Fil 12, 1968** : « l'enseignement de l'encyclique », plus précis que « son enseignement ».
+- Fils 2, 4, 5, 7, 8, 9 et 13 : gardés tels quels.
+
+### 14. Les idées de Congar — gêne légère, réparé à la relecture
+
+- **Leçon** : 24, « Quand on n'arrive pas à dire oui », ligne 1589.
+- **Ce que le lecteur attend** : « certaines de ses idées inquiètent Rome » : lesquelles ? Quelques mots suffisent.
+- **Avant** : <p>Quelqu'un a vécu cette attente jusqu'au bout. Yves Congar était un dominicain français et un très grand théologien. En 1954, certaines de ses idées inquiètent Rome. On lui interdit d'enseigner, et on l'envoie loin de chez lui, à Jérusalem, puis en Angleterre. Il en souffre beaucoup, et son journal en garde la trace. Mais il obéit, il continue de travailler, et il ne cherche pas à dresser l'opinion contre l'Église.</p>
+- **Après** : <p>Quelqu'un a vécu cette attente jusqu'au bout. Yves Congar était un dominicain français et un très grand théologien. Ses livres, où il cherche comment réformer l'Église sans la déchirer, inquiètent Rome. En 1954, on lui interdit d'enseigner, et on l'envoie loin de chez lui, à Jérusalem, puis en Angleterre. Il en souffre beaucoup, et son journal en garde la trace. Mais il obéit, il continue de travailler, et il ne cherche pas à dresser l'opinion contre l'Église.</p>
+- **Source** : cours/33/06.txt, partie « Vraie et fausse réforme dans l'Église » ; cours/03/11.txt, ligne 595
+
+Exercices, corrigés, essentiel et mots clés relus en entier : aucun désaccord avec le texte réparé. Aucune décision demandée à Emmanuel.
