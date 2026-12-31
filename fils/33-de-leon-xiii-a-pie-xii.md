@@ -131,3 +131,23 @@ Chaque fait ajouté a été contrôlé dans le cours 33 ouvert. Cinq réparation
 - **Relu en entier pour ses annonces** : aucun fil réel oublié. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte. Contrôle et assemblage passés.
 
 Aucune décision nécessaire.
+
+## Humaniser
+
+Changements passés par humaniser : 4 phrases retouchées.
+
+- **Avant** : « Les deux pays signent un accord en décembre. »
+  **Après** : « Un accord est signé en décembre. »
+  (« deux » revenait dans trois phrases de suite)
+
+- **Avant** : « on lit la même prière dans les églises du monde entier. »
+  **Après** : « on lit la même prière dans toutes les églises du monde. »
+  (« monde entier » et « genre humain tout entier » se suivaient)
+
+- **Avant** : « Buonaiuti, excommunié lui aussi, ne se rétractera pas davantage. »
+  **Après** : « Buonaiuti, excommunié lui aussi, ne reviendra pas non plus sur ses positions. »
+  (« se rétracter » à une phrase d'écart)
+
+- **Avant** : « En octobre 1933, elle entre au carmel, »
+  **Après** : « En octobre 1933, Edith Stein entre au carmel, »
+  (après « L'encyclique », « elle » ne désignait plus clairement Edith Stein)

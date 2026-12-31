@@ -112,3 +112,10 @@ Initiation relue en entier sur ses annonces et ses questions ; versets et faits 
 - **Fils 4 et 5** : inchangés.
 
 Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases ou passages retouchés.
+- **Avant** : « C'est l'histoire de leurs descendants qu'il annonce là : Édom »
+  **Après** : « Il parle là de leurs descendants : Édom »
+- **Avant** : « Il les adopte, et Joseph reçoit ainsi, par ses deux fils, la double part de l'aîné. Puis il veut les bénir. »
+  **Après** : « Il les adopte, et Joseph reçoit ainsi, par eux, la double part de l'aîné. Puis Jacob veut les bénir. »

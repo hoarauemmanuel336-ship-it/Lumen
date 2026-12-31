@@ -119,3 +119,8 @@ Les sept réparations tiennent, et chaque fait a été contrôlé dans la Chéru
 - Fils 1, 4 et 6 : gardés tels quels.
 
 Contrôle et assemblage passés. Rien à décider.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase ou passage retouché.
+- **Avant** : « la paix que l'on attendait, car celle »
+  **Après** : « la paix que l'on attendait encore, car celle »

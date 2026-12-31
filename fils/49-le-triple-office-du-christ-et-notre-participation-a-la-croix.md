@@ -64,3 +64,8 @@ Initiation relue en entier, chaque ajout contrôlé dans les cours et dans la Ch
 - **Ozias (leçon 1)** : ajout retiré. Le lecteur s'en passait, et la parole des prêtres venait après la sortie du roi, alors qu'ils la disent avant (2 Chroniques 26:18-20).
 - **Job (leçon 13)** : raccourci. « Sans lui dire pourquoi il a souffert » répétait « ne l'explique pas ». « Répond » renoue avec la réponse annoncée sous le titre de la leçon. Vérifié : Job 38:1 et suivants, 42:7.
 - **Accord** : exercices, corrigés, essentiels et mots clés des leçons 1, 6, 7, 8, 11 et 13 disent la même chose que le texte ; rien à y changer.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « En 1854, Pie IX définit l'Immaculée Conception, après la réponse très favorable des évêques qu'il avait interrogés : dès »
+  **Après** : « En 1854, après la réponse très favorable des évêques qu'il avait interrogés, Pie IX définit l'Immaculée Conception : dès »

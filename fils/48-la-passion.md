@@ -98,3 +98,8 @@ L'initiation a été relue en entier. Les sept fils étaient bien ouverts, et le
 - Fil 7, la foule du Temple : une virgule en moins.
 
 Aucun autre fil réel. Deux fils légers restent, sans gêner la lecture : le message de la femme de Pilate (la sentence dit qu'il n'en a pas tenu compte), et les hommes qui ramassent des pierres (le récit continue, Jésus est vivant). Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Aucune décision à demander à Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Mais il espère aussi depuis longtemps voir Jésus faire un miracle »
+  **Après** : « Mais il espère depuis longtemps voir Jésus faire un miracle »

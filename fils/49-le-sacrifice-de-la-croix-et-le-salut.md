@@ -81,3 +81,6 @@ Rien.
 - **Gottschalk, leçon 16** : sa condamnation séparait « Il l'est trop » de la réponse des évêques et faisait attendre d'autres explications (qui l'a condamné ?). Retirée, texte d'origine rendu.
 - **Jansénius, leçon 16** : gardé, « depuis le péché » précisé en « depuis le péché originel », mot défini dans la leçon 2.
 - **Parcours entier** : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.

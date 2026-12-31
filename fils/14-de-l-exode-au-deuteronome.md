@@ -90,3 +90,8 @@ Initiation relue en entier, chaque ajout vérifié dans la Chérubin et dans les
 - **Transfiguration** : Élie est nommé (fil 7).
 - Exercices, corrigés, essentiels et mots clés touchés par ces points : rien à changer.
 - Les fils légers laissés le restent, pour les raisons données. Rien ne demande de décision.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase ou passage retouché.
+- **Avant** : « jusqu'au coucher du soleil. Josué remporte la victoire. »
+  **Après** : « jusqu'au coucher du soleil, et Josué remporte la victoire. »

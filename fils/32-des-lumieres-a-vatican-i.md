@@ -120,3 +120,15 @@ Chaque ajout a été contrôlé dans les cours 32/05 à 32/09 et 33/01 : tous le
 L'initiation a été relue en entier en suivant ses annonces et ses questions : aucun autre fil réel. Les exercices, les corrigés, l'essentiel, les mots clés et le bilan s'accordent avec le texte.
 
 La décision demandée sur la mort de Marc-Antoine Calas reste ouverte : les cours (32/05, 31/07, 10/12) n'en disent rien.
+
+## Humaniser
+
+Changements passés par humaniser : 2 phrases retouchées.
+
+- **Avant** : « Il répond, d'après une religieuse de leur couvent, absente le jour de l'arrestation, qu'il s'agit de leur attachement à leurs croyances. »
+  **Après** : « D'après une religieuse de leur couvent, absente le jour de l'arrestation, il répond qu'il s'agit de leur attachement à leurs croyances. »
+  (les deux incises coupaient « il répond » de ce qu'il répond)
+
+- **Avant** : « On expulse les jésuites, on arrête des évêques, et la paix ne viendra qu'en 1887, négociée avec Léon XIII. »
+  **Après** : « On expulse les jésuites, on arrête des évêques. La paix ne viendra qu'en 1887, négociée avec Léon XIII. »
+  (l'ajout au futur était accroché à deux faits au présent)
