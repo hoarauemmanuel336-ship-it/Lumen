@@ -1,6 +1,6 @@
 # 27 · De la communauté de Jérusalem aux martyrs : les fils laissés ouverts
 
-Cinq réels, six légers, tous réparés dans `27-de-la-communaute-de-jerusalem-aux-martyrs.source.html`. Sources : cours 27 (`cours/27/*.txt`, l'endroit est donné par le numéro du caractère).
+Cinq réels et cinq légers réparés, un sixième léger rendu à son texte d'origine à la relecture, dans `27-de-la-communaute-de-jerusalem-aux-martyrs.source.html`. Sources : cours 27 (`cours/27/*.txt`, l'endroit est donné par le numéro du caractère).
 
 ## Fils réels
 
@@ -9,15 +9,15 @@ Cinq réels, six légers, tous réparés dans `27-de-la-communaute-de-jerusalem-
 - **Ce que le lecteur attend** : ce que devient le bébé qu'elle allaite en prison et que son père porte au procès. La petite fille de Félicité, elle, est adoptée. La condamnation n'était pas dite non plus.
 - **Gêne** : réelle.
 - **Avant** : « On frappe le vieil homme à coups de verges parce qu'il insiste, et elle écrit qu'elle a senti le coup comme si on l'avait frappée elle-même. »
-- **Après** : « On frappe le vieil homme à coups de verges parce qu'il insiste, et elle écrit qu'elle a senti le coup comme si on l'avait frappée elle-même. On la condamne aux bêtes, avec ses compagnons. Son père ne veut plus lui rendre l'enfant, mais le petit ne réclame plus le sein, note-t-elle, et elle cesse de s'inquiéter pour lui. »
+- **Après** : « On frappe le vieil homme à coups de verges parce qu'il insiste, et elle écrit qu'elle a senti le coup comme si on l'avait frappée elle-même. » Puis, au début du paragraphe suivant : « On la condamne aux bêtes, avec ses compagnons. Son père refuse désormais de lui rendre l'enfant. Mais Dieu a voulu, écrit-elle, que le petit ne réclame plus le sein, et elle n'est plus inquiète pour lui. La veille des jeux, elle rêve qu'elle combat dans l'arène […] »
 - **Source** : cours 27/05, vers 118000 (partie « Perpétue, son père et son enfant »).
 
 ### 2. Dioclétien disparaît du récit
-- **Où** : leçon 21, partie « 311 : “qu'il y ait de nouveau des chrétiens” ».
+- **Où** : leçon 21, fin de la partie « 303 : les églises et les livres ».
 - **Ce que le lecteur attend** : Dioclétien lance la Grande Persécution, et huit ans après c'est Galère qui parle en empereur. Où est passé le premier ?
 - **Gêne** : réelle.
-- **Avant** : « Au printemps 311, Galère, celui qui avait tout voulu, est rongé par une maladie. Il va mourir. Le 30 avril, il fait afficher un édit. »
-- **Après** : « Dioclétien s'est retiré du pouvoir en 305. Galère, celui qui avait tout voulu, a continué sans lui. Au printemps 311, une maladie le ronge, et il va mourir. Le 30 avril, il fait afficher un édit. »
+- **Avant** : « En Orient, cela dure huit ans et davantage, avec une violence extrême. »
+- **Après** : « En Orient, Dioclétien se retire du pouvoir en 305, et Galère continue : cela dure huit ans et davantage, avec une violence extrême. »
 - **Source** : cours 27/04, 216155 et suivants.
 
 ### 3. De l'édit de Galère à l'Église libre
@@ -25,7 +25,7 @@ Cinq réels, six légers, tous réparés dans `27-de-la-communaute-de-jerusalem-
 - **Ce que le lecteur attend** : la persécution reprend en Orient « jusqu'en 313 », sans qu'on sache pourquoi elle cesse ; puis il lit que l'Église, au IVe siècle, « est libre », sans qu'on lui ait dit comment.
 - **Gêne** : réelle.
 - **Avant** (1) : « En Orient, un de ses collègues reprendra bientôt la persécution, jusqu'en 313. »
-- **Après** (1) : « En Orient, un de ses collègues reprendra bientôt la persécution, jusqu'à sa défaite, en 313. »
+- **Après** (1) : « En Orient, un de ses collègues reprendra bientôt la persécution, jusqu'à sa défaite devant un autre empereur, en 313. »
 - **Avant** (2) : « Au IVe siècle, l'Église est libre. De grandes églises s'élèvent à ces endroits, comme Saint-Pierre au Vatican, et l'autel se trouve au-dessus du corps. »
 - **Après** (2) : « Au IVe siècle, l'Église est libre : en 313, deux ans après l'édit de Galère, les empereurs Constantin et Licinius ont accordé à tous la liberté de culte. De grandes églises s'élèvent à ces endroits, comme Saint-Pierre au Vatican, et l'autel se trouve au-dessus du corps. »
 - **Source** : cours 27/04, 220378 à 221185.
@@ -35,7 +35,7 @@ Cinq réels, six légers, tous réparés dans `27-de-la-communaute-de-jerusalem-
 - **Ce que le lecteur attend** : si la lettre de Rome a été suivie, et si ces hommes ont repris leur charge.
 - **Gêne** : réelle.
 - **Avant** : « Corinthe reçoit la lettre. Mieux, elle la garde. Soixante-dix ans plus tard, son évêque écrit qu'on la lit encore à l'assemblée du dimanche. »
-- **Après** : « Corinthe accepte la lettre. On ne sait pas si les presbytres retrouvèrent leur charge, mais la ville garda le texte. Soixante-dix ans plus tard, son évêque écrit qu'on la lit encore à l'assemblée du dimanche. »
+- **Après** : « Corinthe accepte la lettre. On ne sait pas si les presbytres ont retrouvé leur charge. Mais soixante-dix ans plus tard, l'évêque de la ville écrit qu'on lit encore cette lettre à l'assemblée du dimanche. »
 - **Source** : cours 27/06, 79000 (« Corinthe accepte la lettre ») ; le cours se tait sur le sort des presbytres.
 
 ### 5. Les autres Apôtres
@@ -55,18 +55,18 @@ Cinq réels, six légers, tous réparés dans `27-de-la-communaute-de-jerusalem-
 - **Après** : « On les arrête pendant la messe, et la plupart mourront en prison ou sous la torture. Pourquoi les avoir reçus chez toi ? demande le juge à l'un d'eux. »
 - **Source** : cours 27/04, 214898.
 
-### 7. La lettre de Justin à l'empereur
+### 7. La lettre de Justin à l'empereur (réparation retirée à la relecture)
 - **Où** : leçon 17, partie « Au-dessus des bains ».
 - **Ce que le lecteur attend** : si l'écrit adressé à l'empereur a servi à quelque chose. Les cours ne disent pas que l'empereur ait répondu ; on relie seulement l'arrestation à cet écrit.
 - **Avant** : « Où cela se passe-t-il ? Quinze ans plus tard, Justin est arrêté, et le préfet de Rome lui pose justement la question. »
-- **Après** : « Où cela se passe-t-il ? Son écrit à l'empereur n'a pas protégé Justin : quinze ans plus tard, on l'arrête, et le préfet de Rome lui pose justement la question. »
+- **Après** : texte d'origine.
 - **Source** : cours 27/06, 164562 ; cours 27/03, 124400.
 
 ### 8. Le conseil de l'empereur Julien
 - **Où** : leçon 12, question d'ouverture, puis partie « Quand la maladie est venue ».
 - **Ce que le lecteur attend** : que la leçon revienne à l'empereur de la question d'ouverture ; elle ne le nommait plus.
 - **Avant** : « Or chaque Église nourrit ses veuves, ses orphelins, ses malades, ses prisonniers, et l'étranger de passage. »
-- **Après** : « Or chaque Église nourrit ses veuves, ses orphelins, ses malades, ses prisonniers, et l'étranger de passage. C'est cela que Julien, un jour, enviera aux chrétiens. »
+- **Après** : « Or chaque Église nourrit ses veuves, ses orphelins, ses malades, ses prisonniers, et l'étranger de passage. C'est cela que l'empereur Julien leur enviera. »
 - **Source** : cours 27/03, 184324 (« Julien envie leur charité »).
 
 ### 9. Le nouveau nom de Jérusalem
@@ -87,7 +87,7 @@ Cinq réels, six légers, tous réparés dans `27-de-la-communaute-de-jerusalem-
 - **Où** : leçon 26, partie « Ce que les évêques ont décidé ».
 - **Ce que le lecteur attend** : si cette nouvelle persécution est venue.
 - **Avant** : « L'année suivante, une nouvelle persécution menace. »
-- **Après** : « L'année suivante, une nouvelle persécution menace ; à Rome, Corneille mourra bientôt en exil. »
+- **Après** : « L'année suivante, une nouvelle persécution menace, celle où le pape Corneille mourra en exil. »
 - **Source** : cours 27/04, 157440 (Corneille exilé, mort en 253, sans nouvel édit général avant Valérien).
 
 
@@ -99,5 +99,21 @@ Cinq réels, six légers, tous réparés dans `27-de-la-communaute-de-jerusalem-
 - **Leçon 10, le naufrage de Paul** : cité en passant pour expliquer la mauvaise saison ; la suite du texte le montre vivant.
 - **Leçon 18, le prêtre qui détestait Calliste** : seule compte la prudence qu'il impose au lecteur.
 - **Leçon 20, le jeune notable de Lyon et les deux servantes de Pline** : le sort des prisonniers de Lyon est raconté à la leçon 24 ; Pline ne dit rien de plus des servantes.
+
+Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Les faits ajoutés ont été contrôlés dans les cours 27/01, 03, 04, 05 et 06, ouverts aux endroits indiqués : tous y sont. L'initiation entière a été relue sur ses annonces et ses questions : aucun autre fil réel. Les « avant / après » ci-dessus sont ceux du texte final.
+
+- **Perpétue (1)** : la suite passe au paragraphe suivant, et « comme si on l'avait frappée elle-même » referme de nouveau le sien. « Elle cesse de s'inquiéter » paraissait froid, parce qu'il manquait la raison qu'elle donne elle-même : la volonté de Dieu (cours 27/05, 118390).
+- **Dioclétien (2)** : son retrait se dit quand on compare les régions, à sa date. La partie « 311 » retrouve son début, « Au printemps 311, Galère, celui qui avait tout voulu, est rongé par une maladie. Il va mourir. »
+- **Galère et la suite (3)** : « sa défaite » faisait demander devant qui ; « devant un autre empereur » suffit (Licinius, cours 27/04, vers 220900), et son nom vient à la leçon 27 avec la liberté de culte.
+- **Corinthe (4)** : « garda le texte » et « la lit encore » disaient deux fois la même chose ; une seule phrase reste.
+- **Justin (7)** : retiré. La question « Où cela se passe-t-il ? » était coupée de sa réponse, et l'arrestation, quinze ans après l'écrit, dit déjà qu'il ne l'a pas protégé.
+- **Julien (8)** : « un jour » était vague, alors que la leçon s'ouvre sur l'année 362 ; phrase raccourcie, « l'empereur » rappelle qui il est.
+- **Corneille (11)** : sa mort en exil était posée à côté de la menace sans lien avec elle ; la phrase dit maintenant que c'est cette persécution-là (cours 27/04, 157440).
+- **Gardés tels quels** : les autres Apôtres (5), Abitinae (6), Aelia Capitolina (9), Pontien (10), l'édit de 313 à la leçon 27 (3).
+- **Accord** : exercices, corrigés, essentiel, mots clés et bilan disent la même chose que le texte réparé ; rien à y changer.
 
 Rien ne demande une décision d'Emmanuel.
