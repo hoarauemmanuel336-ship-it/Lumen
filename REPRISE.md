@@ -2,7 +2,14 @@
 
 À lire en entier par l'IA qui reprend, depuis n'importe quel compte Claude. Emmanuel lui dira par exemple : « reprends le travail sur les initiations, la branche travail/initiations du dépôt Lumen ».
 
-# À FAIRE MAINTENANT (depuis le 31 décembre 2026) : REFERMER LES FILS LAISSÉS OUVERTS
+# OÙ L'ON EN EST (31 décembre 2026, après-midi) : TOUT EST FAIT, IL NE RESTE QUE LE « DÉPOSE-LE » D'EMMANUEL
+Les 173 initiations sont cherchées, réparées, relues par un autre agent, passées par humaniser (chaque phrase ajoutée ou changée ; le texte entier des 27 de `fils/humfin/entieres.txt`), vérifiées, assemblées et mesurées à l'écran (8 014 pages, téléphone et ordinateur, sans débordement ni erreur). Rien n'est en ligne.
+**Attendent sa réponse** : son « dépose-le », et les points de `fils/A-DECIDER.md` (deux fils encore ouverts : la mort du fils Calas, l'évêque du Texas ; phrases prêtes).
+**À l'envoi** : (1) s'il accepte des phrases en plus, les poser, `verifier.py`, `assembler.py` ; (2) reprendre au coffre les initiations en ligne et vérifier qu'elles sont encore celles de 6628505 assemblé, sinon reporter le changement ; (3) vider `poses/cours` et `poses/diagrammes`, y copier `corr11/poses/cours/*` (3 cours ; à refaire sur un autre compte : `demander.sh fils "32 55 68"` puis `python3 corr11/corr11.py DOSSIER`) ; (4) appliquer `site-fils.patch` sur la branche locale `site-initiations`, remise d'abord sur `main` (guide des initiations et sommaire des cours, que la branche d'envoi doit porter) ; (5) suivre « Finir et mettre en ligne », étapes 6 à 8 ; `envois.json` est à jour (173 initiations, 3 cours, aucun diagramme). Aucun audio n'est touché. Les leçons gardent leurs numéros : les coches et la place de lecture restent.
+
+Ce qui suit est la consigne du travail, gardée comme mémoire.
+
+# LE TRAVAIL DU 31 DÉCEMBRE 2026 : REFERMER LES FILS LAISSÉS OUVERTS
 
 **Pourquoi.** Les 173 initiations récrites sont en ligne depuis le 30 décembre 2026 au soir. En lisant « La royauté », Emmanuel a remarqué qu'une mission est annoncée (Élie doit donner l'onction à deux rois) et que le lecteur n'apprend jamais la suite. Dix initiations de tous les genres ont été vérifiées : neuf portaient le défaut (20 fils gênants, 45 légers ; `fils/*.md`), en doctrine et en philosophie autant que dans les récits. Emmanuel a dit oui pour **chercher et corriger ces fils dans les 173, sans rien mettre en ligne**.
 

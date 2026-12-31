@@ -1,0 +1,56 @@
+diff --git a/documentation/abreges.md b/documentation/abreges.md
+index 27f37f8..aa13326 100644
+--- a/documentation/abreges.md
++++ b/documentation/abreges.md
+@@ -21,7 +21,7 @@ Emmanuel, en lisant l'initiation « La royauté » : « on s'y perd si on n'a pa
+ 
+ - **Montrer la chose avant de l'expliquer** : le récit avant sa leçon, le texte avant son commentaire, le geste avant son sens, la question avant la réponse, le cas avant la règle.
+ - **L'idée centrale reçoit toute la place qu'il lui faut**, pas à pas ; une leçon trop chargée se partage.
+-- **Le fil tient** : une personne entre avec qui elle est, un lieu avec où il se trouve, un mot nouveau avec son sens ; ce qui est annoncé trouve sa suite, ce qui est raconté a un début et une fin.
++- **Le fil tient** : une personne entre avec qui elle est, un lieu avec où il se trouve, un mot nouveau avec son sens ; ce qui est annoncé trouve sa suite, ce qui est raconté a un début et une fin. Un lecteur à qui l'on dit que Dieu envoie Élie « donner l'onction à deux rois » attend de savoir qui ils sont et ce qu'il en advient. Avant de rendre une initiation, on relève tout ce qui fait attendre une suite (récit, raisonnement, question d'ouverture, encadré, exercice) et l'on vérifie qu'elle arrive ; sinon on la donne en peu de mots, on renoue plus loin, on dit que la source se tait, ou l'on retire l'annonce. Un exemple qui a rempli son rôle n'appelle pas d'épilogue. La consigne entière est dans `FILS.md`, sur la branche `travail/initiations`.
+ - **Une prose liée, qui se lit avec plaisir**, sans rien inventer ; un cas imaginé s'annonce comme tel.
+ - **Pour rester court, on retire des choses entières** (second exemple, épisode sans suite, débat de spécialistes), et l'on recoud. On ne tasse jamais les phrases. Une condition de doctrine, un degré de certitude, ce que montre le diagramme et une parole qui protège une personne blessée restent.
+ 
+@@ -82,4 +82,4 @@ L'outil de recherche résume les pages : une citation ne s'appuie jamais sur lui
+ 
+ ## Où elles en sont
+ 
+-Les 173 initiations du parcours sont en ligne, relues et passées par humaniser. Elles ont toutes été récrites le 30 décembre 2026 pour le lecteur qui ne sait rien : environ une fois et demie à deux fois plus longues que les premières, vingt leçons en moyenne. Leurs sources, la consigne d'écriture, celle de relecture, les neuf modèles et un compte rendu par initiation sont sur la branche `travail/initiations` (`REPRISE.md`). Une paire nouvelle demande la sienne. Les corrections des cours et des diagrammes trouvées en les écrivant, et les textes récents de Rome qui restent à y faire entrer, sont dans `cours-a-corriger.md`.
++Les 173 initiations du parcours sont en ligne, relues et passées par humaniser. Elles ont toutes été récrites le 30 décembre 2026 pour le lecteur qui ne sait rien : environ une fois et demie à deux fois plus longues que les premières, vingt leçons en moyenne. Leurs sources, la consigne d'écriture, celle de relecture, les neuf modèles et un compte rendu par initiation sont sur la branche `travail/initiations` (`REPRISE.md`). Le 31 décembre 2026, elles ont été relues une à une pour que tout ce qui est annoncé ait sa suite, puis repassées par humaniser. Une paire nouvelle demande la sienne. Les corrections des cours et des diagrammes trouvées en les écrivant, et les textes récents de Rome qui restent à y faire entrer, sont dans `cours-a-corriger.md`.
+diff --git a/parcours/cours-sommaire.json b/parcours/cours-sommaire.json
+index b882435..e2a0923 100644
+--- a/parcours/cours-sommaire.json
++++ b/parcours/cours-sommaire.json
+@@ -1102,8 +1102,8 @@
+   }
+  },
+  "32-l-eglise-a-l-epoque-moderne.html": {
+-  "taille": 4523664,
+-  "empreinte": "014d1e3b72f5c2931e520ab28fe79819578fd090e215e65352d283d3ce636263",
++  "taille": 4523634,
++  "empreinte": "500f90fd52d92759853d22627e548502a16f6d9419b1ee9af738fef54eb1eb2b",
+   "cours": {
+    "l": "L’élan missionnaire",
+    "q": "La querelle des rites",
+@@ -1680,8 +1680,8 @@
+   }
+  },
+  "55-les-notes-de-l-eglise.html": {
+-  "taille": 3178274,
+-  "empreinte": "0b38a2c9728495607b1f8c91e38a97519f8a01726dcf1477a34874251e91d2c5",
++  "taille": 3178293,
++  "empreinte": "f63453d9a6cd104c38b2dec29c21f110c796ed1cf16e410697a91c63dbd7d584",
+   "cours": {
+    "l": "Les notes de l’Église",
+    "u": "L’unité de l’Église",
+@@ -1994,8 +1994,8 @@
+   }
+  },
+  "68-le-bapteme.html": {
+-  "taille": 3757156,
+-  "empreinte": "4ffa8e276b642723ee2889ac2278d9eb36dd1bcc340bb24a0ca9317332a25b52",
++  "taille": 3757201,
++  "empreinte": "c4d960086a12150ac975d7eada0ea2cf66201127b131727dcfbb29757d1241f5",
+   "cours": {
+    "l": "Préfigurations et institution du baptême",
+    "m": "Matière, forme et ministre du baptême",
