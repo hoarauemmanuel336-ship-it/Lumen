@@ -17,7 +17,7 @@ Deux réels, six légers, tous réparés. Sources : cours 103 et 31 (`cours/103/
 - **Ce que le lecteur attend** : le roi rompt avec Rome pour épouser Anne Boleyn et avoir un fils. Un fils paraît, Édouard, sans que l'on dise s'il est celui d'Anne ; Élisabeth paraît comme « demi-sœur » de Marie, sans mère. Anne disparaît.
 - **Gêne** : réelle.
 - **Avant** : « Henri meurt, et son fils Édouard VI devient roi à neuf ans. Ceux qui gouvernent pour lui ont été gagnés aux idées de la Réforme. L'archevêque Cranmer compose en anglais un livre de prières magnifique, que l'on lit encore. »
-- **Après** : « Anne Boleyn donne au roi une fille, Élisabeth, et l'archevêque de Cantorbéry déclare nul ce mariage comme le premier. Une troisième épouse met enfin au monde un garçon. À la mort d'Henri, cet enfant de neuf ans devient le roi Édouard VI. Ceux qui gouvernent pour lui ont été gagnés aux idées de la Réforme. Cet archevêque, Cranmer, compose en anglais un livre de prières magnifique, que l'on lit encore. »
+- **Après** : « Anne Boleyn donne au roi une fille, Élisabeth, et l'archevêque de Cantorbéry déclare nul ce mariage comme le premier. Une troisième épouse met enfin au monde un garçon. À la mort d'Henri, cet enfant de neuf ans devient le roi Édouard VI. Ceux qui gouvernent pour lui ont été gagnés aux idées de la Réforme. L'archevêque, Thomas Cranmer, compose en anglais un livre de prières magnifique, que l'on lit encore. »
 - **Source** : cours 31/06, lignes 498, 502 et 676 ; cours 103/06, lignes 21 et 29. La mort d'Anne Boleyn n'est pas dans les cours : elle n'est donc pas ajoutée.
 
 ## Fils légers réparés
