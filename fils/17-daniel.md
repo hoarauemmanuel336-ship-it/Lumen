@@ -1,6 +1,6 @@
 # 17 · Daniel : les fils laissés ouverts
 
-Quatre réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
+Quatre réels réparés, cinq légers dont trois réparés (les 6 et 7 sont revenus au texte d'origine à la relecture). Contrôle passé (corps : +1 %).
 
 ## Fils réels
 
@@ -31,7 +31,7 @@ Quatre réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 1086) :
   > L'Église n'a défini ni la date du livre ni son auteur. La date de 167 à 164 est une hypothèse solide, et l'on peut en discuter. Ce que l'Église enseigne porte sur autre chose. Ce livre est inspiré par Dieu, et il dit sans erreur la vérité que Dieu a voulu y mettre pour notre salut. Pour la trouver, il faut tenir compte des manières d'écrire de son temps (concile Vatican II, <i>Dei Verbum</i>, n. 11 et 12). Un concile est une assemblée des évêques du monde entier.
 - **Après** (ligne 1086) :
-  > L'Église n'a défini ni la date du livre ni son auteur. La date de 167 à 164 est une hypothèse solide, et l'on peut en discuter. Ce que l'Église enseigne porte sur autre chose. Ce livre est inspiré par Dieu, et il dit sans erreur la vérité que Dieu a voulu y mettre pour notre salut. Pour la trouver, il faut tenir compte des manières d'écrire de son temps (concile Vatican II, <i>Dei Verbum</i>, n. 11 et 12). Un concile est une assemblée des évêques du monde entier. La vérité du chapitre 11 n'est donc pas l'endroit où mourrait Antiochus : c'est que Dieu ferait tomber le tyran, et le tyran est tombé.
+  > L'Église n'a défini ni la date du livre ni son auteur. La date de 167 à 164 est une hypothèse solide, et l'on peut en discuter. Ce que l'Église enseigne porte sur autre chose. Ce livre est inspiré par Dieu, et il dit sans erreur la vérité que Dieu a voulu y mettre pour notre salut. Pour la trouver, il faut tenir compte des manières d'écrire de son temps (concile Vatican II, <i>Dei Verbum</i>, n. 11 et 12). Un concile est une assemblée des évêques du monde entier. Au chapitre 11, cette vérité ne dépend pas de l'endroit où Antiochus est mort. L'auteur annonçait à des persécutés que leur tyran tomberait, et il est tombé.
 - **Source** : Cours 17/09, leçon 2 : le livre est sans erreur pour la vérité « consignée pour notre salut » (Dei Verbum 11), et la « chute du tyran » figure parmi ses vraies annonces ; Daniel 11:45. L'application au lieu de la mort est tirée de ces deux passages : à relire de près.
 
 ### 4. Lazare
@@ -41,7 +41,7 @@ Quatre réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 1012) :
   > Au temps de Jésus, beaucoup de Juifs croient ainsi, et d'autres le nient. Un jour, Jésus arrive chez une amie, Marthe, dont le frère, Lazare, vient de mourir. Il lui dit que son frère ressuscitera. Elle répond comme une lectrice de Daniel : {Jean 11:24|Je sais qu'il ressuscitera à la résurrection, au dernier jour.} Et lui : {Jean 11:25|Je suis la résurrection et la vie. Celui qui croit en moi, même s'il meurt, vivra}. Ce qu'elle attendait à la fin des temps se tient devant elle. Jésus mourra à son tour, et le troisième jour il se relèvera. Pour les chrétiens, sa résurrection est le gage de la nôtre.
 - **Après** (ligne 1012) :
-  > Au temps de Jésus, beaucoup de Juifs croient ainsi, et d'autres le nient. Un jour, Jésus arrive chez une amie, Marthe, dont le frère, Lazare, vient de mourir. Il lui dit que son frère ressuscitera. Elle répond comme une lectrice de Daniel : {Jean 11:24|Je sais qu'il ressuscitera à la résurrection, au dernier jour.} Et lui : {Jean 11:25|Je suis la résurrection et la vie. Celui qui croit en moi, même s'il meurt, vivra}. Ce qu'elle attendait à la fin des temps se tient devant elle. Ce jour-là, Jésus fait sortir Lazare du tombeau, pour une vie qui finira encore. Lui-même mourra à son tour, et le troisième jour il se relèvera pour ne plus mourir. Pour les chrétiens, sa résurrection est le gage de la nôtre.
+  > Au temps de Jésus, beaucoup de Juifs croient ainsi, et d'autres le nient. Un jour, Jésus arrive chez une amie, Marthe, dont le frère, Lazare, vient de mourir. Il lui dit que son frère ressuscitera. Elle répond comme une lectrice de Daniel : {Jean 11:24|Je sais qu'il ressuscitera à la résurrection, au dernier jour.} Et lui : {Jean 11:25|Je suis la résurrection et la vie. Celui qui croit en moi, même s'il meurt, vivra}. Ce qu'elle attendait à la fin des temps se tient devant elle. Jésus rend à Lazare sa vie d'avant, qui finira un jour. Puis Jésus mourra à son tour, et le troisième jour il se relèvera, pour ne plus mourir. Pour les chrétiens, sa résurrection est le gage de la nôtre.
 - **Source** : Jean 11:43-44 (Chérubin) ; cours 50/03, lignes 20 et 63 (Lazare mourra de nouveau, le Christ ne meurt plus).
 
 ## Fils légers, réparés
@@ -53,28 +53,12 @@ Quatre réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 106) :
   > Nabuchodonosor vient d'entendre que son empire passera. Il pourrait faire tuer Daniel. Il tombe la face contre terre : {Daniel 2:47|En vérité, votre Dieu est le Dieu des dieux, le Seigneur des rois, celui qui dévoile les mystères}. Il fait de Daniel le chef de tous les sages, et confie à ses trois compagnons l'administration de la province. Il n'en change pas de vie pour autant. La prochaine fois que nous le verrons, il aura fait dresser une statue.
 - **Après** (ligne 106) :
-  > Nabuchodonosor vient d'entendre que son empire passera. Il pourrait faire tuer Daniel. Il tombe la face contre terre : {Daniel 2:47|En vérité, votre Dieu est le Dieu des dieux, le Seigneur des rois, celui qui dévoile les mystères}. Il fait de Daniel le chef de tous les sages, qui ont la vie sauve, et confie à ses trois compagnons l'administration de la province. Il n'en change pas de vie pour autant. La prochaine fois que nous le verrons, il aura fait dresser une statue.
+  > Nabuchodonosor vient d'entendre que son empire passera. Il pourrait faire tuer Daniel. Il tombe la face contre terre : {Daniel 2:47|En vérité, votre Dieu est le Dieu des dieux, le Seigneur des rois, celui qui dévoile les mystères}. Les sages ont la vie sauve. Le roi leur donne Daniel pour chef, et confie à ses trois compagnons l'administration de la province. Il n'en change pas de vie pour autant. La prochaine fois que nous le verrons, il aura fait dresser une statue.
 - **Source** : Daniel 2:24 et 2:48 (Chérubin).
 
-### 6. Habacuc au-dessus de la fosse
+### 6 et 7. Habacuc au-dessus de la fosse, la sortie de la seconde fosse
 - **Où** : leçon 8, « Bel et le dragon ».
-- **Ce que le lecteur attend** : Le prophète transporté à Babylone y restait.
-- **Gêne** : légère.
-- **Avant** (ligne 535) :
-  > Pendant ce temps, loin de là, en Judée, le pays de Jérusalem, un prophète nommé Habacuc porte leur repas à des moissonneurs. Un ange lui dit de le porter à Daniel, à Babylone. Il répond qu'il n'a jamais vu Babylone. L'ange le prend par les cheveux et le dépose au-dessus de la fosse. Daniel dit : {Daniel 14:38|Tu t'es souvenu de moi, ô Dieu, et tu n'as pas abandonné ceux qui t'aiment !} Et il mange.
-- **Après** (ligne 535) :
-  > Pendant ce temps, loin de là, en Judée, le pays de Jérusalem, un prophète nommé Habacuc porte leur repas à des moissonneurs. Un ange lui dit de le porter à Daniel, à Babylone. Il répond qu'il n'a jamais vu Babylone. L'ange le prend par les cheveux et le dépose au-dessus de la fosse. Daniel dit : {Daniel 14:38|Tu t'es souvenu de moi, ô Dieu, et tu n'as pas abandonné ceux qui t'aiment !} Et il mange, tandis que l'ange ramène Habacuc chez lui.
-- **Source** : Daniel 14:39 (Chérubin).
-
-### 7. La sortie de la seconde fosse
-- **Où** : leçon 8, « Bel et le dragon ».
-- **Ce que le lecteur attend** : Daniel était vu vivant dans la fosse ; seul l'essentiel disait qu'il en sort.
-- **Gêne** : légère.
-- **Avant** (ligne 536) :
-  > Le septième jour, le roi vient le pleurer. Il regarde dans la fosse, et Daniel y est assis, vivant. Il avait dit à l'idole : « Tu es grand, ô Bel ! » Il s'écrie maintenant : {Daniel 14:41|Tu es grand, Seigneur, Dieu de Daniel, et il n'y en a pas d'autre que toi !}
-- **Après** (ligne 536) :
-  > Le septième jour, le roi vient le pleurer. Il regarde dans la fosse, et Daniel y est assis, vivant. Il avait dit à l'idole : « Tu es grand, ô Bel ! » Il s'écrie maintenant, avant de faire sortir Daniel : {Daniel 14:41|Tu es grand, Seigneur, Dieu de Daniel, et il n'y en a pas d'autre que toi !}
-- **Source** : Daniel 14:41 (Chérubin).
+- Ajouts retirés à la relecture : le texte est celui d'origine (voir plus bas).
 
 ### 8. Les vases du Temple
 - **Où** : leçon 9, « Le roi qui voulut interdire Dieu » (annonce : leçons 1 et 5).
@@ -106,3 +90,15 @@ Quatre réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Versets ajoutés ou invoqués contrôlés dans la Chérubin (Daniel 2:24, 7:24, 11:45, 13:57 ; Esdras 1:7-11 ; 2 Maccabées 7:41 ; Jean 11:43-44), et les passages des cours 17/09 et 50/03 ouverts : tout est exact.
+
+- **Leçon 2, les sages** : l'incise « qui ont la vie sauve » coupait la phrase. La nouvelle vient maintenant d'abord, en quatre mots.
+- **Leçon 8, Habacuc** : retour chez lui retiré. C'était un épilogue, et il affaiblissait « Et il mange. », qui ferme le paragraphe.
+- **Leçon 8, la seconde fosse** : « avant de faire sortir Daniel » retiré. L'incise séparait le cri à l'idole et le cri à Dieu, qui se répondent ; Daniel est vu vivant, le roi reconnaît son Dieu, et l'essentiel dit qu'il sort.
+- **Leçon 15, Lazare** : « pour une vie qui finira encore » était obscur. Phrase refaite, même sens.
+- **Leçon 16, la fin d'Antiochus** : « La vérité du chapitre 11 n'est donc pas… : c'est que… » tranchait au nom de l'Église et opposait pour l'effet. La phrase dit maintenant que la vérité du chapitre ne dépend pas du lieu de la mort, et rappelle l'annonce que le cours retient, la chute du tyran (17/09, leçon 2).
+- **Gardés tels quels** : le rappel de Daniel au second juge, les dix rois, les vases rendus, la mère des sept frères.
+- **Fils oubliés** : aucun trouvé en suivant les annonces et les questions des dix-huit leçons et du bilan. Exercices, essentiels et mots clés s'accordent avec le texte réparé.
