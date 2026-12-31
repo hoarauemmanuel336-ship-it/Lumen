@@ -1,6 +1,6 @@
 # 73 · L'ordre : les fils laissés ouverts
 
-Trois réels et trois légers, tous réparés ; cinq petits manques laissés. Texte lu en entier. Sources : cours 73 (`cours/73/01.txt` à `08.txt`), et, pour un point chacun, 23/02 (Corinthe), 33/09 (Fraternité Saint-Pie X), 67/04 (baptême nul). Contrôle passé (corps : 23 201 mots, puis 23 315). Aucune décision à demander.
+Trois réels et deux légers réparés ; six petits manques laissés. Texte lu en entier. Sources : cours 73 (`cours/73/01.txt` à `08.txt`), et, pour un point chacun, 23/02 (Corinthe), 33/09 (Fraternité Saint-Pie X), 67/04 (baptême nul). Contrôle passé (corps : 23 201 mots, puis @@). Aucune décision à demander.
 
 ## Fils réels
 
@@ -21,31 +21,24 @@ Trois réels et trois légers, tous réparés ; cinq petits manques laissés. Te
 - **Avant** :
   > Parce que pardonner les péchés au nom de l'Église et recevoir le consentement des époux demandent, en plus de l'ordination, une permission de l'Église, et qu'ils ne l'ont plus.
 - **Après** :
-  > Parce que pardonner les péchés au nom de l'Église et recevoir le consentement des époux demandent, en plus de l'ordination, une permission de l'Église. Le pape François l'avait accordée à ces prêtres, à certaines conditions pour les mariages, et elle a pris fin.
-- **Source** : cours 33/09 (« en 2015, il permet aux fidèles de recevoir validement l'absolution des prêtres de la Fraternité […] ; en 2017, il permet aux évêques, à certaines conditions, de déléguer […] » ; « les facultés accordées depuis 2015 ne sont plus en vigueur »).
+  > Parce que pardonner les péchés au nom de l'Église et recevoir le consentement des époux demandent, en plus de l'ordination, une permission de l'Église. Ces prêtres l'avaient reçue du pape François, à certaines conditions pour les mariages, et ils l'ont perdue avec les ordinations de 2026.
+- **Source** : cours 33/09 (« en 2015, il permet aux fidèles de recevoir validement l'absolution des prêtres de la Fraternité […] ; en 2017, il permet aux évêques, à certaines conditions, de déléguer […] » ; « les facultés accordées depuis 2015 ne sont plus en vigueur » ; corrigé : en 2026, le Dicastère « fait cesser les facultés accordées depuis 2015 »).
 
 ### 3. Ce qu'avait donné le prêtre qui n'était pas prêtre
 - **Où** : leçon 12, « Quand il ne s'est rien passé ».
 - **Ce que le lecteur attend** : la leçon s'ouvre sur la question d'Hélène, « que valent les pardons qu'elle a reçus de lui ? ». On raconte alors un homme qui n'avait jamais été prêtre, on dit comment lui est régularisé, et rien de ceux qu'il avait confessés ou mariés.
 - **Gêne** : réelle.
 - **Avant** :
-  > En quelques jours, on l'a baptisé, confirmé, puis ordonné, pour la première fois, diacre et prêtre.
+  > Il n'avait commis aucune faute. Il lui manquait quelque chose sans quoi le sacrement n'existe pas. En quelques jours, on l'a baptisé, confirmé, puis ordonné, pour la première fois, diacre et prêtre.
 - **Après** :
-  > En quelques jours, on l'a baptisé, confirmé, puis ordonné, pour la première fois, diacre et prêtre. Les messes qu'il avait cru dire et les pardons qu'il avait cru donner étaient nuls, eux aussi, et son diocèse a dû rechercher ceux qu'il avait mariés ou confirmés. Mais Dieu, qui se donne par les sacrements, n'est pas lié par eux : il n'abandonne pas ceux qui ont agi de bonne foi.
-- **Source** : cours 73/06 (« nuls aussi tous les sacrements qui demandent un prêtre et qu'il a cru célébrer » ; « son diocèse a dû rechercher les fidèles dont il avait célébré le mariage ou à qui il avait donné la confirmation ») ; cours 67/04, corrigé du même cas (« Dieu, qui a lié le salut aux sacrements, n'est pas lié par eux […] et il n'abandonne pas ceux qui ont agi de bonne foi »).
+  > Les messes qu'il avait cru dire et les pardons qu'il avait cru donner étaient donc nuls. Son diocèse a dû rechercher ceux qu'il avait mariés ou confirmés, pour réparer ce qui pouvait l'être. Mais Dieu, qui se donne par les sacrements, n'est pas lié par eux : il n'abandonne pas ceux qui ont agi de bonne foi.
+  >
+  > Lui-même n'avait commis aucune faute. Il lui manquait quelque chose sans quoi le sacrement n'existe pas. En quelques jours, on l'a baptisé, confirmé, puis ordonné, pour la première fois, diacre et prêtre.
+- **Source** : cours 73/06 (« nuls aussi tous les sacrements qui demandent un prêtre et qu'il a cru célébrer » ; « son diocèse a dû rechercher les fidèles dont il avait célébré le mariage ou à qui il avait donné la confirmation » ; corrigé : « L'Église doit alors rechercher ceux qui sont concernés pour réparer ce qui peut l'être ») ; cours 67/04, corrigé du même cas (« Dieu, qui a lié le salut aux sacrements, n'est pas lié par eux […] et il n'abandonne pas ceux qui ont agi de bonne foi »).
 
 ## Fils légers réparés
 
-### 4. Le village d'Ars
-- **Où** : leçon 8, « Le curé d'Ars ».
-- **Ce que le lecteur attend** : à Ars, « l'on ne pratiquait plus guère ». Le village a-t-il changé ? L'essentiel le dit (« a changé un village »), le récit non.
-- **Avant** :
-  > Il célèbre la messe avec un recueillement qui frappe les gens. Et il confesse.
-- **Après** :
-  > Il célèbre la messe avec un recueillement qui frappe les gens. Peu à peu, l'église se remplit. Et il confesse.
-- **Source** : cours 73/03 (« Peu à peu, les cabarets se vidèrent et l'église se remplit »).
-
-### 5. Une question à « réexaminer »
+### 4. Une question à « réexaminer »
 - **Où** : leçon 12, « Les prêtres anglicans ».
 - **Ce que le lecteur attend** : on demande à Rome de réexaminer une question dont on n'a pas dit qu'elle l'avait déjà jugée.
 - **Avant** :
@@ -54,7 +47,7 @@ Trois réels et trois légers, tous réparés ; cinq petits manques laissés. Te
   > Rome tient ces ordinations pour nulles. Trois siècles plus tard, des catholiques et des anglicans, qui voudraient se rapprocher, lui demandent de réexaminer la question.
 - **Source** : cours 73/05 (« Sous Marie Tudor, Rome tient pour non ordonnés ceux qui l'ont été selon le nouveau rite » ; « Pendant plus de trois siècles, l'Église catholique a ordonné sans condition les ministres anglicans qui venaient à elle »).
 
-### 6. La première des deux commissions
+### 5. La première des deux commissions
 - **Où** : leçon 16, « Et les femmes diacres ? ».
 - **Ce que le lecteur attend** : François nomme deux commissions, on ne lit que la conclusion de la seconde.
 - **Avant** :
@@ -64,6 +57,7 @@ Trois réels et trois légers, tous réparés ; cinq petits manques laissés. Te
 - **Source** : cours 73/04 (commission de 2016, « qui n'est pas parvenue à une conclusion commune »).
 
 ## Laissés, avec la raison
+- **Leçon 8, le village d'Ars** : une phrase avait été ajoutée (« Peu à peu, l'église se remplit »), la relecture l'a retirée. « On vient d'abord du village, puis des environs » dit déjà que le village a changé.
 - **Leçon 14, la réponse de François aux évêques d'Amazonie** : on lit sur place qu'il n'a pas repris leur proposition, sans ce qu'il demande à la place. La suite est dans la même leçon (« De Paul VI à François, les papes ont […] demandé que l'on prie pour les vocations et que des prêtres partent là où l'on en manque ») ; la dire deux fois alourdirait.
 - **Leçon 6, la nomination des évêques en Chine depuis 2018** : le texte ne parle que des ordinations passées, et l'histoire se ferme sur la réconciliation sans nouvelle ordination. Nommer l'accord provisoire de 2018 ouvrirait un autre fil.
 - **Leçon 6, Mgr Lefebvre lui-même** : la peine est levée pour « les quatre évêques », rien n'est dit de lui (il meurt en 1991, cours 33/09). La leçon porte sur les évêques ordonnés.
@@ -71,3 +65,10 @@ Trois réels et trois légers, tous réparés ; cinq petits manques laissés. Te
 - **Leçon 7, les soixante-dix anciens** : la promesse de Dieu est citée sans son accomplissement ; la leçon 11 les nomme ensuite comme ceux « qui aidaient Moïse », ce qui suffit.
 
 COURS : `cours/68/05.txt` (ligne 650) : « En août 2020 […] le père Matthew Hood, prend connaissance de la décision. Il regarde la vidéo de son propre baptême » ; deux autres cours disent l'ordre inverse, la vidéo d'abord et la décision de Rome quelques mois après (`cours/73/06.txt` ligne 39, « qui avait revu quelques mois plus tôt la vidéo » ; `cours/63/12.txt` ligne 776, « Quelques mois plus tard, en août, la Congrégation […] publie sa réponse »). Correction proposée : « En août 2020, […] prend connaissance de la décision. Il avait regardé quelques mois plus tôt la vidéo de son propre baptême, […] et entendu le diacre dire […] ». La preuve n'est que l'accord des deux autres cours : à vérifier dans une source extérieure avant de corriger.
+
+## Relecture
+Initiation relue en entier, chaque ajout contrôlé dans le cours indiqué. Aucun fil réel oublié. Exercices, essentiels et mots clés s'accordent avec le texte.
+- **Leçon 8, Ars** : ajout retiré. La suite était déjà dite deux phrases plus loin, et il coupait l'élan vers « Et il confesse. »
+- **Leçon 6, Fraternité Saint-Pie X** : « elle a pris fin » laissait demander quand et pourquoi ; le texte dit maintenant que ces prêtres l'ont perdue avec les ordinations de 2026.
+- **Leçon 12, le prêtre jamais baptisé** : l'ajout séparait « Il n'avait commis aucune faute » de la comparaison avec les évêques ordonnés sans l'accord du pape, qui s'appuie dessus. Il est passé avant, dans son propre paragraphe, et le sort de cet homme referme de nouveau le récit. « Rechercher » a reçu son but : réparer ce qui pouvait l'être.
+- **Leçons 3, 12 (anglicans) et 16** : gardées telles quelles, exactes et courtes.

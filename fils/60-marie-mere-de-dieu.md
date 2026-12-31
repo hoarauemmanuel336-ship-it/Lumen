@@ -1,6 +1,6 @@
 # 60 · Marie, Mère de Dieu : les fils laissés ouverts
 
-Deux réels et six légers, tous réparés. Les lignes sont celles de `60-marie-mere-de-dieu.source.html`. Sources : cours 60 (`cours/60/*.txt`), 24 et 45 pour Nestorius, et la Chérubin.
+Deux réels et quatre légers réparés ; deux ajouts légers retirés à la relecture (voir « Relecture »). Les lignes sont celles de `60-marie-mere-de-dieu.source.html`. Sources : cours 60 (`cours/60/*.txt`), 24 et 45 pour Nestorius, et la Chérubin.
 
 ## Fils réels
 
@@ -21,19 +21,18 @@ Deux réels et six légers, tous réparés. Les lignes sont celles de `60-marie-
 - **Avant** (ligne 1059) :
   > Après Pâques, tout change. On les retrouve en prière avec Marie et les Apôtres, dans l'attente de l'Esprit Saint. L'un d'eux, Jacques, devient un des responsables de l'Église de Jérusalem. Saint Paul l'a rencontré et l'appelle {Galates 1:19|Jacques, le frère du Seigneur}. Un historien juif du temps, Flavius Josèphe, rapporte sa mort, vers 62.
 - **Après** (ligne 1059) :
-  > Après Pâques, tout change. On les retrouve en prière avec Marie et les Apôtres, dans l'attente de l'Esprit Saint. L'un d'eux, Jacques, a vu Jésus ressuscité, et il devient un des responsables de l'Église de Jérusalem. Saint Paul l'a rencontré et l'appelle {Galates 1:19|Jacques, le frère du Seigneur}. Un historien juif du temps, Flavius Josèphe, rapporte sa mort, vers 62.
+  > Après Pâques, tout change. On les retrouve en prière avec Marie et les Apôtres, dans l'attente de l'Esprit Saint. L'un d'eux, Jacques, à qui Jésus ressuscité est apparu, devient un des responsables de l'Église de Jérusalem. Saint Paul l'a rencontré et l'appelle {Galates 1:19|Jacques, le frère du Seigneur}. Un historien juif du temps, Flavius Josèphe, rapporte sa mort, vers 62.
 - **Source** : 1 Corinthiens 15:7 ; cours 60/05, lignes 44 et 86.
 
 ## Fils légers réparés
 
-### 3. Zacharie muet
+### 3. Zacharie muet (ajout retiré)
 - **Où** : leçon 3, « Un vieux prêtre dans le Temple » ; repris leçon 5 (« il se tait depuis des mois »).
 - **Ce que le lecteur attend** : la fin de ce silence, et si l'enfant a reçu le nom que l'ange demandait.
 - **Gêne** : légère.
 - **Avant** (ligne 177) :
   > Zacharie répond : {Luc 1:18|À quoi le reconnaîtrai-je ? Car je suis vieux, et ma femme est avancée en âge.} Il lui faut une preuve. Un ange de Dieu se tient devant lui, dans le lieu le plus saint du pays, et il pense à son âge. L'ange dit alors son nom, Gabriel, et lui donne un signe qui est aussi une peine : il restera muet jusqu'à la naissance, {Luc 1:20|parce que tu n'as pas cru à mes paroles}. Quand Zacharie sort enfin, il ne peut plus parler à la foule que par gestes. Il rentre chez lui, et Élisabeth devient enceinte.
-- **Après** (ligne 177) :
-  > Zacharie répond : {Luc 1:18|À quoi le reconnaîtrai-je ? Car je suis vieux, et ma femme est avancée en âge.} Il lui faut une preuve. Un ange de Dieu se tient devant lui, dans le lieu le plus saint du pays, et il pense à son âge. L'ange dit alors son nom, Gabriel, et lui donne un signe qui est aussi une peine : il restera muet jusqu'à la naissance, {Luc 1:20|parce que tu n'as pas cru à mes paroles}. Quand Zacharie sort enfin, il ne peut plus parler à la foule que par gestes. Il rentre chez lui, et Élisabeth devient enceinte. À la naissance de l'enfant, il écrira sur une tablette {Luc 1:63|Son nom est Jean}, et la parole lui reviendra aussitôt.
+- **Après** : À la relecture, l'ajout est retiré : le texte est de nouveau celui d'« avant ».
 - **Source** : Luc 1:13 et 1:63-64.
 
 ### 4. La ville assiégée de Judith
@@ -53,17 +52,16 @@ Deux réels et six légers, tous réparés. Les lignes sont celles de `60-marie-
 - **Avant** (ligne 511) :
   > Au milieu d'une noce, il voit donc déjà l'autre bout de l'histoire. Les spécialistes discutent encore la nuance exacte de sa réponse. On peut du moins dire ceci : il ne refuse pas, puisqu'il agit aussitôt après ; il prévient que ce vin n'est qu'un commencement. Ce qu'il donne à Cana en abondance annonce ce qu'il donnera quand l'heure sera venue.
 - **Après** (ligne 511) :
-  > Au milieu d'une noce, il voit donc déjà l'autre bout de l'histoire. Les spécialistes discutent encore la nuance exacte de sa réponse. On peut du moins dire ceci : il ne refuse pas, puisqu'il agit aussitôt après ; il prévient que ce vin n'est qu'un commencement. À Cana, il donne du vin en abondance ; quand l'heure sera venue, il donnera sa vie.
+  > Au milieu d'une noce, il voit donc déjà l'autre bout de l'histoire. Les spécialistes discutent encore la nuance exacte de sa réponse. On peut du moins dire ceci : il ne refuse pas, puisqu'il agit aussitôt après ; il prévient que ce vin n'est qu'un commencement. Le vin de Cana, donné en abondance, annonce sa vie, qu'il donnera quand l'heure sera venue.
 - **Source** : la définition de l'heure de Jésus, juste au-dessus ; Jean 2:4 ; cours 60/01, lignes 937 et 978.
 
-### 6. Le rejet à Nazareth
+### 6. Le rejet à Nazareth (ajout retiré)
 - **Où** : leçon 6 (« son propre village le rejetterait »), puis leçon 14.
 - **Ce que le lecteur attend** : la scène de ce rejet. Elle est racontée leçon 14, sans dire qu'elle finit ainsi.
 - **Gêne** : légère.
 - **Avant** (ligne 1057) :
   > Jésus revient prêcher dans son village. Ceux qui l'ont vu grandir n'en croient pas leurs oreilles. D'où lui vient cette sagesse ? On le connaît, pourtant : {Marc 6:3|N'est-il pas le charpentier, le fils de Marie, le frère de Jacques, de José, de Jude et de Simon ? Ses sœurs ne sont-elles pas ici, chez nous ?}
-- **Après** (ligne 1057) :
-  > Jésus revient prêcher dans son village. Ceux qui l'ont vu grandir n'en croient pas leurs oreilles, et ils finiront par le rejeter. D'où lui vient cette sagesse ? On le connaît, pourtant : {Marc 6:3|N'est-il pas le charpentier, le fils de Marie, le frère de Jacques, de José, de Jude et de Simon ? Ses sœurs ne sont-elles pas ici, chez nous ?}
+- **Après** : À la relecture, l'ajout est retiré : le texte est de nouveau celui d'« avant ».
 - **Source** : Marc 6:3-6.
 
 ### 7. Le sort de Nestorius
@@ -83,7 +81,7 @@ Deux réels et six légers, tous réparés. Les lignes sont celles de `60-marie-
 - **Avant** (ligne 991) :
   > Pourquoi donc les avoir mariés ? Il y a d'abord des raisons simples. Ce mariage protégeait Marie, que l'on aurait soupçonnée. Il donnait à l'enfant une maison, et un homme pour le nourrir et le défendre. Il lui donnait encore une famille, celle de David, et cela ne pouvait venir que de Joseph.
 - **Après** (ligne 991) :
-  > Pourquoi donc les avoir mariés ? Les raisons sont simples. Ce mariage protégeait Marie, que l'on aurait soupçonnée. Il donnait à l'enfant une maison, et un homme pour le nourrir et le défendre. Il lui donnait encore une famille, celle de David, et cela ne pouvait venir que de Joseph.
+  > Pourquoi donc les avoir mariés ? Pour des raisons simples. Ce mariage protégeait Marie, que l'on aurait soupçonnée. Il donnait à l'enfant une maison, et un homme pour le nourrir et le défendre. Il lui donnait encore une famille, celle de David, et cela ne pouvait venir que de Joseph.
 - **Source** : aucune, rien n'est ajouté.
 
 ## Fils légers laissés
@@ -95,6 +93,24 @@ Deux réels et six légers, tous réparés. Les lignes sont celles de `60-marie-
 ## Vérifié, et laissé de côté
 - Ces annonces trouvent leur suite : les soupçons qui pèsent sur la fiancée (leçons 12 et 13), l'épée de Siméon et l'heure de Cana (leçon 7), les « frères » de la leçon 7 (leçon 14), la réponse de Jérôme à Helvidius (leçon 14), « sauvée, elle aussi, par son Fils » (leçon 11), le serpent de la Genèse (leçon 8), les deux assemblées d'Éphèse (433).
 - Le texte dit lui-même qu'il s'arrête : l'enfant d'Isaïe, ce que pensait Joseph, les dernières années de Marie dans la Bible, la parenté exacte des frères.
-- Exercices, corrigés, essentiel et mots clés s'accordent avec les réparations ; aucun n'a dû changer.
+- Exercices, corrigés, essentiel et mots clés s'accordent avec les réparations ; un seul corrigé a suivi (leçon 14, « Faire leur portrait »).
 
-Aucune décision à demander à Emmanuel.
+## Relecture
+
+Chaque changement relu dans sa leçon, puis l'initiation entière. Sources rouvertes : Judith 13-15, Marc 6:1-6 et 16:19, Luc 1:13-64, Actes 1:1-14, 1 Corinthiens 15:7, cours 60/01, 60/04, 60/05, 45/01 (ligne 635), 24/09 (ligne 486).
+
+**Retirés**
+- **3. Zacharie muet.** L'ange a déjà dit la fin (« muet jusqu'à la naissance »), et le corrigé la répète : le lecteur n'attendait rien. L'ajout racontait la naissance de Jean juste avant « Six mois plus tard, dans un village », qui semblait alors compter à partir d'elle. Il plaçait aussi la tablette « à la naissance », alors que Luc 1:59 la met au huitième jour. Le paragraphe se ferme de nouveau sur « Élisabeth devient enceinte ».
+- **6. Le rejet à Nazareth.** « ils finiront par le rejeter » séparait l'étonnement des villageois de la question où il s'exprime (« D'où lui vient cette sagesse ? »). L'annonce de la leçon 6 est une énumération de ce que l'ange n'avait pas dit, qui se suffit.
+
+**Repris**
+- **5. Cana.** La réparation nommait le don, mais perdait le lien (« annonce »), que le corrigé reprend (« Le vin de Cana en est une annonce »). Avant : « À Cana, il donne du vin en abondance ; quand l'heure sera venue, il donnera sa vie. » Après : « Le vin de Cana, donné en abondance, annonce sa vie, qu'il donnera quand l'heure sera venue. »
+- **2. Jacques.** Avant : « L'un d'eux, Jacques, a vu Jésus ressuscité, et il devient un des responsables ». Après : « L'un d'eux, Jacques, à qui Jésus ressuscité est apparu, devient un des responsables » (les mots de 1 Corinthiens 15:7, une phrase d'un seul tenant).
+- **8. Le mariage.** « Les raisons sont simples » laissait croire que la liste était complète. Après : « Pour des raisons simples. »
+
+**Accord**
+- Leçon 14, corrigé de « Faire leur portrait ». Avant : « Après Pâques, ils prient avec les Apôtres, et Jacques devient l'un des responsables de l'Église de Jérusalem. » Après : « Après Pâques, ils prient avec les Apôtres, et Jacques, à qui Jésus ressuscité est apparu, devient l'un des responsables de l'Église de Jérusalem. »
+
+**Gardés tels quels** : 1 (le règne et le Ressuscité), 4 (Judith), 7 (Nestorius).
+
+Aucun fil réel oublié. Aucune décision à demander à Emmanuel.
