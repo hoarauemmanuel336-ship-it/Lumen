@@ -1,7 +1,7 @@
 {
 "01-la-revelation": "relu",
 "02-la-transmission-de-la-revelation": "relu",
-"03-l-autorite-de-l-enseignement": "en relecture",
+"03-l-autorite-de-l-enseignement": "relu",
 "04-la-foi": "en relecture",
 "05-les-symboles-de-foi": "en relecture",
 "06-la-connaissance": "en relecture",
@@ -35,7 +35,7 @@
 "14-de-l-exode-au-deuteronome": "en cours",
 "14-la-genese": "en cours",
 "15-apres-l-exil": "en cours",
-"15-la-conquete-et-les-juges": "ouvert",
+"15-la-conquete-et-les-juges": "en cours",
 "15-la-royaute": "relu",
 "16-les-livres-de-sagesse": "ouvert",
 "16-les-psaumes": "ouvert",
