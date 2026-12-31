@@ -21,7 +21,7 @@ Trois réels, cinq légers, tous réparés. Sources : cours 14 (`cours/14/*.txt`
 - **Avant** (ligne 1499, rien ne suivait ce paragraphe) :
   > Il fait jour, et les quatre cents hommes sont là. Jacob passe devant tous les siens, en boitant, et se prosterne sept fois jusqu'à terre. {Genèse 33:4|Ésaü courut à sa rencontre, le serra dans ses bras, se jeta à son cou et l'embrassa ; et ils pleurèrent.} Le frère volé n'est pas venu se venger. Il refuse même les troupeaux : « J'ai des biens en abondance, mon frère. » Jacob insiste, avec une parole qui réunit la nuit et le matin : {Genèse 33:10|car j'ai vu ton visage comme on voit le visage de Dieu, et tu m'as accueilli avec faveur}. Il a été réconcilié avec Dieu au bord du torrent, et avec son frère au lever du soleil.
 - **Après** (ligne 1500, paragraphe ajouté à la suite, le précédent ne change pas) :
-  > Leur vieux père vit encore, et Jacob revient auprès de lui. Quand il meurt, très âgé, ses deux fils l'enterrent ensemble, comme Isaac et Ismaël avaient enterré Abraham.
+  > Leur vieux père vit encore, et Jacob revient auprès de lui. Quand Isaac meurt, très âgé, ses deux fils l'enterrent ensemble, comme il avait lui-même enterré Abraham avec Ismaël.
 - **Source** : Genèse 35:27-29 et 25:9 ; cours 14/03, ligne 1053.
 
 ### 3. Le mensonge de la tunique
@@ -104,7 +104,7 @@ Rien ne demande une décision d'Emmanuel.
 Initiation relue en entier sur ses annonces et ses questions ; versets et faits ajoutés contrôlés dans la Chérubin et dans les cours. Les sept fils tenaient, et les « après » ci-dessus donnent le texte relu.
 
 - **Fil 1 (Édom)** : la suite est placée avant la fin du paragraphe, qui se ferme de nouveau sur la bénédiction vue par la lettre aux Hébreux. « C'est tout ce qui reste à lui donner » a été précisé, car Édom venait s'intercaler.
-- **Fil 2 (Isaac)** : « comme lui et Ismaël » pouvait se lire de travers ; on lit « comme Isaac et Ismaël ».
+- **Fil 2 (Isaac)** : « comme lui et Ismaël » pouvait se lire de travers ; on lit « comme il avait lui-même enterré Abraham avec Ismaël ».
 - **Fil 3 (la tunique)** : le silence du livre est dit au moment où les fils parlent à leur père, et non plus entre son cri de joie et le départ. Leçon 26 : « Le lecteur, qui se souvient » devient « Vous vous souvenez », comme partout ailleurs dans le cours.
 - **Fil 6 (la double part)** : phrase resserrée.
 - **Fil 7 (la circoncision)** : la décision des Apôtres coupait « il s'appuyait sur la Genèse. Paul a répondu avec la Genèse », et donnait la réponse avant l'argument. Ce paragraphe a retrouvé son texte d'origine ; la décision vient après la démonstration de Paul.
