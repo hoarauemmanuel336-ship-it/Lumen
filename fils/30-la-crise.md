@@ -131,3 +131,7 @@ Les « après » ci-dessus sont à jour. Chaque fait ajouté a été vérifié d
 L'initiation relue en entier en suivant ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. Aucune phrase retouchée.

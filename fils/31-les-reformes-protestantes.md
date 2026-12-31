@@ -97,3 +97,7 @@ Les sept réparations ont été relues dans leur leçon et contrôlées dans les
 - **Leçon 24** : une phrase au lieu de deux. Le soutien apporté par les martyrs n'était pas attendu.
 - **Leçon 27** : l'édit de 1787 et Louis XVI sont retirés. Ils ouvraient une question nouvelle (pourquoi ne pouvaient-ils pas se marier ?) et éloignaient Marie Durand des assemblées de nuit. Reste la seule réponse attendue : leur culte redevient public à la Révolution.
 - **Autres fils** : l'initiation relue en entier d'après ses annonces et ses questions n'en montre pas d'autre.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. Aucune phrase retouchée.

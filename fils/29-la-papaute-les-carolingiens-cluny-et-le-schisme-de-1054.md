@@ -105,3 +105,7 @@ Chaque ajout a été contrôlé dans les cours indiqués : 29/06 (Avars, ligne 3
 - **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. Aucune phrase retouchée.

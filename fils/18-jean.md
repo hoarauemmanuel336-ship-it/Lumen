@@ -72,3 +72,6 @@ Les « avant / après » ci-dessus sont à jour. Versets et cours rouverts : tou
 - **Annonces et questions des vingt-cinq leçons** suivies une à une : aucun fil réel oublié.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

@@ -95,3 +95,7 @@ Initiation relue en entier, chaque ajout contrôlé dans le cours indiqué.
     > <p>En 1570, il excommunie, c'est-à-dire exclut de l'Église, la reine d'Angleterre, Élisabeth Ire, dont le royaume a rompu avec Rome. Il va plus loin, la déclare privée de son trône, et délie ses sujets de leur obéissance. Aucun prince n'exécute la sentence. Ce sont les catholiques anglais qui la paient. On les tient désormais pour des traîtres. Des prêtres sont mis à mort, des fidèles sont ruinés par les amendes ou jetés en prison. La plupart des historiens, catholiques compris, y voient une erreur politique.</p>
 - **Accord** : exercices, corrigés, essentiels et mots clés ne touchent pas à ces points ou disent la même chose ; rien à y changer.
 - **À décider** : rien.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. Aucune phrase retouchée.

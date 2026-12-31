@@ -117,3 +117,7 @@ Chaque fait ajouté a été retrouvé dans les cours (01, 03, 04, 10, 11 et 13).
 - **9, Damiette** : raccourci. L'issue de la croisade est déjà racontée, et ce rappel retardait l'ouverture de la leçon.
 
 L'initiation relue en entier par ses annonces et ses questions ne laisse voir aucun autre fil réel. Les fils légers laissés le restent, pour les raisons données plus haut. Aucune décision à prendre.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. Aucune phrase retouchée.

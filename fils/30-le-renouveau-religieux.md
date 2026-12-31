@@ -164,3 +164,15 @@ Les onze réparations ont été relues dans leur leçon et contrôlées dans les
 Annonces et questions suivies dans les vingt-neuf leçons : aucun fil réel oublié. Les fils légers laissés le restent. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
 
 Décision d'Emmanuel : aucune.
+
+## Humaniser
+
+Passés par humaniser : les changements des fils. 2 phrases retouchées.
+
+- « sans se convertir » pouvait se rattacher à François :
+  - avant : va annoncer le Christ au sultan, qui l'écoute et le laisse repartir libre, sans se convertir.
+  - après : va annoncer le Christ au sultan, qui l'écoute et, sans se convertir, le laisse repartir libre.
+
+- « le pape » et « rentrer » répétés :
+  - avant : Le pape en avait déjà l'intention ; elle l'y encourage, et il rentre à Rome en 1377.
+  - après : Il en avait déjà l'intention, elle l'y encourage, et il regagne Rome en 1377.
