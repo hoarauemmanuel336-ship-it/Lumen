@@ -14,7 +14,7 @@ Deux fils réels et quatre légers, tous réparés. Les lignes sont celles de `0
 
 **Après**
 
-> <p>Nous sommes à Athènes, en 399 avant le Christ. Socrate, un philosophe que toute la ville connaît, a été condamné à mort : on l'accuse d'avoir offensé les dieux et corrompu la jeunesse. Il boira le poison ce soir. Ses amis sont autour de lui dans la prison, bouleversés, et lui est serein. Son élève Platon a mis en scène cette dernière journée dans un dialogue, le <i>Phédon</i>, où Socrate explique pourquoi il n'a pas peur.</p>
+> <p>Nous sommes à Athènes, en 399 avant le Christ. Socrate, un philosophe que toute la ville connaît, a été condamné à mort, accusé d'avoir offensé les dieux et corrompu la jeunesse. Il boira le poison ce soir. Ses amis sont autour de lui dans la prison, bouleversés, et lui est serein. Son élève Platon a mis en scène cette dernière journée dans un dialogue, le <i>Phédon</i>, où Socrate explique pourquoi il n'a pas peur.</p>
 
 ## 2. Leçon 4, « Le corps, temple de l'Esprit », ligne 283
 
@@ -72,7 +72,7 @@ Même fil, ligne 559 :
 
 - **Ce que le lecteur attend** : « Si Dieu est juste, pourquoi ? » La réponse d'Origène est écartée, et la question disparaît avec elle. L'autre question du passage, celle de Tertullien et d'Augustin, reçoit au contraire toute une partie.
 - **Gêne** : réelle
-- **Source** : Jean 9:1-7 (Chérubin) ; cours/08/08.txt, ligne 768 (« la justice de Dieu sans fautes antérieures ») ; cours/42/01.txt, lignes 371 et 879 (l'Église ne prétend pas montrer, pour chaque souffrance, pourquoi Dieu la permet)
+- **Source** : Jean 9:1-7 (Chérubin) ; cours/42/03.txt, lignes 584 à 589 (la question des disciples et le refus de Jésus) ; cours/08/08.txt, ligne 768 (« la justice de Dieu sans fautes antérieures ») ; cours/42/01.txt, lignes 371 et 879 (l'Église ne prétend pas montrer, pour chaque souffrance, pourquoi Dieu la permet)
 
 **Avant**
 
@@ -80,7 +80,7 @@ Même fil, ligne 559 :
 
 **Après**
 
-> <p>La première part d'un scandale. Un enfant naît dans un palais, un autre dans la misère, un troisième malade. Si Dieu est juste, pourquoi ? Au IIIe siècle, Origène, un grand théologien d'Alexandrie, en Égypte, proposa une hypothèse que ses disciples durcirent après lui : les âmes auraient existé avant les corps, elles se seraient détournées de Dieu, et chacune serait entrée dans un corps selon la gravité de sa faute. Dieu n'y serait pour rien. Mais voyez ce que devient le corps : une punition. Or l'âme est faite pour lui. L'Église a condamné cette idée au VIe siècle. Elle ne prétend pas dire, pour chaque enfant, pourquoi Dieu a permis son malheur. Mais elle tient que Dieu est juste, et que cet enfant n'expie aucune faute passée. Devant un homme né aveugle, Jésus déclare : {Jean 9:3|Ni lui ni ses parents n’ont péché}. Et il le guérit.</p>
+> <p>La première part d'un scandale. Un enfant naît dans un palais, un autre dans la misère, un troisième malade. Si Dieu est juste, pourquoi ? Au IIIe siècle, Origène, un grand théologien d'Alexandrie, en Égypte, proposa une hypothèse que ses disciples durcirent après lui : les âmes auraient existé avant les corps, elles se seraient détournées de Dieu, et chacune serait entrée dans un corps selon la gravité de sa faute. Dieu n'y serait pour rien. Mais voyez ce que devient le corps : une punition. Or l'âme est faite pour lui. L'Église a condamné cette idée au VIe siècle. Elle ne prétend pas dire, pour chaque enfant, pourquoi Dieu a permis son malheur. Elle tient pourtant que Dieu est juste, et qu'aucun enfant ne paie une faute commise avant de naître. Devant un aveugle de naissance, les disciples de Jésus lui demandent qui a péché, cet homme ou ses parents. Il répond : {Jean 9:3|Ni lui ni ses parents n’ont péché}. Et il le guérit.</p>
 
 ## 6. Leçon 24, « La dignité dans la vie commune », ligne 1700
 
@@ -104,3 +104,16 @@ Même fil, ligne 559 :
 ## À décider par Emmanuel
 
 Rien.
+
+## Relecture
+
+Les six réparations ont été relues dans leur leçon et contrôlées dans les sources ouvertes (cours 08 et 42, Chérubin). Les versets sont exacts. Deux ont été reprises, et les « après » ci-dessus sont à jour.
+
+- **Leçon 3, Socrate** : « a été condamné à mort : on l'accuse de… » mettait l'accusation au présent, après la condamnation. La phrase dit maintenant « a été condamné à mort, accusé d'avoir… ».
+- **Leçon 20, Origène** : « n'expie aucune faute passée » pouvait sembler nier le péché originel, dont parle le paragraphe suivant. Le texte vise maintenant ce qu'Origène avançait : une faute commise avant de naître. La réponse de Jésus sur l'aveugle arrivait sans sa question, et l'on pouvait croire qu'il disait cet homme et ses parents sans aucun péché. La question des disciples est rétablie. Un « Mais » répété a disparu.
+
+Les quatre autres restent telles quelles : Actes 17:32, Adam et Ève, Joseph, le riche et Lazare.
+
+L'initiation entière a été reparcourue en suivant ses annonces et ses questions : aucun autre fil réel. Les deux fils légers laissés peuvent rester. Exercices, corrigés, essentiel, tableau et mots clés s'accordent avec le texte réparé.
+
+Rien à décider par Emmanuel.
