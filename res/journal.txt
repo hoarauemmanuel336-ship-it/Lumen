@@ -1,0 +1,5 @@
+initiation doigt SessionNotCreatedException()
+essai doigt SessionNotCreatedException()
+initiation script SessionNotCreatedException()
+cours script SessionNotCreatedException()
+essai script SessionNotCreatedException()
