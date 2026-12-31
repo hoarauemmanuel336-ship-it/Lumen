@@ -82,3 +82,19 @@
 - L'initiation entière relue sur ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Changements passés ; 4 phrases retouchées.
+
+- Avant : Il s'appelle Ignace, il est évêque d'Antioche, en Syrie, et il va mourir pour sa foi.
+  Après : C'est Ignace, l'évêque d'Antioche, en Syrie, et il va mourir pour sa foi.
+
+- Avant : Jésus lui répond qu'avant le chant du coq, Pierre l'aura renié trois fois. Quelques heures plus tard, il est assis
+  Après : Jésus lui répond qu'il l'aura renié trois fois avant le chant du coq. Quelques heures plus tard, Pierre est assis
+
+- Avant : Il raconte lui-même la suite, sans dire ce que Pierre a répondu :
+  Après : Il raconte lui-même la suite :
+
+- Avant : Il lui reproche une conduite qui la dément.
+  Après : Il lui reproche une conduite qui la dément. Sa lettre ne dit pas ce que Pierre a répondu.

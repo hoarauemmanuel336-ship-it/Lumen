@@ -65,3 +65,7 @@ Les cinq réparations restent ; quatre sont reprises. Les « après » ci-dessus
 - **Les indulgences** (leçon 13) : gardé tel quel, conforme à `cours/31/01.txt`.
 
 L'initiation relue par ses annonces et ses questions, aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Changements passés ; aucune phrase retouchée.

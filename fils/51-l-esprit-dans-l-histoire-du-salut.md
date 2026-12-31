@@ -122,3 +122,19 @@ Chaque ajout a été relu dans sa leçon et contrôlé dans sa source ; les « A
 - **Fils 1, 8 et 10** : gardés tels quels.
 - **Fils oubliés** : aucun fil réel trouvé en suivant les annonces et les questions des dix-sept leçons et du bilan.
 - **Accord** : exercices, corrigés, essentiel et mots clés disent la même chose que le texte.
+
+## Humaniser
+
+Changements passés ; 4 phrases retouchées.
+
+- Avant : Le jugement viendra, mais l'heure est à la grâce. Jésus roule le livre,
+  Après : Le jugement viendra ; pour l'heure, Jésus annonce la grâce. Il roule le livre,
+
+- Avant : une veuve et un lépreux, quand il y avait en Israël tant de veuves et de lépreux.
+  Après : une veuve et un lépreux, alors que leur propre peuple ne manquait ni de veuves ni de lépreux.
+
+- Avant : Reste à l'écrire aux Églises, et
+  Après : Reste à l'écrire aux communautés, et
+
+- Avant : La réponse d'Augustin est restée. L'Église l'a définie comme une vérité de foi, au concile de Trente, en 1547.
+  Après : La réponse d'Augustin, elle, est restée, et le concile de Trente l'a définie comme une vérité de foi en 1547.

@@ -118,3 +118,13 @@ Les « avant / après » ci-dessus sont à jour. Contrôle passé, initiation as
 - **Le Temple (n° 8)** : l'incise coupait la scène de Jésus. L'information passe dans la phrase sur le temple de Salomon, et la scène retrouve son texte.
 - **Les trois reproches (n° 11)** : fil oublié, réparé en une phrase.
 - **Gardés tels quels** : les tombés (n° 1), le retour de l'exil (n° 7), Judas et Pierre (n° 9 et 10). La femme d'Osée (n° 6) aussi : Osée 3:1 dit « une femme », et le cours 17/12 (ligne 248) y reconnaît, avec la plupart des commentateurs, celle du prophète.
+
+## Humaniser
+
+Changements passés ; 2 phrases retouchées.
+
+- Avant : Reste la déchirure. Cyprien écrit, en 251, un petit livre
+  Après : Reste la déchirure. En 251, Cyprien écrit un petit livre
+
+- Avant : Au plus fort de la querelle, un religieux
+  Après : Au plus fort du conflit, un religieux

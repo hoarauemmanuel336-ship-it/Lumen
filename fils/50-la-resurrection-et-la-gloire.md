@@ -105,3 +105,13 @@ Gardées telles quelles : Pierre mis à mort à Rome (l'exemple sert l'argument,
 Initiation entière parcourue par ses annonces et ses questions : aucun fil réel oublié. Un fil léger laissé : ce que répond la foule au discours de Pierre à la Pentecôte (leçons 14 et 15) ; ces passages parlent du changement de Pierre, puis du titre de Seigneur, et n'attendent pas de suite. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
 
 Décision d'Emmanuel : aucune.
+
+## Humaniser
+
+Changements passés ; 2 phrases retouchées.
+
+- Avant : Matthieu, seul à parler de la garde, raconte qu'un ange descend rouler la pierre, et que les soldats, saisis de peur, restent comme morts.
+  Après : Matthieu, seul à parler de la garde, montre un ange qui descend rouler la pierre, et les soldats, saisis de peur, qui restent comme morts.
+
+- Avant : puis les eaux se referment sur ses poursuivants.
+  Après : puis les eaux se referment sur les soldats.

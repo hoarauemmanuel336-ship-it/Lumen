@@ -52,3 +52,7 @@ Les trois fils tiennent ; leurs trois réparations ont été reprises, et les «
 - **Le fils prodigue.** Dans « Un jeune homme réclame à son père […] sans attendre sa mort », on ne savait plus de quelle mort il s'agissait. La phrase est plus courte et reprend les mots du corrigé (« Un fils réclame son héritage »).
 
 Initiation relue en entier, en suivant ses annonces et ses questions d'ouverture : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Les fils légers laissés le restent.
+
+## Humaniser
+
+Changements passés ; aucune phrase retouchée.

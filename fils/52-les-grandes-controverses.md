@@ -78,3 +78,16 @@ Les cinq fils tiennent, et chaque ajout est dans sa source. Quatre réparations 
 - **5, Pharaon** : gardé tel quel (Exode 12:31).
 
 Annonces et questions suivies d'un bout à l'autre : aucun autre fil réel. Les quatre fils légers laissés le restent. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés ; 3 phrases retouchées.
+
+- Avant : Prosper défend sa doctrine, et il va jusqu'à Rome porter l'affaire au pape. Le pape prend la défense d'Augustin dans une lettre aux évêques de Gaule, mais il ne tranche pas la question du premier pas.
+  Après : Prosper soutient sa doctrine, et il va jusqu'à Rome porter l'affaire au pape, qui prend la défense d'Augustin dans une lettre aux évêques de Gaule, mais ne tranche pas la question du premier pas.
+
+- Avant : Elle parle pourtant de ce que l'homme peut, seul, pour son salut.
+  Après : Or elle parle de ce que l'homme peut, seul, pour son salut.
+
+- Avant : Une minorité la refuse, et l'archevêque de Paris, qui avait recommandé le livre, est à sa tête.
+  Après : Une minorité la refuse, avec à sa tête l'archevêque de Paris, qui avait recommandé le livre.

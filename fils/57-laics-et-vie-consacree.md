@@ -106,3 +106,10 @@ Les sept réparations répondent à une attente du lecteur et restent ; quatre o
 Initiation parcourue en entier : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés disent la même chose que le texte.
 
 **À décider, frère Luc (leçon 19)** : il est bien l'un des sept moines tués, et médecin (Vatican News, « martyrs-algerie-claverie-tibhirine », septembre 2018, page ouverte). Les cours ne le nomment pas, donc le texte n'a pas été touché. Si une source hors des cours est admise : « sept d'entre eux, dont frère Luc, sont enlevés, puis mis à mort ».
+
+## Humaniser
+
+Changements passés ; 1 phrase retouchée.
+
+- Avant : En 1219, François lui-même traverse la mer et va trouver le sultan, le souverain musulman d'Égypte, au milieu d'une croisade, sans arme.
+  Après : En 1219, au milieu d'une croisade, François lui-même traverse la mer et va trouver, sans arme, le sultan, le souverain musulman d'Égypte.

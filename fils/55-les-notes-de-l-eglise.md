@@ -90,3 +90,7 @@ Chaque ajout relu dans sa source (Chérubin : Actes 1:23-26, 5:33-40, 11:20, 15:
 - **Leçon 18, Matthias** : le tirage au sort, sans explication, faisait naître une question de plus. « Le choix tombe sur Matthias » donne le nom attendu.
 
 Leçon 2 et corrigé de la leçon 7 : gardés tels quels. Exercices, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés ; aucune phrase retouchée.

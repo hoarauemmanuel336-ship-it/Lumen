@@ -76,3 +76,13 @@ Les « avant / après » ci-dessus sont à jour. Sources rouvertes : Actes 16:16
 - **Trophime** : gardé, « mais » au lieu de « et », pour que les deux moitiés s'opposent.
 - **Fils oubliés** : aucun fil réel trouvé en suivant les annonces et les questions des dix-huit leçons.
 - **Décision d'Emmanuel** : aucune.
+
+## Humaniser
+
+Changements passés ; 2 phrases retouchées.
+
+- Avant : chasser l'esprit qui parlait en elle, au prix de la prison où il chanta à minuit avec Silas.
+  Après : chasser l'esprit qui parlait en elle, ce qui lui valut la prison où il chanta à minuit avec Silas.
+
+- Avant : Paul l'a chassé, au prix de la prison.
+  Après : Paul l'a chassé, et cela lui a valu la prison.
