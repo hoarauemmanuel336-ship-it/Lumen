@@ -11,8 +11,8 @@ Trois réels et deux légers réparés. Sources : la Chérubin et les cours 52 e
 - **Avant** (ligne 342) :
   > <p>Il s'appelle Prosper, et il vient d'Aquitaine. C'est un laïc instruit, sans aucune charge dans l'Église, qui vit à Marseille parmi les moines et qui les respecte. Mais il a lu Augustin. Il voit que ces hommes, sur un point, s'écartent de ce que l'Église a répondu à Pélage. Il écrit donc à Augustin pour le prévenir, puis il défend sa doctrine après sa mort, et il va jusqu'à Rome porter l'affaire au pape.</p>
 - **Après** (ligne 342) :
-  > <p>Il s'appelle Prosper, et il vient d'Aquitaine. C'est un laïc instruit, sans aucune charge dans l'Église, qui vit à Marseille parmi les moines et qui les respecte. Mais il a lu Augustin. Il voit que ces hommes, sur un point, s'écartent de ce que l'Église a répondu à Pélage. Il écrit donc à Augustin pour le prévenir, et le vieil évêque lui répond par deux de ses derniers livres. Après la mort d'Augustin, Prosper défend sa doctrine, et il va jusqu'à Rome porter l'affaire au pape. Le pape prend la défense d'Augustin dans une lettre aux évêques de Gaule, mais il ne tranche pas la question du premier pas.</p>
-- **Source** : cours/52/07.txt, l. 522 (Augustin, malade et âgé, répond par deux de ses derniers traités) et l. 803-804 (la lettre du pape Célestin aux évêques de Gaule, qui fait l'éloge d'Augustin et ne tranche pas la question du commencement de la foi).
+  > <p>Il s'appelle Prosper, et il vient d'Aquitaine. C'est un laïc instruit, sans aucune charge dans l'Église, qui vit à Marseille parmi les moines et qui les respecte. Mais il a lu Augustin. Il voit que ces hommes, sur un point, s'écartent de ce que l'Église a répondu à Pélage. Il écrit donc à Augustin pour le prévenir, et le vieil évêque répond, dans deux de ses derniers livres, que le premier désir de croire est déjà un don de Dieu. Après la mort d'Augustin, Prosper défend sa doctrine, et il va jusqu'à Rome porter l'affaire au pape. Le pape prend la défense d'Augustin dans une lettre aux évêques de Gaule, mais il ne tranche pas la question du premier pas.</p>
+- **Source** : cours/52/07.txt, l. 522 (Augustin, malade et âgé, répond par deux de ses derniers traités), cours/26/07.txt, l. 931 (sa réponse : le commencement de la foi est un don) et l. 803-804 (la lettre du pape Célestin aux évêques de Gaule, qui fait l'éloge d'Augustin et ne tranche pas la question du commencement de la foi).
 
 ### 2. La dernière question des dominicains à Molina
 - **Où** : leçon 13, « Molina : Dieu sait ce que je ferais ».
@@ -21,7 +21,7 @@ Trois réels et deux légers réparés. Sources : la Chérubin et les cours 52 e
 - **Avant** (ligne 974) :
   > <p>L'objection vient des dominicains. Si Louis et Julien ont reçu la même grâce et qu'un seul a consenti, la différence vient de Louis. N'a-t-il pas alors quelque chose qu'il n'a pas reçu ? Paul demandait : « Qu'as-tu que tu n'aies reçu ? » Les jésuites répondent que ce consentement se fait tout entier sous la grâce, qui l'a précédé et rendu possible. Et c'est Dieu qui a choisi de donner à Louis la grâce qu'il savait devoir être accueillie. Les dominicains posent encore une question. Louis n'existe pas encore, et Dieu n'a encore rien décidé : qu'est-ce qui rend vrai, à ce moment-là, ce que Louis ferait ?</p>
 - **Après** (ligne 974) :
-  > <p>L'objection vient des dominicains. Si Louis et Julien ont reçu la même grâce et qu'un seul a consenti, la différence vient de Louis. N'a-t-il pas alors quelque chose qu'il n'a pas reçu ? Paul demandait : « Qu'as-tu que tu n'aies reçu ? » Les jésuites répondent que ce consentement se fait tout entier sous la grâce, qui l'a précédé et rendu possible. Et c'est Dieu qui a choisi de donner à Louis la grâce qu'il savait devoir être accueillie. Les dominicains posent encore une question. Louis n'existe pas encore, et Dieu n'a encore rien décidé : qu'est-ce qui rend vrai, à ce moment-là, ce que Louis ferait ? C'est Louis lui-même, répondent les molinistes, tel qu'il choisirait librement dans cette situation. Le débat dure encore.</p>
+  > <p>L'objection vient des dominicains. Si Louis et Julien ont reçu la même grâce et qu'un seul a consenti, la différence vient de Louis. N'a-t-il pas alors quelque chose qu'il n'a pas reçu ? Paul demandait : « Qu'as-tu que tu n'aies reçu ? » Les jésuites répondent que ce consentement se fait tout entier sous la grâce, qui l'a précédé et rendu possible. Et c'est Dieu qui a choisi de donner à Louis la grâce qu'il savait devoir être accueillie. Les dominicains posent encore une question. Louis n'existe pas encore, et Dieu n'a encore rien décidé : qu'est-ce qui rend vrai, à ce moment-là, ce que Louis ferait ? C'est Louis lui-même, répondent les disciples de Molina, tel qu'il choisirait librement dans cette situation. Les dominicains n'en sont pas convaincus.</p>
 - **Source** : cours/52/06.txt, l. 159 (l'objection, dès la parution du livre) et l. 598 (la réponse des molinistes, et le débat qui reste vif).
 
 ### 3. L'archevêque de Paris et l'appel au concile
@@ -31,7 +31,7 @@ Trois réels et deux légers réparés. Sources : la Chérubin et les cours 52 e
 - **Avant** (ligne 1277) :
   > <p>En 1713, Clément XI condamne cent une phrases du livre par la bulle <i>Unigenitus</i>. Une bulle est un acte solennel du pape, que l'on nomme d'après ses premiers mots latins. La plupart des évêques français l'acceptent. Une minorité la refuse et, à partir de 1717, en appelle à un futur concile. La querelle devient peu à peu une opposition politique autant que religieuse, et elle dure des dizaines d'années.</p>
 - **Après** (ligne 1277) :
-  > <p>En 1713, Clément XI condamne cent une phrases du livre par la bulle <i>Unigenitus</i>. Une bulle est un acte solennel du pape, que l'on nomme d'après ses premiers mots latins. La plupart des évêques français l'acceptent. Une minorité la refuse, avec à sa tête l'archevêque de Paris, celui qui avait recommandé le livre, et, à partir de 1717, elle en appelle à un futur concile. Le pape exclut de la communion de l'Église ceux qui ont fait appel, et l'archevêque finit par se soumettre, peu avant sa mort. Mais la querelle devient peu à peu une opposition politique autant que religieuse, et elle dure des dizaines d'années.</p>
+  > <p>En 1713, Clément XI condamne cent une phrases du livre par la bulle <i>Unigenitus</i>. Une bulle est un acte solennel du pape, que l'on nomme d'après ses premiers mots latins. La plupart des évêques français l'acceptent. Une minorité la refuse, et l'archevêque de Paris, qui avait recommandé le livre, est à sa tête. À partir de 1717, ces opposants en appellent à un futur concile, et le pape les exclut de la communion de l'Église. L'archevêque finit par se soumettre, peu avant sa mort. Mais la querelle devient peu à peu une opposition politique autant que religieuse, et elle dure des dizaines d'années.</p>
 - **Source** : cours/52/08.txt, l. 606 et 609 (à la tête de la minorité ; les appelants excommuniés en 1718 ; sa soumission en 1728, peu avant sa mort) ; cours/32/03.txt, l. 937-945.
 
 ## Fils légers réparés
@@ -43,7 +43,7 @@ Trois réels et deux légers réparés. Sources : la Chérubin et les cours 52 e
 - **Avant** (ligne 1116) :
   > <p>Baïus pensait trouver sa doctrine chez saint Paul, qui écrit : {Romains 14:23|tout ce qui ne vient pas de la foi est péché}. Lisez pourtant la page. Paul parle à des chrétiens qui n'osent pas manger certaines viandes, parce qu'ils les croient défendues. La « foi » est ici la conviction de leur conscience. Celui qui fait une chose en la croyant mauvaise fait mal. Paul ne dit rien des actes des païens. Il écrit même ailleurs, dans la même lettre, que des païens {Romains 2:14|accomplissent naturellement ce que prescrit la Loi}.</p>
 - **Après** (ligne 1116) :
-  > <p>Baïus lisait dans ce sens la phrase du concile d'Orange, selon laquelle nul n'a de lui-même que le mensonge et le péché, alors qu'elle parle de ce que l'homme peut, seul, pour son salut. Il pensait aussi trouver sa doctrine chez saint Paul, qui écrit : {Romains 14:23|tout ce qui ne vient pas de la foi est péché}. Lisez pourtant la page. Paul parle à des chrétiens qui n'osent pas manger certaines viandes, parce qu'ils les croient défendues. La « foi » est ici la conviction de leur conscience. Celui qui fait une chose en la croyant mauvaise fait mal. Paul ne dit rien des actes des païens. Il écrit même ailleurs, dans la même lettre, que des païens {Romains 2:14|accomplissent naturellement ce que prescrit la Loi}.</p>
+  > <p>Baïus croyait lire la même chose dans la phrase du concile d'Orange qui dit que nul n'a de lui-même que le mensonge et le péché. Elle parle pourtant de ce que l'homme peut, seul, pour son salut. Il pensait aussi trouver sa doctrine chez saint Paul, qui écrit : {Romains 14:23|tout ce qui ne vient pas de la foi est péché}. Lisez pourtant la page. Paul parle à des chrétiens qui n'osent pas manger certaines viandes, parce qu'ils les croient défendues. La « foi » est ici la conviction de leur conscience. Celui qui fait une chose en la croyant mauvaise fait mal. Paul ne dit rien des actes des païens. Il écrit même ailleurs, dans la même lettre, que des païens {Romains 2:14|accomplissent naturellement ce que prescrit la Loi}.</p>
 - **Source** : cours/52/07.txt, l. 922 et 978 (Baïus et les jansénistes ont lu ainsi le canon 22, qui parle de l'ordre du salut).
 
 ### 5. Pharaon laisse-t-il partir le peuple ?
@@ -66,3 +66,15 @@ Trois réels et deux légers réparés. Sources : la Chérubin et les cours 52 e
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les cinq fils tiennent, et chaque ajout est dans sa source. Quatre réparations reprises, les « après » ci-dessus sont à jour :
+
+- **1, Prosper** : « lui répond par deux de ses derniers livres » faisait attendre ce qu'Augustin répond. Le texte le dit maintenant (cours/26/07.txt, l. 931 ; cours/52/07.txt, l. 522).
+- **2, Molina** : « Le débat dure encore » dévoilait la leçon 14, qui raconte si Rome a tranché. À la place, « Les dominicains n'en sont pas convaincus » répond à « Leurs adversaires ne sont pas satisfaits », chez Báñez : les deux écoles sont traitées de même (cours/52/06.txt, l. 595-598, où l'objection reste celle des thomistes). « Les molinistes » n'était pas encore présenté : « les disciples de Molina ».
+- **3, l'archevêque de Paris** : la phrase, trop chargée, est coupée en trois ; mêmes faits (cours/52/08.txt, l. 606-609).
+- **4, Baïus et la phrase d'Orange** : deux phrases au lieu d'une longue, et la correction se détache.
+- **5, Pharaon** : gardé tel quel (Exode 12:31).
+
+Annonces et questions suivies d'un bout à l'autre : aucun autre fil réel. Les quatre fils légers laissés le restent. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
