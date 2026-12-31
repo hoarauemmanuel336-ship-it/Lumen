@@ -47,7 +47,7 @@ Deux réels et sept légers, tous réparés. Recherche relue en face du texte en
 - **Avant** (ligne 818) :
   > <p>Quelque temps après l'assemblée de Jérusalem, Paul propose à Barnabé de retourner voir les Églises du premier voyage. Barnabé est d'accord, et veut reprendre Marc avec eux. Paul refuse : Marc les avait quittés en chemin. {Actes des Apôtres 15:39|Le désaccord fut si vif qu'ils se séparèrent l'un de l'autre.} Luc ne cache pas cette dispute entre deux hommes de Dieu, dont l'un avait tant fait pour l'autre. Barnabé part pour Chypre avec Marc, et Paul de son côté : cela fait deux équipes au lieu d'une. La blessure guérira, car des années plus tard, Paul comptera Marc parmi ses collaborateurs.</p>
 - **Après** (ligne 818) :
-  > <p>Quelque temps après l'assemblée de Jérusalem, Paul propose à Barnabé de retourner voir les Églises du premier voyage. Barnabé est d'accord, et veut reprendre Marc avec eux. Paul refuse : Marc les avait quittés en chemin. {Actes des Apôtres 15:39|Le désaccord fut si vif qu'ils se séparèrent l'un de l'autre.} Luc ne cache pas cette dispute entre deux hommes de Dieu, dont l'un avait tant fait pour l'autre. Barnabé part pour Chypre avec Marc, et Paul de son côté : cela fait deux équipes au lieu d'une. Luc ne suit plus que Paul. La blessure guérira, car des années plus tard, Paul comptera Marc parmi ses collaborateurs.</p>
+  > <p>Quelque temps après l'assemblée de Jérusalem, Paul propose à Barnabé de retourner voir les Églises du premier voyage. Barnabé est d'accord, et veut reprendre Marc avec eux. Paul refuse : Marc les avait quittés en chemin. {Actes des Apôtres 15:39|Le désaccord fut si vif qu'ils se séparèrent l'un de l'autre.} Luc ne cache pas cette dispute entre deux hommes de Dieu, dont l'un avait tant fait pour l'autre. Barnabé part pour Chypre avec Marc, et Paul de son côté : cela fait deux équipes au lieu d'une, et Luc ne suivra plus que celle de Paul. La blessure guérira, car des années plus tard, Paul comptera Marc parmi ses collaborateurs.</p>
 - **Source** : Actes 15:39, dernière mention de Barnabé dans le livre (Chérubin, vérifié jusqu'à la fin).
 
 ## 5. Pourquoi Marc s'en va
@@ -67,7 +67,7 @@ Deux réels et sept légers, tous réparés. Recherche relue en face du texte en
 - **Avant** (ligne 422) :
   > <p>Il faut entendre ces mots dans la bouche d'un homme qui a déjà été empêché. À Jérusalem, la Loi le tenait à la porte. Ici, rien ne l'arrête. Il fait stopper le char, tous deux descendent dans l'eau, et Philippe le baptise. Puis l'Esprit emporte Philippe ailleurs. L'autre ne le voit plus, et {Actes des Apôtres 8:39|il poursuivit tout joyeux son chemin}, vers le sud, avec l'Évangile.</p>
 - **Après** (ligne 422) :
-  > <p>Il faut entendre ces mots dans la bouche d'un homme qui a déjà été empêché. À Jérusalem, la Loi le tenait à la porte. Ici, rien ne l'arrête. Il fait stopper le char, tous deux descendent dans l'eau, et Philippe le baptise. Puis l'Esprit emporte Philippe, qui ira prêcher de ville en ville. L'autre ne le voit plus, et {Actes des Apôtres 8:39|il poursuivit tout joyeux son chemin}, vers le sud, avec l'Évangile.</p>
+  > <p>Il faut entendre ces mots dans la bouche d'un homme qui a déjà été empêché. À Jérusalem, la Loi le tenait à la porte. Ici, rien ne l'arrête. Il fait stopper le char, tous deux descendent dans l'eau, et Philippe le baptise. Puis l'Esprit emporte Philippe plus loin, où il prêchera de ville en ville. L'autre ne le voit plus, et {Actes des Apôtres 8:39|il poursuivit tout joyeux son chemin}, vers le sud, avec l'Évangile.</p>
 - **Source** : Actes 8:40 (Chérubin).
 
 ## 7. Pierre, que l'on ne reverra « qu'une fois »
@@ -87,7 +87,7 @@ Deux réels et sept légers, tous réparés. Recherche relue en face du texte en
 - **Avant** (ligne 910) :
   > <p>Paul les a formés, et il dit pourtant que c'est l'Esprit Saint qui les a établis : leur charge vient de plus haut que lui. Le troupeau n'est pas à eux, il est à Dieu. Et il a coûté cher, le sang du Christ. Un pasteur qui l'oublie se met à traiter les gens comme son bien. Paul annonce d'ailleurs que des loups viendront, et que certains se lèveront du milieu d'eux.</p>
 - **Après** (ligne 910) :
-  > <p>Paul les a formés, et il dit pourtant que c'est l'Esprit Saint qui les a établis : leur charge vient de plus haut que lui. Le troupeau n'est pas à eux, il est à Dieu. Et il a coûté cher, le sang du Christ. Un pasteur qui l'oublie se met à traiter les gens comme son bien. Paul annonce d'ailleurs que des loups viendront, et que certains se lèveront du milieu d'eux. C'est arrivé : la première lettre à Timothée montre cette Église aux prises avec des gens qui enseignent une fausse doctrine.</p>
+  > <p>Paul les a formés, et il dit pourtant que c'est l'Esprit Saint qui les a établis : leur charge vient de plus haut que lui. Le troupeau n'est pas à eux, il est à Dieu. Et il a coûté cher, le sang du Christ. Un pasteur qui l'oublie se met à traiter les gens comme son bien. Paul annonce d'ailleurs que des loups viendront, et que certains se lèveront du milieu d'eux. C'est arrivé : la première lettre à Timothée montre, à Éphèse, des hommes qui enseignent une fausse doctrine.</p>
 - **Source** : Actes 20:29-30 ; 1 Timothée 1:3 (Chérubin) ; `cours/19/12.txt`, partie « Responsable de l'Église d'Éphèse ».
 
 ## 9. Le doute des savants sur Luc

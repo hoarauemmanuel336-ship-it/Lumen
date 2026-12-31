@@ -11,7 +11,7 @@ Trois réels, cinq légers, tous réparés. Contrôle passé (corps : 19 184 →
 - **Avant** (ligne 1107) :
   > <p>Paul aurait voulu le garder. Il le renvoie pourtant à Philémon, qui en était le maître devant la loi, avec une lettre qui prépare son retour. Il demande de l'accueillir {Philémon 1:16|non plus comme un esclave, mais bien mieux qu'un esclave : comme un frère bien-aimé}. Il insiste : {Philémon 1:17|accueille-le comme moi-même}. Et si Onésime doit de l'argent, {Philémon 1:18|mets-le à mon compte}. La loi continuait de dire qu'Onésime était une chose. Paul l'appelle son enfant, et il demande à son maître de le traiter en frère. Or un frère ne peut pas être la propriété de son frère.</p>
 - **Après** (ligne 1107) :
-  > <p>Paul aurait voulu le garder. Il le renvoie pourtant à Philémon, qui en était le maître devant la loi, avec une lettre qui prépare son retour. Il demande de l'accueillir {Philémon 1:16|non plus comme un esclave, mais bien mieux qu'un esclave : comme un frère bien-aimé}. Il insiste : {Philémon 1:17|accueille-le comme moi-même}. Et si Onésime doit de l'argent, {Philémon 1:18|mets-le à mon compte}. Aucun texte ne rapporte la réponse de Philémon. Mais on a gardé et recopié ce billet, et l'on n'aurait sans doute pas pris ce soin si la demande avait été refusée. La loi continuait de dire qu'Onésime était une chose. Paul l'appelle son enfant, et il demande à son maître de le traiter en frère. Or un frère ne peut pas être la propriété de son frère.</p>
+  > <p>Paul aurait voulu le garder. Il le renvoie pourtant à Philémon, qui en était le maître devant la loi, avec une lettre qui prépare son retour. Il demande de l'accueillir {Philémon 1:16|non plus comme un esclave, mais bien mieux qu'un esclave : comme un frère bien-aimé}. Il insiste : {Philémon 1:17|accueille-le comme moi-même}. Et si Onésime doit de l'argent, {Philémon 1:18|mets-le à mon compte}. Aucun texte ne rapporte la réponse de Philémon. Mais on a gardé et recopié ce billet : on n'aurait sans doute pas pris ce soin pour une demande refusée. La loi continuait de dire qu'Onésime était une chose. Paul l'appelle son enfant, et il demande à son maître de le traiter en frère. Or un frère ne peut pas être la propriété de son frère.</p>
 - **Avant** (ligne 1138) :
   > <corrige><p>Onésime, esclave de Philémon, se trouve auprès de Paul prisonnier et devient chrétien. Paul le renvoie avec une lettre : que Philémon l'accueille comme un frère bien-aimé, comme il accueillerait Paul lui-même, et si Onésime lui doit quelque chose, Paul paiera.</p><p>S'arrêter au mot « renvoie », c'est lire la moitié de la lettre. Des défenseurs de l'esclavage l'ont fait au XIXe siècle. Paul n'a pas demandé l'abolition, que les chrétiens n'avaient aucun moyen d'obtenir, mais il a posé ce qui la rendait nécessaire : on ne possède pas son frère. L'Église a mis longtemps à en tirer toute la conséquence, et le pape Léon XIV en a demandé pardon.</p></corrige>
 - **Après** (ligne 1138) :
@@ -35,7 +35,7 @@ Trois réels, cinq légers, tous réparés. Contrôle passé (corps : 19 184 →
 - **Avant** (ligne 446) :
   > <p>Il ne fallait donc pas devenir juif pour être chrétien. Mais on ne devient pas chrétien contre la Loi d'Israël : on entre dans ce qu'elle préparait.</p>
 - **Après** (ligne 446) :
-  > <p>Il ne fallait donc pas devenir juif pour être chrétien, et Paul n'est pas resté seul à le dire : vers 49, les Apôtres réunis à Jérusalem ont décidé de ne pas imposer la circoncision aux païens. Mais on ne devient pas chrétien contre la Loi d'Israël : on entre dans ce qu'elle préparait.</p>
+  > <p>Il ne fallait donc pas devenir juif pour être chrétien, et Paul n'était pas seul à le dire : vers 49, les Apôtres réunis à Jérusalem ont décidé de ne pas imposer la circoncision aux païens. Mais on ne devient pas chrétien contre la Loi d'Israël : on entre dans ce qu'elle préparait.</p>
 - **Source** : cours 19/06, ligne 122 (« les Apôtres et les presbytres décident, vers 49, de ne pas imposer la circoncision aux païens convertis ») ; cours 19/01, ligne 1401 ; Actes 15. L'ordre entre l'assemblée et la lettre est discuté : la phrase ne le tranche pas.
 
 ## Fils légers, réparés
@@ -47,7 +47,7 @@ Trois réels, cinq légers, tous réparés. Contrôle passé (corps : 19 184 →
 - **Avant** (ligne 1169) :
   > <p>Les grands débats de l'Église d'Occident ont souvent été des débats sur Paul : la grâce au Ve siècle, avec Augustin et Pélage ; la justification au XVIe, avec Luther et le concile de Trente ; l'Église au XXe.</p>
 - **Après** (ligne 1169) :
-  > <p>Les grands débats de l'Église d'Occident ont souvent été des débats sur Paul : la grâce au Ve siècle, avec Augustin et Pélage ; la justification au XVIe, avec Luther et le concile de Trente ; l'Église au XXe, quand le pape Pie XII, puis le concile Vatican II, l'ont présentée, d'après lui, comme le corps du Christ.</p>
+  > <p>Les grands débats de l'Église d'Occident ont souvent été des débats sur Paul : la grâce au Ve siècle, avec Augustin et Pélage ; la justification au XVIe, avec Luther et le concile de Trente ; l'Église au XXe, quand le pape Pie XII, puis le concile Vatican II ont repris ce que Paul dit du corps du Christ.</p>
 - **Source** : cours 19/13, lignes 1338 et 1864 (Pie XII, <i>Mystici Corporis</i>, 1943 ; Vatican II, <i>Lumen gentium</i> 7).
 
 ### 5. Le sort de l'adversaire
@@ -71,7 +71,7 @@ Trois réels, cinq légers, tous réparés. Contrôle passé (corps : 19 184 →
 - **Avant** (ligne 938) :
   > <p>Vers l'an 50, Paul a fondé une communauté à Thessalonique, un grand port du nord de la Grèce. Il a dû partir vite. Ces nouveaux chrétiens savent que Jésus ressuscité reviendra dans la gloire, et ils l'attendent. Puis quelques-uns d'entre eux meurent. Les autres sont bouleversés : leurs morts auront-ils tout manqué ? Paul leur écrit, dans la plus ancienne sans doute de ses lettres, pour qu'ils ne soient pas {1 Thessaloniciens 4:13|dans la tristesse comme les autres, qui n'ont pas d'espérance}.</p>
 - **Après** (ligne 938) :
-  > <p>Vers l'an 50, Paul a fondé une communauté à Thessalonique, un grand port du nord de la Grèce. Une émeute l'a obligé à partir très vite. Ces nouveaux chrétiens savent que Jésus ressuscité reviendra dans la gloire, et ils l'attendent. Puis quelques-uns d'entre eux meurent. Les autres sont bouleversés : leurs morts auront-ils tout manqué ? Paul leur écrit, dans la plus ancienne sans doute de ses lettres, pour qu'ils ne soient pas {1 Thessaloniciens 4:13|dans la tristesse comme les autres, qui n'ont pas d'espérance}.</p>
+  > <p>Vers l'an 50, Paul a fondé une communauté à Thessalonique, un grand port du nord de la Grèce. Une émeute contre lui l'a obligé à partir très vite. Ces nouveaux chrétiens savent que Jésus ressuscité reviendra dans la gloire, et ils l'attendent. Puis quelques-uns d'entre eux meurent. Les autres sont bouleversés : leurs morts auront-ils tout manqué ? Paul leur écrit, dans la plus ancienne sans doute de ses lettres, pour qu'ils ne soient pas {1 Thessaloniciens 4:13|dans la tristesse comme les autres, qui n'ont pas d'espérance}.</p>
 - **Source** : cours 19/11, lignes 2, 16 et 61 ; Actes 17:5-10.
 
 ### 7. Le remède aux repas de Corinthe
@@ -81,8 +81,8 @@ Trois réels, cinq légers, tous réparés. Contrôle passé (corps : 19 184 →
 - **Avant** (ligne 809) :
   > <p>Vous voyez maintenant ce qui met Paul en colère. {1 Corinthiens 11:27|celui qui mangera le pain ou boira la coupe du Seigneur indignement sera coupable envers le corps et le sang du Seigneur}. C'est le cas de celui qui mange {1 Corinthiens 11:29|sans discerner le corps}. Les Corinthiens offensent ce corps de deux façons. Ils traitent le pain du Seigneur comme un souper quelconque. Et ils humilient des pauvres, qui sont eux aussi les membres du Christ.</p>
 - **Après** (ligne 809) :
-  > <p>Vous voyez maintenant ce qui met Paul en colère. {1 Corinthiens 11:27|celui qui mangera le pain ou boira la coupe du Seigneur indignement sera coupable envers le corps et le sang du Seigneur}. C'est le cas de celui qui mange {1 Corinthiens 11:29|sans discerner le corps}. Les Corinthiens offensent ce corps de deux façons. Ils traitent le pain du Seigneur comme un souper quelconque. Et ils humilient des pauvres, qui sont eux aussi les membres du Christ. La consigne de Paul tient en quelques mots : {1 Corinthiens 11:33|quand vous vous réunissez pour ce repas, attendez-vous les uns les autres}.</p>
-- **Source** : 1 Corinthiens 11:33, Chérubin mot pour mot ; cours 19/04, lignes 1315-1318.
+  > <p>Vous voyez maintenant ce qui met Paul en colère, et pourquoi il demande aux Corinthiens de s'attendre les uns les autres avant de manger. {1 Corinthiens 11:27|celui qui mangera le pain ou boira la coupe du Seigneur indignement sera coupable envers le corps et le sang du Seigneur}. C'est le cas de celui qui mange {1 Corinthiens 11:29|sans discerner le corps}. Les Corinthiens offensent ce corps de deux façons. Ils traitent le pain du Seigneur comme un souper quelconque. Et ils humilient des pauvres, qui sont eux aussi les membres du Christ.</p>
+- **Source** : 1 Corinthiens 11:33, repris sans citation ; cours 19/04, lignes 1315-1318.
 
 ### 8. La manière d'être chrétien
 - **Où** : leçon 9, « Où est le centre ? ».
@@ -103,3 +103,14 @@ Trois réels, cinq légers, tous réparés. Contrôle passé (corps : 19 184 →
 ## À décider
 
 Rien.
+
+## Relecture
+
+Initiation relue en entier, sources rouvertes : les huit réparations sont fondées, aucun fil réel oublié. Les « après » ci-dessus sont à jour. Corrigé :
+
+- **Repas de Corinthe (7)** : la consigne et son verset, posés en fin de paragraphe, étouffaient la phrase forte « Et ils humilient des pauvres, qui sont eux aussi les membres du Christ. » La consigne tient maintenant en quelques mots dans la première phrase, et la phrase forte ferme de nouveau le paragraphe.
+- **Onésime (1)** : phrase raccourcie, même sens.
+- **Assemblée de Jérusalem (3)** : « n'est pas resté seul à le dire » plaçait l'assemblée après la lettre, alors que l'ordre est discuté ; « n'était pas seul à le dire » ne tranche pas.
+- **Thessalonique (6)** : « Une émeute » laissait demander contre qui ; « contre lui » (Actes 17:5-10).
+- **Débat du XXe siècle (4)** : « présentée, d'après lui, comme » était lourd, et « lui » incertain ; tournure plus simple, même fait.
+- **Laissés tels quels** : Antioche (2), le sort de l'adversaire et son mot clé (5), l'annonce retirée (8), le corrigé d'Onésime. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.

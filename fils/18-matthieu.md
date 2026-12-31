@@ -1,6 +1,6 @@
 # 18 · Saint Matthieu : les fils laissés ouverts
 
-Un réel, six légers, tous réparés. Sources : cours 18 (`cours/18/*.txt`) et la Chérubin. Contrôle passé (corps : 27 042 → 27 149 mots).
+Un réel, six légers, tous réparés. Sources : cours 18 (`cours/18/*.txt`) et la Chérubin. Contrôle passé (corps : 27 042 → 27 143 mots).
 
 ## Fils réel
 
