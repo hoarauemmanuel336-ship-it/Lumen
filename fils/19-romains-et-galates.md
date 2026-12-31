@@ -11,8 +11,8 @@ Trois fils réels et six légers, tous réparés. Contrôle passé.
 - **Avant** :
   > <p>D'ordinaire, Paul dicte ses lettres à un secrétaire. À la fin de celle-ci, il prend la plume lui-même, en grands caractères, et résume tout : {Galates 6:15|Car ce qui compte, ce n’est ni la circoncision ni l’incirconcision, mais une création nouvelle.} Une marque dans la chair ne peut pas faire un chrétien. Dieu fait en lui un homme nouveau, et il le fait par le Christ.</p>
 - **Après** :
-  > <p>Les Galates l'ont-ils écouté ? Aucun texte ne le dit. On sait seulement qu'il y avait encore des chrétiens en Galatie après l'an 60, car une lettre de la Bible qui porte le nom de l'Apôtre Pierre leur est adressée, ainsi qu'à leurs voisins.</p>
-- **Source** : cours 19/06 : aucune suite donnée, et la circoncision « n'est pas encore faite » (ligne 206) ; 1 Pierre 1:1 (Chérubin) nomme la Galatie ; cours 20/03, lignes 61, 76 et 213, pour la date (62-64, ou 70-90 selon d'autres). D'où « après l'an 60 » et « qui porte le nom de ». Un paragraphe ajouté, le précédent n'est pas touché.
+  > <p>Les Galates l'ont-ils écouté ? Aucun texte ne le dit. Mais une autre lettre de la Bible, plus tardive, qui porte le nom de l'Apôtre Pierre, s'adresse encore à des chrétiens de Galatie.</p>
+- **Source** : cours 19/06 : aucune suite donnée, et la circoncision « n'est pas encore faite » (ligne 206) ; 1 Pierre 1:1 (Chérubin) nomme la Galatie ; cours 20/03, lignes 61, 76 et 213, pour la date (62-64, ou 70-90 selon d'autres). D'où « plus tardive » (Galates est datée de 48 à 57) et « qui porte le nom de ». Un paragraphe ajouté, le précédent n'est pas touché.
 
 ### 2. L'issue de la dispute d'Antioche
 - **Où** : leçon 2, « Paul, Pierre et les Apôtres », partie « Ce que montre cette dispute ».
@@ -31,7 +31,7 @@ Trois fils réels et six légers, tous réparés. Contrôle passé.
 - **Avant** :
   > <p>Rien ne se passera comme prévu. À Jérusalem, une foule accuse Paul de profaner le Temple, et les soldats romains l'arrêtent. Il n'arrive à Rome que quelques années plus tard, prisonnier. Une tradition ancienne dit qu'il fut ensuite libéré et qu'il alla en Espagne, sans qu'on puisse en être sûr.</p>
 - **Après** :
-  > <p>Tout ne se passera pas comme prévu. Paul apporte bien l'argent à Jérusalem, mais une foule l'y accuse de profaner le Temple, et les soldats romains l'arrêtent. Il n'arrive à Rome que quelques années plus tard, prisonnier. Des chrétiens de la ville, à qui il avait écrit sans les connaître, viennent à sa rencontre sur la route. Une tradition ancienne dit qu'il fut ensuite libéré et qu'il alla en Espagne, sans qu'on puisse en être sûr.</p>
+  > <p>Tout ne se passera pas comme prévu. Paul apporte bien l'argent à Jérusalem, mais une foule l'y accuse de profaner le Temple, et les soldats romains l'arrêtent. Il n'arrive à Rome que quelques années plus tard, prisonnier. Des chrétiens à qui il avait écrit viennent pourtant à sa rencontre sur la route. Une tradition ancienne dit qu'il fut ensuite libéré et qu'il alla en Espagne, sans qu'on puisse en être sûr.</p>
 - **Source** : Actes 24:17 et 28:15 (Chérubin) ; cours 19/05, ligne 829 (« qu'il porta lui-même à Jérusalem ») ; cours 19/02, ligne 1411, et 19/03, ligne 133 (les chrétiens de Rome viennent au-devant de lui). Le cours précise que les Actes ne racontent pas la remise (19/02, ligne 1265) : le texte dit seulement qu'il apporte l'argent.
 
 ## Fils légers, réparés
@@ -73,7 +73,7 @@ Trois fils réels et six légers, tous réparés. Contrôle passé.
 - **Avant** :
   > <p>La chair et l'Esprit s'opposent en chaque croyant, et ce combat dure toute la vie. Paul indique comment le mener : {Galates 5:16|marchez selon l’Esprit, et vous n’accomplirez pas le désir de la chair}. Il ne promet pas que ce désir disparaîtra. Le chrétien peut encore le ressentir, mais il n'est plus obligé de lui céder.</p>
 - **Après** :
-  > <p>La chair et l'Esprit s'opposent en chaque croyant, et ce combat dure toute la vie. Paul indique comment le mener : {Galates 5:16|marchez selon l’Esprit, et vous n’accomplirez pas le désir de la chair}. Les judaïsants craignaient sans doute que des païens, sans la Loi, ne retombent dans leur ancienne vie ; Paul répond que l'Esprit fait ce que la Loi ne pouvait pas faire. Il ne promet pas que le désir de la chair disparaîtra. Le chrétien peut encore le ressentir, mais il n'est plus obligé de lui céder.</p>
+  > <p>La chair et l'Esprit s'opposent en chaque croyant, et ce combat dure toute la vie. Les judaïsants comptaient sans doute sur la Loi pour empêcher les païens convertis de retomber dans leur ancienne vie. Paul compte sur l'Esprit : {Galates 5:16|marchez selon l’Esprit, et vous n’accomplirez pas le désir de la chair}. Il ne promet pas que ce désir disparaîtra. Le chrétien peut encore le ressentir, mais il n'est plus obligé de lui céder.</p>
 - **Source** : cours 19/06, lignes 216 et 217.
 
 ### 8. Les abus dénoncés par Luther
@@ -83,7 +83,7 @@ Trois fils réels et six légers, tous réparés. Contrôle passé.
 - **Avant** :
   > <p>D'autres désaccords s'ajoutèrent, sur les sacrements, sur l'autorité de la Tradition (la foi transmise dans l'Église depuis les Apôtres), sur le rôle du pape et des évêques. Il y avait aussi des abus réels dans l'Église, dont certains que Luther avait dénoncés dès 1517, et des intérêts politiques. Il fut excommunié en 1521, c'est-à-dire exclu de la communion de l'Église. Le mouvement parti de lui, la Réforme, a donné naissance au protestantisme, et les chrétiens d'Occident se sont divisés.</p>
 - **Après** :
-  > <p>D'autres désaccords s'ajoutèrent, sur les sacrements, sur l'autorité de la Tradition (la foi transmise dans l'Église depuis les Apôtres), sur le rôle du pape et des évêques. Il y avait aussi des intérêts politiques, et des abus réels dans l'Église, comme ceux que Luther avait dénoncés dès 1517 dans la prédication des indulgences, par lesquelles l'Église remet la peine qui reste due pour des péchés déjà pardonnés. Le concile de Trente réprimera ces abus. Luther fut excommunié en 1521, c'est-à-dire exclu de la communion de l'Église. Le mouvement parti de lui, la Réforme, a donné naissance au protestantisme, et les chrétiens d'Occident se sont divisés.</p>
+  > <p>D'autres désaccords s'ajoutèrent, sur les sacrements, sur l'autorité de la Tradition (la foi transmise dans l'Église depuis les Apôtres), sur le rôle du pape et des évêques. Il y avait aussi des intérêts politiques, et des abus réels dans l'Église. Luther en avait dénoncé dès 1517, dans la prédication des indulgences (la remise, par l'Église, de la peine qui reste due pour des péchés déjà pardonnés), et le concile de Trente les réprimera. Luther fut excommunié en 1521, c'est-à-dire exclu de la communion de l'Église. Le mouvement parti de lui, la Réforme, a donné naissance au protestantisme, et les chrétiens d'Occident se sont divisés.</p>
 - **Source** : cours 02/08, lignes 50 et 67 (thèses contre la prédication des indulgences ; « le concile de Trente les a réprimés »). La définition de l'indulgence est celle de l'initiation « Le Moyen Âge ».
 
 ### 9. Les quatre-vingt-quinze thèses
@@ -93,7 +93,7 @@ Trois fils réels et six légers, tous réparés. Contrôle passé.
 - **Avant** :
   > <p>Pendant quatre siècles, chaque camp a condamné la doctrine de l'autre. Au vingtième siècle, des théologiens catholiques et luthériens se sont remis à lire Paul ensemble. Le 31 octobre 1999, à Augsbourg, en Allemagne, l'Église catholique et la Fédération luthérienne mondiale ont signé une Déclaration commune sur la justification. Le jour était choisi : c'est l'anniversaire de celui où Luther publia, en 1517, les quatre-vingt-quinze thèses qui ouvrirent la Réforme.</p>
 - **Après** :
-  > <p>Pendant quatre siècles, chaque camp a condamné la doctrine de l'autre. Au vingtième siècle, des théologiens catholiques et luthériens se sont remis à lire Paul ensemble. Le 31 octobre 1999, à Augsbourg, en Allemagne, l'Église catholique et la Fédération luthérienne mondiale ont signé une Déclaration commune sur la justification. Le jour était choisi : c'est l'anniversaire de celui où Luther publia, en 1517, les quatre-vingt-quinze thèses sur les indulgences qui ouvrirent la Réforme.</p>
+  > <p>Pendant quatre siècles, chaque camp a condamné la doctrine de l'autre. Au vingtième siècle, des théologiens catholiques et luthériens se sont remis à lire Paul ensemble. Le 31 octobre 1999, à Augsbourg, en Allemagne, l'Église catholique et la Fédération luthérienne mondiale ont signé une Déclaration commune sur la justification. Le jour était choisi : c'est l'anniversaire de celui où Luther publia, en 1517, ses quatre-vingt-quinze thèses sur les indulgences, qui ouvrirent la Réforme.</p>
 - **Source** : cours 19/03, ligne 2087.
 
 ## Fils légers laissés
@@ -106,3 +106,16 @@ Trois fils réels et six légers, tous réparés. Contrôle passé.
 ## À décider par Emmanuel
 
 Rien.
+
+## Relecture
+
+Les neuf réparations tiennent, et leurs sources ont été rouvertes (cours et Chérubin). Cinq ont été raccourcies ou replacées ; les « après » ci-dessus donnent le texte final.
+
+- **Fil 1 (les Galates)** : « On sait seulement » disait trop, puisque Paul parle ailleurs de ces Églises (1 Corinthiens 16:1). La phrase est plus courte, et « plus tardive » suffit sans date à retenir.
+- **Fil 3 (Jérusalem et Rome)** : « à qui il avait écrit sans les connaître » répétait ce que la leçon vient de dire. Il reste « à qui il avait écrit », qui renoue avec la lettre.
+- **Fil 7 (le troisième argument)** : l'ajout séparait le verset de la phrase qui le commente (« Il ne promet pas que ce désir disparaîtra »). Il passe avant le verset et l'introduit ; le commentaire d'origine reprend sa place.
+- **Fil 8 (les abus)** : une seule phrase portait les intérêts politiques, les abus, 1517 et la définition des indulgences. Elle est coupée en deux, et la définition est entre parenthèses, comme celle de la Tradition juste avant.
+- **Fil 9 (les thèses)** : une virgule, pour que « qui ouvrirent la Réforme » porte sur les thèses et non sur les indulgences.
+- **Fils 2, 4, 5 et 6** : gardés tels quels. Le bélier répond à une vraie question du récit (« où est l'agneau ? »), et la phrase forte sur la foi d'Abraham reste à la fin.
+
+Les vingt leçons et le bilan ont été relus en suivant leurs annonces : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés restent d'accord avec le texte. Rien à décider.

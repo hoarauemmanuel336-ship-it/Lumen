@@ -11,7 +11,7 @@ Trois réels, huit légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 1135) :
   > D'où venait cette règle ? De deux passages de l'Ancien Testament. Voici le premier. Après la sortie d'Égypte, les Israélites envoyèrent des hommes explorer pendant quarante jours le pays que Dieu leur promettait. Au retour, ils prirent peur et refusèrent d'avancer. Dieu les condamna à rester quarante ans au désert, {Nombres 14:34|à raison d'un an par jour}. Relisez : Dieu dit là ce qu'il fait, cette fois-là, avec ces gens-là. Il ne donne pas une clé pour convertir tous les nombres de la Bible. Les dates que l'on a calculées ainsi sont d'ailleurs toutes passées.
 - **Après** (ligne 1135) :
-  > D'où venait cette règle ? De deux passages de l'Ancien Testament. Voici le premier. Après la sortie d'Égypte, les Israélites envoyèrent des hommes explorer pendant quarante jours le pays que Dieu leur promettait. Au retour, ils prirent peur et refusèrent d'avancer. Dieu les condamna à rester quarante ans au désert, {Nombres 14:34|à raison d'un an par jour}. Dans le second, le prophète Ézéchiel doit rester couché sur le côté, autant de jours que l'infidélité de son peuple a duré d'années : {Ézéchiel 4:6|je t'ai compté un jour pour une année}. Relisez ces deux passages : Dieu y dit ce qu'il fait, cette fois-là, avec ces gens-là. Il ne donne pas une clé pour convertir tous les nombres de la Bible. Les dates que l'on a calculées ainsi sont d'ailleurs toutes passées.
+  > D'où venait cette règle ? De deux passages de l'Ancien Testament. Voici le premier. Après la sortie d'Égypte, les Israélites envoyèrent des hommes explorer pendant quarante jours le pays que Dieu leur promettait. Au retour, ils prirent peur et refusèrent d'avancer. Dieu les condamna à rester quarante ans au désert, {Nombres 14:34|à raison d'un an par jour}. Dans le second, Dieu demande au prophète Ézéchiel de rester longtemps couché sur le côté, pour porter la faute de son peuple : {Ézéchiel 4:6|je t'ai compté un jour pour une année}. Les deux fois, Dieu dit ce qu'il fait, cette fois-là, avec ces gens-là. Il ne donne pas une clé pour convertir tous les nombres de la Bible. Les dates que l'on a calculées ainsi sont d'ailleurs toutes passées.
 - **Avant** (ligne 1183) :
   > <corrige><p>Le film s'inspire d'une phrase de saint Paul. Mais Paul décrit une venue du Christ annoncée par la voix de l'archange et par la trompette, avec la résurrection des morts. Il n'y a là rien de caché, et l'Apocalypse dit que tout œil le verra.</p><p>Quant au calcul, il transforme en règle générale ce que Dieu a fait une fois, avec le peuple qui refusait d'entrer dans le pays promis. Les dates qu'on en a tirées sont toutes passées, et Jésus a dit que personne ne connaît le jour. Votre cousin peut laisser là les calculs. Le livre lui demande autre chose : discerner, persévérer, espérer.</p></corrige>
 - **Après** (ligne 1183) :
@@ -25,7 +25,7 @@ Trois réels, huit légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 659) :
   > La Bête de Jean réunit les quatre en une seule. Pour ses premiers lecteurs, elle avait un nom. L'Empire romain leur arrivait par la mer, et ses empereurs se laissaient appeler « seigneur » et « dieu ». Voilà les « noms blasphématoires », c'est-à-dire des noms qui insultent Dieu en prenant sa place. Mais l'image va plus loin que Rome. La Bête est <b>le pouvoir politique qui se fait adorer</b>, partout où il réclame ce qui revient à Dieu.
 - **Après** (ligne 659) :
-  > La Bête de Jean réunit les quatre en une seule. C'est elle, déjà, qui avait tué les deux témoins. Pour ses premiers lecteurs, elle avait un nom. L'Empire romain leur arrivait par la mer, et ses empereurs se laissaient appeler « seigneur » et « dieu ». Voilà les « noms blasphématoires », c'est-à-dire des noms qui insultent Dieu en prenant sa place. Mais l'image va plus loin que Rome. La Bête est <b>le pouvoir politique qui se fait adorer</b>, partout où il réclame ce qui revient à Dieu.
+  > La Bête de Jean réunit les quatre en une seule. On l'avait déjà vue monter de l'abîme et tuer les deux témoins. Pour ses premiers lecteurs, elle avait un nom. L'Empire romain leur arrivait par la mer, et ses empereurs se laissaient appeler « seigneur » et « dieu ». Voilà les « noms blasphématoires », c'est-à-dire des noms qui insultent Dieu en prenant sa place. Mais l'image va plus loin que Rome. La Bête est <b>le pouvoir politique qui se fait adorer</b>, partout où il réclame ce qui revient à Dieu.
 - **Source** : Apocalypse 11:7 et 17:8 (Chérubin : « la Bête qui monte de l'abîme ») ; cours 20/06, ligne 916 (« le triomphe de la Bête sur les deux témoins »).
 
 ### 3. Les rois rassemblés à Harmaguédon
@@ -35,7 +35,7 @@ Trois réels, huit légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 931) :
   > En face, la Bête a rassemblé les rois de la terre et leurs armées. Les deux camps sont en présence. Et voici la phrase qui suit :
 - **Après** (ligne 931) :
-  > En face, la Bête a rassemblé les rois de la terre et leurs armées, ceux que les esprits mauvais avaient appelés à Harmaguédon. Les deux camps sont en présence. Et voici la phrase qui suit :
+  > En face se tient la Bête, avec les rois que les esprits mauvais avaient rassemblés à Harmaguédon, et leurs armées. Les deux camps sont en présence. Et voici la phrase qui suit :
 - **Source** : Cours 20/07, lignes 1101, 1378 et 1417 ; Apocalypse 16:14-16 et 19:19-21 (Chérubin).
 
 ## Fils légers, réparés
@@ -47,7 +47,7 @@ Trois réels, huit légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 867) :
   > Sur la terre, on se lamente. Au ciel, une foule immense crie « Alléluia », un mot hébreu qui veut dire « louez le Seigneur ». C'est le seul endroit du Nouveau Testament où on le trouve. Le ciel se réjouit d'abord parce que justice est faite à ceux que Babylone avait tués. Puis il a une seconde raison, et c'est une surprise :
 - **Après** (ligne 867) :
-  > Sur la terre, on se lamente. Au ciel, une foule immense crie « Alléluia », un mot hébreu qui veut dire « louez le Seigneur ». C'est le seul endroit du Nouveau Testament où on le trouve. Le ciel se réjouit d'abord parce que justice est faite à ceux que Babylone avait tués. Les martyrs la demandaient sous l'autel, et ils l'ont obtenue. Puis il a une seconde raison, et c'est une surprise :
+  > Sur la terre, on se lamente. Au ciel, une foule immense crie « Alléluia », un mot hébreu qui veut dire « louez le Seigneur ». C'est le seul endroit du Nouveau Testament où on le trouve. Le ciel se réjouit d'abord parce que justice est faite à ceux que Babylone avait tués, et qui criaient sous l'autel : « Jusqu'à quand ? » Puis il a une seconde raison, et c'est une surprise :
 - **Source** : Apocalypse 6:10 et 19:2 (Chérubin : « il a vengé sur elle le sang de ses serviteurs »).
 
 ### 5. « C'en est fait »
@@ -57,7 +57,7 @@ Trois réels, huit légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 784) :
   > La septième coupe est versée, et du trône sort une voix : {Apocalypse 16:17|C'en est fait.}
 - **Après** (ligne 784) :
-  > La septième coupe est versée. C'est la dernière, la colère de Dieu est allée jusqu'à son terme, et du trône sort une voix : {Apocalypse 16:17|C'en est fait.}
+  > La septième coupe est versée, la colère de Dieu s'achève, et du trône sort une voix : {Apocalypse 16:17|C'en est fait.}
 - **Source** : Cours 20/07, ligne 1105 : « La fureur de Dieu est achevée, la série des plaies est complète ».
 
 ### 6. La seconde mort promise à Smyrne
@@ -67,7 +67,7 @@ Trois réels, huit légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 965) :
   > Que devient celui dont le nom n'est pas dans le livre de vie ? Le texte dit qu'il est jeté dans l'étang de feu, et ajoute : {Apocalypse 20:14|C'est la seconde mort}. La première mort est celle du corps. La seconde est ce que l'Église appelle <b>l'enfer</b>. Il faut en parler avec exactitude. L'enfer existe, et il est éternel. Il consiste d'abord à être séparé de Dieu pour toujours, alors que l'homme est fait pour lui. On se sépare ainsi de lui par son propre choix, en mourant dans le péché mortel, c'est-à-dire une faute grave commise en le sachant et en le voulant, sans s'en être repenti et sans accueillir l'amour de Dieu (n. 1033 et 1035). L'Église n'a pas défini ce qu'est le feu dont parle l'Écriture. Et Dieu ne veut la perte de personne : il appelle chacun à revenir vers lui, et le livre le montre jusqu'à ses pages les plus sombres.
 - **Après** (ligne 965) :
-  > Que devient celui dont le nom n'est pas dans le livre de vie ? Le texte dit qu'il est jeté dans l'étang de feu, et ajoute : {Apocalypse 20:14|C'est la seconde mort}. La première mort est celle du corps. La seconde, celle dont le Christ, en écrivant à Smyrne, promettait de garder le vainqueur, est ce que l'Église appelle <b>l'enfer</b>. Il faut en parler avec exactitude. L'enfer existe, et il est éternel. Il consiste d'abord à être séparé de Dieu pour toujours, alors que l'homme est fait pour lui. On se sépare ainsi de lui par son propre choix, en mourant dans le péché mortel, c'est-à-dire une faute grave commise en le sachant et en le voulant, sans s'en être repenti et sans accueillir l'amour de Dieu (n. 1033 et 1035). L'Église n'a pas défini ce qu'est le feu dont parle l'Écriture. Et Dieu ne veut la perte de personne : il appelle chacun à revenir vers lui, et le livre le montre jusqu'à ses pages les plus sombres.
+  > Que devient celui dont le nom n'est pas dans le livre de vie ? Le texte dit qu'il est jeté dans l'étang de feu, et ajoute : {Apocalypse 20:14|C'est la seconde mort}, celle que la lettre à Smyrne promettait d'épargner au vainqueur. La première mort est celle du corps. La seconde est ce que l'Église appelle <b>l'enfer</b>. Il faut en parler avec exactitude. L'enfer existe, et il est éternel. Il consiste d'abord à être séparé de Dieu pour toujours, alors que l'homme est fait pour lui. On se sépare ainsi de lui par son propre choix, en mourant dans le péché mortel, c'est-à-dire une faute grave commise en le sachant et en le voulant, sans s'en être repenti et sans accueillir l'amour de Dieu (n. 1033 et 1035). L'Église n'a pas défini ce qu'est le feu dont parle l'Écriture. Et Dieu ne veut la perte de personne : il appelle chacun à revenir vers lui, et le livre le montre jusqu'à ses pages les plus sombres.
 - **Source** : Apocalypse 2:11 et 20:14 (Chérubin).
 
 ### 7. L'arbre de vie promis à Éphèse
@@ -87,7 +87,7 @@ Trois réels, huit légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 927) :
   > Un cavalier paraît, sur un cheval blanc. Il s'appelle {Apocalypse 19:11|Fidèle et Véritable}, tandis que les Bêtes trompaient tout le monde. Il porte aussi un nom que lui seul connaît, car personne n'aura jamais fini de le connaître. Un troisième nom dit qui il est :
 - **Après** (ligne 927) :
-  > Un cavalier paraît, sur un cheval blanc. On hésitait sur celui du premier sceau ; cette fois, ses noms ne laissent aucun doute. Il s'appelle {Apocalypse 19:11|Fidèle et Véritable}, tandis que les Bêtes trompaient tout le monde. Il porte aussi un nom que lui seul connaît, car personne n'aura jamais fini de le connaître. Un troisième nom dit qui il est :
+  > Un cavalier paraît, sur un cheval blanc. On hésitait sur celui du premier sceau ; les noms de celui-ci ne laissent aucun doute. Il s'appelle {Apocalypse 19:11|Fidèle et Véritable}, tandis que les Bêtes trompaient tout le monde. Il porte aussi un nom que lui seul connaît, car personne n'aura jamais fini de le connaître. Un troisième nom dit qui il est :
 - **Source** : Cours 20/07, « Le ciel ouvert et le cheval blanc » : « son identité restait discutée. Ici, aucun doute ».
 
 ### 9. Le retour de Jean
@@ -127,3 +127,14 @@ Trois réels, huit légers, tous réparés. Contrôle passé (corps : +1 %).
 
 ## À décider
 Rien.
+
+## Relecture
+Chaque ajout a été contrôlé dans la Chérubin et les cours 20/06 et 20/07. En suivant les annonces et les questions de toute l'initiation, aucun autre fil réel n'est apparu. Les « après » ci-dessus donnent le texte relu. Ce qui a été repris :
+- **1. Ézéchiel** : le geste restait sans raison (pourquoi couché ?) ; la phrase dit maintenant qu'il porte la faute de son peuple (Ézéchiel 4:4-6). « Relisez ces deux passages » devient « Les deux fois », car le lecteur n'a pas les passages sous les yeux.
+- **2. La Bête** : « monter de l'abîme » reprend les mots de l'annonce, pour que le lecteur reconnaisse la scène.
+- **3. Harmaguédon** : « ceux que » pouvait désigner les armées ; la phrase est remise d'aplomb.
+- **4. Les martyrs** : une phrase en moins, le rappel tient dans leur cri, « Jusqu'à quand ? ».
+- **5. « C'en est fait »** : raccourci (Apocalypse 15:1 : « par elles s'achève la fureur de Dieu »).
+- **6. La seconde mort** : le rappel coupait la définition de l'enfer ; il suit maintenant le verset, et la phrase sur l'enfer retrouve sa forme d'origine.
+- **8. Le cavalier** : « ses noms » était ambigu ; « les noms de celui-ci ».
+- **7, 9, 10 et 11** : gardés tels quels.

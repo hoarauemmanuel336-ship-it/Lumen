@@ -106,3 +106,11 @@ Deux réels et sept légers, tous réparés. Recherche relue en face du texte en
 - **La jeune esclave de Philippes** (leçon 12) : « La voilà délivrée » ferme son histoire, et Luc n'en dit pas plus.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+Les neuf fils tiennent, chaque ajout a été contrôlé dans sa source (Chérubin et `cours/19/01.txt`, `02.txt`, `12.txt`). Les annonces et les questions du cours entier ont été suivies jusqu'au bout : aucun fil réel oublié, et exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé. Trois ajouts retouchés, les « après » ci-dessus sont à jour :
+- **Barnabé** (fil 4) : la phrase ajoutée coupait le passage entre les deux équipes et la blessure. Avant : « cela fait deux équipes au lieu d'une. Luc ne suit plus que Paul. » Après : « cela fait deux équipes au lieu d'une, et Luc ne suivra plus que celle de Paul. »
+- **Philippe** (fil 6) : « l'Esprit emporte Philippe » restait sans direction. Avant : « Puis l'Esprit emporte Philippe, qui ira prêcher de ville en ville. » Après : « Puis l'Esprit emporte Philippe plus loin, où il prêchera de ville en ville. » (Actes 8:40)
+- **Les loups** (fil 8) : « gens » revenait deux fois dans le paragraphe et la phrase était lourde. Avant : « montre cette Église aux prises avec des gens qui enseignent une fausse doctrine. » Après : « montre, à Éphèse, des hommes qui enseignent une fausse doctrine. » Le cours le dit : ce que Paul annonçait à Milet, « la première lettre à Timothée le montre arrivé » (`cours/19/12.txt`, ligne 231).
+
+Rien ne demande une décision d'Emmanuel.
