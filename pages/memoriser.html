@@ -1082,8 +1082,9 @@ function isBase(catId){return PRE.some(c=>c.id===catId);}
 
    LE TIRAGE est automatique : les places se partagent entre jaune, rouge et
    vert d'après le nombre de versets de chacun ; les groupes arrêtés au départ
-   de la séance ; chacun son tour dans un groupe. Le vert prend au plus une
-   question sur six, et un verset neuf ne bloque jamais un ancien. Un verset répondu attend quatre autres questions
+   de la séance ; chacun son tour dans un groupe. Le vert prend au plus trois
+   questions sur douze (une dans un cycle de six, deux dans le suivant), et un
+   verset neuf ne bloque jamais un ancien. Un verset répondu attend quatre autres questions
    avant de revenir ; s'il manque de quoi remplir une place, elle va au vert. */
 /* ── L'HEURE VIENT DU SERVEUR ──
    La date d'un passage (p.t) se prend sur l'heure du serveur qui sert la
@@ -1172,8 +1173,9 @@ function answer(id,ok,rap){
    Trois groupes, réglés sur la couleur affichée : le JAUNE (ce qu'on connaît
    moyennement), le ROUGE et le NEUF (ce qu'on ne maîtrise pas), le VERT (ce
    qu'on maîtrise). Leurs parts se règlent sur le nombre de versets de chacun
-   (voir tireGroupe), avec un vert tous les six au plus (« mets un vert tous
-   les six »). Un groupe vide cède sa place (voir nextItem) ; s'il ne reste que du vert, tout lui
+   (voir tireGroupe), avec trois verts toutes les douze questions au plus : un
+   cycle de six en a un, le suivant deux (Emmanuel : « que 1 cycle sur deux
+   le vert passe deux fois au lieu de une »). Un groupe vide cède sa place (voir nextItem) ; s'il ne reste que du vert, tout lui
    revient.
    À l'intérieur d'un groupe : ce que la séance n'a pas encore montré, du
    plus faible au plus solide ; puis le plus anciennement vu. Rien n'est
@@ -1187,9 +1189,11 @@ function answer(id,ok,rap){
    jaunes, et deux verts plus souvent que dix jaunes (Emmanuel : « il faut
    corriger ça »). Un verset pèse donc selon sa couleur, et les places se
    partagent selon ces poids, sous deux plafonds : le vert ne prend pas plus
-   d'une place sur six, le rouge pas plus de deux sur cinq des places qui
-   restent. Aux plafonds, l'ordre est jaune, jaune, rouge, jaune, rouge, vert. */
-const POIDS_TIRAGE={j:3,r:2,v:1.5}, PART_V_MAX=1/6, PART_R_MAX=2/5;
+   de trois places sur douze, soit une toutes les quatre questions, le rouge
+   pas plus de deux sur cinq des places qui restent. Aux plafonds, les douze
+   premières sont jaune, jaune, rouge, vert, jaune, rouge, puis jaune, vert,
+   jaune, rouge, jaune, vert. */
+const POIDS_TIRAGE={j:3,r:2,v:1.5}, PART_V_MAX=3/12, PART_R_MAX=2/5;
 /* le groupe du tirage ; nj, nr, nv : le nombre de versets de chacun (pour le
    rouge, ceux de la fenêtre). La part d'une couleur s'accumule de tirage en
    tirage ; une place entière atteinte, c'est à elle. */
