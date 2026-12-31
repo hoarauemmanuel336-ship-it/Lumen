@@ -1183,25 +1183,33 @@ function answer(id,ok,rap){
    ramène, à quatre questions d'écart au moins (voir ECART_MIN), et une bonne réponse n'abaisse rien (voir answer).
    Un verset neuf, jamais vu, appartient au rouge : c'est ce qu'on ne
    maîtrise pas, par définition. */
-/* ── CHAQUE JAUNE PLUS SOUVENT QUE CHAQUE ROUGE, CHAQUE ROUGE QUE CHAQUE VERT ──
+/* ── CHAQUE JAUNE PLUS SOUVENT QUE CHAQUE ROUGE, ET AU MOINS AUTANT QUE CHAQUE VERT ──
    La priorité vaut verset par verset, pas seulement pour la couleur entière :
    avec des parts fixes, cinq rouges reviendraient chacun plus souvent que vingt
    jaunes, et deux verts plus souvent que dix jaunes (Emmanuel : « il faut
-   corriger ça »). Un verset pèse donc selon sa couleur, et les places se
-   partagent selon ces poids, sous deux plafonds : le vert ne prend pas plus
-   de trois places sur douze, soit une toutes les quatre questions, le rouge
-   pas plus de deux sur cinq des places qui restent. Aux plafonds, les douze
+   corriger ça »).
+   Le VERT prend trois places sur douze, soit une toutes les quatre questions :
+   une dans un cycle de six, deux dans le suivant. Il n'en prend moins que si,
+   à ce rythme, un vert revenait plus souvent qu'un jaune (ou qu'un rouge,
+   quand il n'y a pas de jaune). Avec peu de verts, un vert peut donc revenir
+   un peu plus souvent qu'un rouge : Emmanuel l'a choisi, pour que
+   l'alternance se voie dès les premiers verts.
+   Le reste se partage entre jaune et rouge, un jaune pesant 3 et un rouge 2,
+   le rouge ne dépassant pas deux places sur cinq. À ces plafonds, les douze
    premières sont jaune, jaune, rouge, vert, jaune, rouge, puis jaune, vert,
    jaune, rouge, jaune, vert. */
-const POIDS_TIRAGE={j:3,r:2,v:1.5}, PART_V_MAX=3/12, PART_R_MAX=2/5;
+const POIDS_TIRAGE={j:3,r:2}, PART_V_MAX=3/12, PART_R_MAX=2/5;
 /* le groupe du tirage ; nj, nr, nv : le nombre de versets de chacun (pour le
    rouge, ceux de la fenêtre). La part d'une couleur s'accumule de tirage en
    tirage ; une place entière atteinte, c'est à elle. */
 function tireGroupe(nj,nr,nv){
-  const j=POIDS_TIRAGE.j*nj, r=POIDS_TIRAGE.r*nr, v=POIDS_TIRAGE.v*nv;
-  S.cumulV=(S.cumulV||0)+(nv?Math.min(PART_V_MAX,v/(j+r+v)):0);
+  const j=POIDS_TIRAGE.j*nj, r=POIDS_TIRAGE.r*nr;
+  const partR=nr?Math.min(PART_R_MAX,r/(j+r)):0;
+  /* la part où un vert revient exactement aussi souvent qu'un jaune */
+  const egal=nj?(1-partR)*nv/(nj+(1-partR)*nv):nv/(nr+nv);
+  S.cumulV=(S.cumulV||0)+(nv?Math.min(PART_V_MAX,egal):0);
   if(S.cumulV>=1-1e-9){ S.cumulV-=1; return 'v'; }
-  S.cumulR=(S.cumulR||0)+(nr?Math.min(PART_R_MAX,r/(j+r)):0);
+  S.cumulR=(S.cumulR||0)+partR;
   if(S.cumulR>=1-1e-9){ S.cumulR-=1; return 'r'; }
   return 'j';
 }
