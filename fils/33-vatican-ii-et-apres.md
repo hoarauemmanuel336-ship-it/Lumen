@@ -94,7 +94,7 @@ Chaque fait ajouté a été relu dans les cours indiqués ; l'initiation a été
 - **Fil 2, raccourci.** « Doit négocier avec l'opposition » : l'opposition n'était pas présentée, et la contrainte n'est pas dans le cours.
 - **Fil 4, raccourci.** « Un évêque de Madagascar » faisait naître une question sans réponse, et « conseiller » revenait à la phrase suivante dans un autre sens.
 - **Fil 5, retiré.** La leçon 2 dit déjà que le livre est chez Mgr Roncalli, représentant du pape à Paris, et demande de retenir son nom. La leçon 3 redonne le nom et le poste : le lecteur fait le lien, et l'ajout répétait le même fait en alourdissant la fin du paragraphe.
-- **Fil 8, resserré.** Le texte final est rattaché à l'idée du paragraphe (écouter avant de décider). « Aussitôt » est retiré : le cours dit seulement que François l'a approuvé.
+- **Fil 8, resserré.** Le texte final est rattaché à l'idée du paragraphe (écouter avant de décider). « Aussitôt » et « par exemple », exacts mais inutiles ici, sont retirés.
 - **Fils 3, 6 et 7** : gardés tels quels, conformes aux cours.
 - **Fil léger vu et laissé** : des évêques souhaitaient une condamnation du communisme (leçon 3), et le concile n'en dit rien. L'introduction annonce qu'il n'a condamné personne, et la leçon 10 dit quelle fut sa seule condamnation.
 - Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
