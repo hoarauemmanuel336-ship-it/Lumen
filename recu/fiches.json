@@ -1,0 +1,9 @@
+{
+ "espece": "meditation",
+ "fichiers": [
+  "journal.json",
+  "reglages.json",
+  "2027-01-01.json"
+ ],
+ "introuvables": []
+}
