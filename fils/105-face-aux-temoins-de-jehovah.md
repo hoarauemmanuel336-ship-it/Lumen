@@ -58,7 +58,7 @@ Lu en entier (26 leçons et le bilan). Deux fils réels et cinq légers, tous r�
   > <p>Cela s'est peut-être vu dès le premier siècle. À Thessalonique, certains chrétiens ne travaillaient plus. La même lettre met en garde ceux qui croyaient le jour du Seigneur déjà là, et l'on rapproche souvent les deux faits. Paul ne leur fait pas un cours sur les dates. Il leur demande {2 Thessaloniciens 3:12|qu’ils travaillent dans le calme et mangent le pain qu’ils auront gagné}.</p>
 - **Après** (ligne 628) :
   > <p>Cela s'est peut-être vu dès le premier siècle. À Thessalonique, certains chrétiens ne travaillaient plus. La lettre où Paul leur en parle met aussi en garde ceux qui croyaient le jour du Seigneur déjà là, et l'on rapproche souvent les deux faits. Il ne leur fait pas un cours sur les dates. Il leur demande {2 Thessaloniciens 3:12|qu’ils travaillent dans le calme et mangent le pain qu’ils auront gagné}.</p>
-- **Source** : 2 Thessaloniciens 2:2 et 3:11-12, déjà cités par l'initiation.
+- **Source** : 2 Thessaloniciens 2:2 et 3:12, déjà cités par l'initiation.
 
 ### 6. Les lacunes des tablettes
 - **Où** : leçon 10, « 607, la première pierre ».
