@@ -100,7 +100,9 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
   box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 0 rgba(255,255,255,.04);transition:box-shadow .25s,background .25s;-webkit-tap-highlight-color:transparent}
 .et-choix-c{flex:none;min-width:2.6em;font-size:16px;font-weight:500;color:var(--a)}
 .et-choix-x{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
-.et-choix-n{font-size:19px;font-weight:600;line-height:1.3;transition:color .25s}
+/* le nom d'un cours suit la taille du texte, comme sa ligne de présentation,
+   pour rester plus grand qu'elle */
+.et-choix-n{font-size:calc(19px*var(--lvz,1));font-weight:600;line-height:1.3;transition:color .25s}
 .et-choix-d{font-size:calc(16.5px*var(--lvz,1));line-height:1.4;color:var(--h-t3)}
 @media (hover:hover) and (pointer:fine){
   .et-choix-l a:hover{background:rgba(255,255,255,.045);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.25),inset 0 1px 0 rgba(255,255,255,.04)}
@@ -113,7 +115,7 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
   .et-ban-d{margin-top:12px;font-size:calc(15.5px*var(--lvz,1))}
   .et-choix-l a{gap:12px;padding:16px 14px}
   .et-choix-t{font-size:31px}
-  .et-choix-n{font-size:18px}
+  .et-choix-n{font-size:calc(18px*var(--lvz,1))}
   .et-choix-d{font-size:calc(16px*var(--lvz,1))}
 }
 
@@ -142,7 +144,9 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-ini-h::before{content:'';flex:none;width:20px;margin-left:-6px}
 .et-ini-t,.et-ini-d{text-align:center;text-wrap:balance}
 .et-ini-d{margin-top:6px;font-size:calc(17.5px*var(--lvz,1));line-height:1.4;color:var(--h-t2)}
-.et-ini-t{font-family:var(--fc);font-size:29px;font-weight:500;line-height:1.15;transition:color .25s}
+/* un titre garde sa taille, sauf quand la taille du texte grossit au point
+   que sa description le rattraperait : il grandit alors avec elle */
+.et-ini-t{font-family:var(--fc);font-size:max(29px,calc(23px*var(--lvz,1)));font-weight:500;line-height:1.15;transition:color .25s}
 .et-ini-v{flex:none;width:20px;margin-right:-6px;font:400 40px/.7 var(--fe);text-align:center;color:var(--a);transform:translateY(-5px);transition:color .25s}
 .et-ini-a{flex:1;min-width:0;font-size:17.5px;font-weight:500;line-height:1.35}
 .et-sec-h{display:flex;align-items:center;gap:16px;width:calc(100% - 2px);margin:0 1px;padding:14px 27px;background:none;border:0;border-top:1px solid rgba(255,255,255,.16);color:#fff;font-family:var(--fe);text-align:left;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
@@ -175,7 +179,7 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
   .et-glb svg{width:26px;height:26px}
   .et-glb~.et-choix-t{padding:0 52px}
   .et-ini-h{gap:14px;padding:20px 17px 18px}
-  .et-ini-t{font-size:26px}
+  .et-ini-t{font-size:max(26px,calc(20.5px*var(--lvz,1)))}
   .et-ini-d{font-size:calc(16.5px*var(--lvz,1))}
   .et-sec-h{padding:15px 17px}
   .et-sec-bi .et-choix-l li{margin:0 17px}
@@ -197,7 +201,7 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-vp-x{flex:1;min-width:0;display:flex;align-items:baseline;gap:16px}
 .et-vp-c{flex:none;min-width:2.6em;font-size:16px;font-weight:500;color:var(--a)}
 .et-vp-tx{min-width:0;display:flex;flex-direction:column;gap:5px}
-.et-vp-n{font-family:var(--fc);font-size:26px;font-weight:500;line-height:1.15}
+.et-vp-n{font-family:var(--fc);font-size:max(26px,calc(21.5px*var(--lvz,1)));font-weight:500;line-height:1.15}
 .et-vp-d{font-size:calc(17px*var(--lvz,1));line-height:1.4;color:var(--h-t3)}
 .et-vp.avenir .et-vp-n{color:rgba(255,255,255,.55)}
 .et-vp-bs{flex:none;display:grid;grid-template-columns:repeat(2,152px);gap:8px}
@@ -340,7 +344,7 @@ html body .et-au-fen.on{display:flex}
 @media (max-width:640px){
   .et-vp{flex-direction:column;align-items:stretch;gap:14px;padding:16px 14px}
   .et-vp-x{gap:12px}
-  .et-vp-n{font-size:24px}
+  .et-vp-n{font-size:max(24px,calc(20px*var(--lvz,1)))}
   .et-vp-d{font-size:calc(16px*var(--lvz,1))}
   .et-vp-bs{grid-template-columns:1fr 1fr}
   .et-vp-b{justify-content:center;padding:12px 8px}

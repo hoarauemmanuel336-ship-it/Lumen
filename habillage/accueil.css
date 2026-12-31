@@ -44,7 +44,9 @@ html body .lit-etiq{display:inline-flex;align-items:center;gap:8px;min-height:40
 /* au survol, seul le contour s'allume, comme l'onglet « Bible » du bord
    gauche : le fond reste vide (Emmanuel) */
 html body .lit-etiq:is(:hover,:focus-visible){border-color:var(--h-or);background:none;outline:none}
-html body .lit-etiq sup,html body .lit-val sup,html body .vers-dit sup{font-size:.62em;line-height:0}
+html body :is(.lit-etiq,.lit-val,.vers-dit,.lit-aussi,.lit-av-n,.saint-nom,.saint-ong,.saint-t,.lect-corps) sup{font-size:.62em;line-height:0}
+html body .lit-uni{white-space:nowrap}
+html body .lit-fete sup{font-size:.55em;line-height:0}
 html body .lit-etiq .lit-coul{margin-right:-1px}
 html body .ic-info,html body .ic-chev{flex:none;color:var(--h-t3);transition:color .25s}
 html body :is(.lit-etiq,.lit-mot-b,.off-i,.lit-rang,.off-tous):is(:hover,:focus-visible) :is(.ic-info,.ic-chev){color:var(--h-or)}
@@ -57,7 +59,7 @@ html body .lit-office{flex:0 0 360px;box-sizing:border-box;padding:26px 28px;dis
 html body .off-nom{display:flex;align-items:center;gap:10px;margin:0;font-family:var(--h-titre);font-weight:400;font-size:36px;line-height:1.1;color:#fff}
 html body .off-i{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border:0;background:none;cursor:pointer}
 html body .off-i .ic-info{width:16px;height:16px}
-html body .off-dit{margin:0;font-size:16px;line-height:1.5;color:var(--h-t2)}
+html body .off-dit{margin:0;font-size:16px;line-height:1.5;color:var(--h-t2);text-wrap:pretty}
 html body .off-prier{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;background:var(--h-or-plein);color:#000;font-family:var(--h-ui);font-size:16px;font-weight:600;text-decoration:none;transition:background .25s,box-shadow .3s}
 html body .off-prier:is(:hover,:focus-visible){background:color-mix(in srgb,var(--h-or) 70%,#fff);box-shadow:0 0 26px -4px color-mix(in srgb,var(--h-or) 85%,transparent);outline:none}
 html body .off-tous{display:flex;align-items:center;justify-content:space-between;min-height:42px;padding-top:8px;border-top:1px solid var(--h-l1);font-size:15.5px;color:var(--h-t1);text-decoration:none}
@@ -114,7 +116,12 @@ html body .lit-rang .lit-val{flex:1;min-width:0;line-height:1.35}
 html body .lit-rang .ic-chev{margin-left:auto}
 html body button.lit-rang:is(:hover,:focus-visible){outline:none}
 html body button.lit-rang:is(:hover,:focus-visible) .lit-val{color:#fff}
-html body .lit-pt{margin:0;padding:3px 0;color:var(--h-t1)}
+html body .lit-pt{margin:0;padding:3px 0;color:var(--h-t1);text-wrap:pretty}
+/* les textes de l'accueil sont alignés à gauche et à droite (Emmanuel) :
+   la méditation, le saint du jour, l'intention du pape. Une mention d'une
+   seule phrase courte (« Ni obligation, ni jeûne… ») reste à gauche : étirée
+   sur deux lignes, elle laisserait de grands trous entre ses mots */
+html body .lit-intention{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 html body .lit-doux{margin:0;color:var(--h-t3);font-style:italic}
 
 /* « Vers … » : une case par semaine du temps, puis la semaine, le compte
@@ -127,13 +134,18 @@ html body .vers-cases.fines{gap:3px}
 html body .vers-cases.fines span{height:18px}
 html body .vers-cases .vers-passe{border:0;opacity:.35}
 html body .vers-cases .vers-ici{border:0;background:var(--h-or-plein)}
-html body .vers-dit{margin:0 0 6px;font-size:15.5px;line-height:1.5;color:var(--h-t2)}
+html body .vers-dit{display:flex;flex-wrap:wrap;clip-path:inset(0 0 0 .95em);margin:0 0 6px -.95em;font-size:15.5px;line-height:1.5;color:var(--h-t2)}
+/* le point qui sépare deux indications se tient avant la seconde, dans une
+   marge que le bloc coupe : quand elle passe à la ligne, il disparaît au
+   lieu de rester seul au bout ou au début d'une ligne */
+html body .vers-dit>span{position:relative;padding-left:.95em;text-wrap:pretty}
+html body .vers-dit>span::before{content:'·';position:absolute;left:.36em}
 html body .vers-dit .lit-mot-b{color:var(--h-t2)}
 
 /* une date à venir : le nom à gauche, la date à droite */
 html body .lit-av{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:4px 0}
 html body .lit-av-d{flex:none;color:var(--h-t3);font-size:15.5px}
-html body .lit-av-n{color:var(--h-t1)}
+html body .lit-av-n{color:var(--h-t1);text-wrap:balance}
 
 /* ── la méditation du jour ──
    Le titre en Cormorant ; le lecteur : un rond crème qui lance et arrête
@@ -176,7 +188,7 @@ html body .med-texte{position:relative;height:15.5em;overflow:hidden;scrollbar-w
 html body .med-texte::-webkit-scrollbar{display:none}
 html body .med-defil{will-change:transform}
 html body .med-defil{padding:.6em 0 9em}
-html body .med-texte p{margin:0 0 .85em}
+html body .med-texte p{margin:0 0 .85em;text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 html body .med-texte .mw{cursor:pointer;transition:color .6s ease}
 html body .med-texte .mw.it{font-style:italic}
 html body .med-texte .mw.gr{font-weight:600}
@@ -194,7 +206,7 @@ html body .lit-medit .med-avant{margin-top:10px}
    crédits qui deviennent justes ; un trait crème la distingue du reste */
 html body .med-proprio{margin:20px 0 0;padding:2px 0 2px 16px;border-left:2px solid color-mix(in srgb,var(--h-or) 60%,transparent)}
 html body .med-proprio-l{display:block;margin:0 0 4px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--h-t3)}
-html body .med-proprio p{margin:0;font-size:15.5px;line-height:1.5;color:var(--h-t2)}
+html body .med-proprio p{margin:0;font-size:15.5px;line-height:1.5;color:var(--h-t2);text-align:justify;-webkit-hyphens:auto;hyphens:auto}
 /* la fenêtre des méditations précédentes, sur le modèle des feuilles du site */
 html body .overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center}
 html body .overlay.on{display:flex}
@@ -256,28 +268,41 @@ html body .med-m-b:disabled{color:var(--h-t3);border-color:var(--h-l1);opacity:.
   html body .lit{padding-top:22px}
   html body .lit-haut{gap:18px}
   html body .lit-tete{gap:8px}
-  html body .lit-fete{font-size:30px}
-  html body .lit-etiqs{flex-wrap:nowrap;gap:7px}
-  html body .lit-etiq{flex-shrink:0;min-height:38px;padding:0 9px;gap:5px;font-size:14px}
+  /* la fête, ses étiquettes, puis l'autre saint du jour : son rang en petit,
+     son nom dessous, plus clair, la pastille de sa couleur dans la marge */
+  html body .lit-fete{line-height:1.12}
+  html body .lit-etiqs{gap:7px;margin:8px 0 0}
+  html body .lit-etiq{flex-shrink:0;min-height:40px;padding:0 9px;gap:5px}
+  html body .lit-tete .lit-aussi{position:relative;margin:10px 0 0;padding-left:20px;line-height:1.25}
+  html body .lit-tete .lit-aussi .lit-coul{position:absolute;left:0;margin:0}
+  html body .lit-tete .lit-aussi-r{display:block;margin:0 0 3px;color:var(--h-t3)}
+  html body .lit-tete .lit-aussi-p{display:none}
+  html body .lit-tete .lit-aussi-n{display:block;color:var(--h-t1);text-wrap:pretty}
+  html body .lit-tete .lit-aussi-m{color:var(--h-t3)}
   html body .lit-office{padding:20px;gap:12px}
   html body .off-nom{font-size:30px}
-  html body .off-dit{font-size:15px}
+  html body :is(.off-dit,.vers-dit,.lit-pt){line-height:1.38}
+  html body .lit-pt{padding:5px 0}
+  html body .lit-intention-t{display:block;text-align:left;-webkit-hyphens:none;hyphens:none}
+  html body .lit-av{padding:6px 0;line-height:1.25}
   html body .lit-jour{margin:20px -20px 0 0}
   html body .lit-milieu{margin-top:28px}
   html body .lit-bas{margin-top:28px}
   html body .lit-bloc{grid-template-columns:1fr;gap:12px;padding:22px 0}
   html body .lit-saint{margin-top:28px}
-  html body .med-titre{font-size:27px}
   html body .med-lecteur{gap:10px}
   html body .med-jouer{width:50px;height:50px}
 }
 
 /* ── LA TAILLE DU TEXTE (« Mon compte ») ──
-   Ce qui se lit sur l'accueil suit le réglage A− / A / A+ : la fête du
-   jour et la vie de l'Église, ce qu'est l'office du moment, le titre et le
-   texte de la méditation, « Vers … », la note réservée à Emmanuel. Les
-   intitulés des blocs, les étiquettes, la frise de la journée et le
-   lecteur (boutons, minutes) gardent leur taille. */
+   Ce qui se lit sur l'accueil suit le réglage A− / A / A+ : la vie de
+   l'Église, ce qu'est l'office du moment, le texte de la méditation,
+   « Vers … », la note réservée à Emmanuel. Les intitulés des blocs, la
+   frise de la journée et le lecteur (boutons, minutes) gardent leur
+   taille. Sur téléphone, les grands titres grandissent peu : à la plus
+   grande taille, ils prendraient trois lignes ; les petites mentions
+   (étiquettes, rang d'un saint, nom d'une lecture) grandissent un peu, pour
+   ne pas paraître minuscules à côté du texte. */
 html body .lit-fete{font-size:calc(46px*var(--lvz,1))}
 html body .off-dit{font-size:calc(16px*var(--lvz,1))}
 html body .vers-dit{font-size:calc(15.5px*var(--lvz,1))}
@@ -288,9 +313,27 @@ html body .med-titre{font-size:calc(30px*var(--lvz,1))}
 html body .med-texte{font-size:calc(17px*var(--lvz,1))}
 html body .med-proprio p{font-size:calc(15.5px*var(--lvz,1))}
 @media(max-width:720px){
-  html body .lit-fete{font-size:calc(30px*var(--lvz,1))}
-  html body .off-dit{font-size:calc(15px*var(--lvz,1))}
-  html body .med-titre{font-size:calc(27px*var(--lvz,1))}
+  html body .lit-fete{font-size:calc(22px + 8px*var(--lvz,1))}
+  /* les mentions courtes grandissent moins que les textes de lecture : à la
+     plus grande taille, chacune tient encore sur sa ligne (« Ni obligation,
+     ni jeûne, ni abstinence », une fête à venir et sa date) au lieu de se
+     casser en deux bouts */
+  html body .off-dit{font-size:calc(5px + 10px*var(--lvz,1))}
+  html body .lit-corps{font-size:calc(7px + 10px*var(--lvz,1))}
+  html body .vers-dit{font-size:calc(7.5px + 8px*var(--lvz,1))}
+  html body .lit-rang .lit-val{font-size:calc(12.4px + 4.6px*var(--lvz,1));text-wrap:pretty}
+  html body .chap.lit-chapelet{gap:14px}
+  html body .chap .chap-jour{font-size:19px}
+  html body .lit-av-n{text-wrap:pretty;font-size:calc(9px + 8px*var(--lvz,1))}
+  html body .lit-av-d{font-size:calc(9.5px + 6px*var(--lvz,1))}
+  html body .med-titre{font-size:calc(19px + 8px*var(--lvz,1))}
+  html body .lit-etiq{font-size:calc(11px + 3px*var(--lvz,1))}
+  html body .lit-aussi{font-size:calc(16px*var(--lvz,1))}
+  html body .lit-tete .lit-aussi-n{font-size:calc(9px + 8px*var(--lvz,1))}
+  html body .lit-tete .lit-aussi-r{font-size:calc(11px + 3px*var(--lvz,1))}
+  html body .lit-rang .lit-mot{font-size:calc(10.5px + 3px*var(--lvz,1))}
+  /* la pastille se pose sur la première ligne du nom, sous celle du rang */
+  html body .lit-tete .lit-aussi .lit-coul{top:calc((11px + 3px*var(--lvz,1))*1.25 + 3px + (9px + 8px*var(--lvz,1))*.625 - 4px)}
 }
 
 /* ── LE MISSEL ──
@@ -602,6 +645,11 @@ html body .lit-saint-c.replie.se-replie .saint-plus{display:none}
   html body .lit-saint-c.avec-img{display:block}
   html body .lit-saint-c.avec-img.replie{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px}
   html body .lit-saint-c.replie .saint-img{margin:0}
+  /* la notice passe sous la vignette et le nom, sur toute la largeur : à
+     côté de l'image, une ligne ne portait que deux ou trois mots */
+  html body .lit-saint-c.avec-img.replie .saint-txt{display:contents}
+  html body .lit-saint-c.avec-img.replie{align-items:center}
+  html body .lit-saint-c.avec-img.replie .saint-t{grid-column:1/-1}
   html body .lit-saint-c.replie .saint-img img{width:76px;height:76px;margin:0}
   html body .lit-saint-c.replie .saint-nom{font-size:21px}
   html body .saint-img{margin:0 0 18px}
@@ -765,7 +813,8 @@ html body .pr-ave{font-size:calc(17px*var(--lvz,1))}
 html body .ch-jours,html body .ch-v,html body .ch-etapes,html body .ch-pr{font-size:calc(17px*var(--lvz,1))}
 html body .ch-note,html body .ch-doux{font-size:calc(16px*var(--lvz,1))}
 @media(max-width:720px){
-  html body .lit-saint-c.replie .saint-nom{font-size:calc(21px*var(--lvz,1))}
+  html body .lit-saint-c.replie .saint-nom{font-size:calc(11px + 10px*var(--lvz,1))}
+  html body .saint-nom{font-size:calc(16px + 10px*var(--lvz,1))}
 }
 @media(max-width:720px){
   html body .int-texte{font-size:calc(21px*var(--lvz,1))}

@@ -36,6 +36,13 @@
   function ordinal(n) { return n === 1 ? '1re' : n + 'e'; }
   function ord(n) { return n === 1 ? '1<sup>re</sup>' : n + '<sup>e</sup>'; }
   function typo(s) { return String(s).replace(/ - /g, ', ').replace(/ ([:;!?»])/g, NB + '$1').replace(/« /g, '«' + NB); }
+  /* un nom ou un texte à afficher, ses rangs en petites lettres hautes, comme
+     on les écrit : « 7ᵉ », « 1er », « Sylvestre Ier ». Le « ᵉ » tout fait du
+     calendrier n'existe pas dans la police des titres, et le chiffre d'un
+     pape ne passe pas seul à la ligne suivante. */
+  function net(s) {
+    return esc(typo(s)).replace(/(\d)ᵉ/g, '$1<sup>e</sup>').replace(/\b1er\b/g, '1<sup>er</sup>').replace(/ Ier\b/g, NB + 'I<sup>er</sup>');
+  }
   var fmtLong = new Intl.DateTimeFormat('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   var fmtCourt = new Intl.DateTimeFormat('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' });
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
@@ -77,8 +84,17 @@
     if (!intent) return;
     v.insertAdjacentHTML('beforeend', ligneIntention(intent, dateDeCle(k)));
   }
+  /* le navigateur ne coupe pas le dernier mot d'un texte justifié : long, il
+     passerait seul à la dernière ligne et laisserait de grands trous dans
+     celle d'avant. Ses coupes possibles sont donc posées ici, entre deux
+     syllabes, à trois lettres au moins de chaque bout. */
+  function dernierMot(s) {
+    return s.replace(/[a-zà-ÿœ]{9,}(?=[^a-zà-ÿœ]*$)/i, function (m) {
+      return m.slice(0, 2) + m.slice(2, -2).replace(/([aeiouyà-ÿœ]n?)(?=(?:[cpt]h|gn|[bcdfgpt][lr]|[bcdfgjklmpqrstvxz])[aeiouyà-ÿœ])/gi, '$1\u00AD') + m.slice(-2);
+    });
+  }
   function ligneIntention(intent, d) {
-    return '<p class="lit-pt lit-intention">' + exBtn('Intention du pape', 'intention') + ' pour ' + esc(MOIS[d.getMonth()]) + NB + ': «' + NB + esc(typo(intent[0])) + NB + '»</p>';
+    return '<p class="lit-pt lit-intention"><span class="lit-intention-t">' + exBtn('Intention du pape', 'intention') + ' pour' + NB + esc(MOIS[d.getMonth()]) + NB + ':</span> «' + NB + dernierMot(esc(typo(intent[0]))) + NB + '»</p>';
   }
   function dateDeCle(k) { var p = k.split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
 
@@ -257,7 +273,7 @@
     if (j.s === 'AV') { titre = 'Vers Noël'; cible = 'Noël ' + dans(reste); }
     else if (j.s === 'CA' || j.s === 'TR') { titre = 'Vers Pâques'; var p = plus(j.s === 'TR' ? fin : finDuTemps(apres), 1); n = Math.round((p - d) / 864e5); cible = 'Pâques ' + dans(n); }
     else if (j.s === 'PA') { titre = 'Vers la Pentecôte'; n = Math.round((fin - d) / 864e5); cible = 'Pentecôte ' + dans(n); }
-    else if (j.s === 'NO') { titre = 'Le temps de Noël'; cible = 'jusqu’au ' + esc(jour(fin).n) + ', le ' + esc(dateLongue(fin).replace(/ \d{4}$/, '')); }
+    else if (j.s === 'NO') { titre = 'Le temps de Noël'; cible = 'jusqu’au ' + esc(jour(fin).n) + ', le ' + esc(dateLongue(fin).replace(/ \d{4}$/, '')).replace(/ /g, NB); }
     else if (ja && ja.s === 'CA') { titre = 'Vers le Carême'; cible = 'Mercredi des Cendres ' + dans(reste); }
     else { titre = 'Vers l’Avent'; cible = 'Premier dimanche de l’Avent ' + dans(reste); }
     /* une case par semaine du temps, d'après le numéro de semaine du
@@ -280,10 +296,12 @@
       }).join('') + '</div>';
     }
     var ligneSem = j.w && j.s !== 'NO' && j.s !== 'TR' ? (j.sa ? 'Semaine sainte' : ord(j.w) + ' semaine ' + ({ AV: 'de l’Avent', CA: 'de Carême', PA: 'du Temps pascal', TO: 'du Temps ordinaire' })[j.s] + (sem.length > 1 && j.s !== 'TO' ? ' sur ' + sem.length : '')) : '';
-    var annees = exBtn('dimanches année ' + esc(j.a), 'dimanches') + ' · ' + exBtn('semaine année ' + (j.b === 2 ? 'paire' : 'impaire'), 'semaine');
+    var annees = [exBtn('dimanches année ' + esc(j.a), 'dimanches'), exBtn('semaine année ' + (j.b === 2 ? 'paire' : 'impaire'), 'semaine')];
     return '<section class="lit-bloc lit-vers"><div class="vers-tete"><h2 class="lit-titre">' + titre + '</h2>'
       + '<span class="vers-liens"><button type="button" class="med-lien lit-an">L’année liturgique</button></span></div>' + cases
-      + '<p class="vers-dit">' + [ligneSem, cible].filter(Boolean).join(' · ') + '</p><p class="vers-dit">' + annees + '</p></section>';
+      + [[ligneSem, cible], annees].map(function (l) {
+        return '<p class="vers-dit">' + l.filter(Boolean).map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</p>';
+      }).join('') + '</section>';
   }
 
   /* ───────── Les grandes dates à venir ─────────
@@ -1060,7 +1078,7 @@
      du jour et « Prier le chapelet › » écrit en crème (Emmanuel l'a
      préféré à un bouton) ; tout le bloc se touche */
   function blocChapelet() {
-    return '<button type="button" class="chap lit-chapelet"><img class="chap-im" src="' + CH_PETIT + '" width="52" height="94" alt="" decoding="async"><span class="chap-t"><span class="chap-jour">Aujourd’hui, les mystères ' + serieDuJour() + '</span>'
+    return '<button type="button" class="chap lit-chapelet"><img class="chap-im" src="' + CH_PETIT + '" width="52" height="94" alt="" decoding="async"><span class="chap-t"><span class="chap-jour">Aujourd’hui, les' + NB + 'mystères' + NB + serieDuJour() + '</span>'
       + '<span class="chap-prier">Prier le chapelet' + IC_CHEVD + '</span></span></button>';
   }
   ['pointerover', 'touchstart'].forEach(function (n) {
@@ -1771,7 +1789,7 @@
     d.jours.forEach(function (x) {
       if (x.d.slice(0, 7) !== mois) return;
       var r = x.ev ? convRef('evangile', x.ev) : null, ouvre = r ? r.aff.replace(/\s*[;,–].*$/, '') : '';
-      h += ligne(esc(cap(fmtJourCourt.format(deCle(x.d)))).replace(/ 1$/, ' 1<sup>er</sup>'), '<span class="pg-v">' + esc(typo(x.n)) + '</span>'
+      h += ligne(esc(cap(fmtJourCourt.format(deCle(x.d)))).replace(/ 1$/, ' 1<sup>er</sup>'), '<span class="pg-v">' + net(x.n) + '</span>'
         + (r ? '<button type="button" class="ps-ref pg-ev" data-ref="' + esc(ouvre) + '">' + chev(esc(r.aff)) + '</button>' : '<span class="pg-ev">Évangile pas encore publié</span>'), x.d === ici);
     });
     z.innerHTML = h;
@@ -1877,7 +1895,7 @@
     ] }
   };
   function rgTexte(x) {
-    return esc(typo(x)).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\b1er\b/g, '1<sup>er</sup>');
+    return net(x).replace(/\*([^*]+)\*/g, '<em>$1</em>');
   }
   function rangPage(rg) {
     var r = RANGS_PAGE[rg], h = '';
@@ -2062,6 +2080,12 @@
     var s = cap(new Intl.DateTimeFormat('fr-FR', { weekday: 'long' }).format(d));
     return j.s === 'AV' && ORDF[j.w - 1] ? s + ' de la ' + ORDF[j.w - 1] + ' semaine de l’Avent' : j.s === 'NO' ? s + ' du Temps de Noël' : j.n;
   }
+  /* un autre saint fêté ce jour-là : son rang, son nom, l'année de sa mort.
+     Sur téléphone, le rang se lit au-dessus du nom (habillage/accueil.css) */
+  function aussi(x) {
+    return '<p class="lit-aussi">' + pastille(x[2]) + '<span class="lit-aussi-r">' + (rangDe(x[0], x[1], x[3]) || 'Aussi') + '<span class="lit-aussi-p">' + NB + ':</span></span> '
+      + '<span class="lit-aussi-n">' + net(x[0]).replace(/ \(((?:†|[IVX])[^()]*)\)$/, function (m) { return ' <span class="lit-aussi-m">' + m.slice(1).replace(/ /g, NB) + '</span>'; }) + '</span></p>';
+  }
   function affiche(d) {
     var t = new Date(); t = new Date(t.getFullYear(), t.getMonth(), t.getDate());
     d = d && jour(d) ? d : t;
@@ -2073,11 +2097,12 @@
        psautier) ; à côté, l'encadré de l'office du moment */
     var h = '<div class="lit-haut"><div class="lit-tete">';
     h += '<p class="lit-date">' + esc(cap(fmtLong.format(d))) + (auj ? '<span class="lit-heure-ici"> · ' + heureIci() + '</span>' : '') + '</p>';
-    h += '<h2 class="lit-fete">' + esc(typo(nomFete(j, d))) + '</h2>';
+    /* un mot composé (« vingt-sixième ») ne se coupe pas à son trait d'union */
+    h += '<h2 class="lit-fete">' + net(nomFete(j, d)).replace(/[^\s<>]+-[^\s<>]+/g, '<span class="lit-uni">$&</span>') + '</h2>';
     var rg = rangDe(j.n, j.r, 0);
     h += '<p class="lit-etiqs">' + (rg ? etiq(rg, 'rang:' + rg) : '') + etiq(pastille(j.c) + COUL[j.c], 'couleur') + (j.p ? etiq('<span>Psautier, ' + ord(j.p) + ' semaine</span>', 'psautier', 1) : '') + '</p>';
     (j.x || []).forEach(function (x) {
-      h += '<p class="lit-aussi">' + pastille(x[2]) + '<span class="lit-aussi-r">' + (rangDe(x[0], x[1], x[3]) || 'Aussi') + NB + ':</span> ' + esc(typo(x[0])) + '</p>';
+      h += aussi(x);
     });
     h += '</div>';
     if (auj) h += '<section class="lit-office" aria-label="L’office du moment">' + encadreOffice() + '</section>';
@@ -2102,7 +2127,7 @@
     /* en bas : vers quoi marche le temps présent, et les trois grandes
        dates qui viennent */
     h += '<div class="lit-bas">' + versOu(d, j, auj) + bloc('À venir', aVenir(d).map(function (v) {
-      return '<div class="lit-av"><span class="lit-av-n">' + esc(typo(v.j.n)) + '</span><span class="lit-av-d">' + esc(fmtAv.format(v.d)) + '</span></div>';
+      return '<div class="lit-av"><span class="lit-av-n">' + net(v.j.n) + '</span><span class="lit-av-d">' + esc(fmtAv.format(v.d)) + '</span></div>';
     }).join(''), 'lit-avenir') + '</div>';
     Z.innerHTML = h;
     Z.setAttribute('data-jour', cle(t));
@@ -2125,7 +2150,7 @@
      plusieurs saints sont fêtés, leurs noms se touchent en tête du bloc
      pour passer de l'un à l'autre, chacun avec sa notice et son image. */
   function enLigne(t) {
-    return esc(typo(t)).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
+    return net(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');
   }
   /* le nom d'un saint, raccourci pour son onglet (« Saint François-Xavier,
      prêtre… » devient « Saint François-Xavier ») */
@@ -2138,7 +2163,7 @@
       h += '<figure class="saint-img"><img src="/api/saint/' + esc(x.image.fichier) + '" alt="' + esc(x.nom) + '" loading="lazy">'
         + '<figcaption>' + cr + (x.image.source ? ' · <a href="' + esc(x.image.source) + '" target="_blank" rel="noopener">Wikimedia Commons</a>' : '') + '</figcaption></figure>';
     }
-    h += '<div class="saint-txt"><h3 class="saint-nom">' + esc(typo(x.nom)) + '</h3>'
+    h += '<div class="saint-txt"><h3 class="saint-nom">' + net(x.nom) + '</h3>'
       + String(x.texte).split(/\n\s*\n/).map(function (p, k) {
         return '<p class="saint-t">' + enLigne(p.trim()) + (k ? '' : '<button type="button" class="an-plus saint-plus" aria-expanded="false"><span class="an-pts">…</span> <u>Voir plus</u></button>') + '</p>';
       }).join('') + '</div></div>';
@@ -2155,7 +2180,7 @@
          à l'autre ; chacun a sa notice et son image */
       if (plusieurs) {
         h += '<div class="saint-ongs" role="tablist">' + n.notices.map(function (x, i) {
-          return '<button type="button" class="saint-ong' + (i ? '' : ' on') + '" data-i="' + i + '" role="tab" aria-selected="' + (i ? 'false' : 'true') + '">' + esc(typo(nomCourt(x.nom))) + '</button>';
+          return '<button type="button" class="saint-ong' + (i ? '' : ' on') + '" data-i="' + i + '" role="tab" aria-selected="' + (i ? 'false' : 'true') + '">' + net(nomCourt(x.nom)) + '</button>';
         }).join('') + '</div>';
       }
       h += n.notices.map(panneauSaint).join('') + '</div>';
@@ -2408,7 +2433,7 @@
     var h = '<p class="an-quand">' + rgTexte(nu ? fmtJourSem.format(d) : fmtJM.format(d)) + '</p><p class="an-jour-n' + (j.n.length > 46 ? ' long' : '') + '">' + rgTexte(j.n) + '</p>'
       + '<dl class="an-jour-m">' + (rg ? '<div><dt>Rang</dt><dd>' + esc(rg) + '</dd></div>' : '') + '<div><dt>Couleur</dt><dd>' + pastille(j.c) + esc(COUL[j.c]) + '</dd></div><div><dt>Temps</dt><dd>' + dansLeTemps(j) + '</dd></div></dl>';
     (j.x || []).forEach(function (x) {
-      h += '<p class="lit-aussi">' + pastille(x[2]) + '<span class="lit-aussi-r">' + (rangDe(x[0], x[1], x[3]) || 'Aussi') + NB + ':</span> ' + esc(typo(x[0])) + '</p>';
+      h += aussi(x);
     });
     return h;
   }
