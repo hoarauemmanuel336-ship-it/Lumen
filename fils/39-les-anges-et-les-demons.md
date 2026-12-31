@@ -1,6 +1,6 @@
 # 39 · Les anges et les démons : les fils laissés ouverts
 
-Trois réels et deux légers réparés ; le sixième (Pierre devant la porte) a été rendu au texte d'origine à la relecture. Sources : cours 39 (`cours/39/*.txt`) et la Chérubin. Contrôle passé (corps : +0,5 %).
+Trois réels et deux légers réparés ; le quatrième (Pierre devant la porte) a été rendu au texte d'origine à la relecture. Sources : cours 39 (`cours/39/*.txt`) et la Chérubin. Contrôle passé (corps : +0,5 %).
 
 ## Fils réels
 

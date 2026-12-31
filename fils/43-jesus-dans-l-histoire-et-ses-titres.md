@@ -1,6 +1,6 @@
 # 43 · Jésus dans l'histoire et ses titres : les fils laissés ouverts
 
-Quatre réels et sept légers, tous réparés. Sources : cours 43 (`cours/43/*.txt`) et la Chérubin. Contrôle passé (120 versets justes). L'essentiel, les mots clés, les exercices et le bilan s'accordent avec les réparations sans changement.
+Quatre réels et sept légers, tous réparés, puis relus (voir « Relecture »). Sources : cours 43 (`cours/43/*.txt`) et la Chérubin. Contrôle passé (120 versets justes). L'essentiel, les mots clés, les exercices et le bilan s'accordent avec les réparations sans changement.
 
 ## Fils réels
 
@@ -16,12 +16,12 @@ Quatre réels et sept légers, tous réparés. Sources : cours 43 (`cours/43/*.t
 
 ### 2. La prière qui n'appelle pas Dieu « Père »
 - **Où** : leçon 15, partie « Le mot qu'il disait en priant ».
-- **Ce que le lecteur attend** : quel est ce psaume que Jésus crie sur la croix, et ce qu'il dit : l'exception était annoncée sans ses mots. La citation pouvant troubler, la phrase dit aussi où va ce psaume. « avec ses disciples » évite que la « distance » se lise après ce cri comme une distance envers Dieu.
+- **Ce que le lecteur attend** : quel est ce psaume que Jésus crie sur la croix, et ce qu'il dit : l'exception était annoncée sans ses mots. La citation pouvant troubler, la phrase dit aussi où va ce psaume. La « distance » d'avant devient « ne se compte jamais avec les siens », pour ne pas se lire, après ce cri, comme une distance envers Dieu.
 - **Gêne** : réelle.
 - **Avant** (ligne 1076) :
   > <p>D'autres Juifs appelaient Dieu le Père de leur peuple. Jésus, lui, s'adresse à Dieu comme à son propre père, et il le fait dans toutes les prières que l'on a gardées de lui, sauf une, le début d'un psaume, qu'il crie sur la croix. Il garde aussi la distance que nous avons déjà remarquée. Ressuscité, il dit à l'une de ses disciples, Marie Madeleine : {Jean 20:17|Je monte vers mon Père et votre Père}. Les chrétiens diront « Abba » à leur tour, parce que l'Esprit Saint, écrit saint Paul, fait d'eux des enfants de Dieu. Ils ont reçu ce mot de lui.</p>
 - **Après** (ligne 1076) :
-  > <p>D'autres Juifs appelaient Dieu le Père de leur peuple. Jésus, lui, s'adresse à Dieu comme à son propre père, et il le fait dans toutes les prières que l'on a gardées de lui, sauf une. Sur la croix, il crie les premiers mots d'un psaume : {Marc 15:34|Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?} C'est la prière d'un juste persécuté, qui commence dans la détresse et s'achève en louant Dieu de l'avoir entendu. Jésus garde aussi, avec ses disciples, la distance que nous avons déjà remarquée. Ressuscité, il dit à l'une de ses disciples, Marie Madeleine : {Jean 20:17|Je monte vers mon Père et votre Père}. Les chrétiens diront « Abba » à leur tour, parce que l'Esprit Saint, écrit saint Paul, fait d'eux des enfants de Dieu. Ils ont reçu ce mot de lui.</p>
+  > <p>D'autres Juifs appelaient Dieu le Père de leur peuple. Jésus, lui, s'adresse à Dieu comme à son propre père, et il le fait dans toutes les prières que l'on a gardées de lui, sauf une. Sur la croix, il crie les premiers mots d'un psaume : {Marc 15:34|Mon Dieu, mon Dieu, pourquoi m'as-tu abandonné ?} Ce psaume, où prie un juste persécuté, s'achève dans la louange de Dieu, qui a entendu son appel. Nous avons aussi remarqué que Jésus ne se compte jamais avec les siens quand il parle du Père. Ressuscité, il dit encore à l'une de ses disciples, Marie Madeleine : {Jean 20:17|Je monte vers mon Père et votre Père}. Les chrétiens diront « Abba » à leur tour, parce que l'Esprit Saint, écrit saint Paul, fait d'eux des enfants de Dieu. Ils ont reçu ce mot de lui.</p>
 - **Source** : Marc 15:34 et Psaume 22:24-25 (Chérubin) ; cours 43/08, lignes 212 et 253 ; cours 43/04, ligne 177.
 
 ### 3. Qui sont Matthieu, Luc et Jean ?
@@ -31,7 +31,7 @@ Quatre réels et sept légers, tous réparés. Sources : cours 43 (`cours/43/*.t
 - **Avant** (ligne 197) :
   > <p>« Évangile » veut dire en grec « bonne nouvelle ». Il y en a quatre, et aucun ne nomme son auteur dans son texte. Les noms de Matthieu, Marc, Luc et Jean viennent des Églises qui ont reçu ces livres, et elles n'en ont jamais transmis d'autres. Notre plus ancien témoin, pour Marc et Matthieu, s'appelle Papias. Il était évêque, c'est-à-dire responsable d'une Église, en Asie Mineure, au début du IIe siècle, et il interrogeait volontiers ceux qui avaient connu les disciples. On lui avait dit ceci : Marc n'avait pas suivi Jésus, mais il avait été l'interprète de Pierre, et il avait mis par écrit avec exactitude ce que Pierre enseignait, sans chercher à suivre l'ordre des événements. Celui qui aurait voulu flatter ce livre aurait fait de Marc un Apôtre.</p>
 - **Après** (ligne 197) :
-  > <p>« Évangile » veut dire en grec « bonne nouvelle ». Il y en a quatre, et aucun ne nomme son auteur dans son texte. Les noms de Matthieu, Marc, Luc et Jean viennent des Églises qui ont reçu ces livres, et elles n'en ont jamais transmis d'autres. Elles tiennent Matthieu et Jean pour deux des Douze, et Luc pour un compagnon de Paul. Sur Marc, notre plus ancien témoin s'appelle Papias. Il était évêque, c'est-à-dire responsable d'une Église, en Asie Mineure, au début du IIe siècle, et il interrogeait volontiers ceux qui avaient connu les disciples. On lui avait dit ceci : Marc n'avait pas suivi Jésus, mais il avait été l'interprète de Pierre, et il avait mis par écrit avec exactitude ce que Pierre enseignait, sans chercher à suivre l'ordre des événements. Celui qui aurait voulu flatter ce livre aurait fait de Marc un Apôtre.</p>
+  > <p>« Évangile » veut dire en grec « bonne nouvelle ». Il y en a quatre, et aucun ne nomme son auteur dans son texte. Les noms de Matthieu, Marc, Luc et Jean viennent des Églises qui ont reçu ces livres, et elles n'en ont jamais transmis d'autres. Elles tiennent Matthieu et Jean pour deux des Douze, et Luc pour un compagnon de Paul. Pour Marc, notre plus ancien témoin s'appelle Papias. Il était évêque, c'est-à-dire responsable d'une Église, en Asie Mineure, au début du IIe siècle, et il interrogeait volontiers ceux qui avaient connu les disciples. On lui avait dit ceci : Marc n'avait pas suivi Jésus, mais il avait été l'interprète de Pierre, et il avait mis par écrit avec exactitude ce que Pierre enseignait, sans chercher à suivre l'ordre des événements. Celui qui aurait voulu flatter ce livre aurait fait de Marc un Apôtre.</p>
 - **Source** : Matthieu 10:2-3 et Colossiens 4:14 (Chérubin) ; cours 43/02, lignes 489, 585, 587 et 639.
 
 ### 4. Les pierres ramassées dans le Temple
@@ -41,7 +41,7 @@ Quatre réels et sept légers, tous réparés. Sources : cours 43 (`cours/43/*.t
 - **Avant** (ligne 1149) :
   > <p>Ses auditeurs ne s'y trompent pas. Ils ramassent des pierres pour le tuer, comme la Loi le prévoyait pour un blasphème.</p>
 - **Après** (ligne 1149) :
-  > <p>Ses auditeurs ne s'y trompent pas. Ils ramassent des pierres pour le tuer, comme la Loi le prévoyait pour un blasphème, et Jésus doit se cacher et quitter le Temple.</p>
+  > <p>Ses auditeurs ne s'y trompent pas. Ils ramassent des pierres pour le tuer, comme la Loi le prévoyait pour un blasphème, mais Jésus se cache et quitte le Temple.</p>
 - **Source** : Jean 8:59 (Chérubin) ; cours 43/08, ligne 547.
 
 ## Fils légers réparés
@@ -53,8 +53,8 @@ Quatre réels et sept légers, tous réparés. Sources : cours 43 (`cours/43/*.t
 - **Avant** (ligne 43) :
   > <p>À peu près au même moment que Tacite, son ami Pline le Jeune gouverne une province du nord de l'actuelle Turquie. On lui dénonce des chrétiens. Il les interroge, fait exécuter ceux qui ne renient pas leur foi, puis écrit à l'empereur, vers 112, pour savoir s'il a bien fait. Il rapporte ce que d'anciens chrétiens lui ont avoué : ils se réunissaient à jour fixe, avant l'aube, et ils chantaient un hymne « au Christ comme à un dieu ». Pline adore les dieux de Rome et n'y comprend rien, mais il l'a entendu de ses oreilles.</p>
 - **Après** (ligne 43) :
-  > <p>À peu près au même moment que Tacite, son ami Pline le Jeune gouverne une province du nord de l'actuelle Turquie. On lui dénonce des chrétiens. Il les interroge, fait exécuter ceux qui ne renient pas leur foi, puis écrit à l'empereur, vers 112, pour savoir s'il a bien fait. L'empereur lui répond de ne pas les rechercher, mais de punir ceux que l'on dénonce et qui persistent. Dans sa lettre, Pline rapporte ce que d'anciens chrétiens lui ont avoué : ils se réunissaient à jour fixe, avant l'aube, et ils chantaient un hymne « au Christ comme à un dieu ». Pline adore les dieux de Rome et n'y comprend rien, mais il l'a entendu de ses oreilles.</p>
-- **Source** : cours 43/01, lignes 276 et 290.
+  > <p>À peu près au même moment que Tacite, son ami Pline le Jeune gouverne une province du nord de l'actuelle Turquie. On lui dénonce des chrétiens. Il les interroge, fait exécuter ceux qui ne renient pas leur foi, puis en rend compte à l'empereur, vers 112. Il rapporte ce que d'anciens chrétiens lui ont avoué : ils se réunissaient à jour fixe, avant l'aube, et ils chantaient un hymne « au Christ comme à un dieu ». Pline adore les dieux de Rome et n'y comprend rien, mais il l'a entendu de ses oreilles.</p>
+- **Source** : cours 43/01, lignes 239 et 267 (Pline « rend compte » d'une enquête). La question est retirée, sa réponse n'étant pas nécessaire à la leçon.
 
 ### 6. La lettre à Thessalonique
 - **Où** : leçon 2, partie « Une formule plus vieille que la lettre ».
@@ -93,7 +93,7 @@ Quatre réels et sept légers, tous réparés. Sources : cours 43 (`cours/43/*.t
 - **Avant** (ligne 1155) :
   > <p>Mais il suffisait d'ouvrir les yeux. Hérode Antipas, qui gouvernait la Galilée, venait de faire exécuter Jean-Baptiste. Le conflit avec les autorités de Jérusalem était déclaré. Dans l'Évangile selon Marc, Jésus annonce trois fois qu'il sera mis à mort. Certains savants pensent que l'on a précisé ces annonces plus tard, quand on savait comment les choses s'étaient passées, et c'est possible. D'autres paroles, plus voilées, disent la même chose et ne ressemblent pas à des phrases ajoutées. Un jour, il se compare à l'époux d'une noce et parle de ses disciples, qui sont ses invités : l'époux, un jour, {Marc 2:20|leur sera enlevé}. On n'enlève pas un marié le jour de ses noces.</p>
 - **Après** (ligne 1155) :
-  > <p>Mais il suffisait d'ouvrir les yeux. Jean-Baptiste avait reproché à Hérode Antipas, qui gouvernait la Galilée, d'avoir pris la femme de son frère, et Hérode venait de le faire exécuter. Le conflit avec les autorités de Jérusalem était déclaré. Dans l'Évangile selon Marc, Jésus annonce trois fois qu'il sera mis à mort. Certains savants pensent que l'on a précisé ces annonces plus tard, quand on savait comment les choses s'étaient passées, et c'est possible. D'autres paroles, plus voilées, disent la même chose et ne ressemblent pas à des phrases ajoutées. Nous l'avons entendu dire que ses disciples ne jeûnent pas, parce que l'époux de la noce est avec eux. Il ajoutait que cet époux, un jour, {Marc 2:20|leur sera enlevé}. On n'enlève pas un marié le jour de ses noces.</p>
+  > <p>Mais il suffisait d'ouvrir les yeux. Hérode Antipas, qui gouvernait la Galilée, venait de faire exécuter Jean-Baptiste, qui lui reprochait d'avoir pris la femme de son frère. Le conflit avec les autorités de Jérusalem était déclaré. Dans l'Évangile selon Marc, Jésus annonce trois fois qu'il sera mis à mort. Certains savants pensent que l'on a précisé ces annonces plus tard, quand on savait comment les choses s'étaient passées, et c'est possible. D'autres paroles, plus voilées, disent la même chose et ne ressemblent pas à des phrases ajoutées. Nous l'avons entendu se comparer à l'époux d'une noce, dont ses disciples sont les invités. Il ajoute aussitôt que l'époux, un jour, {Marc 2:20|leur sera enlevé}. On n'enlève pas un marié le jour de ses noces.</p>
 - **Source** : Marc 6:17-18 et 6:27, Marc 2:19-20 (Chérubin) ; cours 43/07, lignes 1101 et 1105.
 
 ### 11. Caïphe
@@ -116,3 +116,15 @@ Quatre réels et sept légers, tous réparés. Sources : cours 43 (`cours/43/*.t
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Chaque ajout contrôlé dans la Chérubin et le cours 43 ; les « après » ci-dessus donnent le texte relu. Six réparations gardées telles quelles : le livre aux sept sceaux, la lettre à Thessalonique, l'Égypte, Judas, Caïphe, et l'attribution des Évangiles (« Sur Marc » y redevient « Pour Marc »). Cinq reprises :
+
+- **Pline (5)** : la réponse de l'empereur coupait l'élan entre l'interrogatoire et l'hymne au Christ, qui est la raison d'être du paragraphe. On retire plutôt la question (« en rend compte à l'empereur »), et la phrase d'origine « Il rapporte ce que… » reprend sa place.
+- **Le psaume de la croix (2)** : phrase resserrée, le premier vers disant déjà la détresse. « Jésus garde aussi, avec ses disciples, la distance » se lisait comme une distance envers eux : le texte dit maintenant ce que l'on avait remarqué.
+- **Les pierres (4)** : « mais Jésus se cache et quitte le Temple », plus près de Jean 8:59 que « doit se cacher ».
+- **Jean-Baptiste (9)** : le paragraphe repart de l'exécution, qui est ce qu'il suffisait de voir ; le motif suit en une relative.
+- **L'époux (10)** : la réparation avait perdu que Jésus se compare lui-même à l'époux ; c'est rétabli, avec le rappel et la suite de sa réponse (Marc 2:19-20).
+
+Parcours des annonces et des questions de l'initiation entière : aucun autre fil réel. Les fils légers laissés le restent. Exercices, corrigés, essentiel, mots clés et bilan s'accordent avec le texte.
