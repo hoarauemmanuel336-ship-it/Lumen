@@ -142,10 +142,6 @@ Cinq réels, huit légers, tous réparés ; trois légers laissés. Sources : co
   > <p>En 1956, l'université d'Oxford, en Angleterre, veut remettre un diplôme d'honneur à Harry Truman. Il était président des États-Unis en 1945, et il a ordonné de lancer la bombe atomique sur deux villes japonaises, Hiroshima et Nagasaki. La guerre a pris fin quelques jours plus tard. Une philosophe catholique s'y oppose publiquement, Elizabeth Anscombe (1919-2001).</p>
 - **Après** (ligne 2022) :
   > <p>En 1956, l'université d'Oxford, en Angleterre, décide de remettre un diplôme d'honneur à Harry Truman. Il était président des États-Unis en 1945, et il a ordonné de lancer la bombe atomique sur deux villes japonaises, Hiroshima et Nagasaki. La guerre a pris fin quelques jours plus tard. Une philosophe catholique, Elizabeth Anscombe (1919-2001), s'y oppose publiquement et publie ses raisons. Ce sont elles qui nous intéressent ici, plus que le sort du diplôme.</p>
-- **Avant** (ligne 2022) :
-  > <p>En 1956, l'université d'Oxford, en Angleterre, veut remettre un diplôme d'honneur à Harry Truman. Il était président des États-Unis en 1945, et il a ordonné de lancer la bombe atomique sur deux villes japonaises, Hiroshima et Nagasaki. La guerre a pris fin quelques jours plus tard. Une philosophe catholique s'y oppose publiquement, Elizabeth Anscombe (1919-2001).</p>
-- **Après** (ligne 2022) :
-  > <p>En 1956, l'université d'Oxford, en Angleterre, décide de remettre un diplôme d'honneur à Harry Truman. Il était président des États-Unis en 1945, et il a ordonné de lancer la bombe atomique sur deux villes japonaises, Hiroshima et Nagasaki. La guerre a pris fin quelques jours plus tard. Une philosophe catholique, Elizabeth Anscombe (1919-2001), s'y oppose publiquement et publie ses raisons. Ce sont elles qui nous intéressent ici, plus que le sort du diplôme.</p>
 - **Source** : cours 10/16, l. 1130 (l'université « décide », Anscombe « publie un texte » ; rien sur l'issue).
 
 ## Fils légers, laissés
