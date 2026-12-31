@@ -1,6 +1,6 @@
 # 17 · Isaïe : les fils laissés ouverts
 
-Un réel, quatre légers, tous réparés. Contrôle passé (corps : 24 876 → 24 959 mots). Sources : cours 17 (`cours/17/*.txt`) et la Chérubin.
+Un réel, quatre légers, tous réparés. Contrôle passé (corps : 24 876 → 24 966 mots). Sources : cours 17 (`cours/17/*.txt`) et la Chérubin.
 
 ## Fil réel
 

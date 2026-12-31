@@ -21,13 +21,11 @@ Quatre fils réels et deux légers, tous réparés dans `18-jean.source.html`.
 ## 3. La joie promise le dernier soir (gêne réelle)
 
 - **Où** : annonce dans la leçon 19 ; suite dans la leçon 22, « Des portes verrouillées ».
-- **Ce que le lecteur attend** : « je vous reverrai, et votre cœur se réjouira » : la leçon 22 renouait avec la paix et l'Esprit promis, et ne disait rien de la joie. Le prérequis et le corrigé « Les dons d'un soir » suivent.
+- **Ce que le lecteur attend** : « je vous reverrai, et votre cœur se réjouira » : la leçon 22 renouait avec la paix et l'Esprit promis, et ne disait rien de la joie. Le prérequis suit.
 - **Avant** : <p>Il aurait pu leur demander où ils étaient passés le jour de sa mort. Il leur donne la paix, celle qu'il avait promise. Il les envoie, comme son Père l'a envoyé. Et il fait un geste étrange : il souffle sur eux.</p>
-- **Après** : <p>Les disciples sont {Jean 20:20|remplis de joie}. Il leur avait dit, le dernier soir, qu'il les reverrait et que personne ne leur enlèverait cette joie. Il aurait pu leur demander où ils étaient passés le jour de sa mort. Il leur donne la paix, celle qu'il avait promise. Il les envoie, comme son Père l'a envoyé. Et il fait un geste étrange : il souffle sur eux.</p>
+- **Après** : <p>Les disciples sont {Jean 20:20|remplis de joie}, de cette joie que personne, leur avait-il dit le dernier soir, ne leur enlèverait. Jésus aurait pu leur demander où ils étaient passés le jour de sa mort. Il leur donne la paix, celle qu'il avait promise. Il les envoie, comme son Père l'a envoyé. Et il fait un geste étrange : il souffle sur eux.</p>
 - **Avant** : <li><a href="#l19">Leçon 19</a> : l'Esprit et la paix, promis au dernier repas.</li>
 - **Après** : <li><a href="#l19">Leçon 19</a> : l'Esprit, la paix et la joie, promis au dernier repas.</li>
-- **Avant** : <corrige><p>Il leur donne la paix, une mission, l'Esprit Saint et le pouvoir de remettre les péchés. Au dernier repas, il avait promis l'Esprit et sa paix. Il souffle sur eux, comme Dieu sur le premier homme : une vie nouvelle commence. L'Église lit dans ses paroles le pouvoir de pardonner dans le sacrement de pénitence.</p></corrige>
-- **Après** : <corrige><p>Il leur donne la paix, une mission, l'Esprit Saint et le pouvoir de remettre les péchés. Au dernier repas, il avait promis l'Esprit, sa paix et la joie de le revoir. Il souffle sur eux, comme Dieu sur le premier homme : une vie nouvelle commence. L'Église lit dans ses paroles le pouvoir de pardonner dans le sacrement de pénitence.</p></corrige>
 - **Source** : Jean 20:20 et 16:22 (Chérubin) ; `cours/18/06.txt`, ligne 2361 (« la joie [accomplit] celle de Jean 16:20 »).
 
 ## 4. Le départ de Jésus vers son Père (gêne réelle)
@@ -35,15 +33,15 @@ Quatre fils réels et deux légers, tous réparés dans `18-jean.source.html`.
 - **Où** : annoncé dans les leçons 18, 19 et 22 (« je ne suis pas encore monté vers le Père ») ; réparé dans la leçon 22, « Des portes verrouillées ».
 - **Ce que le lecteur attend** : deux leçons parlent de ce départ, et le livre s'arrête au bord du lac sans que l'on sache quand ni comment Jésus s'en est allé.
 - **Avant** : <p>Un autre livre de la Bible, les Actes des Apôtres, raconte la venue de l'Esprit cinquante jours plus tard, le jour de la Pentecôte. Les deux récits s'accordent. Jean montre d'où vient l'Esprit : de la mort et de la Résurrection de Jésus. Les Actes montrent le jour où il se manifeste devant tous et lance les disciples dans le monde.</p>
-- **Après** : <p>Jean ne raconte pas comment Jésus est monté vers son Père. On le lit dans un autre livre de la Bible, les Actes des Apôtres : pendant quarante jours, il se montre à ses disciples, puis il est élevé au ciel sous leurs yeux. Le même livre place la venue de l'Esprit cinquante jours après Pâques, le jour de la Pentecôte. Les deux récits du don de l'Esprit s'accordent. Jean montre d'où vient l'Esprit : de la mort et de la Résurrection de Jésus. Les Actes montrent le jour où il se manifeste devant tous et lance les disciples dans le monde.</p>
-- **Source** : Actes des Apôtres 1:3 et 1:9 (Chérubin) ; pour la Pentecôte, `cours/18/06.txt`, ligne 2318.
+- **Après** : <p>Jean ne raconte pas comment Jésus est monté vers son Père. On le lit dans un autre livre de la Bible, les Actes des Apôtres. Pendant quarante jours, Jésus se montre à ses disciples, puis il est élevé au ciel sous leurs yeux, et la promesse leur est redite : il reviendra. Le même livre raconte la venue de l'Esprit, cinquante jours après Pâques, le jour de la Pentecôte. Sur ce don, Jean et les Actes s'accordent. Jean montre d'où vient l'Esprit : de la mort et de la Résurrection de Jésus. Les Actes montrent le jour où il se manifeste devant tous et lance les disciples dans le monde.</p>
+- **Source** : Actes des Apôtres 1:3, 1:9 et 1:11 (Chérubin) ; pour la Pentecôte, `cours/18/06.txt`, ligne 2318.
 
 ## 5. Ce que devient Judas (gêne légère)
 
-- **Où** : annonce dans les leçons 9, 16 et 17 ; réparé dans la leçon 20, « Dans le jardin ».
+- **Où** : annonce dans les leçons 9, 16 et 17 ; réparé dans la leçon 20, « Près d'un feu de braises ».
 - **Ce que le lecteur attend** : la porte lui restait ouverte « jusqu'au dernier instant », et il disparaît du récit après l'arrestation.
-- **Avant** : <p>Après le repas, Jésus sort de la ville avec ses disciples et entre dans un jardin où il venait souvent. Judas connaît l'endroit. Il arrive avec des soldats et des gardes, des torches et des armes.</p>
-- **Après** : <p>Après le repas, Jésus sort de la ville avec ses disciples et entre dans un jardin où il venait souvent. Judas connaît l'endroit. Il arrive avec des soldats et des gardes, des torches et des armes. C'est la dernière fois qu'on le voit dans ce livre ; Matthieu raconte que, pris de remords, il se donna la mort.</p>
+- **Avant** : <p>On conduit Jésus chez Anne, un ancien grand prêtre, puis chez son gendre Caïphe, celui qui avait dit qu'un seul homme devait mourir pour le peuple. Pierre a suivi de loin. On le fait entrer dans la cour. La servante qui garde la porte le regarde : {Jean 18:17|N'es-tu pas, toi aussi, un des disciples de cet homme ?} Il répond : {Jean 18:17|Je n'en suis pas.}</p>
+- **Après** : <p>On conduit Jésus chez Anne, un ancien grand prêtre, puis chez son gendre Caïphe, celui qui avait dit qu'un seul homme devait mourir pour le peuple. Judas ne reparaît plus dans ce livre ; pris de remords, raconte Matthieu, il se donna la mort. Pierre, lui, a suivi de loin. On le fait entrer dans la cour. La servante qui garde la porte le regarde : {Jean 18:17|N'es-tu pas, toi aussi, un des disciples de cet homme ?} Il répond : {Jean 18:17|Je n'en suis pas.}</p>
 - **Source** : Matthieu 27:3-5 (Chérubin) ; `cours/18/03.txt`, lignes 2119 à 2121. Jean ne le montre plus après 18:5.
 
 ## 6. Le nom du serviteur (gêne légère)
@@ -60,5 +58,17 @@ Quatre fils réels et deux légers, tous réparés dans `18-jean.source.html`.
 - **Barabbas** (leçon 20) : Jean ne raconte pas sa libération. Le choix de la foule suffit à la leçon.
 - **L'oreille du serviteur** (leçon 20) : seul Luc raconte la guérison. La scène montre l'épée refusée, elle n'appelle pas d'épilogue.
 - **La fin de Jean le Baptiste** (leçon 3) : le texte le quitte sur « il faut […] que moi, je diminue », et cet effacement est le sens du passage. Le quatrième évangile ne raconte pas sa mort.
+
+Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Les « avant / après » ci-dessus sont à jour. Versets et cours rouverts : tout ce qui est ajouté s'y lit.
+
+- **Gardés tels quels** : le vin de Cana (1), la voix du ciel (2), Malchus (6).
+- **La joie promise (3)** : deux phrases fondues en une, plus courte, qui garde l'élan vers « Jésus aurait pu leur demander… ». Le corrigé « Les dons d'un soir » revient à son texte d'origine : la question porte sur ce que Jésus donne, et la joie n'y répondait pas.
+- **Le départ vers le Père (4)** : phrases allégées. Un fil léger oublié s'y referme en quelques mots : à la leçon 18, Jésus promet « je reviendrai vous prendre avec moi » (l'essentiel le reprend), et rien ne disait ensuite que ce retour reste attendu. Actes 1:11 redit la promesse le jour où il est élevé.
+- **Judas (5)** : la phrase coupait l'arrestation en plein élan, juste avant « On s'attend à une poursuite dans le noir ». Elle passe au début de « Près d'un feu de braises », où elle mène à Pierre, l'autre disciple qui tombe cette nuit-là.
+- **Annonces et questions des vingt-cinq leçons** suivies une à une : aucun fil réel oublié.
 
 Rien ne demande une décision d'Emmanuel.
