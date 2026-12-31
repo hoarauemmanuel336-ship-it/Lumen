@@ -1,6 +1,6 @@
 # La papauté, les croisades et les conciles : les fils refermés
 
-3 fils réels et 6 fils légers réparés.
+3 fils réels et 5 fils légers réparés (après relecture).
 
 ## 1. Un droit pour toute l'Église
 **Ce que le lecteur attend.** Gratien demande ce que valent les ordinations faites par un évêque qui a acheté sa charge. Le texte décrit sa méthode, passe aux questions générales, et ne dit jamais ce que valent ces ordinations.
@@ -8,7 +8,7 @@
 
 **Avant** : Vous reconnaissez la question qui avait divisé Humbert et Pierre Damien. Gratien la pose à son tour, puis il ouvre ses livres.
 
-**Après** : Vous reconnaissez la question qui avait divisé Humbert et Pierre Damien. L'Église a gardé la réponse du second : si le rite a été respecté, ces prêtres sont vraiment prêtres, et c'est l'évêque coupable que l'on punit. Gratien, lui, reprend la question en maître d'école, et il ouvre ses livres.
+**Après** : Vous reconnaissez la question qui avait divisé Humbert et Pierre Damien, et vous savez ce que l'Église a retenu : si le rite a été respecté, ces prêtres sont vraiment prêtres, et l'évêque est puni. Gratien pose la question à son tour, puis il ouvre ses livres.
 
 **Source** : cours/30/01.txt (leçon sur Gratien, première cause ; bilan : « L'Église a gardé la réponse de Pierre Damien »). Le cours ne dit pas comment Gratien lui-même concluait : la réponse est donc donnée comme celle de l'Église, avec sa condition (le rite respecté).
 
@@ -18,7 +18,7 @@
 
 **Avant** : où saint Bernard se prononce pour lui et rallie presque tous les princes. En 1159, tout recommence : deux élections, deux papes, un empereur qui soutient celui de la minorité, et dix-huit ans de division.
 
-**Après** : où saint Bernard se prononce pour lui et rallie presque tous les princes. Anaclet meurt en 1138, l'homme que ses partisans élisent après lui se soumet au bout de quelques semaines, et Innocent reste seul pape. En 1159, tout recommence : deux élections, deux papes, un empereur qui soutient celui de la minorité, et dix-huit ans de division, jusqu'à ce que cet empereur reconnaisse l'élu de la majorité, Alexandre III.
+**Après** : où saint Bernard se prononce pour lui et rallie presque tous les princes. Anaclet meurt en 1138, son parti se soumet, et Innocent reste seul pape. En 1159, tout recommence : deux élections, deux papes, un empereur qui soutient celui de la minorité, et dix-huit ans de division, jusqu'à ce que cet empereur reconnaisse l'élu de la majorité, Alexandre III.
 
 **Source** : cours/30/04.txt (le schisme d'Anaclet : mort en janvier 1138, soumission de son successeur en mai) ; cours/30/10.txt (Latran III : paix de Venise, 1177).
 
@@ -28,7 +28,7 @@
 
 **Avant** : L'empereur avait voulu l'union pour se protéger, et elle ne le protège plus. Il meurt l'année suivante. Son fils
 
-**Après** : L'empereur avait voulu l'union pour se protéger, et elle ne le protège plus. C'est une révolte qui le sauve. Au printemps 1282, la Sicile se soulève contre Charles, qui y perd sa flotte et ne menacera plus jamais Constantinople. Michel meurt à la fin de l'année. Son fils
+**Après** : L'empereur avait voulu l'union pour se protéger, et elle ne le protège plus. Une révolte le sauve. Au printemps 1282, la Sicile se soulève contre Charles, qui y perd sa flotte et ne menacera plus jamais Constantinople. Michel meurt à la fin de l'année. Son fils
 
 (corrigé de l'exercice « Raconter une union »)
 **Avant** : puis l'excommunie en 1281. Il meurt l'année suivante, et son fils
@@ -67,13 +67,13 @@
 
 **Source** : cours/30/13.txt (Constance, réuni pour mettre fin au schisme ; Martin V reconnu partout).
 
-## 7. Du Rhin à Jérusalem
+## 7. Du Rhin à Jérusalem (réparation retirée à la relecture)
 **Ce que le lecteur attend.** Le comte Emich est désigné comme le chef de la bande la plus dangereuse ; que devient-elle après les massacres ?
 **Gêne** : légère.
 
 **Avant** : D'autres villes sont frappées à leur tour. Les historiens estiment l'ensemble des victimes
 
-**Après** : D'autres villes sont frappées à leur tour. La bande d'Emich repart ensuite vers l'est, et les Hongrois la dispersent pendant l'été. Sur le Rhin, les historiens estiment l'ensemble des victimes
+**Après** : le texte d'origine est rétabli.
 
 **Source** : cours/30/03.txt (bande arrêtée et dispersée par les Hongrois à l'été 1096).
 
@@ -83,9 +83,9 @@
 
 **Avant** : À l'automne, les Turcs les y surprennent et les massacrent presque tous.
 
-**Après** : À l'automne, les Turcs les y surprennent et les massacrent presque tous. Pierre leur survit, et rejoindra l'armée des chevaliers.
+**Après** : À l'automne, alors que Pierre est retourné à Constantinople, les Turcs les surprennent et les massacrent presque tous.
 
-**Source** : cours/30/03.txt (« Pierre l'Ermite rejoindra l'armée des barons »).
+**Source** : cours/30/03.txt (« contre les conseils de l'empereur et de Pierre, qui est retourné à Constantinople »).
 
 ## 9. 1215 : dire la foi
 **Ce que le lecteur attend.** Le concile prépare une croisade. Elle a été racontée plus haut (Damiette), sans que rien ne relie les deux.
@@ -93,7 +93,7 @@
 
 **Avant** : pour réformer l'Église et préparer une croisade. C'est le plus grand concile
 
-**Après** : pour réformer l'Église et préparer une croisade, celle qui prendra Damiette et devra la rendre. C'est le plus grand concile
+**Après** : pour réformer l'Église et préparer la croisade qui ira assiéger Damiette. C'est le plus grand concile
 
 **Source** : cours/30/03.txt (la cinquième croisade, lancée par Innocent III et le concile de 1215 ; Damiette prise en 1219, rendue en 1221).
 
@@ -105,3 +105,15 @@
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Chaque fait ajouté a été retrouvé dans les cours (01, 03, 04, 10, 11 et 13). Les trois fils réels étaient bien ouverts, et ils sont refermés. Les réparations 4, 5 et 6 restent telles quelles.
+
+- **1, Gratien** : la réponse vient désormais comme un rappel, puisque le lecteur l'a lue avec Humbert et Pierre Damien. La phrase est plus courte, et « maître d'école », qui prêtait à confusion, disparaît.
+- **2, la double élection de 1130** : le successeur anonyme d'Anaclet ouvrait un petit fil de plus. « Son parti se soumet » suffit.
+- **3, la Sicile** : tournure plus directe. Le corrigé de l'exercice dit la même chose et ne change pas.
+- **7, Emich** : retiré. Cet épilogue coupait le récit des massacres juste avant le nombre des victimes, et contredisait en apparence « Elles s'arrêtent sur le Rhin ».
+- **8, Pierre l'Ermite** : la suite passe avant la phrase forte, qui referme de nouveau le paragraphe. L'annonce « rejoindra l'armée des chevaliers » est retirée : il n'y reparaissait jamais.
+- **9, Damiette** : raccourci. L'issue de la croisade est déjà racontée, et ce rappel retardait l'ouverture de la leçon.
+
+L'initiation relue en entier par ses annonces et ses questions ne laisse voir aucun autre fil réel. Les fils légers laissés le restent, pour les raisons données plus haut. Aucune décision à prendre.

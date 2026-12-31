@@ -1,6 +1,6 @@
 # 31 · Trente et la Réforme catholique : les fils laissés ouverts
 
-Deux réels et six légers, tous réparés. Initiation lue en entier ; sources : cours 31 (05, 08, 09, 11 et 12). Aucun verset touché, longueur inchangée.
+Deux réels et sept légers relevés ; deux des légers (3 et 4) ont été laissés à la relecture, les autres sont réparés. Initiation lue en entier ; sources : cours 31 (05, 08, 09, 11 et 12). Aucun verset touché, longueur inchangée.
 
 ## 1. Leçon 18, « Thérèse d'Avila et Jean de la Croix », ligne 1257
 - **Ce que le lecteur attend** : la réponse à une question posée en toutes lettres, « De qui dépendent ces nouveaux couvents ? » ; Jean est emprisonné pour cela, s'évade, et la leçon ne dit jamais comment la querelle finit.
@@ -17,7 +17,7 @@ Deux réels et six légers, tous réparés. Initiation lue en entier ; sources :
 - **Avant** :
   > <p>Le concile n'a pas voulu tout régler. Comment la grâce agit-elle sur une volonté sans la forcer ? Les écoles catholiques en discutaient, et il les a laissées discuter. La querelle reviendra à la fin du siècle entre deux ordres religieux, les dominicains et les jésuites.</p>
 - **Après** :
-  > <p>Le concile n'a pas voulu tout régler. Comment la grâce agit-elle sur une volonté sans la forcer ? Les écoles catholiques en discutaient, et il les a laissées discuter. La querelle reviendra à la fin du siècle entre deux ordres religieux, les dominicains et les jésuites. En 1607, le pape Paul V laissera chacun enseigner sa réponse, et leur interdira de se condamner.</p>
+  > <p>Le concile n'a pas voulu tout régler. Comment la grâce agit-elle sur une volonté sans la forcer ? Les écoles catholiques en discutaient, et il les a laissées discuter. La querelle reviendra à la fin du siècle entre deux ordres religieux, les dominicains et les jésuites. En 1607, le pape Paul V permettra à chacun d'enseigner sa réponse, et interdira aux deux de se condamner.</p>
 - **Source** : cours 31/05, lignes 1177 et 1178 ; 31/09, ligne 382.
 
 ## 3. Leçon 17, « Ignace de Loyola et Philippe Néri », ligne 1184
@@ -25,8 +25,7 @@ Deux réels et six légers, tous réparés. Initiation lue en entier ; sources :
 - **Gêne** : légère.
 - **Avant** :
   > <p>La guerre leur ferme la mer. Ils vont donc à Rome. En 1540, le pape Paul III approuve la Compagnie de Jésus, que l'on appellera les jésuites. Tout y est fait pour pouvoir partir. Ils ne chantent pas ensemble la prière des heures, comme les moines, et n'ont pas d'habit propre. Leur formation dure souvent plus de dix ans. Les plus formés ajoutent aux trois vœux un quatrième : obéir au pape pour les missions, c'est-à-dire aller sans délai là où il les envoie. L'année suivante, François Xavier s'embarque pour les Indes.</p>
-- **Après** :
-  > <p>La guerre leur ferme la mer. Ils vont donc à Rome. En 1540, le pape Paul III approuve la Compagnie de Jésus, que l'on appellera les jésuites. Tout y est fait pour pouvoir partir. Ils ne chantent pas ensemble la prière des heures, comme les moines, et n'ont pas d'habit propre. Leur formation dure souvent plus de dix ans. Les plus formés ajoutent aux trois vœux un quatrième : obéir au pape pour les missions, c'est-à-dire aller sans délai là où il les envoie. L'année suivante, François Xavier s'embarque pour les Indes. Il ira jusqu'au Japon, et mourra en 1552 aux portes de la Chine.</p>
+- **Après** : retiré à la relecture, le texte d'origine est rétabli (voir « Relecture »).
 - **Source** : cours 31/11, ligne 652 ; 31/12, ligne 64.
 
 ## 4. Leçon 15, « De Trente à la paroisse », ligne 1045
@@ -34,8 +33,7 @@ Deux réels et six légers, tous réparés. Initiation lue en entier ; sources :
 - **Gêne** : légère.
 - **Avant** :
   > <p>Une réforme pareille ne plaît pas à tout le monde. En octobre 1569, pendant la prière du soir, un homme déguisé tire sur Charles à quelques pas. C'est un religieux, d'un ordre devenu riche que l'archevêque voulait ramener à sa règle. La balle ne traverse pas ses vêtements.</p>
-- **Après** :
-  > <p>Une réforme pareille ne plaît pas à tout le monde. En octobre 1569, pendant la prière du soir, un homme déguisé tire sur Charles à quelques pas. C'est un religieux, d'un ordre devenu riche que l'archevêque voulait ramener à sa règle. La balle ne traverse pas ses vêtements. L'homme est exécuté l'année suivante, et le pape Pie V supprime son ordre.</p>
+- **Après** : retiré à la relecture, le texte d'origine est rétabli (voir « Relecture »).
 - **Source** : cours 31/12, lignes 165 et 202 ; 31/11, ligne 947.
 
 ## 5. Leçon 3, « Dix-huit ans pour aboutir », ligne 195
@@ -62,8 +60,8 @@ Deux réels et six légers, tous réparés. Initiation lue en entier ; sources :
 - **Avant** :
   > <p>Son œuvre a aussi ses ombres. À Grenade, ville prise sept ans plus tôt aux musulmans, un traité leur garantissait la liberté de leur culte. En 1499, il juge les conversions trop lentes. Il pousse à des baptêmes en masse et fait brûler des livres arabes. L'acte de foi doit être libre, c'est l'enseignement constant de l'Église, et le zèle n'excuse pas cette méthode.</p>
 - **Après** :
-  > <p>Son œuvre a aussi ses ombres. À Grenade, ville prise sept ans plus tôt aux musulmans, un traité leur garantissait la liberté de leur culte. En 1499, il juge les conversions trop lentes. Il pousse à des baptêmes en masse et fait brûler des livres arabes. Des musulmans se soulèvent, et les souverains déclarent le traité rompu. L'acte de foi doit être libre, c'est l'enseignement constant de l'Église, et le zèle n'excuse pas cette méthode.</p>
-- **Source** : cours 31/11, ligne 158.
+  > <p>Son œuvre a aussi ses ombres. À Grenade, ville prise sept ans plus tôt aux musulmans, un traité leur garantissait la liberté de leur culte. En 1499, il juge les conversions trop lentes. Il pousse à des baptêmes en masse et fait brûler des livres arabes. Des musulmans se soulèvent. La Couronne dit alors le traité rompu et, en 1502, les musulmans du royaume doivent se convertir ou partir. L'acte de foi doit être libre, c'est l'enseignement constant de l'Église, et le zèle n'excuse pas cette méthode.</p>
+- **Source** : cours 31/11, lignes 158 et 198.
 
 ## 8. Leçon 16, « Un renouveau plus ancien que Luther », ligne 1115
 - **Ce que le lecteur attend** : si les deux hommes que l'on vient de présenter sont parmi les « quatre prêtres » du paragraphe suivant (la leçon 22 appelle Carafa « l'un des fondateurs des théatins »).
@@ -82,3 +80,18 @@ Deux réels et six légers, tous réparés. Initiation lue en entier ; sources :
 
 ## À décider
 Rien.
+
+## Relecture
+Initiation relue en entier, chaque ajout contrôlé dans le cours indiqué.
+- **Gardés tels quels** : 1 (les couvents de Thérèse et de Jean, 1580), 5 (le cardinal de Lorraine), 6 (la coupe et les guerres de Bohême), 8 (Gaétan et Carafa parmi les quatre prêtres). Les faits sont dans le cours, et l'ajout répond à l'attente sans couper l'élan.
+- **3, François Xavier : retiré.** Son départ illustre le vœu de partir sans délai et a rempli son rôle ; l'épilogue affaiblissait la phrase qui fermait le paragraphe.
+- **4, le tireur de Milan : retiré.** La scène montre la résistance à la réforme, et « La balle ne traverse pas ses vêtements » la ferme mieux. L'exécution ouvrait une question de plus ; l'ordre, lui, n'est supprimé qu'en 1571, ce que la phrase laissait mal voir.
+- **2, Paul V : phrase reprise**, « chacun… leur » s'accordait mal. Même sens (cours 31/05, ligne 1178).
+- **7, Grenade : complété.** « Le traité rompu » laissait attendre ce que devenaient les musulmans. Le cours le dit (31/11, lignes 158 et 198) : l'édit de 1502 leur impose de se convertir ou de partir. La phrase sur la liberté de l'acte de foi répond alors à un fait dit en entier, et la leçon 22 (« les musulmans convertis ») s'y rattache.
+- **9, fil léger ajouté, leçon 21, ligne 1451** : « de nouveau séparé » supposait une première séparation que l'initiation ne raconte nulle part. Source : cours 31/11, ligne 976.
+  - **Avant** :
+    > <p>En 1570, il excommunie, c'est-à-dire exclut de l'Église, la reine d'Angleterre, Élisabeth Ire, qui a de nouveau séparé son Église de Rome. Il va plus loin, la déclare privée de son trône, et délie ses sujets de leur obéissance. Aucun prince n'exécute la sentence. Ce sont les catholiques anglais qui la paient. On les tient désormais pour des traîtres. Des prêtres sont mis à mort, des fidèles sont ruinés par les amendes ou jetés en prison. La plupart des historiens, catholiques compris, y voient une erreur politique.</p>
+  - **Après** :
+    > <p>En 1570, il excommunie, c'est-à-dire exclut de l'Église, la reine d'Angleterre, Élisabeth Ire, dont le royaume a rompu avec Rome. Il va plus loin, la déclare privée de son trône, et délie ses sujets de leur obéissance. Aucun prince n'exécute la sentence. Ce sont les catholiques anglais qui la paient. On les tient désormais pour des traîtres. Des prêtres sont mis à mort, des fidèles sont ruinés par les amendes ou jetés en prison. La plupart des historiens, catholiques compris, y voient une erreur politique.</p>
+- **Accord** : exercices, corrigés, essentiels et mots clés ne touchent pas à ces points ou disent la même chose ; rien à y changer.
+- **À décider** : rien.
