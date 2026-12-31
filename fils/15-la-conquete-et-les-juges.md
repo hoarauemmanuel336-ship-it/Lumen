@@ -6,7 +6,7 @@ Deux réels, cinq légers, tous réparés. Contrôle passé (corps : +1 %).
 
 ### 1. Dieu peut-il avoir demandé cela ?
 - **Où** : leçon 3, « La violence de ces pages », question d'ouverture.
-- **Ce que le lecteur attend** : une réponse, oui ou non. La leçon explique comment l'Église garde la page sans l'imiter, et ne répond jamais à la question posée ; rien ne signale qu'elle s'arrête là. Les cours ne tranchent pas non plus : ils demandent « Comment un catholique peut-il lire, comme parole de Dieu, des pages où Dieu ordonne… ». La question est donc ramenée à celle que la leçon traite, et l'encadré final y répond mot pour mot. Le corps de la leçon n'a pas bougé.
+- **Ce que le lecteur attend** : une réponse, oui ou non. La leçon explique comment l'Église garde la page sans l'imiter, et ne répond jamais à la question posée ; rien ne signale qu'elle s'arrête là. Les cours ne tranchent pas non plus : ils demandent « Comment un catholique peut-il lire, comme parole de Dieu, des pages où Dieu ordonne… ». La question est donc ramenée à celle que la leçon traite, et l'encadré final y répond. Le corps de la leçon n'a pas bougé.
 - **Gêne** : réelle.
 - **Avant** (ligne 163) :
   > <commencer question="Dieu peut-il avoir demandé cela ?">
