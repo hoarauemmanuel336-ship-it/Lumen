@@ -193,3 +193,60 @@ Chaque ajout a été contrôlé dans les cours indiqués : tous les faits et tou
 Les autres réparations restent telles quelles. L'initiation entière a été relue en ne suivant que ses annonces et ses questions : aucun autre fil réel n'est resté ouvert. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Texte entier passé par la skill ; 26 endroits retouchés.
+
+- **Avant** : « Une chose a pourtant changé pour de bon : la question du droit des Indiens est posée à la conscience du roi, et elle ne quittera plus la cour d'Espagne. »
+  **Après** : « La question du droit des Indiens est pourtant posée, désormais, à la conscience du roi, et elle ne quittera plus la cour d'Espagne. »
+- **Avant** : « Il ne peut plus continuer. Il renonce à eux, l'annonce en public dans un sermon, et part pour l'Espagne plaider leur cause auprès du roi. Il lui reste plus d'un demi-siècle à vivre, et il le donnera tout entier à cette cause. »
+  **Après** : « Ne pouvant plus continuer, il renonce à eux, l'annonce en public dans un sermon, et part pour l'Espagne plaider leur cause auprès du roi. Il lui reste plus d'un demi-siècle à vivre, et il le leur donnera tout entier. »
+- **Avant** : « On voit ici ce que coûtait le patronage : un pape pouvait dire la vérité, et rester sans moyen de la faire appliquer. »
+  **Après** : « Avec le patronage, un pape pouvait dire la vérité et rester sans moyen de la faire appliquer. »
+- **Avant** : « En 1573 pourtant, une loi du roi remplace »
+  **Après** : « Puis, en 1573, une loi du roi remplace »
+- **Avant** : « Les pratiques changent moins vite que les mots. Mais la loi reconnaît que »
+  **Après** : « Les pratiques changent moins vite que les mots, mais la loi reconnaît que »
+- **Avant** : « Ils ont entendu parler d'un Dieu mort sur une croix par amour pour eux, et ils ont trouvé dans cette annonce une réponse. Ils ont vu leur langue écrite, enseignée, chantée à l'église. »
+  **Après** : « Ils ont entendu parler d'un Dieu mort sur une croix par amour pour eux, et cette annonce leur a donné une réponse. Leur langue était écrite, enseignée, chantée à l'église. »
+- **Avant** : « Une chose manquait encore. Cette foi restait celle des gens venus d'Espagne, prêchée par des Espagnols. Il fallait qu'elle devienne aussi celle du pays. Une histoire et une image y ont beaucoup aidé. »
+  **Après** : « Mais cette foi restait celle des gens venus d'Espagne, prêchée par des Espagnols. Il lui fallait encore devenir aussi celle du pays, et une histoire et une image y ont beaucoup aidé. »
+- **Avant** : « Elle a changé autre chose. Indiens, métis et descendants d'Espagnols y ont trouvé une mère commune »
+  **Après** : « Mais Indiens, métis et descendants d'Espagnols y ont trouvé une mère commune »
+- **Avant** : « Les deux faces sont vraies, et l'une ne doit pas cacher l'autre. »
+  **Après** : « Il faut raconter les deux. »
+- **Avant** : « Pour ces Indiens, ce n'était plus guère la liberté dans la forêt. C'était le travail forcé chez les colons, ou l'esclavage au Brésil. »
+  **Après** : « Pour ces Indiens, ce n'était plus guère la liberté dans la forêt, mais le travail forcé chez les colons ou l'esclavage au Brésil. »
+- **Avant** : « Beaucoup de Hurons voient une chose : celui sur qui le prêtre verse l'eau meurt peu après. Ils les accusent d'apporter la mort. »
+  **Après** : « Beaucoup de Hurons remarquent que celui sur qui le prêtre verse l'eau meurt peu après, et ils accusent les missionnaires d'apporter la mort. »
+- **Avant** : « C'est ce point qu'il faut regarder en face. »
+  **Après** : phrase retirée (elle annonçait la partie suivante sans rien dire de plus).
+- **Avant** : « Cette histoire montre la force de la foi chez de simples fidèles. Elle montre aussi ce qui avait manqué. Sans prêtre, ils n'avaient plus ni messe, ni confession. L'Église du Japon, si nombreuse, n'avait que très peu de prêtres japonais »
+  **Après** : « La foi de ces simples fidèles avait eu la force de durer. Mais sans prêtre, ils n'avaient plus ni messe, ni confession. L'Église du Japon, si nombreuse, ne comptait que très peu de prêtres japonais »
+- **Avant** : « Son message n'a pas changé. La place d'où il parle a changé, et l'on s'est mis à l'écouter. »
+  **Après** : « Son message n'a pas changé, mais il parle d'une autre place, et l'on s'est mis à l'écouter. »
+- **Avant** : « Les deux camps voulaient donc annoncer la même chose. Ils se disputaient sur l'ordre et le moment. »
+  **Après** : « Les deux camps voulaient donc annoncer la même chose, et se disputaient sur l'ordre et le moment. »
+- **Avant** : « Ricci regardait ce que les mots avaient voulu dire. Longobardo regardait ce que comprenaient ceux qui les entendaient. »
+  **Après** : « Ricci regardait ce que les mots avaient voulu dire, Longobardo ce que comprenaient ceux qui les entendaient. »
+- **Avant** : « Aucun des deux camps ne pense que l'on puisse adorer un homme. Aucun ne pense qu'il soit mal d'honorer son père. Sur le principe, ils sont d'accord : l'adoration »
+  **Après** : « Sur le principe, les deux camps sont d'accord : l'adoration »
+- **Avant** : « après un concours ou à l'entrée en charge, et la carrière publique lui est fermée. »
+  **Après** : « après un concours ou à l'entrée en charge, et il doit renoncer à la carrière publique. »
+- **Avant** : « Quelque chose a pourtant changé, et c'est le regard. Pie XII demande »
+  **Après** : « Le regard de l'Église sur les coutumes des peuples a pourtant changé. Pie XII demande »
+- **Avant** : « il est pris dans un étau. Rejeter la décision du pape, il ne le veut pas. Abandonner Jansénius, il ne le veut pas non plus. Il trouve une issue, en séparant deux questions. »
+  **Après** : « il est pris dans un étau : il ne veut ni rejeter la décision du pape, ni abandonner Jansénius. Il trouve une issue en séparant deux questions. »
+- **Avant** : « La doctrine de Jansénius y passe sans s'annoncer. Aucune thèse, aucun débat. Au détour »
+  **Après** : « La doctrine de Jansénius y passe sans s'annoncer, sans thèse ni débat. Au détour »
+- **Avant** : « C'est là que tout se complique, et un exemple le montre. »
+  **Après** : « Un exemple montre la difficulté. »
+- **Avant** : « C'est ici qu'entre Blaise Pascal. »
+  **Après** : « C'est à eux que Blaise Pascal va s'en prendre. »
+- **Avant** : « Mais tous poussent dans le même sens : moins de décisions venues de Rome, et plus de décisions prises en France. »
+  **Après** : « Mais tous poussent dans le même sens : que l'on décide moins à Rome, et davantage en France. »
+- **Avant** : « Les deux évêques meurent sans avoir cédé, et il ne s'agit bientôt plus des revenus de deux petits diocèses. La question devient celle-ci : jusqu'où »
+  **Après** : « Les deux évêques meurent sans avoir cédé, et la question dépasse bientôt les revenus de deux petits diocèses : jusqu'où »
+- **Avant** : « Ils ont cherché un appui contre lui, et ils ont pris le roi. Un pouvoir lointain leur faisait peur ; ils se sont mis sous un pouvoir tout proche. »
+  **Après** : « Mais contre ce pouvoir lointain, ils ont pris appui sur le roi, et se sont mis sous un pouvoir tout proche. »

@@ -68,4 +68,4 @@ L'initiation a été relue en entier, avec ses annonces et ses questions. Aucun 
 ## Humaniser
 Changements passés par la skill ; 1 phrase ou passage retouché.
 - **Avant** : « Et ceux d'avant ? Sa venue les atteint aussi. Descendu au séjour des morts, le Christ y a délivré les justes qui l'attendaient. Personne n'était né trop tôt pour être sauvé par lui. »
-  **Après** : « Sa venue atteint aussi ceux qui ont vécu avant lui. Descendu au séjour des morts, le Christ y a délivré les justes qui l'attendaient. »
+  **Après** : « La venue du Christ atteint aussi ceux d'avant. Descendu au séjour des morts, il y a délivré les justes qui l'attendaient. »

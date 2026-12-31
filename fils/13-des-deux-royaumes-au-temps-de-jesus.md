@@ -198,6 +198,6 @@ Changements passés par la skill ; 4 phrases ou passages retouchés.
 - **Avant** : « et Osée la reprend. C'est ce qu'il fait lui-même avec Israël. Il menace »
   **Après** : « et Osée la reprend. Dieu fait de même avec Israël. Il menace »
 - **Avant** : « À la fin de son livre, Ézéchiel verra la gloire revenir dans un Temple nouveau. En attendant, les exilés ont perdu leur sanctuaire, et Dieu lui-même en tient lieu, là où ils sont. »
-  **Après** : « Les exilés ont perdu le leur, et Dieu lui-même en tient lieu, là où ils sont, en attendant le Temple nouveau où Ézéchiel, à la fin de son livre, verra la gloire revenir. »
+  **Après** : « Les exilés ont perdu le leur, et Dieu lui-même en tient lieu, là où ils sont. À la fin de son livre, Ézéchiel verra la gloire revenir dans un Temple nouveau. »
 - **Avant** : « Judas voulait encore un pays libre, et il continua de se battre. Il mourut au combat, en 160. »
   **Après** : « Judas voulait encore un pays libre. Il continua de se battre et mourut au combat, en 160. »

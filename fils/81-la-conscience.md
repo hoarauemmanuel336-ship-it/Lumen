@@ -77,3 +77,74 @@ Les « après » ci-dessus sont ceux du texte relu.
 - **Le reste** : les questions d'ouverture, les annonces de l'introduction et les personnages suivis (le portefeuille, la femme et la promotion, Huck, la comptable, Marc, Antoine, le directeur, la femme et le procès) trouvent tous leur suite. Aucun fil oublié. Exercices, corrigés, essentiel et mots clés restent d'accord avec le texte.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Texte entier passé, encadrés, exercices, corrigés, essentiels et bilan compris : 22 endroits retouchés, sans changer le sens.
+
+- **Leçon 1**
+  - Avant : La réponse compte. On fait taire une humeur, on se défait
+  - Après : On fait taire une humeur, on se défait
+- **Leçon 1**
+  - Avant : Le mot lui-même raconte quelque chose de notre scène. « Conscience » vient du latin
+  - Après : Le mot « conscience » vient du latin
+- **Leçon 1**
+  - Avant : Un mot de cette phrase mérite qu'on s'y arrête : elle « reconnaît ».
+  - Après : D'après cette phrase, la personne « reconnaît » ce que vaut son acte.
+- **Leçon 3**
+  - Avant : La demande dit deux choses ensemble. Ce cœur discerne, donc il juge. Et il discerne en écoutant : il reçoit une parole qui ne vient pas de lui.
+  - Après : Ce cœur discerne, donc il juge ; et il discerne en écoutant, car il reçoit une parole qui ne vient pas de lui.
+- **Leçon 3, corrigé**
+  - Avant : Il est juste que ma conscience est à moi : c'est moi qui juge mon acte. Il est faux qu'elle fixe le bien.
+  - Après : Ma conscience est bien à moi : c'est moi qui juge mon acte. Mais il est faux qu'elle fixe le bien.
+- **Leçon 6**
+  - Avant : Prenons une jeune femme qui répète à des amis ce qu'une personne sûre lui a raconté
+  - Après : Une jeune femme répète à des amis ce qu'une personne sûre lui a raconté
+- **Leçon 7**
+  - Avant : Le remède est de même nature que le mal. Si l'exemple déforme, l'exemple peut aussi redresser.
+  - Après : Si l'exemple déforme, il peut aussi redresser.
+- **Leçon 7**
+  - Avant : c'est à moi que vous l'avez fait}. La lumière leur était venue de quelqu'un.</p>
+  - Après : c'est à moi que vous l'avez fait}.</p>
+- **Leçon 10**
+  - Avant : Comment en était-on arrivé là ? L'histoire vaut d'être racontée, car chacun peut retrouver ces deux pentes dans sa propre conscience.
+  - Après : Chacun peut retrouver ces deux pentes dans sa propre conscience. Comment en était-on arrivé là ?
+- **Leçon 12**
+  - Avant : Il y a là une vraie difficulté. Si c'est ma conscience qui s'endort
+  - Après : Mais si c'est ma conscience qui s'endort
+- **Leçon 12**
+  - Avant : Mais le chemin va plus loin, quand on le suit jusqu'au bout.
+  - Après : Le chemin peut mener plus loin.
+- **Leçon 12**
+  - Avant : Ce récit montre ce qu'il faut pour réveiller une conscience. Il faut une parole venue du dehors
+  - Après : Pour réveiller une conscience, il faut une parole venue du dehors
+- **Leçon 12**
+  - Avant : Et Jésus lui promet le paradis pour le jour même. Tant qu'un homme vit, sa conscience peut se réveiller.
+  - Après : Et Jésus lui promet le paradis pour le jour même.
+- **Leçon 13**
+  - Avant : On voit ce que la punition seule n'aurait pas donné. L'enfant qui n'agit
+  - Après : La punition seule n'aurait pas donné cela : l'enfant qui n'agit
+- **Leçon 13**
+  - Avant : On lit donc chaque page avec toutes les autres, patiemment, et dans la foi de l'Église.
+  - Après : Chaque page se lit avec toutes les autres, patiemment, et dans la foi de l'Église.
+- **Leçon 14**
+  - Avant : Le conseil éclaire. Il ne décide pas. Même bien conseillé, c'est moi qui agis, et j'en réponds.
+  - Après : Le conseil éclaire et ne décide pas : même bien conseillé, c'est moi qui agis, et j'en réponds.
+- **Leçon 14**
+  - Avant : L'ordre compte. On se sait aimé avant de regarder ses fautes
+  - Après : Dans cet ordre, on se sait aimé avant de regarder ses fautes
+- **Leçon 16**
+  - Avant : Elle n'a pas à inventer une exception. Elle a à trouver le courage de dire vrai, et elle aidera
+  - Après : Il lui reste à trouver le courage de dire vrai, sans s'inventer d'exception, et elle aidera
+- **Leçon 17**
+  - Avant : Avant de le conclure, il vaut la peine de savoir à qui il répondait.
+  - Après : Mais à qui répondait-il ?
+- **Leçon 18**
+  - Avant : Il faut aussi le reconnaître : des chrétiens ont usé de la contrainte.
+  - Après : Il faut reconnaître aussi que des chrétiens ont usé de la contrainte.
+- **Leçon 18**
+  - Avant : Écoutez un père. Il dit à son fils :
+  - Après : Un père dit à son fils :
+- **Leçon 18**
+  - Avant : le refus de tenir toutes les religions pour égales. L'Église n'y a pas renoncé. Le rôle
+  - Après : le refus de tenir toutes les religions pour égales. Le rôle
