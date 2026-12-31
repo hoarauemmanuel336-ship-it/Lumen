@@ -11,7 +11,7 @@ Trois réels, quatre légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 418) :
   > <p>Les baptisés ont besoin du prêtre. L'histoire du Japon le fait voir. Au dix-septième siècle, une persécution terrible y chasse ou tue les missionnaires. Des chrétiens se cachent. Pendant plus de deux cents ans, sans aucun prêtre, ils baptisent leurs enfants, prient, transmettent la foi à voix basse. Leur sacerdoce de baptisés est bien vivant. Mais ils n'ont ni la messe ni l'absolution, et de génération en génération, ils attendent que des prêtres reviennent.</p>
 - **Après** (ligne 418) :
-  > <p>Les baptisés ont besoin du prêtre. L'histoire du Japon le fait voir. Au dix-septième siècle, une persécution terrible y chasse ou tue les missionnaires. Des chrétiens se cachent. Pendant plus de deux cents ans, sans aucun prêtre, ils baptisent leurs enfants, prient, transmettent la foi à voix basse. Leur sacerdoce de baptisés est bien vivant. Mais ils n'ont ni la messe ni l'absolution, et de génération en génération, ils attendent que des prêtres reviennent. En 1865, une église s'ouvre à Nagasaki pour les étrangers. Des descendants de ces chrétiens y entrent, et disent au prêtre français qui s'en occupe qu'ils ont la même foi que lui.</p>
+  > <p>Les baptisés ont besoin du prêtre. L'histoire du Japon le fait voir. Au dix-septième siècle, une persécution terrible y chasse ou tue les missionnaires. Des chrétiens se cachent. Pendant plus de deux cents ans, sans aucun prêtre, ils baptisent leurs enfants, prient, transmettent la foi à voix basse. Leur sacerdoce de baptisés est bien vivant. Mais ils n'ont ni la messe ni l'absolution, et de génération en génération, ils attendent que des prêtres reviennent. En 1865, une église s'ouvre à Nagasaki. Des descendants de ces chrétiens y entrent, et disent au prêtre français qui les reçoit qu'ils ont la même foi que lui.</p>
 - **Source** : cours 32/01, lignes 893 et 995 ; cours 02/01, ligne 1158 ; cours 101/04, ligne 999. La leçon 7 reste telle quelle : le retour est maintenant connu du lecteur.
 
 ### 2. Le diacre, entre l'acolyte et le prêtre
@@ -21,7 +21,7 @@ Trois réels, quatre légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 703) :
   > <p>L'ordination des prêtres est d'une autre nature. L'Église l'a reçue du Christ, et le Christ, qui avait autour de lui des femmes et des hommes, a choisi ses douze Apôtres parmi les hommes. L'Église se juge tenue par ce choix. Saint Jean-Paul II l'a déclaré en 1994 dans une lettre, <i>Ordinatio sacerdotalis</i> : elle n'a pas la faculté de conférer aux femmes l'ordination sacerdotale, et cette doctrine doit être tenue de façon définitive.</p>
 - **Après** (ligne 703) :
-  > <p>L'ordination des prêtres est d'une autre nature. L'Église l'a reçue du Christ, et le Christ, qui avait autour de lui des femmes et des hommes, a choisi ses douze Apôtres parmi les hommes. L'Église se juge tenue par ce choix. Saint Jean-Paul II l'a déclaré en 1994 dans une lettre, <i>Ordinatio sacerdotalis</i> : elle n'a pas la faculté de conférer aux femmes l'ordination sacerdotale, et cette doctrine doit être tenue de façon définitive. La lettre ne parle pas expressément des diacres, qui sont ordonnés sans être prêtres. Pour eux aussi, le droit de l'Église n'admet que des hommes (canon 1024). Une commission nommée par le pape François, dont les conclusions ont été publiées en 2025, a écarté en l'état des recherches l'ordination de femmes à ce degré, sans présenter son avis comme un jugement définitif.</p>
+  > <p>L'ordination des prêtres est d'une autre nature. L'Église l'a reçue du Christ, et le Christ, qui avait autour de lui des femmes et des hommes, a choisi ses douze Apôtres parmi les hommes. L'Église se juge tenue par ce choix. Saint Jean-Paul II l'a déclaré en 1994 dans une lettre, <i>Ordinatio sacerdotalis</i> : elle n'a pas la faculté de conférer aux femmes l'ordination sacerdotale, et cette doctrine doit être tenue de façon définitive. La lettre ne tranche pas expressément pour les diacres, qui sont ordonnés sans être prêtres. Pour eux aussi, le droit de l'Église n'admet que des hommes (canon 1024). Une commission nommée par le pape François est allée dans le même sens, en l'état des recherches ; ses conclusions, publiées en 2025, ne sont pas un jugement définitif.</p>
 - **Avant** (ligne 727) :
   > <corrige><p>Il place l'acolyte et le prêtre sur une même échelle, comme si le premier était un petit prêtre. L'ouverture de 2021 repose sur l'idée contraire : le ministère d'acolyte vient du baptême, commun aux hommes et aux femmes, et sa réserve aux hommes était une tradition que l'Église pouvait changer. Le sacerdoce vient d'un sacrement reçu du Christ. L'Église enseigne qu'elle n'a pas la faculté de le conférer aux femmes, et que cette doctrine est à tenir de façon définitive. Elle n'en conclut rien contre leur dignité, qui est celle de tous les baptisés.</p></corrige>
 - **Après** (ligne 727) :
@@ -35,8 +35,8 @@ Trois réels, quatre légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 1463) :
   > <p>Ils ne sont donc pas des moines. Un moine s'attache à une maison. Un frère, du latin <i>frater</i>, appartient à une grande famille qui l'envoie, un jour ici, un jour ailleurs. En 1219, François lui-même traverse la mer et va trouver des musulmans en Égypte, au milieu d'une croisade, sans arme. Il voulait leur parler du Christ, et sa règle prévoira que d'autres frères puissent y aller après lui.</p>
 - **Après** (ligne 1463) :
-  > <p>Ils ne sont donc pas des moines. Un moine s'attache à une maison. Un frère, du latin <i>frater</i>, appartient à une grande famille qui l'envoie, un jour ici, un jour ailleurs. En 1219, François lui-même traverse la mer et va trouver le sultan, le souverain musulman d'Égypte, au milieu d'une croisade, sans arme. Il lui parle du Christ. Le sultan le reçoit avec courtoisie et le laisse repartir. La règle de François prévoira que d'autres frères puissent aller chez les musulmans après lui.</p>
-- **Source** : cours 104/10, ligne 883 ; cours 102/05, ligne 288 ; pour la règle, cours 57/06, ligne 549.
+  > <p>Ils ne sont donc pas des moines. Un moine s'attache à une maison. Un frère, du latin <i>frater</i>, appartient à une grande famille qui l'envoie, un jour ici, un jour ailleurs. En 1219, François lui-même traverse la mer et va trouver le sultan, le souverain musulman d'Égypte, au milieu d'une croisade, sans arme. Il lui parle du Christ. Le sultan l'écoute avec courtoisie, sans se convertir, et le laisse repartir. La règle des frères prévoira que d'autres puissent aller chez les musulmans après lui.</p>
+- **Source** : cours 104/10, ligne 883 ; cours 102/05, ligne 288 ; cours 97/07, ligne 315, et cours 30/03, ligne 863 (il ne se convertit pas) ; pour la règle, cours 57/06, ligne 549.
 
 ## Fils légers, réparés
 
@@ -47,16 +47,12 @@ Trois réels, quatre légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 1703) :
   > <p>Il est arrivé que l'on n'attende pas assez. Des communautés florissantes, admirées, ont caché de graves dérives. Le cas le plus connu est celui des Légionnaires du Christ, une congrégation née au Mexique et riche de nombreuses vocations. En 2006, Rome demande à son fondateur, Marcial Maciel, de se retirer. En 2010, le Saint-Siège reconnaît publiquement la gravité de ses actes, qui comprenaient des abus, et entreprend une réforme profonde de la congrégation.</p>
 - **Après** (ligne 1703) :
-  > <p>Il est arrivé que l'on n'attende pas assez. Des communautés florissantes, admirées, ont caché de graves dérives. Le cas le plus connu est celui des Légionnaires du Christ, une congrégation née au Mexique et riche de nombreuses vocations. En 2006, Rome demande à son fondateur, Marcial Maciel, de se retirer dans une vie de prière et de pénitence ; il meurt deux ans plus tard. En 2010, le Saint-Siège reconnaît publiquement la gravité de ses actes, qui comprenaient des abus. La congrégation n'est pas dissoute : un délégué du pape conduit sa réforme et la révision de ses constitutions.</p>
+  > <p>Il est arrivé que l'on n'attende pas assez. Des communautés florissantes, admirées, ont caché de graves dérives. Le cas le plus connu est celui des Légionnaires du Christ, une congrégation née au Mexique et riche de nombreuses vocations. En 2006, Rome demande à son fondateur, Marcial Maciel, de se retirer dans une vie de prière et de pénitence ; il meurt deux ans plus tard. En 2010, le Saint-Siège reconnaît publiquement la gravité de ses actes, qui comprenaient des abus. Le pape ne dissout pas la congrégation : il la confie à un délégué, chargé de la réformer en profondeur.</p>
 - **Avant** (ligne 1704) :
   > <p>Pour les personnes qu'il a blessées, la première chose due est la vérité, puis la justice. Rien de ce qui suit ne peut passer avant elles.</p>
 - **Après** (ligne 1704) :
   > <p>Pour les personnes que le fondateur a blessées, la première chose due est la vérité, puis la justice. Rien de ce qui suit ne peut passer avant elles.</p>
-- **Avant** (ligne 1705) :
-  > <p>Reste la question de ceux qui ont suivi cet homme de bonne foi. Ont-ils donné leur vie à un mensonge ? L'Église se souvient ici qu'un charisme est donné pour les autres, et qu'il ne garantit pas la sainteté de celui qui le porte. Jésus lui-même parle de gens qui auront fait des miracles en son nom et à qui il dira : {Matthieu 7:23|Je ne vous ai jamais connus.} Elle examine donc ce que le fondateur a transmis. Ce qui venait de l'Esprit, si quelque chose en venait, elle le garde. Ce qui portait la marque de ses fautes, dans les règles, les habitudes, la manière de commander, elle l'écarte. Parfois il faut presque refonder la communauté. Parfois il n'y a rien à garder, et elle la dissout.</p>
-- **Après** (ligne 1705) :
-  > <p>Reste la question de ceux qui l'ont suivi de bonne foi. Ont-ils donné leur vie à un mensonge ? L'Église se souvient ici qu'un charisme est donné pour les autres, et qu'il ne garantit pas la sainteté de celui qui le porte. Jésus lui-même parle de gens qui auront fait des miracles en son nom et à qui il dira : {Matthieu 7:23|Je ne vous ai jamais connus.} Elle examine donc ce que le fondateur a transmis. Ce qui venait de l'Esprit, si quelque chose en venait, elle le garde. Ce qui portait la marque de ses fautes, dans les règles, les habitudes, la manière de commander, elle l'écarte. Parfois il faut presque refonder la communauté. Parfois il n'y a rien à garder, et elle la dissout.</p>
-- **Source** : cours 51/08, ligne 753 ; cours 57/05, ligne 1066. Les deux paragraphes suivants n'ont changé que pour que le pronom désigne toujours le fondateur.
+- **Source** : cours 51/08, ligne 753 ; cours 57/05, ligne 1066. Au paragraphe suivant, « que le fondateur a blessées » remplace « qu'il a blessées », pour que le pronom ne désigne pas le délégué.
 
 ### 5. Jovinien
 - **Où** : leçon 13, « Le mariage et la virginité pour le Royaume ».
@@ -96,4 +92,17 @@ Trois réels, quatre légers, tous réparés. Contrôle passé (corps : +1 %).
 - **La sortie de Jean de la Croix de son cachot** (leçon 21) : « neuf mois » dit que cela finit, et la suite donne l'issue de la réforme.
 - **La jeune sœur prise au piège** (leçon 15) : la scène montre comment l'emprise s'installe ; l'encadré qui suit dit quoi faire.
 
-Rien ne demande une décision d'Emmanuel.
+Rien d'autre ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Les sept réparations répondent à une attente du lecteur et restent ; quatre ont été reprises (les « après » ci-dessus sont à jour).
+- **Japon** : « pour les étrangers » retiré (détail qui ouvrait une question sans réponse), « qui les reçoit » au lieu de « qui s'en occupe ».
+- **Diacres** : passage resserré ; « ne tranche pas » suit mieux le cours 73/04 que « ne parle pas ». Le corrigé reste accordé.
+- **François et le sultan** : ajout de « sans se convertir », que le lecteur se demande et que les cours disent (97/07, 30/03) ; phrases moins hachées ; « la règle des frères » évite l'équivoque de « sa ».
+- **Légionnaires** : fin plus courte et plus claire (le pape ne dissout pas, il confie à un délégué chargé de réformer), sans les constitutions ; « cet homme de bonne foi » rendu à sa phrase d'origine.
+- **Jovinien, les religieuses de Dominique, le dialogue avec les luthériens** : contrôlés dans les cours, inchangés.
+
+Initiation parcourue en entier : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés disent la même chose que le texte.
+
+**À décider, frère Luc (leçon 19)** : il est bien l'un des sept moines tués, et médecin (Vatican News, « martyrs-algerie-claverie-tibhirine », septembre 2018, page ouverte). Les cours ne le nomment pas, donc le texte n'a pas été touché. Si une source hors des cours est admise : « sept d'entre eux, dont frère Luc, sont enlevés, puis mis à mort ».
