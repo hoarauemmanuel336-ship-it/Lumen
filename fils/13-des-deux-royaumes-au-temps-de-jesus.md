@@ -60,7 +60,7 @@
   > Judas meurt au combat. Son frère Jonathan reçoit d'un roi étranger la charge de grand prêtre. Simon obtient l'indépendance, et une assemblée lui confie tous les pouvoirs. Son fils Jean Hyrcan fait des conquêtes, et ses petits-fils prennent le titre de roi. L'un d'eux, Alexandre Jannée, fait crucifier huit cents opposants. Deux frères se battent ensuite pour le trône et demandent à Rome de trancher. Pompée prend Jérusalem en 63, et l'indépendance est finie.
 - **Après** (ligne 1491) :
   > Judas meurt au combat. Son frère Jonathan reçoit d'un roi étranger la charge de grand prêtre. Simon obtient l'indépendance, et une assemblée lui confie tous les pouvoirs. Son fils Jean Hyrcan fait des conquêtes, et ses petits-fils prennent le titre de roi. L'un d'eux, Alexandre Jannée, fait crucifier huit cents opposants. Deux frères se battent ensuite pour le trône et demandent à Rome de trancher. Pompée prend Jérusalem en 63. Aucun des deux ne garde la couronne, et l'indépendance est finie.
-- **Source** : cours 13/09, lignes 973 et suivantes (« Les conséquences sont immédiates »). Le corrigé suit.
+- **Source** : cours 13/09, lignes 968 à 972 (« Les conséquences sont immédiates »). Le corrigé suit.
 
 ## Fils légers, réparés
 
@@ -136,7 +136,7 @@
 
 ### 13. La mort de Jean le Baptiste
 - **Où** : leçon 23 (« Qui gouverne le pays de Jésus ? »).
-- **Ce que le lecteur attend** : pourquoi Antipas lui fait couper la tête. L'initiation parle de Jean à cinq reprises et ne le disait nulle part.
+- **Ce que le lecteur attend** : pourquoi Antipas lui fait couper la tête. L'initiation parle souvent de Jean et ne le disait nulle part.
 - **Gêne** : légère.
 - **Avant** (ligne 1521) :
   > Le nord revient à Hérode Antipas. C'est la Galilée, une région verte autour d'un lac, avec une bande de terre au-delà du Jourdain. Jésus y grandit, dans le village de Nazareth, et il y prêchera. Antipas porte le titre de tétrarque, qui désigne un petit prince soumis à Rome. C'est lui qui fera couper la tête de Jean le Baptiste.
@@ -161,7 +161,7 @@
 - **Avant** (ligne 2110) :
   > Elle laisse là sa cruche et court à la ville. C'est donc une Samaritaine, une inconnue dont l'Évangile ne donne même pas le nom, qui va dire aux siens : venez voir !
 - **Après** (ligne 2110) :
-  > Elle laisse là sa cruche et court à la ville. C'est donc une Samaritaine, une inconnue dont l'Évangile ne donne même pas le nom, qui va dire aux siens : venez voir ! Ils viennent, beaucoup croient en lui, et il reste deux jours chez eux.
+  > Elle laisse là sa cruche et court à la ville. C'est donc une Samaritaine, une inconnue dont l'Évangile ne donne même pas le nom, qui va dire aux siens : venez voir ! Ils viennent, beaucoup croient en Jésus, et il reste deux jours chez eux.
 - **Source** : Jean 4:39-41.
 
 ## Fils légers laissés
