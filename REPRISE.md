@@ -145,3 +145,7 @@ Emmanuel trouve que les initiations résument pour quelqu'un qui connaît déjà
 - Attendent toujours son accord : la mise en ligne des 173 initiations corrigées (encadrés), de 13 cours, de 2 diagrammes et de la règle du guide (dépôt local 9122901 de `site-init`).
 - Réponse d'Emmanuel sur la mise en ligne (30 déc., 15 h 34) : « on mettra tout en ligne, en même temps ». Les corrections des encadrés, les 13 cours, les 2 diagrammes et la règle du guide attendent donc les leçons refaites, et partiront avec elles, sur son « dépose-le ». Avant l'envoi : comparer de nouveau avec les versions en ligne (elles auront pu bouger), refaire les 13 cours et 2 diagrammes à partir d'elles si besoin (`corr9/corr9.py`).
 - 30 déc., 15 h 37 : il a choisi la méthode des modèles, ramenée autour du double de la longueur actuelle. 15 h 38 : tout mettre sur GitHub, au fur et à mesure, pour pouvoir finir et mettre en ligne depuis un autre compte.
+
+## Avancement des fils (31 déc. 2026)
+- `python3 fils/file.py etat` dit où en est chaque initiation ; `fils/A-DECIDER.md` garde ce qui est à dire ou à demander à Emmanuel à la fin.
+- **Dernière étape demandée par Emmanuel (« n'oublie pas de faire passer humaniser à la toute fin »)** : quand les 173 sont `relu`, un passage à part de la skill humaniser, sur chaque phrase ajoutée ou changée depuis 6628505, et sur le texte entier des 27 initiations de `fils/humfin/entieres.txt`, dont le compte rendu de refonte ne dit pas qu'humaniser y est passé.
