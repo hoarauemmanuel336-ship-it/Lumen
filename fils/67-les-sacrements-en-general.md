@@ -3,16 +3,16 @@
 Quatre réels et trois légers réparés. Contrôle passé (corps : 23 366 → 23 476 mots).
 
 ## 1. La fin de la querelle des donatistes
-- **Où** : leçon 8, « Quand le ministre est indigne », fin de la partie « « C'est lui qui baptise » ».
+- **Où** : leçon 8, « Quand le ministre est indigne », début de la partie « Indigne ou incapable », juste après « « C'est lui qui baptise » ».
 - **Ce que le lecteur attend** : Une Église coupée en deux « pendant plus de cent ans », deux églises face à face jusque dans les villages, les réponses d'Augustin : a-t-il convaincu, et comment cela s'est-il terminé ? Le texte passait au concile de Trente.
 - **Gêne** : réelle.
-- **Avant** (ligne 635) :
-  > Il refuse enfin leur idée d'une Église de purs. Jésus avait raconté une histoire : un homme sème du blé, et la nuit, son ennemi sème de l'ivraie, une mauvaise herbe, au milieu. Les serviteurs veulent l'arracher tout de suite. Le maître répond : {Matthieu 13:30|Laissez-les pousser ensemble jusqu’à la moisson}. Il y a donc, dans l'Église, du blé et de l'ivraie jusqu'à la fin, y compris parmi ceux qui la conduisent. Elle est sainte parce que le Christ la rend sainte, et non parce que ses membres seraient sans péché.
-- **Après** (lignes 635 et 636) :
-  > Il refuse enfin leur idée d'une Église de purs. Jésus avait raconté une histoire : un homme sème du blé, et la nuit, son ennemi sème de l'ivraie, une mauvaise herbe, au milieu. Les serviteurs veulent l'arracher tout de suite. Le maître répond : {Matthieu 13:30|Laissez-les pousser ensemble jusqu’à la moisson}. Il y a donc, dans l'Église, du blé et de l'ivraie jusqu'à la fin, y compris parmi ceux qui la conduisent. Elle est sainte parce que le Christ la rend sainte, et non parce que ses membres seraient sans péché.
+- **Avant** (ouverture de la partie) :
+  > L'Église a retenu la réponse d'Augustin. En 1547, le concile de Trente définit qu'un ministre en état de péché mortel donne un vrai sacrement, « s'il observe ce qui est essentiel ».
+- **Après** :
+  > En 411, l'empereur réunit à Carthage des centaines d'évêques des deux camps. Augustin y parle pour les catholiques, et le jugement donne tort aux donatistes. Des lois suivent, et leur Église décline, même si elle met encore longtemps à disparaître.
   >
-  > En 411, l'empereur réunit à Carthage des centaines d'évêques des deux camps. Augustin y parle pour les catholiques, et le jugement donne tort aux donatistes. Leur Église décline alors, même si elle met encore longtemps à disparaître.
-- **Source** : cours 67/05, ligne 693 (conférence de Carthage de juin 411, des centaines d'évêques, Augustin orateur, jugement contre le parti de Donat, déclin « sans disparaître pour autant »).
+  > L'Église a retenu la réponse d'Augustin. En 1547, le concile de Trente définit qu'un ministre en état de péché mortel donne un vrai sacrement, « s'il observe ce qui est essentiel ».
+- **Source** : cours 67/05, ligne 693 (conférence de Carthage de juin 411, des centaines d'évêques, Augustin orateur, jugement contre le parti de Donat, lois impériales, déclin « sans disparaître pour autant »).
 
 ## 2. Les deux fils de la veuve
 - **Où** : leçon 10, « Ce que l'on apporte », partie « Autant de vases que l'on en apporte ».
@@ -21,8 +21,8 @@ Quatre réels et trois légers réparés. Contrôle passé (corps : 23 366 → 2
 - **Avant** (ligne 834) :
   > La Bible raconte l'histoire d'une veuve ruinée. Un créancier veut lui prendre ses deux fils pour en faire des esclaves, et il ne lui reste chez elle qu'un flacon d'huile. Le prophète Élisée lui dit d'emprunter des vases vides à tous ses voisins, et de ne pas en emprunter trop peu. Elle ferme sa porte et se met à verser. L'huile coule, un vase se remplit, puis un autre. {2 Rois 4:6|Quand les vases furent pleins, elle dit à son fils : “Présente-moi encore un vase.” Il répondit : “Il n’y en a plus.” Et l’huile s’arrêta.} L'huile coulait encore, et il n'y avait plus où la verser.
 - **Après** (ligne 835) :
-  > La Bible raconte l'histoire d'une veuve ruinée. Un créancier veut lui prendre ses deux fils pour en faire des esclaves, et il ne lui reste chez elle qu'un flacon d'huile. Le prophète Élisée lui dit d'emprunter des vases vides à tous ses voisins, et de ne pas en emprunter trop peu. Elle ferme sa porte et se met à verser. L'huile coule, un vase se remplit, puis un autre : il y en aura assez à vendre pour payer la dette et garder ses fils. {2 Rois 4:6|Quand les vases furent pleins, elle dit à son fils : “Présente-moi encore un vase.” Il répondit : “Il n’y en a plus.” Et l’huile s’arrêta.} L'huile coulait encore, et il n'y avait plus où la verser.
-- **Source** : 2 Rois 4:7 (Chérubin). La suite est placée avant le verset, pour que « il n'y avait plus où la verser » reste la dernière phrase.
+  > La Bible raconte l'histoire d'une veuve ruinée. Un créancier veut lui prendre ses deux fils pour en faire des esclaves, et il ne lui reste chez elle qu'un flacon d'huile. Le prophète Élisée lui dit d'emprunter des vases vides à tous ses voisins, et de ne pas en emprunter trop peu. Elle ferme sa porte et se met à verser. L'huile coule, un vase se remplit, puis un autre : il y en aura assez à vendre pour payer la dette et garder ses fils. {2 Rois 4:6|Quand les vases furent pleins, elle dit à son fils : “Présente-moi encore un vase.” Il répondit : “Il n’y en a plus.” Et l’huile s’arrêta.} L'huile n'était pas épuisée, mais il n'y avait plus où la verser.
+- **Source** : 2 Rois 4:7 (Chérubin) ; cours 67/06, ligne 908, pour l'huile qui n'est pas épuisée. La suite est placée avant le verset, pour que « il n'y avait plus où la verser » reste la fin du paragraphe.
 
 ## 3. Simon s'est-il converti ?
 - **Où** : leçon 12, « Ce qui demeure, ce qui attend », partie « Simon le magicien ».
@@ -31,7 +31,7 @@ Quatre réels et trois légers réparés. Contrôle passé (corps : 23 366 → 2
 - **Avant** (ligne 978) :
   > Le nom de Simon est resté. On appelle simonie la faute de celui qui vend ou achète une chose sainte, comme un sacrement.
 - **Après** (ligne 979) :
-  > Simon demande alors aux Apôtres de prier pour lui, et le récit ne dit pas s'il s'est converti. Son nom, lui, est resté. On appelle simonie la faute de celui qui vend ou achète une chose sainte, comme un sacrement.
+  > Simon répond à Pierre en demandant que l'on prie pour lui, et le récit ne dit pas s'il s'est converti. Son nom, lui, est resté. On appelle simonie la faute de celui qui vend ou achète une chose sainte, comme un sacrement.
 - **Source** : Actes 8:24 (Chérubin), où Simon demande que l'on prie pour lui ; le récit s'arrête là.
 
 ## 4. Saul aveugle
@@ -41,8 +41,8 @@ Quatre réels et trois légers réparés. Contrôle passé (corps : 23 366 → 2
 - **Avant** (ligne 214) :
   > Un chrétien de Damas, Ananie, entre alors chez lui et lui dit : {Actes 22:16|pourquoi tarder ? Lève-toi, reçois le baptême et sois lavé de tes péchés en invoquant son nom.} L'eau n'a donc pas servi à annoncer que Saul était déjà lavé. C'est par elle qu'il allait l'être. Bien des années plus tard, il écrira que Dieu nous a sauvés {Tite 3:5|par le bain de la nouvelle naissance et du renouvellement dans l’Esprit Saint}. Le sacrement est un signe efficace.
 - **Après** (ligne 214) :
-  > Un chrétien de Damas, Ananie, entre alors chez lui. Saul retrouve la vue, et Ananie lui dit : {Actes 22:16|pourquoi tarder ? Lève-toi, reçois le baptême et sois lavé de tes péchés en invoquant son nom.} L'eau n'a donc pas servi à annoncer que Saul était déjà lavé. C'est par elle qu'il allait l'être, et il est baptisé aussitôt. Bien des années plus tard, il écrira que Dieu nous a sauvés {Tite 3:5|par le bain de la nouvelle naissance et du renouvellement dans l’Esprit Saint}. Le sacrement est un signe efficace.
-- **Source** : Actes 9:17-18 et 22:13-16 (Chérubin).
+  > Un chrétien de Damas, Ananie, entre alors chez lui et lui rend la vue. Puis il lui dit : {Actes 22:16|pourquoi tarder ? Lève-toi, reçois le baptême et sois lavé de tes péchés en invoquant son nom.} Saul est baptisé aussitôt. L'eau n'a donc pas servi à annoncer qu'il était déjà lavé. C'est par elle qu'il l'a été. Bien des années plus tard, il écrira que Dieu nous a sauvés {Tite 3:5|par le bain de la nouvelle naissance et du renouvellement dans l’Esprit Saint}. Le sacrement est un signe efficace.
+- **Source** : Actes 9:12, 9:17-18 et 22:13-16 (Chérubin).
 
 ## 5. Le troisième sacrement de Luther
 - **Où** : leçon 5, « Pourquoi sept », partie « « Je dois nier qu'il y ait sept sacrements » ».
@@ -83,3 +83,17 @@ Quatre réels et trois légers réparés. Contrôle passé (corps : 23 366 → 2
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les sept réparations répondent à une vraie attente et restent. Faits et versets contrôlés dans les cours 67/02, 03, 04, 05, 06 et dans la Chérubin. Quatre ont été reprises, et les « après » ci-dessus sont à jour.
+
+- **Donatistes (1)** : le paragraphe sur 411 venait après « Elle est sainte parce que le Christ la rend sainte… », qui fermait la partie. Il ouvre maintenant la partie suivante, où il mène à « L'Église a retenu la réponse d'Augustin ». Les lois impériales, que le cours donne entre le jugement et le déclin, sont nommées : sans elles, le jugement paraissait suffire à expliquer ce déclin.
+- **La veuve (2)** : l'ajout reste. La dernière phrase, présente dès l'origine, disait « L'huile coulait encore » juste après le verset « Et l'huile s'arrêta » : elle se contredisait. Elle dit maintenant ce que dit le cours, que l'huile n'était pas épuisée.
+- **Simon (3)** : « demande alors » suivait une remarque de saint Augustin, et l'on ne savait plus à quoi il répondait. La phrase renoue avec Pierre.
+- **Saul (4)** : on ne voyait pas comment il retrouvait la vue ; c'est Ananie qui vient la lui rendre (Actes 9:12). Son baptême est placé avant la conclusion, pour que « C'est par elle… » garde sa force.
+- **Luther, la fausse formule, Pierre (5, 6, 7)** : inchangés, courts et exacts.
+
+Annonces et questions suivies d'un bout à l'autre des quinze leçons et du bilan : aucun autre fil réel. Les trois fils légers laissés le restent à bon droit. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+Décision d'Emmanuel : aucune.
