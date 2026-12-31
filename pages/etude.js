@@ -162,7 +162,15 @@
      recompose elle-même : rien de ce que dit le cadre isolé n'entre tel
      quel dans la page. « Sommaire » touché là-haut ouvre le sommaire du
      cours (lvBarreSomOuvre), sous lequel la barre s'efface. */
-  const BARRE_DEHORS='<style id="lv-bd">#barre{position:relative!important;visibility:hidden!important}html[data-lv-rangee] #barre .bh{height:52px!important}</style>'
+  const BARRE_DEHORS='<style id="lv-bd">#barre{position:relative!important;visibility:hidden!important}html[data-lv-rangee] #barre .bh{height:52px!important}'
+    /* ── LE SOMMAIRE MONTE JUSQU'EN HAUT DE L'ÉCRAN ──
+       Certains navigateurs d'iPhone (Brave) laissent la page passer derrière
+       l'heure et la batterie : une fois qu'on a défilé, le texte de la leçon
+       s'y voyait au-dessus du sommaire, posé en haut de la vue. Le sommaire
+       et son voile se prolongent donc vers le haut par leur ombre, pleine et
+       sans flou, le trait du bord compris ; ailleurs, elle tombe hors de
+       l'écran. */
+    +'#som{box-shadow:0 -200px 0 0 #0a0a0a,.5px -200px 0 0 #363636,inset -.5px 0 0 rgba(255,255,255,.18),20px 0 40px rgba(0,0,0,.5)!important}#voile{box-shadow:0 -200px 0 0 rgba(0,0,0,.6)!important}</style>'
     +'<scr'+'ipt>(function(){var D=document,prevu=0;'
     +'function dit(){prevu=0;var b=D.querySelector("header#barre");if(!b)return;var c=b.querySelector(".bh-cours"),p=b.querySelector(".bh-page"),l=p&&p.querySelector("span:not(.carre)"),m=[];'
     +'if(l)[].forEach.call(l.childNodes,function(n){if(n.nodeType===3)m.push(["",n.nodeValue]);else if(n.nodeType===1)m.push([n.tagName.toLowerCase(),n.textContent]);});'
@@ -665,7 +673,12 @@
     +'#barre .lv-pg:hover,#barre .lv-pg:focus-visible{color:#e6d0a0;outline:none}#barre .lv-pg svg{display:block;width:22px;height:8px;transition:transform .3s}'
     +'html[data-lv-rangee] #barre .bh{display:block;height:auto;padding:0}html[data-lv-rangee] #barre .bh>*:not(.lv-pg){display:none!important}'
     +'html[data-lv-rangee] #barre .lv-pg{width:100%;height:auto;margin:0;padding:7px 0 8px;color:rgba(231,224,207,.42)}html[data-lv-rangee] #barre .lv-pg:hover,html[data-lv-rangee] #barre .lv-pg:focus-visible{color:#e6d0a0}'
-    +'html[data-lv-rangee] #barre .lv-pg svg{width:30px;height:9px;transform:rotate(180deg)}</style>'
+    +'html[data-lv-rangee] #barre .lv-pg svg{width:30px;height:9px;transform:rotate(180deg)}'
+    /* sur un écran tactile, le doigt parti, le navigateur croit parfois
+       qu'il survole encore : le chevron garde alors sa couleur de repos
+       (Emmanuel : « il garde sa luminosité, ça distrait »). Les fichiers des
+       initiations portent la règle du survol eux aussi, d'où les !important. */
+    +'@media (hover:none),(pointer:coarse){#barre .lv-pg:hover{color:rgba(255,255,255,.6)!important}html[data-lv-rangee] #barre .lv-pg:hover{color:rgba(231,224,207,.42)!important}}</style>'
     +'<scr'+'ipt>(function(){var regle=('+lvBarreGeste.toString()+')(document,document.documentElement,'
     +'function(r){try{parent.postMessage({lvBarreCours:r?1:0},"*");}catch(e){}},function(){try{window.dispatchEvent(new Event("resize"));}catch(e){}});'
     +'window.addEventListener("message",function(e){if(e.source===parent&&e.data&&"lvBarre" in e.data)regle(!!e.data.lvBarre);});'

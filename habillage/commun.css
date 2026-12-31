@@ -532,6 +532,14 @@ html body .auth-out:hover{color:var(--h-or)}
 html.barre-rangee body .barre-poignee{padding:7px 0 8px;color:rgba(231,224,207,.42)}
 html.barre-rangee body .barre-poignee:hover,html.barre-rangee body .barre-poignee:focus-visible{color:var(--or,#e6d0a0);background:none}
 html.barre-rangee body .barre-poignee svg{display:block;width:30px;height:9px;margin:0 auto;transform:rotate(180deg)}
+/* sur un écran tactile, le doigt parti, le navigateur croit parfois qu'il
+   survole encore : le chevron garde sa couleur de repos (Emmanuel : « le
+   chevron reste comme si on le survolait »), comme celui de la barre d'un
+   cours (pages/etude.js, BARRE_COURS) */
+@media (hover:none),(pointer:coarse){
+  html body .barre-poignee:hover{color:var(--h-t2)}
+  html.barre-rangee body .barre-poignee:hover{color:rgba(231,224,207,.42)}
+}
 
 /* ════════════════════════════════════════════════════════════════════
    LES BANDEAUX D'ACTIONS
