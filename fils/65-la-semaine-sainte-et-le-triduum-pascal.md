@@ -24,7 +24,7 @@ Deux fils réels et quatre fils légers, tous réparés.
 - **Gêne** : légère.
 - **Avant** : « Il reviendra, et Jésus lui rendra sa confiance. »
 - **Après** : « Il reviendra, et Jésus, une fois ressuscité, lui rendra sa confiance. »
-- **Source** : Chérubin, Jean 21:15-17 ; `cours/50/02.txt` (l'apparition à Pierre et la triple question au bord du lac).
+- **Source** : Chérubin, Jean 21:15-17 ; `cours/50/04.txt`, l. 315 et 339 (l’apparition à Pierre et la triple question au bord du lac).
 
 ## 4. Les mains et la tête de Pierre (leçon 7, l. 477)
 
