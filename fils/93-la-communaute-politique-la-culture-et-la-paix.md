@@ -44,11 +44,11 @@ Deux fils réels et trois légers, tous réparés dans `93-la-communaute-politiq
 
 ## Fils légers laissés
 
-- **Leçon 2, Léon XIII et la République** : on ne sait pas si les catholiques français l'ont suivi. La scène sert à montrer que la doctrine n'a pas changé, et les cours ne disent rien de l'accueil.
+- **Leçon 2, Léon XIII et la République** : on ne sait pas si les catholiques français l'ont suivi. La scène sert à montrer que la doctrine n'a pas changé, et les cours du thème ne disent rien de l'accueil.
 - **Leçon 11, Vitoria et les Indiens** : on ne sait pas ce que ses leçons ont changé pour eux. Les cours ne parlent que de sa place dans la naissance du droit international.
 - **Leçon 13, l'appel de François pour 2025** : on ne sait pas si les nations riches y ont répondu. Les cours s'arrêtent à l'appel.
-- **Leçon 18, la lettre des évêques polonais** : la réponse des évêques allemands n'est pas dite. Les cours n'en parlent pas, et le texte donne la suite qui compte, la réconciliation des deux peuples.
-- **Leçon 21, la fin du massacre au Rwanda** : on ne dit pas ce qui l'arrête. Les cours se taisent, et la leçon porte sur l'abstention des autres pays.
+- **Leçon 18, la lettre des évêques polonais** : la réponse des évêques allemands n'est pas dite. Les cours du thème n'en parlent pas, et le texte donne la suite qui compte, la réconciliation des deux peuples.
+- **Leçon 21, la fin du massacre au Rwanda** : on ne dit pas ce qui l'arrête. Les cours du thème se taisent, et la leçon porte sur l'abstention des autres pays.
 - **Leçons 7, 14, 15, 16 et 20, les situations imaginées** (le père et son fils, Amadou, la journaliste, la mine, le pays envahi) : leur issue reste ouverte exprès, elles servent à poser une question à laquelle la leçon répond.
 
 ## Décision d'Emmanuel

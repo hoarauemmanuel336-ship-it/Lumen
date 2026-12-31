@@ -21,7 +21,7 @@ Deux réels et cinq légers réparés ; cinq légers laissés. Sources : cours 7
 - **Avant** (ligne 665) :
   > Peu avant sa mort, il décrit à ses disciples le jugement de la fin des temps. Il s'y présente comme un Roi assis sur son trône. Tous les peuples sont devant lui, et il les sépare en deux groupes, comme un berger sépare les brebis des boucs.
 - **Après** (ligne 665) :
-  > Peu avant sa mort, il décrit à ses disciples le jugement de la fin des temps, que l'on appelle le « jugement dernier ». Le sort de chacun est fixé dès sa mort ; il sera alors manifesté devant tous, et le corps ressuscité y aura part. Dans son récit, Jésus se présente comme un Roi assis sur son trône. Tous les peuples sont devant lui, et il les sépare en deux groupes, comme un berger sépare les brebis des boucs.
+  > Peu avant sa mort, il décrit à ses disciples le jugement de la fin des temps, que l'on appelle le « jugement dernier ». Le sort de chacun est fixé dès sa mort ; ce jour-là, il sera manifesté devant tous, et le corps ressuscité y aura part. Dans son récit, Jésus se présente comme un Roi assis sur son trône. Tous les peuples sont devant lui, et il les sépare en deux groupes, comme un berger sépare les brebis des boucs.
 - **Avant** (ligne 684) :
   > <mot terme="Jugement dernier">Le jugement de tous les hommes par le Christ, à la fin des temps.</mot>
 - **Après** (ligne 684) :
