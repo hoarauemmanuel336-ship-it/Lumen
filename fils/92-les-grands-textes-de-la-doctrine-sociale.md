@@ -79,3 +79,80 @@ Aucune.
 - **La mort de François (7)** : ajouté en trois mots.
 - Exercices, corrigés, essentiel et mots clés relus : ils s'accordent avec le texte, rien à y changer.
 - Vérificateur et assemblage passés.
+
+## Humaniser
+
+Texte entier passé par la skill, prose, encadrés, exercices, corrigés, essentiels, mots clés et bilan compris : 36 passages retouchés. Aucun fait, verset, nuance ni suite d'un fil n'a bougé.
+
+- **Avant** : « Venons-en aux contrats. Supposons un ouvrier qui accepte de travailler quatorze heures par jour, sept jours sur sept. »
+  **Après** : « Supposons un ouvrier qui accepte, par contrat, de travailler quatorze heures par jour, sept jours sur sept. »
+- **Avant** : « Nous arrivons à la question du début, et Léon XIII la prend dans l'ordre. Il commence par exposer l'argument des économistes libéraux. »
+  **Après** : « Sur la question du début, Léon XIII commence par exposer l'argument des économistes libéraux. »
+- **Avant** : « L'ouvrier qui a signé peut donc dire que son salaire est injuste. Il ne reprend pas sa parole. Il constate que l'on a profité de sa faim pour obtenir de lui moins que son dû. »
+  **Après** : « L'ouvrier qui a signé peut donc, sans reprendre sa parole, dire que son salaire est injuste : on a profité de sa faim pour obtenir de lui moins que son dû. »
+- **Avant** : « Ces principes vont devoir servir. En France, la République a retiré la religion de l'école publique et rétabli le divorce. »
+  **Après** : « Ces principes vont servir en France, où la République a retiré la religion de l'école publique et rétabli le divorce. »
+- **Avant** : « On peut discuter ses choix. On ne peut pas dire qu'il s'est tu. »
+  **Après** : « On peut discuter ses choix, mais on ne peut pas dire qu'il s'est tu. »
+- **Avant** : « Le pape parle donc d'une loi de solidarité, et non d'un beau sentiment. »
+  **Après** : « Le pape parle donc d'une loi de solidarité. »
+- **Avant** : « Pour le montrer, le pape annonce qu'il va ordonner lui-même, au tombeau de saint Pierre, douze évêques venus de peuples très divers. Quelques semaines plus tôt, l'Europe est entrée en guerre. »
+  **Après** : « Pour le montrer, quelques semaines après l'entrée en guerre de l'Europe, le pape annonce qu'il va ordonner lui-même, au tombeau de saint Pierre, douze évêques venus de peuples très divers. »
+- **Avant** : « Cela suffit-il ? Pas encore, et nous revenons à la question du début. Supposons une majorité »
+  **Après** : « Cela ne suffit pas encore. Supposons une majorité »
+- **Avant** : « La terre, la route et l'établi se tiennent. Dieu a donné la terre à tous les hommes. Le travail est la manière ordinaire d'en recevoir sa part. Et celui qui ne trouve chez lui ni terre ni travail a le droit d'aller en chercher ailleurs. »
+  **Après** : « La terre, la route et l'établi se tiennent. Dieu a donné la terre à tous les hommes, et le travail est la manière ordinaire d'en recevoir sa part ; celui qui ne trouve chez lui ni terre ni travail a le droit d'aller en chercher ailleurs. »
+- **Avant** : « Le premier regard a tout changé, parce qu'il a montré à qui il fallait s'adresser. »
+  **Après** : « C'est le premier regard qui a montré à qui il fallait s'adresser. »
+- **Avant** : « L'encyclique fait le même travail sur les grandes questions de son temps. Suivons-la dans trois endroits, l'usine, le guichet des assurances et la ferme. »
+  **Après** : « L'encyclique fait le même travail sur les grandes questions de son temps, à l'usine, au guichet des assurances et à la ferme. »
+- **Avant** : « Un homme n'est pas un rouage bien payé. »
+  **Après** : (retiré)
+- **Avant** : « Elles existent par eux, et elles existent pour eux. »
+  **Après** : « Elles existent par eux et pour eux. »
+- **Avant** : « Montons ces étages l'un après l'autre. »
+  **Après** : (retiré)
+- **Avant** : « L'Église ne regarde donc pas le monde d'une fenêtre. Elle est faite de gens qui y vivent, qui y travaillent et qui y meurent. Et elle y est envoyée. »
+  **Après** : « L'Église ne regarde donc pas le monde d'une fenêtre : elle est faite de gens qui y vivent, qui y travaillent et qui y meurent. Et elle y est envoyée. »
+- **Avant** : « La phrase demande qu'on s'y arrête. Nous nous demandons »
+  **Après** : « Nous nous demandons »
+- **Avant** : « Elle voulait retenir les princes. Elle a souvent servi à les excuser, »
+  **Après** : « Elle voulait retenir les princes, et elle a souvent servi à les excuser, »
+- **Avant** : « il pouvait demander ce que personne n'osait demander. Que la guerre cesse, que les armes tombent des mains, que l'argent qu'elles coûtent serve à ceux qui ont faim. Et que l'on multiplie le pain, au lieu »
+  **Après** : « il pouvait demander ce que personne n'osait demander : que la guerre cesse, que les armes tombent des mains, que l'argent qu'elles coûtent serve à ceux qui ont faim, et que l'on multiplie le pain, au lieu »
+- **Avant** : « apporter de quoi investir. Un jour, il n'aura plus besoin d'elle. »
+  **Après** : « apporter de quoi investir, pour qu'un jour ce peuple n'ait plus besoin d'elle. »
+- **Avant** : « Le monde est alors coupé en deux camps. À l'Ouest, autour des États-Unis, le capitalisme libéral. À l'Est, autour »
+  **Après** : « Le monde est alors coupé en deux camps : à l'Ouest, autour des États-Unis, le capitalisme libéral ; à l'Est, autour »
+- **Avant** : « La réponse paraît faible. Voyons ce qu'il met dessous. »
+  **Après** : « La réponse paraît faible, tant que l'on n'a pas vu ce qu'il met sous ce mot. »
+- **Avant** : « Le pape cherche d'abord à comprendre. Il distingue trois causes, »
+  **Après** : « Le pape distingue trois causes, »
+- **Avant** : « Reste la politique. Jean-Paul II apprécie la démocratie, »
+  **Après** : « En politique, Jean-Paul II apprécie la démocratie, »
+- **Avant** : « Voilà ce que l'objection ne voit pas. Même la société »
+  **Après** : « Même la société »
+- **Avant** : « Reste une question. L'État a des hôpitaux, »
+  **Après** : « L'État a des hôpitaux, »
+- **Avant** : « On range d'habitude les choses autrement. D'un côté, l'économie, où chacun calcule. De l'autre, l'État, qui prend »
+  **Après** : « On range d'habitude les choses autrement : d'un côté, l'économie, où chacun calcule ; de l'autre, l'État, qui prend »
+- **Avant** : « On sépare souvent deux sortes de causes. D'un côté, les salaires, la faim, la pauvreté ; de l'autre, l'avortement, l'euthanasie, la famille. Des camps opposés se les partagent. »
+  **Après** : « On sépare souvent deux sortes de causes : d'un côté, les salaires, la faim, la pauvreté ; de l'autre, l'avortement, l'euthanasie, la famille. Des camps opposés se les partagent. »
+- **Avant** : « une seconde idée ajoutée à la foi. Elle en sort. »
+  **Après** : « une seconde idée ajoutée à la foi : elle en sort. »
+- **Avant** : « Il n'y a pas deux crises, l'une de la nature et l'autre de la société. Il n'y en a qu'une. »
+  **Après** : « La crise de la nature et celle de la société n'en font qu'une. »
+- **Avant** : « Il n'y a plus à chercher si l'autre est des miens. Il y a à traverser la route. »
+  **Après** : « Il n'y a plus à chercher si l'autre est des miens, il y a à traverser la route. »
+- **Avant** : « Il ne parle pas de machines. Il parle de l'amour envers les pauvres, et François, »
+  **Après** : « Il ne parle pas de machines, mais de l'amour envers les pauvres, et François, »
+- **Avant** : « Il ne demande pas d'y renoncer. Elle peut servir la personne, et c'est à cela qu'on la jugera. »
+  **Après** : « Il ne demande pas de renoncer à cette technique : elle peut servir la personne, et c'est à cela qu'on la jugera. »
+- **Avant** : « Deux systèmes se présentent toujours. L'un livre »
+  **Après** : « Deux systèmes se présentent toujours : l'un livre »
+- **Avant** : « Toutes deux se trompent, et il vaut la peine de voir où. »
+  **Après** : « Toutes deux se trompent. »
+- **Avant** : « elle fait ce que beaucoup oublient. Elle remonte aux principes, »
+  **Après** : « elle fait ce que beaucoup oublient : elle remonte aux principes, »
+- **Avant** : « elle n'aurait qu'une règle à réciter. Avec eux, elle comprend pourquoi. »
+  **Après** : « elle n'aurait qu'une règle à réciter ; avec eux, elle comprend pourquoi. »
