@@ -27,7 +27,7 @@ Un réel, six légers, tous réparés dans `45-le-dogme-christologique.source.ht
 - **Où** : leçon 6, partie « Ce qui est réglé, ce qui ne l'est pas ».
 - **Ce que le lecteur attend** : la leçon nomme trois Églises qui ont refusé Chalcédoine et ne suit que la première, l'Église copte.
 - **Avant** : « Ces deux accords constatent une même foi au Christ. Ils ne définissent rien de nouveau »
-- **Après** : « Ces deux accords constatent une même foi au Christ, comme les déclarations faites avec l'Église syriaque en 1984 et avec l'Église arménienne en 1996. Ils ne définissent rien de nouveau »
+- **Après** : « Ces deux accords constatent une même foi au Christ. Des déclarations semblables ont été signées avec l'Église syriaque, en 1984, et avec l'Église arménienne, en 1996. Aucun de ces textes ne définit de doctrine nouvelle »
 - **Source** : cours 45/01, lignes 834-838.
 
 ### 4. Les justes qui attendaient le salut
@@ -41,7 +41,7 @@ Un réel, six légers, tous réparés dans `45-le-dogme-christologique.source.ht
 - **Où** : leçon 13, partie « Une question sur la date ».
 - **Ce que le lecteur attend** : Jésus annonce qu'il ne restera pas pierre sur pierre, et les disciples demandent quand ; le texte passait à la fin des temps sans dire si l'annonce s'est réalisée.
 - **Avant** : « Sa réponse commence par des malheurs prochains, et elle va jusqu'à la fin des temps, quand il reviendra dans la gloire. »
-- **Après** : « Sa réponse commence par des malheurs prochains, et les Romains détruiront en effet le Temple en l'an 70. Elle va ensuite jusqu'à la fin des temps, quand il reviendra dans la gloire. »
+- **Après** : « Sa réponse commence par des malheurs prochains, et le Temple sera en effet détruit par les Romains en l'an 70. Mais elle va jusqu'à la fin des temps, quand il reviendra dans la gloire. »
 - **Source** : cours 47/03, lignes 903 et 958 ; cours 04/04, ligne 423.
 
 ### 6. Ceux qui guettent Jésus à la synagogue
@@ -55,7 +55,7 @@ Un réel, six légers, tous réparés dans `45-le-dogme-christologique.source.ht
 - **Où** : leçon 19, partie « Une religieuse de Paray-le-Monial ».
 - **Ce que le lecteur attend** : autour de Marguerite-Marie, on doute et l'on se moque ; un prêtre la croit, elle meurt. Le monastère a-t-il changé d'avis ?
 - **Avant** : « Marguerite-Marie meurt en 1690. L'Église mettra longtemps à se prononcer, et la déclarera sainte en 1920. »
-- **Après** : « Quand elle meurt, en 1690, son monastère, d'abord réticent, est devenu le premier foyer de cette prière. L'Église mettra longtemps à se prononcer, et déclarera Marguerite-Marie sainte en 1920. »
+- **Après** : « Quand elle meurt, en 1690, son monastère est devenu le premier foyer de cette prière. L'Église mettra longtemps à se prononcer, et déclarera Marguerite-Marie sainte en 1920. »
 - **Source** : cours 45/08, ligne 472.
 
 ## Fils légers laissés
@@ -66,3 +66,13 @@ Un réel, six légers, tous réparés dans `45-le-dogme-christologique.source.ht
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Les sept réparations tiennent et chaque fait a été retrouvé dans sa source (cours 28/05 l. 387, 05/03 l. 470, 45/01 l. 834-838, 45/03 l. 734, 47/03 l. 903, 45/08 l. 472, Marc 3:6). Les « après » ci-dessus sont à jour.
+- **Fil 3** : phrase coupée en deux. « Ils » pouvait désigner les deux accords ou les déclarations ; « aucun de ces textes » vaut pour tous, comme le dit le cours (45/01, l. 838).
+- **Fil 5** : « Elle va ensuite » suivait « le Temple » et « les Romains », et l'on cherchait qui était « elle ». La phrase garde maintenant la réponse de Jésus pour sujet.
+- **Fil 7** : « d'abord réticent » retiré, car le paragraphe vient de dire que les supérieures s'inquiètent et que les sœurs se moquent.
+- **Fil léger ajouté, leçon 6, « Un mot, deux sens »** : l'évêque d'Alexandrie déposé n'était pas nommé, alors que la leçon 4 raconte sa déposition. **Avant** : « et l'évêque d'Alexandrie avait été déposé. » **Après** : « et Dioscore, l'évêque d'Alexandrie, avait été déposé. » Source : cours 28/05, l. 882, et la leçon 4.
+- Fils 1, 2, 4 et 6 : inchangés. Aucun autre fil réel trouvé ; exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+Décision d'Emmanuel : aucune.
