@@ -33,7 +33,7 @@ Quatre réels, cinq légers, tous réparés dans `85-le-quatrieme-commandement.s
 - **Ce que le lecteur attend** : les gardes refusent de tuer des innocents. Les prêtres sont-ils sauvés ? La leçon reparle des gardes sans le dire.
 - **Gêne** : réelle.
 - **Avant** : « Celui qui l'exécute en est coupable, et « j'ai obéi aux ordres » n'excuse pas un crime. Les gardes de Saül l'avaient compris. Ce refus s'appelle l'<b>objection de conscience</b>. »
-- **Après** : « Celui qui l'exécute en est coupable, et « j'ai obéi aux ordres » n'excuse pas un crime. Les gardes de Saül l'avaient compris. Le roi trouva un autre homme pour tuer les prêtres : celui-là obéit, et il porte avec Saül la faute du massacre. Le refus des gardes s'appelle l'<b>objection de conscience</b>. »
+- **Après** : « Celui qui l'exécute en est coupable, et « j'ai obéi aux ordres » n'excuse pas un crime. Les gardes de Saül l'avaient compris. Un autre homme obéit au roi, et les prêtres furent tués. Le refus des gardes s'appelle l'<b>objection de conscience</b>. »
 - **Source** : 1 Samuel 22:18-19 ; cours 85/05, lignes 1019, 1042 et 1051.
 
 ## Fils légers réparés
@@ -49,21 +49,21 @@ Quatre réels, cinq légers, tous réparés dans `85-le-quatrieme-commandement.s
 - **Où** : leçon 4, partie « Jusqu'à la fin, et après ».
 - **Ce que le lecteur attend** : elle tombe malade, on se demande où l'enterrer, et le récit saute des années.
 - **Avant** : « Des années plus tard, Augustin est devenu évêque, et il écrit l'histoire de sa vie. »
-- **Après** : « Elle meurt dans ce port. Des années plus tard, Augustin est devenu évêque, et il écrit l'histoire de sa vie. »
+- **Après** : « Des années après la mort de sa mère, Augustin est devenu évêque, et il écrit l'histoire de sa vie. »
 - **Source** : cours 85/02, ligne 573 ; cours 26/01, lignes 979 et 1011.
 
 ### 7. Les rêves de Joseph
 - **Où** : leçon 5, partie « Joseph et ses frères ».
 - **Ce que le lecteur attend** : Joseph a rêvé que ses frères s'inclinaient devant lui. Ils se prosternent plus loin, et rien ne relie les deux moments.
 - **Avant** : « Un jour, des hommes venus de Canaan se prosternent devant le gouverneur. Ce sont ses frères. Il les reconnaît ; eux ne le reconnaissent pas. »
-- **Après** : « Un jour, des hommes venus de Canaan se prosternent devant le gouverneur. Ce sont ses frères, et les rêves d'autrefois se réalisent. Il les reconnaît ; eux ne le reconnaissent pas. »
+- **Après** : « Un jour, des hommes venus de Canaan se prosternent devant le gouverneur. Ce sont ses frères. Il les reconnaît et se souvient de ses rêves ; eux ne le reconnaissent pas. »
 - **Source** : Genèse 42:6 et 9.
 
 ### 8. Le fils aîné devant la fête
 - **Où** : leçon 5, partie « Les querelles ordinaires ».
 - **Ce que le lecteur attend** : l'aîné refuse d'entrer, son père lui parle ; finit-il par entrer ? L'Évangile ne le dit pas, et le texte ne le signalait pas.
 - **Avant** : « L'aîné ne voulait plus de ce lien ; en changeant un mot, son père le lui rend. Jésus parle ici d'abord du pardon de Dieu, et il connaît bien les frères. »
-- **Après** : « L'aîné ne voulait plus de ce lien ; en changeant un mot, son père le lui rend. L'histoire s'arrête là, sans dire s'il entre dans la fête. Jésus y parle d'abord du pardon de Dieu, et il connaît bien les frères. »
+- **Après** : « L'aîné ne voulait plus de ce lien ; en changeant un mot, son père le lui rend. L'histoire s'arrête là, sans dire s'il finit par entrer. Jésus y parle d'abord du pardon de Dieu, et il connaît bien les frères. »
 - **Source** : Luc 15:28-32 ; cours 85/02, ligne 821 (« le récit reste ouvert »).
 
 ### 9. L'entrée de Thérèse au Carmel
@@ -80,3 +80,14 @@ Quatre réels, cinq légers, tous réparés dans `85-le-quatrieme-commandement.s
 - **Les déportés de Babylone** (leçon 13), qui « rêvent de rentrer » : leur retour n'éclaire pas le devoir du citoyen.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Les neuf réparations ont été relues dans leur leçon, sources ouvertes (cours 85, 26 et 101, Chérubin) : tous les faits tiennent. Cinq restent telles quelles (Jacob, saint Paul et Inès, la question d'Emma, Joseph l'époux de Marie, Thérèse). Quatre sont raccourcies, et les « après » ci-dessus donnent le texte final :
+
+- **Les prêtres de Saül** (n° 4) : la phrase disait une seconde fois que l'exécutant est coupable, ce que le paragraphe venait de dire, et retardait la définition. Il reste le fait : « Un autre homme obéit au roi, et les prêtres furent tués. »
+- **La mort de Monique** (n° 6) : « Elle meurt dans ce port » coupait le récit. La suite entre dans la phrase d'après : « Des années après la mort de sa mère ».
+- **Les rêves de Joseph** (n° 7) : l'ajout affaiblissait « Ce sont ses frères. », qui retrouve sa place. Le rappel vient après, tel que le dit Genèse 42:9 (il se souvient de ses songes).
+- **Le fils aîné** (n° 8) : « s'il finit par entrer » répond à « refuse d'entrer », en moins de mots.
+
+L'initiation a été relue en entier en suivant ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Les fils légers laissés le restent à bon droit. Rien ne demande une décision d'Emmanuel.

@@ -11,8 +11,8 @@ Cinq réels, cinq légers, tous réparés. Sources : cours 90 et 27, et la Chér
 - **Avant** (ligne 285) :
   > Ouvrons-en deux. En 177, à Lyon, on arrête des chrétiens, et parmi eux une esclave, Blandine. Sa maîtresse, chrétienne elle aussi, la croit trop frêle pour résister. On la torture une journée entière, et ce sont les bourreaux qui s'épuisent. À chaque supplice, elle répète : « Je suis chrétienne, et chez nous il ne se fait rien de mal. »
 - **Après** (ligne 285) :
-  > Ouvrons-en deux. En 177, à Lyon, on arrête des chrétiens, et parmi eux une esclave, Blandine. Sa maîtresse, chrétienne elle aussi, la croit trop frêle pour résister. On la torture une journée entière, et ce sont les bourreaux qui s'épuisent. Elle mourra plus tard dans l'amphithéâtre, la dernière de tous. À chaque supplice, elle répète : « Je suis chrétienne, et chez nous il ne se fait rien de mal. »
-- **Source** : cours/27/04.txt, ligne 547 (« Elle meurt la dernière »). La suite se place avant sa réponse, qui reste la dernière phrase.
+  > Ouvrons-en deux. En 177, à Lyon, on arrête des chrétiens, et parmi eux une esclave, Blandine, qui mourra la dernière. Sa maîtresse, chrétienne elle aussi, la croit trop frêle pour résister. On la torture une journée entière, et ce sont les bourreaux qui s'épuisent. À chaque supplice, elle répète : « Je suis chrétienne, et chez nous il ne se fait rien de mal. »
+- **Source** : cours/27/04.txt, ligne 547 (« Elle meurt la dernière »). Sa fin se dit dès qu'on la nomme ; sa réponse reste la dernière phrase.
 
 ### 2. L'enfant de Perpétue et celui de Félicité
 - **Où** : leçon 4, « Les archives des martyrs ».
@@ -21,7 +21,7 @@ Cinq réels, cinq légers, tous réparés. Sources : cours 90 et 27, et la Chér
 - **Avant** (ligne 286) :
   > En 203, à Carthage, en Afrique du Nord, une jeune femme noble de vingt-deux ans, Perpétue, attend la mort en prison. Elle allaite encore son enfant. Elle tient un journal, et nous le lisons toujours. Elle y raconte les visites de son père, qui la supplie de sacrifier aux dieux. Une esclave est enfermée avec elle, Félicité, qui accouche dans la prison quelques jours avant l'exécution. La noble et l'esclave meurent ensemble, dans l'amphithéâtre de la ville.
 - **Après** (ligne 286) :
-  > En 203, à Carthage, en Afrique du Nord, une jeune femme noble de vingt-deux ans, Perpétue, attend la mort en prison. Elle allaite encore son enfant. Elle tient un journal, et nous le lisons toujours. Elle y raconte les visites de son père, qui la supplie de sacrifier aux dieux. Elle refuse, et il finit par garder l'enfant. Une esclave est enfermée avec elle, Félicité, qui accouche dans la prison, quelques jours avant l'exécution, d'une petite fille qu'une chrétienne adopte. La noble et l'esclave meurent ensemble, dans l'amphithéâtre de la ville.
+  > En 203, à Carthage, en Afrique du Nord, une jeune femme noble de vingt-deux ans, Perpétue, attend la mort en prison. Elle allaite encore son enfant. Elle tient un journal, et nous le lisons toujours. Elle y raconte les visites de son père, qui la supplie de sacrifier aux dieux et, devant ses refus, finit par garder l'enfant. Une esclave est enfermée avec elle, Félicité, qui accouche dans la prison, quelques jours avant l'exécution, d'une petite fille qu'une chrétienne adopte. La noble et l'esclave meurent ensemble, dans l'amphithéâtre de la ville.
 - **Source** : cours/27/05.txt (« Son père refuse ensuite de lui rendre l'enfant » ; « d'une petite fille qu'une sœur chrétienne adopte »).
 
 ### 3. Joseph, vendu puis emprisonné
@@ -31,8 +31,8 @@ Cinq réels, cinq légers, tous réparés. Sources : cours 90 et 27, et la Chér
 - **Avant** (ligne 361) :
   > Le menteur peut enfin vouloir nuire, ou tirer profit du tort fait à un autre. C'est le <b>mensonge pernicieux</b>. Joseph, vendu par ses frères, est devenu esclave en Égypte chez un officier nommé Potiphar. La femme de son maître veut coucher avec lui, il refuse et s'enfuit en lui laissant son vêtement dans les mains. Elle montre ce vêtement et l'accuse d'avoir voulu abuser d'elle. Joseph est jeté en prison. Ce mensonge-là blesse la justice et la charité en plus de la vérité, et il est grave quand le tort est grave.
 - **Après** (ligne 361) :
-  > Le menteur peut enfin vouloir nuire, ou tirer profit du tort fait à un autre. C'est le <b>mensonge pernicieux</b>. Joseph, vendu par ses frères, est devenu esclave en Égypte chez un officier nommé Potiphar. La femme de son maître veut coucher avec lui, il refuse et s'enfuit en lui laissant son vêtement dans les mains. Elle montre ce vêtement et l'accuse d'avoir voulu abuser d'elle. Joseph est jeté en prison. Il y reste des années, avant que le roi d'Égypte l'en tire et lui confie tout le pays ; son père apprendra alors qu'il est vivant. Un tel mensonge blesse la justice et la charité en plus de la vérité, et il est grave quand le tort est grave.
-- **Source** : cours/90/03.txt, ligne 549 (« Joseph est resté des années en prison ») ; Genèse 41:40-44 et 45:26-28. « Ce mensonge-là » devient « Un tel mensonge », parce qu'il suit maintenant la fin de l'histoire.
+  > Le menteur peut enfin vouloir nuire, ou tirer profit du tort fait à un autre. C'est le <b>mensonge pernicieux</b>. Joseph, vendu par ses frères, est devenu esclave en Égypte chez un officier nommé Potiphar. La femme de son maître veut coucher avec lui, il refuse et s'enfuit en lui laissant son vêtement dans les mains. Elle montre ce vêtement et l'accuse d'avoir voulu abuser d'elle. Joseph est jeté en prison, et il y reste des années. Il en sortira pour gouverner l'Égypte, et son père le retrouvera vivant. Un tel mensonge blesse la justice et la charité en plus de la vérité, et il est grave quand le tort est grave.
+- **Source** : cours/90/03.txt, ligne 549 (« Joseph est resté des années en prison ») ; Genèse 41:40-41 et 46:29-30. « Ce mensonge-là » devient « Un tel mensonge », parce qu'il suit maintenant la fin de l'histoire.
 
 ### 4. « Et qui est mon prochain ? »
 - **Où** : leçon 12, « Deux voisins et une éolienne ».
@@ -63,7 +63,7 @@ Cinq réels, cinq légers, tous réparés. Sources : cours 90 et 27, et la Chér
 - **Avant** (ligne 555) :
   > On la mène au supplice quand un tout jeune garçon, Daniel, s'écrie qu'on la condamne sans enquête et sans preuve. On retourne au tribunal. Il fait séparer les deux hommes et demande à chacun sous quel arbre il a vu la scène. L'un répond : un lentisque. L'autre : un chêne vert. Leur mensonge éclate, et Suzanne est sauvée, parce que quelqu'un a pris la peine de vérifier.
 - **Après** (ligne 555) :
-  > On la mène au supplice quand un tout jeune garçon, Daniel, s'écrie qu'on la condamne sans enquête et sans preuve. On retourne au tribunal. Il fait séparer les deux hommes et demande à chacun sous quel arbre il a vu la scène. L'un répond : un lentisque. L'autre : un chêne vert. Leur mensonge éclate. On leur inflige la mort qu'ils lui destinaient, comme la Loi le voulait pour les faux témoins, et Suzanne est sauvée, parce que quelqu'un a pris la peine de vérifier.
+  > On la mène au supplice quand un tout jeune garçon, Daniel, s'écrie qu'on la condamne sans enquête et sans preuve. On retourne au tribunal. Il fait séparer les deux hommes et demande à chacun sous quel arbre il a vu la scène. L'un répond : un lentisque. L'autre : un chêne vert. Leur mensonge éclate, et on leur inflige la mort qu'ils destinaient à Suzanne, comme la Loi le voulait pour les faux témoins. Elle est sauvée, parce que quelqu'un a pris la peine de vérifier.
 - **Source** : Daniel 13:61-62 ; cours/90/02.txt, lignes 884-885.
 
 ### 7. David, le fugitif devenu roi
@@ -73,7 +73,7 @@ Cinq réels, cinq légers, tous réparés. Sources : cours 90 et 27, et la Chér
 - **Avant** (ligne 635) :
   > La Bible en donne un exemple admirable, et le coupable y est un roi. David a pris la femme d'Urie, un de ses soldats. Pour cacher la chose, il a fait placer Urie au plus fort d'une bataille, et Urie est mort. Dieu envoie au roi le prophète Natan, qui commence par lui raconter une histoire. Un riche avait des troupeaux entiers. Un pauvre n'avait qu'une petite brebis, qui mangeait de son pain et dormait contre lui. Un voyageur arrive chez le riche, qui prend la brebis du pauvre pour la lui servir. David s'indigne : cet homme mérite la mort ! Natan répond : {2 Samuel 12:7|Cet homme, c'est toi !} Et David, qui aurait pu le faire taire, dit : {2 Samuel 12:13|J'ai péché contre le Seigneur.}
 - **Après** (ligne 635) :
-  > La Bible en donne un exemple admirable, et le coupable y est un roi. C'est David, qui avait dû fuir autrefois devant le roi Saül. Il a pris la femme d'Urie, un de ses soldats. Pour cacher la chose, il a fait placer Urie au plus fort d'une bataille, et Urie est mort. Dieu envoie au roi le prophète Natan, qui commence par lui raconter une histoire. Un riche avait des troupeaux entiers. Un pauvre n'avait qu'une petite brebis, qui mangeait de son pain et dormait contre lui. Un voyageur arrive chez le riche, qui prend la brebis du pauvre pour la lui servir. David s'indigne : cet homme mérite la mort ! Natan répond : {2 Samuel 12:7|Cet homme, c'est toi !} Et David, qui aurait pu le faire taire, dit : {2 Samuel 12:13|J'ai péché contre le Seigneur.}
+  > La Bible en donne un exemple admirable, et le coupable y est un roi. C'est David, le jeune homme qui fuyait Saül et qui règne maintenant à sa place. Il a pris la femme d'Urie, un de ses soldats. Pour cacher la chose, il a fait placer Urie au plus fort d'une bataille, et Urie est mort. Dieu envoie au roi le prophète Natan, qui commence par lui raconter une histoire. Un riche avait des troupeaux entiers. Un pauvre n'avait qu'une petite brebis, qui mangeait de son pain et dormait contre lui. Un voyageur arrive chez le riche, qui prend la brebis du pauvre pour la lui servir. David s'indigne : cet homme mérite la mort ! Natan répond : {2 Samuel 12:7|Cet homme, c'est toi !} Et David, qui aurait pu le faire taire, dit : {2 Samuel 12:13|J'ai péché contre le Seigneur.}
 - **Source** : 1 Samuel 21 et 2 Samuel 12, déjà racontés dans l'initiation.
 
 ### 8. Joseph et Marie
@@ -103,7 +103,7 @@ Cinq réels, cinq légers, tous réparés. Sources : cours 90 et 27, et la Chér
 - **Avant** (ligne 810) :
   > Des prêtres sont morts plutôt que de parler. Au Mexique, en 1927, pendant une persécution contre l'Église, un général fait confesser des prisonniers par le père Mateo Correa, puis exige de savoir ce qu'ils ont dit. Il refuse, et il est fusillé. En 1620, en Moravie, une région d'Europe centrale, le curé Jean Sarkander était mort sous la torture pour la même raison. L'Église les a déclarés saints. Elle honore aussi saint Jean Népomucène, jeté dans la rivière à Prague en 1393, sur l'ordre du roi. Selon la tradition, il avait refusé de révéler la confession de la reine ; les historiens rappellent un autre conflit entre lui et le roi.
 - **Après** (ligne 810) :
-  > Des prêtres sont morts plutôt que de parler. Au Mexique, en 1927, pendant une persécution contre l'Église, un général fait confesser des prisonniers par le père Mateo Correa, puis exige de savoir ce qu'ils ont dit. Il refuse, et il est fusillé. En 1620, en Moravie, une région d'Europe centrale, le curé Jean Sarkander était mort sous la torture pour la même raison. L'Église les a déclarés saints. Elle honore aussi saint Jean Népomucène, jeté dans la rivière à Prague en 1393, sur l'ordre du roi. Selon la tradition, il avait refusé de révéler la confession de la reine ; les historiens rappellent aussi qu'il s'opposait au roi sur les droits de l'Église.
+  > Des prêtres sont morts plutôt que de parler. Au Mexique, en 1927, pendant une persécution contre l'Église, un général fait confesser des prisonniers par le père Mateo Correa, puis exige de savoir ce qu'ils ont dit. Il refuse, et il est fusillé. En 1620, en Moravie, une région d'Europe centrale, le curé Jean Sarkander était mort sous la torture pour la même raison. L'Église les a déclarés saints. Elle honore aussi saint Jean Népomucène, jeté dans la rivière à Prague en 1393, sur l'ordre du roi. Selon la tradition, il avait refusé de révéler la confession de la reine ; les historiens rappellent un autre conflit entre lui et le roi, sur les droits de l'Église.
 - **Source** : cours/90/04.txt, ligne 354 (« le conflit qui l'opposait au roi sur les droits de l'Église »).
 
 ## Fils légers laissés
@@ -118,3 +118,17 @@ Cinq réels, cinq légers, tous réparés. Sources : cours 90 et 27, et la Chér
 ## Ce qui demande une décision
 
 Rien.
+
+## Relecture
+
+Les dix fils tiennent, et chaque ajout a été contrôlé dans sa source (cours 27/04, 27/05, 90/02, 90/03, 90/04, 90/05 ; Chérubin). Les « après » ci-dessus sont ceux du texte relu.
+
+- **1. Blandine** : la mort annoncée au futur coupait le supplice de la phrase qu'elle y répète. Elle passe à la présentation, en quatre mots (« qui mourra la dernière »).
+- **2. Perpétue** : « Elle refuse, et il finit par garder l'enfant » faisait une quatrième phrase de suite commençant par « Elle ». La suite entre dans la phrase sur le père.
+- **3. Joseph** : « son père apprendra alors qu'il est vivant » était inexact, car Jacob ne l'apprend que des années plus tard, pendant la famine (Genèse 45). La suite est aussi raccourcie.
+- **6. Suzanne** : « et Suzanne est sauvée, parce que quelqu'un a pris la peine de vérifier » se trouvait accroché au châtiment des juges. La phrase forte est rendue à elle-même, à la fin.
+- **7. David** : « qui avait dû fuir autrefois devant le roi Saül » était lourd ; le rappel dit maintenant le passage du fugitif au roi (2 Samuel 5:3).
+- **10. Jean Népomucène** : « les historiens rappellent aussi » suivait « Elle honore aussi » et perdait le contraste avec la tradition. Le texte d'origine revient, avec l'objet du conflit en plus.
+- **4, 5, 8 et 9** : gardés tels quels.
+
+Initiation reparcourue en entier par ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé. Rien à décider.

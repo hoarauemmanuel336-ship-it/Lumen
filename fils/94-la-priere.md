@@ -1,6 +1,6 @@
 # 94 · La prière : les fils laissés ouverts
 
-Cinq réels, trois légers, tous réparés. Sources : cours 94, 84, 65 et 27, et la Chérubin. Contrôle passé (corps : même longueur).
+Cinq réels réparés, un léger réparé, deux légers laissés après relecture (n° 2 et n° 4). Sources : cours 94, 84, 65 et 27, et la Chérubin. Contrôle passé (corps : même longueur).
 
 ## 1. La pluie d'Élie
 - **Où** : leçon 5, « Deux manières de prier ».
@@ -18,8 +18,7 @@ Cinq réels, trois légers, tous réparés. Sources : cours 94, 84, 65 et 27, et
 - **Gêne** : légère.
 - **Avant** (ligne 362) :
   > <p>Deux siècles et demi après Élie, à Jérusalem, le prophète Jérémie a reçu la pire des missions : annoncer la ruine de son propre pays. On se moque de lui, on le frappe, on l'attache une nuit entière au pilori. Alors il se tourne vers Dieu, et il ne choisit pas ses mots : {Jérémie 20:7|Tu m’as séduit, Seigneur, et je me suis laissé séduire ; tu as été plus fort que moi, tu l’as emporté.} Une autre fois, il lui demande s'il n'est pas pour lui {Jérémie 15:18|comme un ruisseau trompeur}, un de ces torrents où l'on court boire, et qui sont à sec.</p>
-- **Après** (ligne 362) :
-  > <p>Deux siècles et demi après Élie, à Jérusalem, le prophète Jérémie a reçu la pire des missions : annoncer la ruine de son propre pays, et il la verra de ses yeux. On se moque de lui, on le frappe, on l'attache une nuit entière au pilori. Alors il se tourne vers Dieu, et il ne choisit pas ses mots : {Jérémie 20:7|Tu m’as séduit, Seigneur, et je me suis laissé séduire ; tu as été plus fort que moi, tu l’as emporté.} Une autre fois, il lui demande s'il n'est pas pour lui {Jérémie 15:18|comme un ruisseau trompeur}, un de ces torrents où l'on court boire, et qui sont à sec.</p>
+- **Après** (ligne 362) : comme avant (réparation retirée à la relecture, le texte en ligne est rétabli).
 - **Source** : Jérémie 39:1-9 ; cours/94/02.txt, ligne 858 (« Le malheur annoncé par Jérémie est arrivé »).
 
 ## 3. Les chrétiens d'Abitène
@@ -38,8 +37,7 @@ Cinq réels, trois légers, tous réparés. Sources : cours 94, 84, 65 et 27, et
 - **Gêne** : légère.
 - **Avant** (ligne 1258) :
   > <corrige><p>Par exemple : « Seigneur, que ce moment soit pour toi. Je vois la table, le bassin, l'eau qui devient sale. Je demande de savoir me laisser aider. Pierre refuse, et je le comprends : moi aussi, j'ai honte qu'on me voie ainsi. Jésus est à genoux devant lui, il attend. » Puis on lui parle : « Tu me sers, et je n'ose pas te laisser faire. » Un Notre Père. Le bouquet peut être un mot, « à genoux », à retrouver la prochaine fois que l'on rendra un service en soupirant.</p></corrige>
-- **Après** (ligne 1258) :
-  > <corrige><p>Par exemple : « Seigneur, que ce moment soit pour toi. Je vois la table, le bassin, l'eau qui devient sale. Je demande de savoir me laisser aider. Pierre refuse, et je le comprends : moi aussi, j'ai honte qu'on me voie ainsi. Jésus est à genoux devant lui, il attend, et Pierre finit par céder. » Puis on lui parle : « Tu me sers, et je n'ose pas te laisser faire. » Un Notre Père. Le bouquet peut être un mot, « à genoux », à retrouver la prochaine fois que l'on rendra un service en soupirant.</p></corrige>
+- **Après** (ligne 1258) : comme avant (réparation retirée à la relecture, le corrigé en ligne est rétabli).
 - **Source** : Jean 13:9-12.
 
 ## 5. La jeune femme qui n'arrivait pas à dire « Père »
@@ -49,7 +47,7 @@ Cinq réels, trois légers, tous réparés. Sources : cours 94, 84, 65 et 27, et
 - **Avant** (ligne 1378) :
   > <p>Dieu n'est donc pas une copie agrandie de nos pères. Une jeune femme que le sien n'avait jamais regardée reçut un jour ce conseil : partir de Jésus et non de son père, et dire « Père » avec lui, avec ses mots à lui.</p>
 - **Après** (ligne 1378) :
-  > <p>Dieu n'est donc pas une copie agrandie de nos pères. Une jeune femme que le sien n'avait jamais regardée reçut un jour ce conseil : partir de Jésus et non de son père, et dire « Père » avec lui, avec ses mots à lui. Peu à peu, ce mot a cessé de la renvoyer à son passé.</p>
+  > <p>Dieu n'est donc pas une copie agrandie de nos pères. Une jeune femme que le sien n'avait jamais regardée reçut un jour ce conseil : partir de Jésus et non de son père, et dire « Père » avec lui, avec ses mots à lui. Peu à peu, le mot cessa de la renvoyer à son passé.</p>
 - **Source** : cours/94/06.txt, ligne 1115 (« Peu à peu, le mot cessa de renvoyer à son passé »).
 
 ## 6. Le serviteur sans pitié
@@ -59,7 +57,7 @@ Cinq réels, trois légers, tous réparés. Sources : cours 94, 84, 65 et 27, et
 - **Avant** (ligne 1464) :
   > <p>Un roi règle ses comptes. On lui amène un serviteur qui lui doit dix mille talents, une somme qu'un homme ne pourrait pas gagner en mille vies. Le serviteur se jette à ses pieds : {Matthieu 18:26|Prends patience envers moi, et je te rembourserai tout.} C'est impossible, et le roi le sait. Il a pitié, et il efface tout. À peine sorti, l'homme rencontre un compagnon qui lui doit cent deniers, à peu près cent journées de travail. Il le prend à la gorge. L'autre le supplie avec les mêmes mots : prends patience. Il refuse, et le fait jeter en prison. Le roi le rappelle : {Matthieu 18:33|Ne devais-tu pas, toi aussi, avoir pitié de ton compagnon, comme moi-même j’ai eu pitié de toi ?}</p>
 - **Après** (ligne 1464) :
-  > <p>Un roi règle ses comptes. On lui amène un serviteur qui lui doit dix mille talents, une somme qu'un homme ne pourrait pas gagner en mille vies. Le serviteur se jette à ses pieds : {Matthieu 18:26|Prends patience envers moi, et je te rembourserai tout.} C'est impossible, et le roi le sait. Il a pitié, et il efface tout. À peine sorti, l'homme rencontre un compagnon qui lui doit cent deniers, à peu près cent journées de travail. Il le prend à la gorge. L'autre le supplie avec les mêmes mots : prends patience. Il refuse, et le fait jeter en prison. Le roi l'apprend. Il le rappelle et le fait punir à son tour, jusqu'à ce que toute la dette soit payée : {Matthieu 18:33|Ne devais-tu pas, toi aussi, avoir pitié de ton compagnon, comme moi-même j’ai eu pitié de toi ?}</p>
+  > <p>Un roi règle ses comptes. On lui amène un serviteur qui lui doit dix mille talents, une somme qu'un homme ne pourrait pas gagner en mille vies. Le serviteur se jette à ses pieds : {Matthieu 18:26|Prends patience envers moi, et je te rembourserai tout.} C'est impossible, et le roi le sait. Il a pitié, et il efface tout. À peine sorti, l'homme rencontre un compagnon qui lui doit cent deniers, à peu près cent journées de travail. Il le prend à la gorge. L'autre le supplie avec les mêmes mots : prends patience. Il refuse, et le fait jeter en prison. Le roi l'apprend et fait revenir l'homme. Il le fera punir jusqu'à ce que toute sa dette soit payée, et il lui dit pourquoi : {Matthieu 18:33|Ne devais-tu pas, toi aussi, avoir pitié de ton compagnon, comme moi-même j’ai eu pitié de toi ?}</p>
 - **Source** : Matthieu 18:31-34 ; cours/94/06.txt, ligne 1827 (« C'est son refus de pardonner qui le prive, à la fin, de la grâce reçue »).
 
 ## 7. La bataille sous la colline
@@ -95,3 +93,14 @@ Cinq réels, trois légers, tous réparés. Sources : cours 94, 84, 65 et 27, et
 ## Ce qui demande une décision
 
 Rien.
+
+## Relecture
+
+Initiation relue en entier, chaque ajout contrôlé dans la Chérubin et dans les cours cités.
+
+- **Gardés tels quels** : la pluie d'Élie (1 Rois 18:45), les chrétiens d'Abitène (cours/84/06 et cours/65/01), la bataille sous la colline (Exode 17:13), Élie sous l'arbre (1 Rois 19:8-13).
+- **Jérémie (n° 2), retiré** : « et il la verra de ses yeux » s'accrochait mal à « la pire des missions : annoncer… » et détournait de la plainte, qui est le sujet. Le lecteur n'attend pas ici la chute de Jérusalem, et « un Juif exilé à Babylone », plus loin, se comprend seul.
+- **Pierre et le lavement des pieds (n° 4), retiré** : le corrigé fait prier dans la scène, devant Jésus qui attend ; c'est à celui qui prie de répondre (« je n'ose pas te laisser faire »). Dire que Pierre cède fermait la scène avant lui.
+- **La jeune femme (n° 5), gardé** : l'effet du conseil intéresse le lecteur blessé par son père, et la source le donne. Temps accordé au récit (« reçut… cessa »).
+- **Le serviteur sans pitié (n° 6), réécrit** : la punition venait avant la question du roi, reliée à elle par un deux-points qui n'annonçait rien. L'ordre de Matthieu 18:32-34 est rétabli (le roi le fait revenir, lui parle, puis le livre), et la question reste la dernière phrase.
+- **Fils oubliés** : aucun trouvé. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
