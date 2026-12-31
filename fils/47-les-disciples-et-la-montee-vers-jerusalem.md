@@ -1,6 +1,6 @@
 # 47 · Les disciples et la montée vers Jérusalem : les fils laissés ouverts
 
-Trois réels et quatre légers, tous réparés. Contrôle passé.
+Quatre réels (dont un trouvé à la relecture) et quatre légers, tous réparés. Contrôle passé.
 
 ## Fils réels
 
@@ -39,8 +39,18 @@ Trois réels et quatre légers, tous réparés. Contrôle passé.
 - **Avant** (ligne 1147) :
   > <p>Jésus ne se fâche pas. {Marc 10:38|Vous ne savez pas ce que vous demandez.} Il leur demande s'ils peuvent boire la coupe qu'il va boire : dans la Bible, la coupe est ce que l'on reçoit à vivre, et celle-ci est amère. Ils disent oui sans hésiter. Ils la boiront, leur répond-il, mais plus tard, et autrement qu'ils ne croient. Les dix autres, apprenant la chose, s'indignent, et l'on devine que chacun aurait bien voulu ces places.</p>
 - **Après** (ligne 1147) :
-  > <p>Jésus ne se fâche pas. {Marc 10:38|Vous ne savez pas ce que vous demandez.} Il leur demande s'ils peuvent boire la coupe qu'il va boire : dans la Bible, la coupe est ce que l'on reçoit à vivre, et celle-ci est amère. Ils disent oui sans hésiter. Ils la boiront, leur répond-il, mais plus tard, et autrement qu'ils ne croient : Jacques mourra par l'épée, le premier des Douze, et Jean, selon la tradition, connaîtra les épreuves d'une très longue vie de témoin. Les dix autres, apprenant la chose, s'indignent, et l'on devine que chacun aurait bien voulu ces places.</p>
+  > <p>Jésus ne se fâche pas. {Marc 10:38|Vous ne savez pas ce que vous demandez.} Il leur demande s'ils peuvent boire la coupe qu'il va boire : dans la Bible, la coupe est ce que l'on reçoit à vivre, et celle-ci est amère. Ils disent oui sans hésiter. Ils la boiront, leur répond-il, mais plus tard, et autrement qu'ils ne croient. Jacques mourra par l'épée, et Jean, selon la tradition, connaîtra les épreuves d'une très longue vie de témoin. Les dix autres, apprenant ce que les deux frères ont demandé, s'indignent, et l'on devine que chacun aurait bien voulu ces places.</p>
 - **Source** : Marc 10:39 et Actes 12:2 (Chérubin) ; cours/47/15.txt, l. 350 et 417.
+
+### 8. Pourquoi trois disciples seulement (trouvé à la relecture)
+- **Où** : leçon 14, question d'ouverture, puis « Écoutez-le ! ».
+- **Ce que le lecteur attend** : La leçon s'ouvre sur « Pourquoi montrer sa gloire à trois hommes seulement, puis leur demander de se taire ? ». Elle ne reprenait à la fin que le silence.
+- **Gêne** : réelle.
+- **Avant** (ligne 1005) :
+  > <p>Reste la question du début : pourquoi le silence ? Si les trois disciples avaient raconté la montagne dès le lendemain, on n'aurait retenu que la lumière, et l'on aurait voulu un Christ glorieux tout de suite. Il fallait que la croix et la Résurrection aient eu lieu pour que l'on puisse comprendre ce qu'ils avaient vu.</p>
+- **Après** (ligne 1005) :
+  > <p>Reste la question du début. Pourquoi trois hommes seulement ? L'Évangile ne le dit pas. Les Pères de l'Église ont pensé que Jésus préparait ainsi ceux qui auraient la charge la plus lourde. Et pourquoi le silence ? Si les trois disciples avaient raconté la montagne dès le lendemain, on n'aurait retenu que la lumière, et l'on aurait voulu un Christ glorieux tout de suite. Il fallait que la croix et la Résurrection aient eu lieu pour que l'on puisse comprendre ce qu'ils avaient vu.</p>
+- **Source** : cours/47/15.txt, l. 146 (« Les Pères y voient une préparation »).
 
 ## Fils légers réparés
 
@@ -51,7 +61,7 @@ Trois réels et quatre légers, tous réparés. Contrôle passé.
 - **Avant** (ligne 701) :
   > <p>Jean est plus difficile à saisir. L'Évangile qui porte son nom ne le nomme jamais. Il parle seulement d'un disciple mystérieux, « celui que Jésus aimait ». Ce disciple est tout contre Jésus au dernier repas. Il est le seul des hommes à se tenir au pied de la croix, où Jésus lui confie sa mère : {Jean 19:27|Voici ta mère.} Au matin de Pâques, il court au tombeau, voit qu'il est vide, et croit. Depuis les premiers siècles, la tradition reconnaît en lui Jean. Une partie des spécialistes en discute aujourd'hui. On raconte aussi que Jean a vécu très vieux à Éphèse, dans l'actuelle Turquie, et qu'il fut le seul des Douze à ne pas mourir martyr, c'est-à-dire tué pour sa foi.</p>
 - **Après** (ligne 701) :
-  > <p>Jean est plus difficile à saisir. On le représente avec un aigle, parce que l'Évangile qui porte son nom s'élève dès sa première phrase jusqu'à Dieu. Or ce livre ne le nomme jamais. Il parle seulement d'un disciple mystérieux, « celui que Jésus aimait ». Ce disciple est tout contre Jésus au dernier repas. Il est le seul des hommes à se tenir au pied de la croix, où Jésus lui confie sa mère : {Jean 19:27|Voici ta mère.} Au matin de Pâques, il court au tombeau, voit qu'il est vide, et croit. Depuis les premiers siècles, la tradition reconnaît en lui Jean. Une partie des spécialistes en discute aujourd'hui. On raconte aussi que Jean a vécu très vieux à Éphèse, dans l'actuelle Turquie, et qu'il fut le seul des Douze à ne pas mourir martyr, c'est-à-dire tué pour sa foi.</p>
+  > <p>Sur les statues, Jean se reconnaît à son aigle, car l'Évangile qui porte son nom s'élève jusqu'à Dieu dès la première phrase. Dans les textes, il est plus difficile à saisir. Cet Évangile ne le nomme jamais. Il parle seulement d'un disciple mystérieux, « celui que Jésus aimait ». Ce disciple est tout contre Jésus au dernier repas. Il est le seul des hommes à se tenir au pied de la croix, où Jésus lui confie sa mère : {Jean 19:27|Voici ta mère.} Au matin de Pâques, il court au tombeau, voit qu'il est vide, et croit. Depuis les premiers siècles, la tradition reconnaît en lui Jean. Une partie des spécialistes en discute aujourd'hui. On raconte aussi que Jean a vécu très vieux à Éphèse, dans l'actuelle Turquie, et qu'il fut le seul des Douze à ne pas mourir martyr, c'est-à-dire tué pour sa foi.</p>
 - **Source** : cours/47/15.txt, l. 489-490.
 
 ### 5. L'offre du diable au désert
@@ -61,7 +71,7 @@ Trois réels et quatre légers, tous réparés. Contrôle passé.
 - **Avant** (ligne 792) :
   > <p>Le mot « Satan » veut dire « l'adversaire », et c'est le nom que la Bible donne au diable. Jésus ne prend pas Pierre pour un démon. Mais il a déjà entendu cette proposition. Avant de commencer sa mission, il avait passé quarante jours au désert, et le diable lui avait montré tous les royaumes du monde. Il les lui offrait tout de suite, à condition que Jésus se prosterne devant lui. C'était la gloire sans la croix. Pierre, sans le savoir et par affection, vient de lui faire la même offre.</p>
 - **Après** (ligne 792) :
-  > <p>Le mot « Satan » veut dire « l'adversaire », et c'est le nom que la Bible donne au diable. Jésus ne prend pas Pierre pour un démon. Mais il a déjà entendu cette proposition. Avant de commencer sa mission, il avait passé quarante jours au désert, et le diable lui avait montré tous les royaumes du monde. Il les lui offrait tout de suite, à condition que Jésus se prosterne devant lui. C'était la gloire sans la croix, et Jésus l'avait chassé : {Matthieu 4:10|Va-t'en, Satan !} Pierre, sans le savoir et par affection, vient de lui faire la même offre.</p>
+  > <p>Le mot « Satan » veut dire « l'adversaire », et c'est le nom que la Bible donne au diable. Jésus ne prend pas Pierre pour un démon. Mais il a déjà entendu cette proposition. Avant de commencer sa mission, il avait passé quarante jours au désert, et le diable lui avait montré tous les royaumes du monde. Il les lui offrait tout de suite, à condition que Jésus se prosterne devant lui. C'était la gloire sans la croix. Jésus avait renvoyé le diable : {Matthieu 4:10|Va-t'en, Satan !} Pierre, sans le savoir et par affection, vient de lui faire la même offre.</p>
 - **Source** : Matthieu 4:8-10 (Chérubin) ; cours/47/02.txt, l. 69.
 
 ### 6. L'alliance des pharisiens et des partisans d'Hérode
@@ -71,7 +81,7 @@ Trois réels et quatre légers, tous réparés. Contrôle passé.
 - **Avant** (ligne 1361) :
   > <p>Le deuxième piège est plus fin. Deux groupes qui ne s'aiment pas s'allient pour le tendre : des pharisiens, et des partisans du prince Hérode, l'ami des Romains. Ils commencent par des compliments. Maître, tu dis la vérité sans regarder à qui tu parles. Alors, dis-nous : {Marc 12:14|Est-il permis, oui ou non, de payer l'impôt à César ?}</p>
 - **Après** (ligne 1361) :
-  > <p>Le deuxième piège est plus fin. Deux groupes qui ne s'aiment pas s'allient pour le tendre, comme ils l'avaient fait en Galilée après la guérison de la main desséchée : des pharisiens, et des partisans du prince Hérode, l'ami des Romains. Ils commencent par des compliments. Maître, tu dis la vérité sans regarder à qui tu parles. Alors, dis-nous : {Marc 12:14|Est-il permis, oui ou non, de payer l'impôt à César ?}</p>
+  > <p>Le deuxième piège est plus fin. Deux groupes qui ne s'aiment pas s'allient pour le tendre : des pharisiens, et des partisans du prince Hérode, l'ami des Romains. Ils s'étaient déjà entendus en Galilée, après la guérison de la main desséchée. Cette fois, ils commencent par des compliments. Maître, tu dis la vérité sans regarder à qui tu parles. Alors, dis-nous : {Marc 12:14|Est-il permis, oui ou non, de payer l'impôt à César ?}</p>
 - **Source** : Marc 3:6 et 12:13 (Chérubin) ; cours/47/13.txt, l. 33-34.
 
 ### 7. De la condamnation à la croix
@@ -95,3 +105,14 @@ Trois réels et quatre légers, tous réparés. Contrôle passé.
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les sept réparations répondent à un vrai manque et restent. Versets et cours rouverts : tout est exact, sauf le point 3.
+
+- **La coupe (leçon 16)** : « le premier des Douze » est retiré, car Judas était mort avant Jacques (la leçon 10 dit, elle, « le premier des Douze à mourir pour le Christ »). Le deux-points faisait dire à Jésus lui-même la suite de la vie des deux frères : c'est maintenant une phrase à part. « Apprenant la chose » ne renvoyait plus à la demande : « apprenant ce que les deux frères ont demandé ».
+- **L'aigle (leçon 10)** : placé entre « plus difficile à saisir » et l'Évangile qui ne nomme pas Jean, il coupait l'explication. Il passe en tête, à partir des statues de l'ouverture.
+- **Le désert (leçon 11)** : « C'était la gloire sans la croix. » redevient une phrase entière ; la réponse de Jésus vient après.
+- **La pièce de César (leçon 19)** : l'incise séparait l'alliance des deux groupes de leurs noms. Le rappel de la Galilée suit, en une phrase.
+- **Fil oublié (leçon 14)** : la moitié de la question d'ouverture restait sans réponse (point 8).
+- Lazare, les cinq pains et la mort en croix : inchangés. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.

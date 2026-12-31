@@ -43,7 +43,7 @@ Quatre fils réels et quatre légers réparés ; un cinquième léger (les catha
 
 - **Ce que le lecteur attend** : si cette réforme a fini par venir. Le concile de Trente n'était nommé qu'à la leçon 25, à propos du baptême et sans présentation.
 - **Avant** : « Il promet une réforme, et meurt en septembre de la même année, sans avoir eu le temps de la conduire. »
-- **Après** : « Il promet une réforme, et meurt en septembre de la même année, sans avoir eu le temps de la conduire. Elle viendra du concile réuni à Trente, en Italie, de 1545 à 1563 : il oblige les évêques à habiter leur diocèse, fait ouvrir des écoles pour former les prêtres et interdit de tirer de l'argent des indulgences. » (Les trois abus sont ceux que la leçon vient de nommer.)
+- **Après** : « Il promet une réforme, et meurt en septembre de la même année, sans avoir eu le temps de la conduire. Elle viendra du concile réuni à Trente, en Italie, de 1545 à 1563 : il oblige les évêques à habiter leur diocèse, fait ouvrir des écoles pour former les prêtres et supprime les prédicateurs payés pour annoncer les indulgences. » (Les trois abus sont ceux que la leçon vient de nommer.)
 - **Source** : `03.txt`, l. 968 ; `cours/31/10.txt`, l. 335-340 et 358 ; `cours/31/11.txt`, l. 931 ; `cours/31/05.txt`, l. 408.
 
 ## 7. Les papes rivaux (leçon 8) : léger
@@ -68,7 +68,6 @@ Quatre fils réels et quatre légers réparés ; un cinquième léger (les catha
 - **Leçons 14 et 16, Ignace** : on le conduit aux bêtes, puis « on l'emmenait mourir ». Les cours ne racontent pas sa mort.
 - **Leçon 17, Paul à Athènes** : quelques-uns ont cru (Actes 17:34). L'exemple porte sur sa façon de parler, l'épilogue n'y ajoute rien.
 - **Leçon 21, les ordinations anglicanes jugées nulles** : la raison (forme et intention insuffisantes du rituel) demanderait plusieurs phrases d'explication pour une remarque faite en passant.
-
 - **Leçon 13, les cathares après Montségur** : leurs dernières communautés s'éteignent au XIVe siècle (`cours/30/07.txt`, l. 659-690). Le paragraphe va des bûchers à la demande de pardon, et l'épilogue coupait ce mouvement.
 
 ## Décision d'Emmanuel
@@ -84,7 +83,7 @@ Chaque ajout relu dans sa source (Chérubin : Actes 1:23-26, 5:33-40, 11:20, 15:
 - **Leçon 5, Gamaliel** : « suit son avis : il fait battre » se contredisait à l'oreille. Six mots suffisent, et « Vingt siècles plus tard, l'œuvre est toujours là » garde sa force.
 - **Leçon 7, Jérusalem** : « s'abstenir de quelques choses » était gauche ; la phrase dit maintenant ce que l'on demande.
 - **Leçon 8, les papes rivaux** : le nom de Martin V, qui ne sert nulle part ailleurs, est retiré. Constance reste, car la leçon 13 y revient.
-- **Leçon 9, Trente** : la fin de la phrase était obscure (« retire l'annonce des indulgences à ceux qui… »). Le décret de 1562 supprime les quêteurs et interdit toute rétribution (`cours/31/10.txt`, l. 340 et 344).
+- **Leçon 9, Trente** : la fin de la phrase était obscure (« retire l'annonce des indulgences à ceux qui… »). Le décret de 1562 supprime les quêteurs, souvent payés d'après la collecte (`cours/31/10.txt`, l. 335-341).
 - **Leçon 13, l'homme de Corinthe** : la suite se place avant la phrase forte, qui referme le paragraphe et ouvre sur le droit de punir.
 - **Leçon 13, les cathares** : épilogue retiré, le texte d'origine est rétabli.
 - **Leçon 17, Jérusalem** : « à quelques exigences près » ouvrait un nouveau fil (lesquelles ?) et affaiblissait la phrase. Retiré ; « à Antioche » suffit à faire reconnaître la scène de la leçon 7.
