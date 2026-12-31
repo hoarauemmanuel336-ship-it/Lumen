@@ -15,6 +15,7 @@ Pour chacun, dis la gêne : **réelle** (le lecteur s'arrête, se demande ce qu'
 Tous les fils réels se réparent. Un fil léger se répare quand quelques mots suffisent et que la phrase y gagne ; sinon il reste, et tu l'écris dans ton compte rendu.
 - **La réparation la plus courte qui suffit** : dire la suite, renouer plus loin, dire que la source se tait, ou retirer l'annonce. Raconter une scène entière seulement si le sens de la leçon le demande. L'initiation n'est pas là pour tout dire, et elle garde sa longueur.
 - **Rien qui ne soit lu dans une source** : les cours (`cours/NN/*.txt`) et, pour la Bible, la Chérubin (`/home/claude/relais-images/ia/skills/bible/cherubin`). Quand elles se taisent, le texte s'arrête où elles s'arrêtent. Un point de doctrine garde ses conditions et son degré d'autorité.
+- **Un exemple qui a rempli son rôle n'appelle pas d'épilogue.** Une scène ou un personnage cité en passant pour éclairer une idée a dit ce qu'il avait à dire : on n'y ajoute pas « et il guérit », « et il fut sauvé » par principe, mais seulement si le lecteur s'arrête vraiment pour se demander la suite. Une phrase forte qui ferme un paragraphe reste la dernière : la suite se place avant elle.
 - **La réparation n'ouvre pas un nouveau fil** : un nom, un mot ou un fait ajouté est présenté et trouve lui aussi sa suite.
 - **Le ton de la leçon** : la phrase se fond dans le paragraphe, comme si elle y avait toujours été.
 - **L'accord de l'ensemble** : si l'exercice, son corrigé, l'essentiel ou un mot clé touche au même point, il suit.

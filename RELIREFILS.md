@@ -4,6 +4,7 @@ Lis d'abord `FILS.md` (dossier `/home/claude/abreges/`, d'où tout se lance) : c
 
 1. **Ce qui a changé** : `git diff 6628505 -- <NOM>.source.html` et `fils/<NOM>.md`. Lis chaque changement dans sa leçon, et la suite du fil dans les autres.
 2. **Le lecteur** : pour quelqu'un qui ne connaît rien au sujet, l'attente est-elle comblée ? L'ajout ouvre-t-il un nouveau fil, coupe-t-il l'élan, dit-il deux fois la même chose, alourdit-il ? Une réparation plus courte suffirait-elle ?
+   Retire sans hésiter un ajout dont le lecteur se passait (un épilogue posé par principe après un exemple, un fil léger qui n'en valait pas la peine), et rends sa place à la phrase forte qui fermait le paragraphe.
 3. **La vérité** : contrôle chaque fait, nom, date, verset et point de doctrine ajouté, dans la source indiquée, ouverte. Ce que la source ne dit pas se retire.
 4. **Ce qui a pu échapper** : parcours l'initiation entière en ne suivant que ses annonces et ses questions. Un fil réel oublié se répare de la même façon.
 5. **L'accord** : exercices, corrigés, essentiel et mots clés disent la même chose que le texte réparé.
