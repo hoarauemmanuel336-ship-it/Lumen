@@ -1,6 +1,6 @@
 # 17 · Les petits prophètes du temps assyrien : les fils laissés ouverts
 
-Quatre réels et deux légers, tous réparés. Les lignes sont celles de `17-les-petits-prophetes-du-temps-assyrien.source.html`.
+Cinq réels et deux légers relevés ; six réparés, un léger (n° 6) retiré à la relecture. Les lignes sont celles de `17-les-petits-prophetes-du-temps-assyrien.source.html`.
 
 ## 1. Ce que deviennent les gens du Nord que Dieu refuse de détruire
 - **Où** : leçon 6, « Osée : revenir », encadré après « je suis Dieu et non un homme », ligne 475.
@@ -9,7 +9,7 @@ Quatre réels et deux légers, tous réparés. Les lignes sont celles de `17-les
 - **Avant** :
   > <attention><p>Dieu n'hésite pas et ne change pas comme nous. L'Écriture lui prête nos mots et nos gestes pour faire sentir ce qui est vrai depuis toujours : son amour refuse de perdre ceux qu'il aime. Et le mal n'est pas ignoré, puisque le royaume tombera. Le pape Benoît XVI a vu dans cette page une annonce voilée de la Croix (<i>Deus caritas est</i>, n. 10), où Dieu prend sur lui ce que méritait le péché.</p></attention>
 - **Après** :
-  > <attention><p>Dieu n'hésite pas et ne change pas comme nous. L'Écriture lui prête nos mots et nos gestes pour faire sentir ce qui est vrai depuis toujours : son amour refuse de perdre ceux qu'il aime. Et le mal n'est pas ignoré, puisque le royaume tombera. Mais ses exilés ne sont pas perdus pour Dieu, et la page s'achève sur leur retour : {Osée 11:11|Ils accourront, tremblants comme un oiseau, depuis l'Égypte, comme une colombe, depuis l'Assyrie}. Le pape Benoît XVI a vu dans cette page une annonce voilée de la Croix (<i>Deus caritas est</i>, n. 10), où Dieu prend sur lui ce que méritait le péché.</p></attention>
+  > <attention><p>Dieu n'hésite pas et ne change pas comme nous. L'Écriture lui prête nos mots et nos gestes pour faire sentir ce qui est vrai depuis toujours : son amour refuse de perdre ceux qu'il aime. Et le mal n'est pas ignoré, puisque le royaume tombera. Mais Dieu n'abandonne pas ses exilés, et la page s'achève sur l'annonce de leur retour : {Osée 11:11|Ils accourront, tremblants comme un oiseau, depuis l'Égypte, comme une colombe, depuis l'Assyrie}. Le pape Benoît XVI a vu dans cette page une annonce voilée de la Croix (<i>Deus caritas est</i>, n. 10), où Dieu prend sur lui ce que méritait le péché.</p></attention>
 - **Source** : Osée 11:10-11 (Chérubin) ; cours 17/12, partie « Le retour annoncé ».
 
 ## 2. La prière d'Osée a-t-elle été dite ?
@@ -29,7 +29,7 @@ Quatre réels et deux légers, tous réparés. Les lignes sont celles de `17-les
 - **Avant** :
   > <p>Sept siècles passent. Jésus est né. Des mages, des sages venus d'Orient, arrivent à Jérusalem : ils ont vu se lever une étoile et cherchent le roi des Juifs qui vient de naître. Ils s'adressent, bien sûr, à la capitale. Hérode, le roi en place, est bouleversé. Il réunit les grands prêtres et les scribes, les spécialistes de l'Écriture, et leur demande où doit naître le Christ. Ils répondent sans hésiter, en citant Michée : à Bethléem. Les mages prennent la route du village et trouvent l'enfant avec Marie, sa mère. Le vrai roi n'était pas au palais.</p>
 - **Après** :
-  > <p>Sept siècles passent. Jésus est né. Des mages, des sages venus d'Orient, arrivent à Jérusalem : ils ont vu se lever une étoile et cherchent le roi des Juifs qui vient de naître. Ils s'adressent, bien sûr, à la capitale. Hérode, le roi en place, celui que Joseph devra fuir jusqu'en Égypte avec l'enfant, est bouleversé. Il réunit les grands prêtres et les scribes, les spécialistes de l'Écriture, et leur demande où doit naître le Christ. Ils répondent sans hésiter, en citant Michée : à Bethléem. Les mages prennent la route du village et trouvent l'enfant avec Marie, sa mère. Le vrai roi n'était pas au palais.</p>
+  > <p>Sept siècles passent. Jésus est né. Des mages, des sages venus d'Orient, arrivent à Jérusalem : ils ont vu se lever une étoile et cherchent le roi des Juifs qui vient de naître. Ils s'adressent, bien sûr, à la capitale. Hérode, le roi en place, celui qui fera fuir l'enfant jusqu'en Égypte, est bouleversé. Il réunit les grands prêtres et les scribes, les spécialistes de l'Écriture, et leur demande où doit naître le Christ. Ils répondent sans hésiter, en citant Michée : à Bethléem. Les mages prennent la route du village et trouvent l'enfant avec Marie, sa mère. Le vrai roi n'était pas au palais.</p>
 - **Source** : Matthieu 2:13-14 ; cours 17/13, ligne 716.
 
 ## 4. La chute de Ninive annoncée par Nahum
@@ -39,7 +39,7 @@ Quatre réels et deux légers, tous réparés. Les lignes sont celles de `17-les
 - **Avant** :
   > <p>Une seconde question vient aussitôt. Si Dieu pardonne à Ninive, le mal compte-t-il encore ? Le récit répond : la ville a cru, elle a quitté sa violence, et Dieu a vu qu'elle changeait. Un autre des Douze, Nahum, parle de la même Ninive au siècle suivant. Elle est revenue à sa cruauté, et il annonce sa chute. Dieu est lent à la colère, écrit-il, {Nahum 1:3|mais il ne laisse rien impuni}. La même ville est épargnée quand elle se convertit et jugée quand elle recommence. Le livre ne dit d'ailleurs nulle part que tous les dieux se valent : c'est vers le vrai Dieu que ces païens se tournent.</p>
 - **Après** :
-  > <p>Une seconde question vient aussitôt. Si Dieu pardonne à Ninive, le mal compte-t-il encore ? Le récit répond : la ville a cru, elle a quitté sa violence, et Dieu a vu qu'elle changeait. Un autre des Douze, Nahum, parle de la même Ninive au siècle suivant. Elle est revenue à sa cruauté, et il annonce sa chute. Dieu est lent à la colère, écrit-il, {Nahum 1:3|mais il ne laisse rien impuni}. Ninive tombe en 612, comme il l'avait annoncé. La même ville est épargnée quand elle se convertit et jugée quand elle recommence. Le livre ne dit d'ailleurs nulle part que tous les dieux se valent : c'est vers le vrai Dieu que ces païens se tournent.</p>
+  > <p>Une seconde question vient aussitôt. Si Dieu pardonne à Ninive, le mal compte-t-il encore ? Le récit répond : la ville a cru, elle a quitté sa violence, et Dieu a vu qu'elle changeait. Un autre des Douze, Nahum, parle de la même Ninive au siècle suivant. Elle est revenue à sa cruauté, et il annonce sa chute. Dieu est lent à la colère, écrit-il, {Nahum 1:3|mais il ne laisse rien impuni}. Ninive tombe en effet en 612. La même ville est épargnée quand elle se convertit et jugée quand elle recommence. Le livre ne dit d'ailleurs nulle part que tous les dieux se valent : c'est vers le vrai Dieu que ces païens se tournent.</p>
 - **Source** : cours 17/15, lignes 195 et 655 ; cours 17/14, ligne 686.
 
 ## 5. La même chute, dans le tableau des trois menaces
@@ -52,7 +52,7 @@ Quatre réels et deux légers, tous réparés. Les lignes sont celles de `17-les
   > <tr><td>Jonas annonce que Ninive sera détruite.</td><td>La ville croit et quitte sa violence.</td><td>Elle est épargnée. Revenue à sa violence, elle tombe en 612, comme Nahum l'avait annoncé.</td></tr>
 - **Source** : les mêmes.
 
-## 6. Samarie, « un tas de pierres »
+## 6. Samarie, « un tas de pierres » (réparation retirée à la relecture : le texte d'origine est rétabli)
 - **Où** : leçon 8, « Un homme des collines », ligne 602.
 - **Ce que le lecteur attend** : si cette annonce s'est vérifiée, comme on le dit aussitôt pour les villes de Juda.
 - **Gêne** : légère.
@@ -80,3 +80,16 @@ Quatre réels et deux légers, tous réparés. Les lignes sont celles de `17-les
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Versets et faits ajoutés contrôlés dans la Chérubin (Osée 11:11 ; 2 Rois 17:14 ; Exode 32:20 ; Matthieu 2:13-14) et dans les cours 17/12, 17/14 et 17/15. Les « avant / après » ci-dessus sont à jour.
+
+- **Fil 1 (Osée 11)** : « ses exilés ne sont pas perdus pour Dieu, et la page s'achève sur leur retour » devient « Dieu n'abandonne pas ses exilés, et la page s'achève sur l'annonce de leur retour ». Le texte annonce ce retour, il ne le raconte pas.
+- **Fil 3 (Hérode)** : l'incise est raccourcie (« celui qui fera fuir l'enfant jusqu'en Égypte »). Elle coupait la phrase et ramenait Joseph sans besoin.
+- **Fil 4 (Nahum)** : « comme il l'avait annoncé » suivait une phrase dont le sujet est Dieu, et « il » devenait douteux. « Ninive tombe en effet en 612 » suffit.
+- **Fil 6 (Samarie)** : ajout retiré. La leçon 1, demandée en prérequis, a raconté la prise de Samarie en 722, et la date de 722 placée juste après « ses voisins qui seront frappés les premiers » brouillait la phrase. Le paragraphe retrouve sa fin.
+- **Accord, leçon 13, corrigé de « Regarder la suite »** : le tableau dit maintenant que Ninive tombe en 612, et le corrigé s'arrêtait à « Ninive se convertit et vit ».
+  - **Avant** : « Ninive se convertit et vit. »
+  - **Après** : « Ninive se convertit et elle est épargnée, jusqu'à ce qu'elle revienne à sa violence. »
+- **Fils 2, 5 et 7** : gardés tels quels.
+- Aucun fil réel oublié dans la lecture suivie des annonces et des questions. Aucune décision à prendre.
