@@ -1,6 +1,6 @@
 # 73 · L'ordre : les fils laissés ouverts
 
-Trois réels et deux légers réparés ; six petits manques laissés. Texte lu en entier. Sources : cours 73 (`cours/73/01.txt` à `08.txt`), et, pour un point chacun, 23/02 (Corinthe), 33/09 (Fraternité Saint-Pie X), 67/04 (baptême nul). Contrôle passé (corps : 23 201 mots, puis @@). Aucune décision à demander.
+Trois réels et deux légers réparés ; six petits manques laissés. Texte lu en entier. Sources : cours 73 (`cours/73/01.txt` à `08.txt`), et, pour un point chacun, 23/02 (Corinthe), 33/09 (Fraternité Saint-Pie X), 67/04 (baptême nul). Contrôle passé (corps : 23 201 mots, puis 23 316). Aucune décision à demander.
 
 ## Fils réels
 

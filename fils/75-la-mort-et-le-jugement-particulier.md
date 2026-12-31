@@ -8,7 +8,7 @@ Deux fils réels et trois légers réparés.
 - **Avant**
   > Elle répond ce que croyaient les Juifs pieux, et ce que croit encore l'Église : {Jean 11:24|Je sais qu’il ressuscitera à la résurrection, au dernier jour.} Dans la Bible, la résurrection des morts a lieu au retour du Christ, pour tous ensemble.
 - **Après**
-  > Elle répond ce que croyaient les Juifs pieux, et ce que croit encore l'Église : {Jean 11:24|Je sais qu’il ressuscitera à la résurrection, au dernier jour.} Ce jour-là, Jésus rend la vie à Lazare et le fait sortir du tombeau. Mais c'est sa vie d'avant qu'il lui rend, et Lazare mourra de nouveau. La résurrection dont parle Marthe est celle après laquelle on ne meurt plus. Dans la Bible, elle a lieu au retour du Christ, pour tous ensemble.
+  > Elle répond ce que croyaient les Juifs pieux, et ce que croit encore l'Église : {Jean 11:24|Je sais qu’il ressuscitera à la résurrection, au dernier jour.} Jésus n'attend pas ce jour pour appeler Lazare hors du tombeau. Mais c'est sa vie d'avant qu'il lui rend, et Lazare mourra de nouveau. La résurrection dont parle Marthe est celle après laquelle on ne meurt plus. Dans la Bible, elle a lieu au retour du Christ, pour tous ensemble.
 - **Source** : Jean 11:43-44 ; cours 05/02, ligne 748 (« un simple retour à la vie d'avant, comme celle de Lazare, qui devait mourir de nouveau ») ; cours 18/06, lignes 1698 et 1705.
 
 ## 2. Pourquoi l'on veut la mort de Jésus (réelle)
@@ -24,18 +24,18 @@ Deux fils réels et trois légers réparés.
 - **Où** : leçon 3 (« L'histoire du jardin »).
 - **Ce que le lecteur attend** : l'arbre de la vie est nommé à l'entrée du jardin, puis son chemin est fermé. L'autre arbre était expliqué, celui-ci non, et rien ne le reliait au don perdu dont parle la suite.
 - **Avant**
-  > Dieu destinait donc l'homme à ne pas mourir, et il le gardait de la mort par un don, aussi longtemps que l'homme restait uni à lui.
+  > Dieu destinait donc l'homme à ne pas mourir, et il le gardait de la mort par un don, aussi longtemps que l'homme restait uni à lui. En se séparant de Dieu, l'homme a perdu ce don.
 - **Après**
-  > Dieu destinait donc l'homme à ne pas mourir, et il le gardait de la mort par un don, celui que l'arbre de la vie représente dans le récit, aussi longtemps que l'homme restait uni à lui.
+  > Dieu destinait donc l'homme à ne pas mourir, et il le gardait de la mort par un don, aussi longtemps que l'homme restait uni à lui. Dans le récit, l'arbre de la vie représente ce don. En se séparant de Dieu, l'homme l'a perdu.
 - **Source** : cours 75/02, ligne 219 (« coupé de la source qui le gardait en vie ») ; cours 41/01, lignes 49 (« la vie reçue de Dieu ») et 1284.
 
 ## 4. Où vont les justes délivrés (légère)
 - **Où** : leçon 5 (« Une vraie mort, librement acceptée »).
 - **Ce que le lecteur attend** : ils attendent « celui qui les en ferait sortir ». Le Christ les délivre, et l'on ne disait pas pour aller où.
 - **Avant**
-  > et il délivre les justes qui l'attendaient. Le troisième jour, le tombeau est vide.
+  > Avec lui, c'est donc Dieu qui entre dans le pays où l'on ne chantait plus, et il délivre les justes qui l'attendaient. Le troisième jour, le tombeau est vide.
 - **Après**
-  > et il délivre les justes qui l'attendaient et leur ouvre le ciel. Le troisième jour, le tombeau est vide.
+  > Avec lui, c'est donc Dieu qui entre dans le pays où l'on ne chantait plus. Il délivre les justes qui l'attendaient et leur ouvre le ciel. Le troisième jour, le tombeau est vide.
 - **Source** : cours 45/03, ligne 734 (« pour leur ouvrir les portes du ciel ») ; cours 50/02, lignes 382 à 396.
 
 ## 5. La persécution d'Antiochus et Judas Maccabée (légère)
@@ -44,7 +44,7 @@ Deux fils réels et trois légers réparés.
 - **Avant**
   > Au IIe siècle avant Jésus Christ, un chef juif, Judas Maccabée, fait relever ses soldats tombés au combat.
 - **Après**
-  > Au IIe siècle avant Jésus Christ, des Juifs ont pris les armes contre le roi qui avait fait mourir les sept frères et leur mère. Leur chef, Judas Maccabée, fait un jour relever ses soldats tombés au combat.
+  > Au IIe siècle avant Jésus Christ, au temps où le roi Antiochus fait mourir les sept frères et leur mère, des Juifs prennent les armes contre lui. Un jour, leur chef, Judas Maccabée, fait relever ses soldats tombés au combat.
 - **Source** : 2 Maccabées 7 ; 8:1-7 ; 12:39-46.
 
 ## Fils légers laissés
@@ -56,3 +56,13 @@ Deux fils réels et trois légers réparés.
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Les cinq réparations tiennent, et leurs sources ont été rouvertes (cours 05/02, 18/06, 41/01, 45/03, 48/01, 50/02, 75/02 ; Jean 11 et 12:10, Marc 14 et 15, 2 Maccabées 7, 8 et 12 dans la Chérubin). Quatre ont été reprises dans leur forme ; les « après » ci-dessus sont à jour.
+- **N° 1, Lazare** : « Ce jour-là » suivait « au dernier jour » et semblait le désigner, à l'endroit même où la leçon distingue les deux. Devenu « Jésus n'attend pas ce jour pour appeler Lazare hors du tombeau ».
+- **N° 3, l'arbre de la vie** : l'incise coupait en deux la phrase sur le don et sa condition. Elle devient une phrase courte, juste avant la perte du don.
+- **N° 4, les justes délivrés** : trois « et » de suite ; la phrase est coupée en deux.
+- **N° 5, Judas Maccabée** : « Leur chef », juste après « les sept frères et leur mère », pouvait passer pour le chef des sept frères. Le roi est nommé, Antiochus, comme à la leçon 4.
+- **N° 2, la mort de Jésus** : gardée telle quelle. « Surtout » respecte le cours, qui ajoute la peur et la jalousie.
+
+Initiation reparcourue en ne suivant que ses annonces et ses questions : aucun fil réel oublié. Exercices, corrigés, essentiels et mots clés disent la même chose que le texte réparé. Aucune décision à prendre.
