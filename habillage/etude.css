@@ -93,7 +93,7 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-bc.tr{top:0;right:0;border-top-width:1px;border-right-width:1px}
 .et-bc.bl{bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}
 .et-bc.br{bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
-.et-choix-t{margin:0;font-family:var(--fc);font-weight:500;font-size:40px;line-height:1.15;letter-spacing:.01em;color:#fff;text-wrap:balance}
+.et-choix-t{margin:0;font-family:var(--fc);font-weight:500;font-size:40px;line-height:1.15;letter-spacing:.01em;color:#fff;text-wrap:pretty}
 .et-ban-d{max-width:620px;margin:16px auto 0;text-align:justify;hyphens:auto;-webkit-hyphens:auto;font-family:var(--ft);font-size:calc(16px*var(--lvz,1));line-height:1.5;color:var(--h-t2)}
 .et-choix-l{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .et-choix-l a{display:flex;align-items:center;gap:18px;padding:18px 20px;text-decoration:none;color:#fff;background:#000;
@@ -142,11 +142,11 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 /* le titre et la description sont centrés sur la carte entière : une marge à gauche égale la
    place du chevron à droite */
 .et-ini-h::before{content:'';flex:none;width:20px;margin-left:-6px}
-/* la description, centrée, remplit la largeur du cadre avant de passer à la
-   ligne (Emmanuel : « ça doit quand même remplir les cadres »), sans laisser
-   un mot seul sur la dernière */
-.et-ini-t,.et-ini-d{text-align:center;text-wrap:balance}
-.et-ini-d{text-wrap:pretty}
+/* le titre et la description, centrés, remplissent la largeur du cadre avant
+   de passer à la ligne (Emmanuel : « ça doit quand même remplir les cadres »,
+   « la même règle pour les titres »), sans laisser un mot seul sur la
+   dernière */
+.et-ini-t,.et-ini-d{text-align:center;text-wrap:pretty}
 .et-ini-d{margin-top:6px;font-size:calc(17.5px*var(--lvz,1));line-height:1.4;color:var(--h-t2)}
 /* un titre garde sa taille, sauf quand la taille du texte grossit au point
    que sa description le rattraperait : il grandit alors avec elle */
@@ -163,13 +163,14 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-sec-bi .et-choix-l{margin:0 1px;padding:0 0 10px;gap:0}
 .et-ini{padding-bottom:1px}
 .et-sec-bi .et-choix-l li{margin:0 27px;border-top:.5px solid rgba(255,255,255,.12)}
-.et-sec-bi .et-choix-l a{align-items:baseline;gap:4px 16px;margin:0 -27px;padding:12px 27px;background:none;box-shadow:none}
+.et-sec-bi .et-choix-l a{margin:0 -27px;padding:12px 27px;background:none;box-shadow:none}
 .et-sec-bi .et-choix-l a:active{background:rgba(255,255,255,.12);box-shadow:none}
-/* la description d'un cours est centrée sur le cadre entier, sous son
-   numéro et son nom, et en remplit la largeur (Emmanuel) */
-.et-sec-bi .et-choix-l a{display:grid;grid-template-columns:auto minmax(0,1fr)}
+/* le nom d'un cours, précédé de son numéro, et sa description sont centrés
+   sur le cadre et en remplissent la largeur (Emmanuel) */
+.et-sec-bi .et-choix-l a{display:block;text-align:center}
 .et-sec-bi .et-choix-x{display:contents}
-.et-sec-bi .et-choix-d{grid-column:1/-1;text-align:center;text-wrap:pretty}
+.et-sec-bi .et-choix-c{margin-right:10px}
+.et-sec-bi .et-choix-d{display:block;margin-top:4px;text-wrap:pretty}
 @media (hover:hover) and (pointer:fine){
   .et-ini-h:hover .et-ini-t{color:var(--a)}
   .et-ini-h:hover .et-ini-v{color:#fff}
@@ -183,7 +184,7 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 @media (max-width:640px){
   .et-glb{width:44px;height:44px;top:12px;right:12px}
   .et-glb svg{width:26px;height:26px}
-  .et-glb~.et-choix-t{padding:0 52px}
+  .et-glb~.et-choix-t{padding:0 38px}
   /* sur téléphone, la description passe sous le titre et son chevron, sur
      toute la largeur du cadre */
   .et-ini-h{display:grid;grid-template-columns:20px minmax(0,1fr) 20px;gap:6px 8px;padding:20px 17px 18px}
@@ -196,7 +197,7 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
   .et-ini-d{font-size:calc(16.5px*var(--lvz,1))}
   .et-sec-h{padding:15px 17px}
   .et-sec-bi .et-choix-l li{margin:0 17px}
-  .et-sec-bi .et-choix-l a{gap:4px 12px;margin:0 -17px;padding:13px 17px}
+  .et-sec-bi .et-choix-l a{margin:0 -17px;padding:13px 17px}
 }
 
 /* ── LA PAGE DES VUES D'UN THÈME ──

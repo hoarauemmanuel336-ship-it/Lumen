@@ -607,7 +607,8 @@
   const RETOUCHES_COURS='<style>.col{max-width:none!important}#barre{background:#0a0a0a!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
   /* ── LES EXERCICES, L'AUTOÉVALUATION ET LES MOTS CLÉS ──
      Le texte des cadres d'exercice et d'autoévaluation est aligné aux deux
-     bords, comme celui de la leçon (Emmanuel).
+     bords, comme celui de la leçon, et le bouton « Voir le corrigé » est
+     centré (Emmanuel).
      Sur téléphone, les mots clés se serrent pour tenir à plusieurs sur une
      ligne (Emmanuel : « certains sont à la ligne alors qu'ils pourraient
      être à côté ») : cases un peu plus étroites, et, quand un autre ordre
@@ -615,7 +616,7 @@
      police a des lettres toutes de même largeur : la place de chaque mot se
      calcule d'après son nombre de lettres, sans rien mesurer, et l'ordre est
      posé avant que le mot soit peint. */
-  const EXERCICES_COURS='<style>.exo .qst,.exo .qst p,.exo .qst li,.js .js-t{text-align:justify!important;hyphens:auto!important;-webkit-hyphens:auto!important}'
+  const EXERCICES_COURS='<style>.exo .qst,.exo .qst p,.exo .qst li,.js .js-t{text-align:justify!important;hyphens:auto!important;-webkit-hyphens:auto!important}.exo>.btr{display:flex!important;width:max-content;margin-left:auto!important;margin-right:auto!important}'
     +'@media(max-width:640px){.mots{gap:6px!important}.mots .mc{padding-left:7px!important;padding-right:7px!important;letter-spacing:.03em!important}}</style>'
     +'<scr'+'ipt>'+String.raw`(function(){
 function range(m){var B=[].slice.call(m.querySelectorAll(':scope>.mc')),W=window.innerWidth>640?0:window.innerWidth-32;
