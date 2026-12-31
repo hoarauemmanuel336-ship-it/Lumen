@@ -1,6 +1,6 @@
 # 105 · La synthèse : les fils laissés ouverts
 
-Un réel et trois légers réparés ; un léger (l'empereur Julien) rendu à son texte d'origine à la relecture. Les 32 leçons et le bilan ont été lus en entier. Le texte source de cette initiation est le cours 106 (`cours/106/*.txt`), et non le 105. Contrôle passé (30 048 mots avant, 30 126 après). Rien ne demande une décision.
+Un réel et trois légers réparés ; un léger (l'empereur Julien) rendu à son texte d'origine à la relecture. Les 32 leçons et le bilan ont été lus en entier. Le texte source de cette initiation est le cours 106 (`cours/106/*.txt`), et non le 105. Contrôle passé (30 048 mots avant, 30 115 après). Rien ne demande une décision.
 
 ## Fil réel
 
