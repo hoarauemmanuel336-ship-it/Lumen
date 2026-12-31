@@ -45,3 +45,7 @@ Rien ne demande une décision d'Emmanuel.
 - Leçon 5 : « presque à la fin » devient « un autre encore ». Le lecteur vient d'apprendre que la princesse épouse les cinq frères avant la partie de dés ; placer son mariage à la fin lui posait une nouvelle question.
 - Leçon 6 : la réponse sur la transe rejoint la phrase dont elle dépend, et perd ce que la leçon a déjà dit plus haut.
 - Le reste de l'initiation, suivi par ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés par humaniser ; 0 phrase retouchée.

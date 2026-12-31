@@ -162,3 +162,10 @@ Fil oublié, réparé :
   - **Après** : « Un esclave en fuite renvoyé comme un frère, un sermon qui met des colons en fureur, et des pardons demandés. »
 
 Versets, dates et faits ajoutés contrôlés dans la Chérubin et les cours 19, 22, 30, 32 et 102. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte. Aucune décision demandée.
+
+## Humaniser
+
+Changements passés par humaniser ; 1 phrase retouchée.
+
+- Avant : « On ne sait pas si l'empereur a lu sa lettre. »
+  Après : « On ne sait pas si sa lettre a été lue. »

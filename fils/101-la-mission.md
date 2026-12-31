@@ -143,3 +143,14 @@ Chaque ajout a été contrôlé dans le cours 101 (10.txt) et la Chérubin ; tou
 - **11, le mot « Dieu » au Japon** : fil oublié, réparé.
 - **6, 7 et 8** : gardés tels quels, justes et courts.
 - **Accord** : exercices, corrigés, essentiel et mots clés relus ; rien à y changer.
+
+## Humaniser
+
+Changements passés par humaniser ; 3 phrases retouchées.
+
+- Avant : « les chaînes de Paul l'ont conduit en son centre. »
+  Après : « les chaînes de Paul l'ont conduit jusqu'en son centre. »
+- Avant : « On ne sait pas s'ils obéirent. On méprisait »
+  Après : « Nul ne sait s'ils obéirent. On méprisait »
+- Avant : « un souvenir très sombre. Il jugeait durement »
+  Après : « un souvenir très sombre. François Xavier jugeait durement »

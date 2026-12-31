@@ -88,3 +88,7 @@ Les huit réparations ont été contrôlées dans leurs sources, et les « aprè
 L'initiation a été relue en suivant ses annonces et ses questions : aucun fil réel oublié. Les fils légers laissés le restent ; les cours consultés ne disent pas la suite pour la femme et le fils de Siddhartha, ni pour Alcuin. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
 
 Aucune décision à demander à Emmanuel.
+
+## Humaniser
+
+Changements passés par humaniser ; 0 phrase retouchée.
