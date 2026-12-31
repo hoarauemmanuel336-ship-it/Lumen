@@ -64,3 +64,10 @@ Les quatre réparations sont justes et vérifiées dans leurs sources ; aucune n
 - **Source** : Genèse 18:1-2, 18:22 et 19:1 (Chérubin, `01-genese.txt`).
 
 Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé. Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « le Seigneur était venu chez lui, et deux anges avec lui. »
+  **Après** : « le Seigneur était venu chez lui, accompagné de deux anges. »
+- **Avant** : « On ne sait pas s'il y est parvenu, ni si ceux »
+  **Après** : « On ne sait pas s'il a pu les rejoindre, ni si ceux »

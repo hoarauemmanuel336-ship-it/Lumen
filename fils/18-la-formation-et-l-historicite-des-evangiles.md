@@ -74,3 +74,8 @@ Rien ne demande une décision d'Emmanuel.
 - **Ajouté, leçon 6** : la réponse du concile de Nicée, oubliée à la première lecture (fil 6).
 - **Gardés tels quels** : la décision des Apôtres sur la circoncision et l'apparition à Paul, contrôlées dans la Chérubin (Actes 9 et 15, 1 Corinthiens 15:8) et le cours 18/05.
 - Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « S'il le livre, c'est pour libérer l'esprit de Jésus du corps qui l'enferme. »
+  **Après** : « Si Judas livre Jésus, c'est pour libérer son esprit du corps qui l'enferme. »

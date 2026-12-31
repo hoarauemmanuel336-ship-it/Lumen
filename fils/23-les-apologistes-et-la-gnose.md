@@ -86,3 +86,32 @@ Rien ne demande une décision d'Emmanuel.
 - **Point 6, corrigé et raccourci.** L'ajout faisait naître la persécution de la rumeur. D'après le cours, les chrétiens sont d'abord arrêtés, puis leurs esclaves les accusent et la foule se déchaîne. Un simple rappel suffit. « Pour la paix des Églises » est retiré : le lecteur se demandait quelle paix était menacée, et le texte ne le disait pas.
 - **Points 2, 4, 5 et 7** : contrôlés dans leur source, gardés tels quels.
 - **Le reste de l'initiation**, parcouru par ses annonces et ses questions : aucun fil réel oublié. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+Texte entier passé par la skill ; 13 phrases retouchées.
+- **Avant** : « Ici encore, il faut distinguer. Plusieurs apologistes ont voulu »
+  **Après** : « Plusieurs apologistes ont voulu »
+- **Avant** : « auchés ne mourraient pas ainsi (<i>Seconde Apologie</i> 12). Gardez ce détail en mémoire, car il annonce la fin de son histoire. »
+  **Après** : « auchés ne mourraient pas ainsi (<i>Seconde Apologie</i> 12). »
+- **Avant** : « La question mérite une réponse. Justin en donne deux. Dieu a fait »
+  **Après** : « Justin donne deux réponses. Dieu a fait »
+- **Avant** : « Toute la vie de Justin tient dans sa réponse : »
+  **Après** : « La réponse de Justin résume sa vie : »
+- **Avant** : « Mais il connaît une autre façon de lire, plus surprenante. Selon lui, l'Ancien Testament n'annonce pas seulement le Christ par des paroles. Il l'annonce aussi par ce qui arrive. »
+  **Après** : « Mais il connaît une autre façon de lire, plus surprenante : selon lui, l'Ancien Testament annonce le Christ par des paroles, et aussi par ce qui arrive. »
+- **Avant** : « Tout y est. Ils sont trois, »
+  **Après** : « Ils sont trois, »
+- **Avant** : « Voici le raisonnement de Justin. Personne n'a jamais vu le Père. »
+  **Après** : « Justin raisonne ainsi : personne n'a jamais vu le Père. »
+- **Avant** : « Soyons justes envers les premiers. Nous connaissons leurs excès par leurs adversaires, »
+  **Après** : « Les excès des premiers nous sont connus par leurs adversaires, »
+- **Avant** : « Cette liste est plus qu'une archive bien tenue. Avec leur charge, écrit-il, les évêques ont reçu « »
+  **Après** : « Avec leur charge, écrit Irénée, les évêques ont aussi reçu « »
+- **Avant** : « Irénée pense que ce chemin est la manière même dont Dieu nous sauve. »
+  **Après** : « Irénée y voit la manière même dont Dieu nous sauve. »
+- **Avant** : « Pour que la victoire soit juste, il fallait que l'ennemi soit battu »
+  **Après** : « Pour qu'elle soit juste, il fallait que l'ennemi soit battu »
+- **Avant** : « Une objection se présente. Si Adam sortait »
+  **Après** : « Si Adam sortait »
+- **Avant** : « Voici un exemple net. Justin et Irénée attendaient que »
+  **Après** : « Justin et Irénée, par exemple, attendaient que »

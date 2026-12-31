@@ -103,3 +103,6 @@ Les sept réparations sont gardées, et chaque fait ajouté a été contrôlé d
 L'initiation a été relue en entier en suivant ses annonces et ses questions : aucun autre fil réel. Les fils légers laissés restent laissés. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
 
 Aucune décision à prendre.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

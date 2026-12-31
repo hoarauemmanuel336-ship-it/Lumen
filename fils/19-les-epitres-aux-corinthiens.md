@@ -62,3 +62,8 @@ Cinq fils réels réparés, deux légers réparés, deux légers laissés. Aucun
 - Leçon 18 : un fil oublié, « un autre Jésus », réparé (n° 7).
 - Leçons 4, 10, 15 et 16 : ajouts gardés tels quels, contrôlés dans les cours et dans la Chérubin (2 Corinthiens 3:13).
 - Leçon 7, l'esclave qui peut devenir libre : le texte dit que le grec se comprend de deux façons ; le lecteur sait que l'on s'arrête là. Rien à changer.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « nous n'en savons pas davantage. Mais il avertit des gens faciles à éblouir »
+  **Après** : « nous n'en savons pas davantage. Il avertit en revanche des gens faciles à éblouir »

@@ -79,3 +79,56 @@ Initiation relue en entier, faits contrôlés dans les cours 105/17, 33/11 et 84
 - **Leçon 21, mort d'Ananie** : réparation retirée. C'était un épilogue, il ouvrait une autre question (pourquoi cette mort ?) et il affaiblissait « l'Esprit Saint, est Dieu », qui doit fermer le paragraphe. Texte d'origine rendu.
 - **Leçons 9 (1872, la lettre de Paul), 11 (peine de mort) et 14 (la règle maintenue)** : exactes et utiles, gardées telles quelles.
 - Aucun fil réel oublié. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Texte entier passé par humaniser ; 16 passages retouchés (une phrase ou deux chacun).
+
+- **Leçon 2**
+  Avant : « Réfléchissons à notre phrase. Supposons qu'un enfant qui ment souvent vous dise qu'il pleut. »
+  Après : « Pour voir ce qui cloche dans notre phrase, supposons qu'un enfant qui ment souvent vous dise qu'il pleut. »
+- **Leçon 2**
+  Avant : « Elle établit autre chose, en trois points. »
+  Après : « Elle établit pourtant trois choses. »
+- **Leçon 3**
+  Avant : « Tout repose là-dessus. Regardons donc ce choix de près, comme on examine un titre de propriété. »
+  Après : « Tout repose sur ce choix, et il faut l'examiner comme on examine un titre de propriété. »
+- **Leçon 5**
+  Avant : « Ce jour-là, quelques lignes de l'Évangile ont reçu la charge de porter le gouvernement de plusieurs millions de personnes. Lisons-les. »
+  Après : « Depuis ce jour, le gouvernement de plusieurs millions de personnes repose sur quelques lignes de l'Évangile. Lisons-les. »
+- **Leçon 6**
+  Avant : « Regardons les deux chemins possibles. »
+  Après : « Deux chemins sont possibles. »
+- **Leçon 7**
+  Avant : « Russell publie un livre dont le titre dit tout : « Le temps est proche ». »
+  Après : « Russell publie un livre intitulé « Le temps est proche ». »
+- **Leçon 8**
+  Avant : « La comparaison est intéressante, et il faut la regarder de près. Les Apôtres posent une question. »
+  Après : « La comparaison mérite qu'on la regarde de près. Les Apôtres posent une question. »
+- **Leçon 10**
+  Avant : « Il faut être honnête : deux autres passages, dans les Chroniques et dans Daniel, rapportent les soixante-dix ans au pays en ruine, et les Témoins s'appuient surtout sur eux. On le reconnaît. Mais ces textes »
+  Après : « Il faut le reconnaître : deux autres passages, dans les Chroniques et dans Daniel, rapportent les soixante-dix ans au pays en ruine, et les Témoins s'appuient surtout sur eux. Mais ces textes »
+- **Leçon 12**
+  Avant : « Revenons donc à la Bible, et demandons-lui de quoi elle parle. Elle parle de repas. »
+  Après : « Dans ces passages, la Bible parle de repas. »
+- **Leçon 12**
+  Avant : « qui est de garder la vie. Cette vie, c'est justement elle que la vieille interdiction voulait honorer. »
+  Après : « qui est de garder la vie. C'est cette vie que la vieille interdiction voulait honorer. »
+- **Leçon 13**
+  Avant : « Une histoire montre comment cela se passe, et elle est arrivée tout en haut. »
+  Après : « L'évitement a frappé un homme qui avait siégé tout en haut. »
+- **Leçon 13**
+  Avant : « Il reste à se demander ce que l'Évangile demande. »
+  Après : « Il reste à savoir ce que l'Évangile demande. »
+- **Leçon 16**
+  Avant : « La vraie question vient avec le Nouveau Testament, écrit »
+  Après : « La difficulté commence avec le Nouveau Testament, écrit »
+- **Leçon 16**
+  Avant : « Un petit mot rend la chose peu croyable. Vous le connaissez : « Alléluia ». »
+  Après : « Un petit mot que vous connaissez rend la chose peu croyable : « Alléluia ». »
+- **Leçon 19**
+  Avant : « Une fois le mot retiré, l'hymne dit une chose qui devrait nous arrêter. Tout a été créé par le Fils, et aussi « pour lui ». »
+  Après : « Une fois le mot retiré, l'hymne dit que tout a été créé par le Fils, et aussi « pour lui ». »
+- **Leçon 24**
+  Avant : « Le Témoin croit que son enseignement est plus doux. Regardons-le de près. Pour lui, ceux qui refusent Dieu sont détruits, et ils ne reviendront jamais. »
+  Après : « Le Témoin croit que son enseignement est plus doux. Mais pour lui, ceux qui refusent Dieu sont détruits, et ils ne reviendront jamais. »

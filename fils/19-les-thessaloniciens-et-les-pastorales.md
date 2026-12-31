@@ -60,3 +60,8 @@ Les cinq fils tiennent, et les sources ont été rouvertes (Actes 18:5 et 20:1-4
 - **Leçons 1 (Silas) et 18 (Timothée à temps)** : gardées telles quelles.
 
 Initiation relue en entier sur ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Entre-temps, Paul est repassé par la Macédoine, leur région »
+  **Après** : « Entre-temps, Paul est retourné en Macédoine, leur région »

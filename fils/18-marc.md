@@ -101,3 +101,6 @@ Toute l'initiation a été relue en suivant ses annonces et ses questions ; aucu
 - **N° 5 à 9 gardés tels quels.**
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

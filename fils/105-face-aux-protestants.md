@@ -151,3 +151,34 @@ Initiation relue en entier, chaque ajout contrôlé dans sa source. Les « aprè
 - **Fils 4, 5, 6, 7 et 11** : exacts et utiles, gardés tels quels.
 - **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte réparé ; rien à changer.
 - **Aucune décision à prendre.**
+
+## Humaniser
+Texte entier passé par la skill ; 14 passages retouchés.
+- **Avant** : « un principe peut être mal fondé sans que le voisin ait raison pour autant, et il faudra donner d'autres raisons. »
+  **Après** : « un principe peut être mal fondé sans que le voisin soit dans le vrai pour autant, et il faudra donner d'autres raisons. »
+- **Avant** : « La règle a l'air pieuse. Elle permet en réalité d'abandonner son père et sa mère. »
+  **Après** : « La règle a l'air pieuse, et elle permet d'abandonner son père et sa mère. »
+- **Avant** : « La Bible n'est pas un livre écrit d'un seul trait. C'est une bibliothèque : des récits, »
+  **Après** : « La Bible est une bibliothèque : des récits, »
+- **Avant** : « La formule est franche, et il faut le reconnaître. Mais on voit ce qu'elle coûte. On croit alors que la lettre aux Hébreux »
+  **Après** : « La formule est franche, mais on voit ce qu'elle coûte : on croit alors que la lettre aux Hébreux »
+- **Avant** : « Reste un mot qui fait peur, et qui est souvent mal compris. »
+  **Après** : « Le mot « infaillible » fait peur, et il est souvent mal compris. »
+- **Avant** : « Mais la charité n'est pas une performance. C'est l'Esprit Saint, dit Paul, qui la répand dans nos cœurs. Elle aussi est reçue. »
+  **Après** : « Mais la charité aussi est reçue : c'est l'Esprit Saint, dit Paul, qui la répand dans nos cœurs. »
+- **Avant** : « Mais Pierre n'a pas inventé cette parole. Il la reprend à l'Ancien Testament. »
+  **Après** : « Mais Pierre reprend cette parole à l'Ancien Testament. »
+- **Avant** : « L'Église a défini deux choses, aux conciles de Florence et de Trente. Cette purification existe. Et nos prières aident ceux qui la traversent. »
+  **Après** : « L'Église a défini deux choses, aux conciles de Florence et de Trente : cette purification existe, et nos prières aident ceux qui la traversent. »
+- **Avant** : « À la fin du IIe siècle, un évêque d'Asie Mineure, la Turquie d'aujourd'hui, fait graver sur sa tombe une demande : que tout frère qui comprendra ces mots prie pour lui. Il s'appelait Abercius. »
+  **Après** : « À la fin du IIe siècle, Abercius, un évêque d'Asie Mineure, la Turquie d'aujourd'hui, fait graver sur sa tombe une demande : que tout frère qui comprendra ces mots prie pour lui. »
+- **Avant** : « Elle ne permet pas de pécher. Elle ne dispense pas de réparer le tort fait au prochain. Et elle ne s'achète pas. »
+  **Après** : « Elle ne permet pas de pécher, et ne dispense pas de réparer le tort fait au prochain. Enfin, elle ne s'achète pas. »
+- **Avant** : « Elle nous concerne, nous aussi. Elle ne dit pas comment quelqu'un devient chrétien. »
+  **Après** : « Elle nous concerne, nous aussi, mais elle ne dit pas comment quelqu'un devient chrétien. »
+- **Avant** : « Leur raison éclaire tout : le baptême est d'abord un don de Dieu. »
+  **Après** : « Leur raison est que le baptême est d'abord un don de Dieu. »
+- **Avant** : « Que voient-ils ? Ils ne voient pas une unité invisible. Ils voient des chrétiens qui s'entendent, ou qui se séparent. »
+  **Après** : « Que voient-ils ? Des chrétiens qui s'entendent, ou qui se séparent. »
+- **Avant** : « Celui qui galope ainsi ne laisse à l'autre le temps de répondre à rien. »
+  **Après** : « Celui qui galope ainsi ne laisse pas à l'autre le temps de répondre. »

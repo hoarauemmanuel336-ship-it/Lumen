@@ -114,3 +114,8 @@ Initiation relue en entier, sources rouvertes : les huit réparations sont fond�
 - **Thessalonique (6)** : « Une émeute » laissait demander contre qui ; « contre lui » (Actes 17:5-10).
 - **Débat du XXe siècle (4)** : « présentée, d'après lui, comme » était lourd, et « lui » incertain ; tournure plus simple, même fait.
 - **Laissés tels quels** : Antioche (2), le sort de l'adversaire et son mot clé (5), l'annonce retirée (8), le corrigé d'Onésime. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Mais on a gardé et recopié ce billet : on n'aurait sans doute pas pris ce soin pour une demande refusée. »
+  **Après** : « Mais ce billet a été gardé et recopié, et l'on n'aurait sans doute pas pris ce soin pour une demande refusée. »

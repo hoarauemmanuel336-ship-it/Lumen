@@ -62,3 +62,48 @@ Initiation relue en entier, sources rouvertes. Les quatre réparations restent, 
 - **Fil 4, « trois règles »** : inchangé.
 
 Aucun fil réel oublié ; les fils légers laissés le restent à bon droit. Exercices, essentiel et mots clés s'accordent avec le texte réparé. Aucune décision à prendre.
+
+## Humaniser
+Texte entier relu, encadrés, exercices, corrigés, essentiel et bilan compris ; 21 passages retouchés. Aucun fait, verset ni nuance de doctrine touché.
+- Ligne 184. Avant : Cela change la façon de se corriger. Mani conseillait de fuir les choses, la viande, le vin, le corps.
+  Après : Pour se corriger, Mani conseillait de fuir les choses, la viande, le vin, le corps.
+- Ligne 217. Avant : Il ne s'agit donc pas de détester le travail ou l'approbation, mais de les remettre à leur place.
+  Après : Ils n'ont pas à détester le travail ou l'approbation : il leur suffit de les remettre à leur place.
+- Ligne 262. Avant : Ainsi les terres promises à Israël, que Fauste trouvait bien pauvres. C'étaient de vraies terres, et elles annonçaient aussi des biens qui ne passent pas. De même l'histoire de Noé.
+  Après : Ainsi les terres promises à Israël, que Fauste trouvait bien pauvres, étaient de vraies terres, et elles annonçaient aussi des biens qui ne passent pas. Il en va de même de l'histoire de Noé.
+- Ligne 326. Avant : On aurait tort de prendre les donatistes pour des gens légers. Écoutons-les.
+  Après : Les donatistes n'étaient pas des gens légers. Voici ce qu'ils disaient.
+- Ligne 376. Avant : Augustin a répondu non, et toute l'Église avec lui. Voici comment il raisonne.
+  Après : Augustin a répondu non, et toute l'Église avec lui.
+- Ligne 394. Avant : C'est ici qu'Augustin fait sa découverte la plus utile. Avoir une chose et en vivre, cela fait deux.
+  Après : Augustin répond qu'avoir une chose et en vivre, cela fait deux.
+- Ligne 397. Avant : Il ne faudrait pas croire que cela ne regarde que les donatistes.
+  Après : Cela ne regarde pas que les donatistes.
+- Ligne 530. Avant : Il a aussi approuvé des lois qui obligeaient les donatistes, sous peine d'amende, à rentrer dans l'Église catholique. C'est le même homme. Il faut raconter comment il en est arrivé là.
+  Après : Le même homme a approuvé des lois qui obligeaient les donatistes, sous peine d'amende, à rentrer dans l'Église catholique. Il faut raconter comment il en est arrivé là.
+- Ligne 680. Avant : Tout cela est vrai, et tout cela est bien un don de Dieu. Mais tout cela reste dehors,
+  Après : Tout cela est vrai, et c'est bien un don de Dieu. Mais tout cela reste dehors,
+- Ligne 1027. Avant : Il ne trouve pas le mot faux. Il le trouve trop petit.
+  Après : Il ne trouve pas le mot faux, il le trouve trop petit.
+- Ligne 1034. Avant : Aux croyants, Dieu ne donne pas seulement des biens. Il donne son amour, et cet amour est quelqu'un.
+  Après : Aux croyants, Dieu donne plus que des biens : il donne son amour, et cet amour est quelqu'un.
+- Ligne 1088. Avant : La charité, chez lui, n'est pas n'importe quel sentiment. C'est l'amour qui veut le bien de l'autre et qui vient de Dieu.
+  Après : La charité, chez lui, est l'amour qui veut le bien de l'autre et qui vient de Dieu.
+- Ligne 1091. Avant : Regardons cette charité. On y trouve trois termes : celui qui aime, celui qui est aimé, et l'amour qui les unit. Trois ! L'image
+  Après : On trouve dans cette charité trois termes : celui qui aime, celui qui est aimé, et l'amour qui les unit. L'image
+- Ligne 1108. Avant : Elle dit pourtant une chose qu'il a dite lui-même dans un sermon :
+  Après : Elle rejoint pourtant ce qu'il a dit lui-même dans un sermon :
+- Ligne 1226. Avant : Et il n'y en a, au fond, que deux.
+  Après : Et il n'y en a que deux.
+- Ligne 1300. Avant : et il a remarqué une chose surprenante. Aucun d'eux n'aime la guerre pour elle-même. Ils veulent tous la paix.
+  Après : et il a remarqué, chose surprenante, qu'aucun d'eux n'aime la guerre pour elle-même. Ils veulent tous la paix.
+- Ligne 1306. Avant : On ne fait pas la paix en faisant taire. On la fait en réparant.
+  Après : Pour faire la paix, il faut donc réparer l'injustice ; faire taire n'y suffit pas.
+- Ligne 1320. Avant : Il faut rendre à Augustin ce qui lui revient, et ne pas lui donner davantage. Il a vu que l'esclavage était contraire à ce que Dieu voulait. Il n'a pas vu qu'il fallait donc y mettre fin.
+  Après : Augustin a donc vu que l'esclavage était contraire à ce que Dieu voulait, et il n'a pas vu qu'il fallait y mettre fin.
+- Ligne 1474. Avant : Une image ne dit pas moins que le sens propre, elle le dit autrement.
+  Après : (phrase retirée, elle redisait « Elle garde toute sa force »)
+- Ligne 1629. Avant : On l'entend comme une permission. Puisque j'aime, tout m'est permis. Voyons d'où elle vient.
+  Après : On l'entend comme une permission : puisque j'aime, tout m'est permis.
+- Ligne 1630. Avant : C'est la semaine de Pâques. Augustin explique à son peuple une lettre de saint Jean
+  Après : Elle vient d'un sermon de la semaine de Pâques. Augustin y explique à son peuple une lettre de saint Jean

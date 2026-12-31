@@ -106,3 +106,58 @@ Les huit réparations relues dans leur leçon et contrôlées dans les cours et 
 - **8, les deux derniers travaux de Bède** : la phrase ajoutée arrêtait le récit au moment où il se presse de finir. Trois mots suffisent, « aujourd'hui perdus », comme pour l'histoire des Goths de Cassiodore.
 
 Aucun autre fil réel trouvé en suivant les annonces et les questions du début à la fin. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Texte entier passé : 13 endroits retouchés, sens inchangé.
+
+- **Introduction**
+  - Avant : Il avance dans l'ordre du temps. Les six
+  - Après : Le cours avance dans l'ordre du temps. Les six
+
+- **Leçon 4**
+  - Avant : Celui-ci le peut, parce qu'il est, lui, le même, Dieu et homme.
+  - Après : Celui-ci le peut, parce que c'est le même qui est Dieu et homme.
+
+- **Leçon 9**
+  - Avant : En attendant d'être consacré, il ne reste pas les bras croisés. Il appelle la ville à demander pardon à Dieu et à le prier.
+  - Après : En attendant d'être consacré, il appelle la ville à demander pardon à Dieu et à le prier.
+
+- **Leçon 11**
+  - Avant : Quelques mois après son élection, Grégoire écrit à la sœur de l'empereur. Il ne lui parle pas de politique. Il lui dit qu'il a perdu les joies profondes de son repos, qu'il est ballotté par les affaires comme par une tempête.
+  - Après : Quelques mois après son élection, Grégoire écrit à la sœur de l'empereur. Il lui confie qu'il a perdu les joies profondes de son repos, qu'il est ballotté par les affaires comme par une tempête.
+
+- **Leçon 13**
+  - Avant : Grégoire ajoute une condition, qu'il ne faut pas oublier. Cette purification ne remplace pas une vie bonne. Elle ne profite qu'à celui
+  - Après : Grégoire y met une condition. Cette purification ne remplace pas une vie bonne, et elle ne profite qu'à celui
+
+- **Leçon 14**
+  - Avant : L'Église elle-même fait le tri. Essayons avec elle.
+  - Après : L'Église elle-même fait le tri.
+
+- **Leçon 17**
+  - Avant : Le clerc qui apprend cela n'a pas seulement appris un mot. Il a appris qui il est, un être tiré de la terre, à qui Dieu a donné la vie.
+  - Après : Le clerc qui apprend d'où vient ce mot apprend aussi qui il est, un être tiré de la terre, à qui Dieu a donné la vie.
+
+- **Leçon 17**
+  - Avant : L'ordre dit une pensée : tout part
+  - Après : Cet ordre a un sens : tout part
+
+- **Leçon 18**
+  - Avant : Isidore n'a pas écrit seulement pour les savants. Il a pensé au jeune prêtre
+  - Après : Isidore a écrit pour les savants, et il a pensé aussi au jeune prêtre
+
+- **Leçon 20**
+  - Avant : On pourrait trouver le sujet bien technique pour un moine. Mais il connaissait l'histoire de son pays
+  - Après : Le sujet paraît bien technique pour un moine. Mais Bède connaissait l'histoire de son pays
+
+- **Leçon 20**
+  - Avant : Il ne pensait pas changer le monde. Il numérotait les lignes d'un tableau, et pendant
+  - Après : Il ne faisait que numéroter les lignes d'un tableau, et pendant
+
+- **Leçon 20**
+  - Avant : Il dit autre chose. En comptant à partir du Christ
+  - Après : Mais en comptant à partir du Christ
+
+- **Leçon 21**
+  - Avant : Il pourrait chercher à briller. Il n'en a pas envie, et il a une raison.
+  - Après : Il ne cherche pas à briller, et il a une raison.

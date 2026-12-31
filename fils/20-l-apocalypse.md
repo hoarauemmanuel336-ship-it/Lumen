@@ -138,3 +138,12 @@ Chaque ajout a été contrôlé dans la Chérubin et les cours 20/06 et 20/07. E
 - **6. La seconde mort** : le rappel coupait la définition de l'enfer ; il suit maintenant le verset, et la phrase sur l'enfer retrouve sa forme d'origine.
 - **8. Le cavalier** : « ses noms » était ambigu ; « les noms de celui-ci ».
 - **7, 9, 10 et 11** : gardés tels quels.
+
+## Humaniser
+Changements passés par la skill ; 3 phrases retouchées.
+- **Avant** : « Pour ses premiers lecteurs, elle avait un nom. »
+  **Après** : « Pour les premiers lecteurs du livre, elle avait un nom. »
+- **Avant** : « Une tradition ancienne ajoute qu'à la mort »
+  **Après** : « Une tradition ancienne rapporte qu'à la mort »
+- **Avant** : « Les deux fois, Dieu dit ce qu'il fait »
+  **Après** : « Dans les deux cas, Dieu dit ce qu'il fait »

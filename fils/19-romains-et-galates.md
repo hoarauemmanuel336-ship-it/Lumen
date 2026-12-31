@@ -119,3 +119,8 @@ Les neuf réparations tiennent, et leurs sources ont été rouvertes (cours et C
 - **Fils 2, 4, 5 et 6** : gardés tels quels. Le bélier répond à une vraie question du récit (« où est l'agneau ? »), et la phrase forte sur la foi d'Abraham reste à la fin.
 
 Les vingt leçons et le bilan ont été relus en suivant leurs annonces : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés restent d'accord avec le texte. Rien à décider.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « pour des péchés déjà pardonnés), et le concile de Trente les réprimera. Luther fut »
+  **Après** : « pour des péchés déjà pardonnés). Le concile de Trente réprimera ces abus. Luther fut »

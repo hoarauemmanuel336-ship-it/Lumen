@@ -129,3 +129,68 @@ Initiation relue en entier par un agent qui n'a pas écrit. Les faits et les ver
 - **2 et 7** : gardés tels quels.
 
 Accord vérifié avec les exercices, les corrigés, l'essentiel et les mots clés : rien à changer. Skill humaniser passée sur les phrases ajoutées ou changées. Décision d'Emmanuel : aucune.
+
+## Humaniser
+
+Texte entier passé par la skill humaniser : 20 retouches. Le sens, les faits, les versets et les fils n'ont pas bougé.
+
+- **Leçon 4**
+  - **Avant** : « Le troisième critère porte un nom savant, l'analogie de la foi. L'idée est simple. Ce que croit l'Église se tient, comme les pierres d'une voûte : chacune porte les autres. »
+  - **Après** : « Le troisième critère porte un nom savant, l'analogie de la foi, pour une idée simple. Ce que croit l'Église se tient, comme les pierres d'une voûte : chacune porte les autres. »
+- **Leçon 4**
+  - **Avant** : « Aucun de ces indices, pris seul, ne ferait tout. Ils vont dans le même sens, »
+  - **Après** : « Aucun de ces indices ne suffirait, pris seul. Ils vont dans le même sens, »
+- **Leçon 5**
+  - **Avant** : « fait <i>mûrir</i> le jugement de l'Église. Le mot est bien choisi : un fruit a besoin de temps, et personne ne l'obtient en tirant dessus. »
+  - **Après** : « fait <i>mûrir</i> le jugement de l'Église. Un fruit a besoin de temps, et personne ne l'obtient en tirant dessus. »
+- **Leçon 7**
+  - **Avant** : « La question s'est retournée. Il ne s'agit plus de tracer la limite de mes obligations. Il s'agit de m'approcher de celui qui a besoin de moi, quel qu'il soit. »
+  - **Après** : « La question s'est retournée : au lieu de tracer la limite de mes obligations, je dois m'approcher de celui qui a besoin de moi, quel qu'il soit. »
+- **Leçon 11**
+  - **Avant** : « Le calcul, lui, n'a d'autre appui que l'habileté de celui qui compte. Il est ingénieux, il a pu plaire. Rien dans la Bible ne le fonde. »
+  - **Après** : « Le calcul, lui, n'a d'autre appui que l'habileté de celui qui compte. Il est ingénieux, il a pu plaire, et rien dans la Bible ne le fonde. »
+- **Leçon 13**
+  - **Avant** : « Cette phrase est la clé de l'histoire. Dieu n'a pas voulu le crime des frères. Il en a fait sortir le salut de ceux-là mêmes qui l'avaient commis. »
+  - **Après** : « Cette phrase éclaire toute l'histoire. Dieu n'a pas voulu le crime des frères, mais il en a fait sortir le salut de ceux-là mêmes qui l'avaient commis. »
+- **Leçon 16**
+  - **Avant** : « Ce coffre était donc plus qu'un coffre. Il était le lieu de la présence de Dieu au milieu de son peuple. »
+  - **Après** : « Ce coffre était donc le lieu de la présence de Dieu au milieu de son peuple. »
+- **Leçon 16**
+  - **Avant** : « La ville de David annonce donc deux choses qui n'en font qu'une. Elle annonce l'Église d'aujourd'hui, où Dieu habite et rassemble des gens de toutes les nations. Elle annonce la cité du ciel, où il habitera avec eux pour toujours. »
+  - **Après** : « La ville de David annonce donc l'Église d'aujourd'hui, où Dieu habite et rassemble des gens de toutes les nations, et la cité du ciel, où il habitera avec eux pour toujours. »
+- **Leçon 17**
+  - **Avant** : « Un petit exemple. Saint Paul met en garde un disciple contre des hommes qui combattent la vérité, »
+  - **Après** : « Saint Paul, par exemple, met en garde un disciple contre des hommes qui combattent la vérité, »
+- **Leçon 18**
+  - **Avant** : « Au fond, les deux affirment la même chose : »
+  - **Après** : « Les deux affirment pourtant la même chose : »
+- **Leçon 19**
+  - **Avant** : « Regardez dans quel ordre viennent les choses. Dieu n'a pas proposé »
+  - **Après** : « Regardez bien cet ordre. Dieu n'a pas proposé »
+- **Leçon 20**
+  - **Avant** : « Mesurez ce que cela signifie. Pendant des pages, la Bible rapporte des discours pieux, »
+  - **Après** : « Pendant des pages, la Bible rapporte donc des discours pieux, »
+- **Leçon 21**
+  - **Avant** : « Un dernier trait est à connaître. Le prophète voit parfois d'un même regard »
+  - **Après** : « Le prophète, enfin, voit parfois d'un même regard »
+- **Leçon 22**
+  - **Avant** : « Le concordiste et l'incroyant qui se moque font au fond la même erreur : »
+  - **Après** : « Le concordiste et l'incroyant qui se moque font la même erreur : »
+- **Leçon 23**
+  - **Avant** : « L'enseignement est clair. Dieu n'a pas besoin des plus forts, »
+  - **Après** : « Dieu n'a pas besoin des plus forts, »
+- **Leçon 27**
+  - **Avant** : « Il y a une chose rassurante à savoir tout de suite. Presque toutes les différences sont minuscules : »
+  - **Après** : « Presque toutes les différences, heureusement, sont minuscules : »
+- **Leçon 27**
+  - **Avant** : « Le chemin que remonte l'exégète n'est donc pas perdu. Voyez ce qu'il peut offrir. Israël a reçu »
+  - **Après** : « Le chemin que remonte l'exégète n'est donc pas perdu pour la prière. Israël a reçu »
+- **Leçon 34**
+  - **Avant** : « Cette ouverture est vraiment neuve, et il ne faut pas le diminuer. »
+  - **Après** : « Cette ouverture est vraiment neuve, et il ne faut pas la minimiser. »
+- **Leçon 38**
+  - **Avant** : « la défend mal. La vérité lui suffit. »
+  - **Après** : « la défend mal : la vérité suffit. »
+- **Leçon 39**
+  - **Avant** : « Jérôme ne lance pas une formule, il raisonne en deux pas. »
+  - **Après** : « Jérôme y arrive par un raisonnement en deux pas. »

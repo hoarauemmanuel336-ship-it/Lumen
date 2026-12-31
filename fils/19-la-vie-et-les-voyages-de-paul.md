@@ -64,3 +64,46 @@ Les quatre réparations tiennent, deux sont reprises (les « après » ci-dessus
 - **Fil 3, Silas** : gardé tel quel. Contrôlé dans Actes 18:5 et `cours/19/11.txt` ; accordé avec la leçon 14, où Timothée seul rapporte les nouvelles et où Silvain signe la lettre.
 
 L'initiation relue en entier sur ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Rien à décider.
+
+## Humaniser
+
+Texte entier passé par la skill ; 19 retouches.
+
+- **Avant** : « Pour Saul, la chose est donc claire. Dieu lui-même a rejeté ce Jésus. »
+  **Après** : « Pour Saul, la chose est donc claire : Dieu lui-même a rejeté ce Jésus. »
+- **Avant** : « Voyez ce qui s'écroule en un instant. Saul raisonnait ainsi : cet homme est mort maudit, donc Dieu l'a rejeté. »
+  **Après** : « En un instant, tout un raisonnement s'écroule. Cet homme est mort maudit, se disait Saul, donc Dieu l'a rejeté. »
+- **Avant** : « Il faut mesurer la nouveauté. Un païen adore les dieux de sa cité. »
+  **Après** : « La nouveauté est grande. Un païen adore les dieux de sa cité. »
+- **Avant** : « Il ne vient pas l'écouter. Il veut lui offrir un sacrifice, parce qu'il le prend pour un dieu. »
+  **Après** : « Il veut lui offrir un sacrifice, parce qu'il le prend pour un dieu. »
+- **Avant** : « la porte de la foi}. La porte est ouverte. Reste à savoir »
+  **Après** : « la porte de la foi}. Reste à savoir »
+- **Avant** : « Et ces repas ne sont pas de simples dîners, car c'est là que l'on célèbre l'Eucharistie, le repas où »
+  **Après** : « Or c'est aussi à cette table que l'on célèbre l'Eucharistie, le repas où »
+- **Avant** : « À partir de cette phrase, le récit change discrètement. Il disait « ils », il dit maintenant « nous ». »
+  **Après** : « À partir de cette phrase, le récit, qui disait « ils », dit maintenant « nous ». »
+- **Avant** : « Il fait des projets, il essaie, il interprète une vision avec ses compagnons, il se défend quand il le faut. Quand une porte se ferme, il en cherche une autre. »
+  **Après** : « Il fait des projets, il essaie, il cherche une autre route quand la première se ferme, il interprète une vision avec ses compagnons et se défend quand il le faut. »
+- **Avant** : « folie pour les païens}. Écoutez la phrase avec les oreilles des deux publics. »
+  **Après** : « folie pour les païens}. »
+- **Avant** : « Il adapte le chemin par lequel il y conduit. Il ne retranche rien de ce qu'il est venu dire. »
+  **Après** : « Il adapte le chemin par lequel il y conduit, sans rien retrancher de ce qu'il est venu dire. »
+- **Avant** : « Il disait vrai. Paul n'avait attaqué aucun sanctuaire. »
+  **Après** : « Il disait vrai : Paul n'avait attaqué aucun sanctuaire. »
+- **Avant** : « Le Seigneur ne lui enlève pas son épreuve. Il lui promet d'être là, avec sa force, dans cette épreuve même. »
+  **Après** : « Le Seigneur lui promet d'être là, avec sa force, dans l'épreuve même qu'il ne lui enlève pas. »
+- **Avant** : « Ces hommes vivent en Italie, en Syrie, en Grèce. Ils ne se sont pas tous copiés les uns les autres. »
+  **Après** : « Ces hommes vivent en Italie, en Syrie, en Grèce, et ils ne se sont pas tous copiés les uns les autres. »
+- **Avant** : « d'une tradition constante et unanime. Ce n'est pas un récit de la Bible. C'est un souvenir ancien, gardé par des témoins différents, et l'on n'a pas de raison sérieuse d'en douter. »
+  **Après** : « d'une tradition constante et unanime : un souvenir ancien, gardé en dehors de la Bible par des témoins différents, et dont on n'a pas de raison sérieuse de douter. »
+- **Avant** : « Or Paul était citoyen. Son titre l'a suivi jusqu'à la fin. »
+  **Après** : « Or Paul était citoyen, et son titre l'a suivi jusqu'à la fin. »
+- **Avant** : « Paul a comparu devant lui vers la fin d'un séjour d'un an et demi. Paul était donc à Corinthe vers 50-51. »
+  **Après** : « Paul, qui a comparu devant lui vers la fin d'un séjour d'un an et demi, y était donc lui-même vers 50-51. »
+- **Avant** : « L'échelle est accrochée. On remonte »
+  **Après** : « L'échelle est accrochée : on remonte »
+- **Avant** : « Pourquoi ce « si » ? Parce que les savants discutent »
+  **Après** : « Ce « si » s'impose, car les savants discutent »
+- **Avant** : « posait en fait deux questions à la fois. Séparons-les. »
+  **Après** : « posait deux questions à la fois. »

@@ -71,3 +71,44 @@ Deux fils réels et trois fils légers réparés (un quatrième, la pierre de M�
 - **Faits contrôlés dans les sources** : `cours/24/01.txt` (381, plus d'un demi-siècle), `cours/21/09.txt` (Palais des sports, scandale, départ de pasteurs, institut de 1939 ; Élisée et les ourses ; lecture juive et lecture chrétienne).
 - **Annonces et questions des dix-sept leçons et du bilan suivies une à une** : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
 - Skill humaniser passée sur les phrases changées.
+
+## Humaniser
+
+Texte entier passé par la skill : 12 endroits retouchés, le reste laissé tel quel.
+
+- **Leçon 1, « Ce que racontaient les voisins », encadré**
+  - **Avant** : La Genèse partage donc cette image avec d'autres. Ce qu'elle dit avec elle lui est propre : il n'y a qu'un Dieu, et le monde, qui n'est pas divin, est bon tout entier.
+  - **Après** : La Genèse partage donc cette image avec d'autres, mais elle s'en sert pour dire une chose qui lui est propre : il n'y a qu'un Dieu, et le monde, qui n'est pas divin, est bon tout entier.
+- **Leçon 5, « Une image, ou quelqu'un ? »**
+  - **Avant** : La Sagesse est auprès de Dieu avant le monde. Elle sort de sa bouche comme une parole. Elle vient habiter chez les hommes.
+  - **Après** : La Sagesse est auprès de Dieu avant le monde, elle sort de sa bouche comme une parole, et elle vient habiter chez les hommes.
+- **Leçon 7, « Quelques semaines à Thessalonique »**
+  - **Avant** : qui discutait avec eux un livre à la main.
+  - **Après** : qui discutait avec eux, un livre à la main.
+- **Leçon 7, « Trois raisons de les croire »**
+  - **Avant** : Les Apôtres n'exposent pas une théorie. Ils racontent ce qu'ils ont vu et entendu, celui qu'ils ont touché de leurs mains.
+  - **Après** : Les Apôtres racontent ce qu'ils ont vu et entendu, celui qu'ils ont touché de leurs mains.
+- **Leçon 11, « Reçus, et non fabriqués »**
+  - **Avant** : Le concile Vatican I répond en 1870. Ces livres ne sont pas saints parce que l'Église les aurait approuvés après coup. Ils le sont parce que, écrits
+  - **Après** : Le concile Vatican I répond en 1870 que ces livres ne tiennent pas leur sainteté d'une telle approbation. Ils sont saints parce que, écrits
+- **Leçon 12, « L'agneau »**
+  - **Avant** : Voici ce qui s'est passé cette nuit-là. Le Pharaon avait refusé jusque-là de libérer ses esclaves.
+  - **Après** : Jusque-là, le Pharaon avait refusé de libérer ses esclaves.
+- **Leçon 12, « Le voile sur le visage de Moïse »**
+  - **Avant** : Il leur manquait celui dont ils parlaient.
+  - **Après** : Il leur manquait celui dont ces pages parlaient.
+- **Leçon 13, « Le serpent au bout d'une perche »**
+  - **Avant** : Dieu indique alors un remède étrange.
+  - **Après** : Dieu indique un remède étrange.
+- **Leçon 14, « Quatre clés pour lire »**
+  - **Avant** : On l'a cloué sur une croix. Il ne maudit pas ses ennemis. Il dit :
+  - **Après** : Cloué sur une croix, il ne maudit pas ses ennemis. Il dit :
+- **Leçon 17, « Deux lectures des mêmes livres »**
+  - **Avant** : Elle n'a pas l'autorité d'un enseignement du pape ou d'un concile. Elle y dit que la lecture juive
+  - **Après** : Cette étude, qui n'a pas l'autorité d'un enseignement du pape ou d'un concile, dit que la lecture juive
+- **Leçon 17, « Trois mots pour une seule Écriture »**
+  - **Avant** : comme l'enfant et l'adulte sont le même, et ne sont pas pareils.
+  - **Après** : comme l'enfant et l'adulte sont la même personne sans être pareils.
+- **Leçon 17, « Trois mots pour une seule Écriture »**
+  - **Avant** : Au premier jour, Dieu avait parlé, et la lumière fut. Du premier au dernier mot, la même Parole conduit la même histoire.
+  - **Après** : La Parole qui, au premier jour, a fait naître la lumière conduit l'histoire jusqu'à ce jour-là.

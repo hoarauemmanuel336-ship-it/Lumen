@@ -107,3 +107,10 @@ Chaque fait ajouté a été relu dans la Chérubin et dans les cours cités. Les
 - Fils 8, Élisabeth : trouvé à la relecture et réparé.
 - Fils 1, 3 et 7 : gardés tels quels.
 - Exercices, corrigés, essentiel et mots clés : rien à changer.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « Un ange, raconte Matthieu, a appris à Joseph que l'enfant de Marie vient de l'Esprit Saint, et il l'a prise chez lui. Elle l'accompagne, enceinte. »
+  **Après** : « Joseph a pris Marie chez lui, raconte Matthieu, quand un ange lui a appris que son enfant venait de l'Esprit Saint. Elle l'accompagne, enceinte. »
+- **Avant** : « Un membre du grand conseil, Joseph, de la ville d'Arimathie, n'avait pas approuvé la condamnation. Cet homme riche va demander »
+  **Après** : « Un membre du grand conseil, Joseph, un homme riche de la ville d'Arimathie, n'avait pas approuvé la condamnation. Il va demander »
