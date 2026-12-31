@@ -6,3 +6,7 @@
 - 17-jeremie-les-lamentations-et-baruch, leçon 12 : le silence voulu sur ce que la faim a fait faire aux mères pendant le siège (Lamentations 4:10) ; une phrase est proposée dans son compte rendu, rien n'est changé.
 - 21-la-parole-et-l-unite, leçon 14 : même changement de question d'ouverture (« Dieu a-t-il pu ordonner un massacre ? » → « Comment lire une page où Dieu ordonne un massacre ? »), à signaler.
 - 17-jeremie, leçon 12 : le relecteur conseille de dire la chose, le texte annonçant « le pire » sans dire quoi.
+- 32-des-lumieres-a-vatican-i, leçon 3 (fil réel encore ouvert) : comment Marc-Antoine Calas est mort ; aucun cours ne le dit ; phrase proposée dans le compte rendu d'après le ministère de la Justice. Ligne COURS : dates du Kulturkampf (32/10 et 32/07).
+- 33-vatican-ii-et-apres : annonce retirée (les démissions des évêques du Chili, 2018) ; le pape en a accepté trois le 11 juin 2018 (Vatican News), phrase prête.
+- 33-de-leon-xiii-a-pie-xii : réhabilitation de Dreyfus et issue de la guerre d'Espagne absentes des cours (facultatif).
+- 26-la-vie-les-confessions : résultat de l'enquête d'Augustin sur ses clercs, à vérifier dans le Sermon 356 (facultatif).
