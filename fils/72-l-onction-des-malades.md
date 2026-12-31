@@ -24,7 +24,7 @@ Un réel, trois légers, tous réparés ; quatre petits manques laissés. Texte 
 - **Avant** :
   > André fronce les sourcils : « Je ne vais pas mourir. » Le prêtre, venu prendre un café, lui répond que le sacrement ne suppose pas qu'il va mourir ; il suppose que sa maladie est sérieuse, et elle l'est. André demande quelques jours pour réfléchir. Puis il dit oui.
 - **Après** :
-  > André fronce les sourcils : « Je ne vais pas mourir. » C'est ce que Cécile redoutait. Le prêtre, venu prendre un café, répond à André que le sacrement ne suppose pas qu'il va mourir ; il suppose que sa maladie est sérieuse, et elle l'est. Le malade demande quelques jours pour réfléchir. Puis il dit oui.
+  > André fronce les sourcils : « Je ne vais pas mourir. » C'est ce que Cécile redoutait. Le prêtre, venu prendre un café, répond que le sacrement ne suppose pas qu'il va mourir ; il suppose que sa maladie est sérieuse, et elle l'est. André demande quelques jours pour réfléchir. Puis il dit oui.
 - **Source** : la leçon elle-même (famille imaginée, annoncée comme telle dans l'introduction).
 
 ### 3. La seconde onction d'André, et son retour de l'hôpital
@@ -33,7 +33,7 @@ Un réel, trois légers, tous réparés ; quatre petits manques laissés. Texte 
 - **Avant** (leçon 4) :
   > C'est ce qui arrive à André, et il peut être oint de nouveau. Aucun délai n'est fixé.
 - **Après** (leçon 4) :
-  > C'est ce qui arrive à André : Hélène rappelle le prêtre, et il est oint de nouveau. Aucun délai n'est fixé.
+  > C'est ce qui arrive à André. Hélène rappelle le prêtre, qui l'oint de nouveau. Aucun délai n'est fixé.
 - **Avant** (leçon 9) :
   > C'est l'hiver. André, l'ancien menuisier au cœur malade, ne quitte presque plus le lit que l'on a installé dans le salon.
 - **Après** (leçon 9) :
