@@ -1,6 +1,6 @@
 # 105-face-aux-temoins-de-jehovah : les fils laissés ouverts
 
-Lu en entier (26 leçons et le bilan). Deux fils réels et cinq légers, tous réparés. Contrôle passé (corps : 30 832 mots, puis environ 30 950).
+Lu en entier (26 leçons et le bilan). Deux fils réels et trois légers réparés (deux autres réparations légères ont été retirées à la relecture). Contrôle passé (corps : 30 832 mots, puis environ 30 950).
 
 ## Fils réels
 
@@ -15,7 +15,7 @@ Lu en entier (26 leçons et le bilan). Deux fils réels et cinq légers, tous r�
 - **Avant** (ligne 781) :
   > <li>Sur la liberté religieuse, le concile Vatican II ne parle pas comme les papes du XIXe siècle, et les théologiens discutent encore de l'accord entre ces textes.</li>
 - **Après** (ligne 781) :
-  > <li>Des papes du XIXe siècle ont condamné la liberté de conscience que l'on réclamait alors en disant que toutes les religions se valent. Le concile Vatican II, sans dire qu'elles se valent, enseigne que personne ne doit être contraint en matière de religion. Les théologiens discutent encore de l'accord entre ces textes.</li>
+  > <li>Des papes du XIXe siècle ont condamné la liberté de conscience que réclamaient ceux pour qui toutes les religions se valent. Le concile Vatican II ne dit pas qu'elles se valent, mais il enseigne que personne ne doit être contraint en matière de religion. Les théologiens discutent encore de l'accord entre ces textes.</li>
 - **Source** : cours 33/11, lignes 1021 et suivantes (les trois rédactions du n. 2267) ; cours 84/03, ligne 1150 (Grégoire XVI, Pie IX, Dignitatis humanae) ; cours 105/17, ligne 1003.
 
 ### 2. Les trois demandes de la commission australienne
@@ -37,7 +37,7 @@ Lu en entier (26 leçons et le bilan). Deux fils réels et cinq légers, tous r�
 - **Avant** (ligne 540) :
   > <p>Rutherford n'a pourtant pas renoncé tout de suite. En 1929 et 1930, il fait encore bâtir en Californie une maison destinée à Abraham, à Isaac, à Jacob et aux prophètes, pour le jour de leur retour. On l'appelle Beth-Sarim, « la maison des princes » en hébreu. C'est lui qui y passe ses hivers, jusqu'à sa mort. Elle est vendue en 1948.</p>
 - **Après** (ligne 540) :
-  > <p>Rutherford n'a pourtant pas renoncé tout de suite. En 1929 et 1930, il fait encore bâtir en Californie une maison destinée à Abraham, à Isaac, à Jacob et aux prophètes, pour le jour de leur retour. On l'appelle Beth-Sarim, « la maison des princes » en hébreu. C'est lui qui y passe ses hivers, jusqu'à sa mort. Elle est vendue en 1948, et en 1950 les Témoins cessent d'attendre ce retour avant la fin du monde présent.</p>
+  > <p>Rutherford n'a pourtant pas renoncé tout de suite. En 1929 et 1930, il fait encore bâtir en Californie une maison destinée à Abraham, à Isaac, à Jacob et aux prophètes, pour le jour de leur retour. On l'appelle Beth-Sarim, « la maison des princes » en hébreu. C'est lui qui y passe ses hivers, jusqu'à sa mort. Elle est vendue en 1948. Deux ans plus tard, les Témoins cessent d'attendre le retour d'Abraham avant la fin de ce monde.</p>
 - **Source** : cours 105/17, ligne 521 (abandon en 1950 du retour avant Armageddon).
 
 ### 4. Russell et l'année 1872
@@ -60,30 +60,22 @@ Lu en entier (26 leçons et le bilan). Deux fils réels et cinq légers, tous r�
   > <p>Cela s'est peut-être vu dès le premier siècle. À Thessalonique, certains chrétiens ne travaillaient plus. La lettre où Paul leur en parle met aussi en garde ceux qui croyaient le jour du Seigneur déjà là, et l'on rapproche souvent les deux faits. Il ne leur fait pas un cours sur les dates. Il leur demande {2 Thessaloniciens 3:12|qu’ils travaillent dans le calme et mangent le pain qu’ils auront gagné}.</p>
 - **Source** : 2 Thessaloniciens 2:2 et 3:12, déjà cités par l'initiation.
 
-### 6. Les lacunes des tablettes
-- **Où** : leçon 10, « 607, la première pierre ».
-- **Ce que le lecteur attend** : les Témoins avancent des lacunes et des anomalies dans les tablettes ; la réponse ne les nommait plus.
-- **Gêne** : légère.
-- **Avant** (ligne 702) :
-  > <p>La Bible ne dit pas non plus 539. Les Témoins, eux, tiennent cette date pour sûre, puisque leur calcul en part. Où l'ont-ils prise ? Dans les tablettes de Babylone. Or ce sont les mêmes tablettes qui, en remontant de roi en roi à partir de 539, conduisent à 587 ou 586. On ne peut pas les croire pour la première date et les refuser pour la seconde.</p>
-- **Après** (ligne 702) :
-  > <p>La Bible ne dit pas non plus 539. Les Témoins, eux, tiennent cette date pour sûre, puisque leur calcul en part. Où l'ont-ils prise ? Dans les tablettes de Babylone. Or ce sont les mêmes tablettes qui, en remontant de roi en roi à partir de 539, conduisent à 587 ou 586. On ne peut pas les croire pour la première date et, pour la seconde, les refuser à cause de leurs lacunes.</p>
-- **Source** : cours 105/17, ligne 884.
-
-### 7. Ce qui arrive à Ananie
-- **Où** : leçon 21, « L'Esprit Saint est-il quelqu'un ? ».
-- **Ce que le lecteur attend** : l'histoire est annoncée comme « plus grave », puis elle s'arrête sur la parole de Pierre.
-- **Gêne** : légère.
-- **Avant** (ligne 1525) :
-  > <p>Un ange aussi est quelqu'un, et il n'est pas Dieu. L'Esprit serait-il un ange ? Retournons auprès d'Ananie. Pierre vient de lui reprocher d'avoir menti à l'Esprit Saint. Il termine ainsi : {Actes 5:4|Ce n’est pas à des hommes que tu as menti, mais à Dieu.} Les deux phrases parlent du même mensonge. Celui à qui Ananie a menti, l'Esprit Saint, est Dieu.</p>
-- **Après** (ligne 1525) :
-  > <p>Un ange aussi est quelqu'un, et il n'est pas Dieu. L'Esprit serait-il un ange ? Retournons auprès d'Ananie. Pierre vient de lui reprocher d'avoir menti à l'Esprit Saint. Il termine ainsi : {Actes 5:4|Ce n’est pas à des hommes que tu as menti, mais à Dieu.} Les deux phrases parlent du même mensonge. Celui à qui Ananie a menti, l'Esprit Saint, est Dieu. En entendant Pierre, Ananie tombe mort ; le livre n'explique pas cette mort, il dit seulement la grande crainte de ceux qui l'apprennent.</p>
-- **Source** : Actes 5:5 (Chérubin).
-
 ## Fils légers laissés
 - Leçon 10 : « les historiens anciens ont écrit longtemps après les faits » reste sans réponse propre. Les tablettes, écrites sur le moment, y répondent déjà deux paragraphes plus haut.
 - Leçon 14 : rien ne dit ce que les Témoins ont fait des deux autres demandes (associer des femmes, ne plus faire éviter les victimes). Les cours n'en disent rien.
 - Leçon 18 : Abraham « a vu » le jour de Jésus, sans que l'on dise comment. L'évangile ne l'explique pas, et la leçon porte sur la phrase suivante.
 
+- Leçon 10 : les lacunes des tablettes, avancées par les Témoins. Le texte dit déjà que les reçus couvrent les règnes « sans trou », et que l'on ne peut pas croire les tablettes pour 539 et les refuser pour 587.
+- Leçon 21 : la mort d'Ananie. Le récit sert à montrer que l'on ment à quelqu'un, et que ce quelqu'un est Dieu ; il a rempli son rôle.
+
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Initiation relue en entier, faits contrôlés dans les cours 105/17, 33/11 et 84/03.
+- **Leçon 11, liberté religieuse** : corrigé. « que l'on réclamait alors en disant que toutes les religions se valent » pouvait se lire comme si les papes disaient cela. On dit maintenant : « que réclamaient ceux pour qui toutes les religions se valent ».
+- **Leçon 8, Beth-Sarim** : la suite passe dans une phrase à part, avec le nom d'Abraham, au lieu de « ce retour » accroché à la vente de la maison.
+- **Leçon 10, lacunes des tablettes** : réparation retirée. Elle laissait entendre que l'on accordait ces lacunes, alors que le texte dit plus haut que les reçus se suivent sans trou, et elle cassait la phrase forte qui ferme le paragraphe. Texte d'origine rendu.
+- **Leçon 21, mort d'Ananie** : réparation retirée. C'était un épilogue, il ouvrait une autre question (pourquoi cette mort ?) et il affaiblissait « l'Esprit Saint, est Dieu », qui doit fermer le paragraphe. Texte d'origine rendu.
+- **Leçons 9 (1872, la lettre de Paul), 11 (peine de mort) et 14 (la règle maintenue)** : exactes et utiles, gardées telles quelles.
+- Aucun fil réel oublié. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
