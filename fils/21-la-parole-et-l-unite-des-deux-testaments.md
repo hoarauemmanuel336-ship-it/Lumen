@@ -1,6 +1,6 @@
 # Fils laissés ouverts : 21, La Parole et l'unité des deux Testaments
 
-Deux fils réels et quatre fils légers, tous réparés. Quelques fils légers laissés.
+Deux fils réels et trois fils légers réparés (un quatrième, la pierre de Mésha, rendu à son texte d'origine à la relecture). Quelques fils légers laissés.
 
 ## 1. La question d'ouverture sur Jéricho (gêne réelle, réparé)
 
@@ -15,9 +15,9 @@ Deux fils réels et quatre fils légers, tous réparés. Quelques fils légers l
 - **Où** : leçon 9, « Marcion et ses deux dieux », encadré de la partie « Reprenons ses preuves » ; renoué dans la leçon 14, partie « Les murs de Jéricho ».
 - **Ce que le lecteur attend** : Marcion cite deux scènes très dures : le feu sur les soldats, les quarante-deux garçons déchirés. La partie « Reprenons ses preuves » reprend les colonnes, l'amour de l'ennemi, Adam et Isaïe, et ne revient jamais sur ces deux histoires. Le lecteur les garde sur le cœur. Elles sont maintenant reconnues comme des pages dures, puis rangées, dans la leçon 14, parmi celles que les quatre clés aident à lire.
 - **Avant** (leçon 9) : Répondre à Marcion n'oblige pas à prétendre que l'Ancien Testament n'a pas de pages dures. Il en a, et l'Église en parle franchement. Elle refuse seulement d'en tirer deux dieux.
-- **Après** (leçon 9) : Répondre à Marcion n'oblige pas à prétendre que l'Ancien Testament n'a pas de pages dures. Il en a, les histoires d'Élie et d'Élisée en font partie, et l'Église en parle franchement. Elle refuse seulement d'en tirer deux dieux.
+- **Après** (leçon 9) : Répondre à Marcion n'oblige pas à prétendre que l'Ancien Testament n'a pas de pages dures. Il en a, comme ces histoires d'Élie et d'Élisée, et l'Église en parle franchement. Elle refuse seulement d'en tirer deux dieux.
 - **Avant** (leçon 14) : Cette page n'est pas la seule à troubler. La nuit où Israël quitte l'Égypte, les premiers-nés du pays meurent. Des psaumes appellent le malheur sur l'ennemi. Des héros mentent, trompent, prennent plusieurs femmes. Des lois punissent de mort de nombreuses fautes, ou règlent l'esclavage sans l'abolir. Dieu lui-même y paraît parfois jaloux, en colère ou pris de regret.
-- **Après** (leçon 14) : Cette page n'est pas la seule à troubler. Il y a le feu d'Élie et les ourses d'Élisée, que Marcion citait déjà. La nuit où Israël quitte l'Égypte, les premiers-nés du pays meurent. Des psaumes appellent le malheur sur l'ennemi. Des héros mentent, trompent, prennent plusieurs femmes. Des lois punissent de mort de nombreuses fautes, ou règlent l'esclavage sans l'abolir. Dieu lui-même y paraît parfois jaloux, en colère ou pris de regret.
+- **Après** (leçon 14) : Cette page n'est pas la seule à troubler. Marcion citait déjà le feu d'Élie et les ourses d'Élisée. La nuit où Israël quitte l'Égypte, les premiers-nés du pays meurent. Des psaumes appellent le malheur sur l'ennemi. Des héros mentent, trompent, prennent plusieurs femmes. Des lois punissent de mort de nombreuses fautes, ou règlent l'esclavage sans l'abolir. Dieu lui-même y paraît parfois jaloux, en colère ou pris de regret.
 - **Source** : `cours/21/09.txt`, leçon sur les Antithèses : « il existe dans l'Ancien Testament des récits qui heurtent, et […] on ne doit pas les cacher » ; « les pages dures se lisent à la lumière de ce chemin » ; 2 Rois 2:23-24 (Chérubin).
 
 ## 3. La tempête d'Arius (gêne légère, réparé)
@@ -25,16 +25,13 @@ Deux fils réels et quatre fils légers, tous réparés. Quelques fils légers l
 - **Où** : leçon 5, « La Sagesse auprès de Dieu », partie « Une phrase et une tempête ».
 - **Ce que le lecteur attend** : On annonce une phrase « qui a mis l'Église en crise » et « une tempête ». Le récit saute de la dispute à la décision de 325, comme si tout s'était arrêté là.
 - **Avant** : Les catholiques le redisent à la messe, dans le Credo : « engendré, non pas créé, consubstantiel au Père ». Ce dernier mot veut dire « de même nature que lui ».
-- **Après** : La querelle dure encore plus d'un demi-siècle, jusqu'à ce qu'un nouveau concile, à Constantinople, confirme cette foi en 381. Les catholiques la redisent à la messe, dans le Credo : « engendré, non pas créé, consubstantiel au Père ». Ce dernier mot veut dire « de même nature que lui ».
+- **Après** : La querelle dure encore plus d'un demi-siècle, jusqu'au concile de Constantinople, qui confirme cette foi en 381. Les catholiques la redisent à la messe, dans le Credo : « engendré, non pas créé, consubstantiel au Père ». Ce dernier mot veut dire « de même nature que lui ».
 - **Source** : `cours/24/01.txt` : « la querelle dure encore plus d'un demi-siècle » ; « le concile de Constantinople, en 381, confirme cette condamnation et achève le Symbole ».
 
-## 4. La pierre de Mésha (gêne légère, réparé)
+## 4. La pierre de Mésha (gêne légère, laissé)
 
 - **Où** : leçon 14, partie « Quatre clés pour lire ».
-- **Ce que le lecteur attend** : Le roi de Moab grave qu'Israël a péri pour toujours. L'exemple sert à montrer une exagération, et rien ne dit que c'en était une.
-- **Avant** : On ne lit pas un poème comme une facture. Chaque texte a sa manière d'écrire, que l'on appelle son genre littéraire. Quand un supporter raconte que son équipe a « écrasé » l'autre, personne n'appelle les secours. Les récits de guerre de l'Orient ancien avaient, eux aussi, leur façon de parler. Le livre de Josué dit que celui-ci frappa tout le pays {Josué 10:40|sans laisser un survivant}. Tournez la page : le livre suivant, celui des Juges, montre que les habitants sont toujours là, dans beaucoup de villes, et qu'Israël vit au milieu d'eux. La Bible avertit donc elle-même que cette formule de victoire n'est pas un compte rendu exact. Les voisins d'Israël écrivaient de même. Au IXe siècle avant Jésus-Christ, un roi de Moab, Mésha, fait graver sur une pierre qu'Israël a péri pour toujours.
-- **Après** : On ne lit pas un poème comme une facture. Chaque texte a sa manière d'écrire, que l'on appelle son genre littéraire. Quand un supporter raconte que son équipe a « écrasé » l'autre, personne n'appelle les secours. Les récits de guerre de l'Orient ancien avaient, eux aussi, leur façon de parler. Le livre de Josué dit que celui-ci frappa tout le pays {Josué 10:40|sans laisser un survivant}. Tournez la page : le livre suivant, celui des Juges, montre que les habitants sont toujours là, dans beaucoup de villes, et qu'Israël vit au milieu d'eux. La Bible avertit donc elle-même que cette formule de victoire n'est pas un compte rendu exact. Les voisins d'Israël écrivaient de même. Au IXe siècle avant Jésus-Christ, un roi de Moab, Mésha, fait graver sur une pierre qu'Israël a péri pour toujours. Israël, pourtant, vivait encore.
-- **Source** : `cours/21/09.txt` (« la même emphase en sens inverse ») ; `cours/13/01.txt` (la stèle, vers 840, puis les inscriptions qui montrent ensuite Israël et Juda face à l'Assyrie).
+- La première réparation ajoutait « Israël, pourtant, vivait encore. » après « qu'Israël a péri pour toujours ». Ajout retiré à la relecture : voir plus bas. Le texte est celui de la version en ligne.
 
 ## 5. Le discours du Palais des sports (gêne légère, réparé)
 
@@ -49,7 +46,7 @@ Deux fils réels et quatre fils légers, tous réparés. Quelques fils légers l
 - **Où** : leçon 17, « L'olivier et ses branches », partie « Deux lectures des mêmes livres ».
 - **Ce que le lecteur attend** : L'image montre deux personnes. On dit à qui ressemble la première, jamais à qui ressemble la seconde.
 - **Avant** : Imaginez deux personnes sur un chemin de montagne. L'une est arrivée au sommet et se retourne : elle voit d'un coup d'œil où menait chaque virage. L'autre marche encore, et elle connaît chaque pierre. Le chrétien ressemble à la première. Il lit l'Ancien Testament à partir du Christ, et il y reconnaît une direction qu'on ne pouvait pas voir aussi clairement avant sa venue.
-- **Après** : Imaginez deux personnes sur un chemin de montagne. L'une est arrivée au sommet et se retourne : elle voit d'un coup d'œil où menait chaque virage. L'autre marche encore, et elle connaît chaque pierre. Le lecteur juif ressemble à la seconde, et le chrétien à la première. Il lit l'Ancien Testament à partir du Christ, et il y reconnaît une direction qu'on ne pouvait pas voir aussi clairement avant sa venue.
+- **Après** : Imaginez deux personnes sur un chemin de montagne. L'une est arrivée au sommet et se retourne : elle voit d'un coup d'œil où menait chaque virage. L'autre marche encore, et elle connaît chaque pierre. Le lecteur juif ressemble à la seconde. Le chrétien ressemble à la première : il lit l'Ancien Testament à partir du Christ, et il y reconnaît une direction qu'on ne pouvait pas voir aussi clairement avant sa venue.
 - **Source** : `cours/21/09.txt`, leçon sur le document de 2001 : le chrétien lit à partir de l'accomplissement ; la lecture juive « lit les textes sans la lumière de l'accomplissement », et les chrétiens peuvent en apprendre beaucoup.
 
 ## Fils légers laissés
@@ -63,3 +60,14 @@ Deux fils réels et quatre fils légers, tous réparés. Quelques fils légers l
 ## À signaler à Emmanuel
 
 - Leçon 14 : la question « Dieu a-t-il pu ordonner un massacre ? » est devenue « Comment lire une page où Dieu ordonne un massacre ? ». Ni la leçon ni les cours ne répondent par oui ou par non.
+
+## Relecture
+
+- **La pierre de Mésha (leçon 14)** : ajout retiré. Le paragraphe vient de dire que ces formules de victoire exagèrent, et tout le cours montre Israël vivant bien après le IXe siècle. « Israël a péri pour toujours » est la phrase forte de la fin : elle reprend sa place.
+- **Élie et Élisée (leçons 9 et 14)** : fil bien réel, gardé, dit plus court dans les deux leçons.
+- **La querelle d'Arius (leçon 5)** : gardé, car le titre de la partie annonce une tempête ; phrase raccourcie.
+- **Les deux marcheurs (leçon 17)** : gardé ; « Il lit » pouvait se rapporter au lecteur juif, la phrase est maintenant sans équivoque.
+- **Le Palais des sports (leçon 16)** et **la question de Jéricho (leçon 14)** : gardés tels quels. Le départ des pasteurs prépare la partie « Ceux qui ont dit non » ; l'exercice 3 et l'essentiel de la leçon 14 s'accordent avec la nouvelle question.
+- **Faits contrôlés dans les sources** : `cours/24/01.txt` (381, plus d'un demi-siècle), `cours/21/09.txt` (Palais des sports, scandale, départ de pasteurs, institut de 1939 ; Élisée et les ourses ; lecture juive et lecture chrétienne).
+- **Annonces et questions des dix-sept leçons et du bilan suivies une à une** : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+- Skill humaniser passée sur les phrases changées.
