@@ -50,7 +50,7 @@ Trois fils réels, cinq légers, tous réparés. Les lignes renvoient à `104-le
 - **Après** : « Quand il revient, il déclare : « Il n'y a ni hindou ni musulman. » Pour les sikhs, c'est à ce moment que Dieu l'a appelé. Il annonce un Dieu unique […] »
 - **Source** : `cours/104/07.txt` (« Les sikhs y voient le moment où Dieu l'a appelé »).
 
-## 7. Que fait la femme du puits ? (leçon 25, l. 1611)
+## 7. Jésus dit-il qui il est à la femme du puits ? (leçon 25, l. 1611)
 
 - **Ce que le lecteur attend** : comment Jésus lui dit qui il est, puisque le texte l'affirmait sans le montrer.
 - **Gêne** : légère.
