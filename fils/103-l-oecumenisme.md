@@ -73,3 +73,52 @@ Initiation relue en entier, sources rouvertes. Aucun autre fil réel trouvé ; e
 - **Newman (6)** : gardé tel quel.
 - **Döllinger (7)** : la suite passe avant la phrase qui nomme les vieux-catholiques, et celle-ci ferme de nouveau le paragraphe (cours 103/08, ligne 135).
 - **Chine (8)** : ajout retiré ; il ouvrait sur des communautés dont le texte n'avait pas parlé. La phrase d'origine est rétablie.
+
+## Humaniser
+Texte entier passé : 15 retouches.
+
+- **Leçon 1**
+  - **Avant** : « Relisez la phrase lentement, car elle dit aussi de quelle unité il s'agit. Son modèle est »
+  - **Après** : « La phrase dit aussi de quelle unité il s'agit. Son modèle est »
+- **Leçon 1**
+  - **Avant** : « Il reste une chose étrange. Dans le Credo, le résumé de la foi que les catholiques récitent à la messe, ils disent croire en l'Église « une ». »
+  - **Après** : « Dans le Credo, le résumé de la foi que les catholiques récitent à la messe, ils disent pourtant croire en l'Église « une ». »
+- **Leçon 4**
+  - **Avant** : « Parmi les vingt et un, il y avait des coptes et un homme venu d'ailleurs. On les a tués ensemble, et ils sont morts pour le même Christ. »
+  - **Après** : « Parmi les vingt et un, il y avait des coptes et un homme venu d'ailleurs. On les a tués ensemble, pour la même foi. »
+- **Leçon 5**
+  - **Avant** : « L'Église en a tiré une leçon qui vaut encore. L'unité ne se décrète pas : il faut que les évêques et le peuple chrétien y reconnaissent leur propre foi. Sans cela, elle reste sur le papier. »
+  - **Après** : « L'Église en a tiré une leçon qui vaut encore : une union signée reste sur le papier tant que les évêques et le peuple chrétien n'y reconnaissent pas leur propre foi. »
+- **Leçon 5, à retenir**
+  - **Avant** : « En 1965, on a effacé les excommunications : c'était guérir une mémoire, et non encore refaire l'unité. »
+  - **Après** : « En 1965, on a effacé les excommunications : ce geste guérissait une mémoire, et l'unité restait à refaire. »
+- **Leçon 6**
+  - **Avant** : « Cette nuit-là, Pierre dit en effet, par trois fois, qu'il ne le connaît pas. »
+  - **Après** : « Cette nuit-là, Pierre le renie en effet trois fois. »
+- **Leçon 7**
+  - **Avant** : « Les positions se sont rapprochées, et la question n'est pas close. »
+  - **Après** : « Les positions se sont rapprochées, sans que le débat soit clos. »
+- **Leçon 7**
+  - **Avant** : « Le Credo n'est pas le seul point discuté. Il y a aussi ce que l'on dit de Marie. Dans leur liturgie, »
+  - **Après** : « On discute aussi de ce qu'il faut croire de Marie. Dans leur liturgie, »
+- **Leçon 9**
+  - **Avant** : « Les théologiens catholiques eux-mêmes en discutent, et l'Église les laisse libres. Il y a là un mystère. Elle fixe seulement »
+  - **Après** : « Il y a là un mystère. Les théologiens catholiques eux-mêmes en discutent, et l'Église les laisse libres. Elle fixe seulement »
+- **Leçon 12**
+  - **Avant** : « Tous deux mêlent deux choses. »
+  - **Après** : « L'un et l'autre mêlent deux choses. »
+- **Leçon 15**
+  - **Avant** : « Est-ce que cela s'accorde avec la foi ? Est-ce que cela rend meilleur, plus humble, plus attentif aux autres ? Est-ce que cela construit la communauté ? »
+  - **Après** : « On se demande si un tel don s'accorde avec la foi, s'il rend meilleur, plus humble, plus attentif aux autres, et s'il construit la communauté. »
+- **Leçon 15**
+  - **Avant** : « Son mari, qui buvait, cesse de boire. On ne lui a pas exposé une autre doctrine : on lui a ouvert une porte. »
+  - **Après** : « Son mari, qui buvait, cesse de boire. »
+- **Leçon 18**
+  - **Avant** : « Tout, ce jour-là, a un sens. Le 31 octobre est l'anniversaire des thèses de Luther. Augsbourg est la ville où les luthériens avaient lu leur confession de foi devant l'empereur, en 1530. Et la question du texte est celle qui avait tout déclenché : »
+  - **Après** : « Le 31 octobre est l'anniversaire des thèses de Luther, et Augsbourg la ville où les luthériens avaient lu leur confession de foi devant l'empereur, en 1530. La question du texte est celle qui avait tout déclenché : »
+- **Leçon 18**
+  - **Avant** : « Personne n'a retiré la moitié de sa foi. Chacun a reconnu la sienne dans des mots communs. »
+  - **Après** : « Chacun a reconnu sa foi entière dans des mots communs. »
+- **Leçon 21**
+  - **Avant** : « En attendant, elle prie avec eux, elle sert avec eux, elle parle avec eux. Et elle demande au Père »
+  - **Après** : « D'ici là, elle prie, elle sert et elle parle avec eux, et elle demande au Père »
