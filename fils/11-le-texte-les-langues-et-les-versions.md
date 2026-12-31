@@ -1,6 +1,6 @@
 # 11 · Le texte, les langues et les versions : les fils laissés ouverts
 
-Cinq réels, trois légers, tous réparés. Texte lu en entier. Sources : cours 11 et 17, et la Chérubin. Contrôle passé (corps : +1 %).
+Six réels et deux légers réparés. Texte lu en entier. Sources : cours 11 et 17, et la Chérubin. Contrôle passé (corps : +1 %).
 
 ## Fils réels
 
@@ -11,7 +11,7 @@ Cinq réels, trois légers, tous réparés. Texte lu en entier. Sources : cours 
 - **Avant** (ligne 30) :
   > <p>La « langue de Juda », c'est l'hébreu, que parle le peuple. L'araméen vient de Syrie. Il ressemble à l'hébreu comme l'italien ressemble à l'espagnol, et les Assyriens en ont fait la langue de leur administration. Ce jour-là, à Jérusalem, seuls les diplomates le comprennent.</p>
 - **Après** (ligne 30) :
-  > <p>La « langue de Juda », c'est l'hébreu, que parle le peuple. L'araméen vient de Syrie. Il ressemble à l'hébreu comme l'italien ressemble à l'espagnol, et les Assyriens en ont fait la langue de leur administration. Ce jour-là, à Jérusalem, seuls les diplomates le comprennent. L'officier refuse donc, et il crie plus fort, en hébreu. La ville ne se rend pas, et l'armée assyrienne finit par repartir.</p>
+  > <p>La « langue de Juda », c'est l'hébreu, que parle le peuple. L'araméen vient de Syrie. Il ressemble à l'hébreu comme l'italien ressemble à l'espagnol, et les Assyriens en ont fait la langue de leur administration. Ce jour-là, à Jérusalem, seuls les diplomates le comprennent. L'officier refuse et reprend en hébreu, d'une voix forte. La ville ne se rend pas, et l'armée assyrienne finit par repartir.</p>
 - **Source** : 2 Rois 18:27-28, 18:36, 19:36 ; cours 17/02, ligne 1412 (« la ville a été sauvée »).
 
 ### 2. L'autre version des moines du Sinaï
@@ -45,7 +45,7 @@ Cinq réels, trois légers, tous réparés. Texte lu en entier. Sources : cours 
 - **Avant** (ligne 1180) :
   > <p>Isaïe parlait pourtant à un roi effrayé, qui attendait un secours tout de suite. Beaucoup de spécialistes catholiques pensent donc que le signe visait aussi une naissance proche, dans la famille royale. La prophétie ne s'arrête pas là. Aucun enfant de cette famille n'a été réellement « Dieu avec nous », jusqu'à Jésus. C'est lui qui donne à ces mots leur sens plein, et l'Église lit ce verset avec saint Matthieu (<i>Catéchisme</i>, n. 497).</p>
 - **Après** (ligne 1180) :
-  > <p>Isaïe parlait pourtant à un roi effrayé, qui attendait un secours tout de suite. Il lui dit même que l'enfant ne saura pas encore choisir le bien quand le pays des deux rois sera abandonné. De fait, ils n'ont pas pu prendre Jérusalem, et l'Assyrie a bientôt ravagé leurs terres. Beaucoup de spécialistes catholiques pensent donc que le signe visait aussi une naissance proche, dans la famille royale. La prophétie ne s'arrête pas là. Aucun enfant de cette famille n'a été réellement « Dieu avec nous », jusqu'à Jésus. C'est lui qui donne à ces mots leur sens plein, et l'Église lit ce verset avec saint Matthieu (<i>Catéchisme</i>, n. 497).</p>
+  > <p>Isaïe parlait pourtant à un roi effrayé, qui attendait un secours tout de suite. Il lui annonçait même que le pays des deux rois serait abandonné avant que l'enfant sache choisir le bien. De fait, ils n'ont pas pu prendre Jérusalem, et l'Assyrie a bientôt ravagé leurs terres. Beaucoup de spécialistes catholiques pensent donc que le signe visait aussi une naissance proche, dans la famille royale. La prophétie ne s'arrête pas là. Aucun enfant de cette famille n'a été réellement « Dieu avec nous », jusqu'à Jésus. C'est lui qui donne à ces mots leur sens plein, et l'Église lit ce verset avec saint Matthieu (<i>Catéchisme</i>, n. 497).</p>
 - **Source** : Isaïe 7:1 et 7:16 ; 2 Rois 15:29, 16:5-9 ; cours 17/02, lignes 828, 856 et 861.
 
 ### 5. La rupture de Tatien avec l'Église
@@ -57,6 +57,16 @@ Cinq réels, trois légers, tous réparés. Texte lu en entier. Sources : cours 
 - **Après** (ligne 1248) :
   > <p>Supposons que quatre amis vous parlent d'un homme que vous n'avez pas connu. L'un raconte ses gestes, l'autre répète ses paroles, le troisième se souvient des pauvres qu'il aidait, le quatrième du jour de sa mort. Si vous mélangez les quatre récits, vous gagnez en ordre, et vous ne saurez plus ce que chacun avait vu. L'Église a reçu des Apôtres quatre témoignages, et elle croit que chacun est inspiré tel qu'il est, avec son ordre et son regard. Le livre de Tatien, lui, n'est pas inspiré. On reprochait aussi à son auteur d'avoir supprimé la liste des ancêtres de Jésus, qui le montre descendant de David. Et comme il s'était séparé de l'Église de Rome pour suivre une doctrine qui condamnait le mariage, ses choix étaient suspects.</p>
 - **Source** : cours 11/08, ligne 397 et partie « Pourquoi l'Église a gardé les quatre ».
+
+### 7. Le plus ancien livre de la famille de l'allemand
+- **Où** : leçon 18, « À chaque peuple sa Bible » (fil trouvé à la relecture).
+- **Ce que le lecteur attend** : l'ouverture annonce que le plus ancien livre d'une langue de la famille de l'allemand et de l'anglais est une Bible. La suite existe, c'est celle de Wulfila, mais rien ne disait que les Goths parlaient une de ces langues.
+- **Gêne** : réelle.
+- **Avant** (ligne 1253) :
+  > <p>Ailleurs, il fallait commencer plus tôt, car la langue ne s'écrivait pas. Au IVe siècle, l'évêque Wulfila vit chez les Goths, un peuple guerrier installé au nord du Danube. Il leur invente un alphabet, puis traduit la Bible. Un ancien rapporte qu'il laissa de côté les livres des Rois, pleins de batailles : les Goths aimaient déjà trop la guerre. Vers 405, en Arménie, le moine Mesrop crée des lettres pour son peuple. D'après son disciple, la première phrase qu'il écrivit avec elles fut le début du livre des Proverbes, qui dit à quoi sert ce livre : à connaître la sagesse.</p>
+- **Après** (ligne 1253) :
+  > <p>Ailleurs, il fallait commencer plus tôt, car la langue ne s'écrivait pas. Au IVe siècle, l'évêque Wulfila vit chez les Goths, un peuple guerrier installé au nord du Danube, qui parle une langue de la famille de l'allemand et de l'anglais. Il leur invente un alphabet, puis traduit la Bible. Un ancien rapporte qu'il laissa de côté les livres des Rois, pleins de batailles : les Goths aimaient déjà trop la guerre. Vers 405, en Arménie, le moine Mesrop crée des lettres pour son peuple. D'après son disciple, la première phrase qu'il écrivit avec elles fut le début du livre des Proverbes, qui dit à quoi sert ce livre : à connaître la sagesse.</p>
+- **Source** : cours 11/08, lignes 816 et 818.
 
 ## Fils légers, réparés
 
@@ -74,16 +84,6 @@ Cinq réels, trois légers, tous réparés. Texte lu en entier. Sources : cours 
   > <p>La synagogue a gardé l'habitude d'expliquer ainsi la lecture, et elle en a fait une règle. Un homme lit l'hébreu dans le rouleau, verset par verset. Un autre, debout à côté de lui, redit aussitôt le verset en araméen. Il parle de mémoire. On lui défend de lire sa traduction dans un livre.</p>
 - **Source** : Néhémie 8:9-12.
 
-### 7. L'Éthiopien et Philippe
-- **Où** : leçon 21, « L'Église a-t-elle interdit la Bible ? ».
-- **Ce que le lecteur attend** : ce que Philippe explique, et ce que devient le lecteur.
-- **Gêne** : légère.
-- **Avant** (ligne 1462) :
-  > <p>Une scène des Actes des Apôtres, le livre qui raconte les débuts de l'Église, montre ce dont un lecteur a besoin. Un haut fonctionnaire éthiopien rentre chez lui, assis sur son char, et lit à voix haute le prophète Isaïe. Un chrétien nommé Philippe l'entend et court le rejoindre : {Actes 8:30-31|“Comprends-tu ce que tu lis ?” L'autre répondit : “Comment le pourrais-je, si personne ne me guide ?”} Il invite Philippe à monter près de lui.</p>
-- **Après** (ligne 1462) :
-  > <p>Une scène des Actes des Apôtres, le livre qui raconte les débuts de l'Église, montre ce dont un lecteur a besoin. Un haut fonctionnaire éthiopien rentre chez lui, assis sur son char, et lit à voix haute le prophète Isaïe. Un chrétien nommé Philippe l'entend et court le rejoindre : {Actes 8:30-31|“Comprends-tu ce que tu lis ?” L'autre répondit : “Comment le pourrais-je, si personne ne me guide ?”} Il invite Philippe à monter près de lui. Philippe part de la page d'Isaïe pour lui annoncer Jésus, et l'homme se fait baptiser en chemin.</p>
-- **Source** : Actes 8:35-38 ; cours 11/03, ligne 338.
-
 ### 8. Sacy à la Bastille
 - **Où** : leçon 22, « Des Bibles rivales aux Bibles communes ».
 - **Ce que le lecteur attend** : s'il en est sorti.
@@ -100,6 +100,15 @@ Cinq réels, trois légers, tous réparés. Texte lu en entier. Sources : cours 
 - **Leçon 10, Paul qui n'est « encore jamais allé à Rome »** : c'est la raison de la lettre ; on suit la lettre, et non son auteur.
 - **Leçon 16, Paul à Thessalonique** : la scène montre quelle Bible on lisait à la synagogue ; l'accueil fait à Paul est une autre histoire.
 - **Leçon 19, Jérôme quitte Rome après la mort de Damase** : le texte n'en promet pas la raison.
+- **Leçon 21, l'Éthiopien et Philippe** : la scène montre qu'un lecteur a besoin d'un guide, et elle l'a dit quand Philippe monte sur le char ; l'image revient au paragraphe suivant. Ajout retiré à la relecture.
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Initiation relue en entier, chaque ajout contrôlé dans la Chérubin et dans les cours 11 et 17.
+- **Leçon 1, l'officier assyrien** : « il crie plus fort » n'est pas dans le texte ; 2 Rois 18:28 dit qu'il crie « d'une voix forte ». Avant : « L'officier refuse donc, et il crie plus fort, en hébreu. » Après : « L'officier refuse et reprend en hébreu, d'une voix forte. »
+- **Leçon 17, Achaz** : phrase remise dans l'ordre d'Isaïe 7:16, plus facile à suivre. Avant : « Il lui dit même que l'enfant ne saura pas encore choisir le bien quand le pays des deux rois sera abandonné. » Après : « Il lui annonçait même que le pays des deux rois serait abandonné avant que l'enfant sache choisir le bien. »
+- **Leçon 21, l'Éthiopien** : épilogue retiré (« Philippe part de la page d'Isaïe pour lui annoncer Jésus, et l'homme se fait baptiser en chemin. »). L'exemple avait rempli son rôle, et le paragraphe finit de nouveau sur « Il invite Philippe à monter près de lui. »
+- **Leçon 18, les Goths** : fil oublié, réparé (n° 7).
+- Les autres réparations tiennent et restent telles quelles. Les exercices, l'essentiel et les mots clés s'accordent avec le texte.
