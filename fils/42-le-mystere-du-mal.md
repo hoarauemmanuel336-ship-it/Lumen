@@ -86,3 +86,16 @@ Trois réels et cinq légers réparés. Sources : la Chérubin, les cours 42, 14
 ## À décider par Emmanuel
 
 Rien.
+
+## Relecture
+
+Chaque ajout a été contrôlé dans la Chérubin et dans les cours 42, 14 et 76. Les « avant / après » ci-dessus donnent le texte définitif.
+
+- **Habacuc** : phrase coupée en deux ; les trois propositions à la suite alourdissaient. « Dieu ne lui reproche pas sa plainte » mène mieux à la phrase forte qui ferme le paragraphe.
+- **L'enfer** : « dans un tel mal » devient « dans son crime », plus clair ; le mot « enfer » a sa propre phrase. La condition reste entière : l'obstination et le refus du pardon jusqu'à la mort, par choix.
+- **Caïn protégé** : l'ajout séparait « la chaîne s'arrête » de « Elle n'est jamais fatale », et obligeait à répéter « la chaîne ». Il passe après ces deux phrases, qui retrouvent leur suite. « Avait voulu l'arrêter » ne dit pas que la vengeance a cessé : la lignée de Caïn la reprendra.
+- **Lactance** : phrase raccourcie, qui répétait « un bien plus grand ». « Pour lui, ce bien était… » laisse la réponse à son auteur : le cours 42 dit qu'elle n'explique pas tous les maux, et la fin de la leçon le montre avec le nourrisson.
+- **Gardés tels quels** : l'ennemi de l'ivraie, les rêves de Joseph et les retrouvailles avec Jacob, l'offrande de Caïn. Les fils légers laissés le restent, pour les raisons données.
+- **Fil oublié** : aucun trouvé en suivant les annonces et les questions des douze leçons. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
+
+Rien à décider.
