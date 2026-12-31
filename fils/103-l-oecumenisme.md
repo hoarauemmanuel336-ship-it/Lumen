@@ -37,7 +37,7 @@ Deux réels et cinq légers réparés. Sources : cours 103 et 31 (`cours/103/*.t
 ### 5. Le reniement de Pierre
 - **Où** : leçon 6, « Ce que Jésus dit à Pierre ». Jésus sait que Pierre dira ne pas le connaître ; le texte passait à la résurrection, et les trois questions du lac restaient sans explication.
 - **Avant** : « Après la résurrection, au bord d'un lac, il lui demande trois fois s'il l'aime, et il lui confie enfin son troupeau »
-- **Après** : « Cette nuit-là, Pierre le dit en effet, par trois fois. Après la résurrection, au bord d'un lac, Jésus lui demande trois fois s'il l'aime, et il lui confie enfin son troupeau »
+- **Après** : « Cette nuit-là, Pierre dit en effet, par trois fois, qu'il ne le connaît pas. Après la résurrection, au bord d'un lac, Jésus lui demande trois fois s'il l'aime, et il lui confie enfin son troupeau »
 - **Source** : Luc 22:54-61 ; Jean 21:15-17.
 
 ### 6. Le religieux qui frappe à la porte de Newman
@@ -69,7 +69,7 @@ Initiation relue en entier, sources rouvertes. Aucun autre fil réel trouvé ; e
 - **Henri VIII (2)** : raccourci, et le roi redevient celui qui agit.
 - **Le pain (3)** : phrase refaite, avec les Grecs et les Latins, pour rappeler la différence annoncée.
 - **Ukraine (4)** : « s'apprêtait à » créait seul l'attente. « a décidé de » suffit (cours 103/02, ligne 1045), et la phrase ajoutée est retirée.
-- **Pierre (5)** : la phrase répétait celle du début du paragraphe ; raccourcie.
+- **Pierre (5)** : légèrement allégé (« qu'il ne le connaît pas »).
 - **Newman (6)** : gardé tel quel.
 - **Döllinger (7)** : la suite passe avant la phrase qui nomme les vieux-catholiques, et celle-ci ferme de nouveau le paragraphe (cours 103/08, ligne 135).
 - **Chine (8)** : ajout retiré ; il ouvrait sur des communautés dont le texte n'avait pas parlé. La phrase d'origine est rétablie.

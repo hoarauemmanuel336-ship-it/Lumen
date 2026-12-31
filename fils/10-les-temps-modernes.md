@@ -1,6 +1,6 @@
 # 10-les-temps-modernes : les fils laissés ouverts
 
-Cinq réels, huit légers, tous réparés ; trois légers laissés. Sources : cours 10, 33, 93 et 102. Aucun verset ajouté ni touché.
+Cinq réels et sept légers réparés ; quatre légers laissés (après relecture). Sources : cours 10, 33, 93 et 102. Aucun verset ajouté ni touché.
 
 ## Fils réels
 
@@ -124,19 +124,9 @@ Cinq réels, huit légers, tous réparés ; trois légers laissés. Sources : co
   > <p>De son vivant, deux de ses livres sont mis à l'Index. Ils parlent de politique et de la réforme de l'Église, et sa philosophie n'est pas en cause. Il se soumet aussitôt. En 1887, trente-deux ans après sa mort, Rome condamne quarante phrases tirées de ses œuvres. Puis, en 2001, la Congrégation pour la doctrine de la foi, le service du pape qui veille sur l'enseignement, reprend le dossier. Le sens condamné reste contraire à la foi, dit-elle. Mais en relisant toute l'œuvre, on voit que ce n'était pas la vraie pensée de Rosmini. En 2007, il est proclamé bienheureux, ce qui est la dernière étape avant d'être déclaré saint.</p>
 - **Source** : cours 10/14, l. 805.
 
-### 12. La thèse de Blondel
-- **Où** : leçon 22, « Blondel et Bergson : aller au bout de son désir ».
-- **Ce que le lecteur attend** : Le jury s'inquiète d'entendre parler de Dieu : que devient ce jeune homme à l'université ?
-- **Gêne** : légère.
-- **Avant** (ligne 1511) :
-  > <p>Maurice Blondel (1861-1949) est un laïc, marié, père de famille, et un catholique fervent. Il ne part pourtant pas de la foi. Il part de ce que tout le monde fait : vouloir.</p>
-- **Après** (ligne 1511) :
-  > <p>Maurice Blondel (1861-1949) est un laïc, marié, père de famille, et un catholique fervent. Il ne part pourtant pas de la foi. Il part de ce que tout le monde fait : vouloir.</p>
-- **Source** : cours 10/14, l. 1110.
-
-### 13. Le diplôme de Truman
+### 12. Le diplôme de Truman
 - **Où** : leçon 30, « Pourquoi nos débats ne finissent-ils jamais ? ».
-- **Ce que le lecteur attend** : Oxford « veut » honorer Truman, Anscombe s'y oppose : l'a-t-elle emporté ? Les cours ne le disent pas. Le texte prévient donc que l'on s'arrête à ses raisons.
+- **Ce que le lecteur attend** : Oxford « veut » honorer Truman, Anscombe s'y oppose : l'a-t-elle emporté ? Les cours ne racontent pas la suite. « Décide » remplace « veut », et la phrase conduit aux raisons d'Anscombe.
 - **Gêne** : légère.
 - **Avant** (ligne 2022) :
   > <p>En 1956, l'université d'Oxford, en Angleterre, veut remettre un diplôme d'honneur à Harry Truman. Il était président des États-Unis en 1945, et il a ordonné de lancer la bombe atomique sur deux villes japonaises, Hiroshima et Nagasaki. La guerre a pris fin quelques jours plus tard. Une philosophe catholique s'y oppose publiquement, Elizabeth Anscombe (1919-2001).</p>
@@ -145,9 +135,21 @@ Cinq réels, huit légers, tous réparés ; trois légers laissés. Sources : co
 - **Source** : cours 10/16, l. 1130 (l'université « décide », Anscombe « publie un texte » ; rien sur l'issue).
 
 ## Fils légers, laissés
+- **Blondel et l'université** (leçon 22) : ajout retiré à la relecture. Il coupait « un catholique fervent. Il ne part pourtant pas de la foi », et le lecteur s'en passait. Le texte en ligne est rétabli.
 - **Chenu après l'Index** (leçon 23) : le paragraphe porte sur sa méthode, et il en donne l'issue (le sens d'un dogme demeure). La suite de sa vie alourdirait le passage.
 - **Le syndicat « Solidarité »** (leçon 29) : la phrase montre qu'une idée a pris corps. L'histoire du syndicat appartient au cours 33.
 - **L'effet de la leçon de Vitoria sur la conquête** (leçon 2) : le cours 10 n'en dit rien, et la leçon annonce seulement ce qu'il « a établi ».
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Initiation relue en entier, chaque source ouverte aux lignes indiquées : tout ce qui est ajouté s'y trouve. Aucun autre fil réel. Les « après » ci-dessus sont à jour.
+- **Leçon 22, Blondel** : ajout retiré, phrase d'origine rétablie (raison donnée plus haut).
+- **Leçon 30, Truman** : « Ce sont elles qui nous intéressent ici, plus que le sort du diplôme » retiré. La phrase attirait l'attention sur ce qu'elle ne disait pas.
+- **Leçon 1, juste prix** : réponse ramenée à une phrase, avec sa condition (quand l'autorité n'a pas fixé de prix).
+- **Leçon 20, Syllabus** : « ils ne parlent pas de la même liberté » devient « Pie IX et le concile ne parlent pas de la même liberté », car la phrase condamnée citée juste avant parle de la religion de l'État, et non de liberté.
+- **Leçon 27, Edith Stein** : son nom remplace « elle » après la phrase sur le pape, pour que l'on sache qui entre au Carmel.
+- **Leçons 5, 11 et 22** : retouches de langue (« personne ne les corrigera », au temps du paragraphe ; « même pour le soleil de demain » ; « il en est venu un »).
+- **Accord** : essentiel et corrigé de la leçon 31 suivent le texte ; les autres exercices, essentiels et mots clés ne touchent pas aux points réparés.
+- Humaniser passée en dernier sur les phrases ajoutées ou changées ; vérification et assemblage réussis.
