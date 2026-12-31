@@ -50,23 +50,17 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 - **Gêne** : réelle.
 - **Réparation** :
 
-  **Avant** : Mais Luther ne s'arrête pas là. Depuis le péché, conclut-il, la volonté de l'homme ne peut que pécher. Thomas, lui, tenait que l'homme mû par Dieu répond vraiment, et librement : c'est bien lui qui saisit la main. Luther rejette aussi, d'un seul coup, toute la théologie des écoles, qu'il connaissait surtout par celle-là.
-
-  **Après** : Mais Luther ne s'arrête pas là. Depuis le péché, conclut-il, la volonté de l'homme ne peut que pécher. Thomas, lui, tenait que l'homme mû par Dieu répond vraiment, et librement : c'est bien lui qui saisit la main. Luther rejette aussi, d'un seul coup, toute la théologie des écoles, qu'il connaissait surtout par celle-là.
-
   **Avant** : A-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
 
   **Après** : Quelques semaines plus tard vient le texte qui le rend célèbre : quatre-vingt-quinze thèses contre la manière dont on prêchait alors les indulgences, par lesquelles l'Église remet la peine qui reste due pour des péchés déjà pardonnés. Le débat s'élargit vite à la grâce, aux sacrements et à l'autorité du pape. Luther est excommunié en 1521. Des princes et des villes d'Allemagne suivent ses idées, et l'Église d'Occident se divise.
 
-  **Avant** : A-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
-
-  **Après** : Dans cette rupture, a-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
+  Dans cette rupture, a-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
 
   **Avant** : <li>Luther, formé dans cette école, rejette Biel en 1517, et avec lui toute la théologie des écoles.</li>
 
   **Après** : <li>Luther, formé dans cette école, rejette Biel en 1517, et avec lui toute la théologie des écoles. Il est excommunié en 1521, et l'Église d'Occident se divise.</li>
 
-- **Source** : `cours/103/04.txt`, l. 20 ; `cours/10/09.txt`, l. 666 (l'ordre des deux textes de 1517) ; `cours/71/05.txt`, l. 836 (les indulgences). Le premier paragraphe n'a pas changé : le récit vient après lui.
+- **Source** : `cours/103/04.txt`, l. 20 ; `cours/10/09.txt`, l. 666 (l'ordre des deux textes de 1517) ; `cours/71/05.txt`, l. 836 (les indulgences). Le récit forme un paragraphe nouveau, placé avant « A-t-il pourtant gardé… ».
 
 # Fils légers
 
