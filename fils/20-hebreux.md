@@ -8,7 +8,7 @@ Deux fils réels et deux fils légers, tous réparés. Les numéros de ligne son
 - **Ce que le lecteur attend** : Le cours s'ouvre sur des croyants fatigués, dont certains ne viennent plus, et chaque leçon revient à eux. Le sermon fini, le lecteur veut savoir s'ils ont tenu. De plus, Timothée « est libre », alors que rien n'avait dit qu'il ne l'était pas.
 - **Réparation** : Dire que l'on n'en sait rien, et que le sermon, lui, a été gardé. Pour Timothée, dire qu'il « a été libéré », sans que l'auteur en dise plus.
 - **Avant** : <p>Suivent quelques lignes de billet. L'auteur aimerait revoir les siens bientôt. Il annonce que Timothée est libre, et transmet le salut de ceux d'Italie.</p>
-- **Après** : <p>Suivent quelques lignes de billet. L'auteur annonce que Timothée, le disciple de Paul, a été libéré, sans en dire plus, et il espère venir avec lui. Il transmet le salut de ceux d'Italie. On ne sait pas s'il a revu les siens, ni si ceux qui ne venaient plus sont revenus. Mais leur sermon a été gardé, et l'Église le lit encore.</p>
+- **Après** : <p>Suivent quelques lignes de billet. L'auteur annonce que Timothée, le disciple de Paul, a été libéré, sans en dire plus. Il espère revoir les siens avec lui, et transmet le salut de ceux d'Italie. On ne sait pas s'il y est parvenu, ni si ceux qui ne venaient plus sont revenus. Mais leur sermon a été gardé, et l'Église le lit encore.</p>
 - **Source** : Hébreux 13:23-24 (Chérubin, `65-hebreux.txt`) ; `cours/20/01.txt`, lignes 27, 253 à 257 (la situation des destinataires, sans aucune suite connue) et 1491. La lecture à la messe est déjà dans la leçon 2.
 
 ## 2. Le Temple qui brûle, puis qui est de nouveau là (gêne réelle)
@@ -35,7 +35,7 @@ Deux fils réels et deux fils légers, tous réparés. Les numéros de ligne son
 - **Ce que le lecteur attend** : « Plus tard, il voulut la bénédiction. […] on ne l'a pas écouté. » On ne sait ni qui refuse, ni pourquoi il est trop tard.
 - **Réparation** : Dire dans la même phrase que le père l'avait déjà donnée à Jacob.
 - **Avant** : <p>Plus tard, il voulut la bénédiction. L'épître raconte qu'{Hébreux 12:17|il ne trouva pas le moyen de revenir en arrière, bien qu'il l'ait cherché avec larmes}. Il pleurait, et on ne l'a pas écouté. Est-ce le sort du pécheur qui revient à Dieu ? L'auteur parle d'un héritage. Ésaü regrettait ce qu'il avait perdu, et ses larmes ne pouvaient pas défaire une vente. Il n'est pas dit que Dieu ait repoussé quelqu'un qui lui demandait pardon.</p>
-- **Après** : <p>Plus tard, il voulut la bénédiction, mais leur père l'avait déjà donnée à Jacob. L'épître raconte qu'{Hébreux 12:17|il ne trouva pas le moyen de revenir en arrière, bien qu'il l'ait cherché avec larmes}. Il pleurait, et on ne l'a pas écouté. Est-ce le sort du pécheur qui revient à Dieu ? L'auteur parle d'un héritage. Ésaü regrettait ce qu'il avait perdu, et ses larmes ne pouvaient pas défaire une vente. Il n'est pas dit que Dieu ait repoussé quelqu'un qui lui demandait pardon.</p>
+- **Après** : <p>Plus tard, il voulut la bénédiction, mais son père l'avait déjà donnée à Jacob. L'épître raconte qu'{Hébreux 12:17|il ne trouva pas le moyen de revenir en arrière, bien qu'il l'ait cherché avec larmes}. Il pleurait, et on ne l'a pas écouté. Est-ce le sort du pécheur qui revient à Dieu ? L'auteur parle d'un héritage. Ésaü regrettait ce qu'il avait perdu, et ses larmes ne pouvaient pas défaire une vente. Il n'est pas dit que Dieu ait repoussé quelqu'un qui lui demandait pardon.</p>
 - **Source** : Genèse 27:30-37 (Chérubin, `01-genese.txt`).
 
 ## Fils légers laissés
@@ -46,3 +46,21 @@ Deux fils réels et deux fils légers, tous réparés. Les numéros de ligne son
 - Leçon 14, les messes multipliées : « des abus réels, auxquels l'Église a dû remédier » ne dit pas comment. La phrase se ferme sur elle-même, et la leçon porte sur l'objection.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Les quatre réparations sont justes et vérifiées dans leurs sources ; aucune n'est à retirer. Deux ont été retouchées, et un fil léger a été ajouté. Les « après » ci-dessus sont à jour.
+
+- **Fil 1 (Timothée)** : « il espère venir avec lui », puis « On ne sait pas s'il a revu les siens » laissaient hésiter sur « il » et répétaient « venir ». Devenu : « Il espère revoir les siens avec lui, et transmet le salut de ceux d'Italie. On ne sait pas s'il y est parvenu ».
+- **Fil 4 (Ésaü)** : « leur père » venait avant que Jacob soit nommé dans la phrase ; devenu « son père ».
+- **Fils 2 et 3** : gardés tels quels.
+
+### 5. Les anges accueillis sans le savoir (gêne légère, trouvé à la relecture)
+
+- **Où** : leçon 13, partie « Un culte qui se vit ».
+- **Ce que le lecteur attend** : le verset parle de gens qui « ont accueilli des anges », et l'histoire d'Abraham est donnée pour l'expliquer. On n'y voyait que trois inconnus et le Seigneur, sans aucun ange.
+- **Avant** : Il découvrira que le Seigneur était venu chez lui.
+- **Après** : Il découvrira que le Seigneur était venu chez lui, et deux anges avec lui.
+- **Source** : Genèse 18:1-2, 18:22 et 19:1 (Chérubin, `01-genese.txt`).
+
+Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé. Rien ne demande une décision d'Emmanuel.
