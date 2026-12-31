@@ -77,3 +77,7 @@ Chaque ajout a été contrôlé dans sa source (Matthieu 1:18-25, Luc 24:13-31, 
 Le fil 4 (les deux disciples) reste tel quel : il tient en quelques mots et la citation garde sa force.
 
 L'initiation entière a été reparcourue par ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés par la skill ; aucune phrase retouchée.

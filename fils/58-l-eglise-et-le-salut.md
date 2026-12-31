@@ -73,3 +73,7 @@ Chaque ajout relu dans sa leçon et contrôlé dans les cours 58/01, 58/03, 58/0
 - **Leçon 15 (devenir coupable)** : gardé tel quel, conforme au cours 58/07. Dans le corrigé, « en est responsable » devient « en porte la responsabilité », comme dans la leçon.
 
 Aucune décision à demander à Emmanuel.
+
+## Humaniser
+
+Changements passés par la skill ; aucune phrase retouchée.

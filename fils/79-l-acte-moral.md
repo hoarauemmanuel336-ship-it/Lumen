@@ -37,3 +37,7 @@ Rien ne demande une décision d'Emmanuel.
 - Skill humaniser passée sur les phrases ajoutées ou changées.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Changements passés ; aucune phrase retouchée.

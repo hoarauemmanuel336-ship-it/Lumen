@@ -87,3 +87,10 @@ Initiation relue en entier ; faits ajoutés contrôlés dans le cours 77 (01, 02
 - **Fil 4, le désert** : gardé tel quel.
 - **Fil 5, l'évêque** : retiré. La durée de sa prison est déjà dite, le lecteur n'attend rien, et la phrase affaiblissait la fin sur les mots du Notre Père et du Je vous salue Marie. Le cours ne dit pas ce que devinrent ses gardiens.
 - **Autres fils** : annonces, questions d'ouverture, énigmes et scènes suivies jusqu'à leur réponse d'une leçon à l'autre ; aucun fil réel oublié. Les fils légers laissés le restent.
+
+## Humaniser
+
+Changements passés ; 1 phrase retouchée.
+
+- **Avant** : Il paie aussitôt ce cri de sa vie. Mais l'imposteur
+  **Après** : Ce cri lui coûte aussitôt la vie. Mais l'imposteur

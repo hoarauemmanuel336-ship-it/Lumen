@@ -80,3 +80,10 @@ Les six réparations sont vérifiées dans leurs sources (Chérubin, cours 63/04
 - **Fils 1 et 2 (Amalec, Isaïe)** : rien à changer ; la phrase forte d'Amalec ferme toujours le paragraphe.
 - **Fils oubliés** : aucun, après lecture entière. Jacob reste tel quel, la scène se ferme sur la pierre et l'huile.
 - **Accord** : exercices, corrigés, essentiels et mots clés touchés disent la même chose que le texte ; aucun n'a changé.
+
+## Humaniser
+
+Changements passés par la skill ; 1 phrase retouchée.
+
+- **Avant** : « Le rose est permis deux dimanches par an, l'un pendant l'Avent, l'autre pendant le Carême, ceux dont le chant d'entrée invite à se réjouir. »
+  **Après** : « Le rose est permis deux dimanches par an, un pendant l'Avent et un pendant le Carême, quand le chant d'entrée invite à se réjouir. »

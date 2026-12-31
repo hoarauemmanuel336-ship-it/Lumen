@@ -88,3 +88,7 @@ Les sept réparations sont gardées ; sources ouvertes, faits confirmés. Six ph
 - **6, combien étions-nous** : deux « donc » en trois phrases, et « Et si l'on célèbre » se lisait comme une hypothèse ; « Ce matin, nous étions bien plus de dix. Si l'on célèbre… ».
 - **7, l'usage zaïrois** : inchangé.
 - **Accord** : exercices, corrigés, essentiel et mots clés ne contredisent aucune réparation ; rien à y changer.
+
+## Humaniser
+
+Changements passés par la skill ; aucune phrase retouchée.

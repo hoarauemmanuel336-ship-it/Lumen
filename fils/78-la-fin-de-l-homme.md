@@ -110,3 +110,10 @@ Initiation relue en entier, chaque ajout contrôlé dans sa source (cours 78, Ch
 - **Cana** (leçon 21) : ajout retiré. Il annonçait le miracle avant la parole de Marie, et le lecteur s'en passait. Le texte d'origine est rétabli.
 - **Gardés tels quels** : Lazare et le riche, les larmes de Pierre, Pierre au lavement des pieds, le corrigé sur Augustin.
 - **Fils oubliés** : aucun fil réel trouvé en suivant les annonces et les questions. Exercices, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés ; 1 phrase retouchée.
+
+- **Avant** : il voudrait se donner à Dieu, et il a peur de quitter ses habitudes.
+  **Après** : il voudrait se donner à Dieu, et il a peur de rompre avec ses habitudes.

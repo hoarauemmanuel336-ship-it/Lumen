@@ -114,3 +114,10 @@ Chaque changement relu dans sa leçon, puis l'initiation entière. Sources rouve
 **Gardés tels quels** : 1 (le règne et le Ressuscité), 4 (Judith), 7 (Nestorius).
 
 Aucun fil réel oublié. Aucune décision à demander à Emmanuel.
+
+## Humaniser
+
+Changements passés par la skill ; 1 phrase retouchée.
+
+- **Avant** : « Le vin de Cana, donné en abondance, annonce sa vie, qu'il donnera quand l'heure sera venue. »
+  **Après** : « Le vin de Cana, donné en abondance, annonce le don qu'il fera de sa vie, quand l'heure sera venue. »

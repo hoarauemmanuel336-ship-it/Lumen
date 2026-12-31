@@ -126,3 +126,14 @@ Les neuf fils sont gardés, chaque ajout contrôlé dans sa source. Les « aprè
 Aucun autre fil réel trouvé en suivant les annonces et les questions du texte. Exercices, corrigés, essentiels et mots clés s'accordent avec les passages réparés.
 
 Décision d'Emmanuel : aucune.
+
+## Humaniser
+
+Changements passés par la skill ; 3 phrases retouchées.
+
+- **Avant** : « À son réveil, Joseph l'accueille. »
+  **Après** : « À son réveil, il l'accueille. »
+- **Avant** : « dira avoir reçu en 1929 la demande annoncée. Cette demande a marqué les papes. »
+  **Après** : « dira avoir reçu en 1929 la demande annoncée, qui a marqué les papes. »
+- **Avant** : « s'est reconnu dans cet évêque, et lui a survécu. »
+  **Après** : « s'est reconnu dans cet évêque, et il a survécu. »

@@ -86,3 +86,10 @@ Les six réparations tiennent ; trois sont reprises, les « après » ci-dessus 
 - Exercices, corrigés, essentiels et mots clés : rien à changer.
 
 Décision d'Emmanuel : aucune.
+
+## Humaniser
+
+Changements passés par la skill ; 1 phrase retouchée.
+
+- **Avant** : « un prêtre très occupé le dit plus facilement à son heure, et »
+  **Après** : « un prêtre très occupé peut plus facilement le prier à son heure, et »

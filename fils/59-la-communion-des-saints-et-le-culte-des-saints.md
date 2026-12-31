@@ -77,3 +77,7 @@ Deux réels, quatre légers, tous réparés ; quatre petits manques laissés (ap
 - **Zurich** (leçon 15) : renvoi raccourci, pour garder le parallèle avec « Le premier : ». Cours 59/05 (« Dieu ne veut être honoré que comme sa Parole le commande ») et 59/07.
 - **Charles Quint** (leçon 15) : « tenter de » gardé tel quel.
 - **Le reste** : annonces, questions d'ouverture, objections, exercices et bilan suivis d'un bout à l'autre ; aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Changements passés par la skill ; aucune phrase retouchée.

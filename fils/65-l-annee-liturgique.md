@@ -109,3 +109,7 @@ Initiation relue en entier, chaque ajout contrôlé dans sa source. Les « avant
 - **Fil 9 (« aux uns »)** : ajouté.
 - **Fils 2, 4, 6, 7 et 8** : gardés tels quels, justes et courts.
 - Aucune décision à demander.
+
+## Humaniser
+
+Changements passés par la skill ; aucune phrase retouchée.

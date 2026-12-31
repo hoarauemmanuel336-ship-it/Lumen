@@ -53,3 +53,10 @@ Les quatre fils sont bien refermés. Les faits et les versets ajoutés sont exac
 - **Corinthe (leçon 10)** : « Ils célébraient alors l'eucharistie » devient « Chez eux, l'eucharistie se célébrait », pour que l'on sache tout de suite de qui l'on parle.
 
 L'envoi des Apôtres (leçon 11) et la lettre de Paul (leçon 13) restent tels quels. L'initiation entière a été relue en suivant ses annonces et ses questions : aucun fil oublié. Les exercices, les corrigés, l'essentiel et les mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Changements passés par la skill ; 1 phrase retouchée.
+
+- **Avant** : « Quand vient son tour, il lui montre l'hostie : »
+  **Après** : « Quand vient son tour, le prêtre lui montre l'hostie : »
