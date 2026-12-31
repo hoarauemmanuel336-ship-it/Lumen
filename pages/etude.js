@@ -2113,8 +2113,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       const r=await REFS();
       if(r){const k=doc.lastIndexOf('</body>');doc=k<0?doc+r:doc.slice(0,k)+r+doc.slice(k);}
     }
-    /* un navigateur qui ne coupe pas les mots reçoit la coupure du site dans le cadre aussi (fabrication/cesure.js) */
-    if(window.lvCesure)doc=doc.replace('<head>',()=>'<head>'+window.lvCesure);
+    /* un navigateur qui ne coupe pas les mots reçoit la coupure du site dans le cadre aussi, et les lignes trop vides ne s'y étirent pas (fabrication/cesure.js) */
+    { const t=(window.lvCesure||'')+(window.lvLignes||''); if(t)doc=doc.replace('<head>',()=>'<head>'+t); }
     const docPolices=doc;
     doc=await policesDedans(doc);
     f.srcdoc=doc;
