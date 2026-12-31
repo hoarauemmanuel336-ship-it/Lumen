@@ -104,3 +104,13 @@ Initiation relue en entier, chaque ajout contrôlé dans la Chérubin et dans le
 - **La jeune femme (n° 5), gardé** : l'effet du conseil intéresse le lecteur blessé par son père, et la source le donne. Temps accordé au récit (« reçut… cessa »).
 - **Le serviteur sans pitié (n° 6), réécrit** : la punition venait avant la question du roi, reliée à elle par un deux-points qui n'annonçait rien. L'ordre de Matthieu 18:32-34 est rétabli (le roi le fait revenir, lui parle, puis le livre), et la question reste la dernière phrase.
 - **Fils oubliés** : aucun trouvé. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 2 phrases retouchées.
+
+- **Avant** : Il le fera punir jusqu'à ce que toute sa dette soit payée, et il lui dit pourquoi :
+- **Après** : Il va le faire punir jusqu'à ce que toute sa dette soit payée, et il lui dit pourquoi :
+
+- **Avant** : Dieu l'a d'abord laissé dormir, et il l'a nourri. La conversation est venue après.
+- **Après** : Dieu l'a d'abord laissé dormir, et il l'a nourri.

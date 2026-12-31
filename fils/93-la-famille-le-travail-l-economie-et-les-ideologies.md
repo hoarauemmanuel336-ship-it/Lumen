@@ -77,3 +77,7 @@ Initiation relue en entier, chaque ajout contrôlé dans les cours 33, 80, 93, 9
 - **Mouvements de jeunes (n° 5)** : « ces mouvements », pour que l'on reconnaisse ceux qui viennent d'être dissous.
 - Néhémie (n° 1) et la fin du fascisme et du nazisme (n° 7) : gardés tels quels.
 - Aucun fil réel oublié. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 0 phrase retouchée.

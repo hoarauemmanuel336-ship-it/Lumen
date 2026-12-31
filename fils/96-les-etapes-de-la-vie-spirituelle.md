@@ -132,3 +132,10 @@ Chaque ajout a été relu dans les cours 96 et 97 et dans la Chérubin ; les fai
 - **Fil 7, le conflit au Carmel** : ajout retiré. L'année 1580 et le pape passaient avant la nuit d'août 1578 et arrêtaient le récit de l'évasion. Le texte d'origine est rétabli.
 - **Fils 2, 5, 8, 9, 10, 11, 12** : gardés tels quels.
 - **Fils oubliés** : aucun fil réel trouvé en relisant l'initiation entière. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 1 phrase retouchée.
+
+- **Avant** : jeté dans le cachot dont il s'évaderait huit mois plus tard, et
+- **Après** : jeté dans le cachot dont il s'évaderait au bout de huit mois, et

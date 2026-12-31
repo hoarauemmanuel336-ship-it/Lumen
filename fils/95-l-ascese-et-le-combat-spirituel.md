@@ -91,3 +91,7 @@ Chaque ajout contrôlé dans sa source, ouverte. Les « après » ci-dessus donn
 - **6. Samuel, retiré** : un épilogue après la parole qui fermait le paragraphe ; il faisait attendre ce que la voix dit à l'enfant. La leçon porte sur ce qu'Éli lui apprend.
 - **7. Barrière, récrit** : « L'Église a inscrit une barrière dans son droit. » L'annonce de plusieurs barrières a disparu, et la phrase ne dit plus qu'il n'y en a qu'une (le cours en cite d'autres, canons 240, 984 et 985).
 - **Annonces et questions de toute l'initiation** suivies jusqu'au bout : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 0 phrase retouchée.
