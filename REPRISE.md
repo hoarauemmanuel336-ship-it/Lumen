@@ -148,4 +148,5 @@ Emmanuel trouve que les initiations résument pour quelqu'un qui connaît déjà
 
 ## Avancement des fils (31 déc. 2026)
 - `python3 fils/file.py etat` dit où en est chaque initiation ; `fils/A-DECIDER.md` garde ce qui est à dire ou à demander à Emmanuel à la fin.
+- Consigne de ce passage : `HUMFILS.md` ; sa file : `python3 fils/humfin/file.py etat`.
 - **Dernière étape demandée par Emmanuel (« n'oublie pas de faire passer humaniser à la toute fin »)** : quand les 173 sont `relu`, un passage à part de la skill humaniser, sur chaque phrase ajoutée ou changée depuis 6628505, et sur le texte entier des 27 initiations de `fils/humfin/entieres.txt`, dont le compte rendu de refonte ne dit pas qu'humaniser y est passé.
