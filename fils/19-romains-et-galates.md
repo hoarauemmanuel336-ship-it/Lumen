@@ -22,7 +22,7 @@ Trois fils réels et six légers, tous réparés. Contrôle passé.
   > <p>L'incident ne sépara pas les deux hommes. La deuxième lettre qui porte le nom de Pierre parle de {2 Pierre 3:15|notre bien-aimé frère Paul}. Selon la tradition, tous deux sont morts martyrs à Rome, c'est-à-dire tués pour leur foi, et l'Église les fête le même jour, le 29 juin.</p>
 - **Après** :
   > <p>Paul ne raconte pas comment l'affaire se termina, mais elle ne sépara pas les deux hommes. La deuxième lettre qui porte le nom de Pierre parle de {2 Pierre 3:15|notre bien-aimé frère Paul}. Selon la tradition, tous deux sont morts martyrs à Rome, c'est-à-dire tués pour leur foi, et l'Église les fête le même jour, le 29 juin.</p>
-- **Source** : cours 19/02, lignes 857 et 879 environ : « Paul ne dit pas comment l'affaire s'est terminée », « Mais tout ce que nous savons ensuite montre la communion entre les deux apôtres ».
+- **Source** : cours 19/02, lignes 857 et 878 : « Paul ne dit pas comment l'affaire s'est terminée », « Mais tout ce que nous savons ensuite montre la communion entre les deux apôtres ».
 
 ### 3. L'argent porté à Jérusalem, et l'accueil des Romains
 - **Où** : leçon 3, « Une lettre pour Rome », partie « Un homme sur le départ ».
@@ -83,7 +83,7 @@ Trois fils réels et six légers, tous réparés. Contrôle passé.
 - **Avant** :
   > <p>D'autres désaccords s'ajoutèrent, sur les sacrements, sur l'autorité de la Tradition (la foi transmise dans l'Église depuis les Apôtres), sur le rôle du pape et des évêques. Il y avait aussi des abus réels dans l'Église, dont certains que Luther avait dénoncés dès 1517, et des intérêts politiques. Il fut excommunié en 1521, c'est-à-dire exclu de la communion de l'Église. Le mouvement parti de lui, la Réforme, a donné naissance au protestantisme, et les chrétiens d'Occident se sont divisés.</p>
 - **Après** :
-  > <p>D'autres désaccords s'ajoutèrent, sur les sacrements, sur l'autorité de la Tradition (la foi transmise dans l'Église depuis les Apôtres), sur le rôle du pape et des évêques. Il y avait aussi des intérêts politiques, et des abus réels dans l'Église. Dès 1517, Luther avait dénoncé ceux qui entouraient la prédication des indulgences, par lesquelles l'Église remet la peine qui reste due pour des péchés déjà pardonnés. Le concile de Trente réprimera ces abus. Luther fut excommunié en 1521, c'est-à-dire exclu de la communion de l'Église. Le mouvement parti de lui, la Réforme, a donné naissance au protestantisme, et les chrétiens d'Occident se sont divisés.</p>
+  > <p>D'autres désaccords s'ajoutèrent, sur les sacrements, sur l'autorité de la Tradition (la foi transmise dans l'Église depuis les Apôtres), sur le rôle du pape et des évêques. Il y avait aussi des intérêts politiques, et des abus réels dans l'Église, comme ceux que Luther avait dénoncés dès 1517 dans la prédication des indulgences, par lesquelles l'Église remet la peine qui reste due pour des péchés déjà pardonnés. Le concile de Trente réprimera ces abus. Luther fut excommunié en 1521, c'est-à-dire exclu de la communion de l'Église. Le mouvement parti de lui, la Réforme, a donné naissance au protestantisme, et les chrétiens d'Occident se sont divisés.</p>
 - **Source** : cours 02/08, lignes 50 et 67 (thèses contre la prédication des indulgences ; « le concile de Trente les a réprimés »). La définition de l'indulgence est celle de l'initiation « Le Moyen Âge ».
 
 ### 9. Les quatre-vingt-quinze thèses

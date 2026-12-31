@@ -1,6 +1,6 @@
 # 17 · Les petits prophètes du temps assyrien : les fils laissés ouverts
 
-Cinq réels et deux légers relevés ; six réparés, un léger (n° 6) retiré à la relecture. Les lignes sont celles de `17-les-petits-prophetes-du-temps-assyrien.source.html`.
+Quatre réels (les n° 4 et 5 sont le même fil) et deux légers ; tous réparés, sauf le n° 6, dont la réparation est retirée à la relecture. Les lignes sont celles de `17-les-petits-prophetes-du-temps-assyrien.source.html`.
 
 ## 1. Ce que deviennent les gens du Nord que Dieu refuse de détruire
 - **Où** : leçon 6, « Osée : revenir », encadré après « je suis Dieu et non un homme », ligne 475.
