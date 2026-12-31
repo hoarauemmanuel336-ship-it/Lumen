@@ -28,7 +28,7 @@ Un réel, six légers, tous réparés. La recherche a été relue en face du tex
 - **Avant** (ligne 1754) :
   > <p>Il est pourtant bien roi. Depuis longtemps, Israël attendait un descendant du roi David, le <b>Messie</b>. Le mot veut dire « celui qui a reçu l'onction », l'huile versée sur la tête des rois ; en grec, on dit « Christ ». Le premier livre des Maccabées n'en parle guère, car ses héros sont d'une famille de prêtres. L'Évangile selon saint Matthieu, lui, présente Jésus dès sa première ligne comme {Matthieu 1:1|fils de David, fils d’Abraham}. Arrêté, conduit devant le gouverneur romain Pilate, Jésus dira quel roi il est : {Jean 18:36|Mon royaume n’est pas de ce monde. S’il était de ce monde, mes gardes auraient combattu}.</p>
 - **Après** (ligne 1755) :
-  > <p>Il est pourtant bien roi. Depuis longtemps, Israël attendait un descendant du roi David, le <b>Messie</b>. Le mot veut dire « celui qui a reçu l'onction », l'huile versée sur la tête des rois ; en grec, on dit « Christ ». Le premier livre des Maccabées n'en parle guère, car ses héros sont d'une famille de prêtres. L'Évangile selon saint Matthieu, lui, présente Jésus dès sa première ligne comme {Matthieu 1:1|fils de David, fils d’Abraham}. Ce roi apporte la paix que l'on attendait. Celle de Simon Maccabée avait fini dans le sang. Jésus, la veille de sa mort, donne la sienne à ses disciples : {Jean 14:27|Je vous laisse la paix, je vous donne ma paix ; ce n’est pas à la manière du monde que je vous la donne.} Puis on l'arrête, on le conduit devant le gouverneur romain Pilate, et il dit quel roi il est : {Jean 18:36|Mon royaume n’est pas de ce monde. S’il était de ce monde, mes gardes auraient combattu}.</p>
+  > <p>Il est pourtant bien roi. Depuis longtemps, Israël attendait un descendant du roi David, le <b>Messie</b>. Le mot veut dire « celui qui a reçu l'onction », l'huile versée sur la tête des rois ; en grec, on dit « Christ ». Le premier livre des Maccabées n'en parle guère, car ses héros sont d'une famille de prêtres. L'Évangile selon saint Matthieu, lui, présente Jésus dès sa première ligne comme {Matthieu 1:1|fils de David, fils d’Abraham}. Ce roi apporte aussi la paix que l'on attendait, car celle de Simon Maccabée avait fini dans le sang. La veille de sa mort, il donne la sienne à ses disciples : {Jean 14:27|Je vous laisse la paix, je vous donne ma paix ; ce n’est pas à la manière du monde que je vous la donne.} Puis on l'arrête, on le conduit devant le gouverneur romain Pilate, et il dit quel roi il est : {Jean 18:36|Mon royaume n’est pas de ce monde. S’il était de ce monde, mes gardes auraient combattu}.</p>
 - **Accord** (à retenir de la leçon 25) :
 - **Avant** (ligne 1777) :
   > <retenir>Israël attendait encore un prophète, un roi de la famille de David et la vie rendue aux morts. Tout cela lui est donné dans le Christ, qui délivre du péché et de la mort, et en qui la résurrection a déjà commencé.</retenir>
@@ -39,6 +39,11 @@ Un réel, six légers, tous réparés. La recherche a été relue en face du tex
   > <corrige><p>Esdras et Néhémie répondent par la Loi lue et comprise, autour du Temple. Tobie répond par la prière, l'aumône et la famille, loin de Jérusalem. Judith refuse d'adorer un homme et de poser des conditions à Dieu. Esther se sert d'une place qu'elle n'a pas choisie pour défendre les siens. Les Maccabées gardent l'Alliance, les uns par les armes, les autres en acceptant de mourir dans l'espérance de la résurrection.</p><p>Il manquait encore un vrai prophète, le fils de David, un cœur délivré du péché et la victoire sur la mort. Les chrétiens les reconnaissent dans le Christ.</p></corrige>
 - **Après** (ligne 1825) :
   > <corrige><p>Esdras et Néhémie répondent par la Loi lue et comprise, autour du Temple. Tobie répond par la prière, l'aumône et la famille, loin de Jérusalem. Judith refuse d'adorer un homme et de poser des conditions à Dieu. Esther se sert d'une place qu'elle n'a pas choisie pour défendre les siens. Les Maccabées gardent l'Alliance, les uns par les armes, les autres en acceptant de mourir dans l'espérance de la résurrection.</p><p>Il manquait encore un vrai prophète, le fils de David, une paix qui dure, un cœur délivré du péché et la victoire sur la mort. Les chrétiens les reconnaissent dans le Christ.</p></corrige>
+- **Accord** (corrigé de « Répondre à une attente », ajouté à la relecture) :
+- **Avant** (ligne 1797) :
+  > <corrige><p>La foule reconnaît en lui le Prophète qui devait venir, puis veut l'enlever pour le faire roi. Jésus se retire seul dans la montagne. À Pilate, il dit que son royaume n'est pas de ce monde, et que ses gardes ne se sont pas battus.</p><p>Il est bien le prophète attendu, et plus encore, la Parole de Dieu faite homme. Il est bien le roi, fils de David. Il refuse l'épée, parce qu'il vient délivrer du péché et de la mort, ce que Judas n'avait pas pu faire.</p></corrige>
+- **Après** (ligne 1798) :
+  > <corrige><p>La foule reconnaît en lui le Prophète qui devait venir, puis veut l'enlever pour le faire roi. Jésus se retire seul dans la montagne. À Pilate, il dit que son royaume n'est pas de ce monde, et que ses gardes ne se sont pas battus.</p><p>Il est bien le prophète attendu, et plus encore, la Parole de Dieu faite homme. Il est bien le roi, fils de David, et il donne à ses disciples une paix qui n'est pas celle du monde. Il refuse l'épée, parce qu'il vient délivrer du péché et de la mort, ce que Judas n'avait pas pu faire.</p></corrige>
 - **Source** : Jean 14:27 ; cours/15/12, ligne 1211 (la paix de Simon restait provisoire).
 
 ### 3. Alcime, le grand prêtre qui a trahi
@@ -48,7 +53,7 @@ Un réel, six légers, tous réparés. La recherche a été relue en face du tex
 - **Avant** (ligne 1306) :
   > <p>Le grand prêtre est le chef de tous les prêtres d'Israël. Lui seul entre, une fois par an, dans la partie la plus sainte du Temple. Depuis que les Juifs n'ont plus de roi, il est aussi leur premier personnage devant les étrangers. Jonathan accepte, et revêt les ornements sacrés à la fête des Tentes.</p>
 - **Après** (ligne 1306) :
-  > <p>Le grand prêtre est le chef de tous les prêtres d'Israël. Lui seul entre, une fois par an, dans la partie la plus sainte du Temple. Depuis que les Juifs n'ont plus de roi, il est aussi leur premier personnage devant les étrangers. Le grand prêtre précédent, Alcime, celui qui avait trahi les Assidéens, est mort sept ans plus tôt, et le livre ne lui nomme pas de successeur. Jonathan accepte, et revêt les ornements sacrés à la fête des Tentes.</p>
+  > <p>Le grand prêtre est le chef de tous les prêtres d'Israël. Lui seul entre, une fois par an, dans la partie la plus sainte du Temple. Depuis que les Juifs n'ont plus de roi, il est aussi leur premier personnage devant les étrangers. Alcime, qui avait trahi les Assidéens, est mort depuis sept ans, et le livre ne lui nomme pas de successeur. Jonathan accepte, et revêt les ornements sacrés à la fête des Tentes.</p>
 - **Source** : 1 Maccabées 9:54-57 et 10:20-21 ; cours/15/12 (mort en 159, nomination de Jonathan en 152).
 
 ### 4. Les deux enfants de Jonathan livrés en otages
@@ -65,10 +70,11 @@ Un réel, six légers, tous réparés. La recherche a été relue en face du tex
 - **Où** : leçon 21, « La fin d'Antiochus ».
 - **Ce que le lecteur attend** : ce qui arrive à celui qui a volé le Temple et fait tuer Onias. Jason, laissé sur un échec, est joint en une phrase.
 - **Gêne** : légère.
-- **Avant** : rien ; la partie « La fin d'Antiochus » s'arrêtait à la ligne 1453 :
-  > <p>Dieu refuserait-il un pécheur qui se repent ? Toute l'Écriture dit le contraire. Lisez plutôt la lettre qu'il écrit alors aux Juifs. Il leur rappelle ses bienfaits, il espère guérir, il recommande son fils. Il n'y a pas un mot de regret pour ceux qu'il a fait tuer. Il a peur de mourir. Avoir peur du châtiment n'est pas encore revenir à Dieu.</p>
-- **Après** (paragraphe ajouté à la suite, ligne 1454) :
-  > <p>Les deux hommes qui avaient acheté la charge de grand prêtre finissent mal, eux aussi. Jason, chassé de ville en ville, meurt en terre étrangère. Ménélas est dénoncé au fils d'Antiochus comme la cause de tous ces maux, et le nouveau roi le fait mettre à mort.</p>
+- **Avant** (ligne 1452) :
+  > <p>Le premier livre faisait mourir Antiochus de chagrin. Le second raconte cette mort plus durement. Le roi rentre de Perse, furieux, et jure de faire de Jérusalem un cimetière. Une douleur terrible le saisit aux entrailles. Il presse son char, tombe, et ne se relève plus. Il souffre là où il avait fait souffrir, dit l'auteur. Il finit par reconnaître qu'un mortel ne doit pas se croire l'égal de Dieu, et il promet tout : la liberté de Jérusalem, des cadeaux pour le Temple, et même de se faire juif. Il n'est pas exaucé.</p>
+- **Après** (lignes 1452 et 1453) :
+  > <p>Les deux hommes qui avaient acheté la charge de grand prêtre finissent mal. Jason, chassé de ville en ville, meurt en terre étrangère. Ménélas sera dénoncé au fils d'Antiochus comme la cause de tous les maux, et mis à mort.</p>
+  > <p>Quant à Antiochus, le premier livre le faisait mourir de chagrin. Le second raconte cette mort plus durement. Le roi rentre de Perse, furieux, et jure de faire de Jérusalem un cimetière. Une douleur terrible le saisit aux entrailles. Il presse son char, tombe, et ne se relève plus. Il souffre là où il avait fait souffrir, dit l'auteur. Il finit par reconnaître qu'un mortel ne doit pas se croire l'égal de Dieu, et il promet tout : la liberté de Jérusalem, des cadeaux pour le Temple, et même de se faire juif. Il n'est pas exaucé.</p>
 - **Source** : 2 Maccabées 5:7-10 et 13:3-8 ; cours/15/13, ligne 1057.
 
 ### 6. Le roi grec des premiers lecteurs de Judith
@@ -88,7 +94,7 @@ Un réel, six légers, tous réparés. La recherche a été relue en face du tex
 - **Avant** (ligne 1745) :
   > <p>Jésus parle de ses brebis, à qui il donne la vie éternelle, et il dit que le Père et lui sont un. On ramasse des pierres pour le tuer. On lui reproche de se faire Dieu, lui qui est un homme. Il répond en parlant de {Jean 10:36|celui que le Père a consacré et envoyé dans le monde}.</p>
 - **Après** (ligne 1746) :
-  > <p>Jésus parle de ses brebis, à qui il donne la vie éternelle, et il dit que le Père et lui sont un. On ramasse des pierres pour le tuer. On lui reproche de se faire Dieu, lui qui est un homme. Avant de leur échapper, il répond en parlant de {Jean 10:36|celui que le Père a consacré et envoyé dans le monde}.</p>
+  > <p>Jésus parle de ses brebis, à qui il donne la vie éternelle, et il dit que le Père et lui sont un. On ramasse des pierres pour le tuer. On lui reproche de se faire Dieu, lui qui est un homme. Avant de s'échapper, il répond en parlant de {Jean 10:36|celui que le Père a consacré et envoyé dans le monde}.</p>
 - **Source** : Jean 10:31-39.
 
 ## Fils légers laissés
@@ -103,3 +109,13 @@ Aucun.
 
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Les sept réparations tiennent, et chaque fait a été contrôlé dans la Chérubin et les cours. L'initiation a été relue en entier : aucun autre fil réel. Corrigé :
+- **Fil 5, Jason et Ménélas** : le paragraphe ajouté passait après la phrase forte qui fermait la partie (« Avoir peur du châtiment n'est pas encore revenir à Dieu. »). Il ouvre maintenant la partie, et la phrase forte reste la dernière. Le futur (« sera dénoncé ») garde l'ordre des faits : Ménélas meurt après Antiochus.
+- **Fil 3, Alcime** : phrase raccourcie, car elle retardait la réponse de Jonathan.
+- **Fil 2, la paix** : les phrases sont liées au lieu de se suivre par à-coups ; le corrigé de « Répondre à une attente », qui demande ce que Jésus donne à ceux qui attendaient, parle maintenant de la paix.
+- **Fil 7, les pierres** : « Avant de leur échapper » ne renvoyait à personne de nommé ; on lit « Avant de s'échapper ».
+- Fils 1, 4 et 6 : gardés tels quels.
+
+Contrôle et assemblage passés. Rien à décider.
