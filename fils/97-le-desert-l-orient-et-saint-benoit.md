@@ -1,6 +1,6 @@
 # 97 · Le désert, l'Orient et saint Benoît : les fils laissés ouverts
 
-Trois réels et six légers réparés dans `97-le-desert-l-orient-et-saint-benoit.source.html`. Sources : cours 97 (`cours/97/*.txt`, l'endroit est donné par le numéro du caractère).
+Trois réels et cinq légers réparés dans `97-le-desert-l-orient-et-saint-benoit.source.html`. Sources : cours 97 (`cours/97/*.txt`, l'endroit est donné par le numéro du caractère).
 
 ## Fils réels
 
@@ -9,7 +9,7 @@ Trois réels et six légers réparés dans `97-le-desert-l-orient-et-saint-benoi
 - **Ce que le lecteur attend** : le moine imaginé est suivi pendant trois leçons ; la dernière image le montre qui méprise les jeunes et n'écoute plus personne, puis la leçon passe à la carte des huit pensées. Est-il perdu ?
 - **Gêne** : réelle.
 - **Avant** : « Évagre conseille encore de se souvenir : d'où je viens, dans quoi je suis tombé, qui m'en a relevé. Jésus le disait à ses disciples : […] »
-- **Après** : « Évagre conseille encore de se souvenir : d'où je viens, dans quoi je suis tombé, qui m'en a relevé. Théodore peut en guérir, lui aussi, s'il se rappelle le jour où il a failli tout quitter, et Dieu qui l'a aidé à rester. Jésus le disait à ses disciples : […] »
+- **Après** : « Évagre conseille encore de se souvenir : d'où je viens, dans quoi je suis tombé, qui m'en a relevé. Si Théodore se rappelait le jour où il a failli tout quitter, il verrait qu'il n'a pas tenu seul. Jésus le disait à ses disciples : […] »
 - **Source** : le personnage est imaginé par l'initiation ; le remède est celui de la leçon, et du cours 97/02, 241371 (reconnaître que tout bien vient de la grâce).
 
 ### 2. La promesse de Cassien et de Germain
@@ -17,7 +17,7 @@ Trois réels et six légers réparés dans `97-le-desert-l-orient-et-saint-benoi
 - **Ce que le lecteur attend** : ils promettent de revenir bientôt et restent quinze ans. Ont-ils manqué à leur parole ?
 - **Gêne** : réelle.
 - **Avant** : « Ils entendent parler des moines d'Égypte, demandent la permission d'aller les voir et promettent de revenir bientôt. Ils y resteront une quinzaine d'années. »
-- **Après** : « Ils entendent parler des moines d'Égypte, demandent la permission d'aller les voir et promettent de revenir bientôt. Ils y resteront une quinzaine d'années, coupées d'un bref retour à Bethléem, où on les délie de leur promesse. »
+- **Après** : « Ils entendent parler des moines d'Égypte, demandent la permission d'aller les voir et promettent de revenir bientôt. Ils ne repasseront à Bethléem que pour être déliés de cette promesse. Ils resteront en Égypte une quinzaine d'années. »
 - **Source** : cours 97/02, 198781.
 
 ### 3. Le Mont-Cassin détruit deux fois
@@ -25,7 +25,7 @@ Trois réels et six légers réparés dans `97-le-desert-l-orient-et-saint-benoi
 - **Ce que le lecteur attend** : les Lombards détruisent l'abbaye et les moines s'enfuient à Rome ; plus loin, elle est rasée en 1944, sans qu'on ait dit qu'elle avait été relevée.
 - **Gêne** : réelle.
 - **Avant** : « En février 1944, pendant la guerre, le Mont-Cassin est bombardé et rasé. On le reconstruit. »
-- **Après** : « Le Mont-Cassin, relevé vers 717, est de nouveau rasé en février 1944, pendant la guerre, par un bombardement. On le reconstruit encore. »
+- **Après** : « Le Mont-Cassin, détruit par les Lombards, avait été rebâti vers 717. En février 1944, pendant la guerre, il est bombardé et rasé. On le reconstruit encore. »
 - **Source** : cours 97/05, 451861 et 481500.
 
 ## Fils légers réparés
@@ -54,15 +54,7 @@ Trois réels et six légers réparés dans `97-le-desert-l-orient-et-saint-benoi
 - **Après** : « Le vieillard meurt. Le pèlerin achète un vieil exemplaire du gros recueil, le met dans son sac avec sa Bible et reprend la route. Il ne compte plus. »
 - **Source** : cours 97/02, 395054 ; 97/04, 156534.
 
-### 7. Barlaam
-- **Où** : leçon 17, fin de la partie « Le soleil et ses rayons ».
-- **Ce que le lecteur attend** : ce que devient l'adversaire après les conciles.
-- **Gêne** : légère.
-- **Avant** : « Des conciles, des assemblées d'évêques tenues à Constantinople en 1341, 1347 et 1351, ont donné raison à Palamas. Sa doctrine est devenue celle de l'Église byzantine, l'Église de l'Orient grec. »
-- **Après** : « Des conciles, des assemblées d'évêques tenues à Constantinople en 1341, 1347 et 1351, ont donné raison à Palamas. Condamné dès le premier, Barlaam est retourné en Italie. La doctrine de Palamas est devenue celle de l'Église byzantine, l'Église de l'Orient grec. »
-- **Source** : cours 97/04, 80715. Son passage à l'Église latine n'est pas dit : il ferait croire qu'elle a pris son parti.
-
-### 8. Le professeur bouleversé par Antoine
+### 7. Le professeur bouleversé par Antoine
 - **Où** : leçon 26, partie « Saint Augustin : “Tu étais au-dedans” ».
 - **Ce que le lecteur attend** : la leçon 1 montre Augustin bouleversé, à Milan, par l'histoire d'Antoine ; la leçon 26 raconte sa conversion sans y renvoyer.
 - **Gêne** : légère.
@@ -70,18 +62,30 @@ Trois réels et six légers réparés dans `97-le-desert-l-orient-et-saint-benoi
 - **Après** : « À trente et un ans, à Milan, où il a entendu raconter la vie d'Antoine, le moine d'Égypte, il se convertit. »
 - **Source** : cours 97/02, 412464 ; 97/01, 98878.
 
-### 9. La prédication de Dominique
+### 8. La prédication de Dominique
 - **Où** : leçon 26, partie « Saint Dominique : arriver à pied ».
 - **Ce que le lecteur attend** : on n'écoutait pas les prédicateurs à escorte ; et lui, qui vient à pied, l'a-t-on écouté ?
 - **Gêne** : légère.
 - **Avant** : « Il le fait pendant une dizaine d'années, puis il réunit des compagnons. »
-- **Après** : « Il le fait pendant une dizaine d'années. Des femmes se convertissent et se réunissent en communauté, puis des compagnons le rejoignent. »
+- **Après** : « Il le fait pendant une dizaine d'années. Des femmes se convertissent, et il les réunit en communauté. Puis des compagnons le rejoignent : ce sont les Frères prêcheurs, qu'on appelle les dominicains. »
 - **Source** : cours 97/01, 144203 (Prouilhe, puis Toulouse).
 
 ## Fils légers laissés
+- **Leçon 17, ce que devient Barlaam** : les conciles « ont donné raison à Palamas », et le lecteur sait qui a perdu ; le retour en Italie n'apportait rien à la question de la leçon.
+- **Leçon 12, ce que devient Germain après Rome** : le cours n'en dit rien (97/02).
 - **Leçon 5, le frère que le conseil devait condamner** : la parole de Moïse ferme le paragraphe et dit tout ; le cours s'arrête au même endroit (97/02, 132414).
 - **Leçon 10, l'outil que le voisin réclame** : la scène montre la colère pendant la prière, et la leçon 11 dit que Théodore ne s'emporte plus.
 - **Leçon 1, Élie qui demande la mort** : la rencontre de Dieu dans la brise est la suite que la leçon demande.
 - **Leçon 16, les ennemis de Syméon** : son exil et sa mort sont dits ; la raison (le culte rendu à son père spirituel) ouvrirait une autre histoire.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+Chaque ajout a été contrôlé dans le cours 97 (01, 02, 04, 05) ; les « avant / après » ci-dessus donnent le texte final.
+- **Théodore (leçon 11)** : phrase raccourcie. Elle répond maintenant à « par sa seule force », qui ouvre la partie, et mène droit à « sans moi, vous ne pouvez rien faire ».
+- **La promesse de Cassien (leçon 12)** : la suite passe avant les quinze ans, qui ferment de nouveau le paragraphe.
+- **Le Mont-Cassin (leçon 24)** : la destruction par les Lombards, racontée plus haut, est rappelée d'un mot ; la phrase d'origine sur 1944 est rétablie presque telle quelle.
+- **Dominique (leçon 26)** : c'est lui qui réunit les femmes converties, comme le dit le cours (97/01, 144203).
+- **Barlaam (leçon 17)** : ajout retiré, le lecteur s'en passait ; le texte d'origine est rétabli.
+- **Gardés tels quels** : l'argent de Théodore, la querelle sur Origène, le recueil du pèlerin, Antoine dans la conversion d'Augustin.
+- Relu l'ensemble en suivant les annonces et les questions : aucun autre fil réel. Les exercices, l'essentiel et les mots clés restent d'accord avec le texte.
