@@ -1,6 +1,6 @@
 # 26 · La vie, les Confessions et le philosophe : les fils laissés ouverts
 
-Quatre réels, deux légers, tous réparés. La recherche a été relue en face du texte entier : les six fils tiennent, aucun autre fil réel. Contrôle passé, longueur inchangée. Sources : cours 25 et 26, et la Chérubin.
+Trois réels, quatre légers, tous réparés (un léger ajouté à la relecture : la réponse du pape Innocent). Contrôle passé, longueur inchangée. Sources : cours 25 et 26, et la Chérubin.
 
 ## Fils réels
 
