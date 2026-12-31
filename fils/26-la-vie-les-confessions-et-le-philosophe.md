@@ -15,8 +15,8 @@ Quatre réels, deux légers, tous réparés. La recherche a été relue en face 
 - **Avant** :
   > Rien n'oblige un évêque de ce temps à se justifier devant le peuple. Augustin le fait pourtant. Il réunit les fidèles, raconte l'affaire et annonce une enquête. Quelques semaines plus tard, il en donne le résultat : il passe en revue ses clercs, presque un par un, et dit ce que chacun a fait de ses biens.
 - **Après** (ligne 611) :
-  > Rien n'oblige un évêque de ce temps à se justifier devant le peuple. Augustin le fait pourtant. Il réunit les fidèles, raconte l'affaire et annonce une enquête. Quelques semaines plus tard, il en donne le résultat : il passe en revue ses clercs, presque un par un, et dit ce que chacun a fait de ses biens. Le prêtre Leporius, par exemple, n'a plus aucun argent à lui.
-- **Source** : cours 26/02, lignes 313 et 315 (*Sermon* 356, 10). Le cours ne donne pas de bilan d'ensemble : la question « combien » est donc retirée, et un cas est donné.
+  > Rien n'oblige un évêque de ce temps à se justifier devant le peuple. Augustin le fait pourtant. Il réunit les fidèles, raconte l'affaire et annonce une enquête. Quelques semaines plus tard, il en donne le résultat : il passe en revue ses clercs, presque un par un, et dit ce que chacun a fait de ses biens. L'un de ses prêtres, par exemple, n'a plus aucun argent à lui.
+- **Source** : cours 26/02, lignes 313 et 315 (*Sermon* 356, 10 : le prêtre Leporius). Le cours ne donne pas de bilan d'ensemble : la question « combien » est donc retirée, et un cas est donné.
 
 ### 2. L'issue de la querelle des donatistes
 - **Où** : leçon 8, juste avant « La seconde querelle ».
@@ -25,7 +25,7 @@ Quatre réels, deux légers, tous réparés. La recherche a été relue en face 
 - **Avant** : rien ; le texte passait de la définition du sacrement à :
   > La seconde querelle touche Augustin de plus près. Un moine venu de la grande île que nous appelons la Grande-Bretagne, Pélage, voyait à Rome des chrétiens vivre mollement et s'excuser en disant que l'homme est faible. Il voulait les réveiller. Dieu ne commande pas l'impossible, leur disait-il : s'il nous demande d'être saints, c'est que nous en avons la force en nous, et il suffit de le vouloir.
 - **Après** (ligne 640, paragraphe ajouté devant celui-là) :
-  > En 411, les évêques catholiques et donatistes s'affrontent à Carthage devant un juge nommé par l'empereur. Augustin est l'un de ceux qui parlent pour les catholiques, et le juge leur donne raison. Une loi frappe ensuite les donatistes d'amendes et remet leurs églises aux catholiques. Beaucoup de communautés reviennent alors, d'autres résistent, et il en restera encore à la fin du VIe siècle.
+  > En 411, les évêques des deux partis débattent à Carthage devant un juge nommé par l'empereur. Augustin parle pour les catholiques, avec quelques autres, et le juge leur donne raison. Une loi frappe ensuite les donatistes d'amendes et leur retire leurs églises. Beaucoup rejoignent les catholiques, d'autres résistent, et il en restera encore à la fin du VIe siècle.
 - **Source** : cours 26/06, lignes 839, 865, 866 et 877 ; cours 26/02, ligne 565.
 
 ### 3. Héraclius, le successeur désigné
@@ -41,12 +41,12 @@ Quatre réels, deux légers, tous réparés. La recherche a été relue en face 
 ### 4. Achaz et les deux rois
 - **Où** : leçon 19, « La foi, la raison et les philosophes ».
 - **Ce que le lecteur attend** : si la ville est prise, et si Achaz écoute le prophète.
-- **Gêne** : réelle. La suite est placée avant le verset, qui ferme toujours le paragraphe et que le suivant commente.
+- **Gêne** : légère (jugée réelle à la recherche, voir la relecture). Quelques mots suffisent, et le verset ferme toujours le paragraphe.
 - **Avant** :
   > Il aimait citer une parole du prophète Isaïe. Un prophète est un homme chargé de parler au nom de Dieu. Au VIIIe siècle avant Jésus-Christ, deux rois marchent contre Jérusalem. Le roi de la ville, Achaz, tremble comme les arbres de la forêt sous le vent, dit le récit. Isaïe vient lui dire de se fier à Dieu, et il termine ainsi : {Isaïe 7:9|Si vous ne tenez pas ferme dans la foi, vous ne tiendrez pas !}
 - **Après** (ligne 1493) :
-  > Il aimait citer une parole du prophète Isaïe. Un prophète est un homme chargé de parler au nom de Dieu. Au VIIIe siècle avant Jésus-Christ, deux rois marchent contre Jérusalem. Le roi de la ville, Achaz, tremble comme les arbres de la forêt sous le vent, dit le récit. Isaïe vient lui dire que la ville ne sera pas prise, et qu'il doit se fier à Dieu. Elle ne l'est pas, en effet, mais Achaz a préféré appeler à son secours le roi d'Assyrie. Le prophète l'avait pourtant averti : {Isaïe 7:9|Si vous ne tenez pas ferme dans la foi, vous ne tiendrez pas !}
-- **Source** : Chérubin, Isaïe 7:1-9 ; 2 Rois 16:5-9.
+  > Il aimait citer une parole du prophète Isaïe. Un prophète est un homme chargé de parler au nom de Dieu. Au VIIIe siècle avant Jésus-Christ, deux rois marchent contre Jérusalem. Le roi de la ville, Achaz, tremble comme les arbres de la forêt sous le vent, dit le récit. Isaïe vient lui dire que la ville ne sera pas prise et qu'il doit se fier à Dieu, et il termine ainsi : {Isaïe 7:9|Si vous ne tenez pas ferme dans la foi, vous ne tiendrez pas !}
+- **Source** : Chérubin, Isaïe 7:1-9 (« ils ne purent s'en emparer », « cela n'arrivera pas »).
 
 ## Fils légers, réparés
 
@@ -57,7 +57,7 @@ Quatre réels, deux légers, tous réparés. La recherche a été relue en face 
 - **Avant** :
   > Le visage apaisé, il raconte tout à Alypius, qui demande à voir la page et lit la ligne suivante : {Romains 14:1|Accueillez celui qui est faible dans la foi}. Alypius prend ces mots pour lui et se joint à son ami. Ils courent trouver Monique. Elle exulte. Elle espérait un fils catholique et bien marié, et il lui est rendu tout entier donné à Dieu. Le songe est accompli : il se tient maintenant, écrit-il, debout « sur cette règle de la foi » où Dieu l'avait montré à sa mère tant d'années auparavant.
 - **Après** (ligne 386) :
-  > Le visage apaisé, il raconte tout à Alypius, qui demande à voir la page et lit la ligne suivante : {Romains 14:1|Accueillez celui qui est faible dans la foi}. Alypius prend ces mots pour lui et se joint à son ami. Ils courent trouver Monique. Elle exulte. Elle espérait un fils catholique et bien marié. Il renonce au mariage qu'elle lui avait préparé, et il lui est rendu tout entier donné à Dieu. Le songe est accompli : il se tient maintenant, écrit-il, debout « sur cette règle de la foi » où Dieu l'avait montré à sa mère tant d'années auparavant.
+  > Le visage apaisé, il raconte tout à Alypius, qui demande à voir la page et lit la ligne suivante : {Romains 14:1|Accueillez celui qui est faible dans la foi}. Alypius prend ces mots pour lui et se joint à son ami. Ils courent trouver Monique. Elle exulte. Elle espérait un fils catholique et bien marié. Il renonce au mariage qu'elle préparait, et il lui est rendu tout entier donné à Dieu. Le songe est accompli : il se tient maintenant, écrit-il, debout « sur cette règle de la foi » où Dieu l'avait montré à sa mère tant d'années auparavant.
 - **Source** : cours 26/01, lignes 828 et 839.
 
 ### 6. L'église que la cour voulait prendre
@@ -77,3 +77,28 @@ Quatre réels, deux légers, tous réparés. La recherche a été relue en face 
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+
+Les six réparations ont été relues dans leur leçon et dans leur source, puis l'initiation entière. Les « Après » ci-dessus sont ceux du texte final.
+
+- **Achaz (4)** : l'épilogue est retiré. Dire que la ville n'est pas prise alors qu'Achaz ne s'est pas fié à Dieu brouillait le verset (« vous ne tiendrez pas ») et ouvrait un autre fil, celui du roi d'Assyrie. La promesse d'Isaïe suffit : la ville ne sera pas prise. « Il termine ainsi » revient devant le verset.
+- **Les donatistes (2)** : paragraphe gardé, resserré. « Les deux partis » évite de redire « catholiques » et « donatistes » à chaque phrase.
+- **Les clercs (1)** : le nom de Leporius, qui ne revient nulle part, devient « l'un de ses prêtres ».
+- **Le mariage (5)** : « qu'elle préparait », plus court.
+- **Héraclius (3), l'église de Milan (6)** : exacts et brefs, inchangés.
+
+### Fil ajouté : la réponse du pape Innocent
+- **Où** : leçon 8, « Qui baptise ? Qui guérit ? » (ligne 643).
+- **Ce que le lecteur attend** : ce que répond le pape, à qui l'on demande de confirmer. Le texte disait seulement que sa réponse arrive.
+- **Gêne** : légère, réparée en deux mots.
+- **Avant** :
+  > C'est dans cette affaire que les évêques d'Afrique se tournent vers Rome. Ils condamnent les idées de Pélage et demandent au pape Innocent de confirmer leur décision. Quand sa réponse arrive, Augustin annonce en chaire : « la cause est terminée ; plaise à Dieu que l'erreur se termine aussi » (<i>Sermon</i> 131, 10).
+- **Après** :
+  > C'est dans cette affaire que les évêques d'Afrique se tournent vers Rome. Ils condamnent les idées de Pélage et demandent au pape Innocent de confirmer leur décision. Il la confirme, et Augustin annonce en chaire : « la cause est terminée ; plaise à Dieu que l'erreur se termine aussi » (<i>Sermon</i> 131, 10).
+- **Source** : cours 26/02, ligne 609 (« Innocent a répondu en approuvant la condamnation »).
+
+Exercices, corrigés, essentiel et mots clés des leçons touchées : en accord, rien à changer.
+
+### À savoir
+Le résultat d'ensemble de l'enquête sur les clercs (tous vivaient sans rien en propre, sauf quelques-uns que la loi empêchait encore de se défaire de leurs biens) manque au cours 26/02, ligne 315. Il est donné par une étude des Sermons 355 et 356 (revue *Concept*, université Villanova), consultée en ligne et non dans le texte d'Augustin. Il n'est donc pas entré dans l'initiation ; il la compléterait en une phrase, une fois vérifié dans le *Sermon* 356.
