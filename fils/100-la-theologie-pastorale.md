@@ -1,6 +1,6 @@
 # 100 · La théologie pastorale : les fils laissés ouverts
 
-Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastorale.source.html` après réparation.
+Trois réels et deux légers réparés, trois légers laissés à la relecture (voir « Relecture » en bas). Lignes de `100-la-theologie-pastorale.source.html` après réparation.
 
 ## 1. La promesse de Pierre
 - **Leçon** : 2, « Un troupeau confié », ligne 103.
@@ -12,7 +12,7 @@ Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastor
 
 - **Après** :
 
-> <p>Après le repas, Jésus lui pose une question : {Jean 21:15|Simon, fils de Jean, m’aimes-tu plus que ceux-ci ?} Simon est le premier nom de Pierre. Il répond que oui, et Jésus lui dit : {Jean 21:15|Fais paître mes agneaux.} Une deuxième fois, la même question, la même réponse : {Jean 21:16|Sois le berger de mes brebis.} Une troisième fois encore. Pierre a de la peine, car il comprend sans doute pourquoi la question revient trois fois. Il ne promet plus rien. Il dit seulement : {Jean 21:17|Seigneur, tu sais tout ; tu sais bien que j’ai de l’amitié pour toi.} Et Jésus répète : {Jean 21:17|Fais paître mes brebis.} Puis il lui annonce que, devenu vieux, il mourra pour lui : la promesse faite trop tôt sera tenue.</p>
+> <p>Après le repas, Jésus lui pose une question : {Jean 21:15|Simon, fils de Jean, m’aimes-tu plus que ceux-ci ?} Simon est le premier nom de Pierre. Il répond que oui, et Jésus lui dit : {Jean 21:15|Fais paître mes agneaux.} Une deuxième fois, la même question, la même réponse : {Jean 21:16|Sois le berger de mes brebis.} Une troisième fois encore. Pierre a de la peine, car il comprend sans doute pourquoi la question revient trois fois. Il ne promet plus rien. Il dit seulement : {Jean 21:17|Seigneur, tu sais tout ; tu sais bien que j’ai de l’amitié pour toi.} Et Jésus répète : {Jean 21:17|Fais paître mes brebis.} Puis il annonce à Pierre qu'il mourra un jour pour lui : la promesse faite trop tôt sera tenue.</p>
 
 - **Source** : Jean 21:18-19 ; cours 100/02, lignes 500-501 (« Pierre avait dit trop tôt « je donnerai ma vie pour toi ». Il le fera »).
 
@@ -38,9 +38,7 @@ Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastor
 
 > <p>Après la résurrection de Jésus, ses Apôtres se mettent à prêcher. Le jour de la Pentecôte, cinquante jours après Pâques, une foule s'assemble autour d'eux à Jérusalem. Pierre se lève et leur dit que Jésus, cloué sur une croix quelques semaines plus tôt, est vivant : Dieu l'a ressuscité et l'a fait Seigneur. Ils ont le cœur transpercé, raconte le livre des Actes, et ils demandent : {Actes 2:37|Frères, que devons-nous faire ?} Pierre les appelle à changer de vie et à recevoir le baptême.</p>
 
-- **Après** :
-
-> <p>Après la résurrection de Jésus, ses Apôtres se mettent à prêcher. Le jour de la Pentecôte, cinquante jours après Pâques, une foule s'assemble autour d'eux à Jérusalem. Pierre se lève et leur dit que Jésus, cloué sur une croix quelques semaines plus tôt, est vivant : Dieu l'a ressuscité et l'a fait Seigneur. Ils ont le cœur transpercé, raconte le livre des Actes, et ils demandent : {Actes 2:37|Frères, que devons-nous faire ?} Pierre les appelle à changer de vie et à recevoir le baptême. Environ trois mille personnes le font ce jour-là.</p>
+- **Après** : ajout retiré à la relecture, le texte est revenu à l'avant.
 
 - **Source** : Actes 2:41 ; cours 100/04, ligne 363.
 
@@ -52,9 +50,7 @@ Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastor
 
 > <p>Ensuite, ils se mettent à expliquer. Dieu est juste, disent-ils, et si Job souffre, c'est qu'il a péché. Job proteste. Ils insistent, et chacun de leurs discours le blesse un peu plus. À la fin du livre, Dieu lui-même leur donne tort.</p>
 
-- **Après** :
-
-> <p>Ensuite, ils se mettent à expliquer. Dieu est juste, disent-ils, et si Job souffre, c'est qu'il a péché. Job proteste. Ils insistent, et chacun de leurs discours le blesse un peu plus. À la fin du livre, Dieu lui-même leur donne tort, et il met fin au malheur de Job.</p>
+- **Après** : ajout retiré à la relecture, le texte est revenu à l'avant.
 
 - **Source** : Job 42:7-10 (« le Seigneur changea son sort »).
 
@@ -70,7 +66,7 @@ Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastor
 
 > <p>François a approuvé ces critères et les a fait publier comme magistère authentique, c'est-à-dire comme son enseignement officiel. Rome a précisé en 2023 qu'il ne s'agit pas d'une permission générale.</p>
 >
-> <p>À la femme de tout à l'heure, personne ne peut donc répondre d'avance. Selon ces critères, un prêtre écoute toute son histoire et cherche avec elle ce qui dépend vraiment d'elle. Si sa responsabilité est diminuée, ce chemin peut la mener aux sacrements. Il peut aussi lui ouvrir une autre place dans la vie de l'Église.</p>
+> <p>Que dire alors à la femme de tout à l'heure ? Que personne ne peut lui répondre d'avance, et qu'un prêtre peut chercher avec elle ce qui dépend vraiment d'elle. Selon ces critères, si sa responsabilité est diminuée, ce chemin peut la mener aux sacrements. Il peut aussi l'aider à prendre part autrement à la vie de l'Église.</p>
 
 - **Source** : Cours 100/06, exemple de la ligne 1060, puis lignes 1067 et 1072 (critères de Buenos Aires, réponse de Rome en 2023 : discernement avec un prêtre, responsabilité diminuée, pas de permission générale, autres formes d'intégration possibles). Le paragraphe suivant de la leçon dit toujours que cette lecture reste discutée ; il n'est pas touché.
 
@@ -84,7 +80,7 @@ Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastor
 
 - **Après** :
 
-> <p>Samuel ne se trompe pas en croyant qu'on l'appelle. Il se trompe sur celui qui appelle. La troisième fois, Éli comprend. Il pourrait aller écouter lui-même, ou expliquer à l'enfant ce que Dieu lui veut. Il lui apprend seulement quoi répondre : {1 Samuel 3:9|Parle, Seigneur, ton serviteur écoute.} Et il ne vient pas avec lui. La quatrième fois, Samuel est seul avec Dieu, et il répond. Dieu lui parle, cette nuit-là et d'autres fois ensuite. L'enfant grandit, et tout Israël reconnaît en lui un prophète.</p>
+> <p>Samuel ne se trompe pas en croyant qu'on l'appelle. Il se trompe sur celui qui appelle. La troisième fois, Éli comprend. Il pourrait aller écouter lui-même, ou expliquer à l'enfant ce que Dieu lui veut. Il lui apprend seulement quoi répondre : {1 Samuel 3:9|Parle, Seigneur, ton serviteur écoute.} Et il ne vient pas avec lui. La quatrième fois, l'enfant que tout Israël reconnaîtra un jour comme prophète est seul avec Dieu, et il répond.</p>
 
 - **Source** : 1 Samuel 3:10-11 et 3:19-21. Le message contre la maison d'Éli n'est pas raconté : il aurait ouvert une autre histoire (les fils d'Éli).
 
@@ -98,7 +94,7 @@ Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastor
 
 - **Après** :
 
-> <p>On objectera qu'une conscience peut se tromper. C'est vrai, même de bonne foi, et il faut donc la former, par la prière, l'Écriture, l'enseignement de l'Église, l'avis de personnes sages. La liberté de conscience ne veut pas dire que chacun décide de ce qui est bien. L'accompagnateur propose alors la vérité sans la cacher, et sans l'imposer. Jésus a fait ainsi. Un jour, beaucoup de disciples le quittent après une parole qu'ils jugent trop dure. Il ne la retire pas, et il ne court pas après eux. Il se tourne vers les Douze : {Jean 6:67|Et vous, ne voulez-vous pas partir, vous aussi ?} Pierre répond pour eux tous : {Jean 6:68|Seigneur, à qui irions-nous ? Tu as les paroles de la vie éternelle.} Ils restent, et personne ne les y a forcés.</p>
+> <p>On objectera qu'une conscience peut se tromper. C'est vrai, même de bonne foi, et il faut donc la former, par la prière, l'Écriture, l'enseignement de l'Église, l'avis de personnes sages. La liberté de conscience ne veut pas dire que chacun décide de ce qui est bien. L'accompagnateur propose alors la vérité sans la cacher, et sans l'imposer. Jésus a fait ainsi. Un jour, beaucoup de disciples le quittent après une parole qu'ils jugent trop dure. Il ne la retire pas, et il ne court pas après eux. Il se tourne vers les Douze : {Jean 6:67|Et vous, ne voulez-vous pas partir, vous aussi ?} Pierre répond pour eux tous : {Jean 6:68|Seigneur, à qui irions-nous ? Tu as les paroles de la vie éternelle.}</p>
 
 - **Source** : Jean 6:68-69.
 
@@ -110,9 +106,7 @@ Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastor
 
 > <p>On n'oublie pas ses parents. Ils sont souvent épuisés, et souvent seuls. Garder Louis quelques heures pour qu'ils sortent ensemble ne demande aucune compétence, et cela change une semaine.</p>
 
-- **Après** :
-
-> <p>On n'oublie pas ses parents. On retourne les voir, et l'on cherche avec eux comment faire à Louis une place dans le groupe. Ils sont souvent épuisés, et souvent seuls. Garder Louis quelques heures pour qu'ils sortent ensemble ne demande aucune compétence, et cela change une semaine.</p>
+- **Après** : ajout retiré à la relecture, le texte est revenu à l'avant.
 
 - **Source** : Cours 100/07, ligne 873 (« accueillir Louis, avec ses parents, et chercher avec eux comment l'intégrer au groupe »).
 
@@ -128,3 +122,17 @@ Trois réels et cinq légers, tous réparés. Lignes de `100-la-theologie-pastor
 
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Faits et versets contrôlés dans la Chérubin (Jean 6 et 21, Actes 2, 1 Samuel 3, Job 42) et dans les cours 100/02, 100/04, 100/06 et 100/07. L'initiation entière a été relue en suivant ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+- **1, Pierre** : gardé, phrase raccourcie. « Devenu vieux, il mourra pour lui » laissait hésiter sur qui meurt pour qui.
+- **2, l'écriture sur le sol** : gardé tel quel.
+- **3, la Pentecôte** : ajout retiré. Pierre a répondu à la question, et la leçon parle de ce que les Apôtres annonçaient ; le chiffre était un épilogue.
+- **4, Job** : ajout retiré. Le passage porte sur les amis, « Dieu lui-même leur donne tort » ferme le paragraphe, et la fin heureuse affaiblissait ce que l'on dit au malade, à qui l'on ne promet pas la guérison.
+- **5, la femme et la continence** : gardé, réécrit. Le paragraphe répond maintenant à la question posée (« Que lui dire ? »). « Écoute toute son histoire » est parti, car la fin de la leçon le dit déjà de Nathalie et Laurent. Les conditions restent : ces critères, responsabilité diminuée, « peut ».
+- **6, Samuel** : la suite tient dans la phrase, avant « et il répond », qui redevient la dernière et mène à « Une personne appelle, une autre répond ».
+- **7, les Douze** : la réponse de Pierre reste ; « Ils restent, et personne ne les y a forcés » est retiré, car il expliquait ce que l'on venait de lire.
+- **8, Louis** : ajout retiré. La règle (« Louis a droit au catéchisme et aux sacrements ») répond au refus, et la phrase séparait « On n'oublie pas ses parents » de sa raison.
+
+Humaniser passé sur les phrases ajoutées ou changées. Vérification et assemblage passés.
