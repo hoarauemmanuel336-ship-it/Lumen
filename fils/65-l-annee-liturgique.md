@@ -1,6 +1,6 @@
 # 65 · L'année liturgique : les fils laissés ouverts
 
-Quatre réels, quatre légers, tous réparés ; quelques petits manques laissés. Texte lu en entier. Contrôle passé (corps : 21 899 mots, puis 21 972). Aucune décision à demander.
+Quatre réels, cinq légers (dont un trouvé à la relecture), tous réparés ; quelques petits manques laissés. Texte lu en entier. Contrôle passé (corps : 21 899 mots, puis 21 972). Aucune décision à demander.
 
 ## Fils réels
 
@@ -11,11 +11,11 @@ Quatre réels, quatre légers, tous réparés ; quelques petits manques laissés
 - **Avant** :
   > L'usage du dimanche a fini par l'emporter.
 - **Après** :
-  > On ignore ce que Victor fit ensuite, mais la grande rupture n'a pas eu lieu, et l'usage du dimanche a fini par l'emporter.
+  > On ignore ce que Victor a décidé ensuite, mais l'Église ne s'est pas divisée, et l'usage du dimanche a fini par l'emporter.
 - **Avant** (corrigé) :
   > Irénée, pourtant partisan du dimanche, lui a rappelé cet exemple. On apprend qu'une différence de coutume ne suffit pas à rompre l'unité quand la foi est la même.
 - **Après** (corrigé) :
-  > Irénée, pourtant partisan du dimanche, lui a rappelé cet exemple, et la grande rupture n'a pas eu lieu. On apprend qu'une différence de coutume ne suffit pas à rompre l'unité quand la foi est la même.
+  > Irénée, pourtant partisan du dimanche, lui a rappelé cet exemple, et l'Église ne s'est pas divisée. On apprend qu'une différence de coutume ne suffit pas à rompre l'unité quand la foi est la même.
 - **Source** : cours 23/12 (« On ignore ce que fit Victor ensuite. La rupture générale n'a pas eu lieu, et la célébration de Pâques le dimanche finit par s'imposer à tous ») ; cours 27/06 (« Les sources ne le disent pas clairement ») ; cours 65/08.
 
 ### 2. Polycarpe, présenté deux fois comme un inconnu
@@ -33,9 +33,9 @@ Quatre réels, quatre légers, tous réparés ; quelques petits manques laissés
 - **Ce que le lecteur attend** : deux rois marchent contre la ville, Achaz et son peuple tremblent, Dieu donne un signe : la ville est-elle prise ?
 - **Gêne** : réelle.
 - **Avant** :
-  > Devant deux armées, Dieu promet un enfant.
+  > Le nom hébreu <i>Immanu'el</i> veut dire « Dieu avec nous ». Devant deux armées, Dieu promet un enfant.
 - **Après** :
-  > Devant deux armées, qui ne prendront pas la ville, Dieu promet un enfant.
+  > Le nom hébreu <i>Immanu'el</i> veut dire « Dieu avec nous », et de fait la ville ne sera pas prise. Devant deux armées, Dieu promet un enfant.
 - **Source** : Chérubin, Isaïe 7:1 (« pour attaquer Jérusalem ; mais ils ne purent s'en emparer »).
 
 ### 4. L'enfant emmené en Égypte
@@ -55,7 +55,7 @@ Quatre réels, quatre légers, tous réparés ; quelques petits manques laissés
 - **Avant** :
   > Et la troisième année, on lit comment l'ange a rassuré Joseph.
 - **Après** :
-  > Et la troisième année, on lit comment l'ange a rassuré Joseph, qui pensait se séparer de Marie : cet enfant vient de l'Esprit Saint.
+  > Et la troisième année, on lit comment l'ange a rassuré Joseph, qui pensait se séparer de Marie : l'enfant qu'elle porte vient de l'Esprit Saint.
 - **Source** : Chérubin, Matthieu 1:19-20 ; cours 65/02 (« L'ange lui révèle ce qui s'est passé en Marie »).
 
 ### 6. Samira dans la nuit de Pâques
@@ -85,9 +85,27 @@ Quatre réels, quatre légers, tous réparés ; quelques petits manques laissés
   > Et l'Église ne fête que trois naissances sur la terre, celles de Jésus, de Jean-Baptiste et de Marie, sa mère : tous les trois sont venus au monde déjà saints.
 - **Source** : cours 65/10 (« Ce sont des naissances déjà saintes : le Christ est le Saint de Dieu, Jean est rempli de l'Esprit Saint dès le sein de sa mère, Marie a été préservée du péché dès sa conception »).
 
+### 9. Le roi parle « aux uns » : et aux autres ? (trouvé à la relecture)
+- **Où** : leçon 15, « Un roi sur une croix ».
+- **Ce que le lecteur attend** : « le roi dira aux uns » appelle « aux autres », qui ne venait pas.
+- **Avant** :
+  > L'année A, Jésus raconte qu'à la fin le roi dira aux uns qu'ils l'ont nourri quand il avait faim et visité quand il était en prison. Ils n'en ont aucun souvenir.
+- **Après** :
+  > L'année A, Jésus raconte qu'à la fin le roi dira aux uns qu'ils l'ont nourri quand il avait faim et visité quand il était en prison, et aux autres qu'ils ne l'ont pas fait. Tous s'étonnent : quand l'ont-ils vu ?
+- **Source** : Chérubin, Matthieu 25:34-45 (les deux groupes demandent « quand t'avons-nous vu »).
+
 ## Laissés, avec la raison
 - **Leçon 6, la quatrième messe de Noël, la veille au soir** : le texte la nomme sans dire ce que l'on y lit, et le tableau n'en montre que trois. Il annonce bien « trois messes pour le même jour » ; la quatrième est une précision de calendrier.
 - **Leçon 11, la Samaritaine qui court chercher les gens de sa ville** : on ne dit pas qu'ils viennent et qu'ils croient. Le récit est là pour l'eau vive, et il a rempli son rôle.
 - **Leçon 14, le disciple qui demande à apprendre à prier** : la réponse de Jésus n'est pas donnée. La phrase montre seulement que l'histoire continue de semaine en semaine.
 - **Leçon 17, les dix fêtes d'obligation** : seules les quatre de France sont nommées, celles dont le lecteur a besoin.
 - **Leçon 18, la conversion de saint Paul** : elle n'est pas racontée. C'est une simple mention, pour montrer qu'un même saint change de couleur.
+
+## Relecture
+Initiation relue en entier, chaque ajout contrôlé dans sa source. Les « avant / après » ci-dessus sont à jour.
+- **Fil 1 (Victor)** : « la grande rupture n'a pas eu lieu » parlait d'une rupture que rien n'avait annoncée sous ce nom. « L'Église ne s'est pas divisée » dit la même chose que le cours (« La rupture générale n'a pas eu lieu ») en mots simples. Corrigé accordé.
+- **Fil 3 (les deux armées)** : l'incise coupait en deux la phrase forte « Devant deux armées, Dieu promet un enfant ». La suite passe avant elle, près du sens du nom « Dieu avec nous », et la phrase retrouve son texte d'origine.
+- **Fil 5 (Joseph)** : « cet enfant » pouvait désigner Jean-Baptiste, nommé juste avant ; « l'enfant qu'elle porte » lève le doute.
+- **Fil 9 (« aux uns »)** : ajouté.
+- **Fils 2, 4, 6, 7 et 8** : gardés tels quels, justes et courts.
+- Aucune décision à demander.
