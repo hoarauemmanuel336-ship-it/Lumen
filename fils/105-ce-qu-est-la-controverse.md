@@ -1,6 +1,6 @@
 # 105 · Ce qu'est la controverse : les fils laissés ouverts
 
-Cinq réels, sept légers réparés. Contrôle passé (corps : +1 %). Sources : cours 105 surtout, et la Chérubin.
+Cinq réels, sept légers réparés (textes « après » remis à jour à la relecture). Contrôle passé (corps : +1 %). Sources : cours 105 surtout, et la Chérubin.
 
 ## Fils réels
 
@@ -11,7 +11,7 @@ Cinq réels, sept légers réparés. Contrôle passé (corps : +1 %). Sources : 
 - **Avant** (ligne 432) :
   > On cherche enfin ce qui rend cette doctrine attirante, et c'est le geste le plus négligé. Une pensée qui rassemble des millions de fidèles depuis des siècles ne tient pas par sottise : elle répond à une attente. Le karma répond à une vraie question, celle de la justice devant le malheur des innocents. Il l'explique sans faire de Dieu l'auteur de ces inégalités, et il appelle chacun à bien agir. La critique catholique aura beaucoup à en dire. Elle devra aussi montrer comment la foi répond à la question que le karma posait.
 - **Après** (ligne 432) :
-  > On cherche enfin ce qui rend cette doctrine attirante, et c'est le geste le plus négligé. Une pensée qui rassemble des millions de fidèles depuis des siècles ne tient pas par sottise : elle répond à une attente. Le karma répond à une vraie question, celle de la justice devant le malheur des innocents. Il l'explique sans faire de Dieu l'auteur de ces inégalités, et il appelle chacun à bien agir. Une fois cela compris, un catholique peut objecter que, si toute souffrance est le fruit d'une faute, il n'y a plus d'innocents ; or, dans la Bible, Dieu défend Job, un juste qui souffre, contre ceux qui le croient puni. Il lui reste à dire ce que la foi répond à la même question. Elle n'explique pas chaque malheur. Elle montre en Jésus l'innocent qui a souffert avec nous, et elle attend de Dieu la justice et la résurrection.
+  > On cherche enfin ce qui rend cette doctrine attirante, et c'est le geste le plus négligé. Une pensée qui rassemble des millions de fidèles depuis des siècles ne tient pas par sottise : elle répond à une attente. Le karma répond à une vraie question, celle de la justice devant le malheur des innocents. Il l'explique sans faire de Dieu l'auteur de ces inégalités, et il appelle chacun à bien agir. Cela compris, on peut objecter : si toute souffrance est le fruit d'une faute, il n'y a plus d'innocents. Or, dans la Bible, Dieu défend Job, un juste qui souffre, contre ceux qui le croient puni. Il reste à dire ce que la foi répond à la même question. Sans expliquer chaque malheur, elle montre en Jésus l'innocent qui a souffert avec nous, et elle attend de Dieu la justice et la résurrection.
 - **Source** : cours 105/14, leçon « Le karma et la souffrance des innocents » (lignes 778 à 830) ; Job 42:7.
 
 ### 2. « Un dieu » ou « Dieu » : ce que dit le texte grec
@@ -21,8 +21,8 @@ Cinq réels, sept légers réparés. Contrôle passé (corps : +1 %). Sources : 
 - **Avant** (ligne 553) :
   > Un <b>Témoin de Jéhovah</b> vous reprochera peut-être de fêter Noël. Mais avant de savoir comment fêter une naissance, il faut savoir qui est né. Il tient le Christ pour une créature, la plus haute de toutes. L'Évangile selon Jean commence par une phrase sur le Fils de Dieu, qu'il appelle le Verbe, la Parole. La Bible des Témoins la termine par « la Parole était un dieu ». La nôtre porte : {Jean 1:1|Au commencement était le Verbe, et le Verbe était auprès de Dieu, et le Verbe était Dieu.} On regarde alors avec lui le texte grec, puis la suite de l'Évangile, jusqu'à la scène où l'apôtre Thomas, qui refusait de croire à la résurrection, voit Jésus vivant et lui dit : {Jean 20:28|Mon Seigneur et mon Dieu !}
 - **Après** (ligne 553) :
-  > Un <b>Témoin de Jéhovah</b> vous reprochera peut-être de fêter Noël. Mais avant de savoir comment fêter une naissance, il faut savoir qui est né. Il tient le Christ pour une créature, la plus haute de toutes. L'Évangile selon Jean commence par une phrase sur le Fils de Dieu, qu'il appelle le Verbe, la Parole. La Bible des Témoins la termine par « la Parole était un dieu ». La nôtre porte : {Jean 1:1|Au commencement était le Verbe, et le Verbe était auprès de Dieu, et le Verbe était Dieu.} On regarde alors avec lui le texte grec. Il n'oblige pas à écrire « un dieu » : la même tournure se trouve dans {1 Jean 4:8|Dieu est amour}, et personne n'y traduit « un amour ». Puis on lit la suite de l'Évangile, où tout ce qui a été fait l'a été par le Verbe, jusqu'à la scène où l'apôtre Thomas, qui refusait de croire à la résurrection, voit Jésus vivant et lui dit : {Jean 20:28|Mon Seigneur et mon Dieu !}
-- **Source** : cours 105/18, lignes 330 à 346 ; 1 Jean 4:8 et Jean 1:3 (Chérubin).
+  > Un <b>Témoin de Jéhovah</b> vous reprochera peut-être de fêter Noël. Mais avant de savoir comment fêter une naissance, il faut savoir qui est né. Il tient le Christ pour une créature, la plus haute de toutes. L'Évangile selon Jean commence par une phrase sur le Fils de Dieu, qu'il appelle le Verbe, la Parole. La Bible des Témoins la termine par « la Parole était un dieu ». La nôtre porte : {Jean 1:1|Au commencement était le Verbe, et le Verbe était auprès de Dieu, et le Verbe était Dieu.} On regarde alors avec lui le texte grec. Il n'oblige pas à écrire « un dieu » : la même tournure se trouve dans {1 Jean 4:8|Dieu est amour}, où la Bible des Témoins n'écrit pas « un amour ». Puis on lit la suite de l'Évangile, jusqu'à la scène où l'apôtre Thomas, qui refusait de croire à la résurrection, voit Jésus vivant et lui dit : {Jean 20:28|Mon Seigneur et mon Dieu !}
+- **Source** : cours 105/18, lignes 330 à 346 (la Bible des Témoins traduit « Dieu est amour ») ; 1 Jean 4:8 (Chérubin).
 
 ### 3. Les « frères de Jésus »
 - **Où** : leçon 19, « Écrire, débattre, converser ».
@@ -56,19 +56,15 @@ Cinq réels, sept légers réparés. Contrôle passé (corps : +1 %). Sources : 
 
 ## Fils légers, réparés
 
-### 6. Le choix du peuple au Carmel
-- **Où** : leçon 16, « Le dilemme, juste ou faux », renoué dans la leçon 18.
-- **Ce que le lecteur attend** : le peuple se tait devant Élie ; que choisit-il ? Dans la leçon 18, rien ne reliait le retour d'Élie à cette scène.
+### 6. Élie, du Carmel au désert
+- **Où** : leçon 18, qui reprend la scène de la leçon 16.
+- **Ce que le lecteur attend** : dans la leçon 18, rien ne reliait le retour d'Élie à cette scène.
 - **Gêne** : légère.
-- **Avant** (ligne 963) :
-  > Au IXe siècle avant Jésus, le peuple d'Israël voudrait garder deux cultes à la fois. Il prie le Seigneur, le Dieu de ses pères, et il honore aussi Baal, un dieu de ses voisins à qui l'on demandait la pluie. Le prophète Élie, l'homme que Dieu envoie parler en son nom, rassemble tout le monde sur une montagne, le Carmel. {1 Rois 18:21|Jusqu’à quand boiterez-vous entre deux partis ? Si le Seigneur est Dieu, suivez-le ; si c’est Baal, suivez-le !} Personne ne répond rien. S'il n'y a qu'un seul Dieu, on ne peut pas en servir deux, et le peuple n'a pas de troisième voie à proposer.
-- **Après** (ligne 963) :
-  > Au IXe siècle avant Jésus, le peuple d'Israël voudrait garder deux cultes à la fois. Il prie le Seigneur, le Dieu de ses pères, et il honore aussi Baal, un dieu de ses voisins à qui l'on demandait la pluie. Le prophète Élie, l'homme que Dieu envoie parler en son nom, rassemble tout le monde sur une montagne, le Carmel. {1 Rois 18:21|Jusqu’à quand boiterez-vous entre deux partis ? Si le Seigneur est Dieu, suivez-le ; si c’est Baal, suivez-le !} Personne ne répond rien. S'il n'y a qu'un seul Dieu, on ne peut pas en servir deux, et le peuple n'a pas de troisième voie à proposer. Il choisit le soir même, quand le feu du ciel tombe sur l'offrande d'Élie : {1 Rois 18:39|Vraiment, c’est le Seigneur qui est Dieu !}
 - **Avant** (ligne 1087) :
   > Même un prophète peut y tomber. Élie vient de défendre son Dieu devant tout le peuple d'Israël, et la reine veut le faire mourir. Il s'enfuit au désert, épuisé, et se plaint à Dieu : {1 Rois 19:14|Je suis resté, moi seul, et l’on cherche à m’ôter la vie.} Il se croit le dernier fidèle. Dieu lui répond qu'il s'en est gardé en Israël {1 Rois 19:18|sept mille hommes : tous ceux dont les genoux n’ont pas plié devant Baal}, l'idole que les autres adorent. Ce qu'Élie avait vu était réel, mais il n'avait pas tout vu.
 - **Après** (ligne 1087) :
-  > Même un prophète peut y tomber. Élie vient de défendre son Dieu sur le Carmel, devant tout le peuple d'Israël, et la reine veut le faire mourir. Il s'enfuit au désert, épuisé, et se plaint à Dieu : {1 Rois 19:14|Je suis resté, moi seul, et l’on cherche à m’ôter la vie.} Il se croit le dernier fidèle. Dieu lui répond qu'il s'en est gardé en Israël {1 Rois 19:18|sept mille hommes : tous ceux dont les genoux n’ont pas plié devant Baal}, l'idole que les autres ont adorée. Ce qu'Élie avait vu était réel, mais il n'avait pas tout vu.
-- **Source** : 1 Rois 18:36-39 et 19:18 (Chérubin) ; cours 105/02, ligne 1559. « Ont adorée », au passé, accorde la leçon 18 avec la suite ajoutée.
+  > Même un prophète peut y tomber. Élie vient de défendre son Dieu sur le Carmel, devant tout le peuple d'Israël, et la reine veut le faire mourir. Il s'enfuit au désert, épuisé, et se plaint à Dieu : {1 Rois 19:14|Je suis resté, moi seul, et l’on cherche à m’ôter la vie.} Il se croit le dernier fidèle. Dieu lui répond qu'il s'en est gardé en Israël {1 Rois 19:18|sept mille hommes : tous ceux dont les genoux n’ont pas plié devant Baal}, l'idole que les autres adorent. Ce qu'Élie avait vu était réel, mais il n'avait pas tout vu.
+- **Source** : 1 Rois 18:19-21 et 19:18 (Chérubin).
 
 ### 7. La réponse brève sur Noël
 - **Où** : leçon 14, « Remonter au principe, et savoir qui doit prouver ».
@@ -97,8 +93,9 @@ Cinq réels, sept légers réparés. Contrôle passé (corps : +1 %). Sources : 
 - **Avant** (ligne 1354) :
   > Il l'a défendu pendant quarante-cinq ans. Des empereurs, qui voulaient la paix à tout prix ou qui penchaient pour l'autre camp, l'ont chassé cinq fois de sa ville. En 359, la plupart des évêques ont cédé à la pression de l'empereur et signé une formule qui abandonnait celle de Nicée. Athanase a tenu bon.
 - **Après** (ligne 1354) :
-  > Il l'a défendu pendant quarante-cinq ans. Des empereurs, qui voulaient la paix à tout prix ou qui penchaient pour l'autre camp, l'ont chassé cinq fois de sa ville. En 359, la plupart des évêques ont cédé à la pression de l'empereur et signé une formule qui abandonnait celle de Nicée. Athanase a tenu bon, et en 381, après sa mort, un concile réuni à Constantinople a confirmé la foi de Nicée.
-- **Source** : cours 105/03, lignes 262 et 273 (mort d'Athanase en 373, concile de 381).
+  > Il l'a défendu pendant quarante-cinq ans. Des empereurs, qui voulaient la paix à tout prix ou qui penchaient pour l'autre camp, l'ont chassé cinq fois de sa ville. En 359, la plupart des évêques ont cédé à la pression de l'empereur et signé une formule qui abandonnait celle de Nicée, qu'un nouveau concile ne confirmera qu'en 381. Athanase, lui, a tenu bon.
+- **Aussi** (ligne 1355) : « Voici pourtant ce qu'il écrit cette année-là » devient « ce qu'il écrit en 359 », pour qu'on ne comprenne pas 381.
+- **Source** : cours 105/03, lignes 273 et 317.
 
 ### 10. Les rencontres proposées aux donatistes
 - **Où** : leçon 23, « Augustin : se souvenir qu'on s'est trompé ».
@@ -107,8 +104,8 @@ Cinq réels, sept légers réparés. Contrôle passé (corps : +1 %). Sources : 
 - **Avant** (ligne 1409) :
   > Augustin les appelle ses frères, « qu'ils le veuillent ou non ». Pendant vingt ans, il propose à leurs évêques des rencontres où tout serait noté par écrit. Comme la plupart des gens ignorent d'où vient la séparation, il compose même un chant à refrain, dans la langue de tous les jours, pour que le peuple connaisse l'histoire.
 - **Après** (ligne 1409) :
-  > Augustin les appelle ses frères, « qu'ils le veuillent ou non ». Pendant vingt ans, il propose à leurs évêques des rencontres où tout serait noté par écrit. Presque tous se dérobent, jusqu'à la grande conférence que l'empereur leur impose à Carthage, en 411, et où son envoyé donne raison aux catholiques. Comme la plupart des gens ignorent d'où vient la séparation, il compose même un chant à refrain, dans la langue de tous les jours, pour que le peuple connaisse l'histoire.
-- **Source** : cours 105/03, ligne 522 ; cours 26/06, lignes 865 et 884.
+  > Augustin les appelle ses frères, « qu'ils le veuillent ou non ». Pendant vingt ans, il propose à leurs évêques des rencontres où tout serait noté par écrit ; presque tous se dérobent. Comme la plupart des gens ignorent d'où vient la séparation, il compose même un chant à refrain, dans la langue de tous les jours, pour que le peuple connaisse l'histoire.
+- **Source** : cours 105/03, ligne 522.
 
 ### 11. Où la messe est dans la Bible
 - **Où** : leçon 27, « Canisius et Bellarmin : instruire, puis être exact ».
@@ -136,6 +133,21 @@ Cinq réels, sept légers réparés. Contrôle passé (corps : +1 %). Sources : 
 - Leçon 4, le corps de Moïse que se disputent Michel et le diable : la raison de la dispute n'est pas dite. La lettre de Jude ne la donne pas, et la règle qu'on en tire n'en dépend pas.
 - Leçon 26, les critères de Riccoldo : « un musulman a ses réponses », sans les dire. La leçon porte sur l'obligation d'accepter pour soi les mêmes critères.
 
+- Leçon 16, le choix du peuple au Carmel : le silence du peuple suffit à l'exemple du dilemme (ajout retiré à la relecture).
+- Leçon 23, la conférence de Carthage de 411 : retirée à la relecture, elle demandait à son tour des explications.
+
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les douze réparations relues dans leur leçon, chaque ajout contrôlé dans la source ouverte. Sept gardées telles quelles : « frères de Jésus » (3), Thonon (4), Inquisition (5), Noël (7), évangiles cachés (8), dernier repas (11), Antichrist (12). Cinq reprises :
+
+- **Karma (1)** : allégé, et ramené au « on » de la leçon. Le fond ne change pas.
+- **Texte grec (2)** : « personne n'y traduit » disait plus que la source ; le cours dit que la Bible des Témoins elle-même traduit « Dieu est amour », ce qui est plus fort. La phrase sur « tout ce qui a été fait » est retirée : c'était un second argument, laissé sans conclusion.
+- **Carmel (6)** : le feu du ciel est retiré de la leçon 16. C'était un épilogue après un exemple : il coupait le lien avec « un raisonnement de ce genre », et ouvrait une autre question, celle de l'offrande. « Sur le Carmel » reste dans la leçon 18 ; « adorent » y est rétabli.
+- **Athanase (9)** : « Athanase a tenu bon » ferme de nouveau le paragraphe, et 381 passe avant. L'ajout rendait fausse la phrase suivante (« cette année-là » renvoyait à 381, après sa mort) : elle dit maintenant « en 359 ».
+- **Donatistes (10)** : réduit à « presque tous se dérobent ». La conférence imposée par l'empereur s'accordait mal avec la leçon 30, qui condamne le débat imposé, et elle séparait les rencontres du chant (393).
+
+Annonces et questions des trente et une leçons et du bilan suivies une à une : aucun autre fil réel. Exercices, essentiels et mots clés s'accordent avec le texte réparé.
