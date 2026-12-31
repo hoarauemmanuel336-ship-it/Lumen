@@ -10,7 +10,7 @@ Lecture entière de `17-ceux-d-apres-l-exil.source.html` (20 leçons et le bilan
 - **Avant** (ligne 380) :
   > <p>Vingt-trois jours ont passé depuis la première parole d'Aggée. En pleine saison des récoltes, pour une communauté pauvre, c'est peu. Cinq ans plus tard, en 515, le nouveau Temple sera achevé.</p>
 - **Après** (ligne 380) :
-  > <p>Vingt-trois jours ont passé depuis la première parole d'Aggée. En pleine saison des récoltes, pour une communauté pauvre, c'est peu. Cette fois, les intrigues des voisins n'y changeront rien : Darius, le nouveau roi des Perses, confirmera la permission donnée par Cyrus. Cinq ans plus tard, en 515, le nouveau Temple sera achevé.</p>
+  > <p>Vingt-trois jours ont passé depuis la première parole d'Aggée. En pleine saison des récoltes, pour une communauté pauvre, c'est peu. Cette fois, rien n'arrêtera le chantier : Darius, le nouveau roi des Perses, confirmera la permission donnée par Cyrus. Cinq ans plus tard, en 515, le nouveau Temple sera achevé.</p>
 - **Source** : Esdras 6:6-12 (Darius ordonne aux officiers de la région de laisser bâtir) et 6:14-15 ; `cours/17/20.txt`, lignes 136, 160 et 167.
 
 ### 2. Leçon 6, « Aggée : la sainteté ne s'attrape pas », partie « Tel est ce peuple »
@@ -19,7 +19,7 @@ Lecture entière de `17-ceux-d-apres-l-exil.source.html` (20 leçons et le bilan
 - **Avant** (ligne 445) :
   > <p>En décembre, le grain est en terre et les arbres sont nus. Personne ne peut vérifier la promesse avant l'été. Il faut la croire et continuer à porter des pierres.</p>
 - **Après** (ligne 445) :
-  > <p>En décembre, le grain est en terre et les arbres sont nus. Personne ne peut vérifier la promesse avant l'été, et le livre d'Aggée s'arrête ce jour-là, sans dire quelle fut la moisson. Il faut croire Dieu sur parole et continuer à porter des pierres.</p>
+  > <p>Le livre d'Aggée s'arrête ce jour-là, et il ne dit pas ce que fut la moisson. En décembre, le grain est en terre et les arbres sont nus. Personne ne peut vérifier la promesse avant l'été. Il faut la croire et continuer à porter des pierres.</p>
 - **Source** : Aggée 2:18-23 : les deux dernières paroles sont du même jour, et le livre finit là ; `cours/17/20.txt`, ligne 531. La source se tait, le texte le dit.
 
 ### 3. Leçon 13, « Zacharie : un roi sur un âne, un berger à trente pièces », partie « Trente pièces dans le Temple »
@@ -37,7 +37,7 @@ Lecture entière de `17-ceux-d-apres-l-exil.source.html` (20 leçons et le bilan
 - **Avant** (ligne 1041) :
   > <p>Saint Jean raconte la scène et ajoute avec insistance que celui qui l'a vue en rend témoignage. Puis il cite deux passages de l'Écriture. Le second est notre phrase : {Jean 19:37|Ils regarderont vers celui qu'ils ont transpercé.}</p>
 - **Après** (ligne 1041) :
-  > <p>Saint Jean raconte la scène et ajoute avec insistance que celui qui l'a vue en rend témoignage. Puis il cite deux passages de l'Écriture. Le premier interdit de briser les os de l'agneau que les Juifs mangent à la Pâque, et Jésus est le seul des trois à qui l'on n'a pas brisé les jambes. Le second est notre phrase : {Jean 19:37|Ils regarderont vers celui qu'ils ont transpercé.}</p>
+  > <p>Saint Jean raconte la scène et ajoute avec insistance que celui qui l'a vue en rend témoignage. Puis il cite deux passages de l'Écriture. Le premier défendait de briser les os de l'agneau mangé à la Pâque ; Jean le voit s'accomplir en Jésus, à qui l'on n'a pas brisé les jambes. Le second est notre phrase : {Jean 19:37|Ils regarderont vers celui qu'ils ont transpercé.}</p>
 - **Source** : Jean 19:33 et 19:36 ; Exode 12:46 ; `cours/17/21.txt`, lignes 972 à 977.
 
 ## Fils légers réparés
@@ -48,7 +48,7 @@ Lecture entière de `17-ceux-d-apres-l-exil.source.html` (20 leçons et le bilan
 - **Avant** (ligne 806) :
   > <p>Le geste a de quoi surprendre. En Israël, le roi vient de la famille de David, et le prêtre de celle d'Aaron, le frère de Moïse. Les deux charges sont séparées avec soin. Un roi qui avait voulu prendre la place des prêtres au Temple en avait été puni. Un prêtre avec une couronne de roi, personne n'avait jamais vu cela.</p>
 - **Après** (ligne 806) :
-  > <p>Le geste a de quoi surprendre. En Israël, le roi vient de la famille de David, et le prêtre de celle d'Aaron, le frère de Moïse. Les deux charges sont séparées avec soin. Un roi, Ozias, avait voulu prendre la place des prêtres au Temple, et la lèpre l'avait frappé. Un prêtre avec une couronne de roi, personne n'avait jamais vu cela.</p>
+  > <p>Le geste a de quoi surprendre. En Israël, le roi vient de la famille de David, et le prêtre de celle d'Aaron, le frère de Moïse. Les deux charges sont séparées avec soin. Un roi, Ozias, qui avait voulu prendre la place des prêtres au Temple, en avait été frappé de lèpre. Un prêtre avec une couronne de roi, personne n'avait jamais vu cela.</p>
 - **Source** : 2 Chroniques 26:16-21 ; `cours/17/21.txt`, ligne 546. La lèpre est présentée à la leçon 6.
 
 ### 6. Leçon 19, « Malachie : “Où est le Dieu de la justice ?” », partie « Un homme peut-il frauder Dieu ? »
@@ -57,7 +57,7 @@ Lecture entière de `17-ceux-d-apres-l-exil.source.html` (20 leçons et le bilan
 - **Avant** (ligne 1452) :
   > <p>Ils gardent cette part pour eux. Ceux qui devaient en vivre en sont privés, et Dieu appelle cela une fraude. Il leur fait alors une proposition étonnante : {Malachie 3:10|mettez-moi ainsi à l'épreuve, dit le Seigneur de l'univers : vous verrez si je n'ouvre pas pour vous les écluses du ciel}.</p>
 - **Après** (ligne 1452) :
-  > <p>Ils gardent cette part pour eux. Ceux qui devaient en vivre en sont privés, et Dieu appelle cela une fraude. Il leur fait alors une proposition étonnante : {Malachie 3:10|mettez-moi ainsi à l'épreuve, dit le Seigneur de l'univers : vous verrez si je n'ouvre pas pour vous les écluses du ciel}. Le livre ne dit pas s'ils ont essayé. Mais quand Néhémie, gouverneur de Juda et réformateur, reprochera aux Juifs le même abandon, ils apporteront de nouveau la dîme au Temple.</p>
+  > <p>Ils gardent cette part pour eux. Ceux qui devaient en vivre en sont privés, et Dieu appelle cela une fraude. Il leur fait alors une proposition étonnante : {Malachie 3:10|mettez-moi ainsi à l'épreuve, dit le Seigneur de l'univers : vous verrez si je n'ouvre pas pour vous les écluses du ciel}. Le livre ne dit pas s'ils ont essayé. Plus tard, le réformateur Néhémie combattra cet abandon, et tout Juda apportera de nouveau la dîme au Temple.</p>
 - **Source** : Malachie 3:8-12 (aucune réponse du peuple) ; Néhémie 13:10-12 ; `cours/17/22.txt`, lignes 140 et 143.
 
 ## Fils légers laissés
@@ -82,3 +82,16 @@ Lecture entière de `17-ceux-d-apres-l-exil.source.html` (20 leçons et le bilan
 - « Revenez à moi » (578) : 1155 et 1450. La question de l'introduction, « Dieu est-il encore avec eux ? » : bilan, 1584.
 
 Rien ne demande de décision.
+
+## Relecture
+
+Initiation relue en entier, ses annonces et ses questions suivies une à une. Les six réparations restent ; cinq sont reprises, et les « après » ci-dessus donnent le texte définitif. Aucun fil réel oublié. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+- **Leçon 5, Darius** : « les intrigues des voisins n'y changeront rien » retiré. En Esdras 5:3 et 6:6-12, c'est le gouverneur perse de la région qui interroge les bâtisseurs, et Darius répond que le travail ne doit pas s'arrêter. Remplacé par « rien n'arrêtera le chantier », plus court et exact.
+- **Leçon 6, la moisson** : le silence du livre passe en tête du paragraphe, et la fin retrouve son texte d'origine (« Il faut la croire et continuer à porter des pierres »), que l'ajout affaiblissait. Aggée 2:10 et 2:20 : les dernières paroles sont bien du même jour.
+- **Leçon 11, Ozias** : une seule phrase, qui rend le lien entre la faute et la peine (« en avait été frappé de lèpre »). 2 Chroniques 26:18-20.
+- **Leçon 13, Judas** : gardé tel quel. Matthieu 27:5.
+- **Leçon 14, les os de l'agneau** : l'ajout juxtaposait deux faits sans dire que Jean les relie ; il le dit maintenant, en moins de mots. Exode 12:46 ; Jean 19:36.
+- **Leçon 19, la dîme** : Néhémie adresse ses reproches aux magistrats, et non « aux Juifs » (Néhémie 13:11). Corrigé et raccourci ; « tout Juda » vient de Néhémie 13:12. Son titre de gouverneur est retiré, « réformateur » suffit à renouer avec la leçon 16.
+
+Les deux fils légers laissés (les trônes renversés, le nombre des baptisés) peuvent le rester. Rien ne demande de décision.
