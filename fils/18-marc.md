@@ -90,7 +90,6 @@ Trois fils réels et cinq légers réparés (le n° 4 a été retiré à la rele
 - **L'homme des tombeaux envoyé parler** (leçons 6 et 9), quand les autres doivent se taire : la leçon 9 relève l'exception, et le cours n'en donne pas la raison.
 - **La foule qui veut faire Jésus roi** (leçon 9) : exemple cité en passant, qui a rempli son rôle.
 
-Rien ne demande une décision d'Emmanuel.
 
 ## Relecture
 Toute l'initiation a été relue en suivant ses annonces et ses questions ; aucun autre fil réel. Versets et passages de cours cités ont été rouverts : ils disent bien ce que le texte ajoute.
