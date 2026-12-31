@@ -4,7 +4,7 @@ Trois fils réels et deux fils légers, tous réparés. Les numéros de ligne so
 
 ## 1. Paul et les Thessaloniciens se sont-ils revus ? (gêne réelle)
 
-- **Où** : l'annonce est dans la leçon 1, « Nous revivons », ligne 41 (« votre désir de nous revoir, comme nous-mêmes désirons vous revoir »), et dans la leçon 2, ligne 90 (« Ils n'ont pas revu Paul depuis sa fuite »). La réparation est dans la leçon 9, ligne 620.
+- **Où** : l'annonce est dans la leçon 1, « Nous revivons », ligne 41 (« votre désir de nous revoir, comme nous-mêmes désirons vous revoir »), et dans la leçon 2, ligne 95 (« Ils n'ont pas revu Paul depuis sa fuite »). La réparation est dans la leçon 9, ligne 620.
 - **Ce que le lecteur attend** : pendant huit leçons, il suit une communauté que Paul a dû quitter de nuit et qu'il désire revoir. La leçon 9 saute dix ans et passe à Timothée et à Tite, sans dire s'il est revenu.
 - **Avant** : « Les lettres aux Thessaloniciens nous montraient Paul à ses débuts en Europe. Une dizaine d'années au moins ont passé. Des Églises sont nées dans une grande partie de l'est de l'Empire. »
 - **Après** : « Les lettres aux Thessaloniciens nous montraient Paul à ses débuts en Europe. Une dizaine d'années au moins ont passé. Paul est repassé par la Macédoine, leur région, où il a encouragé les croyants, et deux chrétiens de Thessalonique ont ensuite pris la route avec lui. Des Églises sont nées dans une grande partie de l'est de l'Empire. »

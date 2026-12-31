@@ -95,7 +95,7 @@ Aucune.
 
 Versets ajoutés ou invoqués contrôlés dans la Chérubin (Daniel 2:24, 7:24, 11:45, 13:57 ; Esdras 1:7-11 ; 2 Maccabées 7:41 ; Jean 11:43-44), et les passages des cours 17/09 et 50/03 ouverts : tout est exact.
 
-- **Leçon 2, les sages** : l'incise « qui ont la vie sauve » coupait la phrase. La nouvelle vient maintenant d'abord, en quatre mots.
+- **Leçon 2, les sages** : l'incise « qui ont la vie sauve » coupait la phrase. La nouvelle vient maintenant d'abord, en une phrase courte.
 - **Leçon 8, Habacuc** : retour chez lui retiré. C'était un épilogue, et il affaiblissait « Et il mange. », qui ferme le paragraphe.
 - **Leçon 8, la seconde fosse** : « avant de faire sortir Daniel » retiré. L'incise séparait le cri à l'idole et le cri à Dieu, qui se répondent ; Daniel est vu vivant, le roi reconnaît son Dieu, et l'essentiel dit qu'il sort.
 - **Leçon 15, Lazare** : « pour une vie qui finira encore » était obscur. Phrase refaite, même sens.
