@@ -102,3 +102,10 @@ Relue en entier, sources ouvertes. Les neuf fils tiennent, aucun fil oublié. Le
 - **Anne (fil 8)** : Elqana est redit « son mari », pour qui ne se souvient plus de son nom.
 - **Gardés tels quels** : ce que Jésus écrit sur le sol (5), « en principe la première » (7, canon 1148), Sonia (9).
 - **Accord** : exercices, corrigés, essentiel, mots clés et bilan ne touchent à aucun point changé, ou disent la même chose.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 1 phrase retouchée.
+
+- **Avant** : Anne, que son mari Elqana essayait de consoler, le partage avec une autre épouse, Peninna, et c'est celle-ci qui l'humilie jusqu'aux larmes parce qu'elle n'a pas d'enfant.
+- **Après** : Elqana, qui essayait de consoler sa femme Anne, a une autre épouse, Peninna, et c'est Peninna qui humilie Anne jusqu'aux larmes parce qu'elle n'a pas d'enfant.

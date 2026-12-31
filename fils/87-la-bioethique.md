@@ -90,3 +90,13 @@ Rien ne demande une décision d'Emmanuel.
 - **Accord** : exercices, corrigés, essentiel et mots clés relus ; aucun ne contredit le texte réparé.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 2 phrases retouchées.
+
+- **Avant** : En chaire, l'évêque avait posé une question à ses fidèles : si l'on peut
+- **Après** : L'évêque avait posé une question à ses fidèles : si l'on peut
+
+- **Avant** : qui réunit des savants pour étudier ces questions et conseiller l'Église, a répondu par ce raisonnement
+- **Après** : qui réunit des savants pour étudier ces sujets et conseiller l'Église, a répondu par ce raisonnement
