@@ -9,8 +9,7 @@ jobs:
           S=https://lumenveritatis.net
           for p in "" bible etude memoriser saints saints/therese-d-avila.html heures nouveautes.html confidentialite; do
             c=$(curl -sSL -m 60 -w '%{http_code}' -o p.html $S/$p)
-            echo "PAGE /$p $c cesure=$(grep -c 'data-cesure' p.html) lignes=$(grep -c 'lignes-a3ec61bb71.js' p.html)"
+            echo "PAGE /$p $c cesure=$(grep -c 'data-cesure' p.html) lignes=$(grep -c '/js/lignes-' p.html)"
           done
-          for f in cesure-ad474b13b8.js lignes-a3ec61bb71.js; do curl -sSL -m 30 -o /dev/null -w "FICHIER $f %{http_code} %{size_download} %{content_type}\n" $S/js/$f; done
           curl -sSL -m 60 $S/etude | grep -c 'some(ouverte)' | sed 's/^/SOMMAIRE /'
           curl -sSL -m 60 $S/nouveautes.html | grep -c 'se lisent mieux' | sed 's/^/NOUV /'
