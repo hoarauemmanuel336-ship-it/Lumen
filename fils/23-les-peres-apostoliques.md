@@ -18,10 +18,10 @@ Trois réels, deux légers, tous réparés. Texte lu en entier, dans l'ordre. So
 - **Où** : leçon 11, « Hermas : revenir après la chute ».
 - **Ce que le lecteur attend** : les enfants d'Hermas ont renié leur foi et trahi leurs parents. Toute la leçon demande si ceux qui ont renié peuvent revenir, et ces enfants-là disparaissaient. On ne savait pas non plus ce que disait le livre que tient la vieille femme, annoncé dans le titre de la partie.
 - **Gêne** : réelle pour les enfants, légère pour le livre ; la même phrase ferme les deux.
-- **Avant** (ligne 767) :
-  > Revenir engage toute la conduite. On comprend le mal qu'on a fait, on le quitte, on fait le bien, on accepte l'épreuve. Hermas trouve cela long et se plaint de souffrir encore. L'ange lui explique que le cœur ne se guérit pas en un instant. Ne croyons pas que la souffrance achète le pardon : c'est Dieu qui guérit, par compassion, un cœur qui devient pur.
-- **Après** (ligne 767) :
-  > Revenir engage toute la conduite. On comprend le mal qu'on a fait, on le quitte, on fait le bien, on accepte l'épreuve. On pardonne aussi : dans un petit livre que la vieille femme lui avait confié, Hermas a lu qu'il ne devait pas garder rancune à ses enfants, mais les avertir, et les accueillir s'ils se convertissaient. Hermas trouve cela long et se plaint de souffrir encore. L'ange lui explique que le cœur ne se guérit pas en un instant. Ne croyons pas que la souffrance achète le pardon : c'est Dieu qui guérit, par compassion, un cœur qui devient pur.
+- **Avant** :
+  > À celui qui a renié sa foi et n'ose plus reparaître, le livre d'Hermas répond donc que rien n'est perdu. Il est comme la pierre laissée au pied du mur : on lui garde une place et le chantier attend, mais il n'attendra pas toujours.
+- **Après** (ligne 772) :
+  > À celui qui a renié sa foi et n'ose plus reparaître, le livre d'Hermas répond donc que rien n'est perdu. Les propres enfants d'Hermas avaient renié leur foi. Dans un petit livre que la vieille femme lui avait confié, il a lu qu'il devait les avertir sans leur garder rancune, et les accueillir s'ils se convertissaient. Celui qui est tombé est comme la pierre laissée au pied du mur : on lui garde une place et le chantier attend, mais il n'attendra pas toujours.
 - **Source** : *Pasteur*, Vision II ; cours 23/06, lignes 332, 537 et 657. Le cours ne dit pas si les enfants sont revenus : le texte s'arrête où il s'arrête.
 
 ### 3. Deux des quatre questions de Diognète
@@ -33,8 +33,8 @@ Trois réels, deux légers, tous réparés. Texte lu en entier, dans l'ordre. So
 - **Après** (ligne 1033) :
   > On peut croire ensuite que l'échange nous laisse tels que nous étions, avec un beau manteau jeté sur nos fautes. Mais la justice du Christ renouvelle le pécheur de l'intérieur. Celui qui se sait aimé ainsi devient capable d'aimer à son tour, et c'est de là que vient l'affection qui étonnait Diognète. Un homme peut même imiter Dieu, lui dit l'auteur, et la manière est simple : il suffit de prendre sur soi le fardeau de son prochain, comme le Fils a pris le nôtre.
   >
-  > Diognète s'étonnait aussi que les chrétiens aient si peu peur de la mort. Quand il connaîtra la vraie vie, celle que donne le Fils, lui répond l'auteur, il ne craindra plus la mort d'ici-bas, et il admirera ceux qui endurent pour la justice un feu passager.
-- **Source** : *À Diognète* 10, 3-8 ; cours 23/08, lignes 535 et 825, et la partie « Connaître, aimer, imiter ».
+  > Diognète s'étonnait aussi que les chrétiens aient si peu peur de la mort. « On les met à mort, et ils reçoivent la vie » (5, 12), lui répond l'auteur. Le jour où Diognète connaîtra lui aussi la vraie vie, il méprisera la mort d'ici-bas, et il admirera ceux qui endurent pour la justice un feu passager.
+- **Source** : *À Diognète* 5, 12 et 10, 3-8 ; cours 23/08, lignes 529, 535 et 825, et la partie « Connaître, aimer, imiter ».
 
 ## Fils légers, réparés
 
@@ -55,7 +55,7 @@ Trois réels, deux légers, tous réparés. Texte lu en entier, dans l'ordre. So
 - **Avant** (ligne 1027) :
   > Pensez à quelqu'un qui se noie et refuse toute aide, sûr de savoir nager. On ne peut rien lui donner tant qu'il n'a pas compris. Quand il sait qu'il ne s'en sortira pas seul, il prend la main tendue, et il la reçoit comme un don. La comparaison n'est pas de la lettre, et elle a sa limite : Dieu n'a jamais cessé de soutenir les hommes. Mais elle dit pourquoi l'attente avait un sens.
 - **Après** (ligne 1027) :
-  > Pensez à quelqu'un qui se noie et refuse toute aide, sûr de savoir nager. On ne peut rien lui donner tant qu'il n'a pas compris. Quand il sait qu'il ne s'en sortira pas seul, il prend la main tendue, et il la reçoit comme un don. La comparaison n'est pas de la lettre, et elle a sa limite : Dieu n'avait pas oublié ceux d'avant, il n'a jamais cessé de soutenir les hommes et il préparait leur salut. Mais elle dit pourquoi l'attente avait un sens.
+  > Pensez à quelqu'un qui se noie et refuse toute aide, sûr de savoir nager. On ne peut rien lui donner tant qu'il n'a pas compris. Quand il sait qu'il ne s'en sortira pas seul, il prend la main tendue, et il la reçoit comme un don. La comparaison n'est pas de la lettre, et elle a sa limite : Dieu n'a jamais cessé de soutenir les hommes, ceux d'avant comme les autres. Mais elle dit pourquoi l'attente avait un sens.
 - **Source** : cours 23/08, fin de la leçon « Le doux échange » : « Dieu n'a donc pas abandonné les hommes d'avant le Christ : il les supportait avec patience et préparait leur salut. »
 
 ## Fils légers, laissés
@@ -65,3 +65,14 @@ Trois réels, deux légers, tous réparés. Texte lu en entier, dans l'ordre. So
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Les « après » ci-dessus sont le texte relu. Chaque ajout a été contrôlé dans le cours 23 (`04.txt`, `06.txt`, `08.txt`).
+
+- **Fil 2, les enfants d'Hermas : déplacé.** La phrase coupait en deux le passage sur l'épreuve : « Hermas trouve cela long » ne se rattachait plus à « on accepte l'épreuve », et ce paragraphe est revenu à son texte d'origine. Elle est passée à la fin de la leçon, là où le texte répond à celui qui a renié sa foi : c'est le cas de ces enfants, et le lecteur les retrouve au moment où il se pose la question. L'image de la pierre et du chantier ferme toujours le paragraphe.
+- **Fil 3, la mort : corrigé.** « Celle que donne le Fils » n'était pas dans la source, qui dit seulement « la vraie vie » : retiré. « Il ne craindra plus » devient « il méprisera », le mot du cours. Le texte disait ce que Diognète ressentirait un jour, sans dire pourquoi les chrétiens ont si peu peur : la phrase de la lettre qui y répond (5, 12) a été ajoutée.
+- **Fil 5, ceux d'avant : raccourci.** « Ceux d'avant comme les autres » suffit ; le plan de salut est déjà dit au paragraphe précédent.
+- **Fils 1 et 4 : gardés tels quels.**
+- **Fils oubliés** : aucun, après une lecture entière en suivant les annonces et les questions. Les trois fils légers laissés le restent.
+- **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte réparé ; rien à y changer.
+- **Contrôle** : vérification et assemblage passés. Aucune décision à prendre.
