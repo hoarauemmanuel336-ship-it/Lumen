@@ -136,3 +136,7 @@ Faits et versets contrôlés dans la Chérubin (Jean 6 et 21, Actes 2, 1 Samuel 
 - **8, Louis** : ajout retiré. La règle (« Louis a droit au catéchisme et aux sacrements ») répond au refus, et la phrase séparait « On n'oublie pas ses parents » de sa raison.
 
 Humaniser passé sur les phrases ajoutées ou changées. Vérification et assemblage passés.
+
+## Humaniser
+
+Changements passés par humaniser ; 0 phrase retouchée.

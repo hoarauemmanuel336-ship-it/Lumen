@@ -153,3 +153,14 @@ Initiation relue en entier, chaque source ouverte aux lignes indiquées : tout c
 - **Leçons 5, 11 et 22** : retouches de langue (« personne ne les corrigera », au temps du paragraphe ; « même pour le soleil de demain » ; « il en est venu un »).
 - **Accord** : essentiel et corrigé de la leçon 31 suivent le texte ; les autres exercices, essentiels et mots clés ne touchent pas aux points réparés.
 - Humaniser passée en dernier sur les phrases ajoutées ou changées ; vérification et assemblage réussis.
+
+## Humaniser
+
+Changements passés par humaniser ; 3 phrases retouchées.
+
+- Avant : « Cette remarque n'a pas clos le débat, qui dure encore. »
+  Après : « Cette remarque n'a pas clos le débat. »
+- Avant : « la foi contre le rationalisme, qui n'admet qu'elle : les deux excès »
+  Après : « la foi contre le rationalisme, qui n'admet que la raison : les deux excès »
+- Avant : « s'y oppose publiquement et publie ses raisons. »
+  Après : « s'y oppose ouvertement et publie ses raisons. »

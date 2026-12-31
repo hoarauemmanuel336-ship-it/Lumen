@@ -1,6 +1,6 @@
 # 86 · Le cinquième commandement : les fils laissés ouverts
 
-Trois réels et trois légers, tous réparés. Quatre légers laissés. Contrôle passé (CORPS). Aucun exercice, corrigé, essentiel ni mot clé ne touchait à ces points : aucun n'a eu à changer.
+Trois réels et trois légers, tous réparés. Quatre légers laissés. Contrôle passé (corps : 24 278 → 24 333 mots). Aucun exercice, corrigé, essentiel ni mot clé ne touchait à ces points : aucun n'a eu à changer.
 
 ## Fils réels
 

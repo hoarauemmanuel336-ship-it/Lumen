@@ -1,6 +1,6 @@
 # 96 · Les étapes de la vie spirituelle : les fils laissés ouverts
 
-Cinq réels, sept légers, tous réparés ; cinq légers laissés. Sources : cours 96, cours 97 et la Chérubin. Contrôle passé. Aucun exercice, corrigé, essentiel ou mot clé n'avait à suivre.
+Quatre réels, six légers, tous réparés ; sept légers laissés (deux ajouts retirés à la relecture, d'où les numéros 4 et 7 absents). Sources : cours 96, cours 97 et la Chérubin. Contrôle passé. Aucun exercice, corrigé, essentiel ou mot clé n'avait à suivre.
 
 ## Fils réels
 
@@ -11,7 +11,7 @@ Cinq réels, sept légers, tous réparés ; cinq légers laissés. Sources : cou
 - **Avant** :
   > <p>Aussi la montée n'a-t-elle pas de fin. Le livre de l'Exode dit que Dieu parlait à Moïse {Exode 33:11|comme un homme parle avec son ami}. Et c'est cet ami, qui a déjà tout reçu, qui demande encore : {Exode 33:18|Fais-moi voir ta gloire, je t'en prie.} Chaque rencontre creuse en lui un désir plus grand, parce que Dieu est infini.</p>
 - **Après** (ligne 423) :
-  > <p>Aussi la montée n'a-t-elle pas de fin. Le livre de l'Exode dit que Dieu parlait à Moïse {Exode 33:11|comme un homme parle avec son ami}. Et c'est cet ami, qui a déjà tout reçu, qui demande encore : {Exode 33:18|Fais-moi voir ta gloire, je t'en prie.} Dieu passera devant lui, mais Moïse ne le verra que de dos, car l'homme ne peut voir sa face et rester en vie. Grégoire s'arrête sur ce détail : on voit de dos celui que l'on suit. Voir Dieu, en cette vie, c'est donc marcher à sa suite. Et chaque rencontre creuse en lui un désir plus grand, parce que Dieu est infini.</p>
+  > <p>Aussi la montée n'a-t-elle pas de fin. Le livre de l'Exode dit que Dieu parlait à Moïse {Exode 33:11|comme un homme parle avec son ami}. Et c'est cet ami, qui a déjà tout reçu, qui demande encore : {Exode 33:18|Fais-moi voir ta gloire, je t'en prie.} Dieu passera devant lui, mais Moïse ne le verra que de dos, car l'homme ne peut voir sa face et rester en vie. Or on voit de dos celui que l'on suit, remarque Grégoire : voir Dieu, en cette vie, c'est marcher derrière lui. Et chaque rencontre creuse en Moïse un désir plus grand, parce que Dieu est infini.</p>
 - **Source** : cours 96/03, lignes 175 à 185 (réponse de Dieu, et Grégoire sur « voir Dieu de dos ») ; Exode 33:18-23 (la Chérubin).
 
 ### 2. Le papillon qui n'est pas encore arrivé
@@ -32,18 +32,8 @@ Cinq réels, sept légers, tous réparés ; cinq légers laissés. Sources : cou
 - **Avant** :
   > <p>En 1577, Thérèse a soixante-deux ans. Elle est carmélite, elle a réformé son ordre et fondé de nombreux monastères. Cette réforme lui vaut des ennemis, elle est malade, et des bruits dans la tête la font souffrir depuis des mois. Un livre où elle racontait sa vie est entre les mains de l'Inquisition, le tribunal qui surveillait la doctrine et se méfiait d'une femme parlant de ses expériences de Dieu. C'est à ce moment que son supérieur et son confesseur lui ordonnent d'en écrire un autre, sur la prière.</p>
 - **Après** (ligne 837) :
-  > <p>En 1577, Thérèse a soixante-deux ans. Elle est carmélite, elle a réformé son ordre et fondé de nombreux monastères. Cette réforme lui vaut des ennemis, elle est malade, et des bruits dans la tête la font souffrir depuis des mois. Un livre où elle racontait sa vie est entre les mains de l'Inquisition, le tribunal qui surveillait la doctrine et se méfiait d'une femme parlant de ses expériences de Dieu. Le livre ne sera jamais condamné ; pour l'heure, on le garde. C'est à ce moment que son supérieur et son confesseur lui ordonnent d'en écrire un autre, sur la prière.</p>
+  > <p>En 1577, Thérèse a soixante-deux ans. Elle est carmélite, elle a réformé son ordre et fondé de nombreux monastères. Cette réforme lui vaut des ennemis, elle est malade, et des bruits dans la tête la font souffrir depuis des mois. Un livre où elle racontait sa vie est entre les mains de l'Inquisition, le tribunal qui surveillait la doctrine et se méfiait d'une femme parlant de ses expériences de Dieu. Ce livre ne sera jamais condamné, mais le tribunal le garde. C'est à ce moment que son supérieur et son confesseur lui ordonnent d'en écrire un autre, sur la prière.</p>
 - **Source** : cours 97/11, lignes 498 à 501 (retenu en 1575 sans être condamné, publié en 1588).
-
-### 4. L'abbesse de Cordoue après son aveu
-- **Où** : leçon 16 (« Comment l'Église examine »).
-- **Ce que le lecteur attend** : elle avoue que tout était faux : que devient-elle ? La suite est placée un peu plus loin, pour que l'aveu reste la dernière phrase de l'ouverture.
-- **Gêne** : réelle.
-- **Avant** :
-  > <p>Elle cherche d'abord <b>une cause humaine</b>. Il y a la fraude, comme chez l'abbesse de Cordoue. Il y a la maladie. Il y a l'imagination de quelqu'un qui désire beaucoup voir quelque chose, ou la suggestion, quand un groupe attend un prodige et finit par le voir. Ces causes sont de loin les plus fréquentes, et l'Église fait appel aux médecins.</p>
-- **Après** (ligne 1129) :
-  > <p>Elle cherche d'abord <b>une cause humaine</b>. Il y a la fraude, comme chez l'abbesse de Cordoue, que l'Inquisition condamna à finir ses jours dans un autre couvent. Il y a la maladie. Il y a l'imagination de quelqu'un qui désire beaucoup voir quelque chose, ou la suggestion, quand un groupe attend un prodige et finit par le voir. Ces causes sont de loin les plus fréquentes, et l'Église fait appel aux médecins.</p>
-- **Source** : cours 96/06, lignes 792 et 1173 (jugée par l'Inquisition, condamnée en 1546 à finir ses jours dans un autre couvent).
 
 ### 5. Le message de Bernadette
 - **Où** : leçon 16 (« Comment l'Église examine »).
@@ -64,18 +54,8 @@ Cinq réels, sept légers, tous réparés ; cinq légers laissés. Sources : cou
 - **Avant** :
   > <p>Le livre fut achevé le 29 novembre 1577. Quelques jours plus tard, Jean de la Croix était enlevé et jeté au cachot, et Thérèse écrivait au roi d'Espagne pour le faire libérer. Celle qui venait de décrire la chambre du Roi était déjà ressortie, pour aider un frère.</p>
 - **Après** (ligne 999) :
-  > <p>Le livre fut achevé le 29 novembre 1577. Quelques jours plus tard, Jean de la Croix était enlevé et jeté au cachot, et Thérèse écrivait au roi d'Espagne pour le faire libérer. Elle s'inquiéterait pour lui pendant huit mois, jusqu'à son évasion. Celle qui venait de décrire la chambre du Roi était déjà ressortie, pour aider un frère.</p>
+  > <p>Le livre fut achevé le 29 novembre 1577. Quelques jours plus tard, Jean de la Croix était enlevé et jeté dans le cachot dont il s'évaderait huit mois plus tard, et Thérèse écrivait au roi d'Espagne pour le faire libérer. Celle qui venait de décrire la chambre du Roi était déjà ressortie, pour aider un frère.</p>
 - **Source** : cours 97/11, ligne 1550, et 97/12, lignes 60 et 132.
-
-### 7. L'issue du conflit au Carmel
-- **Où** : leçon 8 (« Par une nuit obscure »).
-- **Ce que le lecteur attend** : des frères enferment Jean pour faire plier la réforme, et plus loin Thérèse « se bat pour sa réforme » : qui l'a emporté ?
-- **Gêne** : légère.
-- **Avant** :
-  > <p>Pourquoi en vouloir à Jean ? Il était carme, membre d'un ordre voué à la prière, le Carmel. Avec sainte Thérèse d'Avila, il travaillait à le ramener à une vie plus pauvre et plus silencieuse. Une partie de ses frères refusait cette réforme, et ils voulaient le faire plier. Une nuit d'août 1578, Jean descend le long du mur de sa prison par une corde faite de bandes de couverture, et il s'échappe.</p>
-- **Après** (ligne 550) :
-  > <p>Pourquoi en vouloir à Jean ? Il était carme, membre d'un ordre voué à la prière, le Carmel. Avec sainte Thérèse d'Avila, il travaillait à le ramener à une vie plus pauvre et plus silencieuse. Une partie de ses frères refusait cette réforme, et ils voulaient le faire plier. Le conflit ne se dénouera qu'en 1580, quand le pape donnera aux couvents réformés leurs propres supérieurs. Une nuit d'août 1578, Jean descend le long du mur de sa prison par une corde faite de bandes de couverture, et il s'échappe.</p>
-- **Source** : cours 97/11, lignes 366 à 375, et 97/12, ligne 62 (province distincte en 1580, avec ses propres supérieurs).
 
 ### 8. Le chemin trop long d'Élie
 - **Où** : leçon 11 (« Nuit ou dépression ? »).
@@ -134,7 +114,21 @@ Cinq réels, sept légers, tous réparés ; cinq légers laissés. Sources : cou
 - **Leçon 11, la reine qui a juré de tuer Élie** : la leçon porte sur le soin que Dieu prend de lui ; la suite du récit l'en éloignerait.
 - **Leçon 16, la dame de Lourdes** : le nom qu'elle donna, « l'Immaculée Conception », demanderait une explication ; la reconnaissance par l'évêque suffit à répondre.
 - **Leçon 16, l'avocat du diable** : « pendant des siècles » laisse entendre que la charge a changé ; la réforme de 1983 n'apporterait rien ici.
+- **Leçon 16, l'abbesse de Cordoue après son aveu** (ancien fil 4) : la question de la leçon est de savoir comment on s'est trompé, et le texte y répond.
+- **Leçon 8, l'issue du conflit au Carmel** (ancien fil 7) : le récit porte sur Jean, qui s'échappe.
 
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Chaque ajout a été relu dans les cours 96 et 97 et dans la Chérubin ; les faits ajoutés sont exacts.
+
+- **Fil 1, Moïse** : raccourci d'une phrase, l'explication de Grégoire tenant en une seule ; « en lui », devenu ambigu après l'ajout, est maintenant « en Moïse ».
+- **Fil 3, le livre de Thérèse** : « pour l'heure, on le garde » répétait la phrase d'avant. « Ce livre ne sera jamais condamné, mais le tribunal le garde » amène l'ordre d'en écrire un autre (cours 97/11, ligne 498).
+- **Fil 4, l'abbesse de Cordoue** : ajout retiré. C'était un épilogue, glissé dans une liste de causes (la fraude, la maladie, l'imagination) qu'il interrompait. Le texte d'origine est rétabli.
+- **Fil 6, la lettre au roi** : la phrase ajoutée coupait l'élan entre la lettre et « Celle qui venait de décrire la chambre du Roi était déjà ressortie ». L'évasion se rappelle maintenant en quelques mots, avec le cachot.
+- **Fil 7, le conflit au Carmel** : ajout retiré. L'année 1580 et le pape passaient avant la nuit d'août 1578 et arrêtaient le récit de l'évasion. Le texte d'origine est rétabli.
+- **Fils 2, 5, 8, 9, 10, 11, 12** : gardés tels quels.
+- **Fils oubliés** : aucun fil réel trouvé en relisant l'initiation entière. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.

@@ -177,3 +177,12 @@ Les neuf fils ont été relus dans leur leçon et contrôlés dans les cours cit
 - **Gardés tels quels** : les fils 4, 6 et 7.
 - **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte.
 - **Décision d'Emmanuel** : aucune.
+
+## Humaniser
+
+Changements passés par humaniser ; 2 phrases retouchées.
+
+- Avant : « par exemple que les choses changent, et remonte jusqu'à sa cause. »
+  Après : « par exemple que les choses changent, et va jusqu'à sa cause. »
+- Avant : « Quelques semaines plus tard vient le texte qui le rend célèbre : quatre-vingt-quinze thèses »
+  Après : « Quelques semaines plus tard vient ce texte célèbre : quatre-vingt-quinze thèses »
