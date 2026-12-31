@@ -1,6 +1,6 @@
 # Fils laissés ouverts : 02, la transmission de la Révélation
 
-RÉELS : 4 réparés. LÉGERS : 10 réparés, 4 laissés. Aucune décision à demander à Emmanuel.
+RÉELS : 4 réparés. LÉGERS : 9 réparés, 4 laissés. Aucune décision à demander à Emmanuel.
 
 Lu en entier, lignes 1 à 1672.
 
@@ -125,7 +125,7 @@ Après : Philippe part de là, et lui annonce Jésus. En chemin, l'homme demande
 
 Source : Chérubin, Actes 8:35-38.
 
-(La reprise de la leçon 20 au n° 1 compte comme le dixième fil léger.)
+
 
 ## Fils légers laissés
 
