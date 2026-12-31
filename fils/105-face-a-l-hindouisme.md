@@ -82,3 +82,16 @@ Lu en entier (30 leçons et le bilan). Cinq fils réels et cinq légers, tous r�
 
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Relu en entier, avec chaque ajout contrôlé dans sa source. Aucun fil réel oublié. Les textes ci-dessous remplacent les « après » donnés plus haut ; les fils 4 (procès de 1966), 5 (Kerala) et 8 (quatrième main de Shiva) restent tels quels.
+
+- **Leçon 3, les pierres : ajout retiré.** La scène avait dit ce qu'il fallait, et « Pourquoi cette fureur ? » suit de nouveau les pierres. Texte : « Aussitôt, ils ramassent des pierres pour le tuer. » (comme en ligne)
+- **Leçon 26, l'esclave de Philippes : ajout retiré.** Épilogue dont le lecteur se passe ; il coupait l'ordre de Paul de sa leçon. Texte comme en ligne.
+- **Leçon 9, la mère et son dernier fils : un mot.** Après : « Le jeune homme ne renie rien et meurt à son tour, et sa mère après lui. Leur espérance vient de là : celui qui a donné la vie sans avoir besoin de rien peut la rendre à ceux qui meurent pour lui. »
+- **Leçon 14, Job : phrases remises à l'endroit**, pour garder à la fin du paragraphe sa force. Après : « Puis il rend à Job le double de ce qu'il possédait. Il ne lui explique pas pourquoi il a souffert. Mais il a défendu l'innocent contre ceux qui l'accusaient pour garder leur théorie. » (Job 42:10)
+- **Leçon 17, Arjuna : suite déplacée.** Placée après « Et Arjuna n'a pas choisi sa naissance », elle affaiblissait cette phrase et coupait le lien avec « La même question pour tous ». Elle sert maintenant d'argument à la participante, pour qui le poème parle d'une vraie guerre. Avant : « Le texte parle d'abord d'une vraie guerre, du ciel promis à celui qui meurt au combat, de la honte de fuir. » Après : « Le texte parle d'abord d'une vraie guerre, du ciel promis à celui qui meurt au combat, de la honte de fuir. Arjuna se laisse d'ailleurs convaincre, et il combat ; dans le grand récit qui contient le poème, la guerre dure dix-huit jours, et son camp la gagne. » Le corrigé de l'exercice 1 revient au texte en ligne : la question ne demande que le début et les deux raisons.
+- **Leçon 23, le meurtrier de Gandhi : réponse donnée plus tôt**, et la phrase forte reprend sa place à la fin. Avant : « Des organisations puissantes, et le parti qui gouverne l'Inde depuis 2014, viennent de ce courant. » Après : « Le meurtrier de Gandhi se réclamait de cette doctrine. Des organisations puissantes, et le parti qui gouverne l'Inde depuis 2014, viennent du même courant. » Fin du paragraphe : « Gandhi, hindou fervent, en est mort. » (cours/105/13.txt, ligne 924)
+- **Leçon 25, Élie : plus court, et plus près du texte biblique.** Après : « La Bible raconte un défi, sur une montagne d'Israël : le vrai Dieu est celui qui répondra par le feu. Les prophètes d'un faux dieu, Baal, l'appellent du matin jusqu'à midi. […] Le prophète Élie, lui, fait une courte prière, sans se blesser, et le feu tombe du ciel. » (1 Rois 18:24 et 38)
+
+Bilan : cinq fils réels et trois légers réparés. À décider par Emmanuel : rien.
