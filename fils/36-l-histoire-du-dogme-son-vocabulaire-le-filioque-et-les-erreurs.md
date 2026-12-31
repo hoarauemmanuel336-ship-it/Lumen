@@ -11,7 +11,7 @@ Sept fils réparés : quatre réels, trois légers. Aucune leçon ne change de l
 - **Avant** (ligne 589) :
   > <p>Jérôme aurait donc pu dire « trois hypostases » sans rien renier, à condition de savoir que ses visiteurs disaient ainsi « trois personnes ». La règle vaut toujours, et bien au-delà de la Trinité : avant de juger la foi d'un autre, on lui demande ce qu'il met sous ses mots.</p>
 - **Après** :
-  > <p>Pour Jérôme, cet accord venait trop tard. La réponse du pape tardait, et ses voisins l'avaient tant harcelé qu'il avait quitté le désert, vers 377. Il aurait pourtant pu dire « trois hypostases » sans rien renier, à condition de savoir que ses visiteurs disaient ainsi « trois personnes ». La règle vaut toujours, et bien au-delà de la Trinité : avant de juger la foi d'un autre, on lui demande ce qu'il met sous ses mots.</p>
+  > <p>Pour Jérôme, cet accord venait trop tard. La réponse du pape se faisait attendre, et ses voisins l'avaient tant harcelé qu'il avait quitté le désert, vers 377. Il aurait pourtant pu dire « trois hypostases » sans rien renier, à condition de savoir que ses visiteurs disaient ainsi « trois personnes ». La règle vaut toujours, et bien au-delà de la Trinité : avant de juger la foi d'un autre, on lui demande ce qu'il met sous ses mots.</p>
 - **Source** : cours 25/03, ligne 158 (« Damase ne répond pas tout de suite, et les tracasseries des moines voisins finissent par chasser Jérôme du désert, vers 377 »).
 
 ### 2. Les deux camps d'Antioche
@@ -94,7 +94,7 @@ Aucune.
 Les sept réparations répondent à une attente du lecteur et restent ; chaque fait ajouté a été retrouvé dans le cours indiqué. Cinq ont été reprises :
 - **Arius** (leçon 6) : le nom revenait trois fois en trois phrases, et le récit de l'empereur était coupé par une phrase à part. La mort d'Arius entre dans la phrase sur Constantin.
 - **Antioche** (leçon 8) : « avant que cette réponse n'y arrive, on a ordonné » se lisait mal ; la phrase suit maintenant l'ordre du récit.
-- **Jérôme** (leçon 8) : « ne lui avait pas répondu tout de suite » laissait demander s'il avait répondu ensuite, ce que le cours ne dit pas. On dit seulement que la réponse tardait.
+- **Jérôme** (leçon 8) : « ne lui avait pas répondu tout de suite » laissait demander s'il avait répondu ensuite, ce que le cours ne dit pas. On dit seulement qu'elle se faisait attendre.
 - **Joachim** (leçon 10) : « qui s'en était remis d'avance à ce jugement » répétait la première phrase du paragraphe. Retiré.
 - **Photius** (leçon 13) : « il se réconciliera avec le pape » supposait une brouille avec le pape dont la leçon ne parle pas, et ouvrait un nouveau fil. On dit que la querelle s'apaise une douzaine d'années plus tard (867, puis 879-880).
 

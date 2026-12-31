@@ -11,12 +11,12 @@ Trois réels, six légers, tous réparés. Texte lu en entier. Sources : cours 3
 - **Avant** (ligne 1290) :
   > Il fait préparer une encyclique contre le racisme et l'antisémitisme. Il meurt le 10 février 1939 avant de l'avoir publiée. Le cardinal Pacelli lui succède trois semaines plus tard, et prend le nom de Pie XII.
 - **Après** (ligne 1290) :
-  > Il fait préparer une encyclique contre le racisme et l'antisémitisme. Il meurt le 10 février 1939 avant de l'avoir publiée, et elle restera à l'état de projet. Le cardinal Pacelli lui succède trois semaines plus tard, et prend le nom de Pie XII. En octobre, sa première encyclique affirmera que tous les hommes forment une seule famille.
+  > Il fait préparer une encyclique contre le racisme et l'antisémitisme. Il meurt le 10 février 1939 avant de l'avoir publiée, et elle restera à l'état de projet. Le cardinal Pacelli lui succède trois semaines plus tard, et prend le nom de Pie XII.
 - **Avant** (ligne 1298) :
   > Pie XI meurt en février 1939, en préparant une encyclique contre le racisme et l'antisémitisme.
 - **Après** (ligne 1298) :
   > Pie XI meurt en février 1939, en préparant une encyclique contre le racisme et l'antisémitisme, restée à l'état de projet.
-- **Source** : cours 33/04, ligne 1185 (« le texte n'a jamais été promulgué ») ; 33/05, lignes 116 à 121 (Summi pontificatus, 20 octobre 1939 : « tous les hommes forment une seule famille »), déjà dit à la leçon 21. Le cours ne dit pas pourquoi Pie XII n'a pas repris le projet : le texte s'arrête au fait.
+- **Source** : cours 33/04, ligne 1185 (« le texte n'a jamais été promulgué »). Le cours ne dit pas pourquoi Pie XII n'a pas repris le projet : le texte s'arrête au fait.
 
 ### 2. La lettre d'Edith Stein au pape
 - **Où** : leçon 20, « Deux martyrs d'Auschwitz ».
@@ -35,7 +35,7 @@ Trois réels, six légers, tous réparés. Texte lu en entier. Sources : cours 3
 - **Avant** (ligne 1213) :
   > Le pape a soutenu les fidèles persécutés, et n'a pas approuvé formellement la prise d'armes. En 1929, un arrangement est trouvé. Les lois restent, le gouvernement promet de les appliquer sans persécuter, et le culte reprend. Les Cristeros déposent les armes à la demande de l'Église, souvent avec amertume. Plusieurs centaines de leurs chefs seront assassinés malgré l'amnistie promise.
 - **Après** (ligne 1213) :
-  > Le pape a soutenu les fidèles persécutés, et n'a pas approuvé formellement la prise d'armes. En 1929, un arrangement est trouvé. Les lois restent, le gouvernement promet de les appliquer sans persécuter, et le culte reprend. Les Cristeros déposent les armes à la demande de l'Église, souvent avec amertume. Plusieurs centaines de leurs chefs seront assassinés malgré l'amnistie promise. Au début des années 1930, la persécution reprend, et Pie XI la dénonce de nouveau.
+  > Le pape a soutenu les fidèles persécutés, et n'a pas approuvé formellement la prise d'armes. En 1929, un arrangement est trouvé. Les lois restent, le gouvernement promet de les appliquer sans persécuter, et le culte reprend. La promesse ne tiendra que quelques années. Les Cristeros déposent les armes à la demande de l'Église, souvent avec amertume. Plusieurs centaines de leurs chefs seront assassinés malgré l'amnistie promise.
 - **Source** : cours 33/04, partie « La guerre des Cristeros » (« Quand la persécution reprend au début des années 1930, il publie l'encyclique Acerba animi »). Le cours ne dit pas quand elle cesse, le texte non plus.
 
 ## Fils légers, réparés
@@ -67,7 +67,7 @@ Trois réels, six légers, tous réparés. Texte lu en entier. Sources : cours 3
 - **Avant** (ligne 735) :
   > En juillet 1907, le décret <i>Lamentabili</i>, approuvé par le pape, condamne soixante-cinq phrases. L'une dit que la vérité évolue avec l'homme. Une autre, que la résurrection du Christ n'est pas proprement un fait historique. En septembre, l'encyclique <i>Pascendi</i> rassemble ces idées éparses et montre où elles mènent. Si la raison ne peut rien savoir de Dieu, si la foi naît d'un besoin intérieur, alors le dogme n'est qu'un symbole, et il change avec nous.
 - **Après** (ligne 735) :
-  > En juillet 1907, le décret <i>Lamentabili</i>, approuvé par le pape, condamne soixante-cinq phrases. L'une dit que la vérité évolue avec l'homme. Une autre, que les dogmes sont seulement des règles de conduite, comme l'écrivait Le Roy. Une autre encore, que la résurrection du Christ n'est pas proprement un fait historique. En septembre, l'encyclique <i>Pascendi</i> rassemble ces idées éparses et montre où elles mènent. Si la raison ne peut rien savoir de Dieu, si la foi naît d'un besoin intérieur, alors le dogme n'est qu'un symbole, et il change avec nous.
+  > En juillet 1907, le décret <i>Lamentabili</i>, approuvé par le pape, condamne soixante-cinq phrases. L'une dit que la vérité évolue avec l'homme. Une autre, que les dogmes ne valent que comme règles de conduite : c'était l'idée de Le Roy. Une autre encore, que la résurrection du Christ n'est pas proprement un fait historique. En septembre, l'encyclique <i>Pascendi</i> rassemble ces idées éparses et montre où elles mènent. Si la raison ne peut rien savoir de Dieu, si la foi naît d'un besoin intérieur, alors le dogme n'est qu'un symbole, et il change avec nous.
 - **Avant** (ligne 738) :
   > Loisy refuse de se soumettre et reconnaît dans les phrases condamnées l'essentiel de sa pensée. En 1908, il est <b>excommunié</b>, exclu des sacrements : l'Église constate ainsi qu'il s'est séparé d'elle, et l'appelle à revenir. Il meurt en 1940 sans s'être réconcilié. Tyrrell attaque l'encyclique dans un grand journal anglais ; il est privé des sacrements et meurt deux ans plus tard sans se rétracter.
 - **Après** (ligne 738) :
@@ -86,27 +86,23 @@ Trois réels, six légers, tous réparés. Texte lu en entier. Sources : cours 3
 
 ### 8. Rome et l'entente signée par Wyszyński
 - **Où** : leçon 22, « L'Église du silence ».
-- **Ce que le lecteur attend** : Rome s'inquiète, il s'explique : le pape l'a-t-il désavoué ? L'ouverture de la leçon dit que Pie XII le soutient, et le bilan parle d'« un cardinal » sans que la leçon l'ait dit.
+- **Ce que le lecteur attend** : Rome s'inquiète, il s'explique : le pape l'a-t-il désavoué ? Le bilan parle aussi d'« un cardinal » sans que la leçon l'ait dit.
 - **Gêne** : légère.
-- **Avant** (ligne 1496) :
-  > En Pologne, le primat Stefan Wyszyński regarde ce qui arrive à la Hongrie, et choisit une autre voie. En 1950, il signe une entente. L'Église reconnaît l'autorité de l'État dans son domaine ; l'État garantit le culte et l'enseignement religieux. Rome s'inquiète. Il répond qu'il veut garder à son peuple ses prêtres et ses sacrements.
-- **Après** (ligne 1496) :
-  > En Pologne, le primat Stefan Wyszyński regarde ce qui arrive à la Hongrie, et choisit une autre voie. En 1950, il signe une entente. L'Église reconnaît l'autorité de l'État dans son domaine ; l'État garantit le culte et l'enseignement religieux. Rome s'inquiète. Il répond qu'il veut garder à son peuple ses prêtres et ses sacrements. Au début de 1953, Pie XII le fait cardinal.
-- **Avant** (ligne 1497) :
-  > L'État viole bientôt sa parole. En 1953, il exige que chaque nomination d'évêque et de curé reçoive son accord. Les évêques répondent par deux mots latins, <i>non possumus</i>, « nous ne pouvons pas ». Ces mots viennent des Apôtres. À un tribunal qui leur défendait de prêcher, ils avaient demandé : {Actes 4:19|Est-il juste, devant Dieu, de vous écouter, vous, plutôt que Dieu ?} Puis ils avaient déclaré qu'il leur était impossible de se taire. Jusque-là, on pouvait céder. Sur ce point, non, car l'Église ne serait plus l'Église si un gouvernement choisissait ses pasteurs.
-- **Après** (ligne 1497) :
-  > L'État viole bientôt sa parole. Cette année-là, il exige que chaque nomination d'évêque et de curé reçoive son accord. Les évêques répondent par deux mots latins, <i>non possumus</i>, « nous ne pouvons pas ». Ces mots viennent des Apôtres. À un tribunal qui leur défendait de prêcher, ils avaient demandé : {Actes 4:19|Est-il juste, devant Dieu, de vous écouter, vous, plutôt que Dieu ?} Puis ils avaient déclaré qu'il leur était impossible de se taire. Jusque-là, on pouvait céder. Sur ce point, non, car l'Église ne serait plus l'Église si un gouvernement choisissait ses pasteurs.
-- **Source** : cours 33/05, lignes 1043 à 1046 (créé cardinal en janvier 1953 ; décret sur les nominations la même année).
+- **Avant** (ligne 1498) :
+  > Wyszyński est enfermé trois ans. En captivité, il prépare la consécration de son peuple à la Vierge. Libéré en 1956, il tient tête au régime pendant un quart de siècle, porté par la foi des gens simples. Il a été béatifié en 2021.
+- **Après** (ligne 1498) :
+  > Wyszyński, que Pie XII a fait cardinal au début de l'année, est enfermé trois ans. En captivité, il prépare la consécration de son peuple à la Vierge. Libéré en 1956, il tient tête au régime pendant un quart de siècle, porté par la foi des gens simples. Il a été béatifié en 2021.
+- **Source** : cours 33/05, ligne 1046 (créé cardinal en janvier 1953, arrêté le 25 septembre 1953, interné trois ans).
 
 ### 9. La question laissée ouverte par Léon XIII
 - **Où** : leçon 10 (« La question attendra jusqu'en 1943 une réponse claire »), puis leçon 25, « La Bible rendue aux chercheurs ».
-- **Ce que le lecteur attend** : la réponse vient bien quinze leçons plus loin, mais rien n'y rappelait la question.
+- **Ce que le lecteur attend** : la réponse vient quinze leçons plus loin, et rien n'y rappelait la question.
 - **Gêne** : légère.
-- **Avant** (ligne 1683) :
-  > Or pour savoir ce qu'un homme veut dire, il faut savoir comment il parle. Pensez à un journal. Il contient des nouvelles, un poème, une page d'humour, et vous passez de l'un à l'autre sans y penser. Personne n'écrit au journal pour signaler que le poème se trompe. Les anciens Orientaux avaient eux aussi leurs manières d'écrire. Comme elles ne sont pas toujours les nôtres, nous pouvons nous y tromper.
-- **Après** (ligne 1683) :
-  > Or pour savoir ce qu'un homme veut dire, il faut savoir comment il parle. Léon XIII l'avait montré en 1893 pour ce que la Bible dit du soleil ; pour les récits, la question attendait encore sa réponse. Pensez à un journal. Il contient des nouvelles, un poème, une page d'humour, et vous passez de l'un à l'autre sans y penser. Personne n'écrit au journal pour signaler que le poème se trompe. Les anciens Orientaux avaient eux aussi leurs manières d'écrire. Comme elles ne sont pas toujours les nôtres, nous pouvons nous y tromper.
-- **Source** : leçon 10 elle-même (le soleil de Josué) ; cours 33/05, lignes 573 et 612 (l'encyclique de 1943, cinquante ans après celle de 1893).
+- **Avant** (ligne 1678) :
+  > Pie XII répond en septembre 1943. Rome est occupée par l'armée allemande, et le pape prend le temps de parler de langues anciennes et de manuscrits. Son encyclique s'appelle <i>Divino afflante Spiritu</i>, « sous le souffle de l'Esprit divin ».
+- **Après** (ligne 1678) :
+  > Pie XII répond en septembre 1943. Rome est occupée par l'armée allemande, et le pape prend le temps de parler de langues anciennes et de manuscrits. Son encyclique s'appelle <i>Divino afflante Spiritu</i>, « sous le souffle de l'Esprit divin ». Elle répond à la question que Léon XIII avait laissée ouverte cinquante ans plus tôt : dans un récit, comment reconnaître ce que l'auteur veut vraiment affirmer ?
+- **Source** : leçon 10 elle-même ; cours 33/05, ligne 612 (l'encyclique de 1943, cinquante ans après celle de 1893).
 
 ## Fils légers laissés
 Les cours se taisent sur la suite, et la règle est de s'arrêter où ils s'arrêtent :
@@ -123,3 +119,15 @@ Les cours se taisent sur la suite, et la règle est de s'arrêter où ils s'arr�
 - Exercices, corrigés et mots clés : aucun ne demande de changement. L'essentiel de la leçon 19 a suivi (fil 1).
 
 Aucune décision nécessaire. Si Emmanuel veut que la leçon 4 dise la réhabilitation de Dreyfus et la leçon 18 l'issue de la guerre d'Espagne, il faudra d'abord l'écrire dans les cours 33/01 et 33/04.
+
+## Relecture
+Chaque fait ajouté a été contrôlé dans le cours 33 ouvert. Cinq réparations sont reprises, et les « après » ci-dessus donnent le texte final.
+- **Fil 1** : la phrase sur la première encyclique de Pie XII est retirée. La leçon 21 le dit déjà, et « restée à l'état de projet » suffit à répondre.
+- **Fil 3** : la fin ajoutée ouvrait un nouveau fil (une persécution qui reprend, sans fin connue) et ôtait sa place à « malgré l'amnistie promise ». À la place, une phrase courte juste après la promesse : « La promesse ne tiendra que quelques années. » (33/04, lignes 1072 et 1073 : arrangement de 1929, reprise au début des années 1930).
+- **Fil 6** : la phrase condamnée est dite plus exactement. La proposition 26 vise ceux pour qui les dogmes ne sont à tenir que selon leur sens pratique (33/03, ligne 232).
+- **Fil 8** : le cardinalat passe dans le paragraphe de l'arrestation. Les deux paragraphes d'avant retrouvent leur texte, avec « ses prêtres et ses sacrements » pour finir et la date de 1953.
+- **Fil 9** : le rappel coupait l'élan entre « il faut savoir comment il parle » et l'image du journal. Il passe à la présentation de l'encyclique et y pose la question à laquelle la suite répond.
+- **Gardés tels quels** : fils 2, 4, 5 et 7.
+- **Relu en entier pour ses annonces** : aucun fil réel oublié. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte. Contrôle et assemblage passés.
+
+Aucune décision nécessaire.
