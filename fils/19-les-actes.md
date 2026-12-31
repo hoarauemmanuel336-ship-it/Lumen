@@ -1,83 +1,108 @@
-# Fils laissés ouverts : 19, Les Actes des Apôtres
+# 19 · Les Actes des Apôtres : les fils laissés ouverts
 
-Deux fils réels, six fils légers. Les numéros de ligne sont ceux de `19-les-actes.source.html`.
+Deux réels et sept légers, tous réparés. Recherche relue en face du texte entier : les huit fils tiennent, un neuvième (Marc) s'y ajoute. Contrôle passé (corps : +1 %).
 
-## 1. L'issue du procès de Paul (gêne réelle)
+## 1. L'issue du procès de Paul
+- **Où** : leçon 14, « Sans aucun obstacle » (et leçon 13, « Les trois voyages d'un coup d'œil », pour l'accord).
+- **Ce que le lecteur attend** : le jugement de César, que tout le récit prépare. Le lecteur apprenait pourquoi Luc se tait, jamais que l'issue est inconnue, et lisait que Paul attend son procès vers 62 puis meurt entre 64 et 67. La leçon 13 disait que « les voyages de Paul sont finis » : elle suit, puisqu'il a sans doute voyagé encore.
+- **Gêne** : réelle.
+- **Avant** (ligne 1011) :
+  > <p>La suite n'est pas dans la Bible. Une tradition ancienne et unanime rapporte que Paul est mort à Rome pour sa foi, sous l'empereur Néron, entre 64 et 67. L'Église le fête avec saint Pierre le 29 juin.</p>
+- **Après** (ligne 1011) :
+  > <p>La Bible ne raconte pas la suite, et l'on ne sait pas avec certitude comment le procès s'est terminé. Plusieurs indices laissent penser que Paul fut libéré, qu'il voyagea encore, puis qu'on l'arrêta de nouveau. Une tradition ancienne et unanime rapporte qu'il est mort à Rome pour sa foi, sous l'empereur Néron, entre 64 et 67. L'Église le fête avec saint Pierre le 29 juin.</p>
+- **Avant** (ligne 915) :
+  > <p>Les voyages de Paul sont finis, du moins ceux qu'il fait en homme libre. Les historiens en comptent trois, que Luc raconte sans les numéroter.</p>
+- **Après** (ligne 915) :
+  > <p>Les voyages que Paul fait en homme libre s'arrêtent ici dans le livre. Les historiens en comptent trois, que Luc raconte sans les numéroter.</p>
+- **Source** : `cours/19/02.txt`, partie « Pourquoi les Actes s'arrêtent-ils là ? » (libération vers 62-63, nouveaux voyages, seconde captivité : « hypothèse vraisemblable », non « fait établi »).
 
-- **Où** : leçon 14, « Paul prisonnier, de Jérusalem à Rome », partie « Sans aucun obstacle », ligne 1011 ; puis leçon 15, « Qui raconte, et peut-on s'y fier ? », lignes 1055 et 1074.
-- **Passage** : « La suite n'est pas dans la Bible. Une tradition ancienne et unanime rapporte que Paul est mort à Rome pour sa foi, sous l'empereur Néron, entre 64 et 67. » Et, au début de la leçon 15 : « le récit vous quitte au moment où vous voudriez connaître le verdict. »
-- **Ce que le lecteur attend** : le jugement. Tout l'y mène : l'appel à César (lignes 979 et 980), l'ange de la tempête (« il faut que tu comparaisses devant César », ligne 1002), la question qui ouvre la leçon 15. Il apprend pourquoi Luc se tait, et jamais ce que fut le verdict, ni qu'on l'ignore. Il croit donc que ce procès s'est terminé par la mort de Paul, puis lit que Paul attend son procès « vers l'an 62 » et qu'il est mort « entre 64 et 67 ».
-- **La suite** : nulle part dans l'initiation.
-- **Réparation** : dire en deux phrases ce que l'on sait, à la ligne 1011.
-- **Texte proposé** : « La suite n'est pas dans la Bible. Luc ne dit pas comment le procès s'est terminé, et on ne le sait pas avec certitude : plusieurs indices laissent penser que Paul fut libéré vers 62 ou 63, qu'il voyagea encore, puis qu'on l'arrêta de nouveau. Une tradition ancienne et unanime rapporte qu'il est mort à Rome pour sa foi, sous l'empereur Néron, entre 64 et 67. L'Église le fête avec saint Pierre le 29 juin. »
-- **Source** : `cours/19/02.txt`, lignes 1423 à 1430 (Luc ne dit rien de l'issue ; libération « vraisemblable », « non […] un fait établi ») et 1485 (les dates de la mort).
+## 2. Pourquoi Paul monte à Jérusalem
+- **Où** : leçon 13, « Veillez sur le troupeau », et leçon 14, « Je suis prêt ».
+- **Ce que le lecteur attend** : la raison d'un voyage que tous le supplient d'abandonner.
+- **Gêne** : réelle.
+- **Avant** (ligne 909) :
+  > <p>Il rappelle comment il a vécu parmi eux, dans les larmes et les épreuves, sans rien leur cacher. Il dit où il va : à Jérusalem, où l'Esprit l'avertit que des chaînes l'attendent. {Actes des Apôtres 20:24|Mais je n'attache aucun prix à ma propre vie, pourvu que j'achève ma course}. Puis il leur remet leur charge : {Actes des Apôtres 20:28|Veillez sur vous-mêmes et sur tout le troupeau au milieu duquel l'Esprit Saint vous a établis gardiens, pour être les pasteurs de l'Église de Dieu, qu'il s'est acquise par son propre sang.}</p>
+- **Après** (ligne 909) :
+  > <p>Il rappelle comment il a vécu parmi eux, dans les larmes et les épreuves, sans rien leur cacher. Il dit où il va : l'Esprit le pousse à monter à Jérusalem, et l'avertit que des chaînes l'y attendent. {Actes des Apôtres 20:24|Mais je n'attache aucun prix à ma propre vie, pourvu que j'achève ma course}. Puis il leur remet leur charge : {Actes des Apôtres 20:28|Veillez sur vous-mêmes et sur tout le troupeau au milieu duquel l'Esprit Saint vous a établis gardiens, pour être les pasteurs de l'Église de Dieu, qu'il s'est acquise par son propre sang.}</p>
+- **Avant** (ligne 970) :
+  > <p>Vers l'an 57, Paul fait voile vers Jérusalem. À chaque escale, on l'avertit. À Césarée, un prophète nommé Agabus lui prend sa ceinture, s'en attache les pieds et les mains, et annonce que son propriétaire sera lié ainsi à Jérusalem et livré aux païens. Ses compagnons pleurent et le supplient de renoncer. Il répond : {Actes des Apôtres 21:13|Je suis prêt, moi, non seulement à être enchaîné, mais à mourir à Jérusalem pour le nom du Seigneur Jésus.} Ils finissent par dire : {Actes des Apôtres 21:14|Que la volonté du Seigneur se fasse !}</p>
+- **Après** (ligne 970) :
+  > <p>Vers l'an 57, Paul fait voile vers Jérusalem. Il y porte l'argent que ses Églises ont réuni pour les chrétiens pauvres de la ville. À chaque escale, on l'avertit. À Césarée, un prophète nommé Agabus lui prend sa ceinture, s'en attache les pieds et les mains, et annonce que son propriétaire sera lié ainsi à Jérusalem et livré aux païens. Ses compagnons pleurent et le supplient de renoncer. Il répond : {Actes des Apôtres 21:13|Je suis prêt, moi, non seulement à être enchaîné, mais à mourir à Jérusalem pour le nom du Seigneur Jésus.} Ils finissent par dire : {Actes des Apôtres 21:14|Que la volonté du Seigneur se fasse !}</p>
+- **Source** : Actes 20:22-23 (« lié par l'Esprit ») et 24:17 (« apporter des aumônes à ma nation »), Chérubin ; `cours/19/02.txt`, exercice « Monter à Jérusalem », et la partie sur la collecte (Romains 15:26). Le cours précise que les Actes ne racontent pas la remise de l'argent : le texte dit donc seulement que Paul le porte.
 
-## 2. Pourquoi Paul monte à Jérusalem (gêne réelle)
+## 3. Les compagnons que Paul attend à Athènes
+- **Où** : leçon 12, « Corinthe ».
+- **Ce que le lecteur attend** : que Silas et Timothée le rejoignent (« en attendant ses compagnons »).
+- **Gêne** : légère.
+- **Avant** (ligne 844) :
+  > <p>D'Athènes, Paul gagne Corinthe, un grand port. Il loge chez un couple de Juifs chassés de Rome, Aquila et Priscille, et travaille avec eux de ses mains, comme fabricant de tentes. Une nuit, le Seigneur lui dit : {Actes des Apôtres 18:9-10|Sois sans crainte ; parle, ne te tais pas. Car je suis avec toi}. Il reste un an et demi, et une Église nombreuse naît dans cette ville. Des adversaires le traînent devant Gallion, le gouverneur romain, qui refuse de se mêler d'une querelle sur la Loi des Juifs. Une inscription retrouvée en Grèce permet de placer ce gouverneur à Corinthe en 51-52, et c'est l'une des dates les plus sûres de la vie de Paul.</p>
+- **Après** (ligne 844) :
+  > <p>D'Athènes, Paul gagne Corinthe, un grand port, où Silas et Timothée le rejoignent. Il loge chez un couple de Juifs chassés de Rome, Aquila et Priscille, et travaille avec eux de ses mains, comme fabricant de tentes. Une nuit, le Seigneur lui dit : {Actes des Apôtres 18:9-10|Sois sans crainte ; parle, ne te tais pas. Car je suis avec toi}. Il reste un an et demi, et une Église nombreuse naît dans cette ville. Des adversaires le traînent devant Gallion, le gouverneur romain, qui refuse de se mêler d'une querelle sur la Loi des Juifs. Une inscription retrouvée en Grèce permet de placer ce gouverneur à Corinthe en 51-52, et c'est l'une des dates les plus sûres de la vie de Paul.</p>
+- **Source** : Actes 17:15 et 18:5 (Chérubin) ; `cours/19/11.txt`, vers la ligne 133.
 
-- **Où** : leçon 14, partie « Je suis prêt », ligne 970. L'annonce est dans la leçon 13, lignes 903 et 909.
-- **Passage** : « À chaque escale, on l'avertit. […] Ses compagnons pleurent et le supplient de renoncer. Il répond : {Actes des Apôtres 21:13|Je suis prêt, moi, non seulement à être enchaîné, mais à mourir à Jérusalem pour le nom du Seigneur Jésus.} »
-- **Ce que le lecteur attend** : la raison du voyage. La leçon 13 dit seulement « Paul veut maintenant monter à Jérusalem », puis que des chaînes l'y attendent. Tout le monde le supplie de renoncer, il refuse, et l'on ne sait pas ce qu'il va y faire.
-- **La suite** : nulle part. À l'arrivée (ligne 971), on passe aussitôt au souci de Jacques et des presbytres.
-- **Réparation** : donner la raison en une phrase, entre la réponse de Paul et celle de ses compagnons.
-- **Texte proposé** : « […] pour le nom du Seigneur Jésus.} L'Esprit le conduit là-bas, et il y porte l'argent que ses Églises ont réuni pour les chrétiens pauvres de la ville. Ils finissent par dire : […] »
-- **Source** : Actes 20:22 (« lié par l'Esprit, je vais à Jérusalem ») et 24:17 (« je suis venu apporter des aumônes à ma nation »), Chérubin, `51-actes.txt` ; `cours/19/02.txt`, ligne 1206 (l'exercice du cours pose cette question même) et lignes 1262 à 1266.
+## 4. Ce que devient Barnabé
+- **Où** : leçon 12, « Deux portes fermées ».
+- **Ce que le lecteur attend** : des nouvelles de la seconde équipe, celle d'un homme suivi depuis la leçon 3.
+- **Gêne** : légère.
+- **Avant** (ligne 818) :
+  > <p>Quelque temps après l'assemblée de Jérusalem, Paul propose à Barnabé de retourner voir les Églises du premier voyage. Barnabé est d'accord, et veut reprendre Marc avec eux. Paul refuse : Marc les avait quittés en chemin. {Actes des Apôtres 15:39|Le désaccord fut si vif qu'ils se séparèrent l'un de l'autre.} Luc ne cache pas cette dispute entre deux hommes de Dieu, dont l'un avait tant fait pour l'autre. Barnabé part pour Chypre avec Marc, et Paul de son côté : cela fait deux équipes au lieu d'une. La blessure guérira, car des années plus tard, Paul comptera Marc parmi ses collaborateurs.</p>
+- **Après** (ligne 818) :
+  > <p>Quelque temps après l'assemblée de Jérusalem, Paul propose à Barnabé de retourner voir les Églises du premier voyage. Barnabé est d'accord, et veut reprendre Marc avec eux. Paul refuse : Marc les avait quittés en chemin. {Actes des Apôtres 15:39|Le désaccord fut si vif qu'ils se séparèrent l'un de l'autre.} Luc ne cache pas cette dispute entre deux hommes de Dieu, dont l'un avait tant fait pour l'autre. Barnabé part pour Chypre avec Marc, et Paul de son côté : cela fait deux équipes au lieu d'une. Luc ne suit plus que Paul. La blessure guérira, car des années plus tard, Paul comptera Marc parmi ses collaborateurs.</p>
+- **Source** : Actes 15:39, dernière mention de Barnabé dans le livre (Chérubin, vérifié jusqu'à la fin).
 
-## 3. Les compagnons que Paul attend à Athènes (gêne légère)
+## 5. Pourquoi Marc s'en va
+- **Où** : leçon 10, « Mettez-moi à part Barnabé et Saul » ; la suite est dans la leçon 12, où ce départ provoque la dispute.
+- **Ce que le lecteur attend** : la raison de ce départ, qui sépare ensuite Paul et Barnabé. Fil ajouté à la recherche.
+- **Gêne** : légère.
+- **Avant** (ligne 684) :
+  > <p>Avec ce départ, vers les années 46 à 48, commence la dernière étape annoncée par Jésus, celle des extrémités de la terre. Ils emmènent Marc, le fils de cette Marie qui accueillait l'Église à Jérusalem. Ils traversent d'abord Chypre, l'île de Barnabé, où le gouverneur romain lui-même les écoute et se met à croire. À partir de ce moment, Luc appelle Saul par son nom romain, <b>Paul</b>. L'homme entre dans le monde des nations, et il y porte le nom qu'on lui connaît là-bas. De Chypre, ils gagnent la côte sud de la Turquie actuelle. Marc les quitte et rentre à Jérusalem. Eux s'enfoncent dans les terres.</p>
+- **Après** (ligne 684) :
+  > <p>Avec ce départ, vers les années 46 à 48, commence la dernière étape annoncée par Jésus, celle des extrémités de la terre. Ils emmènent Marc, le fils de cette Marie qui accueillait l'Église à Jérusalem. Ils traversent d'abord Chypre, l'île de Barnabé, où le gouverneur romain lui-même les écoute et se met à croire. À partir de ce moment, Luc appelle Saul par son nom romain, <b>Paul</b>. L'homme entre dans le monde des nations, et il y porte le nom qu'on lui connaît là-bas. De Chypre, ils gagnent la côte sud de la Turquie actuelle. Marc les quitte et rentre à Jérusalem, sans que Luc dise pourquoi. Eux s'enfoncent dans les terres.</p>
+- **Source** : Actes 13:13 et 15:38 (Chérubin) : le départ est rapporté sans motif.
 
-- **Où** : leçon 12, « Paul passe en Grèce », ligne 832 ; la suite manque ligne 844.
-- **Passage** : « ses amis le conduisent, seul, à Athènes. » Puis : « Paul la parcourt en attendant ses compagnons. »
-- **Ce que le lecteur attend** : que Silas et Timothée le rejoignent. À la partie suivante, Paul part pour Corinthe, et le texte ne parle plus d'eux.
-- **La suite** : nulle part dans le récit.
-- **Réparation** : une phrase au début de la partie « Corinthe ».
-- **Texte proposé** : « D'Athènes, Paul gagne Corinthe, un grand port, où Silas et Timothée finissent par le rejoindre. Il loge chez un couple de Juifs chassés de Rome, […] »
-- **Source** : Actes 17:14-16 et 18:5 (Chérubin, `51-actes.txt`) ; `cours/19/11.txt`, ligne 133.
+## 6. Philippe emporté « ailleurs »
+- **Où** : leçon 6, « Qu'est-ce qui empêche ? ».
+- **Ce que le lecteur attend** : où il va, et ce que fait ensuite celui dont la leçon porte le nom. La fin du paragraphe reste à l'Éthiopien.
+- **Gêne** : légère.
+- **Avant** (ligne 422) :
+  > <p>Il faut entendre ces mots dans la bouche d'un homme qui a déjà été empêché. À Jérusalem, la Loi le tenait à la porte. Ici, rien ne l'arrête. Il fait stopper le char, tous deux descendent dans l'eau, et Philippe le baptise. Puis l'Esprit emporte Philippe ailleurs. L'autre ne le voit plus, et {Actes des Apôtres 8:39|il poursuivit tout joyeux son chemin}, vers le sud, avec l'Évangile.</p>
+- **Après** (ligne 422) :
+  > <p>Il faut entendre ces mots dans la bouche d'un homme qui a déjà été empêché. À Jérusalem, la Loi le tenait à la porte. Ici, rien ne l'arrête. Il fait stopper le char, tous deux descendent dans l'eau, et Philippe le baptise. Puis l'Esprit emporte Philippe, qui ira prêcher de ville en ville. L'autre ne le voit plus, et {Actes des Apôtres 8:39|il poursuivit tout joyeux son chemin}, vers le sud, avec l'Évangile.</p>
+- **Source** : Actes 8:40 (Chérubin).
 
-## 4. Ce que devient Barnabé (gêne légère)
+## 7. Pierre, que l'on ne reverra « qu'une fois »
+- **Où** : annonce dans la leçon 9, « La nuit de la délivrance » ; suite dans la leçon 11, « L'assemblée ».
+- **Ce que le lecteur attend** : cette unique fois, que rien ne reliait à l'annonce.
+- **Gêne** : légère.
+- **Avant** (ligne 755) :
+  > <p>Pierre se lève. Il rappelle Corneille : Dieu a donné l'Esprit Saint à ces païens, tout comme à nous, sans faire de différence. Pourquoi leur imposer une charge que nous-mêmes n'avons pas eu la force de porter ? Et il termine : {Actes des Apôtres 15:11|c'est par la grâce du Seigneur Jésus que nous croyons être sauvés, exactement comme eux.} Le dernier mot surprend. On attendait : ils seront sauvés comme nous. Pierre dit l'inverse : nous, les Juifs, nous sommes sauvés comme eux. Personne ne se sauve par ses propres forces, ni les uns ni les autres. Tous reçoivent.</p>
+- **Après** (ligne 755) :
+  > <p>Pierre se lève, lui que l'on n'avait plus revu depuis la nuit de sa délivrance. Il rappelle Corneille : Dieu a donné l'Esprit Saint à ces païens, tout comme à nous, sans faire de différence. Pourquoi leur imposer une charge que nous-mêmes n'avons pas eu la force de porter ? Et il termine : {Actes des Apôtres 15:11|c'est par la grâce du Seigneur Jésus que nous croyons être sauvés, exactement comme eux.} Le dernier mot surprend. On attendait : ils seront sauvés comme nous. Pierre dit l'inverse : nous, les Juifs, nous sommes sauvés comme eux. Personne ne se sauve par ses propres forces, ni les uns ni les autres. Tous reçoivent.</p>
+- **Source** : Actes 12:17 et 15:7, dernière mention de Pierre dans le livre (Chérubin).
 
-- **Où** : leçon 12, partie « Deux portes fermées », ligne 818. L'annonce est dans la leçon 3, ligne 181.
-- **Passage** : « il faut retenir le nom, car cet homme comptera beaucoup dans la suite » (leçon 3) ; « Barnabé part pour Chypre avec Marc, et Paul de son côté : cela fait deux équipes au lieu d'une. » (leçon 12)
-- **Ce que le lecteur attend** : des nouvelles de la seconde équipe. Il suit Barnabé depuis la leçon 3, et le texte lui donne la suite pour Marc seulement.
-- **La suite** : nulle part. Les Actes eux-mêmes ne parlent plus de Barnabé après 15:39 ; il suffit de le dire.
-- **Réparation** : marquer que l'on s'arrête là.
-- **Texte proposé** : « […] cela fait deux équipes au lieu d'une. Luc suit désormais Paul et ne reparle plus de Barnabé. La blessure guérira, car des années plus tard, Paul comptera Marc parmi ses collaborateurs. »
-- **Source** : Actes 15:39-40, dernière mention de Barnabé dans le livre (Chérubin, `51-actes.txt`, vérifié jusqu'à la fin).
+## 8. Les loups annoncés à Milet
+- **Où** : leçon 13, « Veillez sur le troupeau ».
+- **Ce que le lecteur attend** : de savoir qui sont ces loups et s'ils sont venus.
+- **Gêne** : légère.
+- **Avant** (ligne 910) :
+  > <p>Paul les a formés, et il dit pourtant que c'est l'Esprit Saint qui les a établis : leur charge vient de plus haut que lui. Le troupeau n'est pas à eux, il est à Dieu. Et il a coûté cher, le sang du Christ. Un pasteur qui l'oublie se met à traiter les gens comme son bien. Paul annonce d'ailleurs que des loups viendront, et que certains se lèveront du milieu d'eux.</p>
+- **Après** (ligne 910) :
+  > <p>Paul les a formés, et il dit pourtant que c'est l'Esprit Saint qui les a établis : leur charge vient de plus haut que lui. Le troupeau n'est pas à eux, il est à Dieu. Et il a coûté cher, le sang du Christ. Un pasteur qui l'oublie se met à traiter les gens comme son bien. Paul annonce d'ailleurs que des loups viendront, et que certains se lèveront du milieu d'eux. C'est arrivé : la première lettre à Timothée montre cette Église aux prises avec des gens qui enseignent une fausse doctrine.</p>
+- **Source** : Actes 20:29-30 ; 1 Timothée 1:3 (Chérubin) ; `cours/19/12.txt`, partie « Responsable de l'Église d'Éphèse ».
 
-## 5. Philippe emporté « ailleurs » (gêne légère)
+## 9. Le doute des savants sur Luc
+- **Où** : leçon 15, « L'homme qui dit “nous” ».
+- **Ce que le lecteur attend** : ce que l'on répond à l'objection.
+- **Gêne** : légère.
+- **Avant** (ligne 1060) :
+  > <p>Qui était ce compagnon ? La tradition répond d'une seule voix : Luc. Paul le nomme trois fois dans ses lettres, toujours parmi ses proches, et nous apprend son métier : {Colossiens 4:14|Luc, le médecin bien-aimé, vous salue}. Dès la fin du IIe siècle, saint Irénée de Lyon lui attribue le livre. Des savants en doutent, parce que le Paul des Actes ne parle pas tout à fait comme celui des lettres.</p>
+- **Après** (ligne 1060) :
+  > <p>Qui était ce compagnon ? La tradition répond d'une seule voix : Luc. Paul le nomme trois fois dans ses lettres, toujours parmi ses proches, et nous apprend son métier : {Colossiens 4:14|Luc, le médecin bien-aimé, vous salue}. Dès la fin du IIe siècle, saint Irénée de Lyon lui attribue le livre. Des savants en doutent, parce que le Paul des Actes ne parle pas tout à fait comme celui des lettres. On leur répond qu'un compagnon qui écrit un récit peut montrer Paul sous un autre jour que ses lettres, sans le trahir.</p>
+- **Source** : `cours/19/01.txt`, partie « Ce que l'Église tient, ce que l'on discute ».
 
-- **Où** : leçon 6, « Philippe : ceux que l'on n'attendait pas », partie « Qu'est-ce qui empêche ? », ligne 422.
-- **Passage** : « Puis l'Esprit emporte Philippe ailleurs. L'autre ne le voit plus, et {Actes des Apôtres 8:39|il poursuivit tout joyeux son chemin}, vers le sud, avec l'Évangile. »
-- **Ce que le lecteur attend** : savoir où, et ce que fait ensuite celui dont toute la leçon porte le nom. On suit l'Éthiopien, et Philippe disparaît.
-- **La suite** : nulle part. Dans les Actes, il gagne Césarée, où Paul logera chez lui avant son arrestation ; la leçon 14 raconte cette halte (ligne 970) sans le nommer.
-- **Réparation** : dire la suite dans la même phrase.
-- **Texte proposé** : « Puis l'Esprit emporte Philippe, qui continue d'annoncer l'Évangile de ville en ville. L'autre ne le voit plus, et {Actes des Apôtres 8:39|il poursuivit tout joyeux son chemin}, vers le sud, avec l'Évangile, lui aussi. »
-- **Source** : Actes 8:40 (Chérubin, `51-actes.txt`). Pour la halte à Césarée : Actes 21:8 et `cours/19/01.txt`, ligne 1628.
+## Fils légers laissés
+- **La coupe de Jean** (leçon 9, « Et Jacques ? ») : Jésus annonce à Jacques et à Jean qu'ils partageront ses souffrances, et la suite n'est dite que pour Jacques. La phrase ne sert qu'à éclairer sa mort.
+- **La famine annoncée** (leçon 10) : le secours envoyé suffit, le lecteur ne s'arrête pas.
+- **La jeune esclave de Philippes** (leçon 12) : « La voilà délivrée » ferme son histoire, et Luc n'en dit pas plus.
 
-## 6. Pierre, que l'on ne reverra « qu'une fois » (gêne légère)
-
-- **Où** : annonce dans la leçon 9, « Un roi contre l'Église », ligne 620 ; suite dans la leçon 11, « Faut-il devenir juif pour devenir chrétien ? », ligne 755.
-- **Passage** : « Puis Pierre {Actes des Apôtres 12:17|s'en alla ailleurs.} On ne le reverra qu'une fois dans le livre. »
-- **Ce que le lecteur attend** : cette unique fois.
-- **La suite** : elle existe, et rien ne la relie à l'annonce. Deux leçons plus loin, à Jérusalem, on lit seulement « Pierre se lève. Il rappelle Corneille », comme s'il n'était jamais parti.
-- **Réparation** : renouer en une phrase, dans la leçon 11.
-- **Texte proposé** : « Pierre se lève. On ne l'avait plus revu depuis la nuit de sa délivrance, et c'est sa dernière apparition dans le livre. Il rappelle Corneille : […] »
-- **Source** : Actes 12:17 et 15:7, dernière mention de Pierre dans le livre (Chérubin, `51-actes.txt`, vérifié jusqu'à la fin).
-
-## 7. Les loups annoncés à Milet (gêne légère)
-
-- **Où** : leçon 13, « Éphèse, et les adieux de Milet », partie « Veillez sur le troupeau », ligne 910.
-- **Passage** : « Paul annonce d'ailleurs que des loups viendront, et que certains se lèveront du milieu d'eux. »
-- **Ce que le lecteur attend** : savoir si cela s'est produit. C'est une prédiction, faite par un homme qui ne reviendra pas, et le paragraphe se ferme sur elle.
-- **La suite** : nulle part dans l'initiation.
-- **Réparation** : dire la suite en une phrase.
-- **Texte proposé** : « […] que certains se lèveront du milieu d'eux. C'est arrivé : la première lettre à Timothée montre l'Église d'Éphèse aux prises avec de faux docteurs. »
-- **Source** : Actes 20:29-30 (Chérubin, `51-actes.txt`) ; `cours/19/12.txt`, lignes 230 et 231 (« Ce que Paul annonçait à Milet, la première lettre à Timothée le montre arrivé »).
-
-## 8. Le doute des savants sur Luc (gêne légère)
-
-- **Où** : leçon 15, partie « L'homme qui dit “nous” », ligne 1060.
-- **Passage** : « Des savants en doutent, parce que le Paul des Actes ne parle pas tout à fait comme celui des lettres. »
-- **Ce que le lecteur attend** : ce que l'on répond à cette objection. Le paragraphe s'arrête dessus, et le suivant passe à un autre point (« Un point, en tout cas, est assuré »). Plus bas, le tableau classe pourtant l'attribution à Luc comme « largement suivie ».
-- **La suite** : nulle part.
-- **Réparation** : ajouter la réponse, que le cours donne.
-- **Texte proposé** : « […] comme celui des lettres. On leur répond qu'un compagnon qui écrit un récit peut montrer Paul sous un autre jour que ses lettres, sans le trahir. »
-- **Source** : `cours/19/01.txt`, ligne 63.
+Rien ne demande une décision d'Emmanuel.
