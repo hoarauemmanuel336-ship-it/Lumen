@@ -209,13 +209,13 @@ Texte entier passé par la skill ; 26 endroits retouchés.
 - **Avant** : « Les pratiques changent moins vite que les mots. Mais la loi reconnaît que »
   **Après** : « Les pratiques changent moins vite que les mots, mais la loi reconnaît que »
 - **Avant** : « Ils ont entendu parler d'un Dieu mort sur une croix par amour pour eux, et ils ont trouvé dans cette annonce une réponse. Ils ont vu leur langue écrite, enseignée, chantée à l'église. »
-  **Après** : « Ils ont entendu parler d'un Dieu mort sur une croix par amour pour eux, et cette annonce leur a donné une réponse. Leur langue était écrite, enseignée, chantée à l'église. »
+  **Après** : « Ils ont entendu parler d'un Dieu mort sur une croix par amour pour eux, et cette annonce leur a donné une réponse. Leur langue a été écrite, enseignée, chantée à l'église. »
 - **Avant** : « Une chose manquait encore. Cette foi restait celle des gens venus d'Espagne, prêchée par des Espagnols. Il fallait qu'elle devienne aussi celle du pays. Une histoire et une image y ont beaucoup aidé. »
   **Après** : « Mais cette foi restait celle des gens venus d'Espagne, prêchée par des Espagnols. Il lui fallait encore devenir aussi celle du pays, et une histoire et une image y ont beaucoup aidé. »
 - **Avant** : « Elle a changé autre chose. Indiens, métis et descendants d'Espagnols y ont trouvé une mère commune »
   **Après** : « Mais Indiens, métis et descendants d'Espagnols y ont trouvé une mère commune »
 - **Avant** : « Les deux faces sont vraies, et l'une ne doit pas cacher l'autre. »
-  **Après** : « Il faut raconter les deux. »
+  **Après** : « Il faut raconter ce qu'ils ont donné et ce qu'ils ont détruit. »
 - **Avant** : « Pour ces Indiens, ce n'était plus guère la liberté dans la forêt. C'était le travail forcé chez les colons, ou l'esclavage au Brésil. »
   **Après** : « Pour ces Indiens, ce n'était plus guère la liberté dans la forêt, mais le travail forcé chez les colons ou l'esclavage au Brésil. »
 - **Avant** : « Beaucoup de Hurons voient une chose : celui sur qui le prêtre verse l'eau meurt peu après. Ils les accusent d'apporter la mort. »
