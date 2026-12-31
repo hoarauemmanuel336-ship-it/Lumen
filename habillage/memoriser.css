@@ -821,10 +821,14 @@ html body .trace-ext{font-family:var(--h-texte);font-size:14px;color:var(--h-t3)
    « aligne le texte à droite et à gauche, comme dans mes bibles » : la
    question se justifie aux deux bords, sur téléphone aussi, dernière ligne
    à gauche. Le bloc épouse sa largeur, si bien qu'une question d'une
-   seule ligne reste centrée ; la référence seule garde son centrage. */
+   seule ligne reste centrée ; la référence seule garde son centrage.
+   Ses lignes se remplissent une à une (text-wrap:wrap) : avec « pretty »,
+   Safari raccourcit et ne coupe plus les mots des lignes d'avant la fin pour
+   soigner la dernière, et la justification y ouvre de grands trous. */
 html body .q-prompt:not(.ref){
   width:fit-content;max-width:min(30em,100%);margin-left:auto;margin-right:auto;
   text-align:justify;text-align-last:left;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:6 3 2;
+  text-wrap:wrap;
 }
 
 /* ── LA NOTE D'UN VERSET DE BASE ──
