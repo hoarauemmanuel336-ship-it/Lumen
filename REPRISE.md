@@ -5,6 +5,8 @@
 # OÙ L'ON EN EST (31 décembre 2026, 13 h 50, heure de La Réunion) : TOUT EST EN LIGNE
 Les fils laissés ouverts sont refermés dans les 173 initiations, relus, passés par humaniser, contrôlés et mesurés. Sur l'accord d'Emmanuel (« oui, et depose »), avec trois phrases en plus qu'il a acceptées (le fils Calas, l'évêque du Texas, les mères du siège de Jérusalem) : 173 initiations et 3 cours envoyés au coffre, repris et comparés, identiques ; `main` 800134e (guide, sommaire des cours, nouveautés), robot réussi, site regardé en ligne. La version en ligne est celle du dépôt de sauvegarde qui porte cette note. **Il ne reste rien à faire.** Les points facultatifs qui restent sont dans `fils/A-DECIDER.md` (Rushdie, Mère Teresa, les évêques du Chili, frère Luc, Dreyfus, l'enquête d'Augustin). Les cours eux-mêmes ne disent pas encore les phrases sur Calas et sur l'évêque du Texas.
 
+**En attente du « dépose-le » (31 décembre, 14 h)** : cinq suites demandées par Emmanuel (« oui »), écrites et relues, montrées avant envoi. Initiations changées : 105-face-a-l-islam, 105-face-a-l-atheisme, 33-vatican-ii-et-apres, 32-des-lumieres-a-vatican-i. Cours changés : 105-la-controverse, 32, 33, 98 (`corr12/corr12.py DOSSIER`, à partir des versions en ligne). À l'envoi : refaire le sommaire des cours, le mettre sur `site-initiations` puis `main`.
+
 Ce qui suit est la consigne du travail, gardée comme mémoire.
 
 # LE TRAVAIL DU 31 DÉCEMBRE 2026 : REFERMER LES FILS LAISSÉS OUVERTS
