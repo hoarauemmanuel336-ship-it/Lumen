@@ -29,8 +29,8 @@ Trois réels et trois légers, tous réparés. Contrôle passé (corps : 23 009 
 - **Avant** (ligne 290) :
   > <p>Le soir de la Cène, les Apôtres connaissent tous cette histoire. Jésus prend la coupe et dit : {Luc 22:20|Cette coupe est la nouvelle Alliance en mon sang, versé pour vous.} Il scelle entre Dieu et les hommes une Alliance nouvelle, et cette fois le sang est le sien. De l'eau n'aurait dit ni la joie du festin, ni le sang de l'Alliance.</p>
 - **Après** (ligne 290) :
-  > <p>Le peuple manqua ensuite à sa promesse, et Dieu annonça, par le prophète Jérémie, qu'il conclurait un jour une autre Alliance, toute nouvelle. Le soir de la Cène, les Apôtres connaissent tous cette histoire. Jésus prend la coupe et dit : {Luc 22:20|Cette coupe est la nouvelle Alliance en mon sang, versé pour vous.} Il scelle entre Dieu et les hommes cette Alliance nouvelle, et cette fois le sang est le sien. De l'eau n'aurait dit ni la joie du festin, ni le sang de l'Alliance.</p>
-- **Source** : Jérémie 31:31-32 (Chérubin). « une Alliance nouvelle » devient « cette Alliance nouvelle » pour renouer avec l'annonce.
+  > <p>Au fil des siècles, le peuple manqua souvent à sa promesse, et Dieu annonça, par le prophète Jérémie, qu'il conclurait un jour une Alliance nouvelle. Le soir de la Cène, les Apôtres connaissent tous cette histoire. Jésus prend la coupe et dit : {Luc 22:20|Cette coupe est la nouvelle Alliance en mon sang, versé pour vous.} Il scelle entre Dieu et les hommes cette Alliance nouvelle, et cette fois le sang est le sien. De l'eau n'aurait dit ni la joie du festin, ni le sang de l'Alliance.</p>
+- **Source** : Jérémie 31:31-32 (Chérubin). Cours 01/04 : l'Alliance du Sinaï « rompue, encore et encore ». « une Alliance nouvelle » devient « cette Alliance nouvelle » pour renouer avec l'annonce.
 
 ## 4. L'écriture sur le mur
 - **Où** : leçon 13, « Les objets de l'autel », partie « Les coupes de Balthazar ».
@@ -39,7 +39,7 @@ Trois réels et trois légers, tous réparés. Contrôle passé (corps : 23 009 
 - **Avant** (ligne 1035) :
   > <p>Une histoire de la Bible explique ce « jamais ». Le roi de Babylone, Nabuchodonosor, avait pris Jérusalem et emporté les coupes d'or et d'argent du Temple, dont les prêtres se servaient pour Dieu. Plus tard, son fils Balthazar donne un grand festin. Il a bu. Il fait apporter ces coupes, et l'on y sert du vin à ses invités et à ses femmes, en chantant les dieux d'or et de pierre. Soudain, une main écrit sur le mur, et personne ne peut lire ce qu'elle a tracé. On fait venir Daniel, un Juif déporté dont on connaît la sagesse. Il dit au roi que Dieu a compté ses jours, et il nomme sa faute : {Daniel 5:23|on a apporté devant toi les vases de sa maison, et toi, tes grands, tes femmes et tes concubines, vous y avez bu du vin}. Le roi meurt dans la nuit.</p>
 - **Après** (ligne 1035) :
-  > <p>Une histoire de la Bible explique ce « jamais ». Le roi de Babylone, Nabuchodonosor, avait pris Jérusalem et emporté les coupes d'or et d'argent du Temple, dont les prêtres se servaient pour Dieu. Plus tard, son fils Balthazar donne un grand festin. Il a bu. Il fait apporter ces coupes, et l'on y sert du vin à ses invités et à ses femmes, en chantant les dieux d'or et de pierre. Soudain, une main écrit sur le mur, et personne ne peut lire ce qu'elle a tracé. On fait venir Daniel, un Juif déporté dont on connaît la sagesse. Il nomme d'abord la faute du roi : {Daniel 5:23|on a apporté devant toi les vases de sa maison, et toi, tes grands, tes femmes et tes concubines, vous y avez bu du vin}. Puis il lit l'inscription : Dieu a compté les jours de son règne. Le roi meurt dans la nuit.</p>
+  > <p>Une histoire de la Bible explique ce « jamais ». Le roi de Babylone, Nabuchodonosor, avait pris Jérusalem et emporté les coupes d'or et d'argent du Temple, dont les prêtres se servaient pour Dieu. Plus tard, son fils Balthazar donne un grand festin. Il a bu. Il fait apporter ces coupes, et l'on y sert du vin à ses invités et à ses femmes, en chantant les dieux d'or et de pierre. Soudain, une main écrit sur le mur, et personne ne peut lire ce qu'elle a tracé. On fait venir Daniel, un Juif déporté dont on connaît la sagesse. Il nomme d'abord la faute du roi : {Daniel 5:23|on a apporté devant toi les vases de sa maison, et toi, tes grands, tes femmes et tes concubines, vous y avez bu du vin}. Puis il lit l'inscription : Dieu a compté les jours de son règne et y a mis fin. Le roi meurt dans la nuit.</p>
 - **Source** : Daniel 5:23-26 et 5:30 (Chérubin), dans l'ordre du récit : la faute, l'inscription, la mort du roi.
 
 ## 5. Les deux dimanches de la joie et le rose
@@ -49,7 +49,7 @@ Trois réels et trois légers, tous réparés. Contrôle passé (corps : 23 009 
 - **Avant** (ligne 1137) :
   > <p>L'étole, la chasuble et la dalmatique sont vertes aujourd'hui. À Noël, Inès les avait vues blanches. L'Église change de couleur avec les jours. Le blanc, celui de la lumière et de la joie, se porte à Noël et à Pâques. Le rouge évoque le feu de l'Esprit Saint et le sang des martyrs. Le violet convient aux temps où l'on se prépare et où l'on demande pardon, l'Avent et le Carême. Le vert, couleur de ce qui pousse, est pour le reste de l'année, que l'on appelle le temps ordinaire. On voit parfois le rose, un dimanche de l'Avent et un dimanche du Carême, ou le noir, aux messes pour les morts. L'aube, elle, reste blanche : le baptême ne change pas avec la saison.</p>
 - **Après** (ligne 1137) :
-  > <p>L'étole, la chasuble et la dalmatique sont vertes aujourd'hui. À Noël, Inès les avait vues blanches. L'Église change de couleur avec les jours. Le blanc, celui de la lumière et de la joie, se porte à Noël et à Pâques. Le rouge évoque le feu de l'Esprit Saint et le sang des martyrs. Le violet convient aux temps où l'on se prépare et où l'on demande pardon, l'Avent et le Carême. Le vert, couleur de ce qui pousse, est pour le reste de l'année, que l'on appelle le temps ordinaire. On voit parfois le noir, aux messes pour les morts, ou le rose, les deux dimanches dont le chant d'entrée invite à se réjouir, l'un pendant l'Avent, l'autre pendant le Carême. L'aube, elle, reste blanche : le baptême ne change pas avec la saison.</p>
+  > <p>L'étole, la chasuble et la dalmatique sont vertes aujourd'hui. À Noël, Inès les avait vues blanches. L'Église change de couleur avec les jours. Le blanc, celui de la lumière et de la joie, se porte à Noël et à Pâques. Le rouge évoque le feu de l'Esprit Saint et le sang des martyrs. Le violet convient aux temps où l'on se prépare et où l'on demande pardon, l'Avent et le Carême. Le vert, couleur de ce qui pousse, est pour le reste de l'année, que l'on appelle le temps ordinaire. On voit parfois le noir, aux messes pour les morts. Le rose est permis deux dimanches par an, l'un pendant l'Avent, l'autre pendant le Carême, ceux dont le chant d'entrée invite à se réjouir. L'aube, elle, reste blanche : le baptême ne change pas avec la saison.</p>
 - **Source** : cours 65/02 (le rose permis à <i>Gaudete</i> et à <i>Laetare</i>, noms tirés du chant d'entrée) ; cours 63/07.
 
 ## 6. Le nom du chant grégorien
@@ -59,7 +59,7 @@ Trois réels et trois légers, tous réparés. Contrôle passé (corps : 23 009 
 - **Avant** (ligne 637) :
   > <definition terme="Chant grégorien">le chant traditionnel de l'Église latine : une seule mélodie, sans instrument, en latin, dont le rythme libre suit les mots. Il porte le nom du pape saint Grégoire le Grand, mais il s'est formé aux VIIIe et IXe siècles.</definition>
 - **Après** (ligne 637) :
-  > <definition terme="Chant grégorien">le chant traditionnel de l'Église latine : une seule mélodie, sans instrument, en latin, dont le rythme libre suit les mots. Il porte le nom du pape saint Grégoire le Grand, mort en 604, à qui on l'a longtemps attribué, mais il s'est formé aux VIIIe et IXe siècles.</definition>
+  > <definition terme="Chant grégorien">le chant traditionnel de l'Église latine : une seule mélodie, sans instrument, en latin, dont le rythme libre suit les mots. Il doit son nom au pape saint Grégoire le Grand, mort en 604, à qui on l'a longtemps attribué, mais il s'est formé aux VIIIe et IXe siècles.</definition>
 - **Source** : cours 63/07 (pape de 590 à 604 ; une tradition postérieure lui attribuait ce chant).
 
 ## Fils légers laissés
@@ -70,3 +70,13 @@ Trois réels et trois légers, tous réparés. Contrôle passé (corps : 23 009 
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Les six réparations sont vérifiées dans leurs sources (Chérubin, cours 63/04, 63/06, 63/07, 65/02, 01/04) et gardées. Les « après » ci-dessus donnent le texte final.
+- **Fil 3 (l'Alliance)** : « ensuite » laissait croire que tout s'était joué au lendemain du Sinaï ; « au fil des siècles », « souvent » disent la durée. « Une autre Alliance, toute nouvelle » redoublait l'idée et s'éloignait de Jérémie : « une Alliance nouvelle », ses mots.
+- **Fil 4 (Balthazar)** : « Dieu a compté les jours de son règne » restait obscur pour un novice ; « et y a mis fin » (Daniel 5:26) le rend clair et amène la mort du roi.
+- **Fil 5 (le rose)** : « ou le rose, les deux dimanches… » se lisait comme une apposition. La phrase est coupée en deux, et dit que le rose est permis, non obligatoire (cours 65/02, Présentation générale du Missel romain, n. 346).
+- **Fil 6 (le grégorien)** : « il doit son nom au pape » relie mieux le nom à l'attribution.
+- **Fils 1 et 2 (Amalec, Isaïe)** : rien à changer ; la phrase forte d'Amalec ferme toujours le paragraphe.
+- **Fils oubliés** : aucun, après lecture entière. Jacob reste tel quel, la scène se ferme sur la pierre et l'huile.
+- **Accord** : exercices, corrigés, essentiels et mots clés touchés disent la même chose que le texte ; aucun n'a changé.
