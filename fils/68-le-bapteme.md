@@ -83,3 +83,72 @@ Les cinq réparations tiennent : chacune répond à une attente du texte et se l
 L'initiation relue en entier d'après ses annonces et ses questions : aucun autre fil réel. Les fils légers laissés le restent, pour les raisons données plus haut. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
 
 Aucune décision à demander à Emmanuel.
+
+## Humaniser
+
+Texte entier passé par la skill, prose, encadrés, exercices, corrigés, essentiels, mots clés et bilan compris : 32 passages retouchés. Aucun fait, verset, nuance ni suite d'un fil n'a bougé.
+
+- Avant : Celui qui n'a jamais ouvert la Bible se demande ce que ces histoires viennent faire là. Écoutons-les l'une après l'autre.
+  Après : Celui qui n'a jamais ouvert la Bible se demande ce que ces histoires viennent faire là.
+- Avant : Regardez ce que fait l'eau dans ce récit. Elle met fin à un monde de violence, et elle porte
+  Après : Dans ce récit, l'eau met fin à un monde de violence, et elle porte
+- Avant : Retenez le nom de ce fleuve. Jésus y descendra.
+  Après : C'est dans ce même fleuve que Jésus descendra un jour.
+- Avant : Et voyez par quoi tout commence. Dieu lui-même répandra une eau, elle lavera le mal, et son Esprit viendra habiter au-dedans de l'homme.
+  Après : Tout commence par une eau que Dieu lui-même répandra : elle lavera le mal, et l'Esprit de Dieu viendra habiter au-dedans de l'homme.
+- Avant : Et le mot « naître » dit le reste. Aucun enfant ne s'est jamais mis lui-même au monde.
+  Après : Quant au mot « naître », il rappelle qu'aucun enfant ne s'est jamais mis lui-même au monde.
+- Avant : Il parle donc d'une autre plongée, et elle l'angoisse. Il parle de sa mort.
+  Après : Il parle donc d'une autre plongée, celle de sa mort, et elle l'angoisse.
+- Avant : Remarquez aussi que Jésus nomme trois Personnes et dit « au nom », au singulier : elles sont un seul Dieu.
+  Après : Jésus nomme trois Personnes et dit pourtant « au nom », au singulier : elles sont un seul Dieu.
+- Avant : Il reste à relier les deux bouts : cette croix, et l'homme que l'on baptise aujourd'hui. Saint Paul le fait en répondant à une objection.
+  Après : Quel lien y a-t-il entre cette croix et l'homme que l'on baptise aujourd'hui ? Saint Paul le montre en répondant à une objection.
+- Avant : Peut-on changer ces mots ? Tout dépend de ce que l'on appelle changer. On peut les traduire
+  Après : Peut-on changer ces mots ? On peut les traduire
+- Avant : Que se passe-t-il pendant tout ce temps ? Entrons avec la famille, et regardons.
+  Après : Que se passe-t-il pendant tout ce temps ?
+- Avant : Écoutons ce que dit le prêtre. C'est à Dieu qu'il parle. Il rappelle que
+  Après : C'est pourtant à Dieu que le prêtre parle. Il rappelle que
+- Avant : Cela n'a duré que quelques secondes. Pendant ces secondes, Dieu a fait ce que l'on demandait depuis la porte.
+  Après : En quelques secondes, Dieu a fait ce que l'on demandait depuis la porte.
+- Avant : est baptisé en quelques semaines. Suivons-la.
+  Après : est baptisé en quelques semaines.
+- Avant : Comment une telle chose est-elle possible ? Le Christ est mort pour les péchés du monde, et le baptisé est plongé dans cette mort.
+  Après : Un tel pardon est possible parce que le Christ est mort pour les péchés du monde, et que le baptisé est plongé dans cette mort.
+- Avant : L'idée vient toute seule. Puisque le baptême efface tout,
+  Après : Puisque le baptême efface tout,
+- Avant : Mais le calcul a un défaut plus profond, car il se trompe sur le baptême, dont il ne voit que l'effacement. Le baptême est une naissance. Il commence une vie avec Dieu,
+  Après : Mais surtout, ce calcul se trompe sur le baptême, dont il ne voit que l'effacement. Le baptême est une naissance : il commence une vie avec Dieu,
+- Avant : Il se trompe, parce qu'il attend du baptême une chose que le baptême ne promet pas.
+  Après : Il se trompe, parce qu'il en attend une chose qui ne lui a pas été promise.
+- Avant : Une question demeure. Dieu, qui efface d'un coup
+  Après : Dieu, qui efface d'un coup
+- Avant : Et cela aura une fin. Ce que le baptême laisse sera guéri à la résurrection.
+  Après : Et cela aura une fin, car ce que le baptême laisse sera guéri à la résurrection.
+- Avant : Celui qui l'écrit est sincère, et on lui doit une réponse. Laquelle ?
+  Après : L'homme est sincère, et on lui doit une réponse.
+- Avant : L'Église peut faire une chose. Elle note dans le registre des baptêmes qu'il a voulu la quitter,
+  Après : L'Église note dans le registre des baptêmes que cet homme a voulu la quitter,
+- Avant : Tout revient alors à une question, qui paraît facile et ne l'est pas. À quoi reconnaît-on un vrai baptême ?
+  Après : Il faut donc savoir à quoi l'on reconnaît un vrai baptême, et ce n'est pas aussi facile qu'il y paraît.
+- Avant : La réponse de Rome est donc nette. Un tel baptême est nul, et ceux qui l'ont reçu doivent être baptisés, pour la première fois.
+  Après : Rome a donc répondu qu'un tel baptême est nul, et que ceux qui l'ont reçu doivent être baptisés, pour la première fois.
+- Avant : La formule du baptême n'est pas une suite de sons à reproduire. Elle dit en qui l'on croit.
+  Après : De même, la formule du baptême dit en qui l'on croit, et il ne suffit pas d'en reproduire les sons.
+- Avant : Lisez bien la seconde moitié. Elle ne parle pas de celui qui n'aura pas été baptisé. Ce qui condamne, c'est de refuser de croire.
+  Après : La seconde moitié ne parle pas de celui qui n'aura pas été baptisé : ce qui condamne, c'est de refuser de croire.
+- Avant : Tout tient au mot « empêché ». Celui qui pourrait
+  Après : Encore faut-il en être empêché. Celui qui pourrait
+- Avant : Lisez la dernière colonne de haut en bas. Le langage devient plus prudent à chaque ligne,
+  Après : Dans la dernière colonne, le langage devient plus prudent à chaque ligne,
+- Avant : Suivez son raisonnement. L'Église baptise « pour le pardon des péchés », et elle emploie
+  Après : L'Église, raisonnait-il, baptise « pour le pardon des péchés », et elle emploie
+- Avant : Il faut lui répondre honnêtement. Le Nouveau Testament n'en raconte aucun.
+  Après : Le Nouveau Testament, il faut le reconnaître, n'en raconte aucun.
+- Avant : Elle ne le fait pas par goût des règles. Pendant tout ce temps, l'enfant est privé de la vie de Dieu,
+  Après : Tant que l'on attend, en effet, l'enfant est privé de la vie de Dieu,
+- Avant : Commençons par le reproche que cette mère se fait peut-être : aurait-il fallu le baptiser ?
+  Après : Cette mère se fait peut-être un reproche : aurait-il fallu le baptiser ?
+- Avant : Le mot « confier » dit beaucoup. On confie
+  Après : On confie

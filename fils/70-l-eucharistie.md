@@ -102,7 +102,7 @@ Texte entier passé par la skill ; 26 phrases ou groupes de phrases retouchés.
 - **Avant** : « L'un de ces noms d'avenir surprend. »
   **Après** : « Un autre nom d'avenir surprend. »
 - **Avant** : « Regardez à qui ce pain est donné. Élie n'a plus de courage, et il se juge bon à rien. »
-  **Après** : « Celui qui reçoit ce pain n'a plus de courage, et il se juge bon à rien. »
+  **Après** : « Quand il reçoit ce pain, Élie n'a plus de courage, et il se juge bon à rien. »
 - **Avant** : « Cana montre donc du doigt une autre table. Quand l'heure sera venue, Jésus donnera à ses amis un autre vin, devenu son sang. »
   **Après** : « Cana annonce donc une autre table. Quand l'heure sera venue, Jésus y donnera à ses amis un vin devenu son sang. »
 - **Avant** : « Il ajoute une phrase, et tout bascule : »
@@ -110,7 +110,7 @@ Texte entier passé par la skill ; 26 phrases ou groupes de phrases retouchés.
 - **Avant** : « Retire-t-il donc tout ce qu'il vient d'affirmer ? Regardez les mots de près. Il disait »
   **Après** : « Retire-t-il donc tout ce qu'il vient d'affirmer ? Il disait »
 - **Avant** : « et il explique qu'il est mort. Ici, rien. »
-  **Après** : « et il explique qu'il est mort. Ici, il ne corrige personne. »
+  **Après** : « et il explique qu'il est mort. Ici, l'Évangile ne signale rien. »
 - **Avant** : « de le leur remettre. Et voici ce qui se passe alors. »
   **Après** : « de le leur remettre. Saint Marc raconte la suite : »
 - **Avant** : « Vous entendez l'écho. Cette nuit-là, Jésus a donné deux ordres. »
@@ -122,7 +122,7 @@ Texte entier passé par la skill ; 26 phrases ou groupes de phrases retouchés.
 - **Avant** : « Regardons ce qu'il voyait. En ce temps-là, »
   **Après** : « En ce temps-là, »
 - **Avant** : « Toute la question est donc là : est-ce un autre ? Luther raisonne »
-  **Après** : « En est-elle donc un autre ? Luther raisonne »
+  **Après** : « La messe est-elle donc un autre sacrifice ? Luther raisonne »
 - **Avant** : « Remarquez qu'ils étaient logiques. »
   **Après** : « Ils étaient logiques. »
 - **Avant** : « La question est sérieuse. Jésus a donné »
@@ -140,7 +140,7 @@ Texte entier passé par la skill ; 26 phrases ou groupes de phrases retouchés.
 - **Avant** : « peut communier comme tout le monde, et aux mêmes conditions que tout le monde. »
   **Après** : « peut communier, aux mêmes conditions que tout le monde. »
 - **Avant** : « Restons près de ce feu, car il aide à comprendre un point qui étonne souvent. »
-  **Après** : « Ce feu aide à comprendre un point qui étonne souvent. »
+  **Après** : « L'image du feu aide à comprendre un point qui étonne souvent. »
 - **Avant** : « Elle a donné l'occasion de cette fête. La fête repose sur autre chose, sur la foi de l'Église en la présence du Christ. »
   **Après** : « Elle a donné l'occasion de cette fête, qui repose sur autre chose : la foi de l'Église en la présence du Christ. »
 - **Avant** : « Vous n'êtes pas en désaccord sur l'adoration. Vous l'êtes sur ce qui est là. »

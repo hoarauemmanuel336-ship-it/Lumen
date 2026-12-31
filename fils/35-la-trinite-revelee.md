@@ -94,7 +94,7 @@ Chaque réparation a été relue dans sa leçon et contrôlée dans les cours 13
 ## Humaniser
 Texte entier passé par la skill ; 31 retouches de phrases (une par ligne ci-dessous), sans changement de sens.
 
-- **Leçon 1** : « La raison peut donc montrer que cette foi n'a rien d'absurde. Elle s'arrête là. Elle ne voit pas comment » → « La raison peut donc montrer que cette foi n'a rien d'absurde. Mais elle ne voit pas comment »
+- **Leçon 1** : « La raison peut donc montrer que cette foi n'a rien d'absurde. Elle s'arrête là. Elle ne voit pas comment » → « La raison peut donc montrer que cette foi n'a rien d'absurde, mais elle ne voit pas comment »
 - **Leçon 3** : « Voilà deux Personnes. Pourquoi trois ? C'est ici que Richard a son idée la plus belle. Il y a deux sortes d'amitiés. » → « Voilà deux Personnes. Pourquoi trois ? Il y a, remarque Richard, deux sortes d'amitiés. »
 - **Leçon 3** : « Le croyant n'est donc pas condamné à répéter une formule. Il peut la comprendre un peu, et ce peu le fait vivre. » → « Le croyant n'est donc pas condamné à répéter une formule : il peut la comprendre un peu, et en vivre. »
 - **Leçon 4** : « Pierre ne fait pas un exposé sur Dieu. Il raconte ce qui vient d'arriver. » → « Pierre raconte ce qui vient d'arriver, sans faire d'exposé sur Dieu. »
@@ -114,7 +114,7 @@ Texte entier passé par la skill ; 31 retouches de phrases (une par ligne ci-des
 - **Leçon 10** : « Il sait qu'on va l'arrêter. Il se rend dans un domaine proche de la ville, qui s'appelle Gethsémani. Il emmène un peu à l'écart Pierre, Jacques et Jean, et il leur dit » → « Il sait qu'on va l'arrêter. Dans un domaine proche de la ville, qui s'appelle Gethsémani, il emmène un peu à l'écart Pierre, Jacques et Jean, et il leur dit »
 - **Leçon 10** : « Et il ajoute une phrase dont il faut peser chaque mot : » → « Et il ajoute : »
 - **Leçon 11** : « On prend les choses dans l'autre sens. D'ordinaire, nous imaginons Dieu d'après les pères que nous avons connus. Jésus nous fait connaître un Père fidèle » → « D'ordinaire, nous imaginons Dieu d'après les pères que nous avons connus. Il faut prendre les choses dans l'autre sens. Jésus nous fait connaître un Père fidèle »
-- **Leçon 12** : « Le roi attendu régnera donc d'une façon que personne n'attendait. » → « Ce roi régnera donc d'une façon que personne n'attendait. »
+- **Leçon 12** : « Le roi attendu régnera donc d'une façon que personne n'attendait. » → « Le Messie régnera donc d'une façon que personne n'attendait. »
 - **Leçon 12** : « Il se place ailleurs. Il est le fils, le seul, celui que le maître aime. » → « Il se place ailleurs : il est le fils, le seul, celui que le maître aime. »
 - **Leçon 13** : « on retrouve toujours les deux mêmes affirmations. Jésus n'est pas le Père. Et il est ce qu'est le Père. » → « on retrouve toujours les deux mêmes affirmations : Jésus n'est pas le Père, et il est ce qu'est le Père. »
 - **Leçon 14** : « Ou bien ils sont devenus idolâtres, ou bien » → « Ou bien ils étaient devenus idolâtres, ou bien »
