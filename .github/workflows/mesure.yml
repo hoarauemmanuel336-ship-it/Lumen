@@ -1,0 +1,23 @@
+name: Mesure iPhone
+on: { push: { branches: ['mesure/**'] } }
+permissions: { contents: write }
+jobs:
+  iphone:
+    if: "!contains(github.event.head_commit.message,'Résultats')"
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo safaridriver --enable
+          python3 -m venv v && v/bin/pip -q install selenium
+          xcrun simctl list devices available | grep -i iphone | tee liste.txt | head
+          ID=$(grep -oE '[0-9A-F-]{36}' liste.txt | head -1); echo $ID > id.txt
+          xcrun simctl boot $ID; xcrun simctl bootstatus $ID -b
+      - run: v/bin/python essai.py
+        continue-on-error: true
+      - if: always()
+        run: |
+          mkdir -p res; rm -rf v
+          git config user.name Robot; git config user.email robot@users.noreply.github.com
+          git add res; git commit -m "Résultats" || true; git push origin HEAD:${GITHUB_REF_NAME}
