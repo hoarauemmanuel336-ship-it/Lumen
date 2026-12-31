@@ -11,5 +11,5 @@ jobs:
             c=$(curl -sSL -m 60 -w '%{http_code}' -o p.html $S/$p)
             echo "PAGE /$p $c cesure=$(grep -c 'data-cesure' p.html) lignes=$(grep -c '/js/lignes-' p.html)"
           done
-          curl -sSL -m 60 $S/etude | grep -c 'some(ouverte)' | sed 's/^/SOMMAIRE /'
+          curl -sSL -m 60 $S/etude > e.html; echo "EXERCICES $(grep -c 'exo>.btr' e.html)"
           curl -sSL -m 60 $S/nouveautes.html | grep -c 'se lisent mieux' | sed 's/^/NOUV /'
