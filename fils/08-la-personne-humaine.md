@@ -117,3 +117,6 @@ Les quatre autres restent telles quelles : Actes 17:32, Adam et Ève, Joseph, le
 L'initiation entière a été reparcourue en suivant ses annonces et ses questions : aucun autre fil réel. Les deux fils légers laissés peuvent rester. Exercices, corrigés, essentiel, tableau et mots clés s'accordent avec le texte réparé.
 
 Rien à décider par Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

@@ -94,3 +94,6 @@ Chaque ajout a été comparé à sa source, ouverte : cours 102/01, 06/01, 06/02
 - **Source** : cours 06/01, dernier exemple de « L'aspect objectif » (la distinction entre l'essence d'une chose et son acte d'exister, et la création comme don de l'être). L'exercice « Est-ce encore de la philosophie ? » et son corrigé restent d'accord.
 
 À décider par Emmanuel : rien.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

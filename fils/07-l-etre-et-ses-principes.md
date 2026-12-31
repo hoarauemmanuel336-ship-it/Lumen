@@ -85,3 +85,8 @@ Initiation relue en entier, sources ouvertes. Les sept fils tiennent, aucun autr
 - **Leçon 35, Nestorius** : la phrase « On appelle Marie Mère de Dieu » est revenue, car la question qui suit (« Croit-on que… ») en dépend.
 
 Gardés tels quels : leçon 32 (les deux mystères nommés) et leçon 34 (les partisans d'Arius après Nicée). Les fils légers laissés le restent. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « La raison, elle, comprend pourquoi l'on peut s'y fier. »
+  **Après** : « La raison, elle, comprend pourquoi l'on peut se fier à une telle parole. »

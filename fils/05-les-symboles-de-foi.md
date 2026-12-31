@@ -104,3 +104,6 @@ Chaque fait ajouté a été contrôlé dans les cours et dans la Chérubin. Les 
 - **Marcel** (leçon 3) : on ne comprenait pas pourquoi il voulait se justifier devant ceux qui l'avaient déjà reçu. Le cours dit qu'il écrit avant de quitter Rome (05/02, ligne 130).
 
 Toutes les annonces et les questions de l'initiation ont été suivies, bilan compris : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

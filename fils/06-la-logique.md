@@ -177,3 +177,10 @@ Chaque ajout a été contrôlé dans la source indiquée, ouverte. Les « avant 
 - **Fil 14, Bérée** : fil léger oublié, réparé en quelques mots.
 - Les autres réparations sont gardées telles quelles. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
 - Rien à décider par Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « Jésus ne dit pas non plus que lui-même n'est pas bon : il invite »
+  **Après** : « Jésus ne nie pas non plus qu'il soit bon lui-même : il invite »
+- **Avant** : « l'on arrive à une réponse : elle restera chez elle avec une aide »
+  **Après** : « l'on arrive à une réponse : la grand-mère restera chez elle avec une aide »
