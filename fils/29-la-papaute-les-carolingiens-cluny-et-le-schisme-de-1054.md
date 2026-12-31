@@ -1,6 +1,6 @@
 # 29 · La papauté, les Carolingiens, Cluny et le schisme de 1054 : les fils laissés ouverts
 
-Deux réels et cinq légers réparés, un léger laissé. Texte relu en entier, dans l'ordre. Contrôle passé.
+Deux réels et trois légers réparés, trois légers laissés (compte mis à jour après la relecture). Texte relu en entier, dans l'ordre. Contrôle passé.
 
 ## Fils réels
 
@@ -26,14 +26,14 @@ Deux réels et cinq légers réparés, un léger laissé. Texte relu en entier, 
 
 ## Fils légers, réparés
 
-### 3. Le laïc imposé comme pape
+### 3. Le laïc imposé comme pape (ajout retiré à la relecture : le texte est revenu à l'« avant »)
 - **Où** : leçon 4, « L'huile et les clés », ligne 248.
 - **Ce que le lecteur attend** : ce qu'il advient de cet homme.
 - **Gêne** : légère.
 - **Avant** :
   > Mais une terre attire les convoitises. Dès 767, à la mort d'un pape, un duc des environs impose par la force son propre frère, un laïc, c'est-à-dire un homme qui n'a reçu aucun ordre sacré, sur le siège de Pierre. Pendant plus de mille ans, les papes seront mêlés aux guerres et aux intrigues de l'Italie. Des chrétiens fervents s'en sont inquiétés. Au XIIe siècle, saint Bernard, un moine très écouté, reproche au pape le faste de sa cour et ses soldats : il ressemble, lui écrit-il, à un successeur de l'empereur Constantin plus qu'à celui de l'apôtre Pierre.
 - **Après** :
-  > Mais une terre attire les convoitises. Dès 767, à la mort d'un pape, un duc des environs impose par la force son propre frère, un laïc, c'est-à-dire un homme qui n'a reçu aucun ordre sacré, sur le siège de Pierre. On l'en chasse l'année suivante, au milieu des violences. Pendant plus de mille ans, les papes seront mêlés aux guerres et aux intrigues de l'Italie. Des chrétiens fervents s'en sont inquiétés. Au XIIe siècle, saint Bernard, un moine très écouté, reproche au pape le faste de sa cour et ses soldats : il ressemble, lui écrit-il, à un successeur de l'empereur Constantin plus qu'à celui de l'apôtre Pierre.
+  > Mais une terre attire les convoitises. Dès 767, à la mort d'un pape, un duc des environs impose par la force son propre frère, un laïc, c'est-à-dire un homme qui n'a reçu aucun ordre sacré, sur le siège de Pierre. Pendant plus de mille ans, les papes seront mêlés aux guerres et aux intrigues de l'Italie. Des chrétiens fervents s'en sont inquiétés. Au XIIe siècle, saint Bernard, un moine très écouté, reproche au pape le faste de sa cour et ses soldats : il ressemble, lui écrit-il, à un successeur de l'empereur Constantin plus qu'à celui de l'apôtre Pierre.
 - **Source** : cours 29/05, lignes 731 et 997.
 
 ### 4. Jean XII après sa déposition
@@ -43,7 +43,7 @@ Deux réels et cinq légers réparés, un léger laissé. Texte relu en entier, 
 - **Avant** :
   > L'histoire se répète, mais bien plus vite. Otton exige que tout pape élu jure fidélité devant ses envoyés avant d'être consacré. Jean XII prend peur et négocie avec ses ennemis. L'empereur revient dès l'année suivante, réunit une assemblée, fait juger le pape absent, le dépose et en fait élire un autre. Nul, pourtant, ne peut juger un pape : c'était la règle devant laquelle les évêques de Charlemagne s'étaient arrêtés. Aussi la validité de cet acte est-elle douteuse.
 - **Après** :
-  > L'histoire se répète, mais bien plus vite. Otton exige que tout pape élu jure fidélité devant ses envoyés avant d'être consacré. Jean XII prend peur et négocie avec ses ennemis. L'empereur revient dès l'année suivante, réunit une assemblée, fait juger le pape absent, le dépose et en fait élire un autre. Nul, pourtant, ne peut juger un pape : c'était la règle devant laquelle les évêques de Charlemagne s'étaient arrêtés. Aussi la validité de cet acte est-elle douteuse. Dès qu'Otton s'éloigne, Jean XII reprend d'ailleurs la ville, et il meurt quelques mois plus tard.
+  > L'histoire se répète, mais bien plus vite. Otton exige que tout pape élu jure fidélité devant ses envoyés avant d'être consacré. Jean XII prend peur et négocie avec ses ennemis. L'empereur revient dès l'année suivante, réunit une assemblée, fait juger le pape absent, le dépose et en fait élire un autre. Nul, pourtant, ne peut juger un pape : c'était la règle devant laquelle les évêques de Charlemagne s'étaient arrêtés. Aussi la validité de cet acte est-elle douteuse. Dès qu'Otton s'éloigne, Jean XII reprend la ville, et il meurt quelques mois plus tard.
 - **Source** : cours 30/01, ligne 49 (déposé en novembre 963, mort en mai 964).
 
 ### 5. Les papes qui libèrent l'Église
@@ -53,17 +53,17 @@ Deux réels et cinq légers réparés, un léger laissé. Texte relu en entier, 
 - **Avant** :
   > Au même moment, à Rome, des papes entreprennent de libérer l'Église de l'emprise des laïcs. Ils trouvent dans ce monastère sans maître un modèle et un allié, même si la plupart des historiens ne pensent plus que leur réforme soit sortie directement de lui.
 - **Après** :
-  > Au même moment, à Rome, des papes entreprennent de libérer l'Église de l'emprise des laïcs : c'est l'un d'eux qui, en 1059, réserve aux cardinaux l'élection du pape. Ces papes trouvent dans ce monastère sans maître un modèle et un allié, même si la plupart des historiens ne pensent plus que leur réforme soit sortie directement de lui.
+  > Au même moment, à Rome, des papes entreprennent de libérer l'Église de l'emprise des laïcs. Le décret de 1059 sur l'élection du pape est leur œuvre. Ils trouvent dans ce monastère sans maître un modèle et un allié, même si la plupart des historiens ne pensent plus que leur réforme soit sortie directement de lui.
 - **Source** : leçon 11 de l'initiation, ligne 719 ; cours 30/01, lignes 3 et 1241.
 
-### 6. L'abbé Pons
+### 6. L'abbé Pons (ajout retiré à la relecture : le texte est revenu à l'« avant »)
 - **Où** : leçon 14, « Cluny et Cîteaux », ligne 927.
 - **Ce que le lecteur attend** : comment l'abbaye s'est débarrassée de lui.
 - **Gêne** : légère.
 - **Avant** :
   > Il avait reçu une maison blessée. Son prédécesseur, Pons, s'était brouillé avec ses moines et avait renoncé à sa charge. Trois ans plus tard, il était revenu avec des hommes en armes, pendant que Pierre était absent, et il avait pillé le trésor de l'abbaye pour payer ses partisans. Il restait des dettes, une communauté divisée, et le soupçon que Cluny était devenu un lieu de richesse et d'ambition. Mais des causes plus profondes étaient à l'œuvre.
 - **Après** :
-  > Il avait reçu une maison blessée. Son prédécesseur, Pons, s'était brouillé avec ses moines et avait renoncé à sa charge. Trois ans plus tard, il était revenu avec des hommes en armes, pendant que Pierre était absent, et il avait pillé le trésor de l'abbaye pour payer ses partisans. Le pape l'avait condamné, et il était mort en prison à Rome. Il restait des dettes, une communauté divisée, et le soupçon que Cluny était devenu un lieu de richesse et d'ambition. Mais des causes plus profondes étaient à l'œuvre.
+  > Il avait reçu une maison blessée. Son prédécesseur, Pons, s'était brouillé avec ses moines et avait renoncé à sa charge. Trois ans plus tard, il était revenu avec des hommes en armes, pendant que Pierre était absent, et il avait pillé le trésor de l'abbaye pour payer ses partisans. Il restait des dettes, une communauté divisée, et le soupçon que Cluny était devenu un lieu de richesse et d'ambition. Mais des causes plus profondes étaient à l'œuvre.
 - **Source** : cours 29/07, lignes 1235 et 1311.
 
 ### 7. La lettre de 865
@@ -73,7 +73,7 @@ Deux réels et cinq légers réparés, un léger laissé. Texte relu en entier, 
 - **Avant** :
   > Les deux villes ne voient pas ce jugement du même œil. Pour Rome, le pape fait ce qu'il doit faire. On l'a appelé, il juge, comme le successeur de Pierre chargé d'affermir ses frères. Pour Constantinople, il règle depuis l'Italie une question qui ne le regarde pas. Que Rome soit la première, soit. Qu'elle dépose et rétablisse le patriarche de la capitale comme on déplace un employé, non. On n'y tient aucun compte de sa sentence.
 - **Après** :
-  > Les deux villes ne voient pas ce jugement du même œil. Pour Rome, le pape fait ce qu'il doit faire. On l'a appelé, il juge, comme le successeur de Pierre chargé d'affermir ses frères. Pour Constantinople, il règle depuis l'Italie une question qui ne le regarde pas. Que Rome soit la première, soit. Qu'elle dépose et rétablisse le patriarche de la capitale comme on déplace un employé, non. On n'y tient aucun compte de sa sentence, et deux ans plus tard l'empereur écrit au pape cette lettre où il traite le latin de langue barbare.
+  > Les deux villes ne voient pas ce jugement du même œil. Pour Rome, le pape fait ce qu'il doit faire. On l'a appelé, il juge, comme le successeur de Pierre chargé d'affermir ses frères. Pour Constantinople, il règle depuis l'Italie une question qui ne le regarde pas. Que Rome soit la première, soit. Qu'elle dépose et rétablisse le patriarche de la capitale comme on déplace un employé, non. On n'y tient aucun compte de sa sentence, et, deux ans plus tard, l'empereur écrit au pape la lettre où il traite le latin de langue barbare.
 - **Source** : cours 29/08, lignes 15 et 238.
 
 ## Fil léger laissé
@@ -88,5 +88,20 @@ Deux réels et cinq légers réparés, un léger laissé. Texte relu en entier, 
 - Les moines de Bethléem que l'on veut jeter dehors (leçon 17) : la scène sert à faire monter l'affaire jusqu'au pape, et le lecteur a cette suite.
 - Le nom du pape absent des prières de Constantinople en 1089 (leçon 19) : l'anecdote s'arrête à ce qu'elle prouve.
 - Grégoire VII et Henri IV, la fin de l'Empire d'Orient, le Mont-Cassin détruit en 883 : simples mentions.
+
+Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Chaque ajout a été contrôlé dans les cours indiqués : 29/06 (Avars, ligne 331), 29/08 (lettre de 865, lignes 15 et 238 ; Bulgarie, lignes 361, 438 et 489), 29/03 (Bulgarie, lignes 363 et 364), 30/01 (Jean XII, ligne 49 ; décret de 1059, lignes 3 et 1241). Tous les faits sont justes.
+
+- **Gardés tels quels** : les Avars (1) et les Bulgares (2). Ces deux questions étaient posées en toutes lettres, et la réponse est courte.
+- **Retiré, le laïc imposé comme pape (3)** : l'exemple montre qu'une terre attire les convoitises, et il l'a fait. L'épilogue coupait l'élan vers « Pendant plus de mille ans », et « au milieu des violences » faisait demander lesquelles.
+- **Retiré, l'abbé Pons (6)** : sa fin à Rome séparait le pillage de sa conséquence (« Il restait des dettes »). La partie suit Cluny et l'abbé Pierre, et le lecteur ne cherche pas Pons.
+- **Jean XII (4)** : « d'ailleurs » retiré, car le retour du pape ne prouve pas que sa déposition était douteuse. La phrase reste en fin de paragraphe, où elle prépare la suite : les familles romaines reprennent la main quand l'empereur n'est plus là.
+- **Les papes qui libèrent l'Église (5)** : « c'est l'un d'eux » suivait « l'emprise des laïcs » et pouvait se lire d'un laïc. La phrase est plus courte et rappelle un décret que le lecteur connaît déjà.
+- **La lettre de 865 (7)** : « la lettre » au lieu de « cette lettre », puisque l'annonce se trouve dans une autre leçon ; virgules rétablies.
+- **Fils oubliés** : aucun, l'initiation ayant été reparcourue par ses annonces et ses questions.
+- **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte.
 
 Rien ne demande une décision d'Emmanuel.

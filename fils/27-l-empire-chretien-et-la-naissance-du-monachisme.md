@@ -1,6 +1,6 @@
 # 27 · L'Empire chrétien et la naissance du monachisme : les fils laissés ouverts
 
-Cinq réels, quatre légers réparés (et la fin d'Eugène, jointe au cinquième). Contrôle passé (corps : +1 %). Sources : cours 27, 10, 22, 24, 25 et 29.
+Cinq réels, quatre légers réparés. Relu : voir « Relecture » à la fin ; les « après » ci-dessous donnent le texte relu. Contrôle passé (corps : +1 %). Sources : cours 27, 10, 22, 24, 25 et 29.
 
 ## Fils réels
 
@@ -35,11 +35,11 @@ Cinq réels, quatre légers réparés (et la fin d'Eugène, jointe au cinquième
 - **Avant** (ligne 730) :
   > <p>Il s'installe à Thessalonique, la grande ville de Macédoine, pour combattre les Goths. En 380, il tombe si malade qu'il demande le baptême. D'après un historien du siècle suivant, il voulut d'abord savoir si l'évêque du lieu tenait la foi de Nicée. On l'assura que oui, il fut baptisé, et il guérit.</p>
 - **Après** (ligne 730) :
-  > <p>Il s'installe à Thessalonique, la grande ville de Macédoine, pour combattre les Goths. Il ne parviendra pas à les chasser : en 382, il les laissera s'établir au sud du Danube, en armes et sous leurs propres chefs. En 380, il tombe si malade qu'il demande le baptême. D'après un historien du siècle suivant, il voulut d'abord savoir si l'évêque du lieu tenait la foi de Nicée. On l'assura que oui, il fut baptisé, et il guérit.</p>
+  > <p>Il s'installe à Thessalonique, la grande ville de Macédoine, pour combattre les Goths. Il ne parviendra pas à les chasser, et il finira par les laisser s'établir dans l'Empire, en armes et sous leurs propres chefs. En 380, il tombe si malade qu'il demande le baptême. D'après un historien du siècle suivant, il voulut d'abord savoir si l'évêque du lieu tenait la foi de Nicée. On l'assura que oui, il fut baptisé, et il guérit.</p>
 - **Avant** (ligne 1030) :
   > <p>La troisième réponse est un livre. En 410, les Goths prennent Rome et la pillent. Le choc est immense. Des païens accusent les chrétiens : Rome est punie parce qu'elle a abandonné ses dieux. Et bien des chrétiens ne savent plus que penser. On leur avait dit que l'Empire chrétien était l'image du règne de Dieu. Que faut-il croire, quand l'image se brise ?</p>
 - **Après** (ligne 1030) :
-  > <p>La troisième réponse est un livre. En 410, les Goths, que Théodose n'avait pas pu chasser de l'Empire, prennent Rome et la pillent. Le choc est immense. Des païens accusent les chrétiens : Rome est punie parce qu'elle a abandonné ses dieux. Et bien des chrétiens ne savent plus que penser. On leur avait dit que l'Empire chrétien était l'image du règne de Dieu. Que faut-il croire, quand l'image se brise ?</p>
+  > <p>La troisième réponse est un livre. En 410, les Goths, que Théodose avait laissés s'établir dans l'Empire, prennent Rome et la pillent. Le choc est immense. Des païens accusent les chrétiens : Rome est punie parce qu'elle a abandonné ses dieux. Et bien des chrétiens ne savent plus que penser. On leur avait dit que l'Empire chrétien était l'image du règne de Dieu. Que faut-il croire, quand l'image se brise ?</p>
 - **Source** : cours 29/01, ligne 48.
 
 ### 4. Athanase, laissé en exil à Trèves
@@ -49,22 +49,18 @@ Cinq réels, quatre légers réparés (et la fin d'Eugène, jointe au cinquième
 - **Avant** (ligne 593) :
   > <p>Un homme empêche l'accord, Athanase, l'évêque d'Alexandrie, qui ne lâche rien de la foi de Nicée. Constance veut le faire condamner par tous les autres. Voilà ce qu'il demande aux évêques réunis à Milan.</p>
 - **Après** (ligne 593) :
-  > <p>Un homme empêche l'accord, Athanase. Rentré de Trèves à la mort de Constantin, puis exilé une deuxième fois, il a retrouvé son Église d'Alexandrie, et il ne lâche rien de la foi de Nicée. Constance veut le faire condamner par tous les autres. Voilà ce qu'il demande aux évêques réunis à Milan.</p>
-- **Source** : cours 24/01, lignes 224, 250 et 287.
+  > <p>Un homme empêche l'accord, Athanase, l'évêque d'Alexandrie. Rentré de Trèves à la mort de Constantin, puis chassé de nouveau et réfugié à Rome, il a fini par retrouver son Église. Il ne lâche rien de la foi de Nicée. Constance veut le faire condamner par tous les autres. Voilà ce qu'il demande aux évêques réunis à Milan.</p>
+- **Source** : cours 24/01, lignes 224 (Rome), 250 et 287.
 
 ### 5. La mort de Valentinien II
 - **Où** : leçon 14, « Les dieux interdits ».
-- **Ce que le lecteur attend** : « trouvé mort dans son palais » fait attendre une cause ; la réparation dit que la question est restée ouverte. L'usurpateur Eugène, battu, reçoit aussi sa fin en quelques mots (fil léger).
+- **Ce que le lecteur attend** : « trouvé mort dans son palais » fait attendre une cause ; la réparation dit que la question est restée ouverte.
 - **Gêne** : réelle.
 - **Avant** (ligne 946) :
   > <p>Les dieux ont encore une chance. En 392, le jeune Valentinien II est trouvé mort dans son palais, et un nouvel empereur, Eugène, s'impose en Occident sans l'accord de Théodose. Il est chrétien, au moins de nom. Mais il a besoin des sénateurs païens. Il leur rend l'argent de leurs cultes et laisse rétablir l'autel de la Victoire.</p>
 - **Après** (ligne 946) :
   > <p>Les dieux ont encore une chance. En 392, le jeune Valentinien II est trouvé pendu dans son palais, sans que l'on ait jamais su s'il s'était donné la mort ou si on l'avait tué. Un nouvel empereur, Eugène, s'impose en Occident sans l'accord de Théodose. Il est chrétien, au moins de nom. Mais il a besoin des sénateurs païens. Il leur rend l'argent de leurs cultes et laisse rétablir l'autel de la Victoire.</p>
-- **Avant** (ligne 947) :
-  > <p>Théodose marche contre lui. Les armées se rencontrent en septembre 394 sur une rivière, le Frigidus, au débouché des Alpes. Le premier jour, Théodose perd des milliers d'hommes. Le second, un vent violent se lève et souffle au visage des soldats d'Eugène. Ils sont battus. Les auteurs chrétiens y reconnaissent l'aide de Dieu. Ce vent existe et souffle souvent dans cette vallée, ce qui n'empêche pas un croyant de remercier Dieu qu'il se soit levé ce jour-là. Était-ce la dernière bataille des dieux, ou une guerre pour le pouvoir ? Les historiens en discutent. Mais après elle, aucun prince ne soutiendra plus les anciens cultes.</p>
-- **Après** (ligne 947) :
-  > <p>Théodose marche contre lui. Les armées se rencontrent en septembre 394 sur une rivière, le Frigidus, au débouché des Alpes. Le premier jour, Théodose perd des milliers d'hommes. Le second, un vent violent se lève et souffle au visage des soldats d'Eugène. Ils sont battus, et Eugène est pris et exécuté. Les auteurs chrétiens y reconnaissent l'aide de Dieu. Ce vent existe et souffle souvent dans cette vallée, ce qui n'empêche pas un croyant de remercier Dieu qu'il se soit levé ce jour-là. Était-ce la dernière bataille des dieux, ou une guerre pour le pouvoir ? Les historiens en discutent. Mais après elle, aucun prince ne soutiendra plus les anciens cultes.</p>
-- **Source** : cours 27/08, lignes 749 et 757.
+- **Source** : cours 27/08, ligne 749.
 
 ## Fils légers, réparés
 
@@ -75,11 +71,11 @@ Cinq réels, quatre légers réparés (et la fin d'Eugène, jointe au cinquième
 - **Avant** (ligne 872) :
   > <p>Deux ans plus tard, Théodose, l'empereur d'Orient, est vainqueur d'un rival et s'installe pour un temps en Italie. Les deux hommes se connaissent maintenant et s'estiment.</p>
 - **Après** (ligne 872) :
-  > <p>Deux ans plus tard, Théodose, l'empereur d'Orient, est vainqueur de Maxime, le général révolté qui avait renversé Gratien, et s'installe pour un temps en Italie. Les deux hommes se connaissent maintenant et s'estiment.</p>
+  > <p>Deux ans plus tard, Théodose, l'empereur d'Orient, est vainqueur de Maxime, le général révolté qui avait tué Gratien, et il s'installe pour un temps en Italie. Ambroise et lui se connaissent maintenant et s'estiment.</p>
 - **Avant** (ligne 1090) :
   > <p>Cette limite est bientôt franchie. Un évêque espagnol, Priscillien, prêche une vie très austère, mêlée d'idées suspectes. D'autres évêques l'accusent devant Maxime, un général qui a pris le pouvoir en Gaule et réside à Trèves. Martin, l'évêque de Tours, accourt et supplie Maxime de ne pas verser le sang. Maxime le lui promet, et il ne tient pas sa promesse. Vers 385, Priscillien est exécuté pour magie, avec plusieurs de ses compagnons. C'est la première fois qu'un pouvoir chrétien met à mort un chrétien au terme d'une affaire de doctrine. Martin, Ambroise et le pape Sirice le réprouvent. Martin refuse même de communier avec les évêques qui ont poursuivi Priscillien. On peut juger qu'un homme se trompe et vouloir qu'il vive.</p>
 - **Après** (ligne 1090) :
-  > <p>Cette limite est bientôt franchie. Un évêque espagnol, Priscillien, prêche une vie très austère, mêlée d'idées suspectes. D'autres évêques l'accusent devant Maxime, le général qui a renversé Gratien et qui règne alors sur la Gaule, à Trèves. Martin, l'évêque de Tours, accourt et supplie Maxime de ne pas verser le sang. Maxime le lui promet, et il ne tient pas sa promesse. Vers 385, Priscillien est exécuté pour magie, avec plusieurs de ses compagnons. C'est la première fois qu'un pouvoir chrétien met à mort un chrétien au terme d'une affaire de doctrine. Martin, Ambroise et le pape Sirice le réprouvent. Martin refuse même de communier avec les évêques qui ont poursuivi Priscillien. On peut juger qu'un homme se trompe et vouloir qu'il vive.</p>
+  > <p>Cette limite est bientôt franchie. Un évêque espagnol, Priscillien, prêche une vie très austère, mêlée d'idées suspectes. D'autres évêques l'accusent devant Maxime, le général qui a tué Gratien et qui règne alors sur la Gaule, à Trèves. Martin, l'évêque de Tours, accourt et supplie Maxime de ne pas verser le sang. Maxime le lui promet, et il ne tient pas sa promesse. Vers 385, Priscillien est exécuté pour magie, avec plusieurs de ses compagnons. C'est la première fois qu'un pouvoir chrétien met à mort un chrétien au terme d'une affaire de doctrine. Martin, Ambroise et le pape Sirice le réprouvent. Martin refuse même de communier avec les évêques qui ont poursuivi Priscillien. On peut juger qu'un homme se trompe et vouloir qu'il vive.</p>
 - **Source** : cours 27/08, lignes 480 et 566 ; cours 25/04, ligne 736.
 
 ### 7. Le demi-frère de Julien
@@ -89,7 +85,7 @@ Cinq réels, quatre légers réparés (et la fin d'Eugène, jointe au cinquième
 - **Avant** (ligne 660) :
   > <p>En 355, Constance l'envoie défendre la Gaule contre les Germains. Le jeune lettré se révèle un excellent chef de guerre. Ses soldats finissent par l'acclamer comme empereur, à Lutèce, qui est aujourd'hui Paris. La guerre civile allait éclater quand Constance meurt de maladie, en novembre 361. Julien est seul maître de l'Empire, et il n'a plus à se cacher. Les chrétiens le surnommeront l'Apostat.</p>
 - **Après** (ligne 660) :
-  > <p>En 355, Constance, qui a fait exécuter l'autre enfant rescapé l'année d'avant, envoie Julien défendre la Gaule contre les Germains. Le jeune lettré se révèle un excellent chef de guerre. Ses soldats finissent par l'acclamer comme empereur, à Lutèce, qui est aujourd'hui Paris. La guerre civile allait éclater quand Constance meurt de maladie, en novembre 361. Julien est seul maître de l'Empire, et il n'a plus à se cacher. Les chrétiens le surnommeront l'Apostat.</p>
+  > <p>En 354, Constance fait exécuter le demi-frère de Julien. L'année suivante, il envoie Julien lui-même défendre la Gaule contre les Germains. Le jeune lettré se révèle un excellent chef de guerre. Ses soldats finissent par l'acclamer comme empereur, à Lutèce, qui est aujourd'hui Paris. La guerre civile allait éclater quand Constance meurt de maladie, en novembre 361. Julien est seul maître de l'Empire, et il n'a plus à se cacher. Les chrétiens le surnommeront l'Apostat.</p>
 - **Source** : cours 27/08, lignes 131-132.
 
 ### 8. Grégoire de Nazianze, conduit à la grande église
@@ -99,8 +95,8 @@ Cinq réels, quatre légers réparés (et la fin d'Eugène, jointe au cinquième
 - **Avant** (ligne 741) :
   > <p>Au printemps 381, cent cinquante évêques d'Orient environ se rassemblent donc à Constantinople. L'empereur les a convoqués et les reçoit avec honneur, puis il les laisse travailler. Il ne préside pas leurs séances et ne leur dicte rien. Les évêques confirment la foi de Nicée. Ils affirment que l'Esprit Saint est Seigneur, qu'il donne la vie, qu'il est adoré et glorifié avec le Père et le Fils. Si vous êtes déjà allé à la messe, vous connaissez peut-être ces mots : la profession de foi attribuée à ce concile est le Credo que l'Église récite encore, le Symbole de Nicée-Constantinople.</p>
 - **Après** (ligne 741) :
-  > <p>Au printemps 381, cent cinquante évêques d'Orient environ se rassemblent donc à Constantinople. L'empereur les a convoqués et les reçoit avec honneur, puis il les laisse travailler. Il ne préside pas leurs séances et ne leur dicte rien. C'est Grégoire qui les préside un temps, avant de quitter sa charge d'évêque et de se retirer pour écrire. Les évêques confirment la foi de Nicée. Ils affirment que l'Esprit Saint est Seigneur, qu'il donne la vie, qu'il est adoré et glorifié avec le Père et le Fils. Si vous êtes déjà allé à la messe, vous connaissez peut-être ces mots : la profession de foi attribuée à ce concile est le Credo que l'Église récite encore, le Symbole de Nicée-Constantinople.</p>
-- **Source** : cours 27/08, ligne 322 ; cours 22/06, ligne 579.
+  > <p>Au printemps 381, cent cinquante évêques d'Orient environ se rassemblent donc à Constantinople. L'empereur les a convoqués et les reçoit avec honneur, puis il les laisse travailler. Il ne préside pas leurs séances, que dirigent tour à tour plusieurs d'entre eux, dont Grégoire, et il ne leur dicte rien. Les évêques confirment la foi de Nicée. Ils affirment que l'Esprit Saint est Seigneur, qu'il donne la vie, qu'il est adoré et glorifié avec le Père et le Fils. Si vous êtes déjà allé à la messe, vous connaissez peut-être ces mots : la profession de foi attribuée à ce concile est le Credo que l'Église récite encore, le Symbole de Nicée-Constantinople.</p>
+- **Source** : cours 27/08, ligne 322 (Mélèce, puis Grégoire, puis Nectaire).
 
 ### 9. L'élection sanglante de 366
 - **Où** : leçon 15, « Ce que l'Église a gagné et perdu ».
@@ -130,6 +126,21 @@ Cinq réels, quatre légers réparés (et la fin d'Eugène, jointe au cinquième
 - **Le dernier fils de Mélanie, les autres enfants de Paule** (leçon 22) : les cours se taisent.
 - **La petite sœur d'Antoine** (leçon 18) : confiée à une maison de vierges ; la leçon 22 y revient, et les cours n'en disent pas plus.
 - **Dioclétien après 305, Licinius après 324** (leçons 1 et 2) : leur rôle est fini, le lecteur n'attend rien.
+- **La fin d'Eugène** (leçon 14) : « ils sont battus » suffit, et la suite dit ce qu'il advient des anciens cultes.
+- **La ruse des habitants de Tours** (leçon 23) : le cours 27/09, ligne 900, ne dit pas laquelle.
 - **Les coupables de Calama** (leçon 14) : l'exemple montre la demande d'Augustin, il n'appelle pas d'épilogue.
+
+Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Chaque ajout a été contrôlé dans sa source, ouverte, et l'initiation relue en entier. Les réparations 1, 2 et 9, la première moitié de la 5 et la correction sur Dracontius restent telles quelles. Aucun autre fil réel trouvé ; exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+- **Eugène (leçon 14), retiré** : « et Eugène est pris et exécuté » était un épilogue dont le lecteur se passe. Placé là, il faisait aussi dire à la phrase suivante que les auteurs chrétiens reconnaissaient l'aide de Dieu dans l'exécution. Le texte d'origine est rétabli.
+- **Grégoire (leçon 11), raccourci** : sa démission ouvrait un nouveau fil (pourquoi s'en va-t-il ?) et coupait l'élan. On sait maintenant qu'il est au concile et qu'il en dirige des séances, ce qui sert le propos : ce sont les évêques qui président.
+- **Les Goths (leçons 11 et 15)** : la date de 382, donnée avant celle de 380, faisait reculer le récit ; elle est retirée. La leçon 15 reprend les mots de la leçon 11 (« laissés s'établir dans l'Empire »), pour que le lien se voie.
+- **Athanase (leçon 9)** : son titre d'évêque d'Alexandrie est rendu, et le deuxième exil dit où il s'est passé, à Rome, ce que la leçon 23 rappelle.
+- **Le demi-frère de Julien (leçon 10)** : « l'autre enfant rescapé l'année d'avant » se lisait de travers et alourdissait la phrase ; deux phrases courtes à la place.
+- **Maxime (leçons 13 et 16)** : « tué Gratien », comme à la leçon 12, au lieu de « renversé ». « Les deux hommes » pouvait désigner Théodose et Maxime depuis que celui-ci est nommé : c'est maintenant « Ambroise et lui ».
 
 Rien ne demande une décision d'Emmanuel.
