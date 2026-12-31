@@ -47,7 +47,7 @@ Un fil réel et quatre légers, tous réparés. Sources : cours 47, 44 et 45 (`c
 - **Avant** (ligne 630) :
   > « Pas même le Fils » étonne, puisque Jésus est Dieu. Le <i>Catéchisme de l'Église catholique</i>, le livre qui expose la foi de l'Église, explique que Jésus n'avait pas mission de révéler ce jour (n. 474).
 - **Après** (ligne 630) :
-  > « Pas même le Fils » étonne, puisque Jésus est Dieu. Le <i>Catéchisme de l'Église catholique</i>, le livre qui expose la foi de l'Église, répond que Jésus connaissait pleinement ce qu'il était venu révéler, et qu'il n'avait pas mission de révéler ce jour (n. 474).
+  > « Pas même le Fils » étonne, puisque Jésus est Dieu. Le <i>Catéchisme de l'Église catholique</i>, le livre qui expose la foi de l'Église, répond que Jésus connaissait pleinement ce qu'il était venu révéler, et qu'il n'avait pas mission de faire connaître ce jour (n. 474).
 - **Source** : cours 44/05, ligne 758, et 45/06, ligne 246 (*Catéchisme*, n. 474). Le texte s'en tient à ce que dit le *Catéchisme*, sans trancher ce que l'Église laisse au débat des théologiens.
 
 ### 5. Ce que Loisy voulait dire
