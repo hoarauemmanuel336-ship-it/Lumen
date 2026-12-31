@@ -1,6 +1,6 @@
 # 23 · L'Afrique et Alexandrie : les fils laissés ouverts
 
-Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
+Quatre réels et onze légers ; tous réparés, sauf un léger rendu à son texte d'origine à la relecture. Contrôle passé (corps : +1 %).
 
 ## 1. Les trois jeunes gens de la fournaise
 - **Où** : leçon 11, « Et même s'il ne le fait pas ».
@@ -9,7 +9,7 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 750) :
   > <p>Ils espèrent être sauvés, et ils ne posent pas cela comme condition. Beaucoup de martyrs ont repris leurs mots devant les juges. Les malades de Carthage pouvaient les redire aussi. Voilà, pour Hippolyte, la manière d'attendre le Seigneur : lui rester fidèle aujourd'hui, qu'il nous délivre ou non, qu'il vienne demain ou dans mille ans.</p>
 - **Après** (ligne 750) :
-  > <p>Jetés dans le feu, ils en sortent indemnes. Mais quand ils répondent au roi, ils ne le savent pas. Ils espèrent être sauvés, et ils ne posent pas cela comme condition. Beaucoup de martyrs ont repris leurs mots devant les juges. Les malades de Carthage pouvaient les redire aussi. Voilà, pour Hippolyte, la manière d'attendre le Seigneur : lui rester fidèle aujourd'hui, qu'il nous délivre ou non, qu'il vienne demain ou dans mille ans.</p>
+  > <p>Dieu les tirera indemnes du feu. Mais au moment de répondre, ils n'en savent rien. Ils espèrent être sauvés, et ils ne posent pas cela comme condition. Beaucoup de martyrs ont repris leurs mots devant les juges. Les malades de Carthage pouvaient les redire aussi. Voilà, pour Hippolyte, la manière d'attendre le Seigneur : lui rester fidèle aujourd'hui, qu'il nous délivre ou non, qu'il vienne demain ou dans mille ans.</p>
 - **Source** : Daniel 3:21-23, 3:50 et 3:93 (Chérubin).
 
 ## 2. Le baptême d'Arnobe
@@ -39,7 +39,7 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 550) :
   > <p>On veut emmener Cyprien à Utique, une autre ville, pour l'y juger. Il se cache quelques jours, et l'on pourrait croire que tout recommence. Mais cette fois, il attend le moment de rentrer chez lui. Un évêque, écrit-il à son peuple, doit confesser le Seigneur « dans la ville où il préside l'Église ». En 250, son Église avait besoin qu'il vive pour la conduire. Maintenant, elle a besoin de le voir témoigner.</p>
 - **Après** (ligne 550) :
-  > <p>Rappelé d'exil, Cyprien attend près de Carthage. On veut l'emmener à Utique, une autre ville, pour l'y juger. Il se cache quelques jours, et l'on pourrait croire que tout recommence. Mais cette fois, il attend le moment de rentrer chez lui. Un évêque, écrit-il à son peuple, doit confesser le Seigneur « dans la ville où il préside l'Église ». En 250, son Église avait besoin qu'il vive pour la conduire. Maintenant, elle a besoin de le voir témoigner.</p>
+  > <p>Cyprien, rappelé d'exil, est revenu dans ses jardins, près de Carthage. On veut l'emmener à Utique, une autre ville, pour l'y juger. Il se cache quelques jours, et l'on pourrait croire que tout recommence. Mais cette fois, il attend le moment de rentrer chez lui. Un évêque, écrit-il à son peuple, doit confesser le Seigneur « dans la ville où il préside l'Église ». En 250, son Église avait besoin qu'il vive pour la conduire. Maintenant, elle a besoin de le voir témoigner.</p>
 - **Avant** (ligne 575) :
   > <corrige><p>Exilé en 257, il apprend qu'on veut le juger loin de chez lui. Il attend de pouvoir l'être à Carthage, parce qu'un évêque témoigne devant son peuple. Le 14 septembre 258, il refuse de sacrifier, entend sa sentence, répond « Grâces à Dieu », et fait donner de l'or à son bourreau.</p><p>Quant à son erreur, elle portait sur une question que l'Église n'avait pas encore tranchée. Il l'a défendue avec force, mais il n'a séparé personne de la communion et n'a pas rompu avec Rome. La sainteté n'empêche pas de se tromper sur un point. Celle de Cyprien tient à sa charité, qui l'a gardé dans l'unité, et à sa mort pour le Christ.</p></corrige>
 - **Après** (ligne 575) :
@@ -53,8 +53,8 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 405) :
   > <p>Un ou deux ans plus tard, une nouvelle persécution menace. Les évêques se réunissent encore. Va-t-on envoyer au combat des chrétiens privés du corps du Christ ? Ils décident de réconcilier sans attendre tous ceux qui font pénitence, pour qu'ils aient la force de l'eucharistie, la communion que l'on reçoit à la messe.</p>
 - **Après** (ligne 405) :
-  > <p>Un ou deux ans plus tard, une nouvelle persécution menace. Les évêques se réunissent encore. Va-t-on envoyer au combat des chrétiens privés du corps du Christ ? Ils décident de réconcilier sans attendre tous ceux qui font pénitence, pour qu'ils aient la force de l'eucharistie, la communion que l'on reçoit à la messe. La persécution frappe Rome : bien des tombés y confessent cette fois leur foi, et le pape Corneille meurt en exil en 253.</p>
-- **Source** : `cours/23/14.txt`, lignes 374 (Lettre 60) et 1223.
+  > <p>Un ou deux ans plus tard, une nouvelle persécution menace. Les évêques se réunissent encore. Va-t-on envoyer au combat des chrétiens privés du corps du Christ ? Ils décident de réconcilier sans attendre tous ceux qui font pénitence, pour qu'ils aient la force de l'eucharistie, la communion que l'on reçoit à la messe. La persécution frappe l'Église de Rome, et Cyprien apprend avec joie que bien des tombés y ont cette fois confessé leur foi.</p>
+- **Source** : `cours/23/14.txt`, ligne 374 (Lettre 60, 2).
 
 ## 6. Cyprien sort de sa cachette
 - **Où** : leçon 6, « Le chemin de l'Église ».
@@ -63,18 +63,11 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 404) :
   > <p>Cyprien ne veut pas décider seul. Il réunit les évêques d'Afrique en concile, au printemps 251, et ils examinent les cas. À celui qui se repent, on demandera une pénitence à la mesure de sa faute : la prière, le jeûne, les larmes, et surtout l'aumône, puisque c'est l'argent qui a fait tomber tant de gens. Celui qui a seulement acheté un certificat pourra revenir après cette pénitence. Celui qui a sacrifié fera pénitence jusqu'à la fin de sa vie, et on lui donnera la paix à l'approche de la mort. L'Église de Rome approuve.</p>
 - **Après** (ligne 404) :
-  > <p>Cyprien rentre à Carthage, et il ne veut pas décider seul. Il réunit les évêques d'Afrique en concile, au printemps 251, et ils examinent les cas. À celui qui se repent, on demandera une pénitence à la mesure de sa faute : la prière, le jeûne, les larmes, et surtout l'aumône, puisque c'est l'argent qui a fait tomber tant de gens. Celui qui a seulement acheté un certificat pourra revenir après cette pénitence. Celui qui a sacrifié fera pénitence jusqu'à la fin de sa vie, et on lui donnera la paix à l'approche de la mort. L'Église de Rome approuve.</p>
+  > <p>Rentré à Carthage, Cyprien ne veut pas décider seul. Il réunit les évêques d'Afrique en concile, au printemps 251, et ils examinent les cas. À celui qui se repent, on demandera une pénitence à la mesure de sa faute : la prière, le jeûne, les larmes, et surtout l'aumône, puisque c'est l'argent qui a fait tomber tant de gens. Celui qui a seulement acheté un certificat pourra revenir après cette pénitence. Celui qui a sacrifié fera pénitence jusqu'à la fin de sa vie, et on lui donnera la paix à l'approche de la mort. L'Église de Rome approuve.</p>
 - **Source** : `cours/23/14.txt`, ligne 257.
 
 ## 7. L'Église de Novatien
-- **Où** : leçon 6, « Trop vite, ou jamais » ; ses partisans reviennent dans la leçon 8.
-- **Ce que le lecteur attend** : ce que devient le groupe des « purs ».
-- **Gêne** : légère.
-- **Avant** (ligne 400) :
-  > <p>À Rome, c'est l'inverse. Un prêtre de grand talent, Novatien, n'accepte pas l'élection du nouvel évêque, Corneille, et se fait ordonner évêque contre lui. L'Église, soutient-il, n'a pas le droit de pardonner à ceux qui ont renié. Qu'ils pleurent toute leur vie, elle ne leur rendra pas la communion, même sur leur lit de mort. Ses partisans se nommeront « les purs ».</p>
-- **Après** (ligne 400) :
-  > <p>À Rome, c'est l'inverse. Un prêtre de grand talent, Novatien, n'accepte pas l'élection du nouvel évêque, Corneille, et se fait ordonner évêque contre lui. L'Église, soutient-il, n'a pas le droit de pardonner à ceux qui ont renié. Qu'ils pleurent toute leur vie, elle ne leur rendra pas la communion, même sur leur lit de mort. Ses partisans se nommeront « les purs », et leur communauté durera plusieurs siècles.</p>
-- **Source** : `cours/23/14.txt`, ligne 495 (« elle a subsisté plusieurs siècles »).
+Réparation retirée à la relecture (voir plus bas) : le texte d'origine est rétabli.
 
 ## 8. La porte où frapper à Carthage
 - **Où** : leçon 7 : annonce dans l'ouverture, suite dans « Le rayon, la branche, le ruisseau ».
@@ -83,7 +76,7 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 463) :
   > <p>Le chrétien de Rome sait donc où frapper. Corneille a été élu régulièrement, et les autres évêques sont en communion avec lui. Cyprien, après enquête, l'a reconnu. Novatien est une branche cassée, si beau que soit son livre.</p>
 - **Après** (ligne 463) :
-  > <p>À Carthage, on restera donc avec Cyprien, et le parti de Félicissime s'éteindra peu à peu. Le chrétien de Rome sait lui aussi où frapper. Corneille a été élu régulièrement, et les autres évêques sont en communion avec lui. Cyprien, après enquête, l'a reconnu. Novatien est une branche cassée, si beau que soit son livre.</p>
+  > <p>Notre chrétien de bonne foi sait donc où frapper. À Carthage, c'est chez Cyprien. À Rome, c'est chez Corneille : il a été élu régulièrement, et les autres évêques sont en communion avec lui. Cyprien, après enquête, l'a reconnu. Novatien est une branche cassée, si beau que soit son livre.</p>
 - **Source** : `cours/23/14.txt`, lignes 448 et 480.
 
 ## 9. La révolte attribuée par erreur à Hippolyte
@@ -121,7 +114,7 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 892) :
   > <p>En 313, les empereurs Constantin et Licinius accordent la liberté de culte. La persécution est finie, et bientôt les princes seront chrétiens. Le principe de Lactance vaut aussi pour eux. Il ne dit pas que toutes les religions sont également vraies ; il dit qu'une vérité de ce genre s'accueille librement. Au XXe siècle, le concile Vatican II a enseigné que chacun a droit à cette liberté, à cause de sa dignité de personne.</p>
 - **Après** (ligne 892) :
-  > <p>En 313, les empereurs Constantin et Licinius accordent la liberté de culte. La persécution est finie, et le professeur sans élèves instruira plus tard, en Gaule, un fils de Constantin. Bientôt les princes seront chrétiens, et le principe de Lactance vaut aussi pour eux. Il ne dit pas que toutes les religions sont également vraies ; il dit qu'une vérité de ce genre s'accueille librement. Au XXe siècle, le concile Vatican II a enseigné que chacun a droit à cette liberté, à cause de sa dignité de personne.</p>
+  > <p>En 313, les empereurs Constantin et Licinius accordent la liberté de culte. La persécution est finie, et le professeur sans élèves instruira un jour un fils de Constantin. Bientôt les princes seront chrétiens, et le principe de Lactance vaut aussi pour eux. Il ne dit pas que toutes les religions sont également vraies ; il dit qu'une vérité de ce genre s'accueille librement. Au XXe siècle, le concile Vatican II a enseigné que chacun a droit à cette liberté, à cause de sa dignité de personne.</p>
 - **Source** : `cours/23/15.txt`, lignes 64 et 663 (vers 317, précepteur de Crispus, fils de Constantin, à Trèves).
 
 ## 12. Le dernier maître de Clément
@@ -151,7 +144,7 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 1091) :
   > <p>La persécution a fait fuir les maîtres chrétiens. Des païens qui veulent connaître l'Évangile viennent alors trouver ce jeune professeur, et l'évêque d'Alexandrie, Démétrius, lui confie l'école où l'on prépare au baptême. Il a dix-huit ans. Plusieurs de ses élèves seront arrêtés. Il les accompagne jusqu'au lieu du supplice et les embrasse devant la foule. Il vit de presque rien, dort par terre, étudie la nuit. Dans son ardeur, il va trop loin : selon l'historien Eusèbe, il se mutile, pour avoir pris à la lettre une parole de Jésus sur ceux qui renoncent au mariage. Plus tard, il enseignera qu'il ne faut pas la comprendre ainsi.</p>
 - **Après** (ligne 1091) :
-  > <p>La persécution a fait fuir les maîtres chrétiens, et Clément a quitté la ville pour n'y plus revenir. Des païens qui veulent connaître l'Évangile viennent alors trouver ce jeune professeur, et l'évêque d'Alexandrie, Démétrius, lui confie l'école où l'on prépare au baptême. Il a dix-huit ans. Plusieurs de ses élèves seront arrêtés. Il les accompagne jusqu'au lieu du supplice et les embrasse devant la foule. Il vit de presque rien, dort par terre, étudie la nuit. Dans son ardeur, il va trop loin : selon l'historien Eusèbe, il se mutile, pour avoir pris à la lettre une parole de Jésus sur ceux qui renoncent au mariage. Plus tard, il enseignera qu'il ne faut pas la comprendre ainsi.</p>
+  > <p>La persécution a fait fuir les maîtres chrétiens, Clément parmi eux. Des païens qui veulent connaître l'Évangile viennent alors trouver ce jeune professeur, et l'évêque d'Alexandrie, Démétrius, lui confie l'école où l'on prépare au baptême. Il a dix-huit ans. Plusieurs de ses élèves seront arrêtés. Il les accompagne jusqu'au lieu du supplice et les embrasse devant la foule. Il vit de presque rien, dort par terre, étudie la nuit. Dans son ardeur, il va trop loin : selon l'historien Eusèbe, il se mutile, pour avoir pris à la lettre une parole de Jésus sur ceux qui renoncent au mariage. Plus tard, il enseignera qu'il ne faut pas la comprendre ainsi.</p>
 - **Source** : `cours/23/16.txt`, lignes 111 et 134.
 
 ## 15. Déchu, Origène prêche pourtant
@@ -171,3 +164,15 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Chaque ajout a été contrôlé dans la source indiquée ; les « après » ci-dessus sont à jour. Gardés tels quels : 2, 3, 9, 10, 12, 13, 15.
+- **1 (la fournaise)** : raccourci, et la suite répond à la question du roi (« quel dieu pourrait les en tirer ? ») : c'est Dieu qui les tire du feu (Daniel 3:49-50 et 3:93-94).
+- **4 (le rappel d'exil)** : « attend » revenait deux fois dans le paragraphe, et « chez lui » restait vague. Cyprien est « revenu dans ses jardins », ce que dit le cours (`14.txt`, ligne 1194).
+- **5 (la persécution à Rome)** : la mort de Corneille, posée en épilogue au bout du paragraphe, est retirée. Reste la réponse à l'attente : les tombés ont tenu, et Cyprien s'en réjouit (`14.txt`, ligne 374).
+- **6 (le retour de Cyprien)** : même fait, en moins de mots.
+- **7 (les « purs »)** : ajout retiré ; le lecteur s'en passait, et « les purs » referme de nouveau le paragraphe.
+- **8 (la porte où frapper)** : la réponse reprend le « chrétien de bonne foi » de la question et donne les deux villes d'affilée ; la fin du parti de Félicissime, que rien ne faisait attendre là, est retirée.
+- **11 (Lactance)** : « plus tard, en Gaule » retiré, le lieu ralentissait la phrase.
+- **14 (Clément)** : « Clément parmi eux » suffit (`16.txt`, lignes 111 et 134).
+- **Le reste de l'initiation**, relu en suivant ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
