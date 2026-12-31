@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""verifier.py NOM : contrôle refonte/NOM.source.html (versets, structure, liens et numéros de leçons, longueurs)."""
+"""verifier.py NOM (avec FILS=1 : la source de la racine, comparée à la version en ligne du 30 déc. 2026) : contrôle refonte/NOM.source.html (versets, structure, liens et numéros de leçons, longueurs)."""
 import re,sys,os,subprocess
-A='/home/claude/abreges/'; n=sys.argv[1]; f=A+f'refonte/{n}.source.html'; t=open(f,encoding='utf8').read(); v=open(A+n+'.source.html',encoding='utf8').read(); err=[]
+A='/home/claude/abreges/'; n=sys.argv[1]; f=A+f'refonte/{n}.source.html'; err=[]
+if os.environ.get('FILS'): f=A+n+'.source.html'; v=subprocess.run(['git','-C',A,'show','6628505:'+n+'.source.html'],check=True,capture_output=True,text=True).stdout
+else: v=open(A+n+'.source.html',encoding='utf8').read()
+t=open(f,encoding='utf8').read()
 c=subprocess.run(['python3',A+'assembler.py',n],env={**os.environ,'SRC':f,'VERIF':'1'}).returncode
 les=lambda s:re.findall(r'<lecon .*?</lecon>',s,re.S)
 co=lambda l:len(re.sub(r'<[^>]+>',' ',' '.join(re.findall(r'<commencer.*?<essentiel>',l,re.S))).split())

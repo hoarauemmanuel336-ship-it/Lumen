@@ -2,7 +2,35 @@
 
 À lire en entier par l'IA qui reprend, depuis n'importe quel compte Claude. Emmanuel lui dira par exemple : « reprends le travail sur les initiations, la branche travail/initiations du dépôt Lumen ».
 
-# OÙ L'ON EN EST (depuis le 30 décembre 2026) : LA REFONTE
+# À FAIRE MAINTENANT (depuis le 31 décembre 2026) : REFERMER LES FILS LAISSÉS OUVERTS
+
+**Pourquoi.** Les 173 initiations récrites sont en ligne depuis le 30 décembre 2026 au soir. En lisant « La royauté », Emmanuel a remarqué qu'une mission est annoncée (Élie doit donner l'onction à deux rois) et que le lecteur n'apprend jamais la suite. Dix initiations de tous les genres ont été vérifiées : neuf portaient le défaut (20 fils gênants, 45 légers ; `fils/*.md`), en doctrine et en philosophie autant que dans les récits. Emmanuel a dit oui pour **chercher et corriger ces fils dans les 173, sans rien mettre en ligne**.
+
+**La méthode est écrite :**
+| Fichier | Ce qu'il contient |
+|---|---|
+| `FILS.md` | la consigne de celui qui cherche et répare |
+| `RELIREFILS.md` | la consigne du relecteur, qui n'a pas écrit, et le passage par humaniser |
+| `fils/<NOM>.md` | le compte rendu de chaque initiation ; dix existent déjà (recherche faite, rien de réparé encore) |
+| `fils/file.py` | la file : `python3 fils/file.py etat` dit l'avancement ; `rouvrir NOM` et `rerelire NOM` remettent en route ce qu'un agent arrêté a laissé |
+
+**Les étapes :**
+1. Installer (plus bas, « Installer »). Un seul compte à la fois travaille sur cette branche.
+2. Lancer un agent par initiation, 32 en marche au plus : « Lis en entier /home/claude/abreges/FILS.md et applique-la. Prends ton initiation dans la file (une seule). » À mesure qu'il y a des `fait`, un autre agent pour chacune : « Lis en entier /home/claude/abreges/RELIREFILS.md et applique-la (une seule initiation). » Chaque pas se sauvegarde sur GitHub.
+3. L'IA principale lit elle-même des réparations dans chaque bloc, dans leur leçon, et la leçon entière autour : la suite arrive-t-elle, le texte reste-t-il aussi simple ? Ce qu'elle apprend s'ajoute aux deux consignes. Une réparation faible repart par `rouvrir` ou `rerelire`.
+4. Les erreurs trouvées dans les cours et les diagrammes (`grep -h "^COURS :\|^DIAGRAMME :" fils/*.md`) se vérifient et se corrigent sur les versions en ligne reprises au coffre (modèle : `corr10/corr10.py`), et s'inscrivent pour l'audio du même sujet quand il dit la même chose (`documentation/audios-a-corriger.md`, dépôt Lumen).
+5. Assembler les 173, les mesurer à l'écran (« Finir et mettre en ligne », étape 1), puis montrer à Emmanuel un bilan court et de vrais avant / après. **Rien ne part en ligne sans son « dépose-le ».**
+6. L'envoi : « Finir et mettre en ligne », étapes 6 à 8. Seules partent les initiations changées (`git diff --name-only 6628505 -- '*.source.html'`), à lister dans `envois.json`. Les leçons gardent leurs numéros : les coches et la place de lecture des lecteurs restent. Dans le dépôt Lumen, ajouter alors à la documentation des initiations (`documentation/abreges.md`) la règle « ce qui est annoncé trouve sa suite », tirée de `FILS.md`.
+
+**Où l'on en est** : la file est prête, aucune réparation n'est posée. Les textes de travail des cours et des diagrammes sont à jour de ce qui est en ligne.
+
+**Ne pas oublier** : lui parler en français, en langage courant, brièvement, sans noms de fichiers ; lui répondre aussitôt quand il écrit pendant le travail ; ne le déranger que pour une vraie décision.
+
+---
+
+# CE QUI EST FAIT ET EN LIGNE : LA REFONTE (30 décembre 2026)
+
+Cette partie et les suivantes servent de mode d'emploi et de mémoire.
 
 **Ce qui se fait.** Les 173 initiations sont en ligne et justes, mais elles résument pour quelqu'un qui connaît déjà (Emmanuel : « on s'y perd si on n'a pas déjà lu la Bible, il y a des trous »). On les reprend toutes pour qu'un débutant les suive. Emmanuel a dit oui à la méthode des neuf modèles, un par genre, ramenés **autour du double de la longueur actuelle** (« okay fais ça »), et veut que **tout parte en ligne en même temps, à la fin** (« on mettra tout en ligne, en même temps »), sur son « dépose-le ».
 
