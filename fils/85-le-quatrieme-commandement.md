@@ -91,3 +91,7 @@ Les neuf réparations ont été relues dans leur leçon, sources ouvertes (cours
 - **Le fils aîné** (n° 8) : « s'il finit par entrer » répond à « refuse d'entrer », en moins de mots.
 
 L'initiation a été relue en entier en suivant ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Les fils légers laissés le restent à bon droit. Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Changements passés ; aucune phrase retouchée.

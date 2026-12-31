@@ -94,3 +94,12 @@ Raccourcis ou repris :
 - **L'irréligion** (leçon 12) : « Le sacrilège est la deuxième forme de l'irréligion. Le plus grave… » dit le sujet d'emblée ; « celui de la simonie » évite de faire du mot une forme de faute.
 
 L'initiation entière a été reparcourue par ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+
+Changements passés ; 2 phrases retouchées.
+
+- **Avant** : L'Exode nomme la maison du prochain avant sa femme, et les luthériens le suivent. Le Deutéronome nomme d'abord la femme, et l'Église catholique a gardé cet ordre.
+  **Après** : L'Exode nomme la maison du prochain avant sa femme, et les luthériens le suivent ; le Deutéronome nomme d'abord la femme, comme l'Église catholique.
+- **Avant** : Il leur a dit que c'était impossible aux hommes, et de qui viendrait la force.
+  **Après** : Il leur avait dit que c'était impossible aux hommes, et de qui viendrait la force.

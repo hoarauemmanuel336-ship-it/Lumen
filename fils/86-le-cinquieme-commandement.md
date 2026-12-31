@@ -89,3 +89,12 @@ Les six réparations répondent à une vraie attente et sont gardées ; quatre o
 - **David et Tobit** : gardés tels quels (2 Samuel 12:10 ; Tobie 1:21-22 et 2:1-8). L'enfant de David, que le récit mentionne et dont la mort est annoncée au verset 14, reste laissé de côté : fil léger, qu'on ne pourrait refermer sans ouvrir une question plus lourde que la leçon.
 - **Fils oubliés** : aucun fil réel trouvé en parcourant les annonces et les questions des seize leçons et du bilan. Les quatre légers laissés le restent.
 - **Accord** : aucun exercice, corrigé, essentiel ni mot clé ne contredit les passages réparés.
+
+## Humaniser
+
+Changements passés ; 2 phrases retouchées.
+
+- **Avant** : le prophète Élie avait déjà tenu tête au roi Achab.
+  **Après** : le prophète Élie avait tenu tête au roi Achab.
+- **Avant** : Augustin lui conseilla de rester à son poste, et il y resta. Des villes entières comptaient sur lui.
+  **Après** : Augustin lui conseilla de rester à son poste. Des villes entières comptaient sur lui, et il y resta.
