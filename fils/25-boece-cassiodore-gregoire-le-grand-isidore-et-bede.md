@@ -19,7 +19,10 @@ Six réels et deux légers, tous réparés. Sources : cours 25 et 29, et la Ché
 - **Avant** (ligne 600) :
   > <p>Ce n'était pas une simple politesse, et l'on s'en aperçut en 595. L'évêque de Constantinople portait le titre de « patriarche œcuménique ». Dans sa ville, on entendait sans doute par là le patriarche de la capitale de l'Empire. Grégoire, qui pense en latin, comprend « évêque universel », et le mot sonne pour lui comme « unique ». Or, si un seul homme était l'évêque de toute l'Église, que seraient les autres ? Ses délégués, et rien de plus. Il combat donc ce titre avec force. Saint Pierre lui-même, le premier des douze apôtres choisis par Jésus, écrit-il à l'empereur, a reçu du Christ le soin de toute l'Église, et pourtant il « n'est pas appelé apôtre universel ».</p>
 - **Après** (ligne 600) :
-  > <p>Ce n'était pas une simple politesse, et l'on s'en aperçut en 595. L'évêque de Constantinople portait le titre de « patriarche œcuménique ». Dans sa ville, on entendait sans doute par là le patriarche de la capitale de l'Empire. Grégoire, qui pense en latin, comprend « évêque universel », et le mot sonne pour lui comme « unique ». Or, si un seul homme était l'évêque de toute l'Église, que seraient les autres ? Ses délégués, et rien de plus. Il combat donc ce titre avec force, sans obtenir qu'on y renonce : les patriarches de Constantinople le portent encore. Saint Pierre lui-même, le premier des douze apôtres choisis par Jésus, écrit-il à l'empereur, a reçu du Christ le soin de toute l'Église, et pourtant il « n'est pas appelé apôtre universel ».</p>
+  > <p>Ce n'était pas une simple politesse, et l'on s'en aperçut en 595. L'évêque de Constantinople portait le titre de « patriarche œcuménique ». Dans sa ville, on entendait sans doute par là le patriarche de la capitale de l'Empire. Grégoire, qui pense en latin, comprend « évêque universel », et le mot sonne pour lui comme « unique ». Or, si un seul homme était l'évêque de toute l'Église, que seraient les autres ? Ses délégués, et rien de plus. Il combat donc ce titre avec force. Saint Pierre lui-même, le premier des douze apôtres choisis par Jésus, écrit-il à l'empereur, a reçu du Christ le soin de toute l'Église, et pourtant il « n'est pas appelé apôtre universel ».</p>
+- **Avant** (ligne 601) : « Quelques années après, l'évêque d'Alexandrie croit lui faire plaisir… »
+- **Après** (ligne 601) :
+  > <p>Constantinople garde le titre malgré Grégoire. Quelques années après, l'évêque d'Alexandrie croit lui faire plaisir en l'appelant à son tour « pape universel ». Grégoire le reprend. Si vous me dites évêque de partout, lui fait-il remarquer en substance, vous n'êtes plus évêque nulle part. Et il ajoute : « Mon honneur, c'est l'honneur de l'Église universelle. Mon honneur, c'est la vigueur solide de mes frères. »</p>
 - **Source** : cours 25/08, « La querelle n'est pas réglée de son vivant… Les patriarches de Constantinople le portent encore aujourd'hui ».
 
 ## 3. La fin de l'histoire de Job
@@ -29,8 +32,8 @@ Six réels et deux légers, tous réparés. Sources : cours 25 et 29, et la Ché
 - **Avant** (ligne 768) :
   > <p>Puis il tombe malade à son tour. Des amis viennent le voir et finissent par lui expliquer qu'il doit être coupable, puisqu'il est malheureux. Job proteste, il crie vers Dieu, il lui demande des comptes. À la fin, Dieu lui répond, et donne tort aux amis.</p>
 - **Après** (ligne 768) :
-  > <p>Puis il tombe malade à son tour. Des amis viennent le voir et finissent par lui expliquer qu'il doit être coupable, puisqu'il est malheureux. Job proteste, il crie vers Dieu, il lui demande des comptes. À la fin, Dieu lui répond, donne tort aux amis et rend à Job le double de ce qu'il avait possédé.</p>
-- **Source** : Job 42:7-10 (Chérubin).
+  > <p>Puis il tombe malade à son tour. Des amis viennent le voir et finissent par lui expliquer qu'il doit être coupable, puisqu'il est malheureux. Job proteste, il crie vers Dieu, il lui demande des comptes. À la fin, Dieu lui répond : il lui montre la grandeur de sa création, sans lui dire pourquoi il souffre. Puis il donne tort aux amis et rend à Job le double de ce qu'il avait possédé.</p>
+- **Source** : Job 38-41 et 42:7-10 (Chérubin).
 
 ## 4. La Bible de Vivarium dans le monastère de Bède
 - **Où** : annoncée leçon 8 (« Un certain Bède vivait alors dans ce monastère, et nous le retrouverons »), attendue leçon 19.
@@ -39,7 +42,7 @@ Six réels et deux légers, tous réparés. Sources : cours 25 et 29, et la Ché
 - **Avant** (ligne 1220) :
   > <p>C'était une maison remplie de livres. Son fondateur, Benoît Biscop, était allé cinq ou six fois à Rome et n'en revenait jamais les mains vides. L'enfant apprend le latin en chantant les psaumes, puis il lit les Pères, les historiens, les savants. Sans cette bibliothèque, tout ce qu'il a écrit aurait été impossible.</p>
 - **Après** (ligne 1220) :
-  > <p>C'était une maison remplie de livres. Son fondateur, Benoît Biscop, était allé cinq ou six fois à Rome et n'en revenait jamais les mains vides. C'est lui, selon toute vraisemblance, qui avait rapporté la grande Bible de Vivarium, et Bède y a reconnu celle que décrit Cassiodore. L'enfant apprend le latin en chantant les psaumes, puis il lit les Pères, les historiens, les savants. Sans cette bibliothèque, tout ce qu'il a écrit aurait été impossible.</p>
+  > <p>C'était une maison remplie de livres. Son fondateur, Benoît Biscop, était allé cinq ou six fois à Rome et n'en revenait jamais les mains vides. C'est lui, selon toute vraisemblance, qui avait rapporté d'Italie la grande Bible de Cassiodore. L'enfant apprend le latin en chantant les psaumes, puis il lit les Pères, les historiens, les savants. Sans cette bibliothèque, tout ce qu'il a écrit aurait été impossible.</p>
 - **Source** : cours 25/07, ligne 1008.
 
 ## 5. Paulin et la reine
@@ -59,8 +62,8 @@ Six réels et deux légers, tous réparés. Sources : cours 25 et 29, et la Ché
 - **Avant** (ligne 1234) :
   > <p>En 664, Oswiu, qui règne maintenant sur la Northumbrie, réunit une assemblée, le synode de Whitby. Chaque parti défend son usage. Le roi choisit celui de Rome, l'Église où Pierre a son siège. Quelques années après, Rome envoie comme archevêque un Grec, Théodore. En 673, il rassemble pour la première fois les évêques de tous les royaumes. Des peuples qui se faisaient la guerre ont désormais une seule Église.</p>
 - **Après** (ligne 1234) :
-  > <p>En 664, Oswiu, qui règne maintenant sur la Northumbrie, réunit une assemblée, le synode de Whitby. Chaque parti défend son usage. Le roi choisit celui de Rome, l'Église où Pierre a son siège. L'évêque de Lindisfarne, venu d'Iona comme Aidan, ne l'accepte pas et s'en va avec ses moines irlandais ; ceux qui restent adoptent l'usage romain. Quelques années après, Rome envoie comme archevêque un Grec, Théodore. En 673, il rassemble pour la première fois les évêques de tous les royaumes. Des peuples qui se faisaient la guerre ont désormais une seule Église.</p>
-- **Source** : cours 29/02, ligne 939 (Colman, qui n'est pas nommé pour ne pas ajouter un personnage).
+  > <p>En 664, Oswiu, qui règne maintenant sur la Northumbrie, réunit une assemblée, le synode de Whitby. Chaque parti défend son usage. Le roi choisit celui de Rome, l'Église où Pierre a son siège. L'évêque de Lindisfarne refuse et repart pour Iona avec ses moines irlandais ; les autres adoptent l'usage romain. Quelques années après, Rome envoie comme archevêque un Grec, Théodore. En 673, il rassemble pour la première fois les évêques de tous les royaumes. Des peuples qui se faisaient la guerre ont désormais une seule Église.</p>
+- **Source** : cours 29/02, ligne 939 (Colman, « regagne Iona » ; il n'est pas nommé, pour ne pas ajouter un personnage).
 
 ## 7. L'accusation d'hérésie
 - **Où** : leçon 20, « Bède, compter le temps à partir du Christ ».
@@ -79,8 +82,8 @@ Six réels et deux légers, tous réparés. Sources : cours 25 et 29, et la Ché
 - **Avant** (ligne 1387) :
   > <p>Un de ses élèves était auprès de lui et a tout raconté. Au printemps 735, Bède respire à peine. Il donne pourtant sa leçon chaque jour et chante les psaumes. Il a deux travaux en train et veut les finir. Le premier est une traduction de l'Évangile de Jean en anglais, pour ceux qui ne lisent pas le latin. Le second est un choix de pages d'Isidore, débarrassées de leurs erreurs : « Je ne veux pas que mes élèves lisent une fausseté. »</p>
 - **Après** (ligne 1387) :
-  > <p>Un de ses élèves était auprès de lui et a tout raconté. Au printemps 735, Bède respire à peine. Il donne pourtant sa leçon chaque jour et chante les psaumes. Il a deux travaux en train et veut les finir. Aucun des deux ne nous est parvenu, mais son élève dit ce qu'ils étaient. Le premier est une traduction de l'Évangile de Jean en anglais, pour ceux qui ne lisent pas le latin. Le second est un choix de pages d'Isidore, débarrassées de leurs erreurs : « Je ne veux pas que mes élèves lisent une fausseté. »</p>
-- **Source** : cours 25/10, « Ni l'un ni l'autre ne nous est parvenu ». La phrase est placée avant la description, pour laisser à la scène sa fin..
+  > <p>Un de ses élèves était auprès de lui et a tout raconté. Au printemps 735, Bède respire à peine. Il donne pourtant sa leçon chaque jour et chante les psaumes. Il a deux travaux en train, aujourd'hui perdus, et veut les finir. Le premier est une traduction de l'Évangile de Jean en anglais, pour ceux qui ne lisent pas le latin. Le second est un choix de pages d'Isidore, débarrassées de leurs erreurs : « Je ne veux pas que mes élèves lisent une fausseté. »</p>
+- **Source** : cours 25/10, « Ni l'un ni l'autre ne nous est parvenu ».
 
 ## Fils légers laissés
 
@@ -91,3 +94,15 @@ Six réels et deux légers, tous réparés. Sources : cours 25 et 29, et la Ché
 - **Leçon 21, la lettre à l'évêque d'York** : le cours ne dit pas ce qu'elle a produit ; elle montre le souci de Bède, et ce rôle est rempli.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Les huit réparations relues dans leur leçon et contrôlées dans les cours et la Chérubin. Trois gardées telles quelles (1, la guerre de Justinien ; 5, Paulin ; 7, l'accusation d'hérésie), cinq reprises. Les « après » ci-dessus donnent le texte final.
+
+- **2, le titre du patriarche** : l'issue coupait l'argument de Grégoire en son milieu et répétait « le portent encore », dit des papes quelques lignes plus haut. Le paragraphe retrouve son texte d'origine, et la suite ouvre le suivant, à sa place dans le temps : « Constantinople garde le titre malgré Grégoire. »
+- **3, Job** : il demande des comptes à Dieu, et le texte disait « Dieu lui répond » sans dire quoi. La réponse tient en une phrase (Job 38-41), qui prépare aussi le cheval de guerre « que Dieu décrit » plus bas.
+- **4, la Bible de Vivarium** : phrase raccourcie. « Celle que décrit Cassiodore » supposait une description dont l'initiation ne parle jamais. On dit « la grande Bible de Cassiodore », comme la leçon 8 (« L'une de ses Bibles »).
+- **6, Whitby** : phrase raccourcie, et l'on sait maintenant où part l'évêque (Iona, déjà présentée).
+- **8, les deux derniers travaux de Bède** : la phrase ajoutée arrêtait le récit au moment où il se presse de finir. Trois mots suffisent, « aujourd'hui perdus », comme pour l'histoire des Goths de Cassiodore.
+
+Aucun autre fil réel trouvé en suivant les annonces et les questions du début à la fin. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Rien ne demande une décision d'Emmanuel.
