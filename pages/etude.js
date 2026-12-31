@@ -605,6 +605,34 @@
      se devine pas dessous (Emmanuel : « la barre ne doit pas être
      transparente, ni floue ou quoi que ce soit ») */
   const RETOUCHES_COURS='<style>.col{max-width:none!important}#barre{background:#0a0a0a!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.bnr-fil{display:none!important}#som .se.on{box-shadow:none!important}#som .se.sx .carre{display:none!important}.ouvl{box-shadow:none!important;padding-top:0!important}</style>';
+  /* ── LES EXERCICES, L'AUTOÉVALUATION ET LES MOTS CLÉS ──
+     Le texte des cadres d'exercice et d'autoévaluation est aligné aux deux
+     bords, comme celui de la leçon (Emmanuel).
+     Sur téléphone, les mots clés se serrent pour tenir à plusieurs sur une
+     ligne (Emmanuel : « certains sont à la ligne alors qu'ils pourraient
+     être à côté ») : cases un peu plus étroites, et, quand un autre ordre
+     prend moins de lignes, chaque mot comble la place qu'il peut. Leur
+     police a des lettres toutes de même largeur : la place de chaque mot se
+     calcule d'après son nombre de lettres, sans rien mesurer, et l'ordre est
+     posé avant que le mot soit peint. */
+  const EXERCICES_COURS='<style>.exo .qst,.exo .qst p,.exo .qst li,.js .js-t{text-align:justify!important;hyphens:auto!important;-webkit-hyphens:auto!important}'
+    +'@media(max-width:640px){.mots{gap:6px!important}.mots .mc{padding-left:7px!important;padding-right:7px!important;letter-spacing:.03em!important}}</style>'
+    +'<scr'+'ipt>'+String.raw`(function(){
+function range(m){var B=[].slice.call(m.querySelectorAll(':scope>.mc')),W=window.innerWidth>640?0:window.innerWidth-32;
+if(!W||B.length<3){B.forEach(function(b){b.style.order='';});return;}
+var L=B.map(function(b){return Math.min(W,b.textContent.length*(11*.6+11*.03)+15);});
+function remplit(o){var R=[];o.forEach(function(i){for(var k=0;k<R.length;k++)if(R[k].l+6+L[i]<=W){R[k].l+=6+L[i];R[k].i.push(i);return;}R.push({l:L[i],i:[i]});});return R;}
+var suite=B.map(function(_,i){return i;}),n=1,x=0;
+L.forEach(function(l){if(x&&x+6+l>W){n++;x=l;}else x+=(x?6:0)+l;});
+var R=remplit(suite),T=remplit(suite.slice().sort(function(a,b){return L[b]-L[a];}));if(T.length<R.length)R=T;
+if(R.length>=n){B.forEach(function(b){b.style.order='';});return;}
+R.sort(function(a,b){return Math.min.apply(null,a.i)-Math.min.apply(null,b.i);});
+var p=0;R.forEach(function(r){r.i.sort(function(a,b){return a-b;}).forEach(function(i){B[i].style.order=p++;});});}
+function tous(z){[].forEach.call(z.querySelectorAll('.mots'),range);}
+tous(document);
+new MutationObserver(function(l){l.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType!==1)return;if(n.classList.contains('mc')&&n.parentElement)range(n.parentElement);else tous(n);});});}).observe(document.body,{childList:true,subtree:true});
+var w=window.innerWidth;window.addEventListener('resize',function(){if(window.innerWidth!==w){w=window.innerWidth;tous(document);}});
+})();`+'</scr'+'ipt>';
   /* ── LE GESTE DU CHEVRON D'UNE BARRE DE COURS ──
      Une seule écriture pour les deux endroits où vit la barre d'un cours :
      dans le cadre du cours (son texte y est posé tel quel, voir
@@ -2067,7 +2095,7 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       { const k=doc.lastIndexOf('</body>'),t=texteTel('cours'); if(t)doc=k<0?doc+t:doc.slice(0,k)+t+doc.slice(k); }
       const k=doc.lastIndexOf('</body>');
       const dehors=DEFILE_PAGE?BARRE_DEHORS:'';
-      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+ARRIVEE_COURS+dehors:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+BARRE_COURS+SANS_CASCADE+ARRIVEE_COURS+dehors+doc.slice(k);
+      doc=k<0?doc+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+EXERCICES_COURS+BARRE_COURS+SANS_CASCADE+ARRIVEE_COURS+dehors:doc.slice(0,k)+SANS_PROGRESSION+SANS_TAILLE_COURS+CREME_COURS+RETOUCHES_COURS+EXERCICES_COURS+BARRE_COURS+SANS_CASCADE+ARRIVEE_COURS+dehors+doc.slice(k);
     }else if(o.genre==='diagramme'){
       /* le texte de lecture d'un diagramme (ses explications) a la taille
          de celui des cours, 20,5 px au même cran au lieu de 17,5 (Emmanuel :
@@ -2399,10 +2427,9 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      l'initiation, à sa dernière place, et le grand
      chevron, au bord droit, le dit ; dessous, « Approfondir » se déroule sur les cours qu'elle prépare (« cours » de
      sa paire, parcours/diagrammes.json). Un cours garde son numéro du
-     parcours, même quand il se range à côté d'un autre. Le thème qui n'a
-     qu'une initiation montre ses cours d'emblée ; celui qui en a plusieurs
-     les montre repliés, et ce qu'on a ouvert le reste quand on revient d'un
-     cours. La flèche « tout ouvrir ou tout replier » se tient dans la
+     parcours, même quand il se range à côté d'un autre. « Approfondir »
+     est replié à chaque arrivée sur la page, même quand le thème n'a qu'une
+     initiation. La flèche « tout ouvrir ou tout replier » se tient dans la
      bannière du titre, comme celle de l'accueil du parcours (Emmanuel :
      « que ça soit constant avec l'accueil du parcours »). Un cours que le
      catalogue ne range sous aucune initiation reste une carte, à la fin.
@@ -2418,12 +2445,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     return '<li><a href="#" data-l="'+esc(c[0])+'"><span class="et-choix-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-choix-x"><span class="et-choix-n">'+esc(c[1])+'</span>'+(c[2]?'<span class="et-choix-d">'+esc(c[2])+'</span>':'')+'</span></a></li>';
   }
   const idInit=f=>'in_'+f.replace(/\.html$/,'');
-  /* les cartes ouvertes de chaque thème, le temps de la visite */
-  const OUVERTES={};
   function corpsChoix(t,f){
-    const {G,reste}=groupesDe(t), O=OUVERTES[f]||(OUVERTES[f]=G.length===1?[0]:[]);
-    return G.map((g,k)=>'<section class="et-sec et-ini'+(O.indexOf(k)>=0?' on':'')+'"><a href="#" class="et-ini-h" data-ab="'+esc(g.p.abrege)+'"><span class="et-ini-x"><span class="et-ini-t">'+esc(g.p.titre)+'</span>'+(g.p.desc?'<span class="et-ini-d">'+esc(g.p.desc)+'</span>':'')+'</span><span class="et-ini-v" aria-hidden="true">›</span></a>'
-        +(g.c.length?'<button type="button" class="et-sec-h" aria-expanded="'+(O.indexOf(k)>=0)+'"><span class="et-ini-a">Approfondir</span><span class="et-sec-v">›</span></button>'
+    const {G,reste}=groupesDe(t);
+    return G.map(g=>'<section class="et-sec et-ini"><a href="#" class="et-ini-h" data-ab="'+esc(g.p.abrege)+'"><span class="et-ini-x"><span class="et-ini-t">'+esc(g.p.titre)+'</span>'+(g.p.desc?'<span class="et-ini-d">'+esc(g.p.desc)+'</span>':'')+'</span><span class="et-ini-v" aria-hidden="true">›</span></a>'
+        +(g.c.length?'<button type="button" class="et-sec-h" aria-expanded="false"><span class="et-ini-a">Approfondir</span><span class="et-sec-v">›</span></button>'
         +'<div class="et-sec-b"><div class="et-sec-bi"><ol class="et-choix-l">'+g.c.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol></div></div>':'')+'</section>').join('')
       +(reste.length?'<ol class="et-choix-l">'+reste.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol>':'');
   }
@@ -2436,6 +2461,10 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     const un=[...d.querySelectorAll('.et-sec')].some(x=>x.classList.contains('on'));
     b.classList.toggle('up',un);b.setAttribute('aria-label',un?'Tout replier':'Tout déplier');
   }
+  /* « Approfondir » est toujours replié à l'arrivée, et rien ne retient ce
+     qu'on a déplié (Emmanuel) : ni le retour depuis un cours, ni la page que
+     le navigateur garde telle quelle pour le bouton « précédent » */
+  window.addEventListener('pagehide',()=>document.querySelectorAll('.et-choix').forEach(d=>{d.querySelectorAll('.et-sec.on').forEach(x=>poseSection(x,false));majTout(d);}));
   function montreChoix(f){
     const t=THEMES_COURS[f];
     const o={id:'choix_'+f.replace(/\.html$/,''),genre:'choix',theme:f,titre:t.t};
@@ -2448,15 +2477,14 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       +corpsChoix(t,f)
       +'</div>';
     majTout(d);
-    const noteOuvertes=()=>{OUVERTES[f]=[...d.querySelectorAll('.et-sec')].map((x,k)=>x.classList.contains('on')?k:-1).filter(k=>k>=0);};
     d.addEventListener('keydown',ev=>{
       if((ev.key==='Enter'||ev.key===' ')&&ev.target.classList&&ev.target.classList.contains('et-glb')){ev.preventDefault();ev.target.click();}
     });
     d.addEventListener('click',ev=>{
       const tb=ev.target.closest&&ev.target.closest('.et-glb');
-      if(tb){ev.preventDefault();const S=[...d.querySelectorAll('.et-sec')],on=!S.some(x=>x.classList.contains('on'));S.forEach(x=>poseSection(x,on));majTout(d);noteOuvertes();return;}
+      if(tb){ev.preventDefault();const S=[...d.querySelectorAll('.et-sec')],on=!S.some(x=>x.classList.contains('on'));S.forEach(x=>poseSection(x,on));majTout(d);return;}
       const sh=ev.target.closest&&ev.target.closest('.et-sec-h');
-      if(sh){ev.preventDefault();const x=sh.closest('.et-sec');poseSection(x,!x.classList.contains('on'));majTout(d);noteOuvertes();return;}
+      if(sh){ev.preventDefault();const x=sh.closest('.et-sec');poseSection(x,!x.classList.contains('on'));majTout(d);return;}
       const ab=ev.target.closest&&ev.target.closest('a[data-ab]');
       if(ab){ev.preventDefault();ouvreAbrege(ab.getAttribute('data-ab'));return;}
       const a=ev.target.closest&&ev.target.closest('a[data-l]');

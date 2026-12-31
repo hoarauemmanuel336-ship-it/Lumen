@@ -142,7 +142,11 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 /* le titre et la description sont centrés sur la carte entière : une marge à gauche égale la
    place du chevron à droite */
 .et-ini-h::before{content:'';flex:none;width:20px;margin-left:-6px}
+/* la description, centrée, remplit la largeur du cadre avant de passer à la
+   ligne (Emmanuel : « ça doit quand même remplir les cadres »), sans laisser
+   un mot seul sur la dernière */
 .et-ini-t,.et-ini-d{text-align:center;text-wrap:balance}
+.et-ini-d{text-wrap:pretty}
 .et-ini-d{margin-top:6px;font-size:calc(17.5px*var(--lvz,1));line-height:1.4;color:var(--h-t2)}
 /* un titre garde sa taille, sauf quand la taille du texte grossit au point
    que sa description le rattraperait : il grandit alors avec elle */
@@ -159,11 +163,13 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
 .et-sec-bi .et-choix-l{margin:0 1px;padding:0 0 10px;gap:0}
 .et-ini{padding-bottom:1px}
 .et-sec-bi .et-choix-l li{margin:0 27px;border-top:.5px solid rgba(255,255,255,.12)}
-.et-sec-bi .et-choix-l a{align-items:baseline;gap:16px;margin:0 -27px;padding:12px 27px;background:none;box-shadow:none}
-.et-sec-bi .et-choix-x{gap:2px}
+.et-sec-bi .et-choix-l a{align-items:baseline;gap:4px 16px;margin:0 -27px;padding:12px 27px;background:none;box-shadow:none}
 .et-sec-bi .et-choix-l a:active{background:rgba(255,255,255,.12);box-shadow:none}
-/* les textes des cadres sont alignés aux deux bords (Emmanuel) */
-.et-ini .et-choix-d{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+/* la description d'un cours est centrée sur le cadre entier, sous son
+   numéro et son nom, et en remplit la largeur (Emmanuel) */
+.et-sec-bi .et-choix-l a{display:grid;grid-template-columns:auto minmax(0,1fr)}
+.et-sec-bi .et-choix-x{display:contents}
+.et-sec-bi .et-choix-d{grid-column:1/-1;text-align:center;text-wrap:pretty}
 @media (hover:hover) and (pointer:fine){
   .et-ini-h:hover .et-ini-t{color:var(--a)}
   .et-ini-h:hover .et-ini-v{color:#fff}
@@ -178,12 +184,19 @@ html body .et-choix{position:fixed;inset:0;z-index:200;background:#000;--a:var(-
   .et-glb{width:44px;height:44px;top:12px;right:12px}
   .et-glb svg{width:26px;height:26px}
   .et-glb~.et-choix-t{padding:0 52px}
-  .et-ini-h{gap:14px;padding:20px 17px 18px}
+  /* sur téléphone, la description passe sous le titre et son chevron, sur
+     toute la largeur du cadre */
+  .et-ini-h{display:grid;grid-template-columns:20px minmax(0,1fr) 20px;gap:6px 8px;padding:20px 17px 18px}
+  .et-ini-h::before{margin:0}
+  .et-ini-x{display:contents}
+  .et-ini-t{grid-area:1/2}
+  .et-ini-v{grid-area:1/3}
+  .et-ini-d{grid-area:2/1/3/4;margin:0}
   .et-ini-t{font-size:max(26px,calc(20.5px*var(--lvz,1)))}
   .et-ini-d{font-size:calc(16.5px*var(--lvz,1))}
   .et-sec-h{padding:15px 17px}
   .et-sec-bi .et-choix-l li{margin:0 17px}
-  .et-sec-bi .et-choix-l a{gap:12px;margin:0 -17px;padding:13px 17px}
+  .et-sec-bi .et-choix-l a{gap:4px 12px;margin:0 -17px;padding:13px 17px}
 }
 
 /* ── LA PAGE DES VUES D'UN THÈME ──
