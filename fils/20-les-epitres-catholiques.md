@@ -1,6 +1,6 @@
 # 20 · Les épîtres catholiques : les fils laissés ouverts
 
-Deux réels, cinq légers, tous réparés dans `20-les-epitres-catholiques.source.html`. Sources : cours 20 (`cours/20/*.txt`) et la Chérubin.
+Deux réels et quatre légers réparés (un cinquième léger retiré à la relecture) dans `20-les-epitres-catholiques.source.html`. Sources : cours 20 (`cours/20/*.txt`) et la Chérubin.
 
 ## Fils réels
 
@@ -19,7 +19,7 @@ Deux réels, cinq légers, tous réparés dans `20-les-epitres-catholiques.sourc
 - **Ce que le lecteur attend** : les savants posent deux questions, sur le beau grec et sur le retard des Églises. La réponse ne porte que sur le grec ; la leçon 19 explique le retard des billets de Jean, pas celui de Jacques.
 - **Gêne** : réelle.
 - **Avant** : « Et pourquoi les Églises ont-elles tant tardé à la citer ? D'autres répondent que l'on parlait aussi grec en Galilée, et qu'un chef d'Église pouvait se faire aider. Aucun de ces arguments ne tranche. »
-- **Après** : « Et pourquoi les Églises ont-elles tant tardé à la citer ? D'autres répondent que l'on parlait aussi grec en Galilée, et qu'un chef d'Église pouvait se faire aider. Quant au retard, la lettre s'adressait à des chrétiens d'origine juive, dont les communautés ont décliné après l'an 70 : elle a pu rester longtemps peu connue ailleurs. Aucun de ces arguments ne tranche. »
+- **Après** : « Et pourquoi les Églises ont-elles tant tardé à la citer ? D'autres répondent que l'on parlait aussi grec en Galilée, et qu'un chef d'Église pouvait se faire aider. Quant au retard, la lettre s'adressait à des chrétiens d'origine juive, dont les communautés ont ensuite décliné : elle a pu rester longtemps peu connue ailleurs. Aucun de ces arguments ne tranche. »
 - **Source** : cours 20/02, lignes 170 et 221.
 
 ## Fils légers réparés
@@ -29,7 +29,7 @@ Deux réels, cinq légers, tous réparés dans `20-les-epitres-catholiques.sourc
 - **Ce que le lecteur attend** : Job perd ses troupeaux et ses dix enfants ; Dieu lui rend « le double de ce qu'il possédait ». Et les enfants ?
 - **Gêne** : légère.
 - **Avant** : « Mais il ne le renie pas, et Dieu, à la fin, lui rend le double de ce qu'il possédait. »
-- **Après** : « Mais il ne le renie pas, et Dieu, à la fin, lui rend le double de ce qu'il possédait ; dix enfants lui naissent encore. »
+- **Après** : réparation retirée à la relecture, le texte d'origine reste.
 - **Source** : Chérubin, Job 1:2 et 42:10-13.
 
 ### 4. Les trois autres livres que Luther met à part
@@ -44,8 +44,8 @@ Deux réels, cinq légers, tous réparés dans `20-les-epitres-catholiques.sourc
 - **Où** : leçon 11, « La tente que l'on replie ».
 - **Ce que le lecteur attend** : Pierre dit que Jésus lui a fait savoir sa mort prochaine. Quand, et comment ? La scène du bord du lac a été racontée à la leçon 8, sans cette annonce.
 - **Gêne** : légère.
-- **Avant** : rien entre le verset (« […] vous rappeler ces choses. ») et « La Bible connaît ces discours de départ ».
-- **Après** : « Jésus le lui avait annoncé au bord du lac, le matin où il lui confia ses brebis : un jour, un autre le conduirait là où il ne voudrait pas aller. »
+- **Avant** : « Il parle de sa mort sans trembler. Son corps est une tente, où l'on habite quelque temps et que l'on replie pour partir : »
+- **Après** : « Il parle de sa mort sans trembler. Jésus la lui avait annoncée au bord du lac, le matin où il lui confia ses brebis : quand il serait vieux, un autre le conduirait là où il ne voudrait pas aller. Son corps est une tente, où l'on habite quelque temps et que l'on replie pour partir : »
 - **Source** : cours 20/03, lignes 135 et 1058 ; Chérubin, Jean 21:18-19.
 
 ### 6. La révolte de Coré
@@ -53,7 +53,7 @@ Deux réels, cinq légers, tous réparés dans `20-les-epitres-catholiques.sourc
 - **Ce que le lecteur attend** : Coré soulève deux cent cinquante hommes contre Moïse. Et alors ? Jude le cite précisément parce que la révolte finit mal (« ils ont péri dans la révolte de Coré »).
 - **Gêne** : légère.
 - **Avant** : « Au désert, il souleva deux cent cinquante hommes contre Moïse, sous prétexte que tous se valaient et que personne n'avait à les conduire. C'est l'homme qui refuse toute autorité, même quand elle vient de Dieu. »
-- **Après** : « Au désert, il souleva deux cent cinquante hommes contre Moïse, sous prétexte que tous se valaient et que personne n'avait à les conduire, et la terre s'ouvrit sous lui. C'est l'homme qui refuse toute autorité, même quand elle vient de Dieu. »
+- **Après** : « Au désert, il souleva deux cent cinquante hommes contre Moïse, sous prétexte que tous se valaient et que personne n'avait à les conduire. La terre s'ouvrit et l'engloutit. Coré est l'homme qui refuse toute autorité, même quand elle vient de Dieu. »
 - **Source** : cours 20/05, lignes 360 et 405 ; Chérubin, Nombres 16:31-33.
 
 ### 7. Pourquoi se disputer le corps de Moïse
@@ -68,5 +68,19 @@ Deux réels, cinq légers, tous réparés dans `20-les-epitres-catholiques.sourc
 - **Leçon 9, « La ligne à recopier »** : Pierre dit à Jésus que sa mort n'arrivera pas, et la réponse de Jésus n'est pas donnée. L'exemple a rempli son rôle, montrer que Pierre avait d'abord refusé la croix.
 - **Leçon 13, « Une lettre à la place d'une autre »** : on ne sait pas si Jude a écrit plus tard la lettre qu'il projetait. Le cours n'en dit rien.
 - **Leçon 14** : on ne dit pas ce que devinrent les partants. La leçon porte sur ceux qui restent, et le cours ne raconte pas la suite du groupe.
+
+Aucune décision à demander à Emmanuel.
+
+## Relecture
+Initiation relue en entier, chaque ajout contrôlé dans sa source. Les « avant / après » ci-dessus sont à jour.
+
+- **Fil 3, Job** : ajout retiré. L'exemple montrait que l'on peut crier vers Dieu sans le renier, et il l'a fait ; « dix enfants lui naissent encore » faisait naître une question de plus, celle des enfants morts.
+- **Fil 5, la mort de Pierre** : l'annonce du bord du lac passe avant le verset. Placée après, elle coupait le verset de « ces discours de départ ». « Un jour » devient « quand il serait vieux », comme dans Jean 21:18, ce qui dit pourquoi Pierre sait l'heure proche.
+- **Fil 6, Coré** : la suite était accrochée à une phrase déjà longue et restait énigmatique. Elle tient maintenant en une phrase, et l'encadré « où mène un tel chemin » s'appuie dessus. Source : Nombres 16:32 et 26:10.
+- **Fil 2, le retard de la lettre de Jacques** : « après l'an 70 » retiré, car la date faisait attendre un événement que le texte ne raconte pas.
+- **Fils 1, 4 et 7** : gardés tels quels, justes et courts.
+- **Fils oubliés** : aucun. Les légers laissés le restent, pour les raisons données.
+- **Accord** : le corrigé de la leçon 1 suit le texte ; les autres exercices, l'essentiel et les mots clés n'ont pas à changer.
+- Humaniser passée sur les phrases ajoutées ; vérification et assemblage passés.
 
 Aucune décision à demander à Emmanuel.
