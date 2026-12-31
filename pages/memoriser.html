@@ -1233,7 +1233,7 @@ const GROUPE_DE=id=>{const l=levelOf(id);return l==='a'?'j':l;};
    la répétition : il faudrait que l'algorithme se concentre sur des rouges
    et mette d'autres rouges en attente. »
    Le rouge ne tourne donc pas sur TOUS ses versets, mais sur une fenêtre de
-   FENETRE_ROUGE versets. Les autres attendent. Une place se libère quand un
+   FENETRE_ROUGE versets au plus. Les autres attendent. Une place se libère quand un
    verset de la fenêtre quitte le rouge (pastille jaune ou verte) : le rouge
    suivant entre aussitôt. Pour entrer, les rouges déjà travaillés passent
    avant les neufs, le plus récemment vu d'abord, pour reprendre d'une séance
@@ -1241,18 +1241,34 @@ const GROUPE_DE=id=>{const l=levelOf(id);return l==='a'?'j':l;};
    hasard parmi tous ceux de la série, un thème lancé seul compris (Emmanuel) :
    dans l'ordre de la liste, les derniers thèmes attendraient très longtemps et
    une mémoire réinitialisée ramènerait toujours les mêmes versets. Un verset posé rouge pendant la séance rejoint la
-   fenêtre sur-le-champ, même pleine : il doit revenir. */
-const FENETRE_ROUGE=5;
-function fenetreRouge(items,grpDe){
+   fenêtre sur-le-champ, même pleine : il doit revenir, et le plus ancien de la
+   fenêtre lui laisse sa place et attend.
+   La fenêtre se réduit quand les verts sont peu nombreux : moins de rouges à
+   la fois, donc chacun revient plus souvent, et le vert peut garder son
+   alternance sans passer devant eux ni prendre de places aux jaunes
+   (Emmanuel : « règle ça »). Elle garde la plus grande taille qui donne au
+   vert le plus de places, sans descendre sous deux. */
+const FENETRE_ROUGE=5, FENETRE_MIN=2;
+function tailleFenetre(nj,nr,nv){
+  if(!nv||!nj)return FENETRE_ROUGE;
+  let taille=FENETRE_ROUGE, mieux=0;
+  for(let n=FENETRE_ROUGE;n>=FENETRE_MIN;n--){
+    const v=partsTirage(nj,Math.min(n,nr),nv).v;
+    if(v>mieux+1e-9){ mieux=v; taille=n; }
+  }
+  return taille;
+}
+function fenetreRouge(items,grpDe,taille){
   const rouges={}; items.forEach(i=>{if(grpDe(i)==='r')rouges[i.id]=1;});
   S.fenR=(S.fenR||[]).filter(id=>rouges[id]);
-  if(S.fenR.length<FENETRE_ROUGE){
+  if(S.fenR.length>taille)S.fenR=S.fenR.slice(-taille);
+  if(S.fenR.length<taille){
     const dedans={}; S.fenR.forEach(id=>dedans[id]=1);
     const vus=[], neufs=[];
     items.forEach(i=>{ if(!rouges[i.id]||dedans[i.id])return; (enJeu(i.id)?vus:neufs).push(i.id); });
     vus.sort((a,b)=>(vuLe(b)-vuLe(a))||(vuesOf(b)-vuesOf(a)));
     for(let n=neufs.length-1;n>0;n--){const h=0|Math.random()*(n+1);[neufs[n],neufs[h]]=[neufs[h],neufs[n]];}
-    vus.concat(neufs).slice(0,FENETRE_ROUGE-S.fenR.length).forEach(id=>S.fenR.push(id));
+    vus.concat(neufs).slice(0,taille-S.fenR.length).forEach(id=>S.fenR.push(id));
   }
   const fen={}; S.fenR.forEach(id=>fen[id]=1);
   return fen;
@@ -1277,8 +1293,9 @@ function nextItem(){
   const items=allItems(); if(!items.length)return null;
   let pool=items.filter(i=>i.id!==S.lastId); if(!pool.length)pool=items;
   const grpDe=i=>(S.grp&&S.grp[i.id])||(enJeu(i.id)?GROUPE_DE(i.id):'r');
-  const fen=fenetreRouge(items,grpDe);
-  const nb={j:0,r:0,v:0}; items.forEach(i=>{const x=grpDe(i); if(x!=='r'||fen[i.id])nb[x]++;});
+  const nb={j:0,r:0,v:0}; items.forEach(i=>nb[grpDe(i)]++);
+  const fen=fenetreRouge(items,grpDe,tailleFenetre(nb.j,nb.r,nb.v));
+  nb.r=Object.keys(fen).length;
   const parts=partsTirage(nb.j,nb.r,nb.v);
   const ecart={}; ['j','r','v'].forEach(x=>ecart[x]=ecartDe(nb[x],parts[x]));
   const espaces=pool.filter(i=>!tropRecent(i.id,ecart[grpDe(i)])); if(espaces.length)pool=espaces;
