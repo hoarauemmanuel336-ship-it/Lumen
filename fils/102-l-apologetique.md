@@ -11,7 +11,7 @@ Dix fils réels et deux légers, tous réparés dans `102-l-apologetique.source.
 - **Avant** :
   > Les deux hommes se précipitent dans la foule. Ils crient qu'ils ne sont que des hommes, et qu'il faut quitter ces idoles, c'est-à-dire ces statues que l'on adore, pour se tourner vers le Dieu vivant qui a fait le ciel et la terre. Citer les prophètes ne servirait à rien ici. Paul parle donc de ce que tout paysan connaît, et il y montre la main de Dieu : {Actes 14:17|du ciel, il vous donne les pluies et les saisons fécondes, il vous comble de nourriture et remplit vos cœurs de joie.}
 - **Après** :
-  > Les deux hommes se précipitent dans la foule. Ils crient qu'ils ne sont que des hommes, et qu'il faut quitter ces idoles, c'est-à-dire ces statues que l'on adore, pour se tourner vers le Dieu vivant qui a fait le ciel et la terre. Citer les prophètes ne servirait à rien ici. Paul parle donc de ce que tout paysan connaît, et il y montre la main de Dieu : {Actes 14:17|du ciel, il vous donne les pluies et les saisons fécondes, il vous comble de nourriture et remplit vos cœurs de joie.} La foule renonce au sacrifice, mais à grand-peine.
+  > Les deux hommes se précipitent dans la foule. Ils crient qu'ils ne sont que des hommes, et qu'il faut quitter ces idoles, c'est-à-dire ces statues que l'on adore, pour se tourner vers le Dieu vivant qui a fait le ciel et la terre. Citer les prophètes ne servirait à rien ici. Paul parle donc de ce que tout paysan connaît, et il y montre la main de Dieu : {Actes 14:17|du ciel, il vous donne les pluies et les saisons fécondes, il vous comble de nourriture et remplit vos cœurs de joie.} Les deux hommes obtiennent à grand-peine que la foule renonce au sacrifice.
 - **Source** : Actes 14:18.
 
 ### 2. Job, à la fin
@@ -127,7 +127,7 @@ Dix fils réels et deux légers, tous réparés dans `102-l-apologetique.source.
 - **Avant** :
   > Jésus lui-même a-t-il su ce qui l'attendait ? D'après les Évangiles, il l'a annoncé plusieurs fois à ses disciples : {Marc 8:31|Il commença à leur enseigner qu’il fallait que le Fils de l’homme souffre beaucoup, qu’il soit rejeté par les anciens, les grands prêtres et les scribes, qu’il soit mis à mort et que, trois jours après, il ressuscite.} « Le Fils de l'homme » est le nom qu'il se donne souvent. Pierre, qui l'entend, proteste : cela ne doit pas arriver.
 - **Après** :
-  > Jésus lui-même a-t-il su ce qui l'attendait ? D'après les Évangiles, il l'a annoncé plusieurs fois à ses disciples : {Marc 8:31|Il commença à leur enseigner qu’il fallait que le Fils de l’homme souffre beaucoup, qu’il soit rejeté par les anciens, les grands prêtres et les scribes, qu’il soit mis à mort et que, trois jours après, il ressuscite.} « Le Fils de l'homme » est le nom qu'il se donne souvent. Pierre, qui l'entend, proteste : cela ne doit pas arriver. Jésus le reprend durement : il pense comme les hommes, et non comme Dieu.
+  > Jésus lui-même a-t-il su ce qui l'attendait ? D'après les Évangiles, il l'a annoncé plusieurs fois à ses disciples : {Marc 8:31|Il commença à leur enseigner qu’il fallait que le Fils de l’homme souffre beaucoup, qu’il soit rejeté par les anciens, les grands prêtres et les scribes, qu’il soit mis à mort et que, trois jours après, il ressuscite.} « Le Fils de l'homme » est le nom qu'il se donne souvent. Pierre, qui l'entend, proteste : cela ne doit pas arriver. Jésus le reprend durement : Pierre pense comme les hommes, et non comme Dieu.
 - **Source** : Marc 8:32-33.
 
 ## Fils légers laissés
