@@ -11,11 +11,11 @@ Un réel, six légers, tous réparés. Sources : cours 50 (`cours/50/*.txt`) et 
 - **Avant** (ligne 264) :
   > Chaque auteur choisit aussi ce qu'il raconte. Jean ne nomme que Marie Madeleine, parce qu'il va raconter sa rencontre avec Jésus. Il ne dit pas qu'elle était seule, et vous l'avez entendue parler : « nous ne savons pas où on l'a mis ». Ce « nous » laisse penser que d'autres étaient avec elle.
 - **Après** (ligne 264) :
-  > Chaque auteur choisit aussi ce qu'il raconte. Matthieu, le seul à parler de la garde, est aussi le seul à dire ce qu'elle devient : un ange descend rouler la pierre, et les soldats, saisis de peur, restent comme morts. Jean ne nomme que Marie Madeleine, parce qu'il va raconter sa rencontre avec Jésus. Il ne dit pas qu'elle était seule, et vous l'avez entendue parler : « nous ne savons pas où on l'a mis ». Ce « nous » laisse penser que d'autres étaient avec elle.
+  > Chaque auteur choisit aussi ce qu'il raconte. Matthieu, seul à parler de la garde, raconte qu'un ange descend rouler la pierre, et que les soldats, saisis de peur, restent comme morts. Jean ne nomme que Marie Madeleine, parce qu'il va raconter sa rencontre avec Jésus. Il ne dit pas qu'elle était seule, et vous l'avez entendue parler : « nous ne savons pas où on l'a mis ». Ce « nous » laisse penser que d'autres étaient avec elle.
 - **Avant** (ligne 572) :
   > L'idée est très ancienne. Matthieu raconte que l'on paya les soldats de garde pour la répandre : ils devaient dire que les disciples étaient venus de nuit, pendant qu'ils dormaient. Or cette accusation reconnaît quelque chose. On ne cherche pas qui a pris un corps quand le corps est toujours là. Les adversaires des Apôtres admettaient donc que le tombeau était vide.
 - **Après** (ligne 572) :
-  > L'idée est très ancienne. Matthieu raconte que des soldats de la garde allèrent rapporter aux chefs religieux ce qui s'était passé au tombeau, et qu'on les paya pour parler de vol : ils devaient dire que les disciples étaient venus de nuit, pendant qu'ils dormaient. Or cette accusation reconnaît quelque chose. On ne cherche pas qui a pris un corps quand le corps est toujours là. Les adversaires des Apôtres admettaient donc que le tombeau était vide.
+  > L'idée est très ancienne. Matthieu raconte que des soldats de la garde allèrent tout rapporter aux chefs religieux, et qu'on les paya pour parler de vol : ils devaient dire que les disciples étaient venus de nuit, pendant qu'ils dormaient. Or cette accusation reconnaît quelque chose. On ne cherche pas qui a pris un corps quand le corps est toujours là. Les adversaires des Apôtres admettaient donc que le tombeau était vide.
 - **Source** : Matthieu 28:2-4 et 28:11-15 ; cours 50/01, lignes 443 à 446.
 
 ## Fils légers, réparés
@@ -27,7 +27,7 @@ Un réel, six légers, tous réparés. Sources : cours 50 (`cours/50/*.txt`) et 
 - **Avant** (ligne 966) :
   > La nuit vient. Le Seigneur épargne les maisons marquées et fait sortir son peuple. Quand l'armée du roi le poursuit, la mer s'ouvre devant lui, et il la traverse à pied sec. Ceux qui étaient esclaves la veille sont libres sur l'autre rive.
 - **Après** (ligne 966) :
-  > La nuit vient. Le Seigneur épargne les maisons marquées et fait sortir son peuple. Quand l'armée du roi le poursuit, la mer s'ouvre devant lui, et il la traverse à pied sec ; puis les eaux reviennent sur ses poursuivants. Ceux qui étaient esclaves la veille sont libres sur l'autre rive.
+  > La nuit vient. Le Seigneur épargne les maisons marquées et fait sortir son peuple. Quand l'armée du roi le poursuit, la mer s'ouvre devant lui, et il la traverse à pied sec ; puis les eaux se referment sur ses poursuivants. Ceux qui étaient esclaves la veille sont libres sur l'autre rive.
 - **Source** : Exode 14:26-28.
 
 ### 3. Pierre, qui avait promis de donner sa vie
@@ -57,7 +57,7 @@ Un réel, six légers, tous réparés. Sources : cours 50 (`cours/50/*.txt`) et 
 - **Avant** (ligne 333) :
   > L'après-midi du même jour, deux disciples quittent Jérusalem pour le village d'Emmaüs, à deux ou trois heures de marche. L'un s'appelle Cléophas. Ils parlent de ce qui vient d'arriver. Un voyageur les rejoint et leur demande de quoi ils discutent. {Luc 24:17|Ils s'arrêtèrent, l'air sombre.}
 - **Après** (ligne 333) :
-  > L'après-midi du même jour, deux disciples quittent Jérusalem pour le village d'Emmaüs, à deux ou trois heures de marche. L'un s'appelle Cléophas ; saint Luc ne nomme pas l'autre. Ils parlent de ce qui vient d'arriver. Un voyageur les rejoint et leur demande de quoi ils discutent. {Luc 24:17|Ils s'arrêtèrent, l'air sombre.}
+  > L'après-midi du même jour, deux disciples, dont l'un s'appelle Cléophas, quittent Jérusalem pour le village d'Emmaüs, à deux ou trois heures de marche. Ils parlent de ce qui vient d'arriver. Un voyageur les rejoint et leur demande de quoi ils discutent. {Luc 24:17|Ils s'arrêtèrent, l'air sombre.}
 - **Source** : Luc 24:18 ; cours 50/04, ligne 369 (Luc ne nomme que l'un des deux).
 
 ### 6. Les deux anges « vus ensuite »
@@ -67,7 +67,7 @@ Un réel, six légers, tous réparés. Sources : cours 50 (`cours/50/*.txt`) et 
 - **Avant** (ligne 322) :
   > Pierre et l'autre disciple sont repartis. Marie Madeleine, elle, reste près du tombeau et pleure. Elle ne cherche pas un vivant. Elle cherche un corps, que quelqu'un a déplacé, et elle voudrait seulement qu'on le lui rende.
 - **Après** (ligne 322) :
-  > Pierre et l'autre disciple sont repartis. Marie Madeleine, elle, reste près du tombeau et pleure. Même quand deux anges lui parlent, elle ne cherche pas un vivant. Elle cherche un corps, que quelqu'un a déplacé, et elle voudrait seulement qu'on le lui rende.
+  > Pierre et l'autre disciple sont repartis. Marie Madeleine, elle, reste près du tombeau et pleure, même quand deux anges lui demandent pourquoi. Elle ne cherche pas un vivant. Elle cherche un corps, que quelqu'un a déplacé, et elle voudrait seulement qu'on le lui rende.
 - **Source** : Jean 20:11-13 ; cours 50/04, lignes 132 et 180.
 
 ### 7. De la Galilée au mont des Oliviers
@@ -89,3 +89,19 @@ Un réel, six légers, tous réparés. Sources : cours 50 (`cours/50/*.txt`) et 
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les sept réparations sont contrôlées dans la Chérubin (Matthieu 27:3-5 et 28:2-15, Jean 13:37 et 20:11-13, Luc 24:18, Actes 1:4-12, Exode 14:26-28) et dans le cours 50 (03, ligne 432 ; 04, lignes 685 et 716) : tout ce qu'elles disent s'y trouve. Les « avant / après » ci-dessus donnent le texte relu. Cinq phrases sont reprises :
+
+- **La garde, leçon 4** : « le seul à parler de la garde, est aussi le seul à dire ce qu'elle devient » disait deux fois la même chose. La phrase va droit au fait.
+- **La garde, leçon 8** : raccourcie, « tout rapporter » suffit puisque la leçon 4 a raconté la scène.
+- **Les deux anges, leçon 5** : l'ajout affaiblissait « Elle ne cherche pas un vivant. Elle cherche un corps ». Les anges passent dans la phrase d'avant, et ces deux phrases retrouvent leur forme d'origine.
+- **Cléophas, leçon 5** : dire que Luc ne nomme pas l'autre attirait l'attention sur un manque sans importance. « dont l'un s'appelle Cléophas » ne fait plus attendre le second nom.
+- **L'armée du roi, leçon 13** : « se referment », qui répond à « la mer s'ouvre ».
+
+Gardées telles quelles : Pierre mis à mort à Rome (l'exemple sert l'argument, et la phrase forte ferme toujours le paragraphe), Judas, le retour à Jérusalem.
+
+Initiation entière parcourue par ses annonces et ses questions : aucun fil réel oublié. Un fil léger laissé : ce que répond la foule au discours de Pierre à la Pentecôte (leçons 14 et 15) ; ces passages parlent du changement de Pierre, puis du titre de Seigneur, et n'attendent pas de suite. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+Décision d'Emmanuel : aucune.
