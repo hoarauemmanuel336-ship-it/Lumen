@@ -73,3 +73,7 @@ Initiation relue en entier, sources ouvertes (cours 19/10, 89/01, 89/05 ; 1 Rois
 5. **Job** : « et il relève Job » retiré, trop vague pour le lecteur, qui se demanderait comment. « Dieu leur donne tort » reste : c'est le jugement du livre sur leurs explications (Job 42:7), et la leçon s'appuie dessus.
 
 Fils oubliés : aucun. Exercices, essentiel et mots clés s'accordent avec le texte. Décision d'Emmanuel : aucune.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 0 phrase retouchée.

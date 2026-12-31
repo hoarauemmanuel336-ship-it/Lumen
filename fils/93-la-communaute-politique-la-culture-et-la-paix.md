@@ -64,3 +64,10 @@ Aucune.
 - **5, l'ONU après le Rwanda** : raccourci en une phrase, sans reproche ajouté ; la réduction du nombre des soldats est déjà dite plus haut dans la même partie.
 - **Vérité** : versets contrôlés dans la Chérubin (1 Samuel 8:3-5 et 12:2-4, 1 Rois 21:27-29, Jérémie 29:5-10), naissance du principe et discours de 2008 dans `cours/93/11.txt`.
 - **Ensemble** : l'initiation relue en entier en suivant ses annonces et ses questions ; aucun autre fil réel. Les fils légers laissés le restent. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé, sans changement.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 1 phrase retouchée.
+
+- **Avant** : en a donné l'image. Ses fils se faisaient payer leurs jugements. Lui, devenu vieux, au moment de se retirer, se tient devant tout le peuple
+- **Après** : en a donné l'image, alors que ses propres fils se faisaient payer leurs jugements. Devenu vieux, au moment de se retirer, il se tient devant tout le peuple

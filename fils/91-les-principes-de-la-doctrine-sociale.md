@@ -83,3 +83,13 @@ Les cinq réparations tiennent et restent. Chaque fait a été contrôlé, sourc
 - **Leçon 14** : « de la région » retiré, le mot venait déjà deux fois dans l'exemple.
 
 Relecture entière en suivant les seules annonces et questions : chaque question d'ouverture reçoit sa réponse dans sa leçon, et aucun autre fil réel n'est resté ouvert. Les quatre fils légers laissés le sont à raison. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé ; la muraille achevée s'accorde aussi avec son rappel de la leçon 13. Aucune décision à demander à Emmanuel.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 2 phrases retouchées.
+
+- **Avant** : Personne ne pouvait la bâtir seul, et un seul trou laissait toute la ville exposée.
+- **Après** : Personne n'aurait pu la bâtir seul, et un seul trou aurait laissé toute la ville exposée.
+
+- **Avant** : Aux uns, il ouvre le Royaume : ils lui ont donné à manger, leur dit-il, quand il avait faim, ils l'ont vêtu, visité quand il était malade ou en prison.
+- **Après** : Il ouvre le Royaume aux uns, en leur disant qu'ils lui ont donné à manger quand il avait faim, qu'ils l'ont vêtu, visité quand il était malade ou en prison.

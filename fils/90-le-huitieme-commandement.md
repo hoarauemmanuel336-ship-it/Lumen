@@ -132,3 +132,7 @@ Les dix fils tiennent, et chaque ajout a été contrôlé dans sa source (cours 
 - **4, 5, 8 et 9** : gardés tels quels.
 
 Initiation reparcourue en entier par ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé. Rien à décider.
+
+## Humaniser
+
+Changements passés (depuis 6628505) : 0 phrase retouchée.
