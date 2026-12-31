@@ -11,7 +11,7 @@ Sept fils réparés : quatre réels, trois légers. Aucune leçon ne change de l
 - **Avant** (ligne 589) :
   > <p>Jérôme aurait donc pu dire « trois hypostases » sans rien renier, à condition de savoir que ses visiteurs disaient ainsi « trois personnes ». La règle vaut toujours, et bien au-delà de la Trinité : avant de juger la foi d'un autre, on lui demande ce qu'il met sous ses mots.</p>
 - **Après** :
-  > <p>Pour Jérôme, cet accord venait trop tard. Le pape ne lui avait pas répondu tout de suite, et ses voisins l'avaient tant harcelé qu'il avait quitté le désert vers 377. Il aurait pourtant pu dire « trois hypostases » sans rien renier, à condition de savoir que ses visiteurs disaient ainsi « trois personnes ». La règle vaut toujours, et bien au-delà de la Trinité : avant de juger la foi d'un autre, on lui demande ce qu'il met sous ses mots.</p>
+  > <p>Pour Jérôme, cet accord venait trop tard. La réponse du pape tardait, et ses voisins l'avaient tant harcelé qu'il avait quitté le désert, vers 377. Il aurait pourtant pu dire « trois hypostases » sans rien renier, à condition de savoir que ses visiteurs disaient ainsi « trois personnes ». La règle vaut toujours, et bien au-delà de la Trinité : avant de juger la foi d'un autre, on lui demande ce qu'il met sous ses mots.</p>
 - **Source** : cours 25/03, ligne 158 (« Damase ne répond pas tout de suite, et les tracasseries des moines voisins finissent par chasser Jérôme du désert, vers 377 »).
 
 ### 2. Les deux camps d'Antioche
@@ -21,7 +21,7 @@ Sept fils réparés : quatre réels, trois légers. Aucune leçon ne change de l
 - **Avant** (ligne 576) :
   > <p>Les deux camps croyaient donc la même chose. L'assemblée accepte les deux langages, à des conditions précises. Chacun doit confesser la foi de Nicée. Il doit reconnaître que l'Esprit Saint n'est pas une créature. Il doit enfin condamner Arius et Sabellius, si bien que chaque parti rejette l'erreur dont on le soupçonnait.</p>
 - **Après** :
-  > <p>Les deux camps croyaient donc la même chose. L'assemblée accepte les deux langages, à des conditions précises. Chacun doit confesser la foi de Nicée. Il doit reconnaître que l'Esprit Saint n'est pas une créature. Il doit enfin condamner Arius et Sabellius, si bien que chaque parti rejette l'erreur dont on le soupçonnait. À Antioche même, la paix ne vient pas : avant que cette réponse n'y arrive, on a ordonné un évêque pour l'un des deux camps, alors que l'autre avait déjà le sien, et la division dure encore des dizaines d'années. Mais l'assemblée avait montré comment s'y prendre.</p>
+  > <p>Les deux camps croyaient donc la même chose. L'assemblée accepte les deux langages, à des conditions précises. Chacun doit confesser la foi de Nicée. Il doit reconnaître que l'Esprit Saint n'est pas une créature. Il doit enfin condamner Arius et Sabellius, si bien que chaque parti rejette l'erreur dont on le soupçonnait. À Antioche même, la paix ne vient pas : quand la réponse arrive, on vient d'ordonner un évêque pour l'un des deux camps, alors que l'autre avait déjà le sien, et la division dure encore des dizaines d'années. Mais l'assemblée avait montré comment s'y prendre.</p>
 - **Avant** (ligne 580) :
   > <p>Permettre deux langages apaise une querelle. Il restait à choisir une façon claire de parler. C'est l'œuvre de saint Basile, évêque de Césarée, au centre de l'actuelle Turquie, à ne pas confondre avec Basile d'Ancyre. Vers 375, il propose une règle pour le grec. <i>Ousia</i>, l'essence, dira ce qui est commun aux trois. Hypostase dira ce qui est propre à chacun. On aura donc : une seule essence, trois hypostases.</p>
 - **Après** :
@@ -35,7 +35,7 @@ Sept fils réparés : quatre réels, trois légers. Aucune leçon ne change de l
 - **Avant** (ligne 407) :
   > <p>La cour y a sa part. Constantin tenait à l'unité de l'Empire plus qu'à l'exactitude de la foi. Il s'est laissé gagner par les amis d'Arius, et il est baptisé sur son lit de mort, en 337, par l'un d'eux. Son fils Constance favorise ouvertement les adversaires de Nicée.</p>
 - **Après** :
-  > <p>La cour y a sa part. Constantin tenait à l'unité de l'Empire plus qu'à l'exactitude de la foi. Il s'est laissé gagner par les amis d'Arius. Arius meurt en 336, au moment où l'empereur voulait le faire rentrer dans la communion de l'Église. L'année suivante, c'est un ami d'Arius qui baptise Constantin sur son lit de mort. Son fils Constance favorise ouvertement les adversaires de Nicée.</p>
+  > <p>La cour y a sa part. Constantin tenait à l'unité de l'Empire plus qu'à l'exactitude de la foi. Il s'est laissé gagner par les amis d'Arius, et il voulait faire rentrer Arius lui-même dans la communion de l'Église quand celui-ci est mort, en 336. L'année suivante, l'un de ces amis baptise l'empereur sur son lit de mort. Son fils Constance favorise ouvertement les adversaires de Nicée.</p>
 - **Source** : cours 36/08, ligne 829 ; cours 27/07, ligne 934 (« Arius doit être reçu solennellement dans la communion […] en 336 ; il meurt subitement la veille »).
 
 ### 4. L'aide que l'empereur vient chercher
@@ -67,7 +67,7 @@ Sept fils réparés : quatre réels, trois légers. Aucune leçon ne change de l
 - **Avant** (ligne 727) :
   > <p>Joachim meurt en 1202, après avoir soumis tous ses écrits au jugement de Rome. En 1215, le quatrième concile du Latran, réuni à Rome, examine la question. Il donne raison à Pierre Lombard et refuse cette unité « collective ». Un peuple rassemble des êtres qui ont chacun leur vie : supprimez l'accord, il reste des hommes séparés. Un Dieu qui ne serait un que de cette manière serait, en réalité, trois.</p>
 - **Après** :
-  > <p>Joachim meurt en 1202, après avoir soumis tous ses écrits au jugement de Rome. En 1215, le quatrième concile du Latran, réuni à Rome, examine la question. Il ménage la personne de Joachim, qui s'en était remis d'avance à ce jugement, mais il donne raison à Pierre Lombard et refuse cette unité « collective ». Un peuple rassemble des êtres qui ont chacun leur vie : supprimez l'accord, il reste des hommes séparés. Un Dieu qui ne serait un que de cette manière serait, en réalité, trois.</p>
+  > <p>Joachim meurt en 1202, après avoir soumis tous ses écrits au jugement de Rome. En 1215, le quatrième concile du Latran, réuni à Rome, examine la question. Il ménage la personne de Joachim, mais il donne raison à Pierre Lombard et refuse cette unité « collective ». Un peuple rassemble des êtres qui ont chacun leur vie : supprimez l'accord, il reste des hommes séparés. Un Dieu qui ne serait un que de cette manière serait, en réalité, trois.</p>
 - **Source** : cours 36/01, « Le jugement sur Joachim » (« Le concile condamne la doctrine du traité, mais il ménage la personne de Joachim ») ; cours 36/08, ligne 1528.
 
 ### 7. Photius accuse
@@ -77,8 +77,8 @@ Sept fils réparés : quatre réels, trois légers. Aucune leçon ne change de l
 - **Avant** (ligne 942) :
   > <p>En 867, Photius, le patriarche de Constantinople, c'est-à-dire l'évêque de la capitale et le premier de cet Orient, apprend que des missionnaires latins enseignent leur Credo en Bulgarie. Photius est l'un des hommes les plus savants de son siècle. Il écrit que l'ajout est une hérésie, et il soutiendra que l'Esprit procède « du Père seul ».</p>
 - **Après** :
-  > <p>En 867, Photius, le patriarche de Constantinople, c'est-à-dire l'évêque de la capitale et le premier de cet Orient, apprend que des missionnaires latins enseignent leur Credo en Bulgarie. Photius est l'un des hommes les plus savants de son siècle. Il écrit que l'ajout est une hérésie. Il se réconciliera plus tard avec le pape, mais il soutiendra jusqu'à la fin de sa vie que l'Esprit procède « du Père seul ».</p>
-- **Source** : cours 36/07, lignes 820 (« la réconciliation avec le pape Jean VIII ») et 825 (traité écrit « à la fin de sa vie, en exil »).
+  > <p>En 867, Photius, le patriarche de Constantinople, c'est-à-dire l'évêque de la capitale et le premier de cet Orient, apprend que des missionnaires latins enseignent leur Credo en Bulgarie. Photius est l'un des hommes les plus savants de son siècle. Il écrit que l'ajout est une hérésie. La querelle s'apaise une douzaine d'années plus tard, mais Photius soutiendra jusqu'à la fin de sa vie que l'Esprit procède « du Père seul ».</p>
+- **Source** : cours 36/07, lignes 820 (« la réconciliation avec le pape Jean VIII », au synode de 879-880) et 825 (traité écrit « à la fin de sa vie, en exil ») ; cours 29/08, « Une paix réelle et une légende tenace ».
 
 ## Fils légers laissés
 - **Les coptes** (leçon 11, « viennent de s'unir à Rome ») : leur Église, dans son ensemble, n'a pas reçu cette union (cours 30/15). Ils ne sont là que pour présenter le texte de 1442 ; la suite détournerait de la règle qu'on explique.
@@ -89,3 +89,15 @@ Sept fils réparés : quatre réels, trois légers. Aucune leçon ne change de l
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Les sept réparations répondent à une attente du lecteur et restent ; chaque fait ajouté a été retrouvé dans le cours indiqué. Cinq ont été reprises :
+- **Arius** (leçon 6) : le nom revenait trois fois en trois phrases, et le récit de l'empereur était coupé par une phrase à part. La mort d'Arius entre dans la phrase sur Constantin.
+- **Antioche** (leçon 8) : « avant que cette réponse n'y arrive, on a ordonné » se lisait mal ; la phrase suit maintenant l'ordre du récit.
+- **Jérôme** (leçon 8) : « ne lui avait pas répondu tout de suite » laissait demander s'il avait répondu ensuite, ce que le cours ne dit pas. On dit seulement que la réponse tardait.
+- **Joachim** (leçon 10) : « qui s'en était remis d'avance à ce jugement » répétait la première phrase du paragraphe. Retiré.
+- **Photius** (leçon 13) : « il se réconciliera avec le pape » supposait une brouille avec le pape dont la leçon ne parle pas, et ouvrait un nouveau fil. On dit que la querelle s'apaise une douzaine d'années plus tard (867, puis 879-880).
+
+Inchangées : Constance (leçon 6), l'aide de l'Occident (leçon 15), « Permettre deux langages ne suffisait pas » (leçon 8).
+
+Initiation relue en entier sur ses annonces et ses questions : aucun autre fil réel. Les fils légers laissés le restent. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
