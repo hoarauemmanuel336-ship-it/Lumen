@@ -81,3 +81,10 @@ Initiation relue en entier, sources ouvertes (cours 99/02, 99/03 ; Chérubin, Je
 - **Fils oubliés** : aucun. Annonces de l'introduction, questions d'ouverture, objectifs et personnages suivis trouvent leur suite.
 - **Accord** : exercices, corrigés, essentiels et mots clés relus, rien à changer.
 - **Décision d'Emmanuel** : aucune.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases ou raccords retouchés.
+- **Avant** : « Au bout de ce temps, un second examen décide s'il est prêt. S'il est choisi, on priera sur lui »
+  **Après** : « Au bout de ce temps vient un second examen. Si le catéchumène est jugé prêt, on priera sur lui »
+- **Avant** : « À cet examen, on s'attendrait à des questions sur ce qu'il a appris. »
+  **Après** : « On s'attendrait à ce que l'examen porte sur ce qu'il a appris. »

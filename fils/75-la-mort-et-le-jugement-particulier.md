@@ -66,3 +66,10 @@ Les cinq réparations tiennent, et leurs sources ont été rouvertes (cours 05/0
 - **N° 2, la mort de Jésus** : gardée telle quelle. « Surtout » respecte le cours, qui ajoute la peur et la jalousie.
 
 Initiation reparcourue en ne suivant que ses annonces et ses questions : aucun fil réel oublié. Exercices, corrigés, essentiels et mots clés disent la même chose que le texte réparé. Aucune décision à prendre.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « On le conduit devant les chefs religieux de Jérusalem. »
+  **Après** : « On l'emmène chez les chefs religieux de Jérusalem. »
+- **Avant** : « Jésus n'attend pas ce jour pour appeler Lazare hors du tombeau. Mais c'est sa vie d'avant qu'il lui rend, et Lazare mourra de nouveau. »
+  **Après** : « Jésus appelle Lazare hors du tombeau sans attendre ce jour, mais c'est sa vie d'avant qu'il lui rend, et Lazare mourra de nouveau. »

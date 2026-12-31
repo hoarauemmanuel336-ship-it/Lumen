@@ -84,3 +84,6 @@ Les cinq réparations tiennent, et chacune a été raccourcie ou remise en ordre
 Vérifié dans les sources ouvertes : cours 71/05 (Calvin, canons 12 et 15, appui de Trente sur l'Écriture, corrigé sur la confiance blessée), cours 71/08 (réponse de Rome, rejet des indulgences, 1521), Nombres 14:20 et 14:33-34, 2 Samuel 12:13, Luc 15:11-12.
 
 L'initiation relue en entier d'après ses annonces et ses questions : aucun autre fil réel. Les exercices, les corrigés, les essentiels et les mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

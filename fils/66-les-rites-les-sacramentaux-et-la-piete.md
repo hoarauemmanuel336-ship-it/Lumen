@@ -108,3 +108,10 @@ Texte lu en entier, chaque ajout contrôlé dans les cours. Les « après » ci-
 - **Gardés tels quels** : Milan, la mère et son fils, Pépin, Vladimir ; faits vérifiés dans les sources indiquées.
 - **Exercices, corrigés, essentiel, mots clés** : aucun ne touche aux points changés d'une façon qui les contredise.
 - **Fil réel oublié** : aucun.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « L'impératrice finit par renoncer. »
+  **Après** : « L'impératrice finit par céder. »
+- **Avant** : « Elle l'envoie demander à l'évêque une église à cet endroit, et l'évêque veut un signe. »
+  **Après** : « Elle l'envoie demander à l'évêque une église à cet endroit ; celui-ci veut un signe. »

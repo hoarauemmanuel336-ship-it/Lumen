@@ -64,3 +64,8 @@ Aucune.
 - **Fils 2 à 6, gardés tels quels.** Chaque fait est relu dans la Chérubin (Matthieu 27:62-66 et 28:2-4 ; Jean 13:9-12, 19:26-27, 21:15-17 et 21:20-24) et dans les cours cités (`50/01`, `50/02`, `50/04`, `45/03`, `65/03`). L'ouverture des portes du ciel suit le Catéchisme, n. 637, et répond au « ciel fermé » du début du paragraphe.
 - **Fils oubliés** : aucun fil réel trouvé en relisant toute l'initiation.
 - **Accord** : exercices, corrigés, essentiels et mots clés des leçons 5, 7, 8, 10, 12 et 14 disent la même chose que le texte réparé.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Des femmes venues au tombeau, il ne suit que Marie Madeleine, et chez lui, personne ne lui annonce d'abord la nouvelle. »
+  **Après** : « Des femmes venues au tombeau, il ne suit que Marie Madeleine, et personne ne commence par lui annoncer la nouvelle. »

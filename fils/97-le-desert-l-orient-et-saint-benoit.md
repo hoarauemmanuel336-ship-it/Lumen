@@ -89,3 +89,10 @@ Chaque ajout a été contrôlé dans le cours 97 (01, 02, 04, 05) ; les « avant
 - **Barlaam (leçon 17)** : ajout retiré, le lecteur s'en passait ; le texte d'origine est rétabli.
 - **Gardés tels quels** : l'argent de Théodore, la querelle sur Origène, le recueil du pèlerin, Antoine dans la conversion d'Augustin.
 - Relu l'ensemble en suivant les annonces et les questions : aucun autre fil réel. Les exercices, l'essentiel et les mots clés restent d'accord avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases ou raccords retouchés.
+- **Avant** : « Ils ne repasseront à Bethléem que pour être déliés de cette promesse. Ils resteront en Égypte une quinzaine d'années. »
+  **Après** : « Ils ne repasseront à Bethléem que pour être déliés de cette promesse, et resteront en Égypte une quinzaine d'années. »
+- **Avant** : « À trente et un ans, à Milan, où il a entendu raconter la vie d'Antoine, le moine d'Égypte, il se convertit. »
+  **Après** : « À trente et un ans, à Milan, il entend raconter la vie d'Antoine, le moine d'Égypte, et il se convertit. »

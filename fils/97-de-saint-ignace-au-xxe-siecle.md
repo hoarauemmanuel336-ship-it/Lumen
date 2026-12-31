@@ -74,3 +74,14 @@ Les six réparations répondent à une vraie attente et se lisent dans leurs sou
 Annonces et questions de toute l'initiation suivies jusqu'au bout : aucun autre fil réel. Les fils légers laissés le restent, pour les raisons données plus haut. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé, sans changement.
 
 Aucune décision à demander.
+
+## Humaniser
+Changements passés par la skill ; 4 phrases ou raccords retouchés.
+- **Avant** : « Au-dehors, Thérèse a supplié le roi de le faire libérer, sans même savoir où il est. Dans ce trou, Jean compose de tête, »
+  **Après** : « Au-dehors, Thérèse supplie le roi de le faire libérer, sans même savoir où il est. Dans son trou, Jean compose de tête, »
+- **Avant** : « Plus tard, ceux qu'il guide lui demandent d'expliquer ses poèmes, »
+  **Après** : « Plus tard, ceux que Jean guide lui demandent d'expliquer ses poèmes, »
+- **Avant** : « « Vous entrerez si le bon Dieu le veut », lui dit-il. Les gardes doivent l'emmener. »
+  **Après** : « « Vous entrerez si le bon Dieu le veut », lui répond-il, et les gardes doivent l'emmener. »
+- **Avant** : « peu à peu elle est devenue douce. Elle a treize ans quand elle gagne un premier prix de piano. »
+  **Après** : « peu à peu elle est devenue douce. À treize ans, elle gagne un premier prix de piano. »

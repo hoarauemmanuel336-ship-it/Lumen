@@ -81,3 +81,6 @@ Les sept réparations répondent à une vraie attente et restent ; chaque fait a
 L'initiation entière, relue par ses annonces et ses questions, n'a pas montré d'autre fil réel. Les fils légers laissés le restent à bon droit. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

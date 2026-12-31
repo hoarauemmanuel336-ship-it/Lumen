@@ -70,3 +70,10 @@ Initiation relue en entier, chaque ajout contrôlé dans sa source. Les « avant
 - **La retraite et la lettre (leçon 14)** : réparation retirée, texte d'origine rétabli. C'était une énumération, et la phrase sur la lettre alourdissait le paragraphe.
 - **La communion des bébés (leçon 15)** : phrase refondue pour rester dans la réponse faite au garçon.
 - **Gardés tels quels** : Rémi (leçon 14), la petite cousine (leçon 16).
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « David, qui devient roi après lui, commettra »
+  **Après** : « David, qui lui succède, commettra »
+- **Avant** : « Le curé est encore là. Rémi se lève et va se confesser. »
+  **Après** : « Le curé est encore là : Rémi se lève et va se confesser. »

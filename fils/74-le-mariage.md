@@ -94,3 +94,10 @@ Initiation relue en entier, chaque ajout contrôlé dans les cours et la Chérub
 - **8. Jésus écrit sur le sol** : « on ne sait pas quoi », plus bref, sans répéter « l'Évangile ».
 - **Fils oubliés** : aucun trouvé. Exercices, corrigés, essentiels et mots clés s'accordent au texte.
 - **Décision d'Emmanuel** : aucune.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « Luther ne lisait là aucune promesse de grâce. Mais ce signe n'est pas vide : »
+  **Après** : « Luther ne lisait là aucune promesse de grâce, mais ce signe n'est pas vide : »
+- **Avant** : « Mais l'Église ne lui dira pas de renvoyer les autres les mains vides. »
+  **Après** : « Mais on ne lui dira pas de renvoyer les autres les mains vides. »

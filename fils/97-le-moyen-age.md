@@ -85,3 +85,10 @@ Aucune.
 - **La paix de Bonaventure (leçon 12)** : fil léger oublié, réparé en quelques mots.
 - **Gardés tels quels, contrôlés dans les cours** : la fin du schisme en 1417 (56/03, 03/05), le livre de Mechtilde (97/08, ligne 258), Catherine qui ne sait pas écrire en 1376 (97/08, ligne 476).
 - Exercices, corrigés, essentiel et mots clés : rien à changer, aucun ne touche à ces points autrement que le texte. Contrôle et assemblage passés.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases ou raccords retouchés.
+- **Avant** : « Bonaventure, qui dirigera l'ordre dix-sept ans, le gardera uni. »
+  **Après** : « Bonaventure dirigera l'ordre dix-sept ans, et le gardera uni. »
+- **Avant** : « à Thomas a Kempis, un religieux formé chez les Frères, entré dans un monastère né de leur mouvement et mort en 1471, à plus de quatre-vingt-dix ans. On possède »
+  **Après** : « à Thomas a Kempis, mort en 1471, à plus de quatre-vingt-dix ans. Formé chez les Frères, il était devenu religieux dans un monastère né de leur mouvement. On possède »

@@ -72,3 +72,8 @@ Initiation relue en entier, chaque ajout contrôlé dans le cours indiqué. Aucu
 - **Leçon 6, Fraternité Saint-Pie X** : « elle a pris fin » laissait demander quand et pourquoi ; le texte dit maintenant que ces prêtres l'ont perdue avec les ordinations de 2026.
 - **Leçon 12, le prêtre jamais baptisé** : l'ajout séparait « Il n'avait commis aucune faute » de la comparaison avec les évêques ordonnés sans l'accord du pape, qui s'appuie dessus. Il est passé avant, dans son propre paragraphe, et le sort de cet homme referme de nouveau le récit. « Rechercher » a reçu son but : réparer ce qui pouvait l'être.
 - **Leçons 3, 12 (anglicans) et 16** : gardées telles quelles, exactes et courtes.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « les pardons qu'il avait cru donner étaient donc nuls. »
+  **Après** : « les pardons qu'il avait cru donner étaient nuls. »

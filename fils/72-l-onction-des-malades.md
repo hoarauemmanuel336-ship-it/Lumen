@@ -65,3 +65,6 @@ Initiation relue en entier, les quatre réparations gardées, trois reprises dan
 - **Fil 4, Élie** : « où il rencontrera Dieu », plus simple. 1 Rois 19:8-13 vérifié dans la Chérubin (l'Horeb, où le Seigneur passe et lui parle).
 - **Sources ouvertes** : cours 72/01 (les lutteurs), 72/02 (soin, force, grâce de l'Esprit Saint), 72/03 (l'huile soulage, fortifie, consacre), 72/04 (Élie) ; 1 Samuel 16:13.
 - **Annonces et questions suivies d'un bout à l'autre** : aucun autre fil réel. Les quatre manques laissés le restent, pour les raisons données. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.

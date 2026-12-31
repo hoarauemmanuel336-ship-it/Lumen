@@ -97,3 +97,8 @@ Les sept réparations répondent à une vraie attente et restent. Faits et verse
 Annonces et questions suivies d'un bout à l'autre des quinze leçons et du bilan : aucun autre fil réel. Les trois fils légers laissés le restent à bon droit. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
 
 Décision d'Emmanuel : aucune.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « puis un autre : il y en aura assez à vendre pour payer la dette et garder ses fils. »
+  **Après** : « puis un autre : la veuve en aura assez à vendre pour payer la dette et garder ses fils. »

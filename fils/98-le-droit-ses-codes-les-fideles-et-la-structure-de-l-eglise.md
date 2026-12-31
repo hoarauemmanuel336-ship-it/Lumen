@@ -90,3 +90,8 @@ Les cinq réparations ont été relues dans leur leçon et dans leur source, ouv
 Rien n'est changé dans le texte. L'article de Vatican News a été rouvert : il confirme la phrase proposée (visite ordonnée par le pape en juin 2023 sur le gouvernement du diocèse, démission demandée le 9 novembre et refusée) et ne donne pas de grief précis. La phrase peut être posée telle quelle.
 
 Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé. Contrôle et assemblage passés.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase ou raccord retouché.
+- **Avant** : « en 1417, on y élut un seul pape, que l'Église reconnut. Mais on ne savait plus alors qui était le vrai pape, et l'Église n'a pas tiré de règle de cette situation. Elle n'a pas retenu l'idée des théologiens, le <b>conciliarisme</b> : »
+  **Après** : « en 1417, on y a élu un seul pape, que l'Église a reconnu. Mais elle n'a pas tiré de règle d'une situation où l'on ne savait plus qui était le vrai pape, et elle n'a pas retenu l'idée de ces théologiens, le <b>conciliarisme</b> : »

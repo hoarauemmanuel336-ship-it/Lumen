@@ -99,3 +99,6 @@ Chaque ajout a été relu dans sa leçon et contrôlé dans sa source ; les « a
 - **Monique** : ajout retiré. Il coupait la scène entre la demande et « Personne, autour d'elle, ne s'en étonne », et le lecteur s'en passait. Le paragraphe est revenu au texte d'origine.
 - **Lyon et Florence** : raccourci en « Les deux fois, l'Orient a refusé l'union » (cours 76/02, lignes 374 et 396), au temps du reste de la leçon.
 - **Le vêtement de noce** et **le diable** : gardés tels quels, conformes à Matthieu 22:13 et au cours 76/03, lignes 128 et 167.
+
+## Humaniser
+Changements passés par la skill ; aucune phrase retouchée.
