@@ -124,3 +124,10 @@ Les « après » ci-dessus sont à jour. Chaque ajout a été contrôlé dans la
 - **Fils 3, 6 et 9** : gardés tels quels.
 - **Initiation reparcourue en entier** : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
 - **Vu en passant, hors des fils, non touché** : leçon 30, fin, « Il ne faut pas avoir lu Platon pour croire en Dieu » peut se lire comme une interdiction ; « On n'a pas besoin d'avoir lu Platon pour croire en Dieu » serait plus clair.
+
+## Humaniser
+Changements passés par la skill ; 3 phrases retouchées.
+- **Avant** : « Dans leur dispute, Paul reprochait à Pierre sa conduite envers des païens convertis, et non ce qu'il enseignait. Quant à Daniel, la plupart »
+  **Après** : « Quant à la dispute des deux Apôtres, Paul y reprochait à Pierre sa conduite envers des païens convertis, et non ce qu'il enseignait. Pour Daniel, la plupart »
+- **Avant** : « et l'on connaît le nom de deux d'entre eux, un homme, Denys, dont un auteur inconnu prendra un jour le nom, et une femme, Damaris. »
+  **Après** : « et l'on sait comment s'appelaient deux d'entre eux : une femme, Damaris, et un homme, Denys, dont un auteur inconnu prendra un jour le nom. »

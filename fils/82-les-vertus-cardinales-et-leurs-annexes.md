@@ -1,6 +1,6 @@
 # 82 · Les vertus cardinales et leurs annexes : les fils laissés ouverts
 
-Quatre réels et trois légers, tous réparés. Sources : cours 82 (`cours/82/*.txt`) et la Chérubin. Contrôle passé.
+Cinq réels et deux légers réparés (après relecture). Sources : cours 82 (`cours/82/*.txt`) et la Chérubin. Contrôle passé.
 
 ## Fils réels
 
@@ -21,7 +21,7 @@ Quatre réels et trois légers, tous réparés. Sources : cours 82 (`cours/82/*.
 - **Avant** (ligne 1123) :
   > La Bible raconte l'histoire d'un homme juste nommé Job. En un seul jour, il apprend la perte de tous ses biens et la mort de ses enfants. Puis la maladie le couvre de plaies. Ses amis viennent lui expliquer qu'il a dû le mériter. Job refuse leurs explications. Il crie, il interroge Dieu, il lui demande des comptes, pendant presque tout le livre. Et il ne le renie pas.
 - **Après** (ligne 1123) :
-  > La Bible raconte l'histoire d'un homme juste nommé Job. En un seul jour, il apprend la perte de tous ses biens et la mort de ses enfants. Puis la maladie le couvre de plaies. Ses amis viennent lui expliquer qu'il a dû le mériter. Job refuse leurs explications. Il crie, il interroge Dieu, il lui demande des comptes, pendant presque tout le livre. À la fin, Dieu lui parle, et il lui donne raison contre ses amis. Dans toute sa plainte, Job ne l'avait pas renié.
+  > La Bible raconte l'histoire d'un homme juste nommé Job. En un seul jour, il apprend la perte de tous ses biens et la mort de ses enfants. Puis la maladie le couvre de plaies. Ses amis viennent lui expliquer qu'il a dû le mériter. Job refuse leurs explications. Il crie, il interroge Dieu, il lui demande des comptes, pendant presque tout le livre. À la fin, Dieu lui répond, et lui donne raison contre ses amis. Job s'est plaint, et il ne l'a pas renié.
 - **Source** : cours 82/14, ligne 1073 ; Job 38:1 ; 42:7.
 
 ### 3. Le maître du serviteur sans pitié
@@ -31,7 +31,7 @@ Quatre réels et trois légers, tous réparés. Sources : cours 82 (`cours/82/*.
 - **Avant** (ligne 1362) :
   > Dans une parabole de Jésus, un serviteur doit à son maître une somme énorme, qu'il ne pourra jamais rembourser. Il supplie. Le maître a pitié et lui remet toute la dette. À peine sorti, le serviteur rencontre un compagnon qui lui doit une petite somme. Il le saisit à la gorge. L'autre le supplie avec les mêmes mots que lui tout à l'heure. Il refuse, et le fait jeter en prison.
 - **Après** (ligne 1362) :
-  > Dans une parabole de Jésus, un serviteur doit à son maître une somme énorme, qu'il ne pourra jamais rembourser. Il supplie. Le maître a pitié et lui remet toute la dette. À peine sorti, le serviteur rencontre un compagnon qui lui doit une petite somme. Il le saisit à la gorge. L'autre le supplie avec les mêmes mots que lui tout à l'heure. Il refuse, et le fait jeter en prison. Quand le maître l'apprend, il lui retire son pardon : {Matthieu 18:33|Ne devais-tu pas, toi aussi, avoir pitié de ton compagnon, comme moi-même j'ai eu pitié de toi ?}
+  > Dans une parabole de Jésus, un serviteur doit à son maître une somme énorme, qu'il ne pourra jamais rembourser. Il supplie. Le maître a pitié et lui remet toute la dette. À peine sorti, le serviteur rencontre un compagnon qui lui doit une petite somme. Il le saisit à la gorge. L'autre le supplie avec les mêmes mots que lui tout à l'heure. Il refuse, et le fait jeter en prison. Le maître l'apprend et lui réclame de nouveau toute sa dette : {Matthieu 18:33|Ne devais-tu pas, toi aussi, avoir pitié de ton compagnon, comme moi-même j'ai eu pitié de toi ?}
 - **Source** : cours 82/14, ligne 905 ; Matthieu 18:31-34, verset 33 cité mot pour mot depuis la Chérubin.
 
 ### 4. Les trois autres dons
@@ -41,8 +41,18 @@ Quatre réels et trois légers, tous réparés. Sources : cours 82 (`cours/82/*.
 - **Avant** (ligne 1497) :
   > Quatre de ces dons achèvent chacun une des vertus cardinales. Voyons-les dans l'ordre.
 - **Après** (ligne 1497) :
-  > Saint Thomas rattache la sagesse à la charité, l'intelligence et la science à la foi. Les quatre autres dons achèvent chacun une des vertus cardinales. Voyons-les dans l'ordre.
+  > Trois de ces dons regardent les vertus théologales : saint Thomas rattache la sagesse à la charité, l'intelligence et la science à la foi. Les quatre autres achèvent chacun une des vertus cardinales. Voyons-les dans l'ordre.
 - **Source** : cours 82/03, « Correspondance des dons et des vertus » ; cours 82/11, lignes 1054 à 1058.
+
+### 8. Qu'ont décidé les Apôtres à Jérusalem ? (trouvé à la relecture)
+- **Où** : leçon 20, « Le conseil, pour la prudence ».
+- **Ce que le lecteur attend** : la question est posée (« faut-il imposer aux nouveaux venus toute la Loi de Moïse ? »), le texte annonce que la décision est prise, et ne dit pas laquelle.
+- **Gêne** : réelle.
+- **Avant** (ligne 1501) :
+  > Ce don travaille avec la réflexion. Dans les premières années de l'Église, une question divise les chrétiens : faut-il imposer aux nouveaux venus, qui ne sont pas juifs, toute la Loi de Moïse ? Les Apôtres se réunissent à Jérusalem. Ils discutent longuement, ils s'écoutent, puis ils écrivent leur décision en ces termes : {Actes 15:28|L'Esprit Saint et nous-mêmes avons décidé}. L'Esprit les a conseillés pendant qu'ils délibéraient.
+- **Après** (ligne 1501) :
+  > Ce don travaille avec la réflexion. Dans les premières années de l'Église, une question divise les chrétiens : faut-il imposer aux nouveaux venus, qui ne sont pas juifs, toute la Loi de Moïse ? Les Apôtres se réunissent à Jérusalem. Ils discutent longuement, ils s'écoutent, et ils concluent que non : quelques règles suffiront. Ils l'écrivent en ces termes : {Actes 15:28|L'Esprit Saint et nous-mêmes avons décidé}. L'Esprit les a conseillés pendant qu'ils délibéraient.
+- **Source** : Actes 15:19-20 et 28-29 (Chérubin) ; cours 82/04, ligne 1165 ; cours 82/12, ligne 529.
 
 ## Fils légers réparés
 
@@ -56,16 +66,6 @@ Quatre réels et trois légers, tous réparés. Sources : cours 82 (`cours/82/*.
   > Le verbe qui lui convient est « rendre ». Un jour, des adversaires de Jésus veulent le prendre au piège. Le pays est occupé par les Romains, et ils lui demandent s'il est permis de payer l'impôt à César, l'empereur. S'il dit oui, le peuple le prendra pour un ami de l'occupant ; s'il dit non, on l'accusera de révolte. Jésus se fait montrer une pièce de monnaie. Elle porte le portrait de l'empereur. Il leur dit : {Matthieu 22:21|Rendez donc à César ce qui est à César, et à Dieu ce qui est à Dieu.} Les hommes ont un dû, Dieu aussi, et l'un ne supprime pas l'autre.
 - **Source** : cours 82/04, ligne 587 ; Matthieu 22:15-22.
 
-### 6. La royauté de Saül
-- **Où** : leçon 15, « Attendre un bien qui ne vient pas ».
-- **Ce que le lecteur attend** : le prophète annonce que la royauté ne tiendra pas, et l'on ne sait pas ce qu'elle devient.
-- **Gêne** : légère.
-- **Avant** (ligne 1132) :
-  > Dans la Bible, elle est d'abord un trait de Dieu, lent à la colère, qui attend le retour du pécheur. L'homme peut y manquer de deux façons. Il se décourage et renonce. Ou bien il force les choses avant l'heure, et c'est ce que fit Saül, le premier roi d'Israël. L'ennemi approche, et le prophète Samuel lui a demandé de l'attendre sept jours pour offrir le sacrifice. Le septième jour, Samuel n'est pas là et les soldats s'en vont. Saül n'y tient plus : il offre lui-même le sacrifice. Il l'achève à peine quand Samuel arrive, et lui annonce que sa royauté ne tiendra pas. Il avait attendu longtemps, mais pas jusqu'au bout.
-- **Après** (ligne 1132) :
-  > Dans la Bible, elle est d'abord un trait de Dieu, lent à la colère, qui attend le retour du pécheur. L'homme peut y manquer de deux façons. Il se décourage et renonce. Ou bien il force les choses avant l'heure, et c'est ce que fit Saül, le premier roi d'Israël. L'ennemi approche, et le prophète Samuel lui a demandé de l'attendre sept jours pour offrir le sacrifice. Le septième jour, Samuel n'est pas là et les soldats s'en vont. Saül n'y tient plus : il offre lui-même le sacrifice. Il l'achève à peine quand Samuel arrive, et lui annonce que sa royauté passera à un autre. Il avait attendu longtemps, mais pas jusqu'au bout.
-- **Source** : 1 Samuel 13:14. Le corrigé de l'exercice 2 (« il y a perdu l'avenir de sa royauté ») s'accorde avec la phrase.
-
 ### 7. Pierre devant ses juges
 - **Où** : leçon 20, « La force, pour la vertu de force ».
 - **Ce que le lecteur attend** : la leçon s'ouvre sur Pierre qui « tient tête à un tribunal », et l'issue manquait ; le corrigé du premier exercice parle de « menaces » que le texte ne racontait pas.
@@ -73,11 +73,12 @@ Quatre réels et trois légers, tous réparés. Sources : cours 82 (`cours/82/*.
 - **Avant** (ligne 1510) :
   > C'est ce que Pierre a reçu à la Pentecôte. Le sacrement de confirmation fortifie ce don chez le baptisé, pour qu'il témoigne du Christ. Il se montre partout où quelqu'un tient dans le bien au-delà de ce qu'il croyait pouvoir : au chevet d'un enfant malade, dans une cellule, devant sa propre mort.
 - **Après** (ligne 1510) :
-  > C'est ce que Pierre a reçu à la Pentecôte. Ses juges ont beau le menacer et lui défendre de parler de Jésus, il répond qu'il ne peut pas se taire, et ils finissent par le relâcher. Le sacrement de confirmation fortifie ce don chez le baptisé, pour qu'il témoigne du Christ. Il se montre partout où quelqu'un tient dans le bien au-delà de ce qu'il croyait pouvoir : au chevet d'un enfant malade, dans une cellule, devant sa propre mort.
+  > C'est ce que Pierre a reçu à la Pentecôte. Quand ses juges le menacent et lui défendent de parler de Jésus, il répond qu'il ne peut pas se taire, et ils finissent par le relâcher. Le sacrement de confirmation fortifie ce don chez le baptisé, pour qu'il témoigne du Christ. Il se montre partout où quelqu'un tient dans le bien au-delà de ce qu'il croyait pouvoir : au chevet d'un enfant malade, dans une cellule, devant sa propre mort.
 - **Source** : cours 82/07, lignes 1175 à 1182 ; Actes 4:18-21.
 
 ## Fils légers laissés
 
+- **La royauté de Saül** (leçon 15) : le prophète annonce qu'elle « ne tiendra pas » ; l'exemple a rempli son rôle, et le corrigé de l'exercice 2 dit qu'il « y a perdu l'avenir de sa royauté ».
 - **Les sages-femmes d'Égypte** (leçon 10) : on ne dit pas ce que le pharaon leur fait. L'exemple a rempli son rôle avec leur refus, et le verset le ferme bien.
 - **Joseph et la femme de son maître** (leçon 20) : la fausse accusation et la prison ne sont pas racontées. La scène sert à montrer la raison du refus ; la suite en ouvrirait une autre (comment en sort-il ?).
 - **Saint Paul devant Ananie** (leçon 10) : l'issue du procès n'est pas dite. Seule compte ici la façon dont il parle du grand prêtre.
@@ -87,3 +88,18 @@ Quatre réels et trois légers, tous réparés. Sources : cours 82 (`cours/82/*.
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Sources rouvertes : Job 38:1 et 42:7, Matthieu 18:31-35 et 22:15-22, 1 Samuel 13:11-14, Actes 4:16-21 et 15:1-29 dans la Chérubin ; cours 82/03 (ligne 1018), 82/04 (lignes 587 et 1165), 82/07, 82/11, 82/12 et 82/14. Les « après » ci-dessus sont ceux du texte actuel.
+
+- **Hélène** (1) et **l'impôt** (5) : gardés tels quels.
+- **Job** (2) : la phrase forte qui fermait le paragraphe était devenue un plus-que-parfait d'explication. Elle revient à la fin, au plus près du titre de la partie : « Job s'est plaint, et il ne l'a pas renié. » « Dieu lui répond » suit Job 38:1.
+- **Le serviteur sans pitié** (3) : « il lui retire son pardon » interprétait ; l'Évangile dit que le maître le livre jusqu'à ce qu'il ait remboursé toute sa dette (18:34). Le texte dit donc « lui réclame de nouveau toute sa dette ».
+- **Les trois autres dons** (4) : la phrase arrivait sans lien après l'histoire de la mère. « Trois de ces dons regardent les vertus théologales » la relie aux sept dons et à une notion déjà expliquée (leçon 3).
+- **Saül** (6) : réparation retirée, texte d'origine rendu. « Passera à un autre » faisait demander qui, et s'éloignait du verset (« ta royauté ne tiendra pas »).
+- **Pierre devant ses juges** (7) : gardé, tournure simplifiée ; elle s'accorde avec les « menaces » du corrigé.
+- **La décision de Jérusalem** (8) : fil réel oublié, réparé en une phrase.
+- **Accord** : exercices, corrigés, essentiels et mots clés des leçons 5, 7, 15, 18 et 20 relus ; rien à y changer.
+
+Décision d'Emmanuel : aucune.

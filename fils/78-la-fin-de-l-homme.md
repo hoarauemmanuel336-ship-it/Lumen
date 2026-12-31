@@ -1,6 +1,6 @@
 # 78 · La fin de l'homme : les fils laissés ouverts
 
-Deux réels, sept légers, tous réparés ; quatre légers laissés. Sources : cours 78 (`cours/78/*.txt`) et la Chérubin. Contrôle passé (corps : moins de 1 % en plus).
+Deux réels et six légers réparés ; cinq légers laissés. Sources : cours 78 (`cours/78/*.txt`) et la Chérubin. Contrôle passé (corps : moins de 1 % en plus).
 
 ## Fils réels
 
@@ -90,21 +90,23 @@ Deux réels, sept légers, tous réparés ; quatre légers laissés. Sources : c
   > <p>En 1521, un jeune officier basque, Íñigo de Loyola, a la jambe brisée par un boulet de canon. Il passe de longues semaines couché, et il s'ennuie. Il demande des romans de chevalerie. Il n'y en a pas dans la maison, et on lui apporte une vie du Christ et des vies de saints. Faute de mieux, il les lit. Et il se surprend à se dire : saint François a fait ceci, saint Dominique a fait cela, et moi, pourquoi ne le ferais-je pas ? Il fondera un ordre religieux, les jésuites, et l'histoire l'appellera saint Ignace. Sa question peut être posée par n'importe qui.</p>
 - **Source** : cours 78/05, ligne 776 (« Cette question est le début de sa conversion. Il deviendra Ignace de Loyola, fondateur des jésuites »).
 
-### 9. Le vin de Cana
-- **Où** : leçon 21 (« Marie, et la fin du chemin »).
-- **Ce que le lecteur attend** : le vin manque à la noce, et l'on ne savait pas ce que fait Jésus.
-- **Gêne** : légère.
-- **Avant** (ligne 1620) :
-  > <p>La première de tous est une jeune femme de Nazareth. Un ange lui annonce qu'elle sera la mère du Sauveur, et elle répond par un oui. Elle garde ensuite dans son cœur ce qu'elle ne comprend pas encore. Elle est debout près de la croix. Entre les deux, on la voit à une noce, à Cana, où le vin vient à manquer. Elle le signale à son Fils, puis elle dit aux serviteurs : {Jean 2:5|Faites tout ce qu’il vous dira.} C'est sa dernière parole dans les Évangiles, et tout ce que nous avons cherché y tient en une ligne.</p>
-- **Après** (ligne 1620) :
-  > <p>La première de tous est une jeune femme de Nazareth. Un ange lui annonce qu'elle sera la mère du Sauveur, et elle répond par un oui. Elle garde ensuite dans son cœur ce qu'elle ne comprend pas encore. Elle est debout près de la croix. Entre les deux, on la voit à une noce, à Cana, où le vin vient à manquer. Elle le signale à son Fils, puis elle dit aux serviteurs : {Jean 2:5|Faites tout ce qu’il vous dira.} C'est sa dernière parole dans les Évangiles, et tout ce que nous avons cherché y tient en une ligne.</p>
-- **Source** : Jean 2:3-9 (la Chérubin).
-
 ## Fils légers laissés
 - **Aman et l'homme resté assis** (leçon 11) : qui il est, et ce que devient Aman. L'exemple montre que l'honneur dépend des autres, et il l'a montré.
 - **Les deux vieillards qui accusaient Suzanne** (leçon 5) : leur sort. « Suzanne est sauvée » ferme le récit, et la leçon porte sur elle.
 - **Le père de famille d'Auschwitz** (leçon 17) : ce qu'il devient. Le don de Maximilien Kolbe est dit en entier, et le cours n'en dit pas plus.
 - **David après sa faute** (leçon 16) : la réponse de Dieu à sa prière. Le paragraphe la donne pour tous : Dieu donne un cœur nouveau à qui le demande.
+- **Le vin de Cana** (leçon 21) : ce que fait Jésus quand le vin manque. La scène est là pour la parole de Marie, et elle s'arrête sur elle.
 
 ## Décision d'Emmanuel
 Aucune.
+
+## Relecture
+Initiation relue en entier, chaque ajout contrôlé dans sa source (cours 78, Chérubin) ; les « après » ci-dessus sont à jour.
+- **Armée du Pharaon** (leçon 2) : « qui passe » est rétabli ; sans lui, on ne voyait plus Israël traverser.
+- **Augustin** (leçon 8) : « revêtir le Christ » était une énigme pour un débutant ; le texte dit maintenant ce que demande la phrase de saint Paul (Romains 13:13-14 : quitter une vie de désordre pour le Christ), et qu'il ouvre le livre au hasard (cours 78/02, ligne 367).
+- **Serviteur sans pitié** (leçon 16) : les bourreaux et la dette à rembourser entièrement ouvraient une autre question et détournaient de l'idée. « Il lui réclame de nouveau toute la dette » suffit (Matthieu 18:34).
+- **Fils aîné** (leçon 19) : la remarque coupait la plainte de l'aîné de la réponse du père. Elle passe après le verset, en une phrase courte.
+- **Íñigo** (leçon 21) : « C'est le début de sa conversion » retiré, la suite le dit.
+- **Cana** (leçon 21) : ajout retiré. Il annonçait le miracle avant la parole de Marie, et le lecteur s'en passait. Le texte d'origine est rétabli.
+- **Gardés tels quels** : Lazare et le riche, les larmes de Pierre, Pierre au lavement des pieds, le corrigé sur Augustin.
+- **Fils oubliés** : aucun fil réel trouvé en suivant les annonces et les questions. Exercices, essentiel et mots clés s'accordent avec le texte.

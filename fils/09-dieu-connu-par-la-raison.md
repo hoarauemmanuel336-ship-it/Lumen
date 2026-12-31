@@ -70,3 +70,12 @@ Initiation parcourue en entier, chaque ajout contrôlé dans les cours 09 (01, 0
 - **Nietzsche, leçon 25** : le mot « surhomme » retiré, un nom de plus qui ne servait plus ensuite ; la réponse à « Quelles valeurs ? » reste.
 - **Le rationaliste, leçon 3** ; **Joseph, leçon 23** ; **l'architecte, leçon 30** : même sens, phrases raccourcies ou allégées.
 - Les pierres, leçon 29, et le tableau des forces, leçon 16 : gardés tels quels. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 3 phrases retouchées.
+- **Avant** : « a donc sa réponse : elle est une vraie lumière, et elle n'est pas la seule. »
+  **Après** : « a donc sa réponse : la raison est une vraie lumière, et elle n'est pas la seule. »
+- **Avant** : « un récit ne suffit pas à prouver, il faut examiner chaque cas. »
+  **Après** : « un récit ne suffit pas à prouver : il faut examiner chaque cas. »
+- **Avant** : « L'intelligence à laquelle mène la cinquième voie donne au gland sa nature même de gland, et il tient d'elle d'être ce qu'il est. »
+  **Après** : « Le gland, lui, tient sa nature même de gland de l'intelligence à laquelle mène la cinquième voie. »
