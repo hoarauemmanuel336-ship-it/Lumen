@@ -87,7 +87,7 @@ Retirés, le texte d'origine revient :
 - **Job** (leçon 14), « Dieu bénira ses dernières années » : un épilogue, qui coupait l'opposition entre Job repris et les amis blâmés (« Mais c'est contre les amis »).
 
 Raccourcis ou repris :
-- **La convoitise** (leçon 2) : cinq phrases ramenées à trois. L'ajout nomme maintenant l'ordre des deux derniers commandements, comme le tableau. Vérifié dans Exode 20:17, Deutéronome 5:21 et le cours 84/01.
+- **La convoitise** (leçon 2) : ajout raccourci. Il nomme maintenant l'ordre des deux derniers commandements, comme le tableau. Vérifié dans Exode 20:17, Deutéronome 5:21 et le cours 84/01.
 - **Qui a gardé les dix commandements ?** (leçon 4) : « le soir de son dernier repas » était déjà dit pour la vigne ; la phrase renoue avec cette image (Jean 15:5, puis 15:10).
 - **Les trois attitudes** (leçon 8) : « donc » retiré, rien ne le préparait.
 - **Le prophète promis** (leçon 10) : « en effet » retiré. Vérifié dans Actes 3:22-23 et le cours 17/01.
