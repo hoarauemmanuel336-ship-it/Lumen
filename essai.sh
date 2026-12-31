@@ -1,7 +1,7 @@
-ID=$(cat id.txt); I="v/bin/idb"; J=res/journal.txt
+ID=$(cat id.txt); I="v/bin/idb --companion-path $(command -v idb_companion || echo /opt/homebrew/bin/idb_companion)"; J=res/journal.txt
 photo(){ xcrun simctl io $ID screenshot res/$1.png >/dev/null 2>&1; sips -Z 1000 res/$1.png >/dev/null; }
-tap(){ $I ui tap --udid $ID $1 $2 >>$J 2>&1; }
-sw(){ $I ui swipe --udid $ID --duration 0.25 $1 $2 $3 $4 >>$J 2>&1; }
+tap(){ $I ui tap --udid $ID $1 $2 2>&1 | tail -1 >>$J; }
+sw(){ $I ui swipe --udid $ID --duration 0.25 $1 $2 $3 $4 2>&1 | tail -1 >>$J; }
 for x in "initiation #ab/01-la-revelation.html" "cours #c/01-la-revelation.html" "essai #c/essais-03.html"; do
  set -- $x; n=$1; xcrun simctl openurl $ID "https://lumenveritatis.net/etude?m=$n$2"; sleep 14; photo $n-0
  sw 200 650 200 250; sleep 1; sw 200 650 200 250; sleep 2; photo $n-1-defile

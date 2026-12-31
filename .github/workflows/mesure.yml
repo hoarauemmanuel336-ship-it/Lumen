@@ -11,7 +11,7 @@ jobs:
       - run: |
           mkdir -p res; xcrun simctl list devices available | grep -i iphone > liste.txt
           ID=$(grep -oE '[0-9A-F-]{36}' liste.txt | head -1); echo $ID > id.txt; head -1 liste.txt > res/journal.txt
-          xcrun simctl boot $ID; (brew tap facebook/fb && brew install idb-companion) > brew.txt 2>&1 || tail -5 brew.txt | tee -a res/journal.txt
+          xcrun simctl boot $ID; (brew tap facebook/fb && brew trust facebook/fb && brew install idb-companion) > brew.txt 2>&1 || tail -5 brew.txt | tee -a res/journal.txt
           python3 -m venv v; v/bin/pip -q install fb-idb || echo 'pip rate' >> res/journal.txt
           xcrun simctl bootstatus $ID -b
       - run: bash essai.sh
