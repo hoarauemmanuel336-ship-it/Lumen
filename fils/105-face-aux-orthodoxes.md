@@ -150,11 +150,11 @@ Rien.
 
 Initiation relue en entier, chaque ajout contrôlé dans le cours cité ou la Chérubin : tous les faits sont exacts. Gardés tels quels : Athanase, Chrysostome, Sardique, Dioscore, l'assemblée de Jérusalem, l'Église bulgare, Henri II, les icônes en 843. Aucun fil réel oublié. Corrigé (les « avant / après » ci-dessus sont à jour) :
 
-- **Leçon 2, 1261** : la date coupait le récit du pillage, juste avant « Une ville chrétienne vient d'être saccagée par des chrétiens ». Elle ouvre maintenant le paragraphe suivant, là où l'empereur d'Orient reparaît (cours 29/08, ligne 1067).
+- **Leçon 2, 1261** : la date coupait le récit du pillage, juste avant « Une ville chrétienne vient d'être saccagée par des chrétiens ». Elle ouvre maintenant le paragraphe suivant, là où l'empereur d'Orient reparaît (cours 29/08, ligne 1066).
 - **Leçon 9, Théodoret** : « deux ans plus tard » semblait compter à partir de la réponse de Léon. Remplacé par « en 451 », la date que la leçon 10 donne pour Chalcédoine.
 - **Leçon 13, la lumière** : « Pour lui » suivait « Dieu lui-même » et prêtait à confusion. Remplacé par « dit-il ».
 - **Leçon 25, le patriarche russe** : la phrase sur 1943 séparait les deux camps de la question « Qui osera les juger ? », et la leçon s'en passait. Retirée. « Après la mort du patriarche » suffit à renouer avec 1917.
-- **Leçon 26, Alexis** : « renversé » et « son successeur » supposaient qu'il régnait, alors que la leçon n'a remis que son père sur le trône. La phrase dit maintenant qu'un rival s'empare du trône, ce qui règle aussi le sort du père (cours 30/03, ligne 739 ; cours 29/08, ligne 1064).
+- **Leçon 26, Alexis** : « renversé » et « son successeur » supposaient qu'il régnait, alors que la leçon n'a remis que son père sur le trône. La phrase dit maintenant qu'un rival s'empare du trône, ce qui dit aussi qui règne ensuite (cours 30/03, ligne 739 ; cours 29/08, ligne 1064).
 - **Leçon 27, l'interdiction** : la fin en 2014 affaiblissait « Des milliers de fidèles passèrent alors à l'orthodoxie ». Elle passe au paragraphe suivant, parmi les torts que l'Église a réparés, et y sert la réponse au reproche de ruse (cours 98/04, lignes 1284 et 1287).
 
 Humaniser passé sur les phrases ajoutées ou changées. Contrôle et assemblage passés.

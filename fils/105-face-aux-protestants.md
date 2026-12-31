@@ -8,10 +8,6 @@ Trois réels et neuf légers, tous réparés. Sources : les cours (`cours/*/*.tx
 - **Où** : leçon 2 (« L'Écriture seule : ce que l'autre affirme »), renoué leçon 18 (« Marie et les saints »).
 - **Ce que le lecteur attend** : un moine refuse de céder devant l'empereur : que lui arrive-t-il ? La scène s'arrêtait sur sa déclaration. On le retrouvait plus loin traduisant la Bible, puis « revenant » à Wittenberg, sans savoir d'où.
 - **Gêne** : réelle.
-- **Avant** (ligne 104) :
-  > Voilà pourquoi, devant l'empereur, il déclare qu'il ne retirera rien, à moins d'être convaincu par le témoignage de l'Écriture ou par une raison évidente. Il ne se fie ni au pape ni aux conciles seuls, car ils se sont, dit-il, souvent trompés et contredits. Sa conscience, ajoute-t-il, est liée par la Parole de Dieu.
-- **Après** (ligne 104) :
-  > Voilà pourquoi, devant l'empereur, il déclare qu'il ne retirera rien, à moins d'être convaincu par le témoignage de l'Écriture ou par une raison évidente. Il ne se fie ni au pape ni aux conciles seuls, car ils se sont, dit-il, souvent trompés et contredits. Sa conscience, ajoute-t-il, est liée par la Parole de Dieu.
 - **Avant** (ligne 105) :
   > Les protestants ont fait de cette réponse un principe, qu'ils nomment en latin <i>sola scriptura</i>, « par l'Écriture seule ».
 - **Après** (ligne 105) :
