@@ -11,7 +11,7 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 - **Avant** (ligne 28) :
   > <p>On attendrait de Jonas qu'il s'en réjouisse. Il se met en colère, et il dit enfin pourquoi il avait pris la fuite : {Jonas 4:2|je savais que tu es un Dieu plein de tendresse et de bienveillance, lent à la colère, riche en amour fidèle, et qui renonce au malheur}. Il craignait donc de réussir. Il savait que Dieu menaçait ces gens pour ne pas avoir à les frapper, et il ne voulait pas les voir épargnés. Dieu lui répond par une question : lui, le Seigneur, n'aurait-il pas pitié de cette grande ville et de tous ceux qui y vivent ?</p>
 - **Après** (ligne 28) :
-  > <p>On attendrait de Jonas qu'il s'en réjouisse. Il se met en colère, et il dit enfin pourquoi il avait pris la fuite : {Jonas 4:2|je savais que tu es un Dieu plein de tendresse et de bienveillance, lent à la colère, riche en amour fidèle, et qui renonce au malheur}. Il craignait donc de réussir. Il savait que Dieu menaçait ces gens pour ne pas avoir à les frapper, et il ne voulait pas les voir épargnés. Dieu lui répond par une question, et le livre s'arrête là : lui, le Seigneur, n'aurait-il pas pitié de cette grande ville et de tous ceux qui y vivent ?</p>
+  > <p>On attendrait de Jonas qu'il s'en réjouisse. Il se met en colère, et il dit enfin pourquoi il avait pris la fuite : {Jonas 4:2|je savais que tu es un Dieu plein de tendresse et de bienveillance, lent à la colère, riche en amour fidèle, et qui renonce au malheur}. Il craignait donc de réussir. Il savait que Dieu menaçait ces gens pour ne pas avoir à les frapper, et il ne voulait pas les voir épargnés. Le livre se ferme sur la question que Dieu lui pose : lui, le Seigneur, n'aurait-il pas pitié de cette grande ville et de tous ceux qui y vivent ?</p>
 - **Source** : Jonas 4:10-11, derniers versets du livre ; cours 17/15, ligne 556 (« Le livre de Jonas s'achève sur la question de Dieu »).
 
 ### 2. Le jugement de la famille d'Éli
@@ -21,7 +21,7 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 - **Avant** (ligne 182) :
   > <p>Il vient d'apprendre son métier de prophète en une nuit : écouter d'abord, puis dire toute la parole, même quand elle coûte. Il grandit, tout ce qu'il annonce s'accomplit, et le pays entier le reconnaît comme prophète. Il est aussi le dernier des juges.</p>
 - **Après** (ligne 182) :
-  > <p>Il vient d'apprendre son métier de prophète en une nuit : écouter d'abord, puis dire toute la parole, même quand elle coûte. Il grandit, et les deux fils d'Éli meurent le même jour, à la guerre. Tout ce qu'il annonce s'accomplit, et le pays entier le reconnaît comme prophète. Il est aussi le dernier des juges.</p>
+  > <p>Il vient d'apprendre son métier de prophète en une nuit : écouter d'abord, puis dire toute la parole, même quand elle coûte. Il grandit, et tout ce qu'il annonce s'accomplit : les deux fils d'Éli meurent le même jour, à la guerre. Le pays entier le reconnaît comme prophète. Il est aussi le dernier des juges.</p>
 - **Source** : 1 Samuel 2:34, 3:11-20 et 4:11 ; cours 15/05, lignes 470 à 474.
 
 ### 3. Les malheurs annoncés à la famille de David
@@ -41,7 +41,7 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 - **Avant** (ligne 278) :
   > <p>Il y trouve Élie, que Dieu a chargé de lui dire : {1 Rois 21:19|Tu as assassiné, et voilà que tu prends possession !}</p>
 - **Après** (ligne 278) :
-  > <p>Il y trouve Élie. Dieu a chargé le prophète de lui annoncer que son propre sang coulera, et de lui dire d'abord pourquoi : {1 Rois 21:19|Tu as assassiné, et voilà que tu prends possession !}</p>
+  > <p>Il y trouve Élie, que Dieu a chargé de lui annoncer que son sang coulera à son tour, et pourquoi : {1 Rois 21:19|Tu as assassiné, et voilà que tu prends possession !}</p>
 - **Source** : 1 Rois 21:19.
 
 ### 5. Le malheur annoncé par Houlda
@@ -61,7 +61,7 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 - **Avant** (ligne 514) :
   > <p>Dieu demande plus encore à un prophète du royaume du Nord, Osée. Il épouse une femme, Gomer, qui le trompe, et Dieu lui demande de l'aimer encore et de la reprendre. Son foyer blessé fait comprendre ce qu'aucun discours n'aurait rendu : Dieu aime Israël comme un mari trahi, {Osée 3:1|comme le Seigneur aime les enfants d’Israël alors qu’ils se tournent vers d’autres dieux}. Ici, le signe est la vie même du prophète.</p>
 - **Après** (ligne 514) :
-  > <p>Dieu demande plus encore à un prophète du royaume du Nord, Osée. Il épouse une femme, Gomer, qui le trompe, et Dieu lui demande de l'aimer encore et de la reprendre. Osée la ramène chez lui. Son foyer blessé fait comprendre ce qu'aucun discours n'aurait rendu : Dieu aime Israël comme un mari trahi, {Osée 3:1|comme le Seigneur aime les enfants d’Israël alors qu’ils se tournent vers d’autres dieux}. Ici, le signe est la vie même du prophète.</p>
+  > <p>Dieu demande plus encore à un prophète du royaume du Nord, Osée. Il épouse une femme, Gomer, qui le trompe. Dieu lui demande de l'aimer encore, et il la reprend chez lui. Son foyer blessé fait comprendre ce qu'aucun discours n'aurait rendu : Dieu aime Israël comme un mari trahi, {Osée 3:1|comme le Seigneur aime les enfants d’Israël alors qu’ils se tournent vers d’autres dieux}. Ici, le signe est la vie même du prophète.</p>
 - **Source** : Osée 3:1-3 ; cours 17/12, ligne 130 (« la garde chez lui »).
 
 ### 7. La mort d'Achab, et Michée en prison
@@ -71,7 +71,7 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 - **Avant** (ligne 730) :
   > <p>Devant les deux rois assis sur leurs trônes, il annonce ce qu'il a vu : {1 Rois 22:17|tout Israël dispersé sur les montagnes, comme des brebis sans berger}. L'armée sera battue, et le roi mourra. L'homme aux cornes de fer le gifle. Achab le fait jeter en prison jusqu'à son retour, et Michée lui lance : si tu reviens sain et sauf, c'est que le Seigneur n'a pas parlé par moi. Achab part se battre sous un déguisement. Une flèche tirée au hasard l'atteint entre les pièces de son armure, et il meurt le soir même.</p>
 - **Après** (ligne 730) :
-  > <p>Devant les deux rois assis sur leurs trônes, il annonce ce qu'il a vu : {1 Rois 22:17|tout Israël dispersé sur les montagnes, comme des brebis sans berger}. L'armée sera battue, et le roi mourra. L'homme aux cornes de fer le gifle. Achab le fait jeter en prison jusqu'à son retour, et Michée lui lance : si tu reviens sain et sauf, c'est que le Seigneur n'a pas parlé par moi. Achab part se battre sous un déguisement. Une flèche tirée au hasard l'atteint entre les pièces de son armure, et il meurt le soir même, comme Michée l'avait dit, et comme Élie le lui avait annoncé après le meurtre de Naboth. De Michée lui-même, la Bible ne dit plus rien.</p>
+  > <p>Devant les deux rois assis sur leurs trônes, il annonce ce qu'il a vu : {1 Rois 22:17|tout Israël dispersé sur les montagnes, comme des brebis sans berger}. L'armée sera battue, et le roi mourra. L'homme aux cornes de fer le gifle. Achab le fait jeter en prison jusqu'à son retour, et Michée lui lance : si tu reviens sain et sauf, c'est que le Seigneur n'a pas parlé par moi. Ce sont ses derniers mots dans la Bible : on ne sait pas ce qu'il est devenu. Achab part se battre sous un déguisement. Après le meurtre de Naboth, Élie lui avait pourtant annoncé que son sang coulerait. Une flèche tirée au hasard l'atteint entre les pièces de son armure, et il meurt le soir même.</p>
 - **Source** : 1 Rois 21:19, 22:26-28 et 22:35-38 (« selon la parole que le Seigneur avait dite ») ; ni 1 Rois 22 ni 2 Chroniques 18 ne reparlent de Michée après son arrestation.
 
 ### 8. L'enfant « Un-reste-reviendra » chez le roi
@@ -81,7 +81,7 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 - **Avant** (ligne 953) :
   > <p>Dieu lui envoie Isaïe. Qu'il reste calme, ces deux rois ne réussiront pas. Et qu'il demande un signe, n'importe lequel, pour s'appuyer dessus. Achaz refuse, avec une phrase pieuse : il ne veut pas mettre Dieu à l'épreuve. En réalité, il a choisi de se fier à une autre force, l'empire d'Assyrie, qu'il va appeler à son secours. Isaïe perd patience. Puisque le roi ne veut pas de signe, le Seigneur en donnera un lui-même : {Isaïe 7:14|Voici que la Vierge concevra et enfantera un fils, et elle lui donnera le nom d’Emmanuel.} En hébreu, Emmanuel veut dire « Dieu avec nous ».</p>
 - **Après** (ligne 953) :
-  > <p>Dieu lui envoie Isaïe, avec son petit garçon, Un-reste-reviendra. Qu'Achaz reste calme, ces deux rois ne réussiront pas. Et qu'il demande un signe, n'importe lequel, pour s'appuyer dessus. Achaz refuse, avec une phrase pieuse : il ne veut pas mettre Dieu à l'épreuve. En réalité, il a choisi de se fier à une autre force, l'empire d'Assyrie, qu'il va appeler à son secours. Isaïe perd patience. Puisque le roi ne veut pas de signe, le Seigneur en donnera un lui-même : {Isaïe 7:14|Voici que la Vierge concevra et enfantera un fils, et elle lui donnera le nom d’Emmanuel.} En hébreu, Emmanuel veut dire « Dieu avec nous ».</p>
+  > <p>Dieu lui envoie Isaïe, accompagné de son fils « Un-reste-reviendra ». Qu'Achaz reste calme, ces deux rois ne réussiront pas. Et qu'il demande un signe, n'importe lequel, pour s'appuyer dessus. Achaz refuse, avec une phrase pieuse : il ne veut pas mettre Dieu à l'épreuve. En réalité, il a choisi de se fier à une autre force, l'empire d'Assyrie, qu'il va appeler à son secours. Isaïe perd patience. Puisque le roi ne veut pas de signe, le Seigneur en donnera un lui-même : {Isaïe 7:14|Voici que la Vierge concevra et enfantera un fils, et elle lui donnera le nom d’Emmanuel.} En hébreu, Emmanuel veut dire « Dieu avec nous ».</p>
 - **Source** : Isaïe 7:3 ; cours 17/01, ligne 1196.
 
 ### 9. Les deux rois qui menacent Achaz
@@ -91,7 +91,7 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 - **Avant** (ligne 954) :
   > <p>Le signe parlait d'abord à Achaz. Avant que cet enfant soit grand, disait Isaïe, les deux rois auraient disparu. De quel enfant s'agissait-il à ce moment-là ? On en discute encore. Mais le nom promettait plus qu'une guerre évitée. Sept siècles plus tard, saint Matthieu raconte dans son Évangile comment Marie, une jeune fille de Nazareth, met au monde Jésus en restant vierge, par la puissance de Dieu. Il cite alors cette parole d'Isaïe. L'Église y voit le plein accomplissement du signe : en Jésus, Dieu est vraiment avec nous.</p>
 - **Après** (ligne 954) :
-  > <p>Le signe parlait d'abord à Achaz. Avant que cet enfant soit grand, disait Isaïe, les deux rois auraient disparu. C'est ce qui arriva : l'Assyrie prit Damas, et tous deux furent tués. De quel enfant s'agissait-il à ce moment-là ? On en discute encore. Mais le nom promettait plus qu'une guerre évitée. Sept siècles plus tard, saint Matthieu raconte dans son Évangile comment Marie, une jeune fille de Nazareth, met au monde Jésus en restant vierge, par la puissance de Dieu. Il cite alors cette parole d'Isaïe. L'Église y voit le plein accomplissement du signe : en Jésus, Dieu est vraiment avec nous.</p>
+  > <p>Le signe parlait d'abord à Achaz. Avant que cet enfant soit grand, disait Isaïe, les deux rois auraient disparu. C'est ce qui arriva : quelques années plus tard, tous deux avaient été tués. De quel enfant s'agissait-il à ce moment-là ? On en discute encore. Mais le nom promettait plus qu'une guerre évitée. Sept siècles plus tard, saint Matthieu raconte dans son Évangile comment Marie, une jeune fille de Nazareth, met au monde Jésus en restant vierge, par la puissance de Dieu. Il cite alors cette parole d'Isaïe. L'Église y voit le plein accomplissement du signe : en Jésus, Dieu est vraiment avec nous.</p>
 - **Source** : 2 Rois 15:30 et 16:9 ; cours 17/02, ligne 839 (« Les faits ont donné raison au prophète »).
 
 ### 10. Les pierres de l'autel
@@ -111,7 +111,7 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 - **Avant** (ligne 1115) :
   > <p>La foule a raison. Jésus fait tout ce que faisaient les prophètes. Il appelle à changer de vie, il prend la défense des petits, il annonce la ruine du Temple. Il parle aussi par gestes. Quelques jours avant sa mort, il entre à Jérusalem monté sur un ânon, comme le roi humble que Zacharie annonçait. Il est rejeté chez lui, puis mis à mort à Jérusalem, comme d'autres l'avaient été avant lui. Et après sa résurrection, saint Pierre, le premier des apôtres, dira au peuple que la promesse de Moïse le concernait : le prophète que Dieu devait susciter, c'est lui.</p>
 - **Après** (ligne 1115) :
-  > <p>La foule a raison. Jésus fait tout ce que faisaient les prophètes. Il appelle à changer de vie, il prend la défense des petits, il annonce la ruine du Temple. Il parle aussi par gestes. Quelques jours avant sa mort, il entre à Jérusalem monté sur un ânon, comme le roi humble que Zacharie annonçait. Il est rejeté chez lui, à Nazareth, où l'on s'indigne de l'entendre rappeler la guérison de Naaman, l'étranger. Puis il est mis à mort à Jérusalem, comme d'autres l'avaient été avant lui. Et après sa résurrection, saint Pierre, le premier des apôtres, dira au peuple que la promesse de Moïse le concernait : le prophète que Dieu devait susciter, c'est lui.</p>
+  > <p>La foule a raison. Jésus fait tout ce que faisaient les prophètes. Il appelle à changer de vie, il prend la défense des petits, il annonce la ruine du Temple. Il parle aussi par gestes. Quelques jours avant sa mort, il entre à Jérusalem monté sur un ânon, comme le roi humble que Zacharie annonçait. Il est rejeté chez lui, à Nazareth, où l'on s'indigne de l'entendre rappeler qu'Élisée avait guéri Naaman, un étranger. Puis il est mis à mort à Jérusalem, comme d'autres l'avaient été avant lui. Et après sa résurrection, saint Pierre, le premier des apôtres, dira au peuple que la promesse de Moïse le concernait : le prophète que Dieu devait susciter, c'est lui.</p>
 - **Source** : Luc 4:24-29 ; cours 17/01, ligne 525, et 17/04, ligne 878.
 
 ## Fils légers laissés
@@ -124,3 +124,18 @@ Onze endroits réparés : 7 où la gêne était réelle, 4 où elle était lég�
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les onze fils tiennent et leurs sources ont été ouvertes. Huit réparations sont récrites, trois restent telles quelles (David, Houlda, les pierres de l'autel). Les « après » ci-dessus donnent le texte relu.
+
+- **1, Jonas** : la question suivait « le livre s'arrête là : », et la phrase se lisait mal. Elle est retournée.
+- **2, Éli** : la mort des deux fils coupait le portrait de Samuel. Elle illustre maintenant « tout ce qu'il annonce s'accomplit ».
+- **4, Naboth** : une seule phrase au lieu de deux, et la parole d'Élie garde son élan.
+- **6, Osée** : l'ordre et l'obéissance tiennent en une phrase, plus courte que l'original.
+- **7, Achab et Michée** : le paragraphe finissait sur un épilogue. Le silence de la Bible sur Michée suit maintenant ses derniers mots, l'annonce d'Élie vient avant la flèche, et « il meurt le soir même » ferme de nouveau le récit. « Comme Michée l'avait dit » est retiré : on vient de lire son annonce.
+- **8, Isaïe et son fils** : le nom reprend ses guillemets, comme à la leçon 12.
+- **9, les deux rois** : la phrase laissait croire que l'Assyrie avait tué les deux. Elle fit mourir Reçîn (2 Rois 16:9) ; Péqah fut tué par un homme de son royaume (2 Rois 15:30). Damas, inutile ici, est retiré. « Quelques années plus tard » : 734-732, cours 17/02, lignes 44 à 47 et 839.
+- **11, Nazareth** : on redit que c'est Élisée qui avait guéri Naaman, onze leçons plus tôt.
+
+Fil léger laissé en plus : Moïse « sait qu'il n'y entrera pas » (leçon 2), sans la raison. La phrase sert à demander qui parlera après lui, et la raison demanderait un récit à part. Exercices, essentiels et mots clés s'accordent avec le texte.
