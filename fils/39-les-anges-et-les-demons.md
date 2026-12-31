@@ -1,6 +1,6 @@
 # 39 · Les anges et les démons : les fils laissés ouverts
 
-Trois réels, trois légers, tous réparés. Sources : cours 39 (`cours/39/*.txt`) et la Chérubin. Contrôle passé (corps : +0,5 %).
+Trois réels et deux légers réparés ; le sixième (Pierre devant la porte) a été rendu au texte d'origine à la relecture. Sources : cours 39 (`cours/39/*.txt`) et la Chérubin. Contrôle passé (corps : +0,5 %).
 
 ## Fils réels
 
@@ -11,7 +11,7 @@ Trois réels, trois légers, tous réparés. Sources : cours 39 (`cours/39/*.txt
 - **Avant** (ligne 812) :
   > Job va crier sa douleur pendant des pages, il va demander des comptes à Dieu, et il ne le reniera pas. L'Accusateur avait tort, et le livre ne reparle plus de lui.
 - **Après** (ligne 812) :
-  > Job va crier sa douleur pendant des pages, il va demander des comptes à Dieu, et il ne le reniera pas. Dieu finira par lui répondre, sans lui dire pourquoi il a souffert ; il lui rendra le double de ses biens, et d'autres enfants lui naîtront. L'Accusateur avait tort, et le livre ne reparle plus de lui.
+  > Job va crier sa douleur pendant des pages, il va demander des comptes à Dieu, et Dieu finira par lui répondre, sans lui dire pourquoi il a souffert. Puis il lui rendra le double de ses biens, et d'autres enfants lui naîtront. Mais au temps où il n'avait plus rien, Job ne l'a pas renié. L'Accusateur avait tort, et le livre ne reparle plus de lui.
 - **Source** : Job 38:1 (Dieu répond ; dans les chapitres 38 à 41, il ne donne pas la raison de l'épreuve) ; 42:10-13 (le double de ses biens, sept fils et trois filles) ; cours 39/06, ligne 173.
 
 ### 2. La mort annoncée dans le jardin
@@ -31,19 +31,19 @@ Trois réels, trois légers, tous réparés. Sources : cours 39 (`cours/39/*.txt
 - **Avant** (ligne 652) :
   > Bien des livres racontent la chute des anges comme une scène de théâtre, avec des dialogues. La Bible ne la raconte pas. Elle l'affirme, et presque en passant. Saint Pierre écrit que {2 Pierre 2:4|Dieu n’a pas épargné les anges qui avaient péché}. Quand cela s'est passé, comment, combien sont tombés, elle ne le dit pas.
 - **Après** (ligne 652) :
-  > Bien des livres racontent la chute des anges comme une scène de théâtre, avec des dialogues. La Bible ne la raconte pas. Elle l'affirme, et presque en passant. Saint Pierre écrit que {2 Pierre 2:4|Dieu n’a pas épargné les anges qui avaient péché}. Quand cela s'est passé, comment, combien sont tombés, elle ne le dit pas. Même la guerre de Michel contre le Dragon, dans l'Apocalypse, ne décrit pas une bataille au commencement du monde : c'est une vision, et elle montre la victoire du Christ.
+  > Bien des livres racontent la chute des anges comme une scène de théâtre, avec des dialogues. La Bible ne la raconte pas, même dans l'Apocalypse : la guerre de Michel contre le Dragon est une vision, et elle montre la victoire du Christ. Cette chute, la Bible l'affirme, et presque en passant. Saint Pierre écrit que {2 Pierre 2:4|Dieu n’a pas épargné les anges qui avaient péché}. Quand cela s'est passé, comment, combien sont tombés, elle ne le dit pas.
 - **Source** : cours 39/05, ligne 76 (l'Écriture « ne raconte aucune bataille au commencement du monde : le combat que décrit l'Apocalypse, dans un langage symbolique, est lié à la victoire du Christ »).
 
-## Fils légers, réparés
+## Fils légers
 
-### 4. Pierre devant la porte
+### 4. Pierre devant la porte (réparation retirée à la relecture)
 - **Où** : leçon 8, « L'ange gardien », suite de la leçon 6.
 - **Ce que le lecteur attend** : L'ange laisse Pierre libre dans la rue, et c'est à lui de décider où aller. La leçon 8 le retrouve à la porte de ses amis, et l'y laissait.
 - **Gêne** : légère.
 - **Avant** (ligne 545) :
   > Jésus n'explique pas ce qu'il dit, car beaucoup de Juifs de son temps l'admettaient déjà. Les premiers chrétiens aussi. Souvenez-vous de Pierre, que l'ange a laissé libre dans la rue. Il va frapper à la porte d'une maison où ses amis prient pour lui. Une servante reconnaît sa voix et court le dire. On la traite de folle, puis quelqu'un propose une explication : {Actes 12:15|C’est son ange.} On croyait donc que Pierre avait le sien. Il est resté dehors à frapper pendant qu'ils en discutaient.
 - **Après** (ligne 545) :
-  > Jésus n'explique pas ce qu'il dit, car beaucoup de Juifs de son temps l'admettaient déjà. Les premiers chrétiens aussi. Souvenez-vous de Pierre, que l'ange a laissé libre dans la rue. Il va frapper à la porte d'une maison où ses amis prient pour lui. Une servante reconnaît sa voix et court le dire. On la traite de folle, puis quelqu'un propose une explication : {Actes 12:15|C’est son ange.} On croyait donc que Pierre avait le sien. Il est resté dehors à frapper pendant qu'ils en discutaient, et l'on a fini par lui ouvrir.
+  > Jésus n'explique pas ce qu'il dit, car beaucoup de Juifs de son temps l'admettaient déjà. Les premiers chrétiens aussi. Souvenez-vous de Pierre, que l'ange a laissé libre dans la rue. Il va frapper à la porte d'une maison où ses amis prient pour lui. Une servante reconnaît sa voix et court le dire. On la traite de folle, puis quelqu'un propose une explication : {Actes 12:15|C’est son ange.} On croyait donc que Pierre avait le sien. Il est resté dehors à frapper pendant qu'ils en discutaient.
 - **Source** : Actes 12:16 ; cours 39/03, ligne 1209.
 
 ### 5. Corneille et « un certain Pierre »
@@ -53,17 +53,17 @@ Trois réels, trois légers, tous réparés. Sources : cours 39 (`cours/39/*.txt
 - **Avant** (ligne 399) :
   > Plus tard, un officier romain nommé Corneille cherche Dieu et ne connaît pas l'Évangile. Un ange lui apparaît. Il pourrait tout lui expliquer. Il lui dit seulement d'envoyer chercher un certain Pierre, au bord de la mer. Dieu a confié aux hommes l'annonce de l'Évangile, et l'ange ouvre le chemin à celui qui doit parler.
 - **Après** (ligne 399) :
-  > Plus tard, un officier romain nommé Corneille cherche Dieu et ne connaît pas l'Évangile. Un ange lui apparaît. Il pourrait tout lui expliquer. Il lui dit seulement d'envoyer chercher Pierre, qui loge alors au bord de la mer, et c'est Pierre qui viendra lui parler de Jésus. Dieu a confié aux hommes l'annonce de l'Évangile, et l'ange ouvre le chemin à celui qui doit parler.
+  > Plus tard, un officier romain nommé Corneille cherche Dieu et ne connaît pas l'Évangile. Un ange lui apparaît. Il pourrait tout lui expliquer. Il lui dit seulement d'envoyer chercher Pierre, et c'est Pierre qui viendra lui parler de Jésus. Dieu a confié aux hommes l'annonce de l'Évangile, et l'ange ouvre le chemin à celui qui doit parler.
 - **Source** : Actes 10:5-6 et 10:33-43 ; cours 39/03, lignes 1218 et 1223.
 
 ### 6. Les sept anges de Raphaël
 - **Où** : leçon 7, « Leurs noms et leurs rangs », suite de la leçon 1.
 - **Ce que le lecteur attend** : Raphaël se dit « l'un des sept anges » : qui sont les autres ? La réponse est dans la leçon 7 (Dieu n'a fait connaître que trois noms), et rien ne la reliait à cette parole.
 - **Gêne** : légère.
-- **Avant** (ligne 476) :
-  > Michel combat et protège, Gabriel annonce, Raphaël accompagne et guérit. L'Église les fête ensemble le 29 septembre. On les appelle archanges, « anges de premier rang » en grec. Mais les autres ? Celui qui arrêta la main d'Abraham, celui du tombeau, celui de la prison ?
-- **Après** (ligne 476) :
-  > Michel combat et protège, Gabriel annonce, Raphaël accompagne et guérit. L'Église les fête ensemble le 29 septembre. On les appelle archanges, « anges de premier rang » en grec. Mais les autres ? Celui qui arrêta la main d'Abraham, celui du tombeau, celui de la prison ? Et le reste des sept anges dont parlait Raphaël ?
+- **Avant** (ligne 478) :
+  > Nous ne savons des anges que ce que Dieu nous en apprend. Il a fait connaître trois noms. Uriel et bien d'autres viennent d'ailleurs, soit de la magie, soit d'écrits anciens que l'Église n'a pas reçus dans la Bible et que l'on appelle apocryphes.
+- **Après** (ligne 478) :
+  > Nous ne savons des anges que ce que Dieu nous en apprend. Il a fait connaître trois noms. Raphaël se disait l'un des sept anges qui se tiennent devant le Seigneur, et il n'a pas nommé les autres. Uriel et bien d'autres viennent d'ailleurs, soit de la magie, soit d'écrits anciens que l'Église n'a pas reçus dans la Bible et que l'on appelle apocryphes.
 - **Source** : Tobie 12:15 ; cours 39/02, lignes 1163-1164.
 
 ## Fils légers, laissés
@@ -77,3 +77,16 @@ Trois réels, trois légers, tous réparés. Sources : cours 39 (`cours/39/*.txt
 - **Pourquoi un ange pour Pierre et aucun pour Jacques** (leçon 6), **les signes que l'exorciste examine** (leçon 15) : le texte dit lui-même qu'il s'arrête là, et pourquoi.
 
 Rien ne demande de décision d'Emmanuel.
+
+## Relecture
+
+Initiation relue en entier, chaque ajout contrôlé dans la Chérubin et le cours 39.
+
+- **Job (1)** : gardé, réordonné. Les biens rendus s'étaient glissés entre « il ne le reniera pas » et « L'Accusateur avait tort », et semblaient lui donner raison. On dit maintenant que Job est resté fidèle quand il n'avait plus rien, ce qui répond à l'attaque, et la phrase forte ferme toujours le paragraphe (Job 38:1 ; 42:10-13).
+- **La mort annoncée dans le jardin (2)** : gardé tel quel (Genèse 3:19 et 3:23-24).
+- **La guerre dans le ciel (3)** : gardé, plus court et déplacé là où la question se pose, après « La Bible ne la raconte pas ». Le paragraphe retrouve sa fin, « elle ne le dit pas » (cours 39/05, ligne 76).
+- **Pierre devant la porte (4)** : retiré. L'épilogue n'apprenait rien et affaiblissait la dernière phrase, Pierre laissé dehors pendant qu'on discute. La leçon 6 a déjà dit qu'il est libre.
+- **Corneille (5)** : gardé, sans le logement au bord de la mer, dont le lecteur n'a que faire.
+- **Les sept anges (6)** : déplacé de la question à la réponse. « Le reste des sept anges » laissait croire que Michel et Gabriel en font partie, ce que l'Écriture ne dit pas, et ajoutait une question sans réponse directe. On dit maintenant que Raphaël n'a pas nommé les autres (Tobie 12:15), ce qui prépare la phrase sur Uriel.
+- **Fils oubliés** : aucun autre fil réel. Les fils légers laissés le restent à bon droit.
+- **Accord** : exercices, corrigés, essentiel et mots clés disent la même chose que le texte (le corrigé « La part de l'ange » disait déjà que Pierre parlera de Jésus à Corneille).

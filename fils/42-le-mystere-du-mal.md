@@ -11,7 +11,7 @@ Trois réels et cinq légers réparés. Sources : la Chérubin, les cours 42, 14
 - **Avant** (ligne 27) :
   > <p>Ces mots auraient pu être effacés, comme une parole de colère que l'on regrette. Ils ont été gardés, et l'Église les reçoit comme parole de Dieu. Celui qui les répète n'est donc pas sorti de la foi. Habacuc ne parle pas contre Dieu dans son dos : il se tourne vers lui et attend une réponse. Se plaindre à Dieu, c'est encore lui parler.</p>
 - **Après** (ligne 27) :
-  > <p>Ces mots auraient pu être effacés, comme une parole de colère que l'on regrette. Ils ont été gardés, et l'Église les reçoit comme parole de Dieu. Celui qui les répète n'est donc pas sorti de la foi. Habacuc ne parle pas contre Dieu dans son dos : il se tourne vers lui et attend une réponse. Elle vient : Dieu ne le blâme pas, il lui promet que la justice arrivera à son heure, et il lui demande de l'attendre. Se plaindre à Dieu, c'est encore lui parler.</p>
+  > <p>Ces mots auraient pu être effacés, comme une parole de colère que l'on regrette. Ils ont été gardés, et l'Église les reçoit comme parole de Dieu. Celui qui les répète n'est donc pas sorti de la foi. Habacuc ne parle pas contre Dieu dans son dos : il se tourne vers lui et attend une réponse. Elle vient. Dieu ne lui reproche pas sa plainte : il lui promet que la justice arrivera à son heure, et lui demande de l'attendre. Se plaindre à Dieu, c'est encore lui parler.</p>
 - **Source** : Habacuc 2:1-4 (Chérubin) ; cours/42/04.txt, l. 325 (« une promesse de justice ») et l. 358 (« Dieu ne l'en blâme pas »).
 
 ### 2. L'ennemi qui sème l'ivraie
@@ -31,7 +31,7 @@ Trois réels et cinq légers réparés. Sources : la Chérubin, les cours 42, 14
 - **Avant** (ligne 927) :
   > <p>Et le pardon ? Dieu l'offre au pire des criminels qui se repent. Mais « la grâce n'exclut pas la justice » (<i>Spe salvi</i> 44) : Dieu ne fait pas comme si le mal n'avait pas eu lieu, et les bourreaux ne s'assiéront pas à côté de leurs victimes comme si rien ne s'était passé. Il jugera en connaissant tout, et lui qui a vu couler chaque larme ne se trompera pas.</p>
 - **Après** (ligne 927) :
-  > <p>Et le pardon ? Dieu l'offre au pire des criminels qui se repent. Celui qui s'obstine dans un tel mal et refuse ce pardon jusqu'à la mort reste séparé de Dieu pour toujours, par son propre choix : c'est ce que l'Église appelle l'enfer. Et même quand Dieu pardonne, « la grâce n'exclut pas la justice » (<i>Spe salvi</i> 44) : il ne fait pas comme si le mal n'avait pas eu lieu, et les bourreaux ne s'assiéront pas à côté de leurs victimes comme si rien ne s'était passé. Il jugera en connaissant tout, et lui qui a vu couler chaque larme ne se trompera pas.</p>
+  > <p>Et le pardon ? Dieu l'offre au pire des criminels qui se repent. Celui qui s'obstine dans son crime et refuse ce pardon jusqu'à la mort reste séparé de Dieu pour toujours, par son propre choix. C'est ce que l'Église appelle l'enfer. Et même quand Dieu pardonne, « la grâce n'exclut pas la justice » (<i>Spe salvi</i> 44) : il ne fait pas comme si le mal n'avait pas eu lieu, et les bourreaux ne s'assiéront pas à côté de leurs victimes comme si rien ne s'était passé. Il jugera en connaissant tout, et lui qui a vu couler chaque larme ne se trompera pas.</p>
 - **Source** : cours/76/03.txt, l. 195-197 (<i>Catéchisme</i>, n. 1033 : péché mortel, sans repentir, refus de l'amour de Dieu, « pour toujours par notre propre choix libre ») ; cours/42/02.txt, l. 808 (n. 1035).
 
 ## Fils légers réparés
@@ -63,7 +63,7 @@ Trois réels et cinq légers réparés. Sources : la Chérubin, les cours 42, 14
 - **Avant** (ligne 307) :
   > <p>Mais il suffisait que l'un d'eux refuse de rendre le mal pour que la chaîne s'arrête. Elle n'est jamais fatale. Un enfant maltraité n'est pas condamné à maltraiter les siens, et beaucoup de ceux qui ont souffert mettent leur courage à ne pas faire souffrir.</p>
 - **Après** (ligne 307) :
-  > <p>Mais il suffisait que l'un d'eux refuse de rendre le mal pour que la chaîne s'arrête. C'est ce que Dieu avait voulu après le meurtre d'Abel : il avait chassé Caïn de sa terre, mais en mettant sur lui un signe, pour que personne ne le tue à son tour. La chaîne n'est jamais fatale. Un enfant maltraité n'est pas condamné à maltraiter les siens, et beaucoup de ceux qui ont souffert mettent leur courage à ne pas faire souffrir.</p>
+  > <p>Mais il suffisait que l'un d'eux refuse de rendre le mal pour que la chaîne s'arrête. Elle n'est jamais fatale. Dieu lui-même avait voulu l'arrêter après le meurtre d'Abel : il avait chassé Caïn de sa terre, mais en mettant sur lui un signe, pour que personne ne le tue à son tour. Un enfant maltraité n'est pas condamné à maltraiter les siens, et beaucoup de ceux qui ont souffert mettent leur courage à ne pas faire souffrir.</p>
 - **Source** : Genèse 4:11-15 (Chérubin) ; cours/14/02.txt, l. 767 et 790.
 
 ### 7. La réponse de Lactance
@@ -73,7 +73,7 @@ Trois réels et cinq légers réparés. Sources : la Chérubin, les cours 42, 14
 - **Avant** (ligne 54) :
   > <p>Le dilemme oublie donc une possibilité. Il ne connaît que deux réponses : Dieu ne peut pas, ou Dieu ne veut pas. La foi en donne une troisième. Dieu pourrait empêcher tel mal, il ne le veut pas pour lui-même, et il le permet en vue d'un bien que sa sagesse connaît. Quant à la dernière branche, le croyant la tient pour vraie. Dieu veut vaincre le mal et il le peut, mais à sa manière et en son temps. Rien n'obligeait à conclure que le mal devrait avoir déjà disparu.</p>
 - **Après** (ligne 54) :
-  > <p>Le dilemme oublie donc une possibilité. Il ne connaît que deux réponses : Dieu ne peut pas, ou Dieu ne veut pas. La foi en donne une troisième. Dieu pourrait empêcher tel mal, il ne le veut pas pour lui-même, et il le permet en vue d'un bien que sa sagesse connaît. Lactance répondait déjà dans ce sens : si Dieu laisse les maux, disait-il, c'est pour donner à l'homme un bien plus grand, la sagesse et la vertu. Quant à la dernière branche, le croyant la tient pour vraie. Dieu veut vaincre le mal et il le peut, mais à sa manière et en son temps. Rien n'obligeait à conclure que le mal devrait avoir déjà disparu.</p>
+  > <p>Le dilemme oublie donc une possibilité. Il ne connaît que deux réponses : Dieu ne peut pas, ou Dieu ne veut pas. La foi en donne une troisième. Dieu pourrait empêcher tel mal, il ne le veut pas pour lui-même, et il le permet en vue d'un bien que sa sagesse connaît. Lactance ouvrait déjà cette voie : pour lui, ce bien était la sagesse et la vertu, que l'homme n'acquiert pas sans avoir des maux à vaincre. Quant à la dernière branche, le croyant la tient pour vraie. Dieu veut vaincre le mal et il le peut, mais à sa manière et en son temps. Rien n'obligeait à conclure que le mal devrait avoir déjà disparu.</p>
 - **Source** : cours/42/01.txt, partie « La réponse de Lactance ».
 
 ## Fils légers laissés
