@@ -90,3 +90,12 @@ Initiation relue en entier, chaque ajout contrôlé dans les cours 01, 27 et 62 
 - **Tertullien** : phrase coupée en deux, plus légère.
 - **« Pénitence »** : un fil léger oublié, refermé (n° 9).
 - Fatima (les deux premières parties, l'évêque en blanc), la chapelle de Lourdes, Rome devant Montanus, Job et Élisabeth : gardés tels quels. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 5 phrases retouchées.
+- **Avant** : « Des années plus tard, Jacob revient. En chemin, Dieu lui donne un nom nouveau, <b>Israël</b>, qui deviendra celui de tout un peuple, et son frère court l'embrasser. Les douze fils de Jacob sont à l'origine »
+  **Après** : « Des années plus tard, Jacob revient, et son frère court l'embrasser. En chemin, Dieu a donné à Jacob un nom nouveau, <b>Israël</b>, qui deviendra celui de tout un peuple. Ses douze fils sont à l'origine »
+- **Avant** : « Elle écrit la dernière en 1944, sur l'ordre »
+  **Après** : « La dernière, elle l'écrit en 1944, sur l'ordre »
+- **Avant** : « Le commentaire de Fatima le remarque aussi. La vision montrait un pape tué. Or le pape saint Jean-Paul II, »
+  **Après** : « Le commentaire de Fatima le remarque aussi : la vision montrait un pape tué. Or le pape saint Jean-Paul II, »

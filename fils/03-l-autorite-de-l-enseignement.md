@@ -140,3 +140,10 @@ Les faits ajoutés sont vérifiés un à un dans les cours et dans la Chérubin 
 - **Source** : cours/33/06.txt, lignes 708, 737 et 742 (« Le livre inquiète Rome ») ; cours/03/11.txt, ligne 595
 
 Exercices, corrigés, essentiel et mots clés relus en entier : aucun désaccord avec le texte réparé. Aucune décision demandée à Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « le condamne et l'oblige à se rétracter. Il finira sa vie en résidence surveillée. Il avait raison »
+  **Après** : « le condamne et l'oblige à se rétracter ; il finira sa vie en résidence surveillée. Il avait raison »
+- **Avant** : « L'Église a maintenu l'enseignement de l'encyclique. Elle distingue avec soin cette contestation de la difficulté personnelle »
+  **Après** : « L'Église a maintenu l'enseignement de l'encyclique, et elle distingue avec soin cette contestation de la difficulté personnelle »

@@ -154,3 +154,8 @@ Initiation relue en entier, chaque ajout contrôlé dans sa source ouverte (cour
 - Leçon 19 : Polycarpe relié à Irénée (fil 14).
 
 Les autres réparations restent telles quelles. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Les quatre fils légers laissés le restent, pour les raisons données. Aucune décision à demander.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Un franciscain y parvient, Jean Duns Scot, mort en 1308, qui s'écartait déjà de Thomas sur la venue du Fils de Dieu. »
+  **Après** : « Un franciscain mort en 1308, Jean Duns Scot, y parvient. Il s'écartait déjà de Thomas sur la venue du Fils de Dieu. »
