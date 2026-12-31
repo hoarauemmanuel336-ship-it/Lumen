@@ -63,7 +63,7 @@ Deux fils réels et six légers réparés (après relecture : le fil 5 est rendu
   > L'huile a le même sens. « Christ » est un mot grec qui veut dire « celui qui a reçu l'onction ». Après le chrême, les baptisés peuvent donc être appelés à leur tour des « christs ».
 - **Après**
   > Il y avait aussi deux huiles. La première, avant l'eau, chassait les traces du démon. La seconde, l'huile parfumée, a rendu les baptisés semblables au Christ. « Christ » est un mot grec qui veut dire « celui qui a reçu l'onction ». Après le chrême, ils peuvent donc être appelés à leur tour des « christs ».
-- **Source** : cours 24/06, lignes 654 et 661 environ (« conformes au Fils de Dieu », mystagogie 3, 1).
+- **Source** : cours 24/06, lignes 654 et 662 (« conformes au Fils de Dieu », mystagogie 3, 1).
 
 ## 7. Le front (légère)
 - **Où** : leçon 11 (« Un tombeau et une mère »).
