@@ -10,3 +10,5 @@
 - 33-vatican-ii-et-apres : annonce retirée (les démissions des évêques du Chili, 2018) ; le pape en a accepté trois le 11 juin 2018 (Vatican News), phrase prête.
 - 33-de-leon-xiii-a-pie-xii : réhabilitation de Dreyfus et issue de la guerre d'Espagne absentes des cours (facultatif).
 - 26-la-vie-les-confessions : résultat de l'enquête d'Augustin sur ses clercs, à vérifier dans le Sermon 356 (facultatif).
+- 71-la-penitence : les cours ne disent pas si celui qui a trompé sa femme doit le lui révéler ; l'initiation se tait (facultatif).
+- COURS à vérifier : 68/05 (la vidéo du prêtre de Detroit, vue avant ou après la décision de Rome), 32/10 et 32/07 (Kulturkampf 1871-1887), 55/02 (Irénée et Victor).
