@@ -146,7 +146,7 @@ Texte entier passé par la skill, prose, encadrés, exercices, corrigés, essent
   - **Après** : L'épée est placée au milieu
 - **Leçon 11**
   - **Avant** : Il raconte autre chose, qui commence dans une ville inquiète. Oublions un moment la crèche, et suivons-le.
-  - **Après** : Oublions un moment la crèche : son récit commence dans une ville inquiète.
+  - **Après** : Son récit commence dans une ville inquiète. Oublions un moment la crèche, et suivons-le.
 - **Leçon 12**
   - **Avant** : et l'envoie plus au nord, en Galilée. Obéir à Dieu ne l'a jamais empêché de réfléchir.
   - **Après** : et l'envoie plus au nord, en Galilée.
