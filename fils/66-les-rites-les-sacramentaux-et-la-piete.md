@@ -1,6 +1,6 @@
 # 66 · Les rites, les sacramentaux et la piété : les fils laissés ouverts
 
-Quatre réels, cinq légers, tous réparés. Quatre légers laissés. Sources : cours 66, 25, 26, 29, 30 et 62, et la Chérubin. Contrôle passé (corps : +100 mots sur 30 900).
+Quatre réels, quatre légers, tous réparés. Six légers laissés. Sources : cours 66, 25, 26, 29, 30 et 62, et la Chérubin.
 
 ## Fils réels
 
@@ -21,7 +21,7 @@ Quatre réels, cinq légers, tous réparés. Quatre légers laissés. Sources : 
 - **Avant** (ligne 122) :
   > En 1439, des évêques latins et grecs se retrouvent en concile à Florence, en Italie, pour tenter de se réunir. Il leur faut régler la question du pain. Ils répondent ceci : le corps du Christ est vraiment consacré avec du pain de froment, levé ou non, et chaque prêtre suivra la coutume de son Église.
 - **Après** (ligne 122) :
-  > En 1439, des évêques latins et grecs se retrouvent en concile à Florence, en Italie, pour tenter de se réunir. Il leur faut régler la question du pain. Ils répondent ceci : le corps du Christ est vraiment consacré avec du pain de froment, levé ou non, et chaque prêtre suivra la coutume de son Église. L'union signée alors n'a pas duré ; la réponse sur le pain est restée.
+  > En 1439, des évêques latins et grecs se retrouvent en concile à Florence, en Italie, pour tenter de se réunir. Il leur faut régler la question du pain. Ils répondent ceci : le corps du Christ est vraiment consacré avec du pain de froment, levé ou non, et chaque prêtre suivra la coutume de son Église. L'union qu'ils signent ne durera pas, mais ce qu'ils ont dit du pain est resté.
 - **Source** : cours 29/08, lignes 678, 715 et 1086 ; cours 29/03, ligne 1123 ; cours 30/03, ligne 769.
 
 ### 3. L'image de Guadalupe
@@ -31,7 +31,7 @@ Quatre réels, cinq légers, tous réparés. Quatre légers laissés. Sources : 
 - **Avant** (ligne 1477) :
   > En 1531, selon la tradition, la Vierge Marie apparaît près de Mexico. Elle ne se montre ni à l'évêque ni à un capitaine, mais à Juan Diego, un Indien converti. L'image qui en est restée porte les traits d'une jeune femme métisse, avec des signes que les peuples du pays savaient lire.
 - **Après** (ligne 1477) :
-  > En 1531, selon la tradition, la Vierge Marie apparaît près de Mexico. Elle ne se montre ni à l'évêque ni à un capitaine, mais à Juan Diego, un Indien converti, et elle lui demande une église en ce lieu. L'évêque veut un signe. Juan Diego lui apporte dans son manteau, raconte-t-on, des roses cueillies en plein hiver, et quand il l'ouvre, l'image de la Vierge est sur l'étoffe. Elle porte les traits d'une jeune femme métisse, avec des signes que les peuples du pays savaient lire.
+  > En 1531, selon la tradition, la Vierge Marie apparaît près de Mexico. Elle ne se montre ni à l'évêque ni à un capitaine, mais à Juan Diego, un Indien converti. Elle l'envoie demander à l'évêque une église à cet endroit, et l'évêque veut un signe. Juan Diego lui apporte dans son manteau des roses cueillies en plein hiver ; quand il l'ouvre, raconte-t-on, l'image de la Vierge est sur l'étoffe. Elle porte les traits d'une jeune femme métisse, avec des signes que les peuples du pays savaient lire.
 - **Source** : cours 62/08, lignes 331 à 334 ; « selon la tradition » et « raconte-t-on » gardent au récit son degré.
 
 ### 4. La mère et son fils malade
@@ -63,7 +63,7 @@ Quatre réels, cinq légers, tous réparés. Quatre légers laissés. Sources : 
 - **Avant** (ligne 524) :
   > En Roumanie, en 1948, l'histoire recommence presque à l'identique. L'Église gréco-catholique est déclarée dissoute, et tous ses évêques sont emprisonnés. Sept d'entre eux, morts en prison ou des suites de leur captivité, ont été béatifiés, c'est-à-dire proposés par le pape à la prière et à l'exemple des chrétiens.
 - **Après** (ligne 524) :
-  > En Roumanie, en 1948, l'histoire recommence presque à l'identique. L'Église gréco-catholique est déclarée dissoute, et elle vivra cachée, elle aussi, jusqu'en 1989-1990. Tous ses évêques sont emprisonnés. Sept d'entre eux, morts en prison ou des suites de leur captivité, ont été béatifiés, c'est-à-dire proposés par le pape à la prière et à l'exemple des chrétiens.
+  > En Roumanie, en 1948, l'histoire recommence presque à l'identique. L'Église gréco-catholique est déclarée dissoute, tous ses évêques sont emprisonnés, et elle aussi vit cachée pendant une quarantaine d'années. Sept de ces évêques, morts en prison ou des suites de leur captivité, ont été béatifiés, c'est-à-dire proposés par le pape à la prière et à l'exemple des chrétiens.
 - **Source** : cours 66/03, lignes 728 et 762.
 
 ### 7. La réponse de Vladimir à ses envoyés
@@ -83,18 +83,8 @@ Quatre réels, cinq légers, tous réparés. Quatre légers laissés. Sources : 
 - **Avant** (ligne 1182) :
   > Une femme va nous dire ce qui reste à faire quand tout le monde est rentré du cimetière. En 387, Monique est malade, loin de chez elle, dans un port d'Italie. Elle est africaine, et elle avait toujours voulu reposer dans son pays, auprès de son mari. Ses fils s'en inquiètent. Elle leur dit de ne pas se mettre en peine pour cela. Elle ne leur demande ni tombe ni monument. Elle leur demande une seule chose : qu'ils se souviennent d'elle à l'autel du Seigneur, où qu'ils soient. L'un de ces fils était saint Augustin, et c'est lui qui le raconte.
 - **Après** (ligne 1182) :
-  > Une femme va nous dire ce qui reste à faire quand tout le monde est rentré du cimetière. En 387, Monique est malade, loin de chez elle, dans un port d'Italie. Elle est africaine, et elle avait toujours voulu reposer dans son pays, auprès de son mari. Ses fils s'en inquiètent. Elle leur dit de ne pas se mettre en peine pour cela. Elle ne leur demande ni tombe ni monument. Elle leur demande une seule chose : qu'ils se souviennent d'elle à l'autel du Seigneur, où qu'ils soient. Elle meurt dans ce port, et c'est là qu'on l'enterre. L'un de ses fils était saint Augustin, et c'est lui qui le raconte.
-- **Source** : cours 26/01, lignes 979 et 1019 ; cours 66/05, ligne 142.
-
-### 9. L'arche prise par les Philistins
-- **Où** : leçon 22, « Deux manières de tricher ».
-- **Ce que le lecteur attend** : la leçon 4 montre David dansant devant l'arche : elle est donc revenue.
-- **Gêne** : légère.
-- **Avant** (ligne 1730) :
-  > On peut aussi s'abriter derrière le signe pour ne rien changer à sa vie. Bien avant Ézékias, Israël vient de perdre une bataille contre un peuple voisin, les Philistins. Pourquoi Dieu a-t-il laissé faire ? Les anciens posent la question, et n'attendent pas la réponse. Ils envoient chercher l'arche de l'Alliance, le coffre sacré qui était le signe le plus saint de la présence de Dieu : {1 Samuel 4:3|qu’elle vienne au milieu de nous et nous sauve de la main de nos ennemis !} Quand elle entre dans le camp, la clameur fait trembler la terre. La bataille reprend, la défaite est pire encore, et l'arche est prise. Ils avaient emporté le signe de Dieu sans se tourner vers Dieu.
-- **Après** (ligne 1730) :
-  > On peut aussi s'abriter derrière le signe pour ne rien changer à sa vie. Bien avant Ézékias, Israël vient de perdre une bataille contre un peuple voisin, les Philistins. Pourquoi Dieu a-t-il laissé faire ? Les anciens posent la question, et n'attendent pas la réponse. Ils envoient chercher l'arche de l'Alliance, le coffre sacré qui était le signe le plus saint de la présence de Dieu : {1 Samuel 4:3|qu’elle vienne au milieu de nous et nous sauve de la main de nos ennemis !} Quand elle entre dans le camp, la clameur fait trembler la terre. La bataille reprend, la défaite est pire encore, et l'arche tombe pour sept mois aux mains de l'ennemi. Ils avaient emporté le signe de Dieu sans se tourner vers Dieu.
-- **Source** : 1 Samuel 6:1 (« L'arche du Seigneur resta sept mois au pays des Philistins »).
+  > Une femme va nous dire ce qui reste à faire quand tout le monde est rentré du cimetière. En 387, Monique est mourante, loin de chez elle, dans un port d'Italie. Elle est africaine, et elle avait toujours voulu reposer dans son pays, auprès de son mari. Ses fils s'en inquiètent. Elle leur dit de ne pas se mettre en peine pour cela. Elle ne leur demande ni tombe ni monument. Elle leur demande une seule chose : qu'ils se souviennent d'elle à l'autel du Seigneur, où qu'ils soient. L'un de ces fils était saint Augustin, et c'est lui qui le raconte.
+- **Source** : cours 66/05, ligne 1166 (« mourant à Ostie loin de sa terre ») ; cours 26/01, ligne 979.
 
 ## Fils légers laissés
 - **La réponse de Marthe à Jésus** (leçon 14) : la question s'adresse aussi à Jeanne et ferme bien le paragraphe ; Lazare sort du tombeau dans la leçon 15, et la leçon 17 dit que Jésus l'a fait revivre.
@@ -102,5 +92,19 @@ Quatre réels, cinq légers, tous réparés. Quatre légers laissés. Sources : 
 - **La révolte de Judas Maccabée** (leçon 15) : seul compte son geste pour les morts.
 - **Simon le magicien, appelé à se convertir** (leçon 22) : il demande que l'on prie pour lui (Actes 8:24), et l'Écriture ne dit pas la suite ; l'ajouter ouvrirait une question de plus.
 
+- **L'arche prise par les Philistins** (leçon 22) : la défaite a montré ce qu'il en coûte de s'abriter derrière un signe, et le récit n'appelle pas d'épilogue.
+- **Les paysans des Andes** (leçon 19, question d'ouverture) : ils ne reviennent pas, mais la leçon répond à la question par le Mexique, les posadas et l'Incarnation.
+
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Texte lu en entier, chaque ajout contrôlé dans les cours. Les « après » ci-dessus donnent le texte relu.
+- **Florence** : phrase refaite. Le mot « réponse » revenait trois fois en trois phrases, et le balancement au point-virgule sonnait comme une chute.
+- **Guadalupe** : le récit sautait une étape (la Vierge demande une église, et l'évêque veut un signe, sans que Juan Diego soit allé le trouver). Elle l'envoie maintenant à l'évêque (cours 62/08, ligne 331). La phrase « ni à l'évêque ni à un capitaine, mais à Juan Diego » se ferme de nouveau sur lui.
+- **Roumanie** : « elle vivra cachée jusqu'en 1989-1990 » coupait le récit au futur entre la dissolution et l'arrestation des évêques, avec une date lourde. L'ordre des faits est rétabli, au présent, et « une quarantaine d'années » répond aux « plus de quarante ans » de l'Ukraine (cours 66/03, lignes 728 et 762).
+- **Monique** : l'épilogue (« Elle meurt dans ce port, et c'est là qu'on l'enterre ») est retiré : il séparait sa demande du témoignage de son fils. « Mourante », à la place de « malade », dit la même chose dès le début. « L'un de ces fils » est rétabli.
+- **L'arche** : « tombe pour sept mois aux mains de l'ennemi » est retiré. La précision affaiblissait la défaite et faisait demander comment l'arche était revenue. Le texte d'origine est rétabli.
+- **Gardés tels quels** : Milan, la mère et son fils, Pépin, Vladimir ; faits vérifiés dans les sources indiquées.
+- **Exercices, corrigés, essentiel, mots clés** : aucun ne touche aux points changés d'une façon qui les contredise.
+- **Fil réel oublié** : aucun.

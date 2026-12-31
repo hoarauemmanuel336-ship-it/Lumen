@@ -1,6 +1,6 @@
 # 67 · Les sacrements en général : les fils laissés ouverts
 
-Quatre réels et trois légers réparés. Contrôle passé (corps : 23 366 → 23 476 mots).
+Quatre réels et trois légers réparés. Contrôle passé (corps : 23 366 → 23 481 mots).
 
 ## 1. La fin de la querelle des donatistes
 - **Où** : leçon 8, « Quand le ministre est indigne », début de la partie « Indigne ou incapable », juste après « « C'est lui qui baptise » ».

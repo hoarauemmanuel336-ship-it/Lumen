@@ -11,7 +11,7 @@ Deux réels et trois légers, tous réparés. Les lignes sont celles de `71-la-p
 - **Avant** (ligne 908) :
   > <p>Revenons à Daniel. Il a prié pour ses enfants, il leur a demandé pardon. Est-il quitte ? Il reste l'argent. Dieu lui a pardonné ce vol, et l'entreprise n'a toujours pas ce qui lui appartient.</p>
 - **Après** (ligne 908) :
-  > <p>Revenons à Daniel. Il a prié pour ses enfants, il leur a demandé pardon. Est-il quitte ? Pas encore. Il a trahi la confiance de sa femme, et elle se répare avec le temps, par des gestes patients de vérité et d'attention. Et il reste l'argent. Dieu lui a pardonné ce vol, et l'entreprise n'a toujours pas ce qui lui appartient.</p>
+  > <p>Revenons à Daniel. Il a prié pour ses enfants, il leur a demandé pardon. Est-il quitte ? Pas encore. Il a trompé sa femme, et la confiance blessée se répare avec le temps, par des gestes patients de vérité et d'attention. Il reste aussi l'argent. Dieu lui a pardonné ce vol, et l'entreprise n'a toujours pas ce qui lui appartient.</p>
 - **Accord** : l'essentiel de la leçon 12 suit.
 - **Avant** (ligne 920) :
   > <li>Même pardonné, on doit rendre le bien volé et réparer la réputation que l'on a blessée.</li>
@@ -26,7 +26,7 @@ Deux réels et trois légers, tous réparés. Les lignes sont celles de `71-la-p
 - **Avant** (ligne 893) :
   > <p>Le concile de Trente leur donne raison sur le point de départ. Le Christ a pleinement réparé pour tous nos péchés, et rien ne manque à ce qu'il a fait. Nos petites réparations n'ajoutent donc rien à la sienne, et elles tirent de lui toute leur force. Pourquoi alors en demander ? Un père construit une cabane, et son fils veut l'aider. Il irait plus vite seul. Il lui tend pourtant le marteau, parce qu'il veut faire cela avec lui, et que l'enfant y grandira. Le Christ unit de même à son œuvre ceux qu'il a pardonnés. Il guérit un homme en lui donnant une part à sa guérison.</p>
 - **Après** (ligne 893) :
-  > <p>Le concile de Trente leur donne raison sur le point de départ. Le Christ a pleinement réparé pour tous nos péchés, et rien ne manque à ce qu'il a fait. Mais le concile ne suit pas Calvin plus loin : la Bible montre des pardons qui laissent une peine, comme celui d'Israël au désert. Nos petites réparations n'ajoutent rien à celle du Christ, et elles tirent de lui toute leur force. Pourquoi alors en demander ? Un père construit une cabane, et son fils veut l'aider. Il irait plus vite seul. Il lui tend pourtant le marteau, parce qu'il veut faire cela avec lui, et que l'enfant y grandira. Le Christ unit de même à son œuvre ceux qu'il a pardonnés. Il guérit un homme en lui donnant une part à sa guérison.</p>
+  > <p>À Calvin, le concile de Trente répond que la Bible montre des pardons qui laissent une peine ; celui d'Israël au désert en est un. Sur le point de départ, en revanche, il leur donne raison à tous deux. Le Christ a pleinement réparé pour tous nos péchés, et rien ne manque à ce qu'il a fait. Nos petites réparations n'ajoutent donc rien à la sienne, et elles tirent de lui toute leur force. Pourquoi alors en demander ? Un père construit une cabane, et son fils veut l'aider. Il irait plus vite seul. Il lui tend pourtant le marteau, parce qu'il veut faire cela avec lui, et que l'enfant y grandira. Le Christ unit de même à son œuvre ceux qu'il a pardonnés. Il guérit un homme en lui donnant une part à sa guérison.</p>
 - **Source** : cours 71/05, lignes 194 à 200 (les exemples de l'Écriture), 892 (Calvin) et le tableau des canons 12 et 15 de Trente (« Dieu ne remet pas toujours toute la peine avec la faute ») ; Nombres 14:20-23.
 
 ## Fils légers réparés
@@ -38,7 +38,7 @@ Deux réels et trois légers, tous réparés. Les lignes sont celles de `71-la-p
 - **Avant** (ligne 273) :
   > <p>On peut alors s'étonner : si Dieu pardonne par bonté, pourquoi demander quelque chose à David ?</p>
 - **Après** (ligne 273) :
-  > <p>On peut alors s'étonner : si Dieu pardonne par bonté, pourquoi fallait-il encore que David reconnaisse sa faute ?</p>
+  > <p>On peut alors s'étonner : si Dieu pardonne par bonté, pourquoi fallait-il que David reconnaisse sa faute ?</p>
 - **Source** : 2 Samuel 12:13 ; cours 71/04, ligne 120.
 
 ### 4. Les deux fils de la parabole
@@ -48,7 +48,7 @@ Deux réels et trois légers, tous réparés. Les lignes sont celles de `71-la-p
 - **Avant** (ligne 584) :
   > <p>« Voulez-vous que nous lisions d'abord quelques lignes de l'Évangile ? » demande celui-ci. C'est une étape que l'on peut omettre. Il choisit une histoire que Jésus racontait. Un homme avait deux fils. Le plus jeune réclame sa part de la fortune, s'en va au loin et dépense tout. Une famine arrive. Il se retrouve à garder des porcs, et il a si faim qu'il mangerait leur nourriture. Alors il rentre en lui-même. Chez son père, se dit-il, les ouvriers ont du pain. Il va revenir, avouer, et demander à être traité comme l'un d'eux. {Luc 15:20|Comme il était encore loin, son père le vit et fut saisi de compassion ; il courut se jeter à son cou et le couvrit de baisers.} Le fils commence sa phrase : {Luc 15:21|Père, j'ai péché contre le ciel et contre toi ; je ne mérite plus d'être appelé ton fils.} Son père ne le laisse pas finir. Il fait apporter le plus beau vêtement, un anneau, des sandales, et l'on prépare une fête. On appelle cette histoire la parabole du <i>fils prodigue</i>, c'est-à-dire du fils qui dépense sans compter. Une parabole est un récit que Jésus invente pour faire comprendre une vérité.</p>
 - **Après** (ligne 584) :
-  > <p>« Voulez-vous que nous lisions d'abord quelques lignes de l'Évangile ? » demande celui-ci. C'est une étape que l'on peut omettre. Il choisit une histoire que Jésus racontait. Le plus jeune fils d'un homme réclame sa part de la fortune, s'en va au loin et dépense tout. Une famine arrive. Il se retrouve à garder des porcs, et il a si faim qu'il mangerait leur nourriture. Alors il rentre en lui-même. Chez son père, se dit-il, les ouvriers ont du pain. Il va revenir, avouer, et demander à être traité comme l'un d'eux. {Luc 15:20|Comme il était encore loin, son père le vit et fut saisi de compassion ; il courut se jeter à son cou et le couvrit de baisers.} Le fils commence sa phrase : {Luc 15:21|Père, j'ai péché contre le ciel et contre toi ; je ne mérite plus d'être appelé ton fils.} Son père ne le laisse pas finir. Il fait apporter le plus beau vêtement, un anneau, des sandales, et l'on prépare une fête. On appelle cette histoire la parabole du <i>fils prodigue</i>, c'est-à-dire du fils qui dépense sans compter. Une parabole est un récit que Jésus invente pour faire comprendre une vérité.</p>
+  > <p>« Voulez-vous que nous lisions d'abord quelques lignes de l'Évangile ? » demande celui-ci. C'est une étape que l'on peut omettre. Il choisit une histoire que Jésus racontait. Un fils réclame à son père sa part de la fortune, s'en va au loin et dépense tout. Une famine arrive. Il se retrouve à garder des porcs, et il a si faim qu'il mangerait leur nourriture. Alors il rentre en lui-même. Chez son père, se dit-il, les ouvriers ont du pain. Il va revenir, avouer, et demander à être traité comme l'un d'eux. {Luc 15:20|Comme il était encore loin, son père le vit et fut saisi de compassion ; il courut se jeter à son cou et le couvrit de baisers.} Le fils commence sa phrase : {Luc 15:21|Père, j'ai péché contre le ciel et contre toi ; je ne mérite plus d'être appelé ton fils.} Son père ne le laisse pas finir. Il fait apporter le plus beau vêtement, un anneau, des sandales, et l'on prépare une fête. On appelle cette histoire la parabole du <i>fils prodigue</i>, c'est-à-dire du fils qui dépense sans compter. Une parabole est un récit que Jésus invente pour faire comprendre une vérité.</p>
 - **Source** : Luc 15:11-13.
 
 ### 5. Ce que Luther a fait des indulgences, et l'Europe déchirée
@@ -58,7 +58,7 @@ Deux réels et trois légers, tous réparés. Les lignes sont celles de `71-la-p
 - **Avant** (ligne 1055) :
   > <p>D'autres thèses vont plus loin. Le pape, dit-il, ne peut remettre que les peines qu'il a lui-même imposées. Et le trésor où il puise n'est pas fait des mérites du Christ et des saints, c'est-à-dire de la valeur que leurs œuvres ont devant Dieu. Si c'était vrai, l'Église ne pourrait pas faire profiter un pécheur du bien accompli par le Christ et par les siens. Là, Luther s'écarte de la foi catholique. Rome lui répond, il refuse de céder, et la dispute s'étend bientôt à l'autorité du pape, aux sacrements, à la manière dont l'homme est sauvé. Il est exclu de l'Église en 1521.</p>
 - **Après** (ligne 1055) :
-  > <p>D'autres thèses vont plus loin. Le pape, dit-il, ne peut remettre que les peines qu'il a lui-même imposées. Et le trésor où il puise n'est pas fait des mérites du Christ et des saints, c'est-à-dire de la valeur que leurs œuvres ont devant Dieu. Si c'était vrai, l'Église ne pourrait pas faire profiter un pécheur du bien accompli par le Christ et par les siens. Là, Luther s'écarte de la foi catholique. Rome lui répond, il refuse de céder, et il finit par rejeter les indulgences elles-mêmes. La dispute s'étend bientôt à l'autorité du pape, aux sacrements, à la manière dont l'homme est sauvé. Il est exclu de l'Église en 1521, et de cette rupture naissent les Églises protestantes.</p>
+  > <p>D'autres thèses vont plus loin. Le pape, dit-il, ne peut remettre que les peines qu'il a lui-même imposées. Et le trésor où il puise n'est pas fait des mérites du Christ et des saints, c'est-à-dire de la valeur que leurs œuvres ont devant Dieu. Si c'était vrai, l'Église ne pourrait pas faire profiter un pécheur du bien accompli par le Christ et par les siens. Là, Luther s'écarte de la foi catholique. Rome lui répond, il refuse de céder, et la dispute s'étend bientôt à l'autorité du pape, aux sacrements, à la manière dont l'homme est sauvé. Luther finit par rejeter les indulgences elles-mêmes. Il est exclu de l'Église en 1521, et de cette rupture naissent les Églises protestantes.</p>
 - **Source** : cours 71/08, « D'une querelle sur les indulgences à une rupture sur la foi » (« cette idée, en se développant, le conduisit à rejeter les indulgences elles-mêmes » ; « la division de l'Occident chrétien ») ; leçon 2 de l'initiation pour les Églises protestantes.
 
 ## Fils légers laissés
@@ -70,3 +70,17 @@ Deux réels et trois légers, tous réparés. Les lignes sont celles de `71-la-p
 ## À savoir
 
 - Les cours ne disent pas si celui qui a trompé sa femme doit le lui révéler. L'initiation ne le dit donc pas non plus. Si Emmanuel veut que la question soit traitée, il faudra d'abord l'écrire dans le cours 71.
+
+## Relecture
+
+Les cinq réparations tiennent, et chacune a été raccourcie ou remise en ordre. Les « après » ci-dessus sont à jour.
+
+- **La femme de Daniel.** « Il a trahi la confiance de sa femme, et elle se répare » : « elle » pouvait désigner la femme. La phrase dit maintenant « la confiance blessée se répare », dans les mots du cours et de l'essentiel.
+- **Calvin.** La réponse coupait en deux le raisonnement sur la croix et avait fait tomber son « donc ». Elle passe en tête du paragraphe, juste après l'argument de Calvin, et la suite retrouve son texte d'origine jusqu'à « Pourquoi alors en demander ? ».
+- **David.** « Encore » ne servait à rien dans la question.
+- **Le fils prodigue.** « Le plus jeune fils d'un homme » faisait toujours attendre un aîné, et sonnait mal. « Un fils réclame à son père sa part de la fortune » (Luc 15:12) n'annonce plus personne.
+- **Luther.** Le rejet des indulgences venait avant une dispute qui « s'étend bientôt ». L'ordre du cours 71/08 est rétabli : la dispute s'étend, il finit par rejeter les indulgences, il est exclu.
+
+Vérifié dans les sources ouvertes : cours 71/05 (Calvin, canons 12 et 15, appui de Trente sur l'Écriture, corrigé sur la confiance blessée), cours 71/08 (réponse de Rome, rejet des indulgences, 1521), Nombres 14:20 et 14:33-34, 2 Samuel 12:13, Luc 15:11-12.
+
+L'initiation relue en entier d'après ses annonces et ses questions : aucun autre fil réel. Les exercices, les corrigés, les essentiels et les mots clés s'accordent avec le texte réparé.
