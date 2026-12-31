@@ -1,106 +1,164 @@
-# Fils laissés ouverts : 10-le-moyen-age
+# 10 · Le Moyen Âge : les fils laissés ouverts
 
-Trois fils réels, six fils légers. Les lignes renvoient à `10-le-moyen-age.source.html`.
+Trois réels et six légers, tous réparés. La recherche était déjà faite ; ses neuf fils ont été relus en face du texte et des cours, et ils tiennent tous. `FILS=1 python3 refonte/verifier.py 10-le-moyen-age` passe.
 
 # Fils réels
 
-## 1. Les cinq chemins vers Dieu (leçon 16, l. 982)
+## 1. Les cinq chemins vers Dieu (leçon 16, renoué leçon 19)
 
-- **Le passage** : « Il montre cinq chemins par lesquels la raison remonte du monde à Dieu. »
-- **Ce que le lecteur attend** : au moins un de ces chemins. La leçon s'ouvre sur « Il semble que Dieu n'existe pas », elle détaille les deux objections, puis leurs solutions ; de la réponse elle-même, « le cœur de la page », elle ne donne que le nombre.
-- **Où est la suite** : un seul des cinq se trouve à la leçon 19, l. 1167, sous un autre nom : « Saint Thomas refera ce chemin dans l'une des cinq voies par lesquelles, selon lui, la raison remonte jusqu'à Dieu. » La leçon 16 n'y envoie pas, la leçon 19 ne rappelle pas la page déjà lue. Les six leçons sur Thomas (22 à 27) n'en disent rien, alors que la leçon 24 (l. 1564) s'appuie dessus : « La raison peut montrer que Dieu existe ».
+- **Ce que le lecteur attend** : au moins un de ces chemins. La réponse, « le cœur de la page », n'en donnait que le nombre ; un seul se trouvait plus loin, chez Avicenne, sans lien entre les deux passages.
 - **Gêne** : réelle.
-- **Réparation** : dire dans la leçon 16 ce que les cinq ont en commun et où l'on en suivra un, puis renouer à la leçon 19.
-  > Leçon 16 : Il montre cinq chemins, les cinq voies, par lesquels la raison remonte du monde à Dieu. Chacun part d'une chose que tout homme constate, par exemple que tout change autour de nous, et remonte jusqu'à sa cause. Nous en suivrons un pas à pas à la leçon 19, avec un philosophe musulman, Avicenne.
+- **Réparation** :
 
-  > Leçon 19 : Saint Thomas refera ce chemin dans la troisième de ses cinq voies, celles que nous avions laissées en lisant sa page sur l'existence de Dieu.
-- **Source** : `cours/09/02.txt`, leçon « Le chemin commun des cinq voies » (chacune part d'un fait que tout homme constate et remonte à sa cause) ; `cours/10/06.txt`, l. 758 (Avicenne et la troisième voie).
+  **Avant** : Vient alors la réponse. C'est le cœur de la page, et c'est là que Thomas dit ce qu'il pense. Il montre cinq chemins par lesquels la raison remonte du monde à Dieu.
 
-## 2. Ce que l'on répond à Bérenger (leçon 12, l. 727-728)
+  **Après** : Vient alors la réponse. C'est le cœur de la page, et c'est là que Thomas dit ce qu'il pense. Il montre cinq chemins, qu'il appelle des voies, par lesquels la raison remonte du monde à Dieu. Chacun part d'un fait que tout le monde constate, par exemple que les choses changent, et remonte jusqu'à sa cause. Nous en suivrons un pas à pas quand nous lirons un philosophe musulman, Avicenne.
 
-- **Le passage** : « Or il n'y a pas de goût de pain sans pain, ni de couleur sans une chose colorée. C'est donc encore du pain, et le corps du Christ n'est pas là. » Puis : « Bérenger se sert mal d'un bon outil, pense-t-il : il faut distinguer plus finement ce qui change, dans l'Eucharistie, et ce qui demeure. »
-- **Ce que le lecteur attend** : la distinction. L'objection est forte et bien dite, la réponse est seulement annoncée. L'essentiel (l. 746, « lui répond en raisonnant mieux ») et le corrigé (l. 759, « par la même logique, mieux employée ») la redisent sans la donner.
-- **Où est la suite** : vingt et une leçons plus loin, leçon 33, l. 2224 : « ce que cette chose est a changé. Les théologiens disent que sa substance a changé. » Seuls les prérequis (l. 2189) y rappellent Bérenger ; le texte ne dit pas que c'est la réponse attendue.
+  **Avant** : Il y a donc quelqu'un, au bout ou plutôt au fond de tout cela, qui n'a pas reçu l'existence. Pour lui, les deux questions n'ont qu'une seule réponse : exister est ce qu'il est. Il ne peut pas ne pas être. Avicenne l'appelle l'être nécessaire par soi. C'est Dieu. Saint Thomas refera ce chemin dans l'une des cinq voies par lesquelles, selon lui, la raison remonte jusqu'à Dieu.
+
+  **Après** : Il y a donc quelqu'un, au bout ou plutôt au fond de tout cela, qui n'a pas reçu l'existence. Pour lui, les deux questions n'ont qu'une seule réponse : exister est ce qu'il est. Il ne peut pas ne pas être. Avicenne l'appelle l'être nécessaire par soi. C'est Dieu. Saint Thomas refera ce chemin dans la troisième de ses cinq voies, celles que nous avions aperçues dans sa page sur l'existence de Dieu.
+
+- **Source** : `cours/09/02.txt`, leçon « Le chemin commun des cinq voies » ; `cours/10/06.txt`, l. 758 (Avicenne et la troisième voie).
+
+## 2. Ce que l'on répond à Bérenger (leçon 12, renoué leçon 33)
+
+- **Ce que le lecteur attend** : la distinction annoncée. L'objection était forte et bien dite, la réponse seulement promise ; l'essentiel et le corrigé la redisaient sans la donner.
 - **Gêne** : réelle.
-- **Réparation** : dire la distinction dans la leçon 12, juste après « ce qui demeure », et renouer d'un mot dans la leçon 33.
-  > Leçon 12 : […] ce qui change, dans l'Eucharistie, et ce qui demeure. L'Église le dira avec un mot de philosophe : la substance du pain, c'est-à-dire ce qu'il est, devient le corps du Christ ; ce que l'on en voit et ce que l'on en goûte demeure.
+- **Réparation** :
 
-  > Leçon 33 : Les théologiens disent que sa substance a changé. C'est la distinction qui manquait à Bérenger.
-- **Source** : `cours/10/09.txt`, l. 220 (toute la substance devient le corps du Christ, les apparences demeurent ; Latran IV, 1215) ; `cours/10/06.txt`, l. 138 (Lanfranc répond « en distinguant mieux ce qui change et ce qui demeure »). Le cours ne donne pas les mots de Lanfranc : le texte proposé attribue donc la formule à l'Église, et non à lui.
+  **Avant** : On lui répond de deux façons. Un moine italien, saint Pierre Damien, estime que Dieu n'est pas tenu d'obéir à nos règles de logique. Si elle sert à parler de Dieu, qu'elle le fasse « comme une servante sa maîtresse ». Lanfranc, un maître du Bec, choisit un autre chemin. Bérenger se sert mal d'un bon outil, pense-t-il : il faut distinguer plus finement ce qui change, dans l'Eucharistie, et ce qui demeure. Le premier protège le mystère de la raison. Le second le défend par la raison.
 
-## 3. La rupture de Luther (leçon 36, l. 2418, 2429 et 2444)
+  **Après** : On lui répond de deux façons. Un moine italien, saint Pierre Damien, estime que Dieu n'est pas tenu d'obéir à nos règles de logique. Si elle sert à parler de Dieu, qu'elle le fasse « comme une servante sa maîtresse ». Lanfranc, un maître du Bec, choisit un autre chemin. Bérenger se sert mal d'un bon outil, pense-t-il : il faut distinguer plus finement ce qui change, dans l'Eucharistie, et ce qui demeure. L'Église le dira plus tard ainsi : ce que le pain est devient le corps du Christ, et ce que l'on en voit et en goûte demeure. Le premier protège le mystère de la raison. Le second le défend par la raison.
 
-- **Le passage** : la leçon l'annonce trois fois. Présentation : « une phrase rassurante, un moine inquiet, et une rupture ». Ouverture : « Ce moine s'appelle Martin Luther, et il va diviser l'Église d'Occident. » Récit : « En septembre 1517, quelques semaines avant le texte qui le rendra célèbre, il s'en prend à Biel. »
-- **Ce que le lecteur attend** : quel est ce texte, et comment l'Église s'est divisée. Celui qui ne connaît pas Luther voit un moine critiquer un professeur, aller « trop loin », puis la leçon s'arrête.
-- **Où est la suite** : nulle part. Le mot « rupture » ne revient pas, le texte célèbre n'est pas nommé, et la leçon 37 ne parle plus de Luther.
+  **Avant** : <li>Au XIe siècle, Bérenger nie, au nom de la logique, que le pain devienne le corps du Christ ; Lanfranc lui répond en raisonnant mieux.</li>
+
+  **Après** : <li>Au XIe siècle, Bérenger nie, au nom de la logique, que le pain devienne le corps du Christ ; Lanfranc lui répond en distinguant mieux ce qui change et ce qui demeure.</li>
+
+  **Avant** : <corrige><p>Les moines diraient qu'ils croyaient avant de demander des raisons, et qu'ils n'en attendaient pas pour croire. Quand on aime quelqu'un, on désire mieux le connaître. Leurs raisons servent aussi à parler avec ceux qui n'ont pas la foi.</p><p>Le danger n'est pas de raisonner. Bérenger a fait de la logique le juge du mystère. Lanfranc lui a répondu par la même logique, mieux employée.</p></corrige>
+
+  **Après** : <corrige><p>Les moines diraient qu'ils croyaient avant de demander des raisons, et qu'ils n'en attendaient pas pour croire. Quand on aime quelqu'un, on désire mieux le connaître. Leurs raisons servent aussi à parler avec ceux qui n'ont pas la foi.</p><p>Le danger n'est pas de raisonner. Bérenger a fait de la logique le juge du mystère. Lanfranc lui a répondu par la même logique, mieux employée, en distinguant ce qui change et ce qui demeure.</p></corrige>
+
+  **Avant** : Un exemple montre ce qui change avec Ockham dans la façon de croire. L'Église enseigne que, dans l'Eucharistie, le pain devient le corps du Christ. On voit encore du pain, on goûte encore du pain, et ce que cette chose est a changé. Les théologiens disent que sa substance a changé.
+
+  **Après** : Un exemple montre ce qui change avec Ockham dans la façon de croire. L'Église enseigne que, dans l'Eucharistie, le pain devient le corps du Christ. On voit encore du pain, on goûte encore du pain, et ce que cette chose est a changé. Les théologiens disent que sa substance a changé. C'est la distinction que Bérenger n'avait pas faite.
+
+- **Source** : `cours/10/09.txt`, l. 220 (toute la substance change, les apparences demeurent ; Latran IV) ; `cours/10/06.txt`, l. 138. Le cours ne rapporte pas les mots de Lanfranc : la formule est donc donnée à l'Église.
+
+## 3. La rupture de Luther (leçon 36)
+
+- **Ce que le lecteur attend** : quel est « le texte qui le rendra célèbre », et comment Luther « va diviser l'Église d'Occident ». La rupture, annoncée trois fois, n'était pas racontée.
 - **Gêne** : réelle.
-- **Réparation** : dire la suite en trois phrases, à la fin du premier paragraphe de « Trop loin » (l. 2447), après « qu'il connaissait surtout par celle-là ».
-  > Le texte qui le rend célèbre paraît cette même année 1517 : quatre-vingt-quinze thèses contre des abus dans la prédication de son temps. Le débat s'élargit vite à la grâce, aux sacrements et à l'autorité du pape. Luther est excommunié en 1521, des princes et des villes d'Allemagne suivent ses idées, et l'Église d'Occident se divise.
-- **Source** : `cours/103/04.txt`, l. 20 ; `cours/02/08.txt`, l. 50 et 67 (les abus) ; `cours/10/09.txt`, l. 666 (l'ordre des deux textes de 1517). « Excommunié » est expliqué à la leçon 33 ; le mot « indulgences » est évité parce que l'initiation ne le présente pas.
+- **Réparation** :
+
+  **Avant** : Mais Luther ne s'arrête pas là. Depuis le péché, conclut-il, la volonté de l'homme ne peut que pécher. Thomas, lui, tenait que l'homme mû par Dieu répond vraiment, et librement : c'est bien lui qui saisit la main. Luther rejette aussi, d'un seul coup, toute la théologie des écoles, qu'il connaissait surtout par celle-là.
+
+  **Après** : Mais Luther ne s'arrête pas là. Depuis le péché, conclut-il, la volonté de l'homme ne peut que pécher. Thomas, lui, tenait que l'homme mû par Dieu répond vraiment, et librement : c'est bien lui qui saisit la main. Luther rejette aussi, d'un seul coup, toute la théologie des écoles, qu'il connaissait surtout par celle-là.
+
+  **Avant** : A-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
+
+  **Après** : Quelques semaines plus tard vient le texte qui le rend célèbre : quatre-vingt-quinze thèses contre la manière dont on prêchait alors les indulgences, par lesquelles l'Église remet la peine qui reste due pour des péchés déjà pardonnés. Le débat s'élargit vite à la grâce, aux sacrements et à l'autorité du pape. Luther est excommunié en 1521. Des princes et des villes d'Allemagne suivent ses idées, et l'Église d'Occident se divise.
+
+  **Avant** : A-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
+
+  **Après** : Dans cette rupture, a-t-il pourtant gardé quelque chose de ses maîtres ? Plusieurs historiens le pensent. Ils retrouvent chez lui un Dieu vu d'abord comme une volonté souveraine, et une grande méfiance envers la raison quand il s'agit de la foi. Un prêtre et historien, Joseph Lortz, a proposé cette formule : Luther a abattu en lui-même un catholicisme qui n'était pas catholique. Il voulait dire que Luther avait pris l'enseignement de Biel pour celui de l'Église. La formule éclaire une part de l'histoire. Elle n'explique pas tout, car Luther a rejeté aussi des vérités que l'Église tenait clairement.
+
+  **Avant** : <li>Luther, formé dans cette école, rejette Biel en 1517, et avec lui toute la théologie des écoles.</li>
+
+  **Après** : <li>Luther, formé dans cette école, rejette Biel en 1517, et avec lui toute la théologie des écoles. Il est excommunié en 1521, et l'Église d'Occident se divise.</li>
+
+- **Source** : `cours/103/04.txt`, l. 20 ; `cours/10/09.txt`, l. 666 (l'ordre des deux textes de 1517) ; `cours/71/05.txt`, l. 836 (les indulgences). Le premier paragraphe n'a pas changé : le récit vient après lui.
 
 # Fils légers
 
-## 4. La méditation demandée par les moines (leçon 12, l. 732)
+## 4. La méditation demandée par les moines (leçon 12)
 
-- **Le passage** : « Il accepte. Et dans un second petit livre, écrit peu après, il explique ce qu'il fait ».
-- **Ce que le lecteur attend** : le premier livre. L'ouverture (l. 723) raconte la demande des moines et sa condition étonnante, ne rien prouver par la Bible ; on passe au second livre sans avoir vu comment Anselme s'y est pris.
-- **Où est la suite** : nulle part.
+- **Ce que le lecteur attend** : le premier livre, écrit sans rien prouver par la Bible. Le texte passait tout de suite au second.
 - **Gêne** : légère.
-- **Réparation** : dire la suite en une phrase.
-  > Il accepte. Il part des biens que nous voyons, plus ou moins bons, et montre qu'ils supposent un bien suprême, par qui tout le reste est bon. Et dans un second petit livre, écrit peu après, il explique ce qu'il fait […]
-- **Source** : `cours/10/06.txt`, l. 157 (le *Monologion*).
+- **Réparation** :
 
-## 5. Pourquoi Dieu permet-il le mal ? (leçon 8, l. 487 et 517)
+  **Avant** : Il accepte. Et dans un second petit livre, écrit peu après, il explique ce qu'il fait : « Je désire comprendre un peu ta vérité, que mon cœur croit et aime. Car je ne cherche pas à comprendre pour croire, mais je crois pour comprendre. »
 
-- **Le passage** : « Il reste à comprendre pourquoi il permet ce manque, et cette question-là ne trouve pas ici sa réponse. » L'exercice insiste : « à quelle question n'a-t-il pas encore répondu ? »
-- **Ce que le lecteur attend** : la réponse, plus loin. « Ici » et « pas encore » la promettent.
-- **Où est la suite** : leçon 16, l. 983, et corrigé de la leçon 24, l. 1598. Elle est même donnée « avec saint Augustin », et rien ne dit que c'est la question restée ouverte.
+  **Après** : Il accepte. Il part des biens que nous voyons, plus ou moins bons, et il montre qu'ils supposent un bien suprême, par qui tout le reste est bon. Puis, dans un second petit livre, écrit peu après, il explique ce qu'il fait : « Je désire comprendre un peu ta vérité, que mon cœur croit et aime. Car je ne cherche pas à comprendre pour croire, mais je crois pour comprendre. »
+
+  **Avant** : Relisez les mots « que mon cœur croit et aime ». Anselme ne part pas d'un doute. Il aime quelqu'un, et il voudrait mieux le connaître. Celui qui aime une musique finit par vouloir savoir comment elle est faite ; il ne le demande pas pour décider s'il l'aimera. La foi d'Anselme cherche de la même manière. Il avait trouvé pour son livre un titre qui dit tout : « la foi qui cherche l'intelligence ».
+
+  **Après** : Relisez les mots « que mon cœur croit et aime ». Anselme ne part pas d'un doute. Il aime quelqu'un, et il voudrait mieux le connaître. Celui qui aime une musique finit par vouloir savoir comment elle est faite ; il ne le demande pas pour décider s'il l'aimera. La foi d'Anselme cherche de la même manière. Il avait trouvé pour ce second livre un titre qui dit tout : « la foi qui cherche l'intelligence ».
+
+- **Source** : `cours/10/06.txt`, l. 157, et l. 147 (le titre est bien celui du second livre).
+
+## 5. Pourquoi Dieu permet-il le mal ? (leçon 8, renoué leçon 16)
+
+- **Ce que le lecteur attend** : la réponse à la question laissée ouverte chez saint Augustin. Elle venait huit leçons plus loin, sans rappel.
 - **Gêne** : légère.
-- **Réparation** : renouer à la leçon 16.
-  > Le mal ? Nous avions laissé une question ouverte en lisant saint Augustin : pourquoi Dieu le permet-il ? Il ne le permettrait pas, répond Thomas avec Augustin lui-même, s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien.
-- **Source** : l'initiation elle-même, l. 983 ; `cours/10/07.txt`, l. 433.
+- **Réparation** :
 
-## 6. Comment on a modéré l'allégorie (leçon 5, l. 308)
+  **Avant** : Enfin les solutions. Il revient à chaque objection et lui répond. Le mal ? Dieu, dit-il avec saint Augustin, ne le permettrait pas s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien. La nature ? Elle agit en vue d'un but qu'elle ne s'est pas donné, et tout ce qui change dépend d'un premier principe qui ne change pas.
 
-- **Le passage** : « À force de chercher un sens caché, on finit par trouver dans le texte ce que l'on y a mis soi-même. Il leur a donc fallu la modérer. »
-- **Ce que le lecteur attend** : la règle qui l'a modérée.
-- **Où est la suite** : leçon 23, l. 1475, avec la règle de Thomas : les sens spirituels reposent sur le sens littéral, « Sinon, chacun ferait dire à la Bible ce qui lui plaît. » C'est le même danger, et Philon n'est pas rappelé.
+  **Après** : Enfin les solutions. Il revient à chaque objection et lui répond. Le mal ? En lisant saint Augustin, nous avions laissé une question ouverte : pourquoi Dieu le permet-il ? Thomas trouve la réponse chez Augustin lui-même. Dieu ne le permettrait pas s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien. La nature ? Elle agit en vue d'un but qu'elle ne s'est pas donné, et tout ce qui change dépend d'un premier principe qui ne change pas.
+
+- **Source** : l'initiation elle-même (leçon 8) ; `cours/10/07.txt`, l. 433.
+
+## 6. Comment on a modéré l'allégorie (leçon 5, renoué leçon 23)
+
+- **Ce que le lecteur attend** : la règle qui a modéré la méthode de Philon.
 - **Gêne** : légère.
-- **Réparation** : renouer à la leçon 23.
-  > Sinon, chacun ferait dire à la Bible ce qui lui plaît : c'était le danger que nous avions vu dans la méthode de Philon.
-- **Source** : l'initiation elle-même, l. 308 et 1475 ; `cours/10/07.txt`, l. 339.
+- **Réparation** :
 
-## 7. Le commentateur et son erreur sur l'âme (leçon 18, l. 1112)
+  **Avant** : Thomas ajoute une règle très sage. Les sens spirituels sont vrais, et ils nourrissent la prière. Mais ils reposent tous sur le sens littéral, comme les étages sur le rez-de-chaussée. Quand il s'agit de prouver quelque chose, on ne s'appuie que sur lui. Sinon, chacun ferait dire à la Bible ce qui lui plaît. Et l'on n'y perd rien : ce qui est nécessaire à la foi se trouve toujours dit clairement quelque part, dans le sens littéral.
 
-- **Le passage** : « Quand un commentateur d'Aristote soutient une erreur sur l'âme, il écrit un traité contre lui. »
-- **Ce que le lecteur attend** : qui, et quelle erreur.
-- **Où est la suite** : leçon 20, l. 1229-1232 : c'est Averroès, et l'intelligence unique. On n'y nomme que la réponse de Thomas ; celle d'Albert n'est pas rappelée.
+  **Après** : Thomas ajoute une règle très sage. Les sens spirituels sont vrais, et ils nourrissent la prière. Mais ils reposent tous sur le sens littéral, comme les étages sur le rez-de-chaussée. Quand il s'agit de prouver quelque chose, on ne s'appuie que sur lui. Sinon, chacun ferait dire à la Bible ce qui lui plaît : c'était le danger de la méthode de Philon. Et l'on n'y perd rien : ce qui est nécessaire à la foi se trouve toujours dit clairement quelque part, dans le sens littéral.
+
+- **Source** : l'initiation elle-même (leçon 5) ; `cours/10/07.txt`, l. 339.
+
+## 7. Le commentateur et son erreur sur l'âme (leçon 18, renoué leçon 20)
+
+- **Ce que le lecteur attend** : qui est ce commentateur, et quelle est son erreur.
 - **Gêne** : légère.
-- **Réparation** : renouer à la leçon 20, au début de la l. 1232.
-  > C'est l'erreur sur l'âme contre laquelle saint Albert a écrit son traité. Ces pages, lues à Paris vers 1270, déclencheront une crise, et saint Thomas prendra la plume à son tour.
+- **Réparation** :
+
+  **Avant** : Ces pages, lues à Paris vers 1270, déclencheront une crise, et saint Thomas prendra la plume pour y répondre. Averroès, lui, ne voulait pas combattre la foi. On lui a même prêté une idée qui n'est pas la sienne, et que sa règle exclut : une chose pourrait être vraie en philosophie et fausse pour la foi. Il pensait exactement le contraire.
+
+  **Après** : C'est contre cette erreur que saint Albert a écrit son traité. Les pages d'Averroès, lues à Paris vers 1270, déclencheront une crise, et saint Thomas prendra la plume à son tour pour y répondre. Averroès, lui, ne voulait pas combattre la foi. On lui a même prêté une idée qui n'est pas la sienne, et que sa règle exclut : une chose pourrait être vraie en philosophie et fausse pour la foi. Il pensait exactement le contraire.
+
 - **Source** : `cours/10/06.txt`, l. 1165.
 
-## 8. Le défi lancé à Siger (leçon 26, l. 1711)
+## 8. Ce que devient Siger de Brabant (leçon 26, renoué leçon 27)
 
-- **Le passage** : « Le traité se termine par un défi. Que celui qui veut répondre ne parle pas “dans les coins, ni devant des enfants”, qu'il écrive. »
-- **Ce que le lecteur attend** : si quelqu'un l'a relevé, et ce qu'est devenu Siger de Brabant, présenté comme le chef de file.
-- **Où est la suite** : la leçon 27 raconte les condamnations de 1270 et de 1277 (l. 1754), sans revenir à Siger ni au défi.
+- **Ce que le lecteur attend** : la suite pour le chef de file, après le défi que Thomas lui lance.
 - **Gêne** : légère.
-- **Réparation** : dire la suite à la leçon 27, l. 1754, après « Mais dans la précipitation, on a ratissé large. »
-  > Siger de Brabant, lui, avait déjà quitté Paris. Dans ses derniers écrits, il semble avoir nuancé ses positions.
-- **Source** : `cours/10/07.txt`, l. 911. Le cours ne dit pas qu'il ait répondu au traité : le texte proposé ne le dit pas non plus.
+- **Réparation** :
 
-## 9. Ce que Thomas trouvait sur l'Eucharistie (leçon 33, l. 2225)
+  **Avant** : Dès 1270, l'évêque de Paris, Étienne Tempier, avait condamné treize idées des disciples d'Averroès, dont l'intelligence unique et le monde éternel. Cela n'avait pas suffi. Au début de 1277, le pape s'inquiète et demande à l'évêque une enquête. L'évêque fait bien plus. Il réunit des théologiens et, en quelques semaines, il publie une longue liste, sans ordre, où l'on trouve de tout. La plupart des phrases visent les maîtres qui suivaient Aristote contre la foi. Mais dans la précipitation, on a ratissé large.
 
-- **Le passage** : « Thomas le croyait, et il cherchait comment cette doctrine s'accorde avec ce que la raison sait des choses. » Le corrigé (l. 2254) ajoute : « Thomas pourrait ajouter pourquoi ce n'est pas absurde. »
-- **Ce que le lecteur attend** : ce qu'il a trouvé. L'exercice lui demande lequel des deux répondrait le mieux à un ami, et il n'a pas la réponse de Thomas en main.
-- **Où est la suite** : nulle part.
-- **Gêne** : légère. Le contraste avec Ockham se comprend sans elle.
-- **Réparation** : dire la suite en une phrase, après « ce que la raison sait des choses ».
-  > La couleur et le goût, expliquait-il, tiennent à l'étendue du pain, et Dieu, par sa puissance, fait subsister cette étendue quand le pain n'est plus là.
+  **Après** : Dès 1270, l'évêque de Paris, Étienne Tempier, avait condamné treize idées des disciples d'Averroès, dont l'intelligence unique et le monde éternel. Cela n'avait pas suffi. Au début de 1277, le pape s'inquiète et demande à l'évêque une enquête. L'évêque fait bien plus. Il réunit des théologiens et, en quelques semaines, il publie une longue liste, sans ordre, où l'on trouve de tout. La plupart des phrases visent les maîtres qui suivaient Aristote contre la foi, comme Siger de Brabant, qui a déjà quitté Paris et qui, dans ses derniers écrits, semble avoir nuancé ses positions. Mais dans la précipitation, on a ratissé large.
+
+- **Source** : `cours/10/07.txt`, l. 911. Le cours ne dit pas si quelqu'un a répondu au défi : le texte ne le dit pas non plus.
+
+## 9. Ce que Thomas trouvait sur l'Eucharistie (leçon 33)
+
+- **Ce que le lecteur attend** : ce qu'il a trouvé ; l'exercice demande qui répondrait le mieux à un ami, sans que le lecteur ait la réponse en main.
+- **Gêne** : légère.
+- **Réparation** :
+
+  **Avant** : Thomas le croyait, et il cherchait comment cette doctrine s'accorde avec ce que la raison sait des choses. Ockham le croit aussi. Mais il remarque qu'il serait plus facile, pour la raison, de penser que le pain reste du pain. S'il ne le pense pas, c'est que l'Église a décidé. Regardez bien la différence. La raison penche d'un côté, la foi commande de l'autre, et l'on obéit sans plus voir comment les deux se rejoignent.
+
+  **Après** : Thomas le croyait, et il cherchait comment cette doctrine s'accorde avec ce que la raison sait des choses. Comment la couleur et le goût du pain peuvent-ils rester sans le pain ? Ils tiennent à son étendue, répondait-il, et Dieu, par sa puissance, fait subsister cette étendue. Ockham croit aussi que le pain devient le corps du Christ. Mais il remarque qu'il serait plus facile, pour la raison, de penser que le pain reste du pain. S'il ne le pense pas, c'est que l'Église a décidé. Regardez bien la différence. La raison penche d'un côté, la foi commande de l'autre, et l'on obéit sans plus voir comment les deux se rejoignent.
+
+  **Avant** : <corrige><p>Thomas cherche comment cette vérité s'accorde avec ce que la raison sait des choses. Ockham remarque que la raison pencherait plutôt pour l'autre explication, et il croit parce que l'Église l'enseigne. La foi est la même, mais chez lui la raison ne l'accompagne plus.</p><p>Devant l'ami, Ockham pourrait surtout dire : « Je le crois. » Thomas pourrait ajouter pourquoi ce n'est pas absurde. On n'aura rien démontré, et l'on aura pu parler ensemble.</p></corrige>
+
+  **Après** : <corrige><p>Thomas cherche comment cette vérité s'accorde avec ce que la raison sait des choses. Ockham remarque que la raison pencherait plutôt pour l'autre explication, et il croit parce que l'Église l'enseigne. La foi est la même, mais chez lui la raison ne l'accompagne plus.</p><p>Devant l'ami, Ockham pourrait surtout dire : « Je le crois. » Thomas pourrait ajouter pourquoi ce n'est pas absurde : ce que le pain est a changé, et Dieu, par sa puissance, en fait subsister ce que l'on voit et ce que l'on goûte. On n'aura rien démontré, et l'on aura pu parler ensemble.</p></corrige>
+
 - **Source** : `cours/10/09.txt`, l. 220 (*Somme de théologie* III, question 77, article 2).
 
-# Examinés et non retenus
+# Fils légers laissés
+
+Aucun.
+
+# Décision d'Emmanuel
+
+Aucune.
+
+# Examinés et non retenus (relevé de la recherche)
 
 - L'explication juste de l'arc-en-ciel, trouvée par « un dominicain » (leçon 21, l. 1338) : la phrase finit l'histoire, le nom et le détail peuvent manquer.
 - « Il faudra attendre saint Thomas d'Aquin pour qu'on y parvienne vraiment » (leçon 11, l. 683) : renoué à la leçon 25, l. 1649.
