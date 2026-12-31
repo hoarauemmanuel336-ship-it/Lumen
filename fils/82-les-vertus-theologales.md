@@ -78,3 +78,10 @@ Chaque ajout a été relu dans sa leçon et contrôlé dans sa source ouverte ; 
 - **Corneille, « pas encore baptisé »** : gardé tel quel (Actes 10:48).
 - **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte ; rien à y changer.
 - Contrôle et assemblage passés. Aucune décision à prendre.
+
+## Humaniser
+
+Changements passés ; 1 phrase retouchée.
+
+- **Avant** : On va les relâcher, mais on leur interdit de prononcer encore son nom.
+  **Après** : Avant de les relâcher, on leur interdit de prononcer encore son nom.

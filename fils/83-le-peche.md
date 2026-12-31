@@ -106,3 +106,10 @@ Chaque ajout relu dans sa source ouverte (Genèse 4 et 19, 1 Rois 21, Jean 8, Ac
 - **Judas et Pierre (leçon 10)** : annonce retirée. Elle éloignait la conclusion de la question d'ouverture (« Comment peut-on faire ce que l'on ne veut pas ? »), et la leçon 23 renoue déjà.
 - **Naboth (leçon 16)** : phrase plus directe ; « en ont une aussi » était trop loin de « part » depuis l'ajout, d'où « ont eux aussi leur part ».
 - **Le patron (leçon 10), « si cela revient souvent » (leçon 6)** : gardés tels quels.
+
+## Humaniser
+
+Changements passés ; 1 phrase retouchée.
+
+- **Avant** : Ceux qui pouvaient limiter ce mal et n'ont rien fait
+  **Après** : Ceux qui pouvaient limiter le mal et n'ont rien fait

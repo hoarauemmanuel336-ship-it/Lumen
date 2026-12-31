@@ -103,3 +103,10 @@ Sources rouvertes : Job 38:1 et 42:7, Matthieu 18:31-35 et 22:15-22, 1 Samuel 13
 - **Accord** : exercices, corrigés, essentiels et mots clés des leçons 5, 7, 15, 18 et 20 relus ; rien à y changer.
 
 Décision d'Emmanuel : aucune.
+
+## Humaniser
+
+Changements passés ; 1 phrase retouchée.
+
+- **Avant** : S'il dit oui, le peuple le prendra pour un ami de l'occupant ;
+  **Après** : S'il dit oui, il passera aux yeux du peuple pour un ami de l'occupant ;

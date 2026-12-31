@@ -96,3 +96,14 @@ Initiation relue en entier, chaque ajout contrôlé dans sa source ouverte (cour
 - **L'armée (9)** : fil léger d'abord laissé, réparé en retirant l'annonce.
 
 Aucun fil réel oublié. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte. Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+
+Changements passés ; 3 phrases retouchées.
+
+- **Avant** : Cette faute des origines, la Bible la raconte avec l'arbre du jardin d'Éden, et tout homme en hérite la blessure.
+  **Après** : La Bible raconte cette faute des origines avec l'arbre du jardin d'Éden, et tout homme en hérite la blessure.
+- **Avant** : Guérir ce jour-là n'est pas violer le sabbat, et Jésus en rappelle le but :
+  **Après** : Quand il guérit ce jour-là, il ne viole pas le sabbat, et il en rappelle le but :
+- **Avant** : Dieu leur fait du bien, parce qu'elles l'ont craint.
+  **Après** : Dieu fait du bien aux sages-femmes, parce qu'elles l'ont craint.
