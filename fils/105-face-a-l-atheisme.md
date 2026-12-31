@@ -1,6 +1,6 @@
 # 105 · Face à l'athéisme : les fils laissés ouverts
 
-Quatre réels, deux légers, tous réparés. Initiation lue en entier. Sources : cours 105 (`19.txt`, `20.txt`), cours 38 (`08.txt`) et la Chérubin. Contrôle passé (corps : x 1,00).
+Quatre réels et un léger réparés, un léger laissé. Initiation lue en entier. Sources : cours 105 (`19.txt`, `20.txt`), cours 38 (`08.txt`) et la Chérubin. Contrôle passé (corps : x 1,00).
 
 ## Fils réels
 
@@ -11,7 +11,7 @@ Quatre réels, deux légers, tous réparés. Initiation lue en entier. Sources :
 - **Avant** (ligne 106) :
   > <p>La foi chrétienne est-elle dans ce cas ? Elle repose sur un événement. Un homme, Jésus, a été mis à mort à Jérusalem, et ses disciples ont affirmé l'avoir revu vivant. Cela s'est passé quelque part, à une date, et des hommes s'en sont dits témoins. Vers le milieu du Ier siècle, certains chrétiens de la ville grecque de Corinthe doutaient que les morts puissent ressusciter. Paul leur répond sans chercher d'abri : {1 Corinthiens 15:14|et si le Christ n’est pas ressuscité, alors notre proclamation est vide, et vide aussi votre foi.} L'homme au dragon ne dit jamais à quelle condition il aurait tort. Paul le dit en une phrase.</p>
 - **Après** (ligne 106) :
-  > <p>La foi chrétienne est-elle dans ce cas ? Elle repose sur un événement. Un homme, Jésus, a été mis à mort à Jérusalem, et ses disciples ont affirmé l'avoir revu vivant. Cela s'est passé quelque part, à une date, et des hommes s'en sont dits témoins. Vers le milieu du Ier siècle, certains chrétiens de la ville grecque de Corinthe doutaient que les morts puissent ressusciter. Paul leur répond sans chercher d'abri : {1 Corinthiens 15:14|et si le Christ n’est pas ressuscité, alors notre proclamation est vide, et vide aussi votre foi.} L'homme au dragon ne dit jamais à quelle condition il aurait tort. Paul le dit en une phrase. Reste à savoir si ces témoins méritent d'être crus. La question demande une étude à part, que ce cours ne fait pas.</p>
+  > <p>La foi chrétienne est-elle dans ce cas ? Elle repose sur un événement. Un homme, Jésus, a été mis à mort à Jérusalem, et ses disciples ont affirmé l'avoir revu vivant. Cela s'est passé quelque part, à une date, et des hommes s'en sont dits témoins. Leur témoignage peut donc être examiné, dans une enquête à part que ce cours n'ouvre pas. Vers le milieu du Ier siècle, certains chrétiens de la ville grecque de Corinthe doutaient que les morts puissent ressusciter. Paul leur répond sans chercher d'abri : {1 Corinthiens 15:14|et si le Christ n’est pas ressuscité, alors notre proclamation est vide, et vide aussi votre foi.} L'homme au dragon ne dit jamais à quelle condition il aurait tort. Paul le dit en une phrase.</p>
 - **Source** : le cours 105 sur l'athéisme n'examine pas la résurrection ; il l'affirme (`19.txt`, ligne 1167). Le texte dit donc que ce cours s'arrête là. L'exercice 3, qui propose « d'examiner ce fait », reste juste.
 
 ### 2. Le plus jeune des sept frères
@@ -21,8 +21,8 @@ Quatre réels, deux légers, tous réparés. Initiation lue en entier. Sources :
 - **Avant** (ligne 470) :
   > <p>La foi enseigne que le monde a commencé. Deux conciles l'ont défini, le quatrième du Latran en 1215 et le premier du Vatican en 1870. La Bible le dit dans une scène terrible. Sept frères juifs sont mis à mort l'un après l'autre par un roi qui veut leur faire renier leur foi. Il ne reste que le plus jeune, et le roi presse la mère de le convaincre. Elle se penche vers son fils et lui demande au contraire de tenir bon. Dieu saura le lui rendre, puisqu'il a donné à tout d'exister : {2 Maccabées 7:28|Je t’en supplie, mon enfant, regarde le ciel et la terre et tout ce qu’ils contiennent, et sache que Dieu les a faits à partir de rien}.</p>
 - **Après** (ligne 470) :
-  > <p>La foi enseigne que le monde a commencé. Deux conciles l'ont défini, le quatrième du Latran en 1215 et le premier du Vatican en 1870. La Bible le dit dans une scène terrible. Sept frères juifs sont mis à mort l'un après l'autre par un roi qui veut leur faire renier leur foi. Il ne reste que le plus jeune, et le roi presse la mère de le convaincre. Elle se penche vers son fils et lui demande au contraire de tenir bon. Dieu saura le lui rendre, puisqu'il a donné à tout d'exister : {2 Maccabées 7:28|Je t’en supplie, mon enfant, regarde le ciel et la terre et tout ce qu’ils contiennent, et sache que Dieu les a faits à partir de rien}. Le jeune homme tient bon et meurt comme ses frères, et leur mère meurt la dernière.</p>
-- **Source** : 2 Maccabées 7:30 et 7:39-41.
+  > <p>La foi enseigne que le monde a commencé. Deux conciles l'ont défini, le quatrième du Latran en 1215 et le premier du Vatican en 1870. La Bible le dit dans une scène terrible. Sept frères juifs, puis leur mère, sont mis à mort l'un après l'autre par un roi qui veut leur faire renier leur foi. Quand il ne reste que le plus jeune, le roi presse la mère de le convaincre. Elle se penche vers son fils et lui demande au contraire de tenir bon. Dieu saura le lui rendre, puisqu'il a donné à tout d'exister : {2 Maccabées 7:28|Je t’en supplie, mon enfant, regarde le ciel et la terre et tout ce qu’ils contiennent, et sache que Dieu les a faits à partir de rien}.</p>
+- **Source** : 2 Maccabées 7:1-41 (la mort du plus jeune au verset 40, celle de la mère au verset 41).
 
 ### 3. La question de Jésus aux Douze
 - **Où** : leçon 19 (« Un désir et un Dieu qui dérange »).
@@ -31,8 +31,8 @@ Quatre réels, deux légers, tous réparés. Initiation lue en entier. Sources :
 - **Avant** (ligne 1137) :
   > <p>Le Dieu de la Bible n'est pas de ce bois-là. Il contredit son peuple, il le juge, il l'appelle où il ne voulait pas aller. Celui des chrétiens est mort sur une croix. Il demande d'aimer ses ennemis. Il avertit que l'on peut se perdre. Un jour, Jésus annonce à ceux qui le suivent qu'il leur donnera sa chair à manger. Ces gens sont ses disciples, ils l'ont accompagné jusque-là, et ils se récrient : {Jean 6:60|Cette parole est dure ! Qui peut l’écouter ?} Beaucoup s'en vont ce jour-là, et il ne les retient pas. Il se tourne vers les douze qui restent et leur demande s'ils veulent partir aussi. On n'invente guère un tel Dieu pour se rassurer.</p>
 - **Après** (ligne 1137) :
-  > <p>Le Dieu de la Bible n'est pas de ce bois-là. Il contredit son peuple, il le juge, il l'appelle où il ne voulait pas aller. Celui des chrétiens est mort sur une croix. Il demande d'aimer ses ennemis. Il avertit que l'on peut se perdre. Un jour, Jésus annonce à ceux qui le suivent qu'il leur donnera sa chair à manger. Ces gens sont ses disciples, ils l'ont accompagné jusque-là, et ils se récrient : {Jean 6:60|Cette parole est dure ! Qui peut l’écouter ?} Beaucoup s'en vont ce jour-là, et il ne les retient pas. Il se tourne vers les douze qui restent et leur demande s'ils veulent partir aussi. L'un d'eux, Pierre, lui répond : {Jean 6:68|Seigneur, à qui irions-nous ? Tu as les paroles de la vie éternelle.} On n'invente guère un tel Dieu pour se rassurer.</p>
-- **Source** : Jean 6:67-68.
+  > <p>Le Dieu de la Bible n'est pas de ce bois-là. Il contredit son peuple, il le juge, il l'appelle où il ne voulait pas aller. Celui des chrétiens est mort sur une croix. Il demande d'aimer ses ennemis. Il avertit que l'on peut se perdre. Un jour, Jésus annonce à ceux qui le suivent qu'il leur donnera sa chair à manger. Ces gens sont ses disciples, ils l'ont accompagné jusque-là, et ils se récrient : {Jean 6:60|Cette parole est dure ! Qui peut l’écouter ?} Beaucoup s'en vont ce jour-là, et il ne les retient pas. Il se tourne vers les douze qu'il a choisis et leur demande s'ils veulent partir aussi. Ils restent. On n'invente guère un tel Dieu pour se rassurer.</p>
+- **Source** : Jean 6:67-70 (Pierre répond pour les Douze ; « vous ai choisis », verset 70).
 
 ### 4. Deux reproches faits à Mère Teresa, sans réponse
 - **Où** : leçon 21 (« Le défi de Hitchens »).
@@ -41,7 +41,7 @@ Quatre réels, deux légers, tous réparés. Initiation lue en entier. Sources :
 - **Avant** (ligne 1271) :
   > <p>La tentation est de tout nier d'un bloc. Ce serait une erreur, car une partie est vraie. Des visiteurs ont relevé dans certaines de ses maisons une hygiène et des soins insuffisants. L'Église, quand elle déclare quelqu'un saint, reconnaît qu'il a aimé Dieu et les hommes de façon héroïque. Elle ne garantit pas qu'il a bien géré son œuvre.</p>
 - **Après** (ligne 1271) :
-  > <p>La tentation est de tout nier d'un bloc. Ce serait une erreur, car une partie est vraie. Des visiteurs ont relevé dans certaines de ses maisons une hygiène et des soins insuffisants. L'Église, quand elle déclare quelqu'un saint, reconnaît qu'il a aimé Dieu et les hommes de façon héroïque. Elle ne garantit pas qu'il a bien géré son œuvre. Les calmants et l'argent reçu touchent à cette gestion, et l'on peut en discuter sans nier sa sainteté.</p>
+  > <p>La tentation est de tout nier d'un bloc. Ce serait une erreur, car une partie est vraie. Des visiteurs ont relevé dans certaines de ses maisons une hygiène et des soins insuffisants. On peut discuter aussi de ce que Hitchens dit des calmants et des dons. L'Église, quand elle déclare quelqu'un saint, reconnaît qu'il a aimé Dieu et les hommes de façon héroïque. Elle ne garantit pas qu'il a bien géré son œuvre.</p>
 - **Avant** (ligne 1280) :
   > <li>Des reproches faits à Mère Teresa sont exacts, d'autres non. La sainteté d'une personne n'est pas la perfection de son œuvre.</li>
 - **Après** (ligne 1280) :
@@ -50,17 +50,7 @@ Quatre réels, deux légers, tous réparés. Initiation lue en entier. Sources :
 
 ## Fils légers, réparés
 
-### 5. Pie XII après la remarque de Lemaître
-- **Où** : leçon 8, partie « La leçon de Lemaître ».
-- **Ce que le lecteur attend** : le pape en a-t-il tenu compte ?
-- **Gêne** : légère.
-- **Avant** (ligne 475) :
-  > <p>En 1951, le pape Pie XII salua la théorie de Lemaître comme un signe de la création. Lemaître était prêtre, et la théorie était la sienne. Il lui fit pourtant savoir avec discrétion qu'il valait mieux ne pas lier la foi à un modèle scientifique, car un modèle peut changer.</p>
-- **Après** (ligne 475) :
-  > <p>En 1951, le pape Pie XII salua la théorie de Lemaître comme un signe de la création. Lemaître était prêtre, et la théorie était la sienne. Il lui fit pourtant savoir avec discrétion qu'il valait mieux ne pas lier la foi à un modèle scientifique, car un modèle peut changer. L'année suivante, le pape s'adressa à des astronomes, et il ne revint pas sur cette théorie.</p>
-- **Source** : cours `38/08.txt`, lignes 362 et 417 (discours aux astronomes du 7 septembre 1952, sans mention de l'atome primitif).
-
-### 6. « Une première raison »
+### 5. « Une première raison »
 - **Où** : leçon 14 (« Je n'ai pas besoin de Dieu pour être quelqu'un de bien »).
 - **Ce que le lecteur attend** : « première » fait attendre une deuxième, qui ne vient pas, et oublie les raisons des leçons d'avant. L'annonce est retirée ; l'exercice 3 disait déjà « une raison ».
 - **Gêne** : légère.
@@ -72,8 +62,20 @@ Quatre réels, deux légers, tous réparés. Initiation lue en entier. Sources :
 
 ## Fils légers laissés
 
-Aucun.
+- Leçon 8, Pie XII après la remarque de Lemaître : le paragraphe a dit ce qu'il avait à dire, et il se ferme sur « un modèle peut changer ».
 
 ## À décider par Emmanuel
 
 Rien d'obligatoire. À savoir : sur les calmants refusés et l'argent de dictateurs reprochés à Mère Teresa, les cours rapportent l'accusation sans l'examiner. S'il veut une réponse sur le fond, il faudra d'abord une source.
+
+## Relecture
+
+Initiation relue en entier, faits et versets contrôlés dans les cours 105 et 38 et dans la Chérubin. Les « après » ci-dessus sont ceux du texte actuel.
+
+- **Leçon 2, les témoins** : l'avis passait après « Paul le dit en une phrase » et cassait la chute. Il est remonté à côté des témoins, en une phrase, et il sert l'argument : un témoignage peut être examiné, le dragon non.
+- **Leçon 8, les sept frères** : l'épilogue venait après le verset et éloignait du sujet, la création à partir de rien. La mort des frères et de la mère est dite dès le début de la scène, et le paragraphe se ferme de nouveau sur le verset.
+- **Leçon 8, Pie XII** : ajout retiré. Le fait est exact (cours 38, `08.txt`, lignes 362 et 417), mais le lecteur s'en passait, et « il ne revint pas sur cette théorie » pouvait se lire à l'envers, comme un refus de se corriger.
+- **Leçon 19, les Douze** : la réponse de Pierre, qui console, contredisait la phrase d'après (« On n'invente guère un tel Dieu pour se rassurer »). « Ils restent » suffit. « Les douze qui restent » devient « les douze qu'il a choisis », pour ne pas répéter le mot.
+- **Leçon 21, Mère Teresa** : la phrase sur les calmants et les dons est placée avant la distinction entre la personne et son œuvre, qui y répond. Elle attribue le reproche à Hitchens, puisque le cours ne dit pas s'il est fondé. « D'autres sont injustes » est gardé.
+- **Leçon 14, « une raison »** : gardé tel quel.
+- **Autres fils** : aucun oublié. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
