@@ -119,7 +119,7 @@ Cinq fils réels et cinq fils légers, tous réparés. Sources : les cours et la
 
 ## Relecture
 
-Les dix réparations tiennent, et chaque fait a été retrouvé dans les cours et dans la Chérubin. Sept passages ont été repris ; les « après » ci-dessus donnent le texte définitif.
+Les dix réparations tiennent, et chaque fait a été retrouvé dans les cours et dans la Chérubin. Six ont été retouchées ; les « après » ci-dessus donnent le texte définitif.
 
 - **Le retour de Pierre (1)** : on disait la question de Jésus sans la réponse de Pierre, ce qui ouvrait un nouveau fil. Il répond oui (Jean 21:15-17). « Après sa résurrection » suivait « Pierre est revenu » et pouvait se lire de Pierre : c'est maintenant « Jésus ressuscité ».
 - **Le fils de Zacharie (2)** : phrase plus courte, un seul deux-points.

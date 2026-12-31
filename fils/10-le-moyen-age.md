@@ -88,7 +88,7 @@ Trois réels et six légers, tous réparés. La recherche était déjà faite ; 
 
   **Avant** : Enfin les solutions. Il revient à chaque objection et lui répond. Le mal ? Dieu, dit-il avec saint Augustin, ne le permettrait pas s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien. La nature ? Elle agit en vue d'un but qu'elle ne s'est pas donné, et tout ce qui change dépend d'un premier principe qui ne change pas.
 
-  **Après** : Enfin les solutions. Il revient à chaque objection et lui répond. Le mal ? Avec saint Augustin, nous avions laissé ouverte la question de savoir pourquoi Dieu le permet. Thomas trouve la réponse chez Augustin lui-même : Dieu ne le permettrait pas s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien. La nature ? Elle agit en vue d'un but qu'elle ne s'est pas donné, et tout ce qui change dépend d'un premier principe qui ne change pas.
+  **Après** : Enfin les solutions. Il revient à chaque objection et lui répond. Le mal ? Avec saint Augustin, nous avions laissé une question ouverte : pourquoi Dieu le permet-il ? Thomas trouve la réponse chez Augustin lui-même : Dieu ne le permettrait pas s'il n'était assez puissant et assez bon pour tirer du mal lui-même un bien. La nature ? Elle agit en vue d'un but qu'elle ne s'est pas donné, et tout ce qui change dépend d'un premier principe qui ne change pas.
 
 - **Source** : l'initiation elle-même (leçon 8) ; `cours/10/07.txt`, l. 433.
 
@@ -162,3 +162,18 @@ Aucune.
 - La crise de Paris (leçons 20 et 22) : racontée aux leçons 26 et 27.
 - Ce que Thomas a vu le 6 décembre 1273 (leçon 22, l. 1420) : le texte dit lui-même qu'on ne le sait pas.
 - « Comment être certain de rien de ce que je vois ? » (leçon 34, l. 2290) : la question montre le trouble laissé par Ockham, elle n'annonce pas de réponse.
+
+## Relecture
+
+Les neuf fils ont été relus dans leur leçon et contrôlés dans les cours cités ; les faits ajoutés sont exacts. L'initiation entière a été parcourue en suivant ses annonces et ses questions : aucun autre fil réel. Les « après » ci-dessus donnent le texte corrigé.
+
+- **Fil 2 (Bérenger), leçon 12** : l'ajout sur l'Église séparait « Le premier… Le second… » des deux hommes qu'ils désignaient. Ils sont maintenant nommés : « Pierre Damien protège le mystère de la raison. Lanfranc le défend par la raison. »
+- **Fil 2, leçon 33** : « la distinction que Bérenger n'avait pas faite » allait au-delà du cours, qui dit seulement que Lanfranc distinguait mieux. Devient : « C'est la distinction que Lanfranc opposait à Bérenger. »
+- **Fil 1 (les cinq voies), leçon 19** : rappel raccourci en « la troisième des cinq voies de sa page sur l'existence de Dieu ».
+- **Fil 3 (Luther), leçon 36** : après la phrase sur la division de l'Église, « il » ne renvoyait plus clairement à Luther. Devient : « Luther a-t-il pourtant gardé quelque chose de ses maîtres ? »
+- **Fil 5 (le mal), leçon 16** : phrase allégée, sans changement de sens.
+- **Fil 8 (Siger), leçon 27** : son départ et ses derniers écrits coupaient l'élan du récit, et le lecteur s'en passait. Il reste le lien avec la leçon 26 : « les maîtres qui suivaient Aristote contre la foi, Siger de Brabant et les siens ». Source : `cours/10/06.txt`, l. 891.
+- **Fil 9 (l'Eucharistie chez Thomas), leçon 33** : « son étendue » était abstrait pour un débutant. Devient : « Ils tiennent à ses dimensions, répondait-il, et Dieu, par sa puissance, les fait subsister. »
+- **Gardés tels quels** : les fils 4, 6 et 7.
+- **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte.
+- **Décision d'Emmanuel** : aucune.
