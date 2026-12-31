@@ -73,3 +73,113 @@ Aucune.
 - **Fil 6, Judas** : gardé, avec une apposition de moins (« un autre crime, celui de Judas, le disciple qui livra Jésus… »). Le corrigé (« la trahison de Judas ») s'accorde.
 - **Fils oubliés** : aucun. Les annonces et les questions d'ouverture de l'initiation ont été suivies une à une.
 - Faits et versets contrôlés dans `cours/46/02.txt` (726, 764), `05.txt` (139, 179), `07.txt` (343), `08.txt` (884) et la Chérubin (Matthieu 26:14-15 ; 27:9, 11, 29, 37 ; Luc 1:32-33).
+
+## Humaniser
+
+Texte entier passé par la skill, prose, encadrés, exercices, corrigés, essentiels, « Je sais… », mots clés et bilan compris : 35 passages retouchés. Aucun fait, verset, nuance ni suite d'un fil n'a bougé.
+
+- **Leçon 1**
+  - **Avant** : Voilà ce que le regard ne donne pas. L'événement se voit,
+  - **Après** : L'événement se voit,
+- **Leçon 1**
+  - **Avant** : , pour les sanctifier tous. Aucun âge de la vie n'est resté sans lui.
+  - **Après** : , pour les sanctifier tous.
+- **Leçon 1**
+  - **Avant** : On touche ici au troisième trait, et à la question que tout le monde se pose. Les chrétiens
+  - **Après** : Le troisième trait touche à une question que l'on se pose souvent. Les chrétiens
+- **Leçon 2**
+  - **Avant** : {Luc 1:6|Tous deux étaient justes devant Dieu}. Leur épreuve n'est donc pas un châtiment.
+  - **Après** : {Luc 1:6|Tous deux étaient justes devant Dieu}.
+- **Leçon 2**
+  - **Avant** : et l'on pourrait trouver l'ange injuste. Écoutez-les de nouveau.
+  - **Après** : et l'on pourrait trouver l'ange injuste. Elles ne demandent pourtant pas la même chose.
+- **Leçon 2**
+  - **Avant** : Un lecteur qui connaît la Bible reconnaît la première.
+  - **Après** : Un lecteur de la Bible reconnaît la première.
+- **Leçon 3**
+  - **Avant** : Regardons de plus près ce qui vient de se passer. Marie n'avait encore rien raconté.
+  - **Après** : Marie n'avait encore rien raconté.
+- **Leçon 4**
+  - **Avant** : Relisez ces deux phrases en vous demandant qui doit venir. C'est « le Seigneur », c'est Dieu lui-même.
+  - **Après** : Dans ces deux phrases, celui qui doit venir est « le Seigneur », c'est-à-dire Dieu lui-même.
+- **Leçon 4**
+  - **Avant** : alors en Jésus Dieu vient en personne. En parlant de Jean, on vient de dire qui est Jésus.
+  - **Après** : alors en Jésus Dieu vient en personne.
+- **Leçon 4**
+  - **Avant** : Ce que vous venez de lire permet de juger. Eux se séparaient des pécheurs ;
+  - **Après** : Eux, pourtant, se séparaient des pécheurs ;
+- **Leçon 5**
+  - **Avant** : Jésus parle de Jean à la foule. On pourrait croire qu'il va s'en écarter. Il en fait l'éloge :
+  - **Après** : Jésus parle de Jean à la foule, et il en fait l'éloge :
+- **Leçon 6**
+  - **Avant** : Chaque mot compte. L'ange l'appelle
+  - **Après** : L'ange l'appelle
+- **Leçon 6, corrigé de « Raconter une décision »**
+  - **Avant** : On oublie souvent un point : l'Évangile ne dit pas ce que Joseph pensait.
+  - **Après** : L'Évangile ne dit pas ce que Joseph pensait.
+- **Leçon 7**
+  - **Avant** : à environ cent cinquante kilomètres. Quatre ou cinq jours de marche.
+  - **Après** : à environ cent cinquante kilomètres, soit quatre ou cinq jours de marche.
+- **Leçon 8**
+  - **Avant** : avant de suivre la suite de l'histoire.
+  - **Après** : avant de reprendre l'histoire.
+- **Leçon 8**
+  - **Avant** : Voilà pourquoi il fallait qu'il restât Dieu dans son berceau.
+  - **Après** : Il fallait donc qu'il reste Dieu dans son berceau.
+- **Leçon 8**
+  - **Avant** : La phrase est célèbre, et on la comprend souvent de travers.
+  - **Après** : On comprend souvent cette phrase de travers.
+- **Leçon 9**
+  - **Avant** : Et pourtant, une chose étonne. La Loi disait aux hommes comment vivre avec Dieu. Quel besoin
+  - **Après** : La Loi disait pourtant aux hommes comment vivre avec Dieu. Quel besoin
+- **Leçon 9**
+  - **Avant** : Dans cette phrase, la circoncision sert surtout à dire à quel moment on était. Ce que Luc raconte, c'est que l'enfant a reçu son nom.
+  - **Après** : Dans la phrase de Luc, la circoncision sert surtout à dire à quel moment on était. Ce qu'il raconte, c'est que l'enfant a reçu son nom.
+- **Leçon 10**
+  - **Avant** : Le récit ne montre pas des parents qui reprennent leur fils. Il les montre en train de l'offrir.
+  - **Après** : Le récit les montre en train d'offrir leur fils, et non de le reprendre.
+- **Leçon 10**
+  - **Avant** : Prenons ces mots l'un après l'autre. Un signe montre
+  - **Après** : Un signe montre
+- **Leçon 10**
+  - **Avant** : Regardez où se trouve l'épée. Elle est placée au milieu
+  - **Après** : L'épée est placée au milieu
+- **Leçon 11**
+  - **Avant** : Il raconte autre chose, qui commence dans une ville inquiète. Oublions un moment la crèche, et suivons-le.
+  - **Après** : Oublions un moment la crèche : son récit commence dans une ville inquiète.
+- **Leçon 12**
+  - **Avant** : et l'envoie plus au nord, en Galilée. Obéir à Dieu ne l'a jamais empêché de réfléchir.
+  - **Après** : et l'envoie plus au nord, en Galilée.
+- **Leçon 13**
+  - **Avant** : Une chose reste à remarquer : le mot « fils ». Israël
+  - **Après** : Reste le mot « fils ». Israël
+- **Leçon 13**
+  - **Avant** : Regardez maintenant ce que fait Jésus dans les premières pages de Matthieu. Israël
+  - **Après** : Dans les premières pages de Matthieu, deux histoires se répondent. Israël
+- **Leçon 15**
+  - **Avant** : Retenez ces mots, car ils reviendront. Adulte, il les emploiera pour annoncer
+  - **Après** : Adulte, il emploiera les mêmes mots pour annoncer
+- **Leçon 15**
+  - **Avant** : Le concile Vatican II a trouvé pour elle une belle expression, le « pèlerinage de foi ».
+  - **Après** : Le concile Vatican II parle à son sujet d'un « pèlerinage de foi ».
+- **Leçon 15**
+  - **Avant** : La phrase paraît toute simple. Elle ne l'est pas, si l'on se rappelle de qui l'on parle.
+  - **Après** : La phrase paraît toute simple, jusqu'au moment où l'on se rappelle de qui l'on parle.
+- **Leçon 16**
+  - **Avant** : Regardez bien cet enfant. Il sait tout, il peut tout, il n'apprend rien. C'est un déguisement d'enfant.
+  - **Après** : Cet enfant-là sait tout, peut tout et n'apprend rien : c'est un déguisement d'enfant.
+- **Leçon 16**
+  - **Avant** : C'est tout de même renversant. Dans cette maison, le plus saint obéit aux deux autres. Joseph, qui l'est le moins des trois, commande.
+  - **Après** : Dans cette maison, le plus saint obéit aux deux autres, et Joseph, qui l'est le moins des trois, commande.
+- **Leçon 16**
+  - **Avant** : Mais ne croyez pas que cette maison ait été à l'abri. Ils ont été pauvres. Ils ont fui la nuit à l'étranger. Ils ont cherché leur enfant pendant trois jours.
+  - **Après** : Mais cette maison n'a pas été à l'abri. Ils ont été pauvres, ils ont fui la nuit à l'étranger, ils ont cherché leur enfant pendant trois jours.
+- **Leçon 16**
+  - **Avant** : il y trouvait trois leçons. Le silence, sans lequel on n'entend ni Dieu ni sa propre conscience. La vie de famille, où l'on apprend à aimer. Le travail, qui est rude, et qui a sa dignité quel qu'il soit, puisque le Fils de Dieu en a eu un. Il a aussi sa limite :
+  - **Après** : il y trouvait trois leçons : le silence, sans lequel on n'entend ni Dieu ni sa propre conscience ; la vie de famille, où l'on apprend à aimer ; le travail, qui est rude, et qui a sa dignité quel qu'il soit, puisque le Fils de Dieu en a eu un. Ce travail a aussi sa limite :
+- **Leçon 16**
+  - **Avant** : Remarquez à quel moment cela est dit. Jésus n'avait encore ni prêché, ni guéri personne.
+  - **Après** : À ce moment-là, Jésus n'avait encore ni prêché, ni guéri personne.
+- **Leçon 17**
+  - **Avant** : D'où vient ce 25 décembre ? Vous entendrez dire qu'on a repris une fête païenne du soleil.
+  - **Après** : Vous entendrez dire que le 25 décembre reprend une fête païenne du soleil.

@@ -115,7 +115,7 @@ Texte entier passé par la skill ; 19 passages retouchés.
 - **Avant** : « Reste le dilemme : deux Pères, ou deux Fils. Saint Grégoire de Nazianze lui répond en 380, dans un discours prononcé à Constantinople. »
   **Après** : « Au dilemme, deux Pères ou deux Fils, saint Grégoire de Nazianze répond en 380, dans un discours prononcé à Constantinople. »
 - **Avant** : « Les autres reprennent le Symbole de Nicée et développent la fin. »
-  **Après** : « Les évêques restés à Constantinople reprennent le Symbole de Nicée et développent la fin. »
+  **Après** : « Les évêques restés sur place reprennent le Symbole de Nicée et développent la fin. »
 - **Avant** : « Le Fils n'est pas un moment de l'histoire de Dieu. »
   **Après** : « Le Fils demeure pour toujours. »
 - **Avant** : « Un mot fait du chemin. Le masque a donné le rôle que l'on joue : »
@@ -127,7 +127,7 @@ Texte entier passé par la skill ; 19 passages retouchés.
 - **Avant** : « « semblable » semblait plus simple que « de même substance » »
   **Après** : « « semblable » paraissait plus simple que « de même substance » »
 - **Avant** : « Passons en Espagne. Un peuple germanique, les Wisigoths, la gouverne. Il a reçu »
-  **Après** : « L'Espagne est alors gouvernée par un peuple germanique, les Wisigoths. Il a reçu »
+  **Après** : « Un peuple germanique, les Wisigoths, gouverne l'Espagne. Il a reçu »
 - **Avant** : « qui envoie des délégués au pape Léon III pour qu'il approuve l'usage des Francs. C'est en 810. »
   **Après** : « qui envoie en 810 des délégués au pape Léon III pour qu'il approuve l'usage des Francs. »
 - **Avant** : « Pourquoi cette querelle est-elle si difficile à démêler ? Parce que l'on y répond à trois questions à la fois. »
