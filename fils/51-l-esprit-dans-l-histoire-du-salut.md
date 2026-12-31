@@ -48,7 +48,7 @@ Six réels et trois légers réparés. Cinq légers laissés. Sources : cours 51
   > <corrige><p>La troisième est de foi : l'Église catholique la professe dans son Credo. La première est l'explication de saint Augustin et de saint Thomas, commune chez les théologiens latins et reprise par des papes, sans être définie. La deuxième est fausse deux fois. L'Esprit n'est pas engendré, et rien en Dieu ne vient « après ». Les orthodoxes reprochent aux Latins d'avoir ajouté « et du Fils » au Credo sans réunir un concile de toute l'Église, et ils craignent que l'on fasse du Fils une seconde source. L'Église catholique répond que l'ajout était légitime, qu'il s'agit d'un seul principe, et que le Père reste la source première.</p></corrige>
 - **Source** : `cours/05/05.txt`, l. 590 (concile de Florence : ajout « licite et raisonnable », sous la pression d'une nécessité ; il n'est pas demandé aux Grecs de l'ajouter). La réponse est donnée comme celle de l'Église catholique, et la phrase finale, « la question se discute encore », reste.
 
-### 5. L'accueil de la lettre de Jérusalem
+### 5. Ce que la réunion de Jérusalem décide
 - **Où** : leçon 15, « Une réunion à Jérusalem ».
 - **Ce que le lecteur attend** : l'enjeu est dit « immense » : le Christ ou la Loi, une Église ou deux. Le récit s'arrêtait à la lettre, sans répondre à ces deux questions. « Quelques règles suivent » laissait aussi demander lesquelles, et pourquoi.
 - **Gêne** : réelle.
