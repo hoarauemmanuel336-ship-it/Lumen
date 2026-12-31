@@ -69,3 +69,53 @@ Sources ouvertes pour chaque ajout : tout est exact. L'initiation entière a ét
 - **Julien (5)** : gardé, allégé. Les dates répondent à la question ; « à sa manière » et une incise sont partis. Mort de Julien vérifiée aussi dans `cours/24/09.txt`, ligne 637. Les deux discours écrits contre lui (`cours/24/04.txt`, ligne 973) justifient « encore ».
 - **Grégoire de Nysse (6)** : gardé, refait. Le motif vient maintenant avant l'accusation : le lecteur comprend seul que l'argent est un prétexte, et la phrase explicative disparaît (`cours/24/05.txt`, partie « Arrêté, déposé, exilé », et ligne 154).
 - **Accord** : exercices, corrigés, essentiels et mots clés des leçons 3, 7, 10 et 15 disent la même chose que le texte ; rien à y changer.
+
+## Humaniser
+
+Texte entier passé, 15 retouches ; aucun fait, verset ni suite d'un fil touché.
+
+- Leçon 4
+  - Avant : La première question porte sur l'essentiel : quel commandement vient en premier ? Basile reprend
+  - Après : Ils demandent d'abord quel commandement passe avant les autres. Basile reprend
+- Leçon 4
+  - Avant : Basile a cette réponse étonnante : « L'amour
+  - Après : Basile répond : « L'amour
+- Leçon 5
+  - Avant : Basile n'écrit pas seulement pour des étudiants. Une année, il prêche sur la création du monde
+  - Après : Une année, Basile prêche sur la création du monde
+- Leçon 5
+  - Avant : Il a devant lui des ouvriers, des commerçants, des femmes, des enfants.
+  - Après : Il a devant lui, cette fois, des ouvriers, des commerçants, des femmes, des enfants.
+- Leçon 7
+  - Avant : Il y a plus. Ce qui aide l'un peut nuire à l'autre.
+  - Après : Et ce qui aide l'un peut nuire à l'autre.
+- Leçon 9
+  - Avant : Ce qu'il veut garder est vrai. C'est sa solution qui ne convient pas.
+  - Après : Ce qu'il veut garder est vrai, mais sa solution ne convient pas.
+- Leçon 10
+  - Avant : « Dans son ensemble » : ces mots comptent. Prenons un cas. Dans un discours sur le baptême, Grégoire conseille
+  - Après : Mais cela ne vaut pas de chacune de ses phrases. Dans un discours sur le baptême, par exemple, Grégoire conseille
+- Leçon 14
+  - Avant : La dispute paraît mince, et tout s'y joue. On rend gloire à Dieu, et non à une créature. Si l'on glorifie
+  - Après : La dispute paraît mince. Mais on rend gloire à Dieu, et non à une créature : si l'on glorifie
+- Leçon 14
+  - Avant : Diviniser est un mot fort. Il veut dire que, par le baptême, Dieu nous fait participer à sa propre vie. Nous ne devenons pas des dieux, nous recevons en cadeau une part à sa vie.
+  - Après : Diviniser veut dire que, par le baptême, Dieu nous fait participer à sa propre vie : nous la recevons en cadeau, sans devenir des dieux.
+- Leçon 15
+  - Avant : Tirons-en la conséquence. Dans l'Empire romain
+  - Après : Dans l'Empire romain
+- Leçon 15
+  - Avant : Une dernière question. Si l'image de Dieu
+  - Après : Si l'image de Dieu
+- Leçon 16
+  - Avant : Écoutons-le faire avec le Grec.
+  - Après : (retiré ; le Grec est nommé dans la phrase suivante)
+- Leçon 16
+  - Avant : tout cela est indigne d'un dieu. » Grégoire demande ce qui
+  - Après : tout cela est indigne d'un dieu », objecte le Grec. Grégoire lui demande ce qui
+- Leçon 19
+  - Avant : Ressembler à Dieu, c'est aussi à quoi s'engage, souvent sans y penser, celui qui dit la prière la plus connue des chrétiens, celle que Jésus a apprise à ses disciples.
+  - Après : Celui qui dit la prière la plus connue des chrétiens, celle que Jésus a apprise à ses disciples, s'engage lui aussi à ressembler à Dieu, souvent sans y penser.
+- Leçon 20
+  - Avant : L'étrange est que Grégoire appelle cette ténèbre « lumineuse ».
+  - Après : Grégoire appelle pourtant cette ténèbre « lumineuse ».

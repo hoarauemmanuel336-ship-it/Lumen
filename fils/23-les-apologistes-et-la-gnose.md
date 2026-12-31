@@ -108,7 +108,7 @@ Texte entier passé par la skill ; 13 phrases retouchées.
 - **Avant** : « Cette liste est plus qu'une archive bien tenue. Avec leur charge, écrit-il, les évêques ont reçu « »
   **Après** : « Avec leur charge, écrit Irénée, les évêques ont aussi reçu « »
 - **Avant** : « Irénée pense que ce chemin est la manière même dont Dieu nous sauve. »
-  **Après** : « Irénée y voit la manière même dont Dieu nous sauve. »
+  **Après** : « Irénée y reconnaît la manière même dont Dieu nous sauve. »
 - **Avant** : « Pour que la victoire soit juste, il fallait que l'ennemi soit battu »
   **Après** : « Pour qu'elle soit juste, il fallait que l'ennemi soit battu »
 - **Avant** : « Une objection se présente. Si Adam sortait »

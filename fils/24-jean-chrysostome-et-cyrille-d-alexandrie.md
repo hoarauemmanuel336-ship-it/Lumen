@@ -84,3 +84,6 @@ Les sept réparations tiennent, et chaque fait se retrouve dans les cours 24/08 
 - **Fil 7** : « son ancien monastère, près d'Antioche » dit la même chose en moins de mots.
 
 L'initiation entière relue en suivant ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé, sans changement.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.

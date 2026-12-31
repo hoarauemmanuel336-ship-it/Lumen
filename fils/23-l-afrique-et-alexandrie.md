@@ -176,3 +176,8 @@ Chaque ajout a été contrôlé dans la source indiquée ; les « après » ci-d
 - **11 (Lactance)** : « plus tard, en Gaule » retiré, le lieu ralentissait la phrase.
 - **14 (Clément)** : « Clément parmi eux » suffit (`16.txt`, lignes 111 et 134).
 - **Le reste de l'initiation**, relu en suivant ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « sait donc où frapper. À Carthage, c'est chez Cyprien. À Rome, c'est chez Corneille : il a été élu régulièrement, »
+  **Après** : « sait donc où frapper : à Carthage, chez Cyprien ; à Rome, chez Corneille. Celui-ci a été élu régulièrement, »

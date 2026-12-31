@@ -112,3 +112,12 @@ Chaque ajout a été contrôlé dans sa source, ouverte : les faits sont exacts.
 - **Fil 8** : l'épilogue devient une seule affirmation sur le feu, et la phrase finit sur l'offrande, que reprend le paragraphe suivant.
 - **Fil 9** : ajouté.
 - Exercices, corrigés, essentiels et mots clés relus : rien à changer.
+
+## Humaniser
+Changements passés par la skill ; 3 phrases retouchées.
+- **Avant** : « Athanase refuse. Il devient la première cible de ces évêques. »
+  **Après** : « Athanase refuse. Eusèbe et son groupe en font leur première cible. »
+- **Avant** : « L'évêque installé à sa place meurt, »
+  **Après** : « Son remplaçant meurt, »
+- **Avant** : « La seconde, l'huile parfumée, a rendu les baptisés »
+  **Après** : « La seconde, l'huile parfumée, rendait les baptisés »

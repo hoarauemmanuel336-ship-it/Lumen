@@ -167,3 +167,10 @@ Les treize réparations comblent bien une attente et tiennent dans leurs sources
 - **Source** : cours/22/03.txt, l. 803.
 
 Les fils légers laissés le restent. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Aucune décision à demander à Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases retouchées.
+- **Avant** : « L'argument de la lettre tient en une chaîne : »
+  **Après** : « L'argument tient en une chaîne : »
+- **Avant** : « L'évêque revient avant Pâques avec le pardon, et Jean en fait le récit à la ville. »
+  **Après** : « L'évêque revient avant Pâques avec le pardon, et Jean en fait le récit. »

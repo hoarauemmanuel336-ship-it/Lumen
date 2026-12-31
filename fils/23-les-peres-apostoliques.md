@@ -76,3 +76,8 @@ Les « après » ci-dessus sont le texte relu. Chaque ajout a été contrôlé d
 - **Fils oubliés** : aucun, après une lecture entière en suivant les annonces et les questions. Les trois fils légers laissés le restent.
 - **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte réparé ; rien à y changer.
 - **Contrôle** : vérification et assemblage passés. Aucune décision à prendre.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Les propres enfants d'Hermas avaient renié leur foi. »
+  **Après** : « Les propres enfants d'Hermas avaient renié la leur. »

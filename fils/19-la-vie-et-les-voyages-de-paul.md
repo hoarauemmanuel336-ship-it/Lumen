@@ -100,7 +100,7 @@ Texte entier passé par la skill ; 19 retouches.
 - **Avant** : « Or Paul était citoyen. Son titre l'a suivi jusqu'à la fin. »
   **Après** : « Or Paul était citoyen, et son titre l'a suivi jusqu'à la fin. »
 - **Avant** : « Paul a comparu devant lui vers la fin d'un séjour d'un an et demi. Paul était donc à Corinthe vers 50-51. »
-  **Après** : « Paul, qui a comparu devant lui vers la fin d'un séjour d'un an et demi, y était donc lui-même vers 50-51. »
+  **Après** : « Paul, qui a comparu devant lui vers la fin d'un séjour d'un an et demi, y était lui-même vers 50-51. »
 - **Avant** : « L'échelle est accrochée. On remonte »
   **Après** : « L'échelle est accrochée : on remonte »
 - **Avant** : « Pourquoi ce « si » ? Parce que les savants discutent »

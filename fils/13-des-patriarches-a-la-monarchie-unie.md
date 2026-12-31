@@ -134,3 +134,38 @@ Chaque ajout a été contrôlé dans la Chérubin et dans les cours. Les « avan
 - **Gardés tels quels** : la douzième tribu (la Chérubin nomme Juda et Benjamin en 1 Rois 12:20), les gerbes du rêve, l'otage rendu.
 
 Contrôle et assemblage passés. Rien à décider.
+
+## Humaniser
+
+Texte entier passé par la skill ; 10 phrases retouchées.
+
+- leçon 4
+  **Avant** : « La conclusion vient d'elle-même. Ce qui fait la famille d'Abraham, c'est de se fier à Dieu comme lui : »
+  **Après** : « Paul en conclut que ce qui fait la famille d'Abraham, c'est de se fier à Dieu comme lui : »
+- leçon 6
+  **Avant** : « Regardez bien cette phrase. Joseph ne dit pas que ce n'était rien : »
+  **Après** : « Joseph ne dit pas que ce n'était rien : »
+- leçon 8
+  **Avant** : « La question est honnête, et elle mérite qu'on la prenne pas à pas. »
+  **Après** : « La question est honnête. »
+- leçon 9
+  **Avant** : « La réponse étonne, et elle fait deux choses à la fois. Elle dit qui est Dieu : »
+  **Après** : « La réponse étonne. Elle dit qui est Dieu : »
+- leçon 12
+  **Avant** : « À Cadès, le peuple avait manqué de confiance. La manne lui apprend la confiance, un jour à la fois. »
+  **Après** : « À Cadès, le peuple avait manqué de confiance. La manne la lui apprend, un jour à la fois. »
+- leçon 12, corrigé
+  **Avant** : « La manne travaille exactement ce point : on n'en reçoit »
+  **Après** : « La manne exerce justement cette confiance : on n'en reçoit »
+- leçon 15
+  **Avant** : « Il reste une chose que nous n'avons pas dite. Quand Jéricho tombe, le livre raconte que tout »
+  **Après** : « Quand Jéricho tombe, le livre raconte aussi que tout »
+- leçon 16
+  **Avant** : « La réponse des fouilles est plus intéressante que ces deux-là. »
+  **Après** : « Les fouilles ne disent ni l'un ni l'autre. »
+- leçon 21
+  **Avant** : « Le roi s'est perdu en défendant ce qu'il avait reçu comme si c'était à lui. »
+  **Après** : « Le roi s'est perdu en défendant tout cela comme si c'était à lui. »
+- leçon 23
+  **Avant** : « « Pour toujours » : le mot est immense. Que se passera-t-il »
+  **Après** : « « Pour toujours », dit Dieu. Que se passera-t-il »
