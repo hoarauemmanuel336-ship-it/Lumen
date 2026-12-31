@@ -9,8 +9,9 @@ Six réels et deux légers, tous réparés. Les lignes sont celles de `05-les-sy
 - **Avant** :
   > De leur côté, les amis d'Arius ont gagné l'oreille des empereurs. En 335, une assemblée d'évêques dépose Athanase, devenu évêque d'Alexandrie, et il part en exil. Il y retournera quatre fois. Vers 359, l'empereur Constance fait pression sur les évêques d'Occident et d'Orient, et ils acceptent une formule qui semble réconcilier tout le monde : le Fils est « semblable » au Père. Elle abandonne pourtant l'essentiel. Un portrait est semblable à un homme, et il n'est pas cet homme. Ce qui ressemble à Dieu n'est pas Dieu.
 - **Après** :
-  > De leur côté, les amis d'Arius ont gagné l'oreille des empereurs. Constantin lui-même rappelle Arius. En 335, une assemblée d'évêques dépose Athanase, devenu évêque d'Alexandrie, et il part en exil. Arius meurt l'année suivante, et la querelle continue sans lui. Athanase sera exilé quatre fois encore, sans jamais céder, et il mourra évêque d'Alexandrie, en 373. Entre-temps, vers 359, l'empereur Constance fait pression sur les évêques d'Occident et d'Orient, et ils acceptent une formule qui semble réconcilier tout le monde : le Fils est « semblable » au Père. Elle abandonne pourtant l'essentiel. Un portrait est semblable à un homme, et il n'est pas cet homme. Ce qui ressemble à Dieu n'est pas Dieu.
-- **Source** : cours 05/03, repères 335-336 et 373, et le paragraphe sur les cinq exils ; cours 102/04, ligne 1063 (Constantin rappelle Arius) ; cours 28/02, lignes 944-946.
+  > De leur côté, les amis d'Arius ont gagné l'oreille des empereurs. Constantin lui-même, qui veut la paix, rappelle Arius. En 335, une assemblée d'évêques dépose Athanase, devenu évêque d'Alexandrie, et il part en exil. Il y retournera quatre fois. Arius meurt en 336, et la querelle continue sans lui. Vers 359, l'empereur Constance fait pression sur les évêques d'Occident et d'Orient, et ils acceptent une formule qui semble réconcilier tout le monde : le Fils est « semblable » au Père. Elle abandonne pourtant l'essentiel. Un portrait est semblable à un homme, et il n'est pas cet homme. Ce qui ressemble à Dieu n'est pas Dieu.
+  > Saint Basile, évêque de Césarée, une ville de l'intérieur de l'actuelle Turquie, et ses amis ont fini par fixer le sens des mots. La <b>substance</b> est ce que les trois ont en commun, la divinité. L'<b>hypostase</b>, ou personne, est ce qui est propre à chacun : être le Père, être le Fils, être l'Esprit. L'Église parle ainsi depuis : un seul Dieu, trois hypostases. Athanase meurt en 373, évêque d'Alexandrie, sans avoir jamais cédé. Huit ans plus tard, en 381, un nouveau concile reprend la foi de Nicée, et le mot est définitivement reçu.
+- **Source** : cours 05/03, repères 335-336 et 373, et le paragraphe sur les cinq exils ; cours 05/04, ligne 123 (évêque jusqu'à sa mort) ; cours 102/04 (Constantin rappelle Arius) ; cours 28/02, l'essentiel (Constantin veut la paix ; Arius meurt en 336).
 
 ## 2. Le choix du roi Achaz
 - **Où** : leçon 19, « Un plan pour toute la foi », ligne 1392.
@@ -19,8 +20,8 @@ Six réels et deux légers, tous réparés. Les lignes sont celles de `05-les-sy
 - **Avant** :
   > En hébreu, « tenir ferme dans la foi » et « tenir » viennent de la même racine, celle d'où sort aussi le mot <b>Amen</b>. Croire, c'est poser son poids sur quelqu'un de solide. Achaz n'a aucune preuve que tout ira bien. Il a la parole de Dieu, et il doit décider s'il s'appuie dessus.
 - **Après** :
-  > En hébreu, « tenir ferme dans la foi » et « tenir » viennent de la même racine, celle d'où sort aussi le mot <b>Amen</b>. Croire, c'est poser son poids sur quelqu'un de solide. Achaz n'a aucune preuve que tout ira bien. Il a la parole de Dieu, et il doit décider s'il s'appuie dessus. Il préfère appeler à son secours un roi plus puissant, celui d'Assyrie. L'attaque échoue pourtant, comme Dieu l'avait promis.
-- **Source** : 2 Rois 16:5-9 ; Isaïe 7:1 et 7:7-12.
+  > En hébreu, « tenir ferme dans la foi » et « tenir » viennent de la même racine, celle d'où sort aussi le mot <b>Amen</b>. Croire, c'est poser son poids sur quelqu'un de solide. Achaz n'a aucune preuve que tout ira bien. Il a la parole de Dieu, et il doit décider s'il s'appuie dessus. Il préfère appeler à son secours un roi plus puissant, celui d'Assyrie. L'attaque échoue, comme Dieu l'avait promis. Quant à l'allié qu'Achaz s'est choisi, il {2 Chroniques 28:20|l’accabla au lieu de le soutenir}.
+- **Source** : 2 Rois 16:5-9 ; Isaïe 7:1 et 7:7-12 ; 2 Chroniques 28:16-21.
 
 ## 3. Les proches nommés dans la question d'ouverture
 - **Où** : leçon 16, « Quiconque veut être sauvé », ligne 1143.
@@ -39,7 +40,8 @@ Six réels et deux légers, tous réparés. Les lignes sont celles de `05-les-sy
 - **Avant** :
   > Bérenger revient sur sa signature. Vingt ans plus tard, en 1079, un autre pape lui demande de signer un autre texte, et cette fois l'expression est trouvée. Le pain et le vin sont changés <b>dans leur substance</b>.
 - **Après** :
-  > Bérenger revient sur sa signature. Vingt ans plus tard, en 1079, un autre pape lui demande de signer un autre texte, et cette fois l'expression est trouvée. Le pain et le vin sont changés <b>dans leur substance</b>. Bérenger signe, se dédit encore, puis se soumet l'année suivante, et l'on rapporte qu'il mourut dans la communion de l'Église.
+  > Bérenger revient sur sa signature. Vingt ans plus tard, en 1079, un autre pape lui demande de signer un autre texte, et cette fois l'expression est trouvée. Le pain et le vin sont changés <b>dans leur substance</b>.
+  > Bérenger signe ce second texte, se dédit encore, puis se soumet l'année suivante. On rapporte qu'il est mort dans la communion de l'Église. La foi de 1079 est celle de 1059, et celle des premiers chrétiens. Ce sont les mots qui ont mûri. Au siècle suivant, on en forgera un pour nommer ce changement, et un concile l'emploie pour la première fois en 1215.
 - **Source** : cours 05/05, ligne 253.
 
 ## 5. Les excommunications de 1054
@@ -59,7 +61,7 @@ Six réels et deux légers, tous réparés. Les lignes sont celles de `05-les-sy
 - **Avant** :
   > Le premier est un évêque grec, Marcel d'Ancyre, l'Ankara d'aujourd'hui. Chassé de son siège et accusé de mal croire, il s'est réfugié à Rome. Vers 340, il veut prouver au pape, l'évêque de Rome, que sa foi est droite. Il lui écrit une lettre et y copie, en grec, le Credo que les baptisés de Rome apprennent par cœur : que peut-on reprocher à celui qui croit ce que croit Rome ? Le second est notre Rufin. Soixante ans plus tard, pour expliquer le Credo de sa ville, il le compare mot à mot à celui de Rome, qu'il cite en latin.
 - **Après** :
-  > Le premier est un évêque grec, Marcel d'Ancyre, l'Ankara d'aujourd'hui. Chassé de son siège et accusé de mal croire, il s'est réfugié à Rome, où des évêques ont examiné son cas et l'ont reçu. Vers 340, il veut prouver au pape, l'évêque de Rome, que sa foi est droite. Il lui écrit une lettre et y copie, en grec, le Credo que les baptisés de Rome apprennent par cœur : que peut-on reprocher à celui qui croit ce que croit Rome ? Le second est notre Rufin. Soixante ans plus tard, pour expliquer le Credo de sa ville, il le compare mot à mot à celui de Rome, qu'il cite en latin.
+  > Le premier est un évêque grec, Marcel d'Ancyre, l'Ankara d'aujourd'hui. Chassé de son siège et accusé de mal croire, il s'est réfugié à Rome, où des évêques ont examiné son cas et l'ont reçu. Avant de repartir, vers 340, il tient à prouver au pape, l'évêque de Rome, que sa foi est droite. Il lui écrit une lettre et y copie, en grec, le Credo que les baptisés de Rome apprennent par cœur : que peut-on reprocher à celui qui croit ce que croit Rome ? Le second est notre Rufin. Soixante ans plus tard, pour expliquer le Credo de sa ville, il le compare mot à mot à celui de Rome, qu'il cite en latin.
 - **Source** : cours 05/02, ligne 130.
 
 ## 7. L'aveugle de naissance
@@ -91,3 +93,12 @@ Six réels et deux légers, tous réparés. Les lignes sont celles de `05-les-sy
 
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Chaque fait ajouté a été contrôlé dans les cours et dans la Chérubin. Les fils 3, 5, 7 et 8 restent tels quels. Quatre réparations ont été reprises ; les « après » ci-dessus sont à jour.
+- **Arius et Athanase** (leçon 11) : le récit sautait de 336 à 373, puis revenait à 359. Il suit maintenant l'ordre du temps : la mort d'Athanase vient juste avant le concile de 381, qui reprend la foi qu'il avait défendue. « Qui veut la paix » dit pourquoi Constantin rappelle celui qu'il avait exilé.
+- **Achaz** (leçon 19) : Isaïe avertit « vous ne tiendrez pas », et la réparation montrait un roi sans foi que rien n'atteint. La suite est dans la Bible : l'allié qu'il a préféré à Dieu l'accable (2 Chroniques 28:20).
+- **Bérenger** (leçon 17) : sa seconde signature coupait « dans leur substance » de l'explication du mot. Elle vient maintenant après cette explication.
+- **Marcel** (leçon 3) : on ne comprenait pas pourquoi il voulait se justifier devant ceux qui l'avaient déjà reçu. Le cours dit qu'il écrit avant de quitter Rome (05/02, ligne 130).
+
+Toutes les annonces et les questions de l'initiation ont été suivies, bilan compris : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
