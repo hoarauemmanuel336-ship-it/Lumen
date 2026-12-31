@@ -1,6 +1,6 @@
 # 13 · Des deux royaumes au temps de Jésus : les fils laissés ouverts
 
-5 fils réels et 10 légers, tous réparés. Lecture entière, dans l'ordre, puis recherche dans tout le fichier. Sources : cours 13 (`cours/13/*.txt`) et la Chérubin.
+5 fils réels et 9 légers réparés (le 10e, la vengeance de Babylone, a été rendu au texte d'origine à la relecture). Lecture entière, dans l'ordre, puis recherche dans tout le fichier. Sources : cours 13 (`cours/13/*.txt`) et la Chérubin.
 
 ## Fils réels
 
@@ -21,7 +21,7 @@
 - **Avant** (ligne 672) :
   > Comment savoir qui dit vrai ? La Bible donne trois signes. Le vrai prophète transmet ce qu'il a reçu, même quand cela lui coûte. Sa parole s'accorde avec l'Alliance, qui demande de se convertir, alors que Hananya promettait le salut sans rien demander à personne. Enfin, ce qu'il annonce arrive.
 - **Après** (ligne 672) :
-  > Comment savoir qui dit vrai ? La Bible donne trois signes. Le vrai prophète transmet ce qu'il a reçu, même quand cela lui coûte. Sa parole s'accorde avec l'Alliance, qui demande de se convertir, alors que Hananya promettait le salut sans rien demander à personne. Enfin, ce qu'il annonce arrive. Hananya mourut dans l'année, comme Jérémie le lui avait dit, et les deux ans passèrent sans que personne rentre de Babylone.
+  > Comment savoir qui dit vrai ? La Bible donne trois signes. Le vrai prophète transmet ce qu'il a reçu, même quand cela lui coûte. Sa parole s'accorde avec l'Alliance, qui demande de se convertir, alors que Hananya promettait le salut sans rien demander à personne. Enfin, ce qu'il annonce arrive. Hananya meurt dans l'année, comme Jérémie le lui avait dit, et les deux ans passent sans que les exilés rentrent.
 - **Source** : Jérémie 28:15-17 ; cours 13/06, lignes 1430 et 1486 ; 13/07, ligne 155. Que personne ne soit rentré au bout de deux ans ressort de la suite de la leçon (siège de 588) et de la leçon 16 (retour en 538).
 
 ### 3. Les trois jeunes gens devant la fournaise
@@ -71,7 +71,7 @@
 - **Avant** (ligne 114) :
   > Une soixantaine d'années ont passé depuis le schisme. Dans le royaume du nord, plusieurs familles se sont arraché la couronne. Puis un chef de l'armée, Omri, prend le pouvoir et le garde. Il achète une colline et y bâtit une capitale neuve, Samarie. Son royaume pèse si lourd dans la région que les Assyriens l'appelleront longtemps « maison d'Omri ».
 - **Après** (ligne 114) :
-  > Une soixantaine d'années ont passé depuis le schisme. Jéroboam n'avait pas tenu la condition que Dieu lui avait mise, et sa famille n'a pas duré : son fils a été tué au bout de deux ans de règne. Depuis, dans le royaume du nord, plusieurs familles se sont arraché la couronne. Puis un chef de l'armée, Omri, prend le pouvoir et le garde. Il achète une colline et y bâtit une capitale neuve, Samarie. Son royaume pèse si lourd dans la région que les Assyriens l'appelleront longtemps « maison d'Omri ».
+  > Une soixantaine d'années ont passé depuis le schisme. Jéroboam n'avait pas rempli la condition que Dieu lui avait mise, et sa famille n'a pas duré : son fils a été tué au bout de deux ans de règne. Depuis, dans le royaume du nord, plusieurs familles se sont arraché la couronne. Puis un chef de l'armée, Omri, prend le pouvoir et le garde. Il achète une colline et y bâtit une capitale neuve, Samarie. Son royaume pèse si lourd dans la région que les Assyriens l'appelleront longtemps « maison d'Omri ».
 - **Source** : 1 Rois 11:38 et 15:25-30 ; cours 13/06, ligne 285.
 
 ### 7. Osée et Gomer
@@ -81,7 +81,7 @@
 - **Avant** (ligne 340) :
   > Que peut faire un mari trahi ? Il peut renvoyer sa femme, et l'histoire s'arrête là. Dieu menace, il laisse voir ce que mérite une telle trahison, puis sa parole se brise : {Osée 11:8|Comment t'abandonnerais-je, Éphraïm ? Comment te livrerais-je, Israël ?} Et encore : {Osée 11:8|Mon cœur se retourne en moi, toute ma compassion s'émeut.} Il ira rechercher l'infidèle, il lui parlera au cœur, et il promet de nouvelles noces : {Osée 2:21|Je te fiancerai à moi pour toujours}.
 - **Après** (ligne 340) :
-  > Que peut faire un mari trahi ? Il peut renvoyer sa femme, et l'histoire s'arrête là. Dieu menace, il laisse voir ce que mérite une telle trahison, puis sa parole se brise : {Osée 11:8|Comment t'abandonnerais-je, Éphraïm ? Comment te livrerais-je, Israël ?} Et encore : {Osée 11:8|Mon cœur se retourne en moi, toute ma compassion s'émeut.} Il ira rechercher l'infidèle, il lui parlera au cœur, et il promet de nouvelles noces : {Osée 2:21|Je te fiancerai à moi pour toujours}. Il demande à Osée d'aimer encore, lui aussi, celle qui l'a trompé, et Osée la reprend.
+  > Que peut faire un mari trahi ? Il peut renvoyer sa femme, et l'histoire s'arrête là. Dieu demande à Osée d'aimer encore la sienne, et Osée la reprend. C'est ce qu'il fait lui-même avec Israël. Il menace, il laisse voir ce que mérite une telle trahison, puis sa parole se brise : {Osée 11:8|Comment t'abandonnerais-je, Éphraïm ? Comment te livrerais-je, Israël ?} Et encore : {Osée 11:8|Mon cœur se retourne en moi, toute ma compassion s'émeut.} Il ira rechercher l'infidèle, il lui parlera au cœur, et il promet de nouvelles noces : {Osée 2:21|Je te fiancerai à moi pour toujours}.
 - **Source** : Osée 3:1-3 (la Chérubin intitule ce passage « Le rachat de l’épouse infidèle »).
 
 ### 8. L'enfant annoncé à Achaz
@@ -104,14 +104,14 @@
   > En 609, le pharaon traverse le pays avec son armée. Josias veut lui barrer la route à Meguiddo, une ville forte du nord, et il est tué, sans avoir vu le malheur annoncé par Houlda. Ses fils reviennent aussitôt aux anciennes pratiques, et le peuple avec eux. La réforme était sincère chez le roi. Mais elle venait d'en haut, par ordre, et beaucoup avaient obéi sans changer de cœur. Un bon roi peut fermer des sanctuaires. Il ne peut pas aimer Dieu à la place des autres.
 - **Source** : 2 Rois 22:20 et 23:29.
 
-### 10. La vengeance de Babylone après le meurtre de Guedalya
+### 10. La vengeance de Babylone après le meurtre de Guedalya (réparation retirée à la relecture)
 - **Où** : leçon 12 (« L'exil : vivre loin de tout »).
 - **Ce que le lecteur attend** : si Babylone a vengé son gouverneur, comme le texte l'annonçait.
 - **Gêne** : légère.
 - **Avant** (ligne 791) :
   > Alors un membre de la famille royale, qui ne supporte pas de voir gouverner un homme sans naissance royale, vient dîner chez Guedalya avec dix compagnons, et le tue à table. Tout le monde comprend ce qui va suivre : Babylone vengera son gouverneur. Les survivants demandent à Jérémie ce que Dieu veut. Il répond au bout de dix jours : restez, n'ayez pas peur. La peur est plus forte. Ils partent pour l'Égypte et emmènent le vieux prophète de force. Il y parle encore quelque temps, puis on perd sa trace.
 - **Après** (ligne 791) :
-  > Alors un membre de la famille royale, qui ne supporte pas de voir gouverner un homme sans naissance royale, vient dîner chez Guedalya avec dix compagnons, et le tue à table. Tout le monde comprend ce qui va suivre : Babylone vengera son gouverneur. Les survivants demandent à Jérémie ce que Dieu veut. Il répond au bout de dix jours : restez, n'ayez pas peur. La peur est plus forte. Ils partent pour l'Égypte et emmènent le vieux prophète de force. Il y parle encore quelque temps, puis on perd sa trace. En Juda, cinq ans après la chute de la ville, Babylone déporte encore quelques centaines de personnes, peut-être à cause de ce meurtre.
+  > Alors un membre de la famille royale, qui ne supporte pas de voir gouverner un homme sans naissance royale, vient dîner chez Guedalya avec dix compagnons, et le tue à table. Tout le monde comprend ce qui va suivre : Babylone vengera son gouverneur. Les survivants demandent à Jérémie ce que Dieu veut. Il répond au bout de dix jours : restez, n'ayez pas peur. La peur est plus forte. Ils partent pour l'Égypte et emmènent le vieux prophète de force. Il y parle encore quelque temps, puis on perd sa trace.
 - **Source** : Jérémie 52:30 ; cours 13/07, ligne 426, qui garde la même réserve (« sans qu’on puisse l’affirmer »).
 
 ### 11. La gloire de Dieu qui quitte le Temple
@@ -121,7 +121,7 @@
 - **Avant** (ligne 858) :
   > Et où Dieu est-il allé ? Il le dit lui-même, en parlant de ceux que l'on croyait rejetés : {Ézéchiel 11:16|j'ai été pour eux un sanctuaire, pour un temps, dans les pays où ils sont allés}. Un sanctuaire est le lieu où Dieu habite. Les exilés ont perdu le leur, et Dieu lui-même en tient lieu, là où ils sont.
 - **Après** (ligne 858) :
-  > Et où Dieu est-il allé ? Il le dit lui-même, en parlant de ceux que l'on croyait rejetés : {Ézéchiel 11:16|j'ai été pour eux un sanctuaire, pour un temps, dans les pays où ils sont allés}. Un sanctuaire est le lieu où Dieu habite. Les exilés ont perdu le leur, et Dieu lui-même en tient lieu, là où ils sont. Ce sera « pour un temps » : à la fin de son livre, Ézéchiel voit la gloire revenir dans un Temple nouveau.
+  > Et où Dieu est-il allé ? Il le dit lui-même, en parlant de ceux que l'on croyait rejetés : {Ézéchiel 11:16|j'ai été pour eux un sanctuaire, pour un temps, dans les pays où ils sont allés}. Un sanctuaire est le lieu où Dieu habite. À la fin de son livre, Ézéchiel verra la gloire revenir dans un Temple nouveau. En attendant, les exilés ont perdu leur sanctuaire, et Dieu lui-même en tient lieu, là où ils sont.
 - **Source** : Ézéchiel 43:1-5 ; cours 13/07, lignes 808 et 839.
 
 ### 12. Jason à l'assaut de Jérusalem
@@ -151,7 +151,7 @@
 - **Avant** (ligne 2023) :
   > Un scribe trouve qu'il a bien répondu. Mais Jésus ira plus loin que les pharisiens. À une femme, Marthe, qui pleure son frère Lazare et qui espère la résurrection du dernier jour, il dira : {Jean 11:25|Je suis la résurrection et la vie.} La résurrection qu'elle attend pour la fin des temps, elle l'a devant elle, en sa personne.
 - **Après** (ligne 2023) :
-  > Un scribe trouve qu'il a bien répondu. Mais Jésus ira plus loin que les pharisiens. À une femme, Marthe, qui pleure son frère Lazare et qui espère la résurrection du dernier jour, il dira, avant de faire sortir Lazare vivant de son tombeau : {Jean 11:25|Je suis la résurrection et la vie.} La résurrection qu'elle attend pour la fin des temps, elle l'a devant elle, en sa personne.
+  > Un scribe trouve qu'il a bien répondu. Mais Jésus ira plus loin que les pharisiens. À une femme, Marthe, qui pleure son frère Lazare et qui espère la résurrection du dernier jour, il dira, avant de rendre la vie à ce frère : {Jean 11:25|Je suis la résurrection et la vie.} La résurrection qu'elle attend pour la fin des temps, elle l'a devant elle, en sa personne.
 - **Source** : Jean 11:25 et 11:43-44.
 
 ### 15. La Samaritaine court à la ville
@@ -161,7 +161,7 @@
 - **Avant** (ligne 2110) :
   > Elle laisse là sa cruche et court à la ville. C'est donc une Samaritaine, une inconnue dont l'Évangile ne donne même pas le nom, qui va dire aux siens : venez voir !
 - **Après** (ligne 2110) :
-  > Elle laisse là sa cruche et court à la ville. C'est donc une Samaritaine, une inconnue dont l'Évangile ne donne même pas le nom, qui va dire aux siens : venez voir ! Ils viennent, beaucoup croient en Jésus, et il reste deux jours chez eux.
+  > Elle laisse là sa cruche et court à la ville dire aux siens : venez voir ! Ils viennent, beaucoup croient en Jésus, et il reste deux jours chez eux. C'est donc une Samaritaine, une inconnue dont l'Évangile ne donne même pas le nom, qui les a conduits à lui.
 - **Source** : Jean 4:39-41.
 
 ## Fils légers laissés
@@ -175,3 +175,18 @@
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Lecture entière, puis contrôle de chaque ajout dans la Chérubin et le cours 13 : tous les faits ajoutés sont exacts. Aucun autre fil réel trouvé. Les « après » ci-dessus donnent le texte final.
+
+- **1, 3, 4, 5, 8, 9, 12, 13** : gardés tels quels.
+- **2, Hananya** : la leçon raconte au présent, l'ajout était au passé ; mis au présent (« Hananya meurt dans l'année […] et les deux ans passent sans que les exilés rentrent »).
+- **6, Jéroboam** : « tenu la condition » devient « rempli la condition ».
+- **7, Osée et Gomer** : la suite répond maintenant à la question « Que peut faire un mari trahi ? », et le paragraphe se ferme de nouveau sur « Je te fiancerai à moi pour toujours ». Osée 3:1 fait le même lien : aimer « comme le Seigneur aime les enfants d'Israël ».
+- **10, Guedalya** : ajout retiré. « Babylone vengera son gouverneur » dit la peur des survivants, et la leçon suit cette peur jusqu'en Égypte. L'ajout reposait sur un « peut-être », et il ouvrait une question : Jérémie venait de promettre qu'il n'y avait rien à craindre. Le paragraphe finit comme avant sur « puis on perd sa trace ».
+- **11, la gloire** : le retour de la gloire est annoncé avant, et le paragraphe finit de nouveau sur « Dieu lui-même en tient lieu, là où ils sont ».
+- **14, Lazare** : raccourci, le nom ne revient plus deux fois dans la phrase.
+- **15, la Samaritaine** : la venue des gens de la ville passe avant, et le paragraphe finit sur l'inconnue « qui les a conduits à lui » (Jean 4:39-42).
+
+Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Aucune décision à prendre.
