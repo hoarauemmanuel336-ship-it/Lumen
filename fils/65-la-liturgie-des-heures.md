@@ -11,7 +11,7 @@ Deux réels, quatre légers réparés. Initiation lue en entier. Sources : cours
 - **Avant** (ligne 348) :
   > Pourquoi mêler un poème humain à la parole de Dieu ? Dans l'Antiquité, des assemblées d'évêques se sont méfiées de ces chants. Une histoire fait comprendre pourquoi on les a gardés. En 386, à Milan, l'impératrice veut prendre une église à l'évêque, saint Ambroise, pour la donner à des chrétiens qui nient que le Fils soit Dieu à l'égal du Père. Le peuple occupe l'église jour et nuit avec son évêque. Pour qu'il tienne, on chante des psaumes, et des hymnes d'Ambroise. Elles sont simples, on les retient vite, et elles disent justement la foi que l'on attaque. Une hymne nomme le Christ en toutes lettres, là où les psaumes, écrits avant lui, l'annoncent sans le nommer.
 - **Après** (ligne 348) :
-  > Pourquoi mêler un poème humain à la parole de Dieu ? Dans l'Antiquité, des assemblées d'évêques se sont méfiées de ces chants. Une histoire fait comprendre pourquoi on les a gardés. En 386, à Milan, l'impératrice veut prendre une église à l'évêque, saint Ambroise, pour la donner à des chrétiens qui nient que le Fils soit Dieu à l'égal du Père. Le peuple occupe l'église jour et nuit avec son évêque. Pour qu'il tienne, on chante des psaumes, et des hymnes d'Ambroise. Elles sont simples, on les retient vite, et elles disent justement la foi que l'on attaque. L'impératrice finit par céder, et l'usage de ces chants se répand presque partout. Une hymne nomme le Christ en toutes lettres, là où les psaumes, écrits avant lui, l'annoncent sans le nommer.
+  > Pourquoi mêler un poème humain à la parole de Dieu ? Dans l'Antiquité, des assemblées d'évêques se sont méfiées de ces chants. Une histoire fait comprendre pourquoi on les a gardés. En 386, à Milan, l'impératrice veut prendre une église à l'évêque, saint Ambroise, pour la donner à des chrétiens qui nient que le Fils soit Dieu à l'égal du Père. Le peuple occupe l'église jour et nuit avec son évêque. Pour qu'il tienne, on chante des psaumes, et des hymnes d'Ambroise. L'impératrice finit par céder, et l'usage des hymnes se répand presque partout. Elles sont simples, on les retient vite, et elles disent justement la foi que l'on attaquait. Une hymne nomme le Christ en toutes lettres, là où les psaumes, écrits avant lui, l'annoncent sans le nommer.
 - **Source** : cours 25/02, ligne 124 (« la cour finit par céder », l'impératrice gouvernant au nom de son fils) ; cours 65/13, ligne 258 (l'usage se répand ensuite dans presque toutes les Églises).
 
 ### 2. Les disciples d'Emmaüs
@@ -21,7 +21,7 @@ Deux réels, quatre légers réparés. Initiation lue en entier. Sources : cours
 - **Avant** (ligne 534) :
   > Le soir est aussi le moment où la lumière s'en va. Dans l'Évangile, deux disciples quittent Jérusalem après la mort de Jésus, le cœur lourd. Un inconnu les rejoint sur la route et marche avec eux jusqu'au village d'Emmaüs. C'est Jésus ressuscité, et ils ne le savent pas encore. Quand il fait mine de continuer, ils le retiennent : {Luc 24:29|Reste avec nous, car le soir approche et déjà le jour baisse.} L'Église dit la même chose chaque soir. Autrefois, à cette heure, on allumait les lampes en remerciant Dieu pour le Christ, la lumière qui ne s'éteint pas. Ce rite s'appelait le lucernaire, du latin <i>lucerna</i>, « lampe ».
 - **Après** (ligne 534) :
-  > Le soir est aussi le moment où la lumière s'en va. Dans l'Évangile, deux disciples quittent Jérusalem après la mort de Jésus, le cœur lourd. Un inconnu les rejoint sur la route et marche avec eux jusqu'au village d'Emmaüs. C'est Jésus ressuscité, et ils ne le savent pas encore. Quand il fait mine de continuer, ils le retiennent : {Luc 24:29|Reste avec nous, car le soir approche et déjà le jour baisse.} Il entre avec eux, et à table, quand il rompt le pain, ils le reconnaissent. L'Église fait chaque soir la même demande. Autrefois, à cette heure, on allumait les lampes en remerciant Dieu pour le Christ, la lumière qui ne s'éteint pas. Ce rite s'appelait le lucernaire, du latin <i>lucerna</i>, « lampe ».
+  > Le soir est aussi le moment où la lumière s'en va. Dans l'Évangile, deux disciples quittent Jérusalem après la mort de Jésus, le cœur lourd. Un inconnu les rejoint sur la route et marche avec eux jusqu'au village d'Emmaüs. C'est Jésus ressuscité, mais ils ne le reconnaîtront que plus tard, à table, au moment où il rompra le pain. Quand il fait mine de continuer, ils le retiennent : {Luc 24:29|Reste avec nous, car le soir approche et déjà le jour baisse.} L'Église dit la même chose chaque soir. Autrefois, à cette heure, on allumait les lampes en remerciant Dieu pour le Christ, la lumière qui ne s'éteint pas. Ce rite s'appelait le lucernaire, du latin <i>lucerna</i>, « lampe ».
 - **Source** : Luc 24:29-31 et 24:35 (Chérubin) ; cours 65/01, lignes 219 à 232.
 
 ## Fils légers, réparés
@@ -53,7 +53,7 @@ Deux réels, quatre légers réparés. Initiation lue en entier. Sources : cours
 - **Avant** (ligne 282) :
   > Le pape saint Paul VI publie l'office réformé le 1er novembre 1970. Les psaumes n'y sont plus dits en une semaine, mais en quatre. Chaque office devient plus court, et l'on a le temps de penser à ce que l'on dit. Les évêques le font traduire dans la langue de chaque pays. Le livre reçoit aussi un nouveau nom. On ne parlera plus officiellement du « bréviaire », qui désignait un abrégé, mais de la Liturgie des Heures. Le pape exprime enfin un vœu : que cette prière ne soit plus seulement celle des prêtres et des religieux, et qu'elle devienne celle de tout le peuple de Dieu.
 - **Après** (ligne 282) :
-  > Le pape saint Paul VI publie l'office réformé le 1er novembre 1970. Les psaumes n'y sont plus dits en une semaine, mais en quatre. Chaque office devient plus court : un prêtre très occupé peut mieux le dire à son heure, et l'on a le temps de penser à ce que l'on dit. Les évêques le font traduire dans la langue de chaque pays. Le livre reçoit aussi un nouveau nom. On ne parlera plus officiellement du « bréviaire », qui désignait un abrégé, mais de la Liturgie des Heures. Le pape exprime enfin un vœu : que cette prière ne soit plus seulement celle des prêtres et des religieux, et qu'elle devienne celle de tout le peuple de Dieu.
+  > Le pape saint Paul VI publie l'office réformé le 1er novembre 1970. Les psaumes n'y sont plus dits en une semaine, mais en quatre. Chaque office devient plus court : un prêtre très occupé le dit plus facilement à son heure, et l'on a le temps de penser à ce que l'on dit. Les évêques le font traduire dans la langue de chaque pays. Le livre reçoit aussi un nouveau nom. On ne parlera plus officiellement du « bréviaire », qui désignait un abrégé, mais de la Liturgie des Heures. Le pape exprime enfin un vœu : que cette prière ne soit plus seulement celle des prêtres et des religieux, et qu'elle devienne celle de tout le peuple de Dieu.
 - **Source** : cours 65/12, lignes 613, 628 et 692.
 
 ### 6. Élisabeth et Zacharie
@@ -73,3 +73,16 @@ Deux réels, quatre légers réparés. Initiation lue en entier. Sources : cours
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les six réparations tiennent ; trois sont reprises, les « après » ci-dessus sont à jour. Faits et versets contrôlés dans les cours 65/12, 65/13, 65/01, 25/02 et 13/01, et dans la Chérubin.
+
+- **Milan** (fil 1) : la fin du siège séparait « elles disent justement la foi que l'on attaque » de « Une hymne nomme le Christ en toutes lettres », qui l'explique. Elle vient maintenant tout de suite après le chant du peuple, et les raisons de garder les hymnes se suivent. « Ces chants » devient « les hymnes », puisque c'est d'elles que l'on parle.
+- **Emmaüs** (fil 2) : l'ajout coupait la prière des disciples de « L'Église dit la même chose chaque soir ». La reconnaissance est dite plus haut, à l'endroit même où l'attente naît, et la phrase d'origine reprend sa place après le verset.
+- **La seconde demande du concile** (fil 5) : « peut mieux le dire » était gauche ; « le dit plus facilement à son heure ». L'autre part de la suite, une seule des trois petites heures quand on ne peut s'arrêter, est déjà dans la leçon 6.
+- **Temple, huit heures, Élisabeth** (fils 3, 4 et 6) : gardés tels quels, courts et vrais. Les sept heures s'accordent avec le tableau, l'essentiel et le corrigé de la leçon 7.
+- **Annonces et questions de toute l'initiation** : reprises une à une, aucun autre fil réel. Massa et Meriba reste laissé, pour la raison donnée.
+- Exercices, corrigés, essentiels et mots clés : rien à changer.
+
+Décision d'Emmanuel : aucune.

@@ -11,7 +11,7 @@ Un réel, quatre légers, tous réparés. Sources : cours 60 et 61 (`cours/60/*.
 - **Avant** (ligne 29) :
   > Marie demande comment cela se fera, puisqu'elle est vierge. L'ange répond que l'Esprit Saint viendra sur elle : l'enfant n'aura pas de père humain, et {Luc 1:35|celui qui va naître sera saint, et on l’appellera Fils de Dieu}. Pour tout signe, il lui apprend que sa parente Élisabeth, âgée et stérile, attend elle aussi un enfant, car rien n'est impossible à Dieu. À Marie maintenant de croire, ou non. Elle répond : {Luc 1:38|Voici la servante du Seigneur ; qu’il m’advienne selon ta parole.} L'ange la quitte. Les chrétiens appellent cette scène l'Annonciation. L'enfant qui naîtra est Jésus, venu sauver les hommes, c'est-à-dire les délivrer du péché, ce mal qui les sépare de Dieu, et de la mort, et leur rendre l'amitié perdue.
 - **Après** (ligne 29) :
-  > Marie demande comment cela se fera, puisqu'elle est vierge. L'ange répond que l'Esprit Saint viendra sur elle : l'enfant n'aura pas de père humain, et {Luc 1:35|celui qui va naître sera saint, et on l’appellera Fils de Dieu}. Pour tout signe, il lui apprend que sa parente Élisabeth, âgée et stérile, attend elle aussi un enfant, car rien n'est impossible à Dieu. À Marie maintenant de croire, ou non. Elle répond : {Luc 1:38|Voici la servante du Seigneur ; qu’il m’advienne selon ta parole.} L'ange la quitte. Les chrétiens appellent cette scène l'Annonciation. Joseph, averti à son tour par un ange, prendra Marie chez lui comme épouse, et ils élèveront l'enfant ensemble. Cet enfant est Jésus, venu sauver les hommes, c'est-à-dire les délivrer du péché, ce mal qui les sépare de Dieu, et de la mort, et leur rendre l'amitié perdue.
+  > Marie demande comment cela se fera, puisqu'elle est vierge. L'ange répond que l'Esprit Saint viendra sur elle : l'enfant n'aura pas de père humain, et {Luc 1:35|celui qui va naître sera saint, et on l’appellera Fils de Dieu}. Pour tout signe, il lui apprend que sa parente Élisabeth, âgée et stérile, attend elle aussi un enfant, car rien n'est impossible à Dieu. À Marie maintenant de croire, ou non. Elle répond : {Luc 1:38|Voici la servante du Seigneur ; qu’il m’advienne selon ta parole.} L'ange la quitte. Les chrétiens appellent cette scène l'Annonciation. Un ange apprendra aussi à Joseph d'où vient l'enfant ; Joseph prendra Marie chez lui comme épouse, et ils l'élèveront ensemble. Cet enfant est Jésus, venu sauver les hommes, c'est-à-dire les délivrer du péché, ce mal qui les sépare de Dieu, et de la mort, et leur rendre l'amitié perdue.
 - **Source** : Matthieu 1:18-24 ; Luc 2:48-51 ; cours 61/02, ligne 594.
 
 ## Fils légers, réparés
@@ -23,8 +23,8 @@ Un réel, quatre légers, tous réparés. Sources : cours 60 et 61 (`cours/60/*.
 - **Avant** (ligne 408) :
   > La réponse vient peu après, de deux franciscains d'Oxford. Leur ordre est celui que saint François d'Assise a fondé au début du treizième siècle. L'un d'eux, Jean Duns Scot, mort en 1308, lui donne sa forme la plus nette.
 - **Après** (ligne 408) :
-  > La réponse vient peu après, de deux franciscains d'Oxford. Leur ordre est celui que saint François d'Assise a fondé au début du treizième siècle. Le premier, Guillaume de Ware, ébauche la réponse. Le second, Jean Duns Scot, mort en 1308, lui donne sa forme la plus nette.
-- **Source** : cours 61/03, lignes 470 à 476 (Guillaume « commence à répondre à l'objection ») ; 61/02, ligne 324.
+  > La réponse vient peu après, des franciscains d'Oxford. Leur ordre est celui que saint François d'Assise a fondé au début du treizième siècle. L'un d'eux, Jean Duns Scot, mort en 1308, lui donne sa forme la plus nette.
+- **Source** : cours 61/03, lignes 467 à 476 ; 61/02, ligne 324.
 
 ### 3. La fête que Bernard avait blâmée
 - **Où** : leçon 6 (la lettre de Bernard, qui s'en remet à Rome), puis leçon 7, « Le 8 décembre 1854 ».
@@ -33,7 +33,7 @@ Un réel, quatre légers, tous réparés. Sources : cours 60 et 61 (`cours/60/*.
 - **Avant** (ligne 469) :
   > L'arbitre, pour les catholiques, est le pape, l'évêque de Rome, successeur de l'apôtre Pierre. Sans lui, rien n'est décidé. En 1439, une assemblée d'évêques avait bien déclaré, à Bâle, que tous devaient croire Marie conçue sans péché. Mais elle avait rompu avec le pape, et sa décision n'a pas d'autorité. Quand Sixte IV, un franciscain, devient pape, on s'attend à ce qu'il donne raison aux siens. En 1477, il approuve la fête. Mais en 1483, il interdit aux deux camps de se traiter d'hérétiques, et sa raison est simple : l'Église n'a pas encore décidé.
 - **Après** (ligne 469) :
-  > L'arbitre, pour les catholiques, est le pape, l'évêque de Rome, successeur de l'apôtre Pierre. Sans lui, rien n'est décidé. En 1439, une assemblée d'évêques avait bien déclaré, à Bâle, que tous devaient croire Marie conçue sans péché. Mais elle avait rompu avec le pape, et sa décision n'a pas d'autorité. Quand Sixte IV, un franciscain, devient pape, on s'attend à ce qu'il donne raison aux siens. En 1477, il approuve la fête, celle que Bernard avait blâmée et qui s'était répandue quand même. Mais en 1483, il interdit aux deux camps de se traiter d'hérétiques, et sa raison est simple : l'Église n'a pas encore décidé.
+  > L'arbitre, pour les catholiques, est le pape, l'évêque de Rome, successeur de l'apôtre Pierre. Sans lui, rien n'est décidé. En 1439, une assemblée d'évêques avait bien déclaré, à Bâle, que tous devaient croire Marie conçue sans péché. Mais elle avait rompu avec le pape, et sa décision n'a pas d'autorité. Quand Sixte IV, un franciscain, devient pape, on s'attend à ce qu'il donne raison aux siens. En 1477, il approuve la fête, qui s'était répandue malgré la lettre de saint Bernard. Mais en 1483, il interdit aux deux camps de se traiter d'hérétiques, et sa raison est simple : l'Église n'a pas encore décidé.
 - **Source** : cours 61/03, lignes 312 à 315 et 761.
 
 ### 4. Les deux disciples qui ne reconnaissent pas Jésus
@@ -53,7 +53,7 @@ Un réel, quatre légers, tous réparés. Sources : cours 60 et 61 (`cours/60/*.
 - **Avant** (ligne 803) :
   > Il en va de même des lieux. Jérusalem montre le tombeau vide de Marie, au pied du mont des Oliviers. Éphèse, dans l'actuelle Turquie, montre une maison où elle aurait vécu avec l'apôtre Jean, retrouvée en 1891 d'après les visions d'une religieuse. La tradition de Jérusalem est la plus ancienne. L'Église accueille les pèlerins aux deux endroits sans se prononcer, car sa foi porte sur la gloire de Marie, et non sur le lieu de sa mort.
 - **Après** (ligne 803) :
-  > Il en va de même des lieux. Jérusalem montre le tombeau vide de Marie, au pied du mont des Oliviers. Éphèse, dans l'actuelle Turquie, montre une maison où elle aurait vécu avec l'apôtre Jean, en qui la tradition reconnaît le disciple à qui Jésus l'avait confiée avant de mourir. Cette maison a été retrouvée en 1891, d'après les visions d'une religieuse. La tradition de Jérusalem est la plus ancienne. L'Église accueille les pèlerins aux deux endroits sans se prononcer, car sa foi porte sur la gloire de Marie, et non sur le lieu de sa mort.
+  > Il en va de même des lieux. Jérusalem montre le tombeau vide de Marie, au pied du mont des Oliviers. Éphèse, dans l'actuelle Turquie, montre une maison retrouvée en 1891 d'après les visions d'une religieuse. Marie y aurait vécu avec l'apôtre Jean : c'est lui, selon la tradition, le disciple à qui Jésus l'avait confiée sur la croix. La tradition de Jérusalem est la plus ancienne. L'Église accueille les pèlerins aux deux endroits sans se prononcer, car sa foi porte sur la gloire de Marie, et non sur le lieu de sa mort.
 - **Source** : Jean 19:26-27 ; cours 60/05, ligne 596 ; 61/06, lignes 681 et 705.
 
 ## Fils légers laissés
@@ -66,3 +66,14 @@ Un réel, quatre légers, tous réparés. Sources : cours 60 et 61 (`cours/60/*.
 - Exercices, corrigés, essentiel et mots clés : aucun ne demande de changement après les réparations.
 
 Aucune décision à demander à Emmanuel.
+
+## Relecture
+Chaque ajout a été contrôlé dans sa source (Matthieu 1:18-25, Luc 24:13-31, cours 60/05, 61/02, 61/03 et 61/06) : rien d'inexact. Les « après » ci-dessus donnent le texte relu. Quatre réparations ont été reprises :
+- **Fil 1 (Joseph)** : « averti à son tour par un ange » ne disait pas de quoi. Le lecteur se demande ce que Joseph sait de cet enfant : l'ange le lui apprend (Matthieu 1:20).
+- **Fil 2 (Oxford)** : le nom de Guillaume de Ware est retiré, car il ne revenait nulle part et ouvrait un nouveau fil pour une gêne légère. L'annonce de « deux » franciscains devient « des franciscains d'Oxford », et il n'y a plus de second à attendre.
+- **Fil 3 (la fête)** : la formule est raccourcie, et « la lettre de saint Bernard » renoue mieux avec la scène de la leçon 6.
+- **Fil 5 (Jean)** : deux relatives s'emboîtaient dans la même phrase. La maison vient d'abord, puis le disciple, dans une phrase à lui.
+
+Le fil 4 (les deux disciples) reste tel quel : il tient en quelques mots et la citation garde sa force.
+
+L'initiation entière a été reparcourue par ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
