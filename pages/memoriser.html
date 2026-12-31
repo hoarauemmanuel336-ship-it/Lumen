@@ -1159,7 +1159,7 @@ function answer(id,ok,rap){
   if(S.grp&&declare){
     S.grp[id]=(k==='a')?'j':k;
     /* retombé au rouge : il entre dans la fenêtre des rouges tout de suite */
-    if(k==='r'){ S.fenR=S.fenR||[]; if(!S.fenR.includes(id))S.fenR.push(id); }
+    if(k==='r')entreRouge(id);
   }
   p.t=new Date(ms).toISOString();
   S.vuAu=S.vuAu||{}; S.vuAu[id]=S.step;
@@ -1179,7 +1179,7 @@ function answer(id,ok,rap){
    revient.
    À l'intérieur d'un groupe : ce que la séance n'a pas encore montré, du
    plus faible au plus solide ; puis le plus anciennement vu. Rien n'est
-   limité à un passage par séance : un jaune revient autant que son tour le
+   limité à un passage par séance : un jaune de la fenêtre revient autant que son tour le
    ramène, à quatre questions d'écart en général (voir ECART_MIN), et une bonne réponse n'abaisse rien (voir answer).
    Un verset neuf, jamais vu, appartient au rouge : c'est ce qu'on ne
    maîtrise pas, par définition. */
@@ -1200,7 +1200,7 @@ const POIDS_TIRAGE={j:3,r:2}, PART_V_MAX=3/12, PART_R_MAX=2/5;
 /* l'avance que garde une couleur sur la suivante */
 const AVANCE=1.05;
 /* la part de chaque couleur dans toutes les places ; nj, nr, nv : le nombre
-   de versets de chacune (pour le rouge, ceux de la fenêtre) */
+   de versets de chacune (pour le jaune et le rouge, ceux de la fenêtre) */
 function partsTirage(nj,nr,nv){
   /* le nombre de places qu'il faut à la première couleur pour une place de la
      seconde, afin de passer devant elle par verset et en tout */
@@ -1227,52 +1227,57 @@ function tireGroupe(p){
 }
 /* dérivé de la couleur affichée, pour que les deux ne divergent jamais */
 const GROUPE_DE=id=>{const l=levelOf(id);return l==='a'?'j':l;};
-/* ── LES ROUGES PAR PETITE FENÊTRE (Emmanuel) ──
+/* ── LES ROUGES ET LES JAUNES PAR PETITE FENÊTRE (Emmanuel) ──
    « Quand on coche beaucoup de trucs nouveaux d'un coup, que tout est rouge,
    tous sont à égalité dans le nombre de fois qu'ils passent. On apprend par
    la répétition : il faudrait que l'algorithme se concentre sur des rouges
-   et mette d'autres rouges en attente. »
-   Le rouge ne tourne donc pas sur TOUS ses versets, mais sur une fenêtre de
-   FENETRE_ROUGE versets au plus. Les autres attendent. Une place se libère quand un
-   verset de la fenêtre quitte le rouge (pastille jaune ou verte) : le rouge
-   suivant entre aussitôt. Pour entrer, les rouges déjà travaillés passent
-   avant les neufs, le plus récemment vu d'abord, pour reprendre d'une séance
-   à l'autre ceux qu'on était en train d'apprendre ; les neufs entrent au
-   hasard parmi tous ceux de la série, un thème lancé seul compris (Emmanuel) :
-   dans l'ordre de la liste, les derniers thèmes attendraient très longtemps et
-   une mémoire réinitialisée ramènerait toujours les mêmes versets. Un verset posé rouge pendant la séance rejoint la
-   fenêtre sur-le-champ, même pleine : il doit revenir, et le plus ancien de la
-   fenêtre lui laisse sa place et attend.
-   La fenêtre se réduit quand les verts sont peu nombreux : moins de rouges à
-   la fois, donc chacun revient plus souvent, et le vert peut garder son
-   alternance sans passer devant eux ni prendre de places aux jaunes
-   (Emmanuel : « règle ça »). Elle garde la plus grande taille qui donne au
-   vert le plus de places, sans descendre sous deux. */
-const FENETRE_ROUGE=5, FENETRE_MIN=2;
-function tailleFenetre(nj,nr,nv){
-  if(!nv||!nj)return FENETRE_ROUGE;
-  let taille=FENETRE_ROUGE, mieux=0;
-  for(let n=FENETRE_ROUGE;n>=FENETRE_MIN;n--){
-    const v=partsTirage(nj,Math.min(n,nr),nv).v;
-    if(v>mieux+1e-9){ mieux=v; taille=n; }
-  }
-  return taille;
+   et mette d'autres rouges en attente. » Puis, des jaunes : « on apprendra
+   jamais comme ça, on ne peut pas faire comme les rouges, une attente ? »
+   Le rouge et le jaune ne tournent donc pas sur TOUS leurs versets, mais
+   chacun sur une fenêtre de FENETRE versets au plus. Les autres attendent. Une
+   place se libère quand un verset de la fenêtre change de couleur : le suivant
+   entre aussitôt. Pour entrer, les versets déjà travaillés passent avant les
+   neufs, le plus récemment vu d'abord, pour reprendre d'une séance à l'autre
+   ceux qu'on était en train d'apprendre ; les neufs entrent au hasard parmi
+   tous ceux de la série, un thème lancé seul compris (Emmanuel) : dans l'ordre
+   de la liste, les derniers thèmes attendraient très longtemps et une mémoire
+   réinitialisée ramènerait toujours les mêmes versets. Un verset posé rouge
+   pendant la séance rejoint sa fenêtre sur-le-champ, même pleine : il doit
+   revenir, et le plus ancien lui laisse sa place et attend. Un verset posé
+   jaune attend, lui, qu'une place se libère : ceux qu'on travaille restent.
+   Les deux fenêtres se réduisent quand les verts sont peu nombreux : moins de
+   versets à la fois, donc chacun revient plus souvent, et le vert peut garder
+   son alternance sans passer devant eux (Emmanuel : « règle ça »). Elles
+   gardent les plus grandes tailles qui donnent au vert le plus de places, sans
+   descendre sous deux. */
+const FENETRE=5, FENETRE_MIN=2;
+function taillesFenetres(nj,nr,nv){
+  let t={j:FENETRE,r:FENETRE}, mieux=0;
+  if(!nv)return t;
+  for(let somme=2*FENETRE;somme>=2*FENETRE_MIN;somme--)
+    for(let j=Math.min(FENETRE,somme-FENETRE_MIN);j>=FENETRE_MIN&&somme-j<=FENETRE;j--){
+      const r=somme-j, v=partsTirage(Math.min(j,nj),Math.min(r,nr),nv).v;
+      if(v>mieux+1e-9){ mieux=v; t={j,r}; }
+    }
+  return t;
 }
-function fenetreRouge(items,grpDe,taille){
-  const rouges={}; items.forEach(i=>{if(grpDe(i)==='r')rouges[i.id]=1;});
-  S.fenR=(S.fenR||[]).filter(id=>rouges[id]);
-  if(S.fenR.length>taille)S.fenR=S.fenR.slice(-taille);
-  if(S.fenR.length<taille){
-    const dedans={}; S.fenR.forEach(id=>dedans[id]=1);
+/* la fenêtre d'une couleur (x : 'j' ou 'r'), tenue à jour dans la séance */
+function fenetreDe(x,items,grpDe,taille){
+  const siens={}; items.forEach(i=>{if(grpDe(i)===x)siens[i.id]=1;});
+  let f=(S.fen[x]||[]).filter(id=>siens[id]);
+  if(f.length>taille)f=x==='r'?f.slice(-taille):f.slice(0,taille);
+  if(f.length<taille){
+    const dedans={}; f.forEach(id=>dedans[id]=1);
     const vus=[], neufs=[];
-    items.forEach(i=>{ if(!rouges[i.id]||dedans[i.id])return; (enJeu(i.id)?vus:neufs).push(i.id); });
+    items.forEach(i=>{ if(!siens[i.id]||dedans[i.id])return; (enJeu(i.id)?vus:neufs).push(i.id); });
     vus.sort((a,b)=>(vuLe(b)-vuLe(a))||(vuesOf(b)-vuesOf(a)));
     for(let n=neufs.length-1;n>0;n--){const h=0|Math.random()*(n+1);[neufs[n],neufs[h]]=[neufs[h],neufs[n]];}
-    vus.concat(neufs).slice(0,taille-S.fenR.length).forEach(id=>S.fenR.push(id));
+    f=f.concat(vus.concat(neufs).slice(0,taille-f.length));
   }
-  const fen={}; S.fenR.forEach(id=>fen[id]=1);
-  return fen;
+  return S.fen[x]=f;
 }
+/* un verset posé rouge pendant la séance rejoint sa fenêtre tout de suite */
+function entreRouge(id){ S.fen=S.fen||{}; const f=S.fen.r=S.fen.r||[]; if(!f.includes(id))f.push(id); }
 /* ── UN ÉCART ENTRE DEUX PASSAGES ──
    « On apprend par la répétition », mais pas coup sur coup : un verset
    répondu revient au plus tôt après ECART_MIN autres questions. Quand une
@@ -1291,11 +1296,14 @@ function tropRecent(id,ecart){
 }
 function nextItem(){
   const items=allItems(); if(!items.length)return null;
-  let pool=items.filter(i=>i.id!==S.lastId); if(!pool.length)pool=items;
   const grpDe=i=>(S.grp&&S.grp[i.id])||(enJeu(i.id)?GROUPE_DE(i.id):'r');
   const nb={j:0,r:0,v:0}; items.forEach(i=>nb[grpDe(i)]++);
-  const fen=fenetreRouge(items,grpDe,tailleFenetre(nb.j,nb.r,nb.v));
-  nb.r=Object.keys(fen).length;
+  /* les versets en attente hors de leur fenêtre ne sont pas du tirage */
+  S.fen=S.fen||{};
+  const tailles=taillesFenetres(nb.j,nb.r,nb.v), actifs={};
+  ['j','r'].forEach(x=>{const f=fenetreDe(x,items,grpDe,tailles[x]); nb[x]=f.length; f.forEach(id=>actifs[id]=1);});
+  const joues=items.filter(i=>grpDe(i)==='v'||actifs[i.id]);
+  let pool=joues.filter(i=>i.id!==S.lastId); if(!pool.length)pool=joues;
   const parts=partsTirage(nb.j,nb.r,nb.v);
   const ecart={}; ['j','r','v'].forEach(x=>ecart[x]=ecartDe(nb[x],parts[x]));
   const espaces=pool.filter(i=>!tropRecent(i.id,ecart[grpDe(i)])); if(espaces.length)pool=espaces;
@@ -1305,7 +1313,7 @@ function nextItem(){
      montré */
   const inedit=i=>vuLe(i.id)<debut;
   const g={j:[],r:[],v:[]};
-  const range=(dest,i)=>{const x=grpDe(i); if(x==='r'&&!fen[i.id])return; dest[x].push(i);};
+  const range=(dest,i)=>dest[grpDe(i)].push(i);
   libres.forEach(i=>range(g,i));
   /* Les mêmes groupes SANS la mise à l'écart courte : un verset qu'on vient
      de poser en est écarté trois questions, et cette réserve ne doit pas
@@ -1838,7 +1846,7 @@ function startSession(){
     updateStart();
     return;
   }
-  S.lastId=null; S.rap={r:0,a:0,v:0}; S.cumulV=0; S.cumulR=0; S.fenR=[]; S.vuAu={};
+  S.lastId=null; S.rap={r:0,a:0,v:0}; S.cumulV=0; S.cumulR=0; S.fen={}; S.vuAu={};
   /* le bilan de la série : ce qui a été vu, et ce qui a été manqué */
   S.vus={}; S.rates={};
   /* l'heure de départ de la séance : ce qui a été vu avant elle compte comme
@@ -1955,7 +1963,7 @@ function poseDepuisOption(id,k){
   poseNiveau(id,k);
   if(S.grp){
     S.grp[id]=(k==='a')?'j':k;
-    if(k==='r'){ S.fenR=S.fenR||[]; if(!S.fenR.includes(id))S.fenR.push(id); }
+    if(k==='r')entreRouge(id);
   }
   majPastillesOptions();
 }
