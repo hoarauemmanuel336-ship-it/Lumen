@@ -86,3 +86,15 @@ Trois réels, quatre légers, tous réparés. Les lignes sont celles de `48-la-p
 - Exercices, corrigés, essentiel et mots clés : aucun ne touche aux points réparés d'une manière qui demande un changement.
 
 Aucune décision à demander à Emmanuel.
+
+## Relecture
+
+L'initiation a été relue en entier. Les sept fils étaient bien ouverts, et les sept réparations tiennent ; chaque fait a été contrôlé dans la Chérubin (Exode 12:29-33, Matthieu 27:5-10, Luc 13:31 et 23:7-15, Jean 2:3-11 et 13:23-25, Actes 4:4) et dans les cours 48/01, 48/04 et 48/07. Six phrases ont été reprises, et les « après » ci-dessus sont à jour :
+- Fil 1, Caïphe : « qui connaissait pourtant la Loi et les Écritures ». Le lecteur voit ainsi pourquoi son péché est plus grand, comme le dit le cours.
+- Fil 2, Hérode : « Des pharisiens avaient averti Jésus que ce prince voulait le tuer. Hérode a déjà fait décapiter… », au lieu de « C'est de ce prince que des pharisiens avaient dit à Jésus : il veut te tuer. Il a déjà… ». Plus court, et l'on sait qui est « il ».
+- Fil 3, le potier : phrase remise dans l'ordre ordinaire, et Zacharie présenté de nouveau comme prophète, cinq leçons après.
+- Fil 4, l'Égypte : « La mort frappa chez les Égyptiens », au lieu de « l'Égypte ». Les maisons d'Israël, qui sont aussi dans le pays, ont été épargnées.
+- Fil 5, Cana : le miracle passe avant la réponse de Jésus. La phrase ajoutée séparait « Mon heure n'est pas encore venue » de « L'heure dont il parlait ».
+- Fil 7, la foule du Temple : une virgule en moins.
+
+Aucun autre fil réel. Deux fils légers restent, sans gêner la lecture : le message de la femme de Pilate (la sentence dit qu'il n'en a pas tenu compte), et les hommes qui ramassent des pierres (le récit continue, Jésus est vivant). Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Aucune décision à demander à Emmanuel.
