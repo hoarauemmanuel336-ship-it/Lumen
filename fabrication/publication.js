@@ -131,10 +131,15 @@ module.exports = async function publication(OUT, attendu) {
 
   /* 1. ALLÉGER */
   let avant = 0, apres = 0;
+  const essaiCesure = await require('./cesure.js')(OUT, allegeJS);
   for (const f of pages) {
     const p = path.join(OUT, f);
     const h = fs.readFileSync(p, 'utf8');
-    const l = await allegeHTML(h);
+    let l = await allegeHTML(h);
+    /* la coupure des mots, juste après l'encodage de la page (fabrication/cesure.js) */
+    const tete = l.match(/<head>[\s\S]*?<meta charset=[^>]*>/i);
+    if (tete) l = l.replace(tete[0], () => tete[0] + essaiCesure);
+    else defauts.push(f + ' : la coupure des mots n\u2019a pas trouvé sa place');
     avant += h.length; apres += l.length;
     fs.writeFileSync(p, l);
   }

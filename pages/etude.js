@@ -1121,7 +1121,8 @@ if(!prepare()){var o=new MutationObserver(function(){if(prepare())o.disconnect()
      numéro (6 px). Au-dessus des leçons de chaque cours, sous l'ouverture, une
      ligne « Leçons » porte le bouton « Tout déplier / Tout replier », qui
      vaut pour les leçons de ce cours : il se tient avec elles, et non à
-     côté des onglets des cours. Les parties se déroulent comme une section
+     côté des onglets des cours. Dès qu'une seule leçon est dépliée, il
+     propose « Tout replier » (Emmanuel). Les parties se déroulent comme une section
      des diagrammes (de zéro à leur hauteur en 0,4 s, repli en 0,3 s). Ce
      qui est déplié dure le temps que le cours reste ouvert. Le script passe
      en tête du document et attend que le moteur du cours ait bâti son
@@ -1169,7 +1170,7 @@ p.hidden=false;p.style.overflow='hidden';var H=p.scrollHeight;
 var an=p.animate(o?[{height:'0px'},{height:H+'px'}]:[{height:H+'px'},{height:'0px'}],{duration:o?400:300,easing:o?'cubic-bezier(.2,.7,.3,1)':'cubic-bezier(.4,0,1,1)'});
 p._an=an;an.onfinish=function(){if(p._an!==an)return;p._an=null;p.style.overflow='';p.hidden=!o;};}
 function majBouton(sl){var b=sl&&sl.querySelector('.lv-tb');if(!b)return;var L=lecons(sl);
-var tout=!!(L.length&&L.every(ouverte)),t=tout?'Tout replier':'Tout déplier';b.classList.toggle('up',tout);if(b.firstChild.textContent!==t){b.firstChild.textContent=t;b.setAttribute('aria-label',(tout?'Replier':'Déplier')+(essaisIci()?' tous les essais':' toutes les leçons'));}}
+var tout=L.some(ouverte),t=tout?'Tout replier':'Tout déplier';b.classList.toggle('up',tout);if(b.firstChild.textContent!==t){b.firstChild.textContent=t;b.setAttribute('aria-label',(tout?'Replier':'Déplier')+(essaisIci()?' tous les essais':' toutes les leçons'));}}
 var CLOTURE={'l’essentiel':'essentiel','mots clés':'mots','exercices':'exercices','autoévaluation':'autoevaluation'};
 /* une leçon dont le cadre n'a que le squelette (LA LEÇON D'ARRIVÉE D'ABORD : ni « L'essentiel » ni « Exercices ») annonce quand même ses quatre blocs, que toute leçon porte dans cet ordre, sous les noms et les ancres qu'ils ont dans le cours entier */
 var QUATRE=[['essentiel','L’essentiel'],['mots','Mots clés'],['exercices','Exercices'],['autoevaluation','Autoévaluation']];
@@ -1202,7 +1203,7 @@ return true;}
 /* le geste passe avant le moteur du cours : le chevron et le bouton ne mènent nulle part, la leçon mène à la leçon */
 window.addEventListener('click',function(ev){if(!SO)return;var t=ev.target;if(!t.closest)return;
 var xx=t.closest('#som .lv-xx');if(xx){ev.preventDefault();ev.stopPropagation();var cx=SO.querySelector('.som-x');if(cx)cx.click();return;}
-var b=t.closest('#som .lv-tb');if(b){ev.preventDefault();ev.stopPropagation();var sl=b.closest('.sl');if(!sl)return;var o=!lecons(sl).every(ouverte);lecons(sl).forEach(function(a){if(ouverte(a)!==o)pose(a,o,true);});majBouton(sl);return;}
+var b=t.closest('#som .lv-tb');if(b){ev.preventDefault();ev.stopPropagation();var sl=b.closest('.sl');if(!sl)return;var o=!lecons(sl).some(ouverte);lecons(sl).forEach(function(a){if(ouverte(a)!==o)pose(a,o,true);});majBouton(sl);return;}
 var v=t.closest('#som .se.lv-l .lv-lv');
 if(!v){if(t.closest('#som .sl .se'))setTimeout(function(){var x=SO.querySelector('.som-x');if(SO.classList.contains('on')&&x)x.click();},0);return;}
 var a=v.closest('.se.lv-l');
@@ -2112,6 +2113,8 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       const r=await REFS();
       if(r){const k=doc.lastIndexOf('</body>');doc=k<0?doc+r:doc.slice(0,k)+r+doc.slice(k);}
     }
+    /* un navigateur qui ne coupe pas les mots reçoit la coupure du site dans le cadre aussi (fabrication/cesure.js) */
+    if(window.lvCesure)doc=doc.replace('<head>',()=>'<head>'+window.lvCesure);
     const docPolices=doc;
     doc=await policesDedans(doc);
     f.srcdoc=doc;

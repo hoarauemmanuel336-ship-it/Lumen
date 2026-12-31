@@ -2297,7 +2297,7 @@ if(document.documentElement.classList.contains('panneau'))location.replace(h);el
     vo._rendu = pt;
     /* ce que l'IA recevra : la note, sa référence et le verset annoté */
     vo._ia = { ref: libelle({ slug: ctx.slug, ch: ctx.ch, v1: v, v2: v }), verset: cite,
-      note: document.getElementById('nd-texte').innerText.replace(/\s+/g, ' ').trim() };
+      note: document.getElementById('nd-texte').innerText.replace(/\u00AD/g, '').replace(/\s+/g, ' ').trim() };
     var bia = document.getElementById('nd-ia');
     if (window.LVQuestion) bia.innerHTML = window.LVQuestion.icones.ia;
     bia.style.display = window.LVQuestion ? '' : 'none';

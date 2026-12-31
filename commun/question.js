@@ -52,7 +52,7 @@ const QA_CADRE='<scr'+'ipt>(function(){var t=0;'
   +'var r=s.getRangeAt(0),b=r.getBoundingClientRect(),n=r.commonAncestorContainer;'
   +'if(n.nodeType!==1)n=n.parentNode;var c=n;'
   +'while(c&&c.parentNode&&c!==document.body&&(c.textContent||"").length<1500)c=c.parentNode;'
-  +'var k=(c&&c.textContent||"").replace(/\\s+/g," ").trim();'
+  +'var k=(c&&c.textContent||"").replace(/\\u00AD/g,"").replace(/\\s+/g," ").trim();'
   +'if(k.length>6000){var i=k.indexOf(x.slice(0,40)),d=Math.max(0,i-2500);k=k.slice(d,d+6000);}'
   +'parent.postMessage({lvSel:{texte:x.slice(0,20000),contexte:k,haut:b.top,bas:b.bottom,gauche:b.left,droite:b.right}},"*");}'
   +'function plan(){clearTimeout(t);t=setTimeout(envoie,160);}'
@@ -167,7 +167,7 @@ function qaTexteDe(html){
     const morceaux=[], w=d.createTreeWalker(d.body||d.documentElement,NodeFilter.SHOW_TEXT);
     let n;
     while((n=w.nextNode())){
-      const x=n.nodeValue.replace(/\s+/g,' ').trim(); if(!x)continue;
+      const x=n.nodeValue.replace(/\u00AD/g,'').replace(/\s+/g,' ').trim(); if(!x)continue;
       const e=n.parentElement;
       morceaux.push((e&&BLOC.test(e.tagName)&&e.firstChild===n?'\n':' ')+x);
     }
@@ -454,7 +454,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest&&e.target.closest('.qa-copie-r'); if(!b)return;
   const r=b.closest('.qa-r-acts').previousElementSibling; if(!r)return;
   const copie=r.cloneNode(true); copie.querySelectorAll('.qa-det,.qa-sources,.qa-pages-crees').forEach(x=>x.remove());
-  qaCopie(copie.innerText.trim());
+  qaCopie(copie.innerText.replace(/\u00AD/g,'').trim());
   b.innerHTML=QA_IC_FAIT; setTimeout(()=>{b.innerHTML=QA_IC_COPIE;},1400);
 });
 /* le champ invite à poser la question, puis à répondre */
