@@ -1085,7 +1085,7 @@ function isBase(catId){return PRE.some(c=>c.id===catId);}
    de la séance ; chacun son tour dans un groupe. Le vert prend au plus trois
    questions sur douze (une dans un cycle de six, deux dans le suivant), et un
    verset neuf ne bloque jamais un ancien. Un verset répondu attend quatre autres questions
-   avant de revenir ; s'il manque de quoi remplir une place, elle va au vert. */
+   avant de revenir, moins quand il reste peu de versets à apprendre (voir ECART_MIN) ; s'il manque de quoi remplir une place, elle va au vert. */
 /* ── L'HEURE VIENT DU SERVEUR ──
    La date d'un passage (p.t) se prend sur l'heure du serveur qui sert la
    page (en-tête « Date » d'une requête HEAD), pour qu'une horloge d'appareil
@@ -1180,36 +1180,48 @@ function answer(id,ok,rap){
    À l'intérieur d'un groupe : ce que la séance n'a pas encore montré, du
    plus faible au plus solide ; puis le plus anciennement vu. Rien n'est
    limité à un passage par séance : un jaune revient autant que son tour le
-   ramène, à quatre questions d'écart au moins (voir ECART_MIN), et une bonne réponse n'abaisse rien (voir answer).
+   ramène, à quatre questions d'écart en général (voir ECART_MIN), et une bonne réponse n'abaisse rien (voir answer).
    Un verset neuf, jamais vu, appartient au rouge : c'est ce qu'on ne
    maîtrise pas, par définition. */
-/* ── CHAQUE JAUNE PLUS SOUVENT QUE CHAQUE ROUGE, ET AU MOINS AUTANT QUE CHAQUE VERT ──
-   La priorité vaut verset par verset, pas seulement pour la couleur entière :
-   avec des parts fixes, cinq rouges reviendraient chacun plus souvent que vingt
-   jaunes, et deux verts plus souvent que dix jaunes (Emmanuel : « il faut
-   corriger ça »).
-   Le VERT prend trois places sur douze, soit une toutes les quatre questions :
-   une dans un cycle de six, deux dans le suivant. Il n'en prend moins que si,
-   à ce rythme, un vert revenait plus souvent qu'un jaune (ou qu'un rouge,
-   quand il n'y a pas de jaune). Avec peu de verts, un vert peut donc revenir
-   un peu plus souvent qu'un rouge : Emmanuel l'a choisi, pour que
-   l'alternance se voie dès les premiers verts.
-   Le reste se partage entre jaune et rouge, un jaune pesant 3 et un rouge 2,
-   le rouge ne dépassant pas deux places sur cinq. À ces plafonds, les douze
-   premières sont jaune, jaune, rouge, vert, jaune, rouge, puis jaune, vert,
-   jaune, rouge, jaune, vert. */
+/* ── CHAQUE JAUNE PLUS SOUVENT QUE CHAQUE ROUGE, CHAQUE ROUGE QUE CHAQUE VERT ──
+   La priorité vaut verset par verset, pas seulement pour la couleur entière
+   (Emmanuel : « un rouge passe toujours plus que un vert, et un jaune
+   toujours plus que tous les autres »).
+   Le VERT vise trois places sur douze, soit une toutes les quatre questions :
+   une dans un cycle de six, deux dans le suivant. Le reste se partage entre
+   jaune et rouge, un jaune pesant 3 et un rouge 2, le rouge ne dépassant pas
+   deux places sur cinq de ce reste.
+   Si, à ce compte, un vert revenait aussi souvent qu'un rouge, le jaune cède
+   d'abord des places au rouge, tant que chaque jaune garde l'avantage :
+   l'alternance du vert est ainsi tenue. Quand cela ne suffit pas, c'est le
+   vert qui ralentit, jusqu'à passer juste derrière le rouge. */
 const POIDS_TIRAGE={j:3,r:2}, PART_V_MAX=3/12, PART_R_MAX=2/5;
-/* le groupe du tirage ; nj, nr, nv : le nombre de versets de chacun (pour le
-   rouge, ceux de la fenêtre). La part d'une couleur s'accumule de tirage en
-   tirage ; une place entière atteinte, c'est à elle. */
+/* l'avance que garde un verset sur un verset de la couleur suivante */
+const AVANCE=1.05;
+/* la part du vert dans toutes les places (v), et celle du rouge dans ce que
+   le vert laisse (r) ; nj, nr, nv : le nombre de versets de chacun (pour le
+   rouge, ceux de la fenêtre) */
+function partsTirage(nj,nr,nv){
+  let r=!nr?0:!nj?1:Math.min(PART_R_MAX,POIDS_TIRAGE.r*nr/(POIDS_TIRAGE.j*nj+POIDS_TIRAGE.r*nr));
+  if(!nv)return {v:0,r};
+  if(!nj&&!nr)return {v:1,r};
+  let v=PART_V_MAX;
+  if(!nr){ const q=nv/(nj*AVANCE); return {v:Math.min(v,q/(1+q)),r}; }
+  const unVert=v/nv;
+  if((1-v)*r/nr<AVANCE*unVert){
+    const rouge=AVANCE*unVert*nr, jaune=1-v-rouge;
+    if(nj&&jaune/nj>=AVANCE*rouge/nr)r=rouge/(1-v);
+    else { const q=r*nv/(nr*AVANCE); v=q/(1+q); }
+  }
+  return {v,r};
+}
+/* le groupe du tirage. La part d'une couleur s'accumule de tirage en tirage ;
+   une place entière atteinte, c'est à elle. */
 function tireGroupe(nj,nr,nv){
-  const j=POIDS_TIRAGE.j*nj, r=POIDS_TIRAGE.r*nr;
-  const partR=nr?Math.min(PART_R_MAX,r/(j+r)):0;
-  /* la part où un vert revient exactement aussi souvent qu'un jaune */
-  const egal=nj?(1-partR)*nv/(nj+(1-partR)*nv):nv/(nr+nv);
-  S.cumulV=(S.cumulV||0)+(nv?Math.min(PART_V_MAX,egal):0);
+  const p=partsTirage(nj,nr,nv);
+  S.cumulV=(S.cumulV||0)+p.v;
   if(S.cumulV>=1-1e-9){ S.cumulV-=1; return 'v'; }
-  S.cumulR=(S.cumulR||0)+partR;
+  S.cumulR=(S.cumulR||0)+p.r;
   if(S.cumulR>=1-1e-9){ S.cumulR-=1; return 'r'; }
   return 'j';
 }
@@ -1247,28 +1259,34 @@ function fenetreRouge(items,grpDe){
 }
 /* ── UN ÉCART ENTRE DEUX PASSAGES ──
    « On apprend par la répétition », mais pas coup sur coup : un verset
-   répondu revient au plus tôt après ECART_MIN autres questions. Avec peu
-   de jaunes et de rouges, leurs places en trop vont donc au vert au lieu
-   de les faire tourner en boucle ; avec beaucoup, rien ne change. Un
-   verset manqué ou posé rouge garde son retour plus rapide (voir answer). */
+   répondu revient au plus tôt après ECART_MIN autres questions. Quand il
+   reste moins de six versets à apprendre (jaunes et rouges de la fenêtre),
+   ils seraient tous en attente en même temps et leurs places iraient au
+   vert : leur écart se resserre donc avec leur nombre, jusqu'à une seule
+   question (Emmanuel). Celui du vert ne change pas. Un verset manqué ou posé
+   rouge garde son retour plus rapide (voir answer). */
 const ECART_MIN=4;
-function tropRecent(id){
+/* sans vert pour occuper une place, l'écart se resserre d'une question de plus */
+function ecartAppris(n,nv){ return Math.max(1,Math.min(ECART_MIN,n-(nv?2:3))); }
+function tropRecent(id,ecart){
   const n=S.vuAu&&S.vuAu[id];
   if(n==null||(S.progress[id]||{}).s!=null)return false;
-  return S.step-n<=ECART_MIN;
+  return S.step-n<=ecart;
 }
 function nextItem(){
   const items=allItems(); if(!items.length)return null;
   let pool=items.filter(i=>i.id!==S.lastId); if(!pool.length)pool=items;
-  const espaces=pool.filter(i=>!tropRecent(i.id)); if(espaces.length)pool=espaces;
+  const grpDe=i=>(S.grp&&S.grp[i.id])||(enJeu(i.id)?GROUPE_DE(i.id):'r');
+  const fen=fenetreRouge(items,grpDe);
+  const nb={j:0,r:0,v:0}; items.forEach(i=>{const x=grpDe(i); if(x!=='r'||fen[i.id])nb[x]++;});
+  const ecart=ecartAppris(nb.j+nb.r,nb.v);
+  const espaces=pool.filter(i=>!tropRecent(i.id,grpDe(i)==='v'?ECART_MIN:ecart)); if(espaces.length)pool=espaces;
   let libres=pool.filter(i=>!retenu(i.id)); if(!libres.length)libres=pool;
   const debut=S.debut||0;
   /* le vrai besoin, dans un groupe, est ce que la séance n'a pas encore
      montré */
   const inedit=i=>vuLe(i.id)<debut;
   const g={j:[],r:[],v:[]};
-  const grpDe=i=>(S.grp&&S.grp[i.id])||(enJeu(i.id)?GROUPE_DE(i.id):'r');
-  const fen=fenetreRouge(items,grpDe);
   const range=(dest,i)=>{const x=grpDe(i); if(x==='r'&&!fen[i.id])return; dest[x].push(i);};
   libres.forEach(i=>range(g,i));
   /* Les mêmes groupes SANS la mise à l'écart courte : un verset qu'on vient
@@ -1279,7 +1297,6 @@ function nextItem(){
   /* le groupe du moment, puis le suivant dans l'ordre des priorités s'il est
      vide */
   const ordre=['j','r','v'];
-  const nb={j:0,r:0,v:0}; items.forEach(i=>{const x=grpDe(i); if(x!=='r'||fen[i.id])nb[x]++;});
   let choix=tireGroupe(nb.j,nb.r,nb.v), src=g;
   if(!g[choix].length){
     /* ── LA PLACE DE L'APPRENTISSAGE RESTE À L'APPRENTISSAGE ──
