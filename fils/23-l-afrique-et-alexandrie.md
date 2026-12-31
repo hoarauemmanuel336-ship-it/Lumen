@@ -161,7 +161,7 @@ Quatre réels et onze légers, tous réparés. Contrôle passé (corps : +1 %).
 - **Avant** (ligne 1095) :
   > <p>Il s'installe à Césarée, un port de Palestine, où il vivra plus de vingt ans. Il y enseigne, il y prêche, et il y dicte des livres sans nombre.</p>
 - **Après** (ligne 1095) :
-  > <p>Les évêques de Palestine ne tiennent pas compte de la sentence. Il s'installe chez eux, à Césarée, un port où il vivra plus de vingt ans. Il y enseigne, il y prêche, et il y dicte des livres sans nombre.</p>
+  > <p>Les évêques de Palestine ne tiennent pas compte de la sentence. Origène s'installe chez eux, à Césarée, un port où il vivra plus de vingt ans. Il y enseigne, il y prêche, et il y dicte des livres sans nombre.</p>
 - **Source** : `cours/23/17.txt`, lignes 316 et 367.
 
 ## Fils légers laissés

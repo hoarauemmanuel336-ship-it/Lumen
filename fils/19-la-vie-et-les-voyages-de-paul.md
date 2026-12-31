@@ -11,7 +11,7 @@ Un réel, trois légers, tous réparés. Sources : cours 19 (`cours/19/*.txt`) e
 - **Avant** (ligne 834) :
   > Paul est-il mort au terme des deux ans que racontent les Actes ? Beaucoup pensent qu'il fut libéré vers 62 ou 63, et qu'il voyagea encore avant d'être repris. Il voulait aller en Espagne, et Clément le fait aller « aux limites de l'Occident », ce qui peut désigner ce pays quand on écrit de Rome. Des lettres qui portent son nom parlent aussi de voyages que les Actes ne connaissent pas, mais leur auteur est discuté. L'hypothèse est vraisemblable, sans plus.
 - **Après** (ligne 834) :
-  > Paul est-il mort au terme des deux ans que racontent les Actes ? Luc ne dit pas comment le procès s'est terminé, et on ne le sait pas avec certitude. Beaucoup pensent qu'il fut libéré vers 62 ou 63, et qu'il voyagea encore avant d'être repris. Il voulait aller en Espagne, et Clément le fait aller « aux limites de l'Occident », ce qui peut désigner ce pays quand on écrit de Rome. Des lettres qui portent son nom parlent aussi de voyages que les Actes ne connaissent pas, mais leur auteur est discuté. L'hypothèse est vraisemblable, sans plus.
+  > Paul est-il mort au terme des deux ans que racontent les Actes ? Luc ne dit ni si l'empereur a entendu Paul, ni comment le procès s'est terminé. Beaucoup pensent qu'il fut libéré vers 62 ou 63, et qu'il voyagea encore avant d'être repris. Il voulait aller en Espagne, et Clément le fait aller « aux limites de l'Occident », ce qui peut désigner ce pays quand on écrit de Rome. Des lettres qui portent son nom parlent aussi de voyages que les Actes ne connaissent pas, mais leur auteur est discuté. L'hypothèse est vraisemblable, sans plus.
 - **Source** : `cours/19/02.txt`, lignes 1423 à 1430 (« Est-il condamné, libéré ? Luc ne le dit pas » ; libération « vraisemblable », non « un fait établi »). Même réponse que dans « Les Actes des Apôtres ».
 
 ## Fils légers, réparés
@@ -43,7 +43,7 @@ Un réel, trois légers, tous réparés. Sources : cours 19 (`cours/19/*.txt`) e
 - **Avant** (ligne 622) :
   > À la fin de l'assemblée de Jérusalem, les Apôtres n'avaient demandé qu'une chose à Paul : {Galates 2:10|Seulement, nous devions nous souvenir des pauvres, ce que j’ai eu justement à cœur de faire.} Ces pauvres sont les chrétiens de Jérusalem. Leur communauté, la plus ancienne de toutes, a été appauvrie par la persécution et la famine.
 - **Après** (ligne 622) :
-  > À la fin de l'assemblée de Jérusalem, les Apôtres n'avaient demandé qu'une chose à Paul : {Galates 2:10|Seulement, nous devions nous souvenir des pauvres, ce que j’ai eu justement à cœur de faire.} Ces pauvres sont les chrétiens de Jérusalem. Leur communauté, la plus ancienne de toutes, a été appauvrie par la persécution et par cette famine qui avait déjà amené Barnabé et Paul chez elle, avec le secours d'Antioche.
+  > À la fin de l'assemblée de Jérusalem, les Apôtres n'avaient demandé qu'une chose à Paul : {Galates 2:10|Seulement, nous devions nous souvenir des pauvres, ce que j’ai eu justement à cœur de faire.} Ces pauvres sont les chrétiens de Jérusalem. Leur communauté, la plus ancienne de toutes, a été appauvrie par la persécution et la famine. Antioche lui avait déjà envoyé un secours, porté par Barnabé et Paul.
 - **Source** : Actes 11:28-30 ; `cours/19/02.txt`, lignes 610, 1228 et 1229.
 
 ## Fils légers laissés
@@ -53,3 +53,14 @@ Aucun. Les autres annonces trouvent leur suite et y sont reliées : le droit du 
 ## À décider
 
 Rien.
+
+## Relecture
+
+Les quatre réparations tiennent, deux sont reprises (les « après » ci-dessus sont à jour).
+
+- **Fil 1, l'issue du procès** : la phrase laissait de côté la comparution elle-même, pourtant annoncée deux fois (leçon 10, « Il lui reste l'empereur » ; leçon 11, l'ange : « il faut que tu comparaisses devant César »). Elle dit maintenant que Luc se tait sur les deux points. « On ne le sait pas avec certitude » est retiré : la fin du paragraphe (« hypothèse vraisemblable, sans plus ») le dit déjà. Source : `cours/19/02.txt` (« Comparaît-il devant Néron ? Est-il condamné, libéré ? Luc ne le dit pas »).
+- **Fil 4, le secours d'Antioche** : la phrase était lourde (« cette famine qui avait déjà amené Barnabé et Paul chez elle, avec le secours »). Coupée en deux, même contenu. Source : Actes 11:28-30.
+- **Fil 2, Barnabé** : gardé tel quel. Contrôlé dans 1 Corinthiens 9:6 et `cours/19/02.txt` (« estime durable, même après leur séparation ») ; Barnabé ne paraît plus dans les Actes après 15:39.
+- **Fil 3, Silas** : gardé tel quel. Contrôlé dans Actes 18:5 et `cours/19/11.txt` ; accordé avec la leçon 14, où Timothée seul rapporte les nouvelles et où Silvain signe la lettre.
+
+L'initiation relue en entier sur ses annonces et ses questions : aucun autre fil réel. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé. Rien à décider.
