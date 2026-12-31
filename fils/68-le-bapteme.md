@@ -11,7 +11,7 @@ Un réel, quatre légers, tous réparés. Sources : cours 68 et 71 (`cours/68/*.
 - **Avant** (ligne 507) :
   > <p>La confession remet la faute et la peine éternelle, mais pas toujours toute la peine temporelle. La pénitence donnée par le prêtre commence à réparer, et la purification qui s'achèverait après la mort s'appelle le purgatoire. Le baptême, lui, remet tout. Celui qui est uni à la mort du Christ reçoit ce que le Christ a souffert pour lui, et il n'a plus rien à payer. L'Église en tire cette conclusion : si Antoine était mort en sortant de l'église, sans nouvelle faute, il aurait vu Dieu aussitôt, c'est-à-dire qu'il serait entré tout droit au ciel.</p>
 - **Après** (ligne 507) :
-  > <p>La confession remet la faute et la peine éternelle, mais pas toujours toute la peine temporelle. La pénitence donnée par le prêtre commence à réparer, et la purification qui s'achèverait après la mort s'appelle le purgatoire. Le baptême, lui, remet tout. Antoine doit encore rendre ce qu'il a volé, autant qu'il le peut, parce que c'est justice envers ceux à qui il l'a pris ; mais devant Dieu, il ne lui reste aucune peine. Celui qui est uni à la mort du Christ reçoit ce que le Christ a souffert pour lui, et il n'a plus rien à payer. L'Église en tire cette conclusion : si Antoine était mort en sortant de l'église, sans nouvelle faute, il aurait vu Dieu aussitôt, c'est-à-dire qu'il serait entré tout droit au ciel.</p>
+  > <p>La confession remet la faute et la peine éternelle, mais pas toujours toute la peine temporelle. La pénitence donnée par le prêtre commence à réparer, et la purification qui s'achèverait après la mort s'appelle le purgatoire. Le baptême, lui, remet tout. Celui qui est uni à la mort du Christ reçoit ce que le Christ a souffert pour lui, et devant Dieu il n'a plus rien à payer. Aux gens qu'il a volés, Antoine doit toujours rendre ce qu'il leur a pris, autant qu'il le peut, parce que c'est justice. Mais sa peine est remise tout entière, et l'Église en tire cette conclusion : s'il était mort en sortant de l'église, sans nouvelle faute, il aurait vu Dieu aussitôt, c'est-à-dire qu'il serait entré tout droit au ciel.</p>
 - **Avant** (ligne 544) :
   > <corrige><p>Le baptême a remis tous les péchés de cet homme et toute la peine qui leur était due, parce qu'il l'a uni à la mort du Christ. Il n'a donc rien à confesser ni à expier de sa vie passée. Elle a reçu le même don le jour de son baptême. La confession est faite pour les fautes commises depuis : elle les pardonne vraiment, et la pénitence aide à réparer ce qu'elles ont laissé. S'il pèche à nouveau, il se confessera comme elle.</p><p>On n'a pas pour autant passé l'éponge à bon compte : il a dû se tourner vers le Christ et renoncer à voler. Le pardon reste un don, pour lui comme pour elle.</p></corrige>
 - **Après** (ligne 544) :
@@ -27,7 +27,7 @@ Un réel, quatre légers, tous réparés. Sources : cours 68 et 71 (`cours/68/*.
 - **Avant** (ligne 139) :
   > <p>Voilà ce que Jean le Baptiste ne pouvait pas offrir. Entre son baptême et celui de l'Église, il y a cette mort, et la résurrection qui la suit. Le troisième jour, le tombeau est vide, et Jésus est vivant.</p>
 - **Après** (ligne 139) :
-  > <p>Voilà ce que Jean le Baptiste ne pouvait pas offrir. Entre son baptême et celui de l'Église, il y a cette mort, et la résurrection qui la suit. Le soir de sa mort, on dépose Jésus dans un tombeau, et Nicodème, le visiteur de la nuit, aide à l'ensevelir. Le troisième jour, le tombeau est vide, et Jésus est vivant.</p>
+  > <p>Voilà ce que Jean le Baptiste ne pouvait pas offrir. Entre son baptême et celui de l'Église, il y a cette mort, et la résurrection qui la suit. Le soir même, Jésus est mis au tombeau, et Nicodème, le visiteur de la nuit, aide à l'ensevelir. Le troisième jour, le tombeau est vide, et Jésus est vivant.</p>
 - **Source** : Jean 19:39-42 (Chérubin) ; cours 68/01, ligne 817.
 
 ### 3. Les personnes baptisées par le diacre de Detroit
@@ -71,3 +71,15 @@ Un réel, quatre légers, tous réparés. Sources : cours 68 et 71 (`cours/68/*.
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les cinq réparations tiennent : chacune répond à une attente du texte et se lit dans sa source (cours 68/01, 68/04, 68/05 ligne 651, 68/06 lignes 691 et 714, 68/07 ligne 237, 71/05 lignes 357 à 372 ; Jean 19:38-42). Deux ont été reprises ; les « après » ci-dessus donnent le texte final.
+
+- **Antoine (fil 1)** : la phrase sur la restitution coupait le raisonnement entre « le baptême remet tout » et sa raison, l'union à la mort du Christ. Elle vient maintenant après « devant Dieu il n'a plus rien à payer », ce qui sépare nettement ce qui est dû à Dieu et ce qui est dû aux gens volés. La phrase sur le ciel reste la dernière du paragraphe. Le corrigé dit la même chose ; il est inchangé.
+- **Nicodème (fil 2)** : « Le soir de sa mort » suivait « son baptême », celui de Jean, et l'on pouvait hésiter sur la personne ; la phrase est aussi plus courte. La mise au tombeau prépare « ensevelis avec lui », un peu plus loin.
+- **Detroit, Feeney, Augustin (fils 3 à 5)** : inchangés, quelques mots chacun, conformes au cours.
+
+L'initiation relue en entier d'après ses annonces et ses questions : aucun autre fil réel. Les fils légers laissés le restent, pour les raisons données plus haut. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+Aucune décision à demander à Emmanuel.

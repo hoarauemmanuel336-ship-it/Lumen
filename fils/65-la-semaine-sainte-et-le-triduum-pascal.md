@@ -7,7 +7,7 @@ Deux fils réels et quatre fils légers, tous réparés.
 - **Ce que le lecteur attend** : la leçon 12 fait entendre aux femmes, « L'une d'elles s'appelle Marie Madeleine », que Jésus est ressuscité. Deux leçons plus loin, la même Marie Madeleine court dire que l'on a pris le corps, puis pleure. Le lecteur croit avoir manqué quelque chose : rien ne lui dit que saint Jean raconte la matinée autrement.
 - **Gêne** : réelle.
 - **Avant** : « Saint Jean raconte cette matinée. Il fait encore sombre quand Marie Madeleine vient au tombeau. Elle voit la pierre enlevée et court prévenir Pierre et un autre disciple, celui que Jésus aimait : on a pris le Seigneur, et l'on ne sait pas où on l'a mis. »
-- **Après** : « Saint Jean raconte cette matinée à sa manière. Des femmes venues au tombeau, il ne suit que Marie Madeleine, et chez lui, elle n'apprend pas tout de suite que Jésus est ressuscité. Il fait encore sombre quand elle arrive. Elle voit la pierre enlevée et court prévenir Pierre et un autre disciple, celui que Jésus aimait : on a pris le Seigneur, et l'on ne sait pas où on l'a mis. »
+- **Après** : « Saint Jean raconte cette matinée à sa manière. Des femmes venues au tombeau, il ne suit que Marie Madeleine, et chez lui, personne ne lui annonce d'abord la nouvelle. Il fait encore sombre quand elle arrive. Elle voit la pierre enlevée et court prévenir Pierre et un autre disciple, celui que Jésus aimait : on a pris le Seigneur, et l'on ne sait pas où on l'a mis. »
 - **Source** : Chérubin, Jean 20:1-2 et 20:11-18 (`50-jean.txt`) ; `cours/50/01.txt`, l. 216.
 
 ## 2. Les gardes du tombeau (leçon 10, l. 693 et 706, et leçon 12, l. 863)
@@ -57,3 +57,10 @@ Aucun.
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+- **Fil 1, corrigé.** L'ajout disait « elle n'apprend pas tout de suite que Jésus est ressuscité » : il annonçait la fin de la scène avant qu'elle commence. La phrase dit maintenant ce qui manque à Marie Madeleine à cet instant, « personne ne lui annonce d'abord la nouvelle », et la rencontre au jardin garde sa surprise (Jean 20:1-2 ; les deux anges de 20:12-13 l'interrogent sans rien lui annoncer). L'« après » du fil 1 est à jour.
+- **Fils 2 à 6, gardés tels quels.** Chaque fait est relu dans la Chérubin (Matthieu 27:62-66 et 28:2-4 ; Jean 13:9-12, 19:26-27, 21:15-17 et 21:20-24) et dans les cours cités (`50/01`, `50/02`, `50/04`, `45/03`, `65/03`). L'ouverture des portes du ciel suit le Catéchisme, n. 637, et répond au « ciel fermé » du début du paragraphe.
+- **Fils oubliés** : aucun fil réel trouvé en relisant toute l'initiation.
+- **Accord** : exercices, corrigés, essentiels et mots clés des leçons 5, 7, 8, 10, 12 et 14 disent la même chose que le texte réparé.

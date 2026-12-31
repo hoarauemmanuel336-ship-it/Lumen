@@ -1,6 +1,6 @@
 # 61 · L'Immaculée Conception et l'Assomption : les fils laissés ouverts
 
-Un réel, quatre légers, tous réparés. Sources : cours 60 et 61 (`cours/60/*.txt`, `cours/61/*.txt`) et la Chérubin. Contrôle passé (corps : +0,4 %).
+Un réel, quatre légers, tous réparés. Sources : cours 60 et 61 (`cours/60/*.txt`, `cours/61/*.txt`) et la Chérubin. Contrôle passé (corps : +0,3 %).
 
 ## Fil réel
 
