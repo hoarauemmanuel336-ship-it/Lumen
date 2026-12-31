@@ -12,14 +12,14 @@
   > <p>L'assemblée se sépare sans rendre de sentence commune, et chacun des deux se dit vainqueur. Sepúlveda n'obtient pas la permission d'imprimer son livre, mais les conquêtes reprennent en 1556. En 1573 pourtant, une loi du roi remplace le mot « conquête » par « pacification », et demande d'entrer dans les terres indiennes d'abord par la prédication et la négociation. Les pratiques changent moins vite que les mots. Mais la loi reconnaît que la guerre ne peut plus être le premier moyen de la mission.</p>
 - **Source** : `cours/32/01.txt`, l. 413, 439 et 477.
 
-## 2. Leçon 5 : le sort des Hurons (l. 341)
+## 2. Leçon 5 : le sort des Hurons (l. 343)
 
 - **Ce que le lecteur attend** : Un peuple a perdu la moitié des siens par la maladie, et il est en guerre. La leçon raconte la mort des missionnaires et passe à Québec : on ne sait pas ce que devient le peuple.
 - **Gêne** : réelle.
 - **Avant** :
-  > <p>Ce peuple affaibli est en guerre avec les Iroquois, ses voisins du sud. Entre 1642 et 1649, huit missionnaires y perdent la vie, six prêtres et deux laïcs, presque tous de la main des Iroquois. René Goupil meurt pour avoir tracé un signe de croix sur le front d'un enfant. Antoine Daniel est tué en couvrant la fuite de ses fidèles pendant l'attaque de leur village. Jean de Brébeuf, qui vivait chez les Hurons depuis plus de quinze ans, est capturé et torturé à mort.</p>
+  > <p>Pendant ce temps, à Québec, l'Église s'organise. Marie de l'Incarnation, une veuve de Tours devenue religieuse, ouvre en 1639 une école pour les filles françaises et indiennes, et compose des catéchismes et des dictionnaires dans leurs langues. François de Laval, le premier évêque, fonde un séminaire, une maison où l'on forme des prêtres. Il menace d'excommunication les marchands qui paient les fourrures en eau-de-vie, au grand dommage des peuples indiens. Tous deux ont été déclarés saints.</p>
 - **Après** :
-  > <p>Ce peuple affaibli est en guerre avec les Iroquois, ses voisins du sud, qui détruisent son pays en 1649. Les survivants se dispersent, et une partie se réfugie près de Québec, où leurs descendants vivent encore. Entre 1642 et 1649, huit missionnaires perdent la vie dans cette guerre, six prêtres et deux laïcs, presque tous de la main des Iroquois. René Goupil meurt pour avoir tracé un signe de croix sur le front d'un enfant. Antoine Daniel est tué en couvrant la fuite de ses fidèles pendant l'attaque de leur village. Jean de Brébeuf, qui vivait chez les Hurons depuis plus de quinze ans, est capturé et torturé à mort.</p>
+  > <p>En 1649, les Iroquois détruisent le pays des Hurons. Les survivants se dispersent, et une partie se réfugie près de Québec, où leurs descendants vivent encore. À Québec même, pendant ce temps, l'Église s'organise. Marie de l'Incarnation, une veuve de Tours devenue religieuse, ouvre en 1639 une école pour les filles françaises et indiennes, et compose des catéchismes et des dictionnaires dans leurs langues. François de Laval, le premier évêque, fonde un séminaire, une maison où l'on forme des prêtres. Il menace d'excommunication les marchands qui paient les fourrures en eau-de-vie, au grand dommage des peuples indiens. Tous deux ont été déclarés saints.</p>
 - **Source** : `cours/32/01.txt`, l. 1073 et 1110.
 
 ## 3. Leçon 7 : le mot que Xavier met à la place de <i>Dainichi</i> (l. 475)
@@ -39,7 +39,7 @@
 - **Avant** :
   > <p>Il faut encore le dire à l'empereur. Le pape Clément XI envoie un légat, c'est-à-dire un représentant personnel, un jeune évêque nommé Tournon. Kangxi le reçoit et comprend vite pourquoi il est venu. Il convoque un missionnaire français qui avait mené campagne contre les rites, et lui montre quelques caractères chinois. L'homme ne sait pas les lire. L'empereur en tire sa conclusion : ces gens condamnent des livres qu'ils ne comprennent pas. Il renvoie le légat et n'accepte plus que les missionnaires qui promettent de suivre la pratique de Ricci. Ils sont pris entre deux obéissances. Tournon, lui, est arrêté à Macao par les Portugais, furieux qu'un envoyé du pape soit venu sans passer par leur roi. Il meurt là, prisonnier, en 1710.</p>
 - **Après** :
-  > <p>Il faut encore le dire à l'empereur. Le pape Clément XI envoie un légat, c'est-à-dire un représentant personnel, un jeune évêque nommé Tournon. Kangxi le reçoit et comprend vite pourquoi il est venu. Il convoque un missionnaire français qui avait mené campagne contre les rites, et lui montre quelques caractères chinois. L'homme ne sait pas les lire. L'empereur en tire sa conclusion : ces gens condamnent des livres qu'ils ne comprennent pas. Il renvoie le légat et n'accepte plus que les missionnaires qui promettent de suivre la pratique de Ricci ; ceux qui refusent sont expulsés. Tous sont pris entre deux obéissances. Tournon, lui, est arrêté à Macao par les Portugais, furieux qu'un envoyé du pape soit venu sans passer par leur roi. Il meurt là, prisonnier, en 1710.</p>
+  > <p>Il faut encore le dire à l'empereur. Le pape Clément XI envoie un légat, c'est-à-dire un représentant personnel, un jeune évêque nommé Tournon. Kangxi le reçoit et comprend vite pourquoi il est venu. Il convoque un missionnaire français qui avait mené campagne contre les rites, et lui montre quelques caractères chinois. L'homme ne sait pas les lire. L'empereur en tire sa conclusion : ces gens condamnent des livres qu'ils ne comprennent pas. Il renvoie le légat, et expulse les missionnaires qui refusent de promettre qu'ils suivront la pratique de Ricci. Tous sont pris entre deux obéissances. Tournon, lui, est arrêté à Macao par les Portugais, furieux qu'un envoyé du pape soit venu sans passer par leur roi. Il meurt là, prisonnier, en 1710.</p>
 - **Avant** :
   > <p>En 1715, le pape confirme l'interdiction, et oblige tout missionnaire de Chine à jurer qu'il l'appliquera. Un second légat tente d'adoucir la règle, et Rome refuse. En 1742, Benoît XIV clôt le débat.</p>
 - **Après** :
@@ -83,8 +83,8 @@
 - **Avant** :
   > <p>La feuille arrive à Port-Royal. Condamner les propositions ne fait aucune difficulté aux religieuses. Mais on leur demande d'attester aussi le fait, et elles ne lisent pas le latin. Signer leur paraît un mensonge. On leur répond qu'elles n'ont pas à vérifier : elles ont à recevoir le jugement de l'Église, comme on accepte un jugement que l'on ne peut pas refaire soi-même.</p>
 - **Après** :
-  > <p>La feuille arrive à Port-Royal, où la mère Angélique meurt dans les premiers mois de l'épreuve. Condamner les propositions ne fait aucune difficulté aux religieuses. Mais on leur demande d'attester aussi le fait, et elles ne lisent pas le latin. Signer leur paraît un mensonge. On leur répond qu'elles n'ont pas à vérifier : elles ont à recevoir le jugement de l'Église, comme on accepte un jugement que l'on ne peut pas refaire soi-même.</p>
-- **Source** : `cours/32/03.txt`, l. 351.
+  > <p>La feuille arrive à Port-Royal en 1661, l'année où meurt la mère Angélique. Condamner les propositions ne fait aucune difficulté aux religieuses. Mais on leur demande d'attester aussi le fait, et elles ne lisent pas le latin. Signer leur paraît un mensonge. On leur répond qu'elles n'ont pas à vérifier : elles ont à recevoir le jugement de l'Église, comme on accepte un jugement que l'on ne peut pas refaire soi-même.</p>
+- **Source** : `cours/32/03.txt`, l. 351 (mort le 6 août 1661) et 717 (la feuille, à partir de 1661).
 
 ## 9. Leçon 12 : la fin d'Antoine Arnauld (l. 874)
 
@@ -117,7 +117,7 @@
 - **Avant** :
   > <p>Vingt ans plus tard, la bataille entre dans la chambre des malades. Des curés de Paris exigent des mourants un billet, signé d'un confesseur qui accepte la bulle. Pas de billet, pas de derniers sacrements. Des chrétiens meurent ainsi sans la communion qu'ils réclament. Leurs familles vont se plaindre au Parlement, la haute cour de justice de Paris, où les amis des appelants sont nombreux, et les juges poursuivent les curés. Le roi donne tort aux juges, qui lui tiennent tête.</p>
 - **Après** :
-  > <p>Vingt ans plus tard, la bataille entre dans la chambre des malades. Des curés de Paris exigent des mourants un billet, signé d'un confesseur qui accepte la bulle. Pas de billet, pas de derniers sacrements. Des chrétiens meurent ainsi sans la communion qu'ils réclament. Leurs familles vont se plaindre au Parlement, la haute cour de justice de Paris, où les amis des appelants sont nombreux, et les juges poursuivent les curés. Le roi donne tort aux juges, qui lui tiennent tête, puis il finit, en 1754, par imposer à tous le silence sur la bulle.</p>
+  > <p>Vingt ans plus tard, la bataille entre dans la chambre des malades. Des curés de Paris exigent des mourants un billet, signé d'un confesseur qui accepte la bulle. Pas de billet, pas de derniers sacrements. Des chrétiens meurent ainsi sans la communion qu'ils réclament. Leurs familles vont se plaindre au Parlement, la haute cour de justice de Paris, où les amis des appelants sont nombreux, et les juges poursuivent les curés. Le roi donne tort aux juges, qui lui tiennent tête. En 1754, il finit par imposer à tous le silence sur la bulle.</p>
 - **Source** : `cours/32/03.txt`, l. 1054, 1080 et 1101.
 
 ## 12. Leçon 13 : l'exclusion d'Arnauld (l. 949)
@@ -127,7 +127,7 @@
 - **Avant** :
   > <p>Au début de 1656, la Sorbonne, la faculté de théologie de Paris, s'apprête à exclure Arnauld à cause de ce qu'il a écrit sur la grâce et sur le livre de Jansénius. Ses amis cherchent quelqu'un qui sache parler au public. Pascal écrit en quelques jours une lettre anonyme, où un Parisien raconte l'affaire à un ami de province. Elle fait rire tout Paris. Dix-sept autres suivent : ce sont les <i>Provinciales</i>.</p>
 - **Après** :
-  > <p>Au début de 1656, la Sorbonne, la faculté de théologie de Paris, s'apprête à exclure Arnauld à cause de ce qu'il a écrit sur la grâce et sur le livre de Jansénius. Ses amis cherchent quelqu'un qui sache parler au public. Pascal écrit en quelques jours une lettre anonyme, où un Parisien raconte l'affaire à un ami de province. Elle fait rire tout Paris. Arnauld est exclu quand même, avant la fin du mois, mais dix-sept autres lettres suivent : ce sont les <i>Provinciales</i>.</p>
+  > <p>Au début de 1656, la Sorbonne, la faculté de théologie de Paris, s'apprête à exclure Arnauld à cause de ce qu'il a écrit sur la grâce et sur le livre de Jansénius. Ses amis cherchent quelqu'un qui sache parler au public. Pascal écrit en quelques jours une lettre anonyme, où un Parisien raconte l'affaire à un ami de province. Elle fait rire tout Paris. Arnauld est exclu quand même, mais dix-sept autres lettres suivent : ce sont les <i>Provinciales</i>.</p>
 - **Source** : `cours/32/03.txt`, l. 526 et 555.
 
 ## 13. Leçon 14 : les deux évêques qui ont refusé (l. 1042)
@@ -178,5 +178,18 @@
 - Leçon 7, les chrétiens cachés après 1865 : les cours s'arrêtent à la rencontre, et la scène se suffit.
 - Leçon 13, l'évêque de Pistoia, qui se soumet en 1805 (`cours/32/03.txt`, l. 1150) : son assemblée est condamnée et le peuple a gardé ses dévotions ; lui-même n'est cité qu'en passant.
 - Leçon 16, les couvents fermés par Joseph II : les cours disent leurs biens vendus et leurs bâtiments convertis (`cours/32/04.txt`, l. 994), et ne parlent d'aucune réouverture.
+
+Rien ne demande une décision d'Emmanuel.
+
+## Relecture
+
+Chaque ajout a été contrôlé dans les cours indiqués : tous les faits et toutes les dates s'y lisent. Les « après » ci-dessus donnent le texte relu. Quatre réparations ont été reprises :
+
+- **Leçon 5, les Hurons** : la suite était placée avant la mort des missionnaires, si bien que le récit allait à 1649 puis revenait à 1642. Le paragraphe de la guerre retrouve son texte d'origine, et la dispersion des Hurons ouvre maintenant le paragraphe sur Québec, où une partie d'entre eux se réfugie.
+- **Leçon 9, l'empereur et les missionnaires** : « n'accepte plus que ceux qui promettent » et « ceux qui refusent sont expulsés » disaient deux fois la même chose ; une seule phrase suffit.
+- **Leçon 11, la mère Angélique** : « les premiers mois de l'épreuve » parlait d'une épreuve que le lecteur n'avait pas encore vue. La phrase donne l'année, 1661, qui situe aussi l'arrivée de la feuille, trois ans avant la venue de l'archevêque.
+- **Leçon 12, le roi et les juges** : la phrase, trop longue, est coupée en deux.
+
+Les autres réparations restent telles quelles. L'initiation entière a été relue en ne suivant que ses annonces et ses questions : aucun autre fil réel n'est resté ouvert. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
 
 Rien ne demande une décision d'Emmanuel.

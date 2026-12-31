@@ -11,7 +11,7 @@ Sept réels et sept légers réparés, trois légers laissés. Texte relu en ent
 - **Avant** (ligne 883) :
   > <p>Une règle pèse plus que toutes les autres, et elle ne concerne pas l'argent. Georges peut devenir musulman quand il veut : on l'y encourage, et il ne paiera plus la <i>jizya</i>. Mais un musulman qui devient chrétien est puni de mort, et les enfants d'un père musulman sont musulmans. On passe d'un côté, et l'on ne revient jamais. Il suffit alors que, dans chaque famille, l'un ou l'autre franchisse le pas à chaque génération : au bout de quelques siècles, l'Église est devenue petite.</p>
 - **Après** :
-  > <p>Une règle pèse plus que toutes les autres, et elle ne concerne pas l'argent. Georges peut devenir musulman quand il veut : on l'y encourage, et il ne paiera plus la <i>jizya</i>. Mais un musulman qui devient chrétien est puni de mort. Un chrétien n'a pas le droit d'épouser une musulmane, et c'est pourquoi le fils de Georges risquerait sa vie. Quant aux enfants d'un père musulman, ils sont musulmans. On passe d'un côté, et l'on ne revient jamais. Il suffit alors que, dans chaque famille, l'un ou l'autre franchisse le pas à chaque génération : au bout de quelques siècles, l'Église est devenue petite.</p>
+  > <p>Une règle pèse plus que toutes les autres, et elle ne concerne pas l'argent. Georges peut devenir musulman quand il veut : on l'y encourage, et il ne paiera plus la <i>jizya</i>. Mais un musulman qui devient chrétien est puni de mort. Un chrétien n'a pas non plus le droit d'épouser une musulmane : voilà pourquoi le fils de Georges risquerait sa vie. Et les enfants d'un père musulman sont musulmans. On passe d'un côté, et l'on ne revient jamais. Il suffit alors que, dans chaque famille, l'un ou l'autre franchisse le pas à chaque génération : au bout de quelques siècles, l'Église est devenue petite.</p>
 - **Source** : cours 29/04, lignes 440, 458 et 507.
 
 ### 2. La jeune fille cachée par Euloge
@@ -45,17 +45,17 @@ Sept réels et sept légers réparés, trois légers laissés. Texte relu en ent
 - **Avant** (ligne 1047) :
   > <p>Il devient le médecin du calife. Un jour, racontent ses biographes, celui-ci lui commande un poison pour un ennemi, contre une forte récompense. Hunayn refuse. On l'enferme un an, puis on le menace de mort. Il refuse encore. Deux choses l'ont retenu, explique-t-il enfin : sa religion, qui lui commande de faire du bien même à ses ennemis, et son métier, qui est de soigner.</p>
 - **Après** :
-  > <p>Il devient le médecin du calife. Un jour, racontent ses biographes, celui-ci lui commande un poison pour un ennemi, contre une forte récompense. Hunayn refuse. On l'enferme un an, puis on le menace de mort. Il refuse encore. Le calife le mettait à l'épreuve, et il lui demande ce qui l'a retenu. Deux choses, répond Hunayn : sa religion, qui lui commande de faire du bien même à ses ennemis, et son métier, qui est de soigner.</p>
+  > <p>Il devient le médecin du calife. Un jour, racontent ses biographes, celui-ci lui commande un poison pour un ennemi, contre une forte récompense. Hunayn refuse. On l'enferme un an, puis on le menace de mort. Il refuse encore. Le calife, qui le mettait à l'épreuve, lui demande alors ce qui l'a retenu. Deux choses, répond Hunayn : sa religion, qui lui commande de faire du bien même à ses ennemis, et son métier, qui est de soigner.</p>
 - **Source** : cours 29/04, ligne 1142 (« le met à l'épreuve en le menaçant de mort… Interrogé sur ce qui l'en a empêché »). Le cours s'arrête à sa réponse, le texte aussi.
 
 ### 5. La question dangereuse
 - **Où** : leçon 14.
 - **Ce que le lecteur attend** : Timothée risque la mort en répondant sur Mahomet ; on ne savait pas ce qu'il lui en coûtait.
 - **Gêne** : réelle.
-- **Avant** (ligne 1037) :
-  > <p>Vient la question dangereuse : que penses-tu de Mahomet ? Insulter le prophète est puni de mort, et approuver serait mentir. Timothée pèse ses mots. Mahomet est digne de louange, dit-il, car il a enseigné qu'il n'y a qu'un Dieu et détourné les hommes des idoles : en cela, il a marché dans la voie des prophètes. Remarquez pourtant ce qu'il ne dit pas. Il ne l'appelle pas prophète, et il en donne la raison au calife : aucun prophète ne l'a annoncé, et il n'a pas accompli de signes comme Moïse et le Christ.</p>
+- **Avant** :
+  > <p>Jean et Timothée ne parlent pas aux mêmes personnes. Jean avertit des chrétiens que leur foi est menacée, et il réfute. Timothée répond à un homme qui l'interroge, et il explique. Aucun des deux ne cache que le Christ est le Fils de Dieu, mort sur la croix et ressuscité. On prend parfois Timothée pour un flatteur. Mais il fallait du courage pour dire à un calife, chez lui, que Mahomet n'était pas prophète.</p>
 - **Après** :
-  > <p>Vient la question dangereuse : que penses-tu de Mahomet ? Insulter le prophète est puni de mort, et approuver serait mentir. Timothée pèse ses mots. Mahomet est digne de louange, dit-il, car il a enseigné qu'il n'y a qu'un Dieu et détourné les hommes des idoles : en cela, il a marché dans la voie des prophètes. Remarquez pourtant ce qu'il ne dit pas. Il ne l'appelle pas prophète, et il en donne la raison au calife : aucun prophète ne l'a annoncé, et il n'a pas accompli de signes comme Moïse et le Christ. Cette franchise ne lui coûte pas son siège : il dirigera son Église pendant quarante ans encore.</p>
+  > <p>Jean et Timothée ne parlent pas aux mêmes personnes. Jean avertit des chrétiens que leur foi est menacée, et il réfute. Timothée répond à un homme qui l'interroge, et il explique. Aucun des deux ne cache que le Christ est le Fils de Dieu, mort sur la croix et ressuscité. Timothée l'a dit au calife en face, et il a dirigé son Église pendant quarante ans encore. On le prend parfois pour un flatteur. Mais il fallait du courage pour dire à un calife, chez lui, que Mahomet n'était pas prophète.</p>
 - **Source** : cours 29/04 : entretien vers 782, Timothée chef de son Église de 780 à 823. La réaction du calife n'est pas rapportée, et le texte ne l'invente pas. « Il finit » devient « Timothée finit », au paragraphe suivant, pour garder le bon sujet.
 
 ### 6. Le peuple vaincu en 796
@@ -65,7 +65,8 @@ Sept réels et sept légers réparés, trois légers laissés. Texte relu en ent
 - **Avant** (ligne 435) :
   > <p>Alcuin en tire une méthode. Qu'on instruise d'abord, et qu'on baptise ensuite. Qu'on n'écrase pas d'impôts d'Église un peuple qui vient de recevoir la foi. Et que l'on envoie des prédicateurs, non des prédateurs. Il ne conteste ni la guerre, ni l'autorité du roi : il n'est pas un homme de notre siècle. Mais il connaît la règle, et Charlemagne pouvait la connaître. L'année suivante, une nouvelle loi remplace beaucoup de peines de mort par des amendes. On ne peut pas prouver que la lettre en soit la cause.</p>
 - **Après** :
-  > <p>Alcuin en tire une méthode. Qu'on instruise d'abord, et qu'on baptise ensuite. Qu'on n'écrase pas d'impôts d'Église un peuple qui vient de recevoir la foi. Et que l'on envoie des prédicateurs, non des prédateurs. Il ne conteste ni la guerre, ni l'autorité du roi : il n'est pas un homme de notre siècle. Mais il connaît la règle, et Charlemagne pouvait la connaître. En cette même année 796, des évêques réunis au bord du Danube donnent le même conseil pour le peuple vaincu : instruire avant de baptiser, et ne pas contraindre. L'année suivante, une nouvelle loi pour la Saxe remplace beaucoup de peines de mort par des amendes. On ne peut pas prouver que la lettre en soit la cause.</p>
+  > <p>Alcuin en tire une méthode. Qu'on instruise d'abord, et qu'on baptise ensuite. Qu'on n'écrase pas d'impôts d'Église un peuple qui vient de recevoir la foi. Et que l'on envoie des prédicateurs, non des prédateurs. Il ne conteste ni la guerre, ni l'autorité du roi : il n'est pas un homme de notre siècle. Mais il connaît la règle, et Charlemagne pouvait la connaître.</p>
+  > <p>La même année, des évêques se réunissent au bord du Danube pour décider comment évangéliser le peuple vaincu. Eux aussi recommandent de l'instruire avant de le baptiser, sans le contraindre. En 797, une nouvelle loi pour la Saxe remplace beaucoup de peines de mort par des amendes. On ne peut pas prouver que la lettre d'Alcuin en soit la cause. Mais ce qui a fait de la Saxe un pays chrétien, ce sont des évêques, des prédicateurs patients et le temps de plusieurs générations.</p>
 - **Source** : cours 29/06, ligne 331. Le cours donne la recommandation des évêques, non son application. « Pour la Saxe » précise de quelle loi il s'agit.
 
 ### 7. Les otages islandais
@@ -87,7 +88,7 @@ Sept réels et sept légers réparés, trois légers laissés. Texte relu en ent
 - **Avant** (ligne 429) :
   > <p>Le chef de la résistance, Widukind, se soumet et reçoit le baptême en 785. Les révoltes reprennent pourtant en 792, et Charlemagne finit par déporter des milliers de Saxons loin de leur pays.</p>
 - **Après** :
-  > <p>Le chef de la résistance, Widukind, se soumet et reçoit le baptême en 785. Les révoltes reprennent pourtant en 792, et Charlemagne finit par déporter des milliers de Saxons loin de leur pays. La guerre s'achève en 804. Pour que la Saxe devienne vraiment chrétienne, il faudra encore des évêques, des prédicateurs patients et plusieurs générations.</p>
+  > <p>Le chef de la résistance, Widukind, se soumet et reçoit le baptême en 785. Les révoltes reprennent pourtant en 792. La guerre ne s'achève qu'en 804, après que Charlemagne a déporté des milliers de Saxons loin de leur pays.</p>
 - **Source** : cours 29/06, ligne 230 et suivantes, et corrigé « D'où vient la Saxe chrétienne ? ».
 
 ### 9. Les captifs de Coroticus
@@ -107,7 +108,7 @@ Sept réels et sept légers réparés, trois légers laissés. Texte relu en ent
 - **Avant** (ligne 363) :
   > <attention><p>On parle parfois d'une « Église celte » indépendante de Rome, que Whitby aurait soumise. Les historiens ont abandonné cette idée. Les Irlandais avaient leurs usages propres et reconnaissaient l'autorité du siège de Pierre ; dans le sud de leur île, ils avaient même adopté la date romaine une trentaine d'années plus tôt.</p></attention>
 - **Après** :
-  > <attention><p>On parle parfois d'une « Église celte » indépendante de Rome, que Whitby aurait soumise. Les historiens ont abandonné cette idée. Les Irlandais avaient leurs usages propres et reconnaissaient l'autorité du siège de Pierre ; dans le sud de leur île, ils avaient même adopté la date romaine une trentaine d'années plus tôt. L'évêque qui avait défendu l'autre usage à Whitby n'accepta pas la décision et repartit pour Iona avec ses moines ; Iona passa à son tour à la date romaine en 716.</p></attention>
+  > <attention><p>On parle parfois d'une « Église celte » indépendante de Rome, que Whitby aurait soumise. Les historiens ont abandonné cette idée. Les Irlandais avaient leurs usages propres et reconnaissaient l'autorité du siège de Pierre ; dans le sud de leur île, ils avaient même adopté la date romaine une trentaine d'années plus tôt. L'évêque battu à Whitby n'a pas accepté la décision, et il est reparti pour Iona avec ses moines. Iona a pourtant adopté à son tour la date romaine, en 716.</p></attention>
 - **Source** : cours 29/02, lignes 939, 951 et 967.
 
 ### 11. Pourquoi aller à Rome
@@ -127,7 +128,7 @@ Sept réels et sept légers réparés, trois légers laissés. Texte relu en ent
 - **Avant** (ligne 187) :
   > <p>En 507, Clovis attaque les Wisigoths, un peuple goth et arien installé dans le sud-ouest de la Gaule et en Espagne. Il bat leur roi à Vouillé, près de Poitiers, et prend presque tout le Sud-Ouest. Il présente sa guerre comme un combat pour la vraie foi. Beaucoup d'historiens y voient d'abord une conquête, et les deux raisons ont pu se mêler. Quatre ans plus tard, il réunit à Orléans les évêques de son royaume, et ceux-ci lui demandent d'approuver leurs décisions. L'Église y gagne un protecteur. Elle y risque aussi sa liberté, car les rois voudront bientôt choisir les évêques eux-mêmes.</p>
 - **Après** :
-  > <p>En 507, Clovis attaque les Wisigoths : ce sont les Goths d'Alaric, toujours ariens, installés depuis dans le sud-ouest de la Gaule et en Espagne. Il bat leur roi à Vouillé, près de Poitiers, et prend presque tout le Sud-Ouest. Il présente sa guerre comme un combat pour la vraie foi. Beaucoup d'historiens y voient d'abord une conquête, et les deux raisons ont pu se mêler. Quatre ans plus tard, il réunit à Orléans les évêques de son royaume, et ceux-ci lui demandent d'approuver leurs décisions. L'Église y gagne un protecteur. Elle y risque aussi sa liberté, car les rois voudront bientôt choisir les évêques eux-mêmes.</p>
+  > <p>En 507, Clovis attaque les Wisigoths. Ce sont les descendants des Goths d'Alaric, restés ariens, qui se sont installés dans le sud-ouest de la Gaule et en Espagne. Il bat leur roi à Vouillé, près de Poitiers, et prend presque tout le Sud-Ouest. Il présente sa guerre comme un combat pour la vraie foi. Beaucoup d'historiens y voient d'abord une conquête, et les deux raisons ont pu se mêler. Quatre ans plus tard, il réunit à Orléans les évêques de son royaume, et ceux-ci lui demandent d'approuver leurs décisions. L'Église y gagne un protecteur. Elle y risque aussi sa liberté, car les rois voudront bientôt choisir les évêques eux-mêmes.</p>
 - **Source** : cours 29/01, lignes 682 et 684.
 
 ### 13. Gélase et l'empereur
@@ -137,7 +138,7 @@ Sept réels et sept légers réparés, trois légers laissés. Texte relu en ent
 - **Avant** (ligne 124) :
   > <p>Les dernières années sont sombres. Pendant longtemps, le pape et l'empereur d'Orient avaient été brouillés, et Théodoric était tranquille. En 519, ils se réconcilient. Le roi vieillit, il n'a pas de fils, et il se demande si ses sujets catholiques ne préféreraient pas un empereur catholique. Un sénateur est accusé d'avoir écrit à Constantinople contre lui. Boèce, un philosophe qui sert à la cour, prend sa défense : il est emprisonné à son tour, puis exécuté. En prison, il a écrit <i>La Consolation de Philosophie</i>, l'un des livres les plus lus du Moyen Âge. Son beau-père Symmaque, le chef du Sénat, est tué après lui.</p>
 - **Après** :
-  > <p>Les dernières années sont sombres. Pendant longtemps, et déjà au temps de Gélase, le pape et l'empereur d'Orient avaient été brouillés, et Théodoric était tranquille. En 519, ils se réconcilient. Le roi vieillit, il n'a pas de fils, et il se demande si ses sujets catholiques ne préféreraient pas un empereur catholique. Un sénateur est accusé d'avoir écrit à Constantinople contre lui. Boèce, un philosophe qui sert à la cour, prend sa défense : il est emprisonné à son tour, puis exécuté. En prison, il a écrit <i>La Consolation de Philosophie</i>, l'un des livres les plus lus du Moyen Âge. Son beau-père Symmaque, le chef du Sénat, est tué après lui.</p>
+  > <p>Les dernières années sont sombres. Le pape et l'empereur d'Orient étaient brouillés depuis longtemps, déjà du temps de Gélase, et Théodoric était tranquille. En 519, ils se réconcilient. Le roi vieillit, il n'a pas de fils, et il se demande si ses sujets catholiques ne préféreraient pas un empereur catholique. Un sénateur est accusé d'avoir écrit à Constantinople contre lui. Boèce, un philosophe qui sert à la cour, prend sa défense : il est emprisonné à son tour, puis exécuté. En prison, il a écrit <i>La Consolation de Philosophie</i>, l'un des livres les plus lus du Moyen Âge. Son beau-père Symmaque, le chef du Sénat, est tué après lui.</p>
 - **Source** : cours 29/01, lignes 342 et 351 (rupture de 484 à 519).
 
 ### 14. La mère de Venceslas
@@ -157,3 +158,20 @@ Sept réels et sept légers réparés, trois légers laissés. Texte relu en ent
 
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Chaque ajout contrôlé dans le cours ouvert ; l'initiation relue en entier, en suivant ses annonces et ses questions : aucun autre fil réel. Les « après » ci-dessus sont le texte d'aujourd'hui.
+
+Gardés tels quels : 2 (la jeune fille), 3 (Flora, texte et corrigé), 7 (les otages), 9 (les captifs), 11 (la route de Rome), 14 (la mère de Venceslas).
+
+Repris :
+- **1, la règle qui menace le fils de Georges** : phrases raccourcies, et la série des règles à sens unique retrouve son élan avant « On passe d'un côté ».
+- **4, Hunayn** : l'épreuve passe en incise, le récit ne s'arrête plus.
+- **5, Timothée** : retiré du paragraphe de la question dangereuse, où il sautait quarante ans en avant au milieu de l'entretien et prenait la place de la phrase forte (« des signes comme Moïse et le Christ »). La suite est dite plus loin, avant le courage de Timothée, là où l'on juge sa conduite.
+- **6, le peuple vaincu** : phrase mise au plus près du cours (les évêques décident comment l'évangéliser), et placée dans un paragraphe à part ; la phrase forte sur la règle que « Charlemagne pouvait connaître » ferme de nouveau le sien. « La lettre » devient « la lettre d'Alcuin ».
+- **8, la Saxe** : la suite coupait le lien entre les déportations et « Comment un roi a-t-il pu en venir là ? ». La fin de la guerre reste, en une phrase ; ce qui a rendu la Saxe chrétienne passe après la méthode d'Alcuin, où cela répond à la leçon (cours 29/06, ligne 309).
+- **10, Whitby** : mis au temps de l'encadré.
+- **12, les Goths d'Alaric** : un siècle a passé, ce sont leurs descendants ; le texte disait « ce sont les Goths d'Alaric ».
+- **13, Gélase** : phrase allégée, même fait.
+
+À décider par Emmanuel : rien.
