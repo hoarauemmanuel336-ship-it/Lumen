@@ -110,7 +110,7 @@ Texte entier passé par humaniser ; 16 passages retouchés (une phrase ou deux c
   Après : « Il faut le reconnaître : deux autres passages, dans les Chroniques et dans Daniel, rapportent les soixante-dix ans au pays en ruine, et les Témoins s'appuient surtout sur eux. Mais ces textes »
 - **Leçon 12**
   Avant : « Revenons donc à la Bible, et demandons-lui de quoi elle parle. Elle parle de repas. »
-  Après : « Dans ces passages, la Bible parle de repas. »
+  Après : « Quand la Bible interdit le sang, elle parle de repas. »
 - **Leçon 12**
   Avant : « qui est de garder la vie. Cette vie, c'est justement elle que la vieille interdiction voulait honorer. »
   Après : « qui est de garder la vie. C'est cette vie que la vieille interdiction voulait honorer. »

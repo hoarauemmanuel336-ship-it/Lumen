@@ -220,3 +220,8 @@ Les « avant / après » ci-dessus portent le texte final. Faits, dates et verse
 - Leçon 16 : la phrase sur l'annulation des décisions d'Éphèse est allégée, et l'on redit qui convoque le concile, puisque l'ouverture de la leçon et un exercice s'appuient sur ce point.
 - Gardés tels quels : Élie devant Achab (l'histoire est au centre de la leçon, et le verset ferme le paragraphe), Athanase, le jardin de Milan, l'« ouvre-toi » du baptême, les manichéens repentis.
 - Relu en ne suivant que les annonces et les questions : aucun autre fil réel. Exercices, essentiels et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « le baptême et l'eucharistie en sont deux. Voici ce qu'Ambroise en dit. »
+  **Après** : « le baptême et l'eucharistie en sont deux, et c'est leur explication que nous suivrons. »

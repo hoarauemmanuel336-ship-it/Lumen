@@ -104,8 +104,8 @@ Texte entier passé par la skill : 12 endroits retouchés, le reste laissé tel 
   - **Avant** : On l'a cloué sur une croix. Il ne maudit pas ses ennemis. Il dit :
   - **Après** : Cloué sur une croix, il ne maudit pas ses ennemis. Il dit :
 - **Leçon 17, « Deux lectures des mêmes livres »**
-  - **Avant** : Elle n'a pas l'autorité d'un enseignement du pape ou d'un concile. Elle y dit que la lecture juive
-  - **Après** : Cette étude, qui n'a pas l'autorité d'un enseignement du pape ou d'un concile, dit que la lecture juive
+  - **Avant** : Elle n'a pas l'autorité d'un enseignement du pape ou d'un concile. Elle y dit que la lecture juive […] Elle ajoute que
+  - **Après** : Ce texte, qui n'a pas l'autorité d'un enseignement du pape ou d'un concile, dit que la lecture juive […] Il ajoute que
 - **Leçon 17, « Trois mots pour une seule Écriture »**
   - **Avant** : comme l'enfant et l'adulte sont le même, et ne sont pas pareils.
   - **Après** : comme l'enfant et l'adulte sont la même personne sans être pareils.

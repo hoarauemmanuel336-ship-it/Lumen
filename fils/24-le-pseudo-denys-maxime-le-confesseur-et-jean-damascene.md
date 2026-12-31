@@ -61,3 +61,6 @@ Deux fils réels et deux fils légers réparés ; un cinquième, le patriarche G
 - **Annonces et questions de toute l'initiation** : aucun autre fil réel. Exercices et corrigés, mots clés et bilan s'accordent avec le texte réparé.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.

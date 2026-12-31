@@ -56,3 +56,31 @@ Les quatre fils étaient bien ouverts, et les sources disent ce que le texte ajo
 Relue en entier en suivant ses annonces et ses questions, l'initiation n'a pas d'autre fil réel. Un fil léger est laissé : la barrière du Temple « encore debout quand Paul est arrêté » (leçon 10), qui sert seulement à dire de quel mur Paul parle. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
 
 Rien à décider par Emmanuel.
+
+## Humaniser
+
+Texte entier passé, encadrés, exercices, corrigés, essentiels, mots clés et bilan compris : 23 retouches, aucune sur le fond.
+
+- **Leçon 1** : « Les Juifs n'ont qu'un seul Temple, et c'est là qu'il se trouve. » → « Là se trouve le Temple, le seul qu'ont les Juifs. »
+- **Leçon 1** : « On les lit encore aujourd'hui : sa mission n'a pas fini avec sa liberté. » → « Ce qu'il a écrit se lit encore aujourd'hui : sa mission n'a pas pris fin avec sa liberté. »
+- **Leçon 3** : « Paul commence donc par des nouvelles, et ce ne sont pas celles qu'ils attendent. Il ne dit pas que son affaire s'arrange, ni qu'on le traite mieux. » → « Paul commence donc par des nouvelles, mais il ne leur dit pas que son affaire s'arrange, ni qu'on le traite mieux. »
+- **Leçon 3** : « On attend une plainte. Paul écrit : » → « Paul pourrait s'en plaindre. Il répond : »
+- **Leçon 5** : « Le premier homme est Timothée. » → « Le premier est Timothée. »
+- **Leçon 5** : « Il aurait pu inscrire tout cela dans la colonne des gains. Il l'a fait longtemps. » → « Il pouvait inscrire tout cela dans la colonne des gains, et il l'a fait longtemps. »
+- **Leçon 6** : « On s'attend à une réfutation. Elle viendra. Mais au début de sa lettre, Paul fait d'abord entendre un hymne » → « La réfutation viendra plus loin. Au début de sa lettre, Paul fait entendre un hymne »
+- **Leçon 6** : « Revenons à notre chrétien de Colosses, qui croyait que le Christ était un début. » → « Notre chrétien de Colosses croyait que le Christ était un début. »
+- **Leçon 7** : « Il faut voir la scène. Le baptême se donnait » → « Le baptême se donnait »
+- **Leçon 7** : « Paul prend ce geste au sérieux. Il fait ce qu'il montre : » → « Paul prend ce geste au sérieux. Le baptême fait ce qu'il montre : »
+- **Leçon 8** : « Paul, à peine a-t-il parlé d'en haut, parle de la façon » → « Paul, à peine a-t-il nommé les choses d'en haut, parle de la façon »
+- **Leçon 9** : « Le mot est savant, et l'idée se comprend bien. » → « Le mot est savant, mais l'idée se comprend bien. »
+- **Leçon 11** : « Tout bascule sur une phrase : » → « Une phrase fait le passage : »
+- **Leçon 11** : « On attend « qu'il cesse de voler », et Paul le dit. Puis il va plus loin : » → « « Qu'il cesse de voler », dit Paul, et il va plus loin : »
+- **Leçon 11** : « La lettre finit par une surprise. Ce prisonnier, gardé par un soldat, parle d'une armure. Et il commence par dire » → « À la fin de la lettre, ce prisonnier gardé par un soldat parle d'une armure. Il commence par dire »
+- **Leçon 12** : « il ne rappelle pas leurs droits. Il leur parle du cœur de l'enfant : » → « il parle du cœur de l'enfant : »
+- **Leçon 13** : « Il est apôtre. Il pourrait ordonner, et Philémon obéirait. » → « Paul est apôtre. Il pourrait ordonner, et Philémon obéirait. »
+- **Leçon 13** : « Que Philémon ne punisse pas ? Qu'il soit un peu plus doux ? Beaucoup plus que cela. Il doit retrouver » → « Que Philémon ne punisse pas, qu'il soit un peu plus doux ? Beaucoup plus que cela : il doit retrouver »
+- **Leçon 14** : « Il faut regarder les choses en face. » → retiré
+- **Leçon 14** : « Et voici ce qu'elle enseigne : tout être humain est créé à l'image de Dieu, les baptisés sont frères, maîtres et esclaves ont le même Maître. » → « Elle enseigne que tout être humain est créé à l'image de Dieu, que les baptisés sont frères, que maîtres et esclaves ont le même Maître. »
+- **Leçon 14** : « C'est exact, et la phrase s'arrête au milieu. » → « C'est exact, mais la phrase s'arrête au milieu. »
+- **Leçon 15** : « Commençons par la plus simple. Paul se dit enchaîné, » → « La question du lieu est la plus simple. Paul se dit enchaîné, »
+- **Leçon 15** : « Revenons à la question du début. Si un disciple » → « Si un disciple »
