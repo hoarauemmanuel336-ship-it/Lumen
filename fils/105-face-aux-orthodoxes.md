@@ -15,7 +15,7 @@ Quatre réels, six légers, tous réparés. Initiation lue en entier. Sources : 
 - **Avant** (ligne 523) :
   > <p>Athanase n'est pas le seul. En 404, Jean Chrysostome, l'évêque de Constantinople, est chassé de son siège après avoir été déposé par des évêques ennemis. Il écrit au pape Innocent et lui demande de déclarer nulle sa condamnation. Le pape prend son parti et refuse la communion à ceux qui l'ont déposé. En 449, un concile condamne à tort plusieurs évêques. L'un d'eux, Théodoret, de la ville de Cyr, en Syrie, écrit au pape Léon. Si Paul lui-même est monté vers le grand Pierre, dit-il, combien plus nous, qui sommes petits, courons-nous vers votre trône apostolique ! Il parle d'un voyage raconté dans la Bible, où Paul alla consulter les Apôtres à Jérusalem.</p>
 - **Après** (ligne 523) :
-  > <p>Athanase n'est pas le seul. En 404, Jean Chrysostome, l'évêque de Constantinople, est chassé de son siège après avoir été déposé par des évêques ennemis. Il écrit au pape Innocent et lui demande de déclarer nulle sa condamnation. Le pape prend son parti et refuse la communion à ceux qui l'ont déposé. Chrysostome mourra pourtant en exil, en 407. En 449, un concile condamne à tort plusieurs évêques. L'un d'eux, Théodoret, de la ville de Cyr, en Syrie, écrit au pape Léon. Si Paul lui-même est monté vers le grand Pierre, dit-il, combien plus nous, qui sommes petits, courons-nous vers votre trône apostolique ! Il parle d'un voyage raconté dans la Bible, où Paul alla consulter les Apôtres à Jérusalem. Léon le réhabilite, et deux ans plus tard un nouveau concile lui rend son siège.</p>
+  > <p>Athanase n'est pas le seul. En 404, Jean Chrysostome, l'évêque de Constantinople, est chassé de son siège après avoir été déposé par des évêques ennemis. Il écrit au pape Innocent et lui demande de déclarer nulle sa condamnation. Le pape prend son parti et refuse la communion à ceux qui l'ont déposé. Chrysostome mourra pourtant en exil, en 407. En 449, un concile condamne à tort plusieurs évêques. L'un d'eux, Théodoret, de la ville de Cyr, en Syrie, écrit au pape Léon. Si Paul lui-même est monté vers le grand Pierre, dit-il, combien plus nous, qui sommes petits, courons-nous vers votre trône apostolique ! Il parle d'un voyage raconté dans la Bible, où Paul alla consulter les Apôtres à Jérusalem. Léon le réhabilite, et un nouveau concile, en 451, lui rend son siège.</p>
 - **Avant** (ligne 530) :
   > <p>C'est ici qu'intervient Sardique, l'actuelle Sofia, en Bulgarie. En 343, un concile s'y réunit, en partie pour l'affaire d'Athanase. Il veut éviter qu'un évêque soit perdu parce que ses voisins sont ses ennemis. Il décide donc qu'un évêque déposé par ceux de sa province pourra en appeler à l'évêque de Rome, « pour honorer la mémoire du saint apôtre Pierre ». Le pape confirmera le jugement, ou le fera reprendre par les évêques d'une province voisine. Tant que l'appel est en cours, personne ne prendra la place du déposé.</p>
 - **Après** (ligne 530) :
@@ -37,7 +37,7 @@ Quatre réels, six légers, tous réparés. Initiation lue en entier. Sources : 
 - **Avant** (ligne 775) :
   > <p>Palamas distingue. Il y a ce que Dieu est en lui-même, qu'il nomme son <b>essence</b> : aucune créature ne peut y entrer. Et il y a ce par quoi Dieu agit et se communique, qu'il nomme ses <b>énergies</b>. On peut penser au soleil, dont personne ne s'approche, et dont la lumière nous atteint pourtant. L'image a une limite, et le point important est là. La lumière qui nous parvient n'est plus le soleil, alors que, pour Palamas, les énergies ne sont pas des choses que Dieu enverrait à sa place. Elles sont éternelles, « incréées » : elles sont Dieu lui-même qui se donne. Celui qui prie peut donc avoir part à Dieu, sans jamais se confondre avec lui.</p>
 - **Après** (ligne 775) :
-  > <p>Palamas distingue. Il y a ce que Dieu est en lui-même, qu'il nomme son <b>essence</b> : aucune créature ne peut y entrer. Et il y a ce par quoi Dieu agit et se communique, qu'il nomme ses <b>énergies</b>. On peut penser au soleil, dont personne ne s'approche, et dont la lumière nous atteint pourtant. L'image a une limite, et le point important est là. La lumière qui nous parvient n'est plus le soleil, alors que, pour Palamas, les énergies ne sont pas des choses que Dieu enverrait à sa place. Elles sont éternelles, « incréées » : elles sont Dieu lui-même qui se donne. Pour lui, la lumière de la montagne en était une manifestation, et les moines ne se trompaient pas. Celui qui prie peut donc avoir part à Dieu, sans jamais se confondre avec lui.</p>
+  > <p>Palamas distingue. Il y a ce que Dieu est en lui-même, qu'il nomme son <b>essence</b> : aucune créature ne peut y entrer. Et il y a ce par quoi Dieu agit et se communique, qu'il nomme ses <b>énergies</b>. On peut penser au soleil, dont personne ne s'approche, et dont la lumière nous atteint pourtant. L'image a une limite, et le point important est là. La lumière qui nous parvient n'est plus le soleil, alors que, pour Palamas, les énergies ne sont pas des choses que Dieu enverrait à sa place. Elles sont éternelles, « incréées » : elles sont Dieu lui-même qui se donne. La lumière de la montagne, dit-il, en était une manifestation, et les moines ne se trompaient pas. Celui qui prie peut donc avoir part à Dieu, sans jamais se confondre avec lui.</p>
 - **Avant** (ligne 811) :
   > <corrige><p>Barlaam disait qu'une lumière vue par des yeux est une créature, puisque personne ne connaît Dieu en lui-même. Il voulait protéger la grandeur de Dieu. Palamas l'accorde : l'essence de Dieu est inaccessible. Mais Dieu se communique par ses énergies, qui sont Dieu et non des créatures. Il voulait garder aussi la promesse de l'Écriture : l'homme peut vraiment avoir part à Dieu.</p></corrige>
 - **Après** (ligne 811) :
@@ -81,7 +81,7 @@ Quatre réels, six légers, tous réparés. Initiation lue en entier. Sources : 
 - **Avant** (ligne 1531) :
   > <p>Que faire pour qu'il en reste quelque chose ? En 1927, l'évêque qui la dirigeait promit loyauté à l'État soviétique. Il pensait la sauver. Beaucoup d'orthodoxes refusèrent de le suivre, parce qu'ils y voyaient une soumission à un pouvoir sans Dieu. Qui osera les juger, les uns ou les autres, sans avoir vécu cela ?</p>
 - **Après** (ligne 1531) :
-  > <p>Que faire pour qu'il en reste quelque chose ? En 1927, l'évêque qui la dirigeait après la mort de ce patriarche promit loyauté à l'État soviétique. Il pensait la sauver. Beaucoup d'orthodoxes refusèrent de le suivre, parce qu'ils y voyaient une soumission à un pouvoir sans Dieu. L'évêque devint lui-même patriarche en 1943, quand l'État eut besoin de l'Église pour la guerre. Qui osera les juger, les uns ou les autres, sans avoir vécu cela ?</p>
+  > <p>Que faire pour qu'il en reste quelque chose ? En 1927, l'évêque qui la dirigeait après la mort du patriarche promit loyauté à l'État soviétique. Il pensait la sauver. Beaucoup d'orthodoxes refusèrent de le suivre, parce qu'ils y voyaient une soumission à un pouvoir sans Dieu. Qui osera les juger, les uns ou les autres, sans avoir vécu cela ?</p>
 - **Source** : cours 105/05, ligne 939.
 
 ### 6. Pourquoi Rome cède en 1014
@@ -98,10 +98,10 @@ Quatre réels, six légers, tous réparés. Initiation lue en entier. Sources : 
 - **Où** : leçon 2 (« Comment on s'est séparé »).
 - **Ce que le lecteur attend** : un empereur latin est installé en 1204, et l'« empereur d'Orient » est de nouveau là en 1439. La date n'arrivait qu'à la leçon 26.
 - **Gêne** : légère.
-- **Avant** (ligne 95) :
-  > <p>Cent cinquante ans plus tard, tout change de nature. En 1204, des croisés, des chevaliers d'Occident partis délivrer Jérusalem, se détournent de leur route, prennent Constantinople et la pillent pendant trois jours. Ils y installent un empereur latin et un patriarche latin. Une ville chrétienne vient d'être saccagée par des chrétiens. Pour les Grecs, les Latins ne sont plus des frères lointains aux usages étranges : ce sont des envahisseurs. Beaucoup d'historiens pensent que la séparation, jusque-là affaire d'évêques, est entrée ce jour-là dans la mémoire du peuple.</p>
-- **Après** (ligne 95) :
-  > <p>Cent cinquante ans plus tard, tout change de nature. En 1204, des croisés, des chevaliers d'Occident partis délivrer Jérusalem, se détournent de leur route, prennent Constantinople et la pillent pendant trois jours. Ils y installent un empereur latin et un patriarche latin, et les Grecs ne reprendront la ville qu'en 1261. Une ville chrétienne vient d'être saccagée par des chrétiens. Pour les Grecs, les Latins ne sont plus des frères lointains aux usages étranges : ce sont des envahisseurs. Beaucoup d'historiens pensent que la séparation, jusque-là affaire d'évêques, est entrée ce jour-là dans la mémoire du peuple.</p>
+- **Avant** (ligne 96) :
+  > <p>On essaie pourtant de se réconcilier. En 1439, un concile réunit à Florence, en Italie, le pape, l'empereur d'Orient et un grand nombre d'évêques grecs. Presque tous signent l'union avec Rome. L'un d'eux, Marc, évêque d'Éphèse, refuse. Quand les autres rentrent chez eux, c'est lui que le peuple et les moines suivent, et l'union est rejetée.</p>
+- **Après** (ligne 96) :
+  > <p>Les Grecs reprennent leur ville en 1261, et l'on essaie malgré tout de se réconcilier. En 1439, un concile réunit à Florence, en Italie, le pape, l'empereur d'Orient et un grand nombre d'évêques grecs. Presque tous signent l'union avec Rome. L'un d'eux, Marc, évêque d'Éphèse, refuse. Quand les autres rentrent chez eux, c'est lui que le peuple et les moines suivent, et l'union est rejetée.</p>
 - **Source** : cours 29/08, ligne 1070.
 
 ### 8. La seconde guerre aux icônes
@@ -121,17 +121,17 @@ Quatre réels, six légers, tous réparés. Initiation lue en entier. Sources : 
 - **Avant** (ligne 1582) :
   > <p>Survient un jeune prince de Constantinople, Alexis. Son père a été chassé du trône. Si les croisés le rétablissent, promet Alexis, il les couvrira d'argent et leur donnera des soldats pour Jérusalem. Ils acceptent. En 1203, la flotte arrive devant la plus grande ville chrétienne du monde, et le père d'Alexis retrouve son trône. Mais la caisse est vide, et les habitants supportent mal ces étrangers. L'argent promis ne vient pas. Alexis est assassiné. Les croisés, furieux et sans ressources, décident de se payer eux-mêmes.</p>
 - **Après** (ligne 1582) :
-  > <p>Survient un jeune prince de Constantinople, Alexis. Son père a été chassé du trône. Si les croisés le rétablissent, promet Alexis, il les couvrira d'argent et leur donnera des soldats pour Jérusalem. Ils acceptent. En 1203, la flotte arrive devant la plus grande ville chrétienne du monde, et le père d'Alexis retrouve son trône. Mais la caisse est vide, et les habitants supportent mal ces étrangers. L'argent promis ne vient pas. Alexis est renversé et assassiné, et son successeur ferme la ville aux croisés. Furieux et sans ressources, ils décident de se payer eux-mêmes.</p>
+  > <p>Survient un jeune prince de Constantinople, Alexis. Son père a été chassé du trône. Si les croisés le rétablissent, promet Alexis, il les couvrira d'argent et leur donnera des soldats pour Jérusalem. Ils acceptent. En 1203, la flotte arrive devant la plus grande ville chrétienne du monde, et le père d'Alexis retrouve son trône. Mais la caisse est vide, et les habitants supportent mal ces étrangers. L'argent promis ne vient pas. Un rival s'empare du trône, fait assassiner Alexis et ferme la ville aux croisés. Furieux et sans ressources, ils décident de se payer eux-mêmes.</p>
 - **Source** : cours 29/08, ligne 1064 ; cours 30/03, lignes 739 et 740.
 
 ### 10. L'interdiction faite aux prêtres mariés d'Amérique
 - **Où** : leçon 27 (« Les Églises unies à Rome »).
 - **Ce que le lecteur attend** : si elle dure encore.
 - **Gêne** : légère.
-- **Avant** (ligne 1654) :
-  > <p>Les catholiques latins n'ont pas toujours bien traité ces frères venus vers eux. Des missionnaires jugeaient leurs rites inférieurs et y introduisaient leurs propres usages. Vers 1900, en Amérique, où beaucoup avaient émigré, on interdit à leurs prêtres mariés d'exercer. Des milliers de fidèles passèrent alors à l'orthodoxie.</p>
-- **Après** (ligne 1654) :
-  > <p>Les catholiques latins n'ont pas toujours bien traité ces frères venus vers eux. Des missionnaires jugeaient leurs rites inférieurs et y introduisaient leurs propres usages. Vers 1900, en Amérique, où beaucoup avaient émigré, on interdit à leurs prêtres mariés d'exercer. Des milliers de fidèles passèrent alors à l'orthodoxie. Cette interdiction n'a pris fin qu'en 2014.</p>
+- **Avant** (ligne 1655) :
+  > <p>L'Église catholique reconnaît ces torts. Au concile Vatican II, elle a demandé à ces Églises de garder leurs traditions, et de les retrouver quand elles les avaient perdues. Le reproche de ruse tombe donc : elle ne veut pas qu'elles deviennent latines, elle leur demande d'être pleinement orientales.</p>
+- **Après** (ligne 1655) :
+  > <p>L'Église catholique reconnaît ces torts. Au concile Vatican II, elle a demandé à ces Églises de garder leurs traditions, et de les retrouver quand elles les avaient perdues. En 2014, elle a levé l'interdiction qui visait leurs prêtres mariés. Le reproche de ruse tombe donc : elle ne veut pas qu'elles deviennent latines, elle leur demande d'être pleinement orientales.</p>
 - **Source** : cours 98/04, dernière partie avant l'essentiel (« Le clergé marié oriental hors des territoires d'origine » : mesures de 1890 et 1929, normes du 14 juin 2014).
 
 ## Fils légers laissés
@@ -145,3 +145,16 @@ Quatre réels, six légers, tous réparés. Initiation lue en entier. Sources : 
 ## À décider par Emmanuel
 
 Rien.
+
+## Relecture
+
+Initiation relue en entier, chaque ajout contrôlé dans le cours cité ou la Chérubin : tous les faits sont exacts. Gardés tels quels : Athanase, Chrysostome, Sardique, Dioscore, l'assemblée de Jérusalem, l'Église bulgare, Henri II, les icônes en 843. Aucun fil réel oublié. Corrigé (les « avant / après » ci-dessus sont à jour) :
+
+- **Leçon 2, 1261** : la date coupait le récit du pillage, juste avant « Une ville chrétienne vient d'être saccagée par des chrétiens ». Elle ouvre maintenant le paragraphe suivant, là où l'empereur d'Orient reparaît (cours 29/08, ligne 1067).
+- **Leçon 9, Théodoret** : « deux ans plus tard » semblait compter à partir de la réponse de Léon. Remplacé par « en 451 », la date que la leçon 10 donne pour Chalcédoine.
+- **Leçon 13, la lumière** : « Pour lui » suivait « Dieu lui-même » et prêtait à confusion. Remplacé par « dit-il ».
+- **Leçon 25, le patriarche russe** : la phrase sur 1943 séparait les deux camps de la question « Qui osera les juger ? », et la leçon s'en passait. Retirée. « Après la mort du patriarche » suffit à renouer avec 1917.
+- **Leçon 26, Alexis** : « renversé » et « son successeur » supposaient qu'il régnait, alors que la leçon n'a remis que son père sur le trône. La phrase dit maintenant qu'un rival s'empare du trône, ce qui règle aussi le sort du père (cours 30/03, ligne 739 ; cours 29/08, ligne 1064).
+- **Leçon 27, l'interdiction** : la fin en 2014 affaiblissait « Des milliers de fidèles passèrent alors à l'orthodoxie ». Elle passe au paragraphe suivant, parmi les torts que l'Église a réparés, et y sert la réponse au reproche de ruse (cours 98/04, lignes 1284 et 1287).
+
+Humaniser passé sur les phrases ajoutées ou changées. Contrôle et assemblage passés.

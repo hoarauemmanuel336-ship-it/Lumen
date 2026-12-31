@@ -1,6 +1,6 @@
 # 105 · Face aux protestants : les fils laissés ouverts
 
-Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.txt`) et la Chérubin.
+Trois réels et neuf légers, tous réparés. Sources : les cours (`cours/*/*.txt`) et la Chérubin.
 
 ## Fils réels
 
@@ -11,15 +11,15 @@ Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.tx
 - **Avant** (ligne 104) :
   > Voilà pourquoi, devant l'empereur, il déclare qu'il ne retirera rien, à moins d'être convaincu par le témoignage de l'Écriture ou par une raison évidente. Il ne se fie ni au pape ni aux conciles seuls, car ils se sont, dit-il, souvent trompés et contredits. Sa conscience, ajoute-t-il, est liée par la Parole de Dieu.
 - **Après** (ligne 104) :
-  > Voilà pourquoi, devant l'empereur, il déclare qu'il ne retirera rien, à moins d'être convaincu par le témoignage de l'Écriture ou par une raison évidente. Il ne se fie ni au pape ni aux conciles seuls, car ils se sont, dit-il, souvent trompés et contredits. Sa conscience, ajoute-t-il, est liée par la Parole de Dieu. L'empereur le met hors la loi : n'importe qui peut le saisir et le livrer. Mais un prince allemand qui le protège le fait cacher dans un château, où Luther commence à traduire la Bible.
+  > Voilà pourquoi, devant l'empereur, il déclare qu'il ne retirera rien, à moins d'être convaincu par le témoignage de l'Écriture ou par une raison évidente. Il ne se fie ni au pape ni aux conciles seuls, car ils se sont, dit-il, souvent trompés et contredits. Sa conscience, ajoute-t-il, est liée par la Parole de Dieu.
 - **Avant** (ligne 105) :
   > Les protestants ont fait de cette réponse un principe, qu'ils nomment en latin <i>sola scriptura</i>, « par l'Écriture seule ».
 - **Après** (ligne 105) :
-  > Les protestants ont fait de sa réponse à l'empereur un principe, qu'ils nomment en latin <i>sola scriptura</i>, « par l'Écriture seule ».
+  > L'empereur met Luther hors la loi, mais un prince allemand le fait cacher dans un château, où il se met à traduire la Bible. Les protestants ont fait de sa réponse un principe, qu'ils nomment en latin <i>sola scriptura</i>, « par l'Écriture seule ».
 - **Avant** (ligne 1230) :
   > Luther pensait de même. Quand des disciples trop zélés se mirent à briser les images dans les églises de Wittenberg, sa ville, il revint les arrêter.
 - **Après** (ligne 1230) :
-  > Luther pensait de même. Quand des disciples trop zélés se mirent à briser les images dans les églises de Wittenberg, sa ville, il quitta le château où on le cachait depuis qu'il avait tenu tête à l'empereur, et il revint les arrêter.
+  > Luther pensait de même. Quand des disciples trop zélés se mirent à briser les images dans les églises de Wittenberg, sa ville, il quitta le château où on le cachait depuis sa réponse à l'empereur, et il revint les arrêter.
 - **Source** : cours 31/02, lignes 635, 690 et 696 (mis au ban de l'Empire, édit mal appliqué, caché par le prince Frédéric de Saxe) ; 11/10, ligne 384 (il traduit le Nouveau Testament dans ce château) ; 105/06, lignes 1768 et 1820 (il en revient pour arrêter les briseurs d'images).
 
 ### 2. L'enfant à baptiser
@@ -29,7 +29,7 @@ Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.tx
 - **Avant** (ligne 491) :
   > Revenons au luthérien et au baptiste. Devant l'enfant à baptiser, tous deux ont lu, prié et réfléchi. Il leur manque un lieu où monter ensemble, comme Paul est monté à Jérusalem. Le catholique croit que le Christ n'a pas laissé ses disciples sans ce recours. Reste à dire qui l'exerce aujourd'hui, et dans quelles limites.
 - **Après** (ligne 491) :
-  > Revenons au luthérien et au baptiste. Devant l'enfant à baptiser, tous deux ont lu, prié et réfléchi. Il leur manque un lieu où monter ensemble, comme Paul est monté à Jérusalem. Le catholique croit que le Christ n'a pas laissé ses disciples sans ce recours. Sur leur question même, l'Église a tranché au concile de Trente : on a raison de baptiser les petits enfants, et nous verrons pourquoi en parlant du baptême. Reste à dire qui exerce aujourd'hui cette autorité, et dans quelles limites.
+  > Revenons au luthérien et au baptiste. Devant l'enfant à baptiser, tous deux ont lu, prié et réfléchi. Il leur manque un lieu où monter ensemble, comme Paul est monté à Jérusalem. Le catholique croit que le Christ n'a pas laissé ses disciples sans ce recours. Sur leur question, l'Église a tranché au concile de Trente, en faveur du baptême des petits enfants ; nous en verrons les raisons plus loin. Reste à dire qui exerce aujourd'hui cette autorité, et dans quelles limites.
 - **Source** : cours 105/06, ligne 1905 (légitimité du baptême des petits enfants définie au concile de Trente, session VII, 1547).
 
 ### 3. Le péché qui ne sera pas pardonné
@@ -39,7 +39,7 @@ Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.tx
 - **Avant** (ligne 1362) :
   > Jésus dit d'un certain péché qu'il ne sera pardonné {Matthieu 12:32|ni en ce monde ni dans le monde à venir}. Saint Augustin en concluait que des fautes peuvent être remises dans le monde à venir ; sinon, pourquoi le préciser ? Ces textes ont été lus par une Église qui, depuis ses débuts, priait pour ses morts, et elle les a compris ainsi.
 - **Après** (ligne 1362) :
-  > Jésus parle du péché contre l'Esprit Saint, celui de l'homme qui refuse la miséricorde de Dieu. Il ne sera pardonné, dit-il, {Matthieu 12:32|ni en ce monde ni dans le monde à venir}. Saint Augustin en concluait que d'autres fautes peuvent être remises dans le monde à venir ; sinon, pourquoi le préciser ? Ces textes ont été lus par une Église qui, depuis ses débuts, priait pour ses morts, et elle les a compris ainsi.
+  > Jésus parle du péché contre l'Esprit Saint, celui de l'homme qui refuse délibérément la miséricorde de Dieu. Il ne sera pardonné, dit-il, {Matthieu 12:32|ni en ce monde ni dans le monde à venir}. Saint Augustin en concluait que d'autres fautes peuvent être remises dans le monde à venir ; sinon, pourquoi le préciser ? Ces textes ont été lus par une Église qui, depuis ses débuts, priait pour ses morts, et elle les a compris ainsi.
 - **Source** : Matthieu 12:31-32 ; cours 106/05, ligne 1001 (l'Église l'entend du refus délibéré d'accueillir la miséricorde de Dieu) ; 105/06, ligne 927.
 
 ## Fils légers, réparés
@@ -91,7 +91,7 @@ Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.tx
 - **Avant** (ligne 1227) :
   > Un dépliant assure que l'Église a supprimé le deuxième des dix commandements donnés par Dieu à Moïse, celui qui interdit les images, pour pouvoir garder ses statues. Il compare deux listes, et elles sont en effet différentes. C'est que la Bible parle de « dix paroles » sans les numéroter. Les réformés et les orthodoxes font de l'interdit des images un commandement à part. Les catholiques le rattachent au premier, n'adorer que Dieu, comme le faisait saint Augustin. Les luthériens comptent comme nous. Le texte entier se lit dans le <i>Catéchisme de l'Église catholique</i>.
 - **Après** (ligne 1227) :
-  > Un dépliant assure que l'Église a supprimé le deuxième des dix commandements donnés par Dieu à Moïse, celui qui interdit les images, pour pouvoir garder ses statues. Il compare deux listes, et elles sont en effet différentes. C'est que la Bible parle de « dix paroles » sans les numéroter. Les réformés et les orthodoxes font de l'interdit des images un commandement à part. Les catholiques le rattachent au premier, n'adorer que Dieu, et ils partagent en deux le dernier, qui défend de convoiter ce qui est à autrui, comme le faisait saint Augustin. Les luthériens comptent comme nous. Le texte entier se lit dans le <i>Catéchisme de l'Église catholique</i>.
+  > Un dépliant assure que l'Église a supprimé le deuxième des dix commandements donnés par Dieu à Moïse, celui qui interdit les images, pour pouvoir garder ses statues. Il compare deux listes, et elles sont en effet différentes. C'est que la Bible parle de « dix paroles » sans les numéroter. Les réformés et les orthodoxes font de l'interdit des images un commandement à part. Les catholiques, comme saint Augustin, le rattachent au premier, n'adorer que Dieu, et partagent en deux le dernier, celui de la convoitise. Les luthériens comptent comme nous. Le texte entier se lit dans le <i>Catéchisme de l'Église catholique</i>.
 - **Source** : cours 105/06, ligne 1811 ; 14/04, ligne 1096.
 
 ### 9. La fête du 15 août
@@ -101,7 +101,7 @@ Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.tx
 - **Avant** (ligne 1305) :
   > Le second dogme est l'Assomption. Il dit qu'au terme de sa vie terrestre, Marie a été élevée corps et âme à la gloire du ciel. Ce que tous les sauvés attendent pour le dernier jour, la résurrection du corps, Dieu l'a donné d'avance à la mère de son Fils.
 - **Après** (ligne 1305) :
-  > Le second dogme est l'Assomption. Il dit qu'au terme de sa vie terrestre, Marie a été élevée corps et âme à la gloire du ciel. Ce que tous les sauvés attendent pour le dernier jour, la résurrection du corps, Dieu l'a donné d'avance à la mère de son Fils. On le fêtait déjà le 15 août, des siècles avant que le pape ne le définisse.
+  > Le second dogme est l'Assomption. Il dit qu'au terme de sa vie terrestre, Marie a été élevée corps et âme à la gloire du ciel. Ce que tous les sauvés attendent pour le dernier jour, la résurrection du corps, Dieu l'a donné d'avance à la mère de son Fils. C'est l'Assomption que l'on fête le 15 août, et on la fêtait déjà des siècles avant que le pape ne la définisse.
 - **Source** : cours 02/07, ligne 522 ; 03/04, ligne 661.
 
 ### 10. La lettre de Rome à Corinthe
@@ -111,7 +111,7 @@ Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.tx
 - **Avant** (ligne 1570) :
   > Vers 96, à Corinthe, des fidèles renvoient leurs presbytres, parce qu'ils en préfèrent d'autres. L'Église de Rome leur écrit. Elle rappelle que les Apôtres avaient établi des ministres, et qu'ils avaient réglé ce qui arriverait ensuite : à leur mort, d'autres hommes éprouvés leur succéderaient. Une communauté ne fabrique donc pas elle-même ses pasteurs. Le ministère se reçoit de quelqu'un qui l'a reçu.
 - **Après** (ligne 1570) :
-  > Vers 96, à Corinthe, des fidèles renvoient leurs presbytres, parce qu'ils en préfèrent d'autres. L'Église de Rome leur écrit une lettre, celle de Clément, que l'on lisait encore à Corinthe vers 170. Elle rappelle que les Apôtres avaient établi des ministres, et qu'ils avaient réglé ce qui arriverait ensuite : à leur mort, d'autres hommes éprouvés leur succéderaient. Une communauté ne fabrique donc pas elle-même ses pasteurs. Le ministère se reçoit de quelqu'un qui l'a reçu.
+  > Vers 96, à Corinthe, des fidèles renvoient leurs presbytres, parce qu'ils en préfèrent d'autres. L'Église de Rome leur écrit : c'est la lettre de Clément, que l'on lisait encore à Corinthe vers 170. Elle rappelle que les Apôtres avaient établi des ministres, et qu'ils avaient réglé ce qui arriverait ensuite : à leur mort, d'autres hommes éprouvés leur succéderaient. Une communauté ne fabrique donc pas elle-même ses pasteurs. Le ministère se reçoit de quelqu'un qui l'a reçu.
 - **Source** : cours 11/04, lignes 141 et 670 ; 105/06, ligne 325. Aucun cours ne dit si les presbytres furent rétablis : le texte ne le dit donc pas.
 
 ### 11. L'homme de l'iniquité
@@ -124,6 +124,16 @@ Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.tx
   > Proposez-lui de lire la seconde lettre aux mêmes chrétiens. Une rumeur les avait affolés : le jour du Seigneur, disait-on, était déjà là. Paul leur écrit au sujet {2 Thessaloniciens 2:1|de la Venue de notre Seigneur Jésus Christ et de notre rassemblement auprès de lui}. Il nomme les deux ensemble, et il ne connaît qu'une Venue. Puis il dit ce qui doit la précéder : {2 Thessaloniciens 2:3|il faut d'abord que vienne l'apostasie et que se révèle l'homme de l'iniquité}. L'apostasie est l'abandon de la foi, et l'homme de l'iniquité, un adversaire qui se fera passer pour Dieu, et que le Christ anéantira par sa Venue. Le rassemblement des croyants ne vient donc pas avant l'épreuve. Votre collègue répondra peut-être que Paul parle de deux événements distincts. Demandez-lui de vous montrer, dans la lettre, où il les sépare.
 - **Source** : 2 Thessaloniciens 2:8.
 
+### 12. La réponse des évêques à Pie XII (ajouté à la relecture)
+- **Où** : leçon 8 (« Une autorité au service de la Parole »).
+- **Ce que le lecteur attend** : le pape interroge les évêques du monde entier : qu'ont-ils répondu ? La réponse porte l'argument, puisque le pape « écoute la foi de tout le peuple chrétien ».
+- **Gêne** : légère.
+- **Avant** (ligne 550) :
+  > L'objection est juste sur un point : aucun tribunal humain n'est au-dessus du Magistère pour le juger. Mais il n'est pas libre de dire ce qu'il veut, car il est tenu de tous côtés. Il ne peut contredire ni l'Écriture ni la Tradition. Il ne peut défaire aucune de ses définitions passées : ce qu'un concile a défini il y a quinze siècles lie encore le pape d'aujourd'hui. Il ne peut pas annoncer une doctrine nouvelle, car Dieu a tout dit dans le Christ. Et il écoute la foi de tout le peuple chrétien. En 1950, avant de définir que Marie, au terme de sa vie, a été élevée corps et âme à la gloire du ciel, le pape Pie XII demanda aux évêques du monde entier ce que croyaient leurs Églises.
+- **Après** (ligne 550) :
+  > L'objection est juste sur un point : aucun tribunal humain n'est au-dessus du Magistère pour le juger. Mais il n'est pas libre de dire ce qu'il veut, car il est tenu de tous côtés. Il ne peut contredire ni l'Écriture ni la Tradition. Il ne peut défaire aucune de ses définitions passées : ce qu'un concile a défini il y a quinze siècles lie encore le pape d'aujourd'hui. Il ne peut pas annoncer une doctrine nouvelle, car Dieu a tout dit dans le Christ. Et il écoute la foi de tout le peuple chrétien. En 1950, avant de définir que Marie, au terme de sa vie, a été élevée corps et âme à la gloire du ciel, le pape Pie XII demanda aux évêques du monde entier ce que croyaient leurs Églises ; la réponse fut presque unanime.
+- **Source** : cours 02/07, lignes 522 à 546 (réponse presque unanime) ; 03/04, ligne 661 ; 56/04, ligne 507.
+
 ## Fils légers, laissés
 - **Leçon 26, les « sept années de malheurs »** : on peut se demander d'où vient ce chiffre. Les cours l'attribuent à la doctrine de Darby sans en donner l'origine ; le texte s'arrête où ils s'arrêtent.
 - **Leçon 13, Pierre repris par Paul à Antioche** : la lettre aux Galates ne dit pas ce que Pierre a répondu, et la leçon n'en a pas besoin.
@@ -132,3 +142,16 @@ Trois réels et huit légers, tous réparés. Sources : les cours (`cours/*/*.tx
 
 ## À décider par Emmanuel
 Rien.
+
+## Relecture
+Initiation relue en entier, chaque ajout contrôlé dans sa source. Les « après » ci-dessus donnent le texte d'aujourd'hui.
+- **Fil 1, Luther après Worms** : la suite passait après « Sa conscience est liée par la Parole de Dieu » et affaiblissait cette fin. Elle ouvre maintenant le paragraphe suivant, plus courte. Leçon 18, le rappel est raccourci.
+- **Fil 2, l'enfant à baptiser** : phrase allégée ; elle annonce les raisons, données leçon 22.
+- **Fil 3, le péché contre l'Esprit** : « refuse délibérément », comme le dit le cours (106/05). Sans ce mot, tout pécheur pouvait se croire visé.
+- **Fil 8, les dix commandements** : phrase raccourcie ; saint Augustin passe devant, car il fait les deux choses, réunir et partager.
+- **Fil 9, le 15 août** : l'ajout disait depuis quand on fêtait l'Assomption, sans dire clairement que c'est elle que l'on fête ce jour-là.
+- **Fil 10, la lettre à Corinthe** : phrase plus directe.
+- **Fil 12, ajouté** : la réponse des évêques à Pie XII, en quelques mots.
+- **Fils 4, 5, 6, 7 et 11** : exacts et utiles, gardés tels quels.
+- **Accord** : exercices, corrigés, essentiels et mots clés disent la même chose que le texte réparé ; rien à changer.
+- **Aucune décision à prendre.**
