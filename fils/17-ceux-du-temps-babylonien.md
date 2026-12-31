@@ -23,7 +23,7 @@ Un réel, trois légers, tous réparés. Sources : cours 17 (`cours/17/*.txt`) e
 - **Avant** (ligne 400) :
   > Jérusalem gardait un autre souvenir. En 701, l'armée assyrienne était arrivée devant ses murs. L'envoyé du roi avait crié aux défenseurs, dans leur propre langue, que leur Dieu ne les sauverait pas plus que les dieux des autres. La ville avait échappé au pire, mais elle payait tribut depuis, et des générations avaient grandi dans cette peur.
 - **Après** (ligne 400) :
-  > Jérusalem gardait un autre souvenir. En 701, l'armée assyrienne était arrivée devant ses murs. L'envoyé du roi avait crié aux défenseurs, dans leur propre langue, que leur Dieu ne les sauverait pas plus que les dieux des autres. L'armée était pourtant repartie sans prendre la ville. Mais Juda payait tribut depuis, et des générations avaient grandi dans cette peur.
+  > Jérusalem gardait un autre souvenir. En 701, l'armée assyrienne était arrivée devant ses murs. L'envoyé du roi avait crié aux défenseurs, dans leur propre langue, que leur Dieu ne les sauverait pas plus que les dieux des autres. L'armée était repartie sans prendre la ville, mais Juda payait tribut depuis, et des générations avaient grandi dans cette peur.
 - **Source** : 2 Rois 18:14-16 et 19:32-36 ; cours 17/15, lignes 109 et 115 ; cours 17/02, ligne 1397.
 
 ### 3. « L'aîné servira le cadet »
@@ -43,7 +43,7 @@ Un réel, trois légers, tous réparés. Sources : cours 17 (`cours/17/*.txt`) e
 - **Avant** (ligne 987) :
   > Que s'est-il passé ensuite ? Le royaume d'Édom disparut vers le milieu du VIe siècle. Mais ses habitants ne furent pas exterminés. Leurs descendants, les Iduméens, vécurent au sud de Jérusalem, et l'on en trouve encore au temps de Jésus. Le roi Hérode était de famille iduméenne. Et quand saint Marc énumère les régions d'où l'on accourait pour écouter Jésus, il écrit : {Marc 3:8|de Jérusalem, de l'Idumée, d'au-delà du Jourdain}. Des enfants d'Ésaü étaient dans la foule.
 - **Après** (ligne 987) :
-  > Que s'est-il passé ensuite ? Un roi de Babylone fit campagne dans les montagnes d'Édom, et le royaume disparut vers le milieu du VIe siècle. Mais ses habitants ne furent pas exterminés. Leurs descendants, les Iduméens, vécurent au sud de Jérusalem, et l'on en trouve encore au temps de Jésus. Le roi Hérode était de famille iduméenne. Et quand saint Marc énumère les régions d'où l'on accourait pour écouter Jésus, il écrit : {Marc 3:8|de Jérusalem, de l'Idumée, d'au-delà du Jourdain}. Des enfants d'Ésaü étaient dans la foule.
+  > Que s'est-il passé ensuite ? Un roi de Babylone mena son armée dans les montagnes d'Édom, et le royaume disparut vers le milieu du VIe siècle. Mais ses habitants ne furent pas exterminés. Leurs descendants, les Iduméens, vécurent au sud de Jérusalem, et l'on en trouve encore au temps de Jésus. Le roi Hérode était de famille iduméenne. Et quand saint Marc énumère les régions d'où l'on accourait pour écouter Jésus, il écrit : {Marc 3:8|de Jérusalem, de l'Idumée, d'au-delà du Jourdain}. Des enfants d'Ésaü étaient dans la foule.
 - **Source** : cours 17/17, ligne 230 (vers 552, le roi babylonien Nabonide fait campagne en Édom ; le royaume disparaît peu après) et ligne 273. Le cours ne dit pas que la campagne l'a détruit : le texte ne le dit pas non plus.
 
 ## Fils légers, laissés
@@ -52,3 +52,12 @@ Un réel, trois légers, tous réparés. Sources : cours 17 (`cours/17/*.txt`) e
 - Leçon 13 : le frère aîné de la parabole entre-t-il à la fête ? L'exemple a rempli son rôle, et l'Évangile lui-même s'arrête là.
 
 Aucune décision à demander à Emmanuel.
+
+## Relecture
+Initiation relue en entier, sources ouvertes (cours 17/02, 03, 15 et 17 ; 2 Rois 18-19, 2 Chroniques 36, Genèse 25:23, Romains 9:10-13). Les quatre réparations sont exactes et gardées ; deux sont retouchées, et les « après » ci-dessus sont à jour.
+- **Fil 2 (leçon 6)** : « pourtant » suivi de « Mais » faisait deux oppositions de suite. Une seule phrase : « L'armée était repartie sans prendre la ville, mais Juda payait tribut depuis, et des générations avaient grandi dans cette peur. »
+- **Fil 4 (leçon 14)** : « fit campagne » pouvait arrêter un lecteur débutant. « Un roi de Babylone mena son armée dans les montagnes d'Édom, et le royaume disparut vers le milieu du VIe siècle. » Le lien de cause n'est toujours pas affirmé, comme dans le cours.
+- **Fil 1 (leçon 11)** : gardé tel quel ; de 587 à 539, il y a bien moins de cinquante ans. La suite répond aussi à « quand la chose arrivera » (leçon 8).
+- **Fil 3 (leçon 14)** : gardé tel quel ; c'est ce que dit Romains 9:11-12.
+- **Fils oubliés** : aucun fil réel. Les trois fils légers laissés le restent, pour les raisons dites.
+- **Accord** : exercices, corrigés, essentiel et mots clés disent la même chose que le texte ; rien à changer. Contrôle et assemblage passés.
