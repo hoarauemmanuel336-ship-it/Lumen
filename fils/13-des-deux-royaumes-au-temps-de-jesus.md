@@ -190,3 +190,14 @@ Lecture entière, puis contrôle de chaque ajout dans la Chérubin et le cours 1
 - **15, la Samaritaine** : la venue des gens de la ville passe avant, et le paragraphe finit sur l'inconnue « qui les a conduits à lui » (Jean 4:39-42).
 
 Exercices, corrigés, essentiel et mots clés s'accordent avec le texte. Aucune décision à prendre.
+
+## Humaniser
+Changements passés par la skill ; 4 phrases ou passages retouchés.
+- **Avant** : « Depuis, dans le royaume du nord, plusieurs familles »
+  **Après** : « Après lui, dans le royaume du nord, plusieurs familles »
+- **Avant** : « et Osée la reprend. C'est ce qu'il fait lui-même avec Israël. Il menace »
+  **Après** : « et Osée la reprend. Dieu fait de même avec Israël. Il menace »
+- **Avant** : « À la fin de son livre, Ézéchiel verra la gloire revenir dans un Temple nouveau. En attendant, les exilés ont perdu leur sanctuaire, et Dieu lui-même en tient lieu, là où ils sont. »
+  **Après** : « Les exilés ont perdu le leur, et Dieu lui-même en tient lieu, là où ils sont, en attendant le Temple nouveau où Ézéchiel, à la fin de son livre, verra la gloire revenir. »
+- **Avant** : « Judas voulait encore un pays libre, et il continua de se battre. Il mourut au combat, en 160. »
+  **Après** : « Judas voulait encore un pays libre. Il continua de se battre et mourut au combat, en 160. »

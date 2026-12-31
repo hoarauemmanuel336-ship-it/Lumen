@@ -76,3 +76,8 @@ Les sept réparations tiennent et chaque fait a été retrouvé dans sa source (
 - Fils 1, 2, 4 et 6 : inchangés. Aucun autre fil réel trouvé ; exercices, corrigés, essentiels et mots clés s'accordent avec le texte.
 
 Décision d'Emmanuel : aucune.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « son monastère est devenu le premier foyer de cette prière. »
+  **Après** : « son monastère est devenu le premier foyer de la prière au Cœur de Jésus. »

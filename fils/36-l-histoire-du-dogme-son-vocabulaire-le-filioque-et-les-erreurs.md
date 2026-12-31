@@ -101,3 +101,44 @@ Les sept réparations répondent à une attente du lecteur et restent ; chaque f
 Inchangées : Constance (leçon 6), l'aide de l'Occident (leçon 15), « Permettre deux langages ne suffisait pas » (leçon 8).
 
 Initiation relue en entier sur ses annonces et ses questions : aucun autre fil réel. Les fils légers laissés le restent. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+Texte entier passé par la skill ; 19 passages retouchés.
+- **Avant** : « Regardons la croix. Juste avant de mourir, Jésus s'écrie : »
+  **Après** : « Or, juste avant de mourir, Jésus s'écrie : »
+- **Avant** : « Reste ce qui rendait Sabellius convaincant. L'Ancien Testament, »
+  **Après** : « Sabellius pouvait pourtant convaincre. L'Ancien Testament, »
+- **Avant** : « l'ambassadeur le plus noble de sa cour ; lui-même est resté au palais. »
+  **Après** : « l'ambassadeur le plus noble de sa cour sans quitter lui-même son palais. »
+- **Avant** : « Quatre réponses se dégagent. Allons de la plus éloignée de Nicée à la plus proche. »
+  **Après** : « Quatre réponses se dégagent, de la plus éloignée de Nicée à la plus proche. »
+- **Avant** : « Reste le dilemme : deux Pères, ou deux Fils. Saint Grégoire de Nazianze lui répond en 380, dans un discours prononcé à Constantinople. »
+  **Après** : « Au dilemme, deux Pères ou deux Fils, saint Grégoire de Nazianze répond en 380, dans un discours prononcé à Constantinople. »
+- **Avant** : « Les autres reprennent le Symbole de Nicée et développent la fin. »
+  **Après** : « Les évêques restés à Constantinople reprennent le Symbole de Nicée et développent la fin. »
+- **Avant** : « Le Fils n'est pas un moment de l'histoire de Dieu. »
+  **Après** : « Le Fils demeure pour toujours. »
+- **Avant** : « Un mot fait du chemin. Le masque a donné le rôle que l'on joue : »
+  **Après** : « Du masque, le mot est passé au rôle que l'on joue : »
+- **Avant** : « Reste l'argument de Roscelin : si le Père et le Fils sont une seule réalité, comment »
+  **Après** : « Roscelin, lui, objectait : si le Père et le Fils sont une seule réalité, comment »
+- **Avant** : « Mille ans après Augustin, un concile réuni à Florence, en Italie, rassemble tout cela en une page. C'est en 1442. Les coptes, »
+  **Après** : « Mille ans après Augustin, en 1442, un concile réuni à Florence, en Italie, rassemble tout cela en une page. Les coptes, »
+- **Avant** : « « semblable » semblait plus simple que « de même substance » »
+  **Après** : « « semblable » paraissait plus simple que « de même substance » »
+- **Avant** : « Passons en Espagne. Un peuple germanique, les Wisigoths, la gouverne. Il a reçu »
+  **Après** : « L'Espagne est alors gouvernée par un peuple germanique, les Wisigoths. Il a reçu »
+- **Avant** : « qui envoie des délégués au pape Léon III pour qu'il approuve l'usage des Francs. C'est en 810. »
+  **Après** : « qui envoie en 810 des délégués au pape Léon III pour qu'il approuve l'usage des Francs. »
+- **Avant** : « Pourquoi cette querelle est-elle si difficile à démêler ? Parce que l'on y répond à trois questions à la fois. »
+  **Après** : « Cette querelle est difficile à démêler, parce que l'on y répond à trois questions à la fois. »
+- **Avant** : « Voici comment l'entendre. »
+  **Après** : « (retiré) »
+- **Avant** : « Il y a l'égalité du Fils, pour laquelle l'Espagne avait lutté. Il y a le lien de l'Esprit avec le Fils, que l'Écriture montre sans cesse. Et il y a un raisonnement que saint Anselme »
+  **Après** : « Il tient à l'égalité du Fils, pour laquelle l'Espagne avait lutté, et au lien de l'Esprit avec le Fils, que l'Écriture montre sans cesse. Il s'appuie aussi sur un raisonnement que saint Anselme »
+- **Avant** : « Il part d'une règle : en Dieu, tout est un, »
+  **Après** : « Ce raisonnement part d'une règle : en Dieu, tout est un, »
+- **Avant** : « Est-ce la même chose ici ? En partie, et en partie seulement. »
+  **Après** : « Est-ce la même chose ici ? En partie seulement. »
+- **Avant** : « Marc, évêque d'Éphèse. Sa raison mérite attention. Les Pères grecs »
+  **Après** : « Marc, évêque d'Éphèse. Les Pères grecs »

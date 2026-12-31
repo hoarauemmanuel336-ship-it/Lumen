@@ -118,3 +118,10 @@ Les quatorze réparations ont été contrôlées dans la Chérubin et les cours 
 - **Les mille ans (leçon 21)** : placée à la fin, la phrase sur Augustin séparait les doutes de l'Orient de leur conclusion (« Chaque moitié de l'Église garde ainsi un livre dont l'autre se méfie »). Elle suit maintenant l'attente que l'Église a écartée.
 
 Aucune décision à prendre.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases ou passages retouchés.
+- **Avant** : « Il n'épousera Rachel qu'en promettant sept nouvelles années de travail. Celui qui avait trompé son père sur l'aîné et le cadet vient d'être trompé sur l'aînée et la cadette. »
+  **Après** : « Celui qui avait trompé son père sur l'aîné et le cadet vient d'être trompé sur l'aînée et la cadette, et il n'épousera Rachel qu'en promettant sept nouvelles années de travail. »
+- **Avant** : « l'achève peu à peu, au fil des siècles suivants. »
+  **Après** : « l'achève au fil des siècles suivants. »

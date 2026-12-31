@@ -116,3 +116,6 @@ Les sept réparations répondent à un vrai manque et restent. Versets et cours 
 - **La pièce de César (leçon 19)** : l'incise séparait l'alliance des deux groupes de leurs noms. Le rappel de la Galilée suit, en une phrase.
 - **Fil oublié (leçon 14)** : la moitié de la question d'ouverture restait sans réponse (point 8).
 - Lazare, les cinq pains et la mort en croix : inchangés. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.

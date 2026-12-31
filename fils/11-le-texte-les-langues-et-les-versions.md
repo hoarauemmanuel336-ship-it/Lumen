@@ -112,3 +112,6 @@ Initiation relue en entier, chaque ajout contrôlé dans la Chérubin et dans le
 - **Leçon 21, l'Éthiopien** : épilogue retiré (« Philippe part de la page d'Isaïe pour lui annoncer Jésus, et l'homme se fait baptiser en chemin. »). L'exemple avait rempli son rôle, et le paragraphe finit de nouveau sur « Il invite Philippe à monter près de lui. »
 - **Leçon 18, les Goths** : fil oublié, réparé (n° 6).
 - Les autres réparations tiennent et restent telles quelles. Les exercices, l'essentiel et les mots clés s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.

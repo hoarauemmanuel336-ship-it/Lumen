@@ -65,3 +65,8 @@ Les quatre réparations tiennent, chaque fait relu dans la Chérubin et dans le 
 - **Fil 3, le lépreux** : gardé. Source : Marc 1:44-45 ; cours 47/10, ligne 479.
 
 L'initiation entière a été relue en suivant ses annonces et ses questions d'ouverture : aucun autre fil réel. Les fils légers laissés plus haut le restent. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Jésus demande souvent à ceux qu'il a guéris de n'en parler à personne, comme au lépreux qu'il avait touché, et cela étonne. »
+  **Après** : « Jésus demande souvent à ceux qu'il a guéris, comme au lépreux qu'il avait touché, de n'en parler à personne, et cela étonne. »

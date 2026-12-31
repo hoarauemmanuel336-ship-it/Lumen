@@ -82,3 +82,6 @@ Les cinq réparations sont gardées, quatre sont resserrées ou reprises ; les �
 Annonces et questions des dix-sept leçons et du bilan suivies de nouveau : aucun autre fil réel. Les quatre fils légers laissés le restent, pour les mêmes raisons. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte.
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Changements passés par la skill ; 0 phrase retouchée.
