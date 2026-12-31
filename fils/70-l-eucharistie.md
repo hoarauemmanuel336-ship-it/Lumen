@@ -1,6 +1,6 @@
 # 70 · L'eucharistie : les fils laissés ouverts
 
-Trois réels et quatre légers, tous réparés. Les lignes sont celles de `70-l-eucharistie.source.html`. Sources : cours 70 (`cours/70/*.txt`) et la Chérubin.
+Trois réels et trois légers réparés ; un quatrième léger, réparé d'abord, a été rendu à son texte d'origine à la relecture. Les lignes sont celles de `70-l-eucharistie.source.html`. Sources : cours 70 (`cours/70/*.txt`) et la Chérubin.
 
 ## Fils réels
 
@@ -21,17 +21,21 @@ Trois réels et quatre légers, tous réparés. Les lignes sont celles de `70-l-
 - **Avant** (ligne 476) :
   > Quand vient son tour, Pierre se fâche : {Jean 13:8|Non, jamais tu ne me laveras les pieds !} Jésus répond : {Jean 13:8|Si je ne te lave pas, tu n'auras pas de part avec moi.} On comprend Pierre. Il est gênant de voir à ses pieds quelqu'un que l'on admire. Mais on ne peut pas avoir part à la vie de Jésus sans accepter d'abord qu'il s'abaisse pour nous. Celui qui communie l'accepte aussi : il tend la main et reçoit ce qu'il ne peut pas se donner.
 - **Après** (ligne 476) :
-  > Quand vient son tour, Pierre se fâche : {Jean 13:8|Non, jamais tu ne me laveras les pieds !} Jésus répond : {Jean 13:8|Si je ne te lave pas, tu n'auras pas de part avec moi.} Alors Pierre accepte. On comprend qu'il ait d'abord refusé. Il est gênant de voir à ses pieds quelqu'un que l'on admire. Mais on ne peut pas avoir part à la vie de Jésus sans accepter d'abord qu'il s'abaisse pour nous. Celui qui communie l'accepte aussi : il tend la main et reçoit ce qu'il ne peut pas se donner.
+  > Quand vient son tour, Pierre se fâche : {Jean 13:8|Non, jamais tu ne me laveras les pieds !} Jésus répond : {Jean 13:8|Si je ne te lave pas, tu n'auras pas de part avec moi.} Alors Pierre se laisse faire. On comprend son refus. Il est gênant de voir à ses pieds quelqu'un que l'on admire. Mais on ne peut pas avoir part à la vie de Jésus sans accepter d'abord qu'il s'abaisse pour nous. Celui qui communie l'accepte aussi : il tend la main et reçoit ce qu'il ne peut pas se donner.
 - **Source** : Jean 13:9-10 ; cours 70/03, ligne 1090.
 
 ### 3. Calvin, qui pense réconcilier Luther et Zwingli
 - **Où** : leçon 14, « Celui qui cherche un chemin entre les deux ».
 - **Ce que le lecteur attend** : si sa tentative a réussi. Le texte passait aussitôt à ce que les trois hommes ont en commun.
 - **Gêne** : réelle.
-- **Avant** (ligne 1073) :
+- **Avant** (lignes 1072-1073) :
+  > Douze ans plus tard, un Français réfugié à Genève, Jean Calvin, pense pouvoir les réconcilier. Il donne raison à Zwingli sur le lieu : le corps du Christ est au ciel, et il y reste. Mais il trouve triste une table où il n'y aurait qu'un souvenir. Dieu ne donne pas de signes vides. Quand le croyant reçoit le pain, l'Esprit Saint élève son cœur jusqu'au Christ et l'unit vraiment à lui. Celui qui ne croit pas, au contraire, ne reçoit que du pain.
+  >
   > Ces trois hommes s'accordent pour refuser deux choses : que la messe soit un sacrifice, et que le pain soit changé. Sur la présence du Christ, ils donnent trois réponses bien différentes.
-- **Après** (ligne 1073) :
-  > La réconciliation ne se fera qu'à moitié : en 1549, Calvin signe un accord avec le successeur de Zwingli à Zurich, mais les luthériens n'en veulent pas. Luther, Zwingli et Calvin s'accordent pour refuser deux choses : que la messe soit un sacrifice, et que le pain soit changé. Sur la présence du Christ, ils donnent trois réponses bien différentes.
+- **Après** (lignes 1072-1073) :
+  > Douze ans plus tard, un Français réfugié à Genève, Jean Calvin, pense pouvoir les réconcilier. Il donne raison à Zwingli sur le lieu : le corps du Christ est au ciel, et il y reste. Mais il trouve triste une table où il n'y aurait qu'un souvenir. Dieu ne donne pas de signes vides. Quand le croyant reçoit le pain, l'Esprit Saint élève son cœur jusqu'au Christ et l'unit vraiment à lui. Celui qui ne croit pas, au contraire, ne reçoit que du pain. En 1549, Calvin signe un accord avec le successeur de Zwingli à Zurich, mais les luthériens n'en veulent pas.
+  >
+  > Ces trois hommes s'accordent pour refuser deux choses : que la messe soit un sacrifice, et que le pain soit changé. Sur la présence du Christ, ils donnent trois réponses bien différentes.
 - **Source** : cours 70/10, lignes 722 et 742 (Consensus de Zurich, 1549 ; « les luthériens y voient une confirmation de la rupture »).
 
 ## Fils légers réparés
@@ -66,16 +70,6 @@ Trois réels et quatre légers, tous réparés. Les lignes sont celles de `70-l-
   > Ignace, l'évêque d'Antioche que l'on emmène à Rome, où il mourra livré aux bêtes, passe par leur ville. Il écrit ensuite à la communauté pour la mettre en garde. Ces gens s'abstiennent de l'eucharistie, dit-il, parce qu'ils ne confessent pas qu'elle « est la chair de notre Sauveur Jésus-Christ, qui a souffert pour nos péchés ».
 - **Source** : cours 70/05, lignes 131 et 171, et 70/07, ligne 1144 (« évêque martyr mort à Rome vers 110 »).
 
-### 7. Le tabernacle vide du Vendredi saint
-- **Où** : leçon 18, « Un vieillard qui attend la mort ».
-- **Ce que le lecteur attend** : jusqu'à quand le tabernacle reste vide.
-- **Gêne** : légère.
-- **Avant** (ligne 1388) :
-  > Pendant mille ans, on l'a gardée ainsi, avec respect et sans cérémonie. Puis on a pris mieux conscience de ce que cela signifiait. Puisque le Christ est là, on peut venir le prier. L'adoration n'est pas la première raison du tabernacle, mais elle en découle. Une lampe, toujours allumée, signale sa présence. Le Vendredi saint, jour où l'Église fait mémoire de la mort du Seigneur, cette lampe est éteinte, et la petite porte reste ouverte sur un tabernacle vide. Celui qui entre voit d'un coup d'œil que le Christ n'y est plus.
-- **Après** (ligne 1388) :
-  > Pendant mille ans, on l'a gardée ainsi, avec respect et sans cérémonie. Puis on a pris mieux conscience de ce que cela signifiait. Puisque le Christ est là, on peut venir le prier. L'adoration n'est pas la première raison du tabernacle, mais elle en découle. Une lampe, toujours allumée, signale sa présence. Le Vendredi saint, jour où l'Église fait mémoire de la mort du Seigneur, cette lampe est éteinte, et la petite porte reste ouverte sur un tabernacle vide, jusqu'à la nuit de Pâques. Celui qui entre voit d'un coup d'œil que le Christ n'y est plus.
-- **Source** : cours 70/08, lignes 155 et 190 (« À la Vigile pascale, l'eucharistie consacrée retrouve le tabernacle, et la lampe se rallume »).
-
 ## Fils légers laissés
 
 - Leçon 9, Simon le magicien, qui offre de l'argent aux Apôtres : il n'est là que pour expliquer le mot « simonie », et la phrase suivante dit que vendre une chose sainte est interdit. Un épilogue n'apporterait rien.
@@ -83,6 +77,18 @@ Trois réels et quatre légers, tous réparés. Les lignes sont celles de `70-l-
 - Leçon 5, les disciples qui s'enfuient tous : la leçon 6 leur confie la charge de refaire la Cène, et la leçon 18 montre Jésus ressuscité au milieu d'eux. La phrase qui ferme la scène (« des hommes qu'il savait faibles ») reste la dernière.
 - Leçon 14, l'empereur qui menace les protestants : il explique seulement pourquoi le prince réunit les réformateurs à Marbourg, et l'échec de la rencontre est dit.
 
+- Leçon 18, le tabernacle vide du Vendredi saint : la phrase dit elle-même que cela vaut pour ce jour-là. L'ajout « jusqu'à la nuit de Pâques » a été retiré à la relecture.
+
 ## À décider
 
 Rien.
+
+## Relecture
+
+Initiation relue en entier, chaque ajout contrôlé dans sa source ouverte (cours 70, Chérubin ; pour la mort d'Ignace livré aux bêtes, aussi le cours 23).
+
+- **Calvin** (leçon 14) : la suite passe à la fin du paragraphe qui raconte sa tentative. Placée en tête du suivant, elle chassait « Ces trois hommes », qui introduit le tableau ; cette phrase est rendue. « La réconciliation ne se fera qu'à moitié » est retiré : la fin de la partie précédente dit déjà que le protestantisme restera divisé, et l'accord de 1549 avec le refus des luthériens suffit.
+- **Pierre** (leçon 6) : « Alors Pierre se laisse faire. On comprend son refus. » remplace une tournure qui faisait revenir « accepter » trois fois et « d'abord » deux fois en quelques lignes. Le corrigé (« Pierre refuse, puis accepte ») reste d'accord.
+- **Vendredi saint** (leçon 18) : ajout retiré. Le lecteur s'en passait, et il affaiblissait « un tabernacle vide ».
+- **Gardés tels quels** : Élie (1 Rois 19:9-15), la Divine Liturgie (cours 70/01), Monique mourante (cours 70/04), Ignace.
+- **Fils oubliés** : aucun trouvé. Exercices, corrigés, essentiels et mots clés s'accordent avec le texte réparé.
