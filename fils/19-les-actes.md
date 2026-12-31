@@ -114,3 +114,71 @@ Les neuf fils tiennent, chaque ajout a été contrôlé dans sa source (Chérubi
 - **Les loups** (fil 8) : « gens » revenait deux fois dans le paragraphe et la phrase était lourde. Avant : « montre cette Église aux prises avec des gens qui enseignent une fausse doctrine. » Après : « montre, à Éphèse, des hommes qui enseignent une fausse doctrine. » Le cours le dit : ce que Paul annonçait à Milet, « la première lettre à Timothée le montre arrivé » (`cours/19/12.txt`, ligne 231).
 
 Rien ne demande une décision d'Emmanuel.
+
+## Humaniser
+Texte entier passé ; 31 retouches.
+
+Sur le sens, une seule à signaler : « reçu des mêmes mains » (leçon 6, Samaritains) est parti avec la chute qui répétait, car les croyants juifs avaient reçu l'Esprit à la Pentecôte sans que personne leur impose les mains, comme le dit l'encadré qui suit.
+
+- **Avant** : Un mot du psaume mérite qu'on s'y arrête. La « charge » de Judas se dit en grec
+  **Après** : La « charge » dont parle le psaume se dit en grec
+- **Avant** : Jésus avait promis une force pour témoigner ; la voici.
+  **Après** : (phrase retirée)
+- **Avant** : Un lecteur attentif s'étonnera peut-être. Jésus avait demandé de baptiser
+  **Après** : Jésus avait pourtant demandé de baptiser
+- **Avant** : Ce geste avait pour eux un poids particulier. Le soir de Pâques, dans un village appelé Emmaüs,
+  **Après** : Ce geste leur rappelait aussi le soir de Pâques. Dans un village appelé Emmaüs,
+- **Avant** : Ils n'appellent pas à renverser le Sanhédrin et ne nient pas son autorité. Ils se laissent conduire devant lui, et ils acceptent la prison et les coups.
+  **Après** : Ils n'appellent pas à renverser le Sanhédrin, ne nient pas son autorité, se laissent conduire devant lui et acceptent la prison et les coups.
+- **Avant** : L'affaire est sérieuse, car une veuve
+  **Après** : L'affaire est grave, car une veuve
+- **Avant** : que tous ses juges connaissent par cœur, et c'est le plus long discours du livre. Elle va lui servir de réponse.
+  **Après** : que tous ses juges connaissent par cœur, et c'est avec elle qu'il va répondre, dans le plus long discours du livre.
+- **Avant** : Mais lisez la suite : {Actes des Apôtres 8:4|
+  **Après** : Luc ajoute pourtant : {Actes des Apôtres 8:4|
+- **Avant** : Luc ne dit pas que la violence soit bonne. Il montre que Dieu ne l'a pas laissée avoir le dernier mot.
+  **Après** : La violence reste un mal, mais Luc montre que Dieu ne l'a pas laissée avoir le dernier mot.
+- **Avant** : celle qui repose sur les Douze. Le même Esprit, reçu des mêmes mains, fait des deux un seul peuple.
+  **Après** : celle qui repose sur les Douze, et les deux ne font plus qu'un seul peuple.
+- **Avant** : Sa réponse dit une chose que l'Église n'a cessé de rappeler : l'Écriture
+  **Après** : L'Église n'a cessé de le rappeler : l'Écriture
+- **Avant** : Il faut entendre ces mots dans la bouche d'un homme qui a déjà été empêché. À Jérusalem, la Loi
+  **Après** : Celui qui parle a déjà été empêché : à Jérusalem, la Loi
+- **Avant** : Il y a plus. Dieu lui confie une tâche,
+  **Après** : Dieu lui confie aussi une tâche,
+- **Avant** : Ce qui séparait les aliments séparait les personnes.
+  **Après** : (phrase retirée)
+- **Avant** : ces détails ont l'air de rien. Un lecteur juif y entendait autre chose.
+  **Après** : un lecteur juif reconnaissait ces détails.
+- **Avant** : On les a appelés par là. Les disciples ont gardé le nom.
+  **Après** : On les a donc appelés ainsi, et ils ont gardé le nom.
+- **Avant** : Cette Église montre très vite ce qu'elle a compris. Un prophète annonce une famine.
+  **Après** : Bientôt, un prophète annonce une famine.
+- **Avant** : ni les uns ni les autres. Tous reçoivent.
+  **Après** : ni les uns ni les autres : tous reçoivent.
+- **Avant** : Ils ont laissé la discussion aller jusqu'au bout. Ils ont écouté des témoins raconter ce que Dieu faisait déjà. Ils ont relu l'Écriture. Puis ils ont tranché,
+  **Après** : Ils ont laissé la discussion aller jusqu'au bout et écouté des témoins raconter ce que Dieu faisait déjà. Ils ont relu l'Écriture, puis ils ont tranché,
+- **Avant** : une douzaine de disciples, à qui il manque quelque chose. Ils n'ont jamais entendu
+  **Après** : une douzaine de disciples qui n'ont jamais entendu
+- **Avant** : L'Évangile change des cœurs, et des cœurs changés dérangent ceux
+  **Après** : En changeant les cœurs, l'Évangile dérange ceux
+- **Avant** : Et il a coûté cher, le sang du Christ.
+  **Après** : Et il a coûté cher : le sang du Christ.
+- **Avant** : Elle est fausse aussi. Ils l'avaient vu
+  **Après** : Et elle est fausse : ils l'avaient vu
+- **Avant** : Il sait maintenant qu'il y arrivera. Il ne sait pas encore par quel chemin.
+  **Après** : Il sait maintenant qu'il y arrivera, sans savoir encore par quel chemin.
+- **Avant** : Pour ces pages, il s'est informé auprès de ceux qui y étaient.
+  **Après** : Pour ces pages, il s'en remet à ceux qui y étaient.
+- **Avant** : Résumer n'est pas inventer. Il existe un moyen de le vérifier. Paul a écrit lui-même, une
+  **Après** : Résumer n'est pas inventer, et l'on peut le vérifier. Paul a écrit, une
+- **Avant** : Revenons à la dernière page. Paul attend
+  **Après** : À la dernière page, Paul attend
+- **Avant** : Ils étaient là, ils ont, dit Pierre chez Corneille,
+  **Après** : Ils étaient là. Ils ont, comme le dit Pierre chez Corneille,
+- **Avant** : et des Juifs en ont souffert. Relisons.
+  **Après** : et des Juifs en ont souffert. Ce n'est pas ce que dit le livre.
+- **Avant** : la promesse faite à Israël s'élargit. Elle ne lui est pas retirée.
+  **Après** : la promesse faite à Israël s'élargit, sans lui être retirée.
+- **Avant** : Ces quatre mots ont un visage dans les Actes.
+  **Après** : Les Actes montrent ce que veulent dire ces quatre mots.

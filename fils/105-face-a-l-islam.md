@@ -104,3 +104,10 @@ Chaque ajout a été contrôlé dans sa source (cours 105/07, 10, 11 et 12 ; Jea
 - **Salman Rushdie** : plus rien à décider, la phrase a rempli son rôle.
 
 Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé. Aucun autre fil réel trouvé.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases ou passages retouchés.
+- **Avant** : « de s'abstenir de quelques choses, comme les viandes »
+  **Après** : « de s'abstenir de certaines choses, comme les viandes »
+- **Avant** : « Mais l'homme qui transmet ce passage l'ajoute en disant »
+  **Après** : « Mais l'homme qui transmet cette scène l'ajoute en disant »

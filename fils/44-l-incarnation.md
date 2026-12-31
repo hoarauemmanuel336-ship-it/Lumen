@@ -83,3 +83,8 @@ Les cinq fils tiennent, les faits ajoutés sont dans les sources, ouvertes. Quat
 - **6, le nom d'Emmanuel** : fil oublié, réparé d'une phrase.
 - **Laissé** : la condamnation d'Apollinaire (concile de Constantinople, 381) n'est pas dite. La leçon montre assez que sa thèse est rejetée, et le concile de 681 donne la définition ; une date de plus chargerait le paragraphe.
 - **Accord** : exercices, corrigés, essentiel et mots clés disent la même chose que le texte réparé ; rien à y changer.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Le Christ n'en est pas moins un seul être, comme Apollinaire y tenait : ses deux volontés »
+  **Après** : « Le Christ n'en est pas moins un seul être, ce à quoi tenait Apollinaire : ses deux volontés »

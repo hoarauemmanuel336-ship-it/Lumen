@@ -128,3 +128,8 @@ Chaque ajout contrôlé dans la Chérubin et le cours 43 ; les « après » ci-d
 - **L'époux (10)** : la réparation avait perdu que Jésus se compare lui-même à l'époux ; c'est rétabli, avec le rappel et la suite de sa réponse (Marc 2:19-20).
 
 Parcours des annonces et des questions de l'initiation entière : aucun autre fil réel. Les fils légers laissés le restent. Exercices, corrigés, essentiel, mots clés et bilan s'accordent avec le texte.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Elle existait donc avant, dans les toutes premières années après la croix, bien avant la lettre à Thessalonique. »
+  **Après** : « Elle remonte donc plus haut, aux toutes premières années après la croix, bien avant la lettre à Thessalonique. »

@@ -99,3 +99,8 @@ Chaque ajout a été contrôlé dans la Chérubin et dans les cours 42, 14 et 76
 - **Fil oublié** : aucun trouvé en suivant les annonces et les questions des douze leçons. Exercices, corrigés, essentiel et mots clés s'accordent avec le texte réparé.
 
 Rien à décider.
+
+## Humaniser
+Changements passés par la skill ; 1 phrase retouchée.
+- **Avant** : « Elle vient. Dieu ne lui reproche pas sa plainte : il lui promet »
+  **Après** : « Elle vient, et Dieu ne lui reproche pas sa plainte : il lui promet »

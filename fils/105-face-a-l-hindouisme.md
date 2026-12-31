@@ -95,3 +95,10 @@ Relu en entier, avec chaque ajout contrôlé dans sa source. Aucun fil réel oub
 - **Leçon 25, Élie : plus court, et plus près du texte biblique.** Après : « La Bible raconte un défi, sur une montagne d'Israël : le vrai Dieu est celui qui répondra par le feu. Les prophètes d'un faux dieu, Baal, l'appellent du matin jusqu'à midi. […] Le prophète Élie, lui, fait une courte prière, sans se blesser, et le feu tombe du ciel. » (1 Rois 18:24 et 38)
 
 Bilan : cinq fils réels et trois légers réparés. À décider par Emmanuel : rien.
+
+## Humaniser
+Changements passés par la skill ; 2 phrases ou passages retouchés.
+- **Avant** : « et sa mère après lui. Leur espérance vient de là : celui »
+  **Après** : « et sa mère après lui. Leur espérance vient de cette foi : celui »
+- **Avant** : « Puis il rend à Job le double de ce qu'il possédait. Il ne lui explique pas pourquoi il a souffert. »
+  **Après** : « Puis il rend à Job le double de ce qu'il possédait, sans lui expliquer pourquoi il a souffert. »
