@@ -6,8 +6,8 @@ Aucun fil réel. Quatre fils légers, tous réparés. Les lignes renvoient à `6
 
 - **Ce que le lecteur attend** : la leçon 1 (l. 35) annonce quatre gestes de Jésus à la Cène, et les leçons 6, 7 et 10 en nomment trois au passage. Le quatrième, donner, n'était pas signalé quand Jeanne communie.
 - **Gêne** : légère.
-- **Avant** : « Elle répond : « Amen. » Elle ne se sert pas elle-même, elle reçoit. »
-- **Après** : « Elle répond : « Amen. » C'est le quatrième geste de Jésus à la Cène : après avoir rompu le pain, il le donna. Jeanne ne se sert donc pas elle-même, elle reçoit. »
+- **Avant** : « Le prêtre communie le premier, puis il descend vers l'assemblée. Jeanne est dans la file. »
+- **Après** : « Le prêtre communie le premier, puis il descend vers l'assemblée. On arrive au quatrième geste de Jésus à la Cène : après avoir rompu le pain, il le donna. Jeanne est dans la file. »
 - **Source** : leçon 1 de l'initiation, l. 35 et 41 ; `cours/64/01.txt`, l. 171 ; Luc 22:19.
 
 ## 2. Ce que Dieu avait à dire à Isaïe (leçon 3, l. 179)
@@ -15,7 +15,7 @@ Aucun fil réel. Quatre fils légers, tous réparés. Les lignes renvoient à `6
 - **Ce que le lecteur attend** : ce que Dieu dit à Isaïe, et ce qu'Isaïe répond.
 - **Gêne** : légère.
 - **Avant** : « Alors seulement Isaïe put entendre ce que Dieu avait à lui dire, et lui répondre. »
-- **Après** : « Alors seulement Isaïe put entendre Dieu, qui cherchait un messager pour son peuple, et lui répondre : {Isaïe 6:8|Me voici : envoie-moi !} »
+- **Après** : « Alors seulement Isaïe put entendre Dieu, qui cherchait quelqu'un à envoyer vers son peuple, et lui répondre : {Isaïe 6:8|Me voici : envoie-moi !} »
 - **Source** : Chérubin, Isaïe 6:8-9 (`29-isaie.txt`, l. 139-140).
 
 ## 3. Le repas des Corinthiens (leçon 10, l. 754, et leçon 13, l. 972)
@@ -23,7 +23,7 @@ Aucun fil réel. Quatre fils légers, tous réparés. Les lignes renvoient à `6
 - **Ce que le lecteur attend** : de quel repas il s'agit, alors qu'il suit une messe où l'on ne mange que l'hostie. La leçon 13 l'explique, mais rien ne reliait les deux passages.
 - **Gêne** : légère.
 - **Avant, leçon 10** : « Lors de leur assemblée, les riches mangeaient sans attendre les pauvres, qui restaient le ventre vide. »
-- **Après, leçon 10** : « Ils célébraient alors l'eucharistie au cours d'un vrai repas, et les riches y mangeaient sans attendre les pauvres, qui restaient le ventre vide. »
+- **Après, leçon 10** : « Chez eux, l'eucharistie se célébrait au cours d'un vrai repas, et les riches y mangeaient sans attendre les pauvres, qui restaient le ventre vide. »
 - **Avant, leçon 13** : « Une lettre de Paul laisse deviner la scène. »
 - **Après, leçon 13** : « La lettre où Paul leur demande de s'examiner avant de communier laisse deviner la scène. »
 - **Source** : `cours/64/01.txt`, l. 259-270 ; Chérubin, 1 Corinthiens 11:20-22 et 11:28-29.
@@ -43,3 +43,13 @@ Aucun.
 ## Décision d'Emmanuel
 
 Aucune.
+
+## Relecture
+
+Les quatre fils sont bien refermés. Les faits et les versets ajoutés sont exacts, vérifiés dans la Chérubin (Isaïe 6:8-9, Matthieu 28:19, 1 Corinthiens 11:20-29, Luc 22:19) et dans `cours/64/01.txt`. Les « après » ci-dessus sont à jour. Trois phrases changées :
+
+- **Quatrième geste (leçon 11)** : l'ajout suivait « Amen », si bien que « c'est le quatrième geste » semblait parler de ce mot, et il coupait le lien avec « Elle a déjà dit ce mot ». Il passe au début du paragraphe, quand le prêtre descend vers l'assemblée ; la phrase « Elle ne se sert pas elle-même, elle reçoit » retrouve sa forme d'origine.
+- **Isaïe (leçon 3)** : « un messager pour son peuple » devient « quelqu'un à envoyer vers son peuple », plus près du verset (« Qui enverrai-je ? ») et accordé à la réponse « envoie-moi ».
+- **Corinthe (leçon 10)** : « Ils célébraient alors l'eucharistie » devient « Chez eux, l'eucharistie se célébrait », pour que l'on sache tout de suite de qui l'on parle.
+
+L'envoi des Apôtres (leçon 11) et la lettre de Paul (leçon 13) restent tels quels. L'initiation entière a été relue en suivant ses annonces et ses questions : aucun fil oublié. Les exercices, les corrigés, l'essentiel et les mots clés s'accordent avec le texte réparé.
