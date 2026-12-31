@@ -10,9 +10,9 @@
    et rien d'autre ne se charge. Sinon le script s'écrit dans la page, avant
    son texte. Les cadres d'Étude (pages/etude.js) reçoivent la même balise
    par window.lvCesure, vide quand le navigateur coupe lui-même.
-   LES LIGNES TROP VIDES (cesure/lignes.js) : tous les navigateurs reçoivent
-   ce second script, sans l'attendre pour afficher la page ; les cadres
-   d'Étude l'ont par window.lvLignes.
+   Une ligne reste toujours étirée jusqu'au bord droit, même quand ses mots
+   s'écartent : arrêtée avant le bord, elle laisse à droite un vide
+   qu'Emmanuel refuse (« tous ces trous n'étaient pas là avant »).
    Pour essayer la coupure dans un navigateur qui sait couper :
    ajouter ?cesure à l'adresse d'une page.
    ============================================================ */
@@ -33,12 +33,9 @@ module.exports = async function cesure(OUT, allegeJS) {
     return f;
   };
   const nom = empreinte('cesure', code);
-  const lignes = empreinte('lignes', await allegeJS(fs.readFileSync(path.join(__dirname, 'cesure', 'lignes.js'), 'utf8')));
   return '<script data-cesure>(function(){var h=document.documentElement,e=document.createElement("div"),ok=true;'
     + 'e.lang="fr";e.style.cssText="position:absolute;visibility:hidden;width:5em;font:16px/20px serif;-webkit-hyphens:auto;hyphens:auto";e.textContent="intérieurement";'
     + 'try{h.appendChild(e);ok=e.offsetHeight>30&&!/[?&]cesure\\b/.test(location.search);h.removeChild(e);}catch(_){}'
     + 'window.lvCesure=ok?"":"<script src=\\""+location.origin+"' + nom + '\\"></scr"+"ipt>";'
-    + 'if(!ok)document.write(window.lvCesure);'
-    + 'window.lvLignes="<script async src=\\""+location.origin+"' + lignes + '\\"></scr"+"ipt>";})();</scr' + 'ipt>'
-    + '<script async src="' + lignes + '"></scr' + 'ipt>';
+    + 'if(!ok)document.write(window.lvCesure);})();</scr' + 'ipt>';
 };
