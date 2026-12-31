@@ -16,14 +16,14 @@ Deux fils réels et cinq légers, tous réparés dans `98-les-sacrements-le-mari
 - **Ce que le lecteur attend** : Cécile « ne l'a jamais dit », et l'on apprend que sa mère avait écrit à l'évêché dix ans plus tôt. Le lecteur se demande comment la mère savait, et pourquoi elle n'en a pas parlé à sa fille ; rien ne le dit. La lettre vient désormais d'une autre mère, au sujet du même prêtre : la question posée, à qui se plaindre d'un évêque qui a couvert, reste entière.
 - **Avant** : <p>Cécile découvre que sa mère avait déjà écrit à l'évêché, il y a dix ans. L'évêque d'alors avait répondu une phrase aimable, et déplacé le prêtre. À qui se plaindre, si celui qui devait agir est celui qui a couvert ?</p>
 - **Après** : <p>Cécile découvre qu'une autre mère avait déjà écrit à l'évêché au sujet de ce prêtre, il y a dix ans. L'évêque d'alors avait répondu une phrase aimable, et déplacé le prêtre. À qui se plaindre, si celui qui devait agir est celui qui a couvert ?</p>
-- **Source** : histoire imaginée par l'initiation (`cours/98/13.txt`, ligne 1257, n'a pas de lettre) ; le fait qu'elle illustre, les responsables qui ont déplacé les coupables, est à la ligne 1251.
+- **Source** : histoire imaginée par l'initiation (`cours/98/13.txt`, ligne 1254, n'a pas de lettre) ; le fait qu'elle illustre, les responsables qui ont déplacé les coupables, est à la ligne 1251.
 
 ## 3. Ceux qui sont venus au prêtre de Detroit (gêne légère)
 
 - **Où** : leçon 1, « A-t-il eu lieu ? » ; annonce dans la question d'ouverture.
 - **Ce que le lecteur attend** : « que deviennent tous ceux qui sont venus à lui ? » La leçon répond pour les confessions et les messes, sans rien dire des mariages, ni des autres personnes que le même diacre avait baptisées.
 - **Avant** : <p>Restent ceux qu'il avait confessés, et ceux qui avaient assisté à ses messes. Il faut leur dire la vérité : ce n'étaient pas de vrais sacrements. Mais Dieu, qui a voulu passer par les sacrements, n'est pas enfermé en eux. Il peut donner sa grâce autrement à ceux qui l'ont cherchée de bonne foi.</p>
-- **Après** : <p>Son diocèse a examiné un à un les mariages célébrés devant lui, puis il a recherché les autres personnes que ce diacre avait baptisées, pour leur donner le baptême s'il le fallait. Restent ceux qu'il avait confessés, et ceux qui avaient assisté à ses messes. Il faut leur dire la vérité : ce n'étaient pas de vrais sacrements. Mais Dieu, qui a voulu passer par les sacrements, n'est pas enfermé en eux. Il peut donner sa grâce autrement à ceux qui l'ont cherchée de bonne foi.</p>
+- **Après** : <p>Son diocèse a examiné un à un les mariages célébrés devant lui, et recherché les autres personnes que ce diacre avait baptisées, pour leur donner le baptême s'il le fallait. Restent ceux que le prêtre avait confessés, et ceux qui avaient assisté à ses messes. Il faut leur dire la vérité : ce n'étaient pas de vrais sacrements. Mais Dieu, qui a voulu passer par les sacrements, n'est pas enfermé en eux. Il peut donner sa grâce autrement à ceux qui l'ont cherchée de bonne foi.</p>
 - **Source** : `cours/68/05.txt`, ligne 651.
 
 ## 4. Maria et la communion (gêne légère)
