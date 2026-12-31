@@ -2390,9 +2390,11 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
      Sur la page du choix, l'initiation passe devant les cours (Emmanuel :
      « je voudrais qu'elle soit prioritaire par rapport aux cours
      normaux ») : chaque initiation du thème est une grande carte
-     noire, sans le mot « Initiation » (Emmanuel), avec son bouton « Commencer » (« Reprendre »
-     quand on l'a déjà ouverte depuis moins de quatorze jours) ; dessous,
-     « Approfondir » se déroule sur les cours qu'elle prépare (« cours » de
+     noire, son titre et sa description centrés, sans le mot
+     « Initiation » ni bouton (Emmanuel : « plus
+     simple, juste le fait de cliquer sur le cadre ») : toucher la carte ouvre
+     l'initiation, à sa dernière place, et le grand
+     chevron, au bord droit, le dit ; dessous, « Approfondir » se déroule sur les cours qu'elle prépare (« cours » de
      sa paire, parcours/diagrammes.json). Un cours garde son numéro du
      parcours, même quand il se range à côté d'un autre. Le thème qui n'a
      qu'une initiation montre ses cours d'emblée ; celui qui en a plusieurs
@@ -2413,13 +2415,12 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
     return '<li><a href="#" data-l="'+esc(c[0])+'"><span class="et-choix-c">'+esc(t.n)+'.'+(i+1)+'</span><span class="et-choix-x"><span class="et-choix-n">'+esc(c[1])+'</span>'+(c[2]?'<span class="et-choix-d">'+esc(c[2])+'</span>':'')+'</span></a></li>';
   }
   const idInit=f=>'in_'+f.replace(/\.html$/,'');
-  const motInit=f=>litJson('etat',idInit(f))&&!laisseLongtemps(idInit(f))?'Reprendre':'Commencer';
   /* les cartes ouvertes de chaque thème, le temps de la visite */
   const OUVERTES={};
   function corpsChoix(t,f){
     const {G,reste}=groupesDe(t), O=OUVERTES[f]||(OUVERTES[f]=G.length===1?[0]:[]);
-    return G.map((g,k)=>'<section class="et-sec et-ini'+(O.indexOf(k)>=0?' on':'')+'"><a href="#" class="et-ini-h" data-ab="'+esc(g.p.abrege)+'"><span class="et-ini-x"><span class="et-ini-t">'+esc(g.p.titre)+'</span>'+(g.p.desc?'<span class="et-ini-d">'+esc(g.p.desc)+'</span>':'')+'</span><span class="et-ini-b">'+motInit(g.p.abrege)+'</span></a>'
-        +(g.c.length?'<button type="button" class="et-sec-h" aria-expanded="'+(O.indexOf(k)>=0)+'"><span class="et-ini-a"><b>Approfondir</b> : '+g.c.length+' cours</span><span class="et-sec-v">›</span></button>'
+    return G.map((g,k)=>'<section class="et-sec et-ini'+(O.indexOf(k)>=0?' on':'')+'"><a href="#" class="et-ini-h" data-ab="'+esc(g.p.abrege)+'"><span class="et-ini-x"><span class="et-ini-t">'+esc(g.p.titre)+'</span>'+(g.p.desc?'<span class="et-ini-d">'+esc(g.p.desc)+'</span>':'')+'</span><span class="et-ini-v" aria-hidden="true">›</span></a>'
+        +(g.c.length?'<button type="button" class="et-sec-h" aria-expanded="'+(O.indexOf(k)>=0)+'"><span class="et-ini-a">Approfondir</span><span class="et-sec-v">›</span></button>'
         +'<div class="et-sec-b"><div class="et-sec-bi"><ol class="et-choix-l">'+g.c.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol></div></div>':'')+'</section>').join('')
       +(reste.length?'<ol class="et-choix-l">'+reste.map(x=>carteChoix(t,x.c,x.i)).join('')+'</ol>':'');
   }
@@ -2460,11 +2461,11 @@ new MutationObserver(function(ms){if(PARTI)return;for(var i=0;i<ms.length;i++){v
       ev.preventDefault();
       ouvreALaPlace(f,a.getAttribute('data-l'));
     });
-    /* ce qui a été lu sur un autre appareil revient du compte : le bouton
-       d'une initiation commencée le dit, et un cours choisi dans la liste
-       s'ouvre à sa dernière place, même quand Étude s'ouvre sur cette page */
+    /* ce qui a été lu sur un autre appareil revient du compte : une
+       initiation et un cours choisi dans la liste s'ouvrent à leur dernière
+       place, même quand Étude s'ouvre sur cette page */
     const inits=[...d.querySelectorAll('a[data-ab]')];
-    rapatrie(['c_'+f.replace(/\.html$/,''),...inits.map(a=>idInit(a.getAttribute('data-ab')))]).then(()=>inits.forEach(a=>{a.querySelector('.et-ini-b').textContent=motInit(a.getAttribute('data-ab'));}));
+    rapatrie(['c_'+f.replace(/\.html$/,''),...inits.map(a=>idInit(a.getAttribute('data-ab')))]);
     /* pour l'IA : le thème, ses initiations et leurs cours, en texte */
     o.code='<h1>'+esc(t.t)+'</h1>'+(t.d?'<p>'+esc(t.d)+'</p>':'')+(x=>x.G.concat(x.reste.length?[{c:x.reste}]:[]))(groupesDe(t)).map(g=>(g.p?'<h2>Initiation : '+esc(g.p.titre)+'</h2>'+(g.p.desc?'<p>'+esc(g.p.desc)+'</p>':''):'')+'<ol>'+g.c.map(x=>'<li>'+esc(x.c[1])+(x.c[2]?' : '+esc(x.c[2]):'')+'</li>').join('')+'</ol>').join('');
     o.f=d;
