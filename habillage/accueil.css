@@ -120,8 +120,10 @@ html body .lit-pt{margin:0;padding:3px 0;color:var(--h-t1);text-wrap:pretty}
 /* les textes de l'accueil sont alignés à gauche et à droite (Emmanuel) :
    la méditation, le saint du jour, l'intention du pape. Une mention d'une
    seule phrase courte (« Ni obligation, ni jeûne… ») reste à gauche : étirée
-   sur deux lignes, elle laisserait de grands trous entre ses mots */
-html body .lit-intention{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+   sur deux lignes, elle laisserait de grands trous entre ses mots.
+   L'intention quitte le « pretty » de .lit-pt : dans Safari, il raccourcit
+   les lignes que la justification étire ensuite */
+html body .lit-intention{text-align:justify;text-wrap:wrap;-webkit-hyphens:auto;hyphens:auto}
 html body .lit-doux{margin:0;color:var(--h-t3);font-style:italic}
 
 /* « Vers … » : une case par semaine du temps, puis la semaine, le compte
