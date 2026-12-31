@@ -63,7 +63,7 @@ Trois réels et quatre légers, tous réparés. Sources : la Chérubin et le cou
 - **Avant** (ligne 1442) :
   > <p>La nuit tombe, et ils viennent de marcher onze kilomètres. Ils se lèvent à l'instant et les refont en sens inverse. À Jérusalem, les Onze les accueillent avec la même nouvelle : le Seigneur est vraiment ressuscité, et Pierre l'a vu. Ils racontent à leur tour comment ils l'ont reconnu quand il a rompu le pain.</p>
 - **Après** (ligne 1442) :
-  > <p>La nuit tombe, et ils viennent de marcher onze kilomètres. Ils se lèvent à l'instant et les refont en sens inverse. À Jérusalem, les Onze les accueillent avec la même nouvelle : le Seigneur est vraiment ressuscité, et Pierre, qui l'avait renié, l'a vu. Luc ne dit rien de plus de cette rencontre. Les deux disciples racontent à leur tour comment ils l'ont reconnu quand il a rompu le pain.</p>
+  > <p>La nuit tombe, et ils viennent de marcher onze kilomètres. Ils se lèvent à l'instant et les refont en sens inverse. À Jérusalem, les Onze les accueillent avec la même nouvelle : le Seigneur est vraiment ressuscité, et Pierre, qui l'avait renié, l'a vu. Luc ne dit rien de plus de cette rencontre. Les deux disciples racontent à leur tour comment ils ont reconnu Jésus quand il a rompu le pain.</p>
 - **Source** : Luc 24:34 (Chérubin) ; cours/18/05.txt, l. 1846.
 
 ### 7. Étienne, présenté deux fois

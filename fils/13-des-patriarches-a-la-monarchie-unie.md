@@ -1,6 +1,6 @@
 # 13 · Des patriarches à la monarchie unie : les fils laissés ouverts
 
-Quatre réels et six légers réparés (relecture comprise). Sources : la Chérubin et le cours 13 (`cours/13/*.txt`). Contrôle passé.
+Quatre réels et cinq légers réparés (relecture comprise). Sources : la Chérubin et le cours 13 (`cours/13/*.txt`). Contrôle passé.
 
 ## Fils réels
 
@@ -29,7 +29,7 @@ Quatre réels et six légers réparés (relecture comprise). Sources : la Chéru
   > <p>Chacun repart ensuite de son côté. D'Ésaü naîtra un peuple voisin d'Israël, Édom, que le roi David soumettra des siècles plus tard : l'aîné servira le cadet, comme Dieu l'avait dit à Rébecca.</p>
 - **Avant** (ligne 330) :
   > <mot terme="Ésaü">Frère jumeau de Jacob, l'aîné, à qui Jacob prend son droit d'aînesse et la bénédiction de leur père.</mot>
-- **Après** (ligne 330) :
+- **Après** (ligne 331) :
   > <mot terme="Ésaü">Frère jumeau de Jacob, l'aîné, à qui Jacob prend son droit d'aînesse et la bénédiction de leur père. Le peuple d'Édom descend de lui.</mot>
 - **Source** : Genèse 25:23, 33:16-17, 36:1 et 36:8 ; 2 Samuel 8:14 (Chérubin).
 
@@ -39,7 +39,7 @@ Quatre réels et six légers réparés (relecture comprise). Sources : la Chéru
 - **Gêne** : réelle.
 - **Avant** (ligne 1704) :
   > <p>Dieu lui annonce que la royauté sera arrachée à son fils. Déjà, au sud et au nord, des peuples soumis par David se dégagent. Et un jour, dans la campagne, le prophète Ahiya arrête un officier de Salomon, Jéroboam, qui dirige la corvée des gens du Nord. Ahiya porte un manteau neuf. Il l'enlève, le déchire en douze morceaux et lui en tend dix : dix tribus seront pour toi. Une restera au fils de Salomon.</p>
-- **Après** (ligne 1704) :
+- **Après** (ligne 1705) :
   > <p>Dieu lui annonce que la royauté sera arrachée à son fils. Déjà, au sud et au nord, des peuples soumis par David se dégagent. Et un jour, dans la campagne, le prophète Ahiya arrête un officier de Salomon, Jéroboam, qui dirige la corvée des gens du Nord. Ahiya porte un manteau neuf. Il l'enlève, le déchire en douze morceaux et lui en tend dix : dix tribus seront pour toi. Une restera au fils de Salomon, celle de Juda, et la douzième, Benjamin, se joindra à elle.</p>
 - **Source** : 1 Rois 12:20-21 (Chérubin) ; cours/13/05.txt, l. 1077, qui relève le même compte.
 
@@ -75,7 +75,7 @@ Quatre réels et six légers réparés (relecture comprise). Sources : la Chéru
 - **Gêne** : légère.
 - **Avant** (ligne 372) :
   > <p>La famine arrive, et elle frappe aussi Canaan. Jacob envoie dix de ses fils acheter du blé en Égypte. Il garde auprès de lui Benjamin, le seul enfant qui lui reste de Rachel. Les dix se prosternent devant le gouverneur, sans reconnaître celui qu'ils ont vendu. Lui les reconnaît. Il ne dit rien et les met à l'épreuve : il garde l'un d'eux en otage et exige qu'ils reviennent avec leur plus jeune frère.</p>
-- **Après** (ligne 372) :
+- **Après** (ligne 373) :
   > <p>La famine arrive, et elle frappe aussi Canaan. Jacob envoie dix de ses fils acheter du blé en Égypte. Il garde auprès de lui Benjamin, le seul enfant qui lui reste de Rachel. Les dix se prosternent devant le gouverneur, comme les gerbes du rêve, sans reconnaître celui qu'ils ont vendu. Lui les reconnaît. Il ne dit rien et les met à l'épreuve : il garde l'un d'eux en otage et exige qu'ils reviennent avec leur plus jeune frère.</p>
 - **Source** : Genèse 42:6 et 42:9 (Chérubin) ; cours/13/02.txt, l. 546.
 
@@ -85,7 +85,7 @@ Quatre réels et six légers réparés (relecture comprise). Sources : la Chéru
 - **Gêne** : légère.
 - **Avant** (ligne 373) :
   > <p>Quand Benjamin est là, Joseph fait cacher une coupe d'argent dans son sac, puis l'accuse de vol. Le garçon restera comme esclave, les autres peuvent rentrer. La situation est la même qu'autrefois. De nouveau, le fils préféré est entre leurs mains, et il leur suffit de partir. Alors l'un d'eux s'avance, et c'est Juda, celui qui avait eu l'idée de vendre Joseph. Il raconte la douleur de leur vieux père et demande : {Genèse 44:33|Permets donc à ton serviteur de rester comme esclave de mon seigneur à la place de l'enfant, et laisse l'enfant remonter avec ses frères.}</p>
-- **Après** (ligne 373) :
+- **Après** (ligne 374) :
   > <p>Quand Benjamin est là, Joseph rend l'otage. Puis il fait cacher une coupe d'argent dans le sac de Benjamin et l'accuse de vol. Le garçon restera comme esclave, les autres peuvent rentrer. La situation est la même qu'autrefois. De nouveau, le fils préféré est entre leurs mains, et il leur suffit de partir. Alors l'un d'eux s'avance, et c'est Juda, celui qui avait eu l'idée de vendre Joseph. Il raconte la douleur de leur vieux père et demande : {Genèse 44:33|Permets donc à ton serviteur de rester comme esclave de mon seigneur à la place de l'enfant, et laisse l'enfant remonter avec ses frères.}</p>
 - **Source** : Genèse 42:24 et 43:23 (Chérubin).
 
