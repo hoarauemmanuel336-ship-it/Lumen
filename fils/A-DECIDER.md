@@ -19,3 +19,4 @@
 - Kulturkampf, Irénée et Victor, prêtre de Detroit : corrigés dans `corr11/` (sources en tête du script) ; Detroit aussi dans les initiations 68 et 98 (la vidéo est du printemps 2020, la réponse de Rome d'août).
 - Platon (10-l-antiquite) : « On n'a pas besoin d'avoir lu Platon pour croire en Dieu », posé, à signaler.
 - Petites phrases posées après humaniser : 105-face-aux-orthodoxes (Galates 4:6), 17-daniel, 69-la-confirmation, 72-l-onction-des-malades.
+- Accepté par Emmanuel et posé : le fils Calas (32-des-lumieres), l'évêque du Texas (98-le-droit), les mères du siège de Jérusalem (17-jeremie). Les deux questions d'ouverture changées lui ont été dites.
