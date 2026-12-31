@@ -12,3 +12,4 @@
 - 26-la-vie-les-confessions : résultat de l'enquête d'Augustin sur ses clercs, à vérifier dans le Sermon 356 (facultatif).
 - 71-la-penitence : les cours ne disent pas si celui qui a trompé sa femme doit le lui révéler ; l'initiation se tait (facultatif).
 - COURS à vérifier : 68/05 (la vidéo du prêtre de Detroit, vue avant ou après la décision de Rome), 32/10 et 32/07 (Kulturkampf 1871-1887), 55/02 (Irénée et Victor).
+- 57-laics-et-vie-consacree, leçon 19 : préciser que frère Luc est l'un des sept moines tués à Tibhirine (Vatican News, 2018) ; absent des cours ; formulation prête.
