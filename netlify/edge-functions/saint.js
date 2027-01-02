@@ -1,7 +1,8 @@
 /* ============================================================
    LUMEN — le saint ou la fête du jour, servi à l'accueil
    · /api/saint/AAAA-MM-JJ : les notices du jour (genre, et pour chaque
-     saint ou fête son nom, son texte et le crédit de son image) ;
+     saint ou fête son nom, son texte et le crédit de son image, mis en
+     français par netlify/serveur/credits.js) ;
    · /api/saint/AAAA-MM-JJ-1.jpg (ou .png), -2… : l'image de chaque
      notice, une par saint ou fête du jour.
    La tâche du soir écrit chaque notice et choisit son image sur Wikimedia
@@ -13,6 +14,7 @@
    avant, pour les jours où mènent les flèches de l'accueil.
    ============================================================ */
 import { demande } from '../serveur/r2.js';
+import { creditEnFrancais } from '../serveur/credits.js';
 import { jourDe, jourValide, premierJourGarde } from '../serveur/meditation.js';
 
 const DOSSIER = 'saints/';
@@ -56,7 +58,7 @@ export default async (req) => {
     if (r.status === 404) return sansNotice(suite);
     if (!r.ok) throw new Error('coffre ' + r.status);
     const d = await r.json();
-    return json({ date: d.date, genre: d.genre, notices: d.notices || [] });
+    return json({ date: d.date, genre: d.genre, notices: (d.notices || []).map(creditEnFrancais) });
   } catch (e) {
     return json({ erreur: 'coffre', message: 'Le coffre n’a pas répondu.' }, 502);
   }

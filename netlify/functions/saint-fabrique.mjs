@@ -18,6 +18,7 @@
    Une panne imprévue se retente trois fois par jour ; des crédits Claude
    épuisés ne comptent pas : la fabrique repart quand ils reviennent.
    ============================================================ */
+import { creditEcrit } from '../serveur/credits.js';
 import { SAVOIR } from '../savoir/savoir.js';
 import { demande, ecrit } from '../serveur/r2.js';
 import { jourDe, lendemain, jourValide, jetonFabrique } from '../serveur/meditation.js';
@@ -66,8 +67,8 @@ const OUTIL_RELU = {
 };
 const OUTIL_IMAGE = {
   name: 'choisir_image',
-  description: 'Rend le numéro de l’image choisie, ou 0 quand aucune ne convient.',
-  input_schema: { type: 'object', properties: { choix: { type: 'integer' } }, required: ['choix'] },
+  description: 'Rend le numéro de l’image choisie, ou 0 quand aucune ne convient, et son auteur en français.',
+  input_schema: { type: 'object', properties: { choix: { type: 'integer' }, credit: { type: 'string', description: 'L’auteur de l’œuvre en français ; vide quand la fiche n’en donne pas, ou quand aucune image ne convient.' } }, required: ['choix'] },
 };
 
 /* ── LES CONSIGNES ── celles de la tâche du soir (documentation/saints.md) */
@@ -176,18 +177,18 @@ async function choisis(nom, texte, liste) {
   if (!liste.length) return null;
   const contenu = [{ type: 'text', text: 'La notice : ' + nom + '\n\n' + texte + '\n\nLes images trouvées sur Wikimedia Commons, numérotées :' }];
   liste.forEach((f, i) => {
-    contenu.push({ type: 'text', text: (i + 1) + '. ' + f.titre + (f.objet ? ' · ' + f.objet : '') + (f.description ? ' · ' + f.description : '') + (f.categories ? ' · catégories : ' + f.categories : '') });
+    contenu.push({ type: 'text', text: (i + 1) + '. ' + f.titre + (f.objet ? ' · ' + f.objet : '') + (f.description ? ' · ' + f.description : '') + (f.auteur ? ' · auteur : ' + f.auteur : '') + (f.categories ? ' · catégories : ' + f.categories : '') });
     contenu.push({ type: 'image', source: { type: 'base64', media_type: f.mime, data: f.donnees } });
   });
   contenu.push({ type: 'text', text: 'Choisis avec l’outil choisir_image.' });
-  const system = [{ type: 'text', text: 'Tu choisis l’image de la notice du saint ou de la fête du jour, sur l’accueil d’un site d’étude de la foi catholique. Tu regardes chaque image et lis sa fiche, puis tu choisis celle qui représente bien ce saint ou cette fête, dont la fiche confirme le sujet, nette et lisible en petit. L’œuvre d’art sacré (icône, peinture, fresque, vitrail, sculpture) passe en premier. Pour une fête attachée à un lieu, une photographie de ce lieu se choisit quand aucune œuvre trouvée ne convient, ou quand elle montre nettement mieux ce que l’on célèbre. Quand aucune ne convient, tu rends 0. Tu rends ton choix avec l’outil choisir_image.' }];
+  const system = [{ type: 'text', text: 'Tu choisis l’image de la notice du saint ou de la fête du jour, sur l’accueil d’un site d’étude de la foi catholique. Tu regardes chaque image et lis sa fiche, puis tu choisis celle qui représente bien ce saint ou cette fête, dont la fiche confirme le sujet, nette et lisible en petit. L’œuvre d’art sacré (icône, peinture, fresque, vitrail, sculpture) passe en premier. Pour une fête attachée à un lieu, une photographie de ce lieu se choisit quand aucune œuvre trouvée ne convient, ou quand elle montre nettement mieux ce que l’on célèbre. Quand aucune ne convient, tu rends 0. Avec ton choix, tu donnes l’auteur de l’œuvre en français, comme il se lira sous l’image : un nom propre reste tel quel, sous sa forme française quand elle est d’usage ; une école, un atelier, une attribution ou un auteur inconnu se traduisent ; les restes techniques de la fiche se retirent. Tu rends ton choix avec l’outil choisir_image.' }];
   const messages = [{ role: 'user', content: contenu }];
   for (let tour = 0; tour < 2; tour++) {
     const rep = await claude({ system, tools: [OUTIL_IMAGE], messages });
     const b = (rep.content || []).find(x => x.type === 'tool_use');
     if (b) {
       const n = b.input ? Math.round(+b.input.choix) : 0;
-      return n >= 1 && n <= liste.length ? liste[n - 1] : null;
+      return n >= 1 && n <= liste.length ? Object.assign({}, liste[n - 1], { credit: String((b.input && b.input.credit) || '').trim() }) : null;
     }
     messages.push({ role: 'assistant', content: rep.content }, { role: 'user', content: 'Rends ton choix avec l’outil choisir_image.' });
   }
@@ -205,7 +206,8 @@ async function range(f, jour, i) {
   const fichier = jour + '-' + i + ext;
   const p = await demande('PUT', DOSSIER_SAINTS + fichier, { entetes: { 'content-type': g.mime }, corps: new Uint8Array(await r.arrayBuffer()) });
   if (!p.ok) throw new Error('coffre ' + p.status + ' (image)');
-  return { auteur: g.auteur, licence: g.licence, source: g.page, titre: g.titre, fichier };
+  const credit = creditEcrit(f.credit, g.licence);
+  return Object.assign({ auteur: g.auteur, licence: g.licence, source: g.page, titre: g.titre, fichier }, credit ? { credit } : {});
 }
 
 /* ── LA FABRIQUE ── */

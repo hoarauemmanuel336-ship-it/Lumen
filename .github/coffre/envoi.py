@@ -47,7 +47,8 @@ netlify/edge-functions/fichiers.js).
   nomme une image de Commons (« image » : « File:… »), le robot la
   télécharge et la range à côté (AAAA-MM-JJ-1.jpg pour la première notice,
   -2 pour la deuxième…), et inscrit dans la notice l'auteur, la licence
-  et la page de l'image lus chez Commons. Une notice déjà rangée se
+  et la page de l'image lus chez Commons, à côté de l'auteur écrit en
+  français par la tâche (« credit »). Une notice déjà rangée se
   remplace.
 · L'image d'une vie de saint (espèce « image-vie ») va dans vies/images/,
   telle quelle, une fois son empreinte vérifiée ; son nom est écrit par
@@ -291,12 +292,17 @@ def saint_verifie(f, nom, remplacer=False):
     places = []
     for i, n in enumerate(notices, 1):
         titre = n.pop('image', None)
+        auteur_fr = n.pop('credit', None)
         if not titre:
             continue
         from commons import image
         base = os.path.join(tempfile.mkdtemp(), f'{m.group(1)}-{i}')
         ext, credit = image(titre, base)
         n['image'] = dict(credit, fichier=f'{m.group(1)}-{i}{ext}')
+        # l'auteur en français, écrit par la tâche ; une valeur mal formée
+        # s'ignore sans arrêter l'envoi, le site traduisant alors lui-même
+        if isinstance(auteur_fr, str) and 0 < len(auteur_fr.strip()) <= 120 and not re.search(r'https?:|[<>\n]', auteur_fr):
+            n['image']['credit'] = auteur_fr.strip()
         places.append((base + ext, f'saints/{m.group(1)}-{i}{ext}'))
     json.dump(d, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
     places.insert(0, (f, f'saints/{nom}'))
