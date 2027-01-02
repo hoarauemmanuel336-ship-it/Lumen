@@ -2144,8 +2144,8 @@
      de Claude, avec une image choisie sur Wikimedia Commons et créditée
      dessous (documentation/saints.md). Un jour sans saint ni fête n'a pas
      de notice : le bloc reste caché. Il s'ouvre replié, pour ne pas
-     prendre trop de place : une vignette de l'image, le nom, les trois
-     premières lignes et « … Voir plus » ; déplié, l'image en grand avec
+     prendre trop de place : une vignette de l'image, sous le titre du bloc
+     (Emmanuel), le nom, les trois premières lignes et « … Voir plus » ; déplié, l'image en grand avec
      son crédit et la notice entière, finie par « Voir moins ». Quand
      plusieurs saints sont fêtés, leurs noms se touchent en tête du bloc
      pour passer de l'un à l'autre, chacun avec sa notice et son image. */
@@ -2186,6 +2186,7 @@
       h += n.notices.map(panneauSaint).join('') + '</div>';
       z.innerHTML = h;
       z.classList.remove('ouvert');
+      z.classList.toggle('a-image', !!z.querySelector('.saint-img'));
       z.hidden = false;
     }).catch(function () {});
   }

@@ -246,12 +246,21 @@ let QA_CTRL=null;
 const QA_CLE='lv_cle_anthropic', QA_CLE_DEMANDEE='lv_cle_demandee';
 const qaCle=()=>{try{return localStorage.getItem(QA_CLE)||'';}catch(_){return '';}};
 const qaCleVisible=()=>{try{return !!(qaCle()||localStorage.getItem(QA_CLE_DEMANDEE));}catch(_){return false;}};
+/* La mémoire part telle qu'elle était à l'ouverture de la conversation, et
+   ne se relit pas à chaque message : l'IA voit déjà ce qu'elle y change dans
+   la réponse de son outil, et une consigne qui bougerait en route lui ferait
+   perdre ses réflexions passées (et le cache). Elle se relit quand une
+   conversation s'ouvre, et quand la personne la corrige elle-même. */
+let QA_MEM=null;
 async function qaFlux(messages,sur){
   const u=await qaCompte();
   if(!u)throw new Error('Connectez-vous pour parler avec l’IA.');
   const jeton=await u.getIdToken();
-  let memoire='';
-  try{memoire=lvIaMemoireTexte(await lvIaMemoire());}catch(_){}
+  if(!QA_MEM||QA_MEM.tour!==QA_TOUR){
+    const tour=QA_TOUR;
+    try{QA_MEM={tour,texte:lvIaMemoireTexte(await lvIaMemoire())};}catch(_){QA_MEM=null;}
+  }
+  const memoire=QA_MEM?QA_MEM.texte:'';
   const r=await fetch('/api/ia',{method:'POST',signal:QA_CTRL?QA_CTRL.signal:undefined,
     headers:Object.assign({'content-type':'application/json','authorization':'Bearer '+jeton},qaCle()?{'x-lumen-cle':qaCle()}:{}),
     body:JSON.stringify({tache:'question',donnees:{messages:await qaPourEnvoi(messages),document:QA_DOC,memoire}})});
@@ -871,7 +880,7 @@ async function qaMemoireVue(){
   z.addEventListener('input',()=>{h();et.textContent='';});
   requestAnimationFrame(h);
   $qa('qa-mem-enr').onclick=async()=>{
-    try{const n=await lvIaMemoireEcrit(z.value.split('\n'));z.value=n.join('\n');h();et.textContent='Enregistré';}
+    try{const n=await lvIaMemoireEcrit(z.value.split('\n'));QA_MEM=null;z.value=n.join('\n');h();et.textContent='Enregistré';}
     catch(e){et.textContent='Non enregistré';console.warn('mémoire',e);}
   };
 }

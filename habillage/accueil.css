@@ -642,6 +642,20 @@ html body .lit-saint-c.replie.se-replie .saint-plus{display:none}
   html body .lit-saint-c.avec-img:not(.replie){display:flow-root}
   html body .lit-saint-c.avec-img:not(.replie) .saint-img{float:left;width:200px;margin:6px 28px 14px 0}
   html body .lit-saint-c.avec-img:not(.replie) .saint-img img{width:auto;max-width:100%}
+  /* avec une image, celle-ci se tient sous le titre du bloc, à gauche
+     (Emmanuel), repliée comme dépliée : la notice ne bouge donc pas quand
+     elle s'ouvre, l'image grandit sur place et le texte finit par passer
+     dessous, sur toute la largeur. La vignette suit la taille du texte,
+     pour finir à hauteur de la notice. Les noms de plusieurs saints restent
+     à droite du titre. */
+  html body .lit-bloc.lit-saint.a-image,html body .lit-bloc.lit-saint.a-image.ouvert{grid-template-columns:0 1fr;column-gap:0}
+  html body .lit-saint.a-image.ouvert>.lit-corps{margin-top:0}
+  html body .lit-saint.a-image :is(.saint-ongs,.lit-saint-c:not(.avec-img)){margin-left:210px}
+  html body .lit-saint.a-image .lit-saint-c.avec-img.replie{grid-template-columns:190px minmax(0,1fr);gap:20px}
+  html body .lit-saint.a-image .lit-saint-c.avec-img .saint-img{width:190px;margin:36px 0 0}
+  html body .lit-saint.a-image .saint-ongs~.lit-saint-c.avec-img .saint-img{margin-top:4px}
+  html body .lit-saint.a-image .lit-saint-c.avec-img:is(:not(.replie),.se-replie) .saint-img{margin-right:20px;margin-bottom:14px}
+  html body .lit-saint.a-image .lit-saint-c.avec-img.replie:not(.se-replie) .saint-img img{width:min(190px,calc(112px*var(--lvz,1)));height:min(190px,calc(112px*var(--lvz,1)))}
 }
 @media(max-width:720px){
   html body .lit-saint-c.avec-img{display:block}

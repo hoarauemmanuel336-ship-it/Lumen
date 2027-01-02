@@ -13,7 +13,7 @@ import { SAVOIR } from '../savoir/savoir.js';
 /* Le modèle suit le choix du moment pour l'écriture du site ; le niveau
    de réflexion est « moyen », comme pour tous les usages du site
    (Emmanuel : « le niveau de réflexion doit toujours être sur Moyen »). */
-export const MODELE = 'claude-opus-5-5';
+export const MODELE = 'claude-opus-5-6';
 
 const env = n => process.env[n] || '';
 

@@ -16,7 +16,7 @@
    donc le crédit d'Emmanuel.
 
    Le seul usage est la conversation (question : sur un passage, sur
-   toute une page, ou libre) : Claude Opus 5.5, avec réflexion, recherche
+   toute une page, ou libre) : Claude Opus 5.6, avec réflexion, recherche
    sur internet et les outils du site. Une réponse de doctrine ou
    d'exégèse doit être juste avant tout : c'est le travail du plus grand
    modèle.
@@ -34,7 +34,7 @@ const PROPRIETAIRE = 'hoarauemmanuel336@gmail.com';
 const CLE_FIREBASE = 'AIzaSyC19lFNWUd-KYhCP4o7gpp0IcyfRTyHOyA';
 
 const MODELES = {
-  question: 'claude-opus-5-5',
+  question: 'claude-opus-5-6',
 };
 
 function json(corps, statut) {
@@ -239,13 +239,19 @@ function demandeQuestion(donnees) {
     model: MODELES.question,
     max_tokens: 64000,
     stream: true,
-    thinking: { type: 'adaptive', display: 'summarized' },
+    /* Opus 5.6 vérifie que rien n'a changé avant chacune de ses réflexions
+       passées, et refuse la demande (erreur 400) sinon. Or la date, la
+       mémoire ou le texte de la page peuvent changer quand une conversation
+       se rouvre, et une pièce ancienne peut laisser place à son nom : la
+       réflexion devenue invalide est alors mise de côté, et la conversation
+       continue. */
+    thinking: { type: 'adaptive', display: 'summarized', block_binding: { prefix_mismatch_behavior: 'drop_block' } },
     output_config: { effort: 'medium' },
     system,
     tools: OUTILS_SITE.concat(OUTILS_ANTHROPIC),
     messages,
     context_management: { edits: [{ type: 'compact_20260112', trigger: { type: 'input_tokens', value: COMPACTION_SEUIL }, instructions: CONSIGNE_RESUME }] },
-    _beta: 'compact-2026-01-12',
+    _beta: 'compact-2026-01-12,thinking-binding-controls-2026-08-01',
   };
 }
 
