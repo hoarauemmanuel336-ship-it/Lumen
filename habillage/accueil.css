@@ -618,21 +618,15 @@ html body .lit-saint-c.replie .saint-img figcaption,html body .lit-saint-c.repli
 html body .lit-saint-c.replie .saint-nom{font-size:23px;margin-bottom:4px}
 html body .lit-saint-c.replie .saint-t:first-of-type{position:relative;max-height:calc(1.6em * 3);overflow:hidden;margin:0}
 html body .lit-saint-c:not(.replie) .saint-plus{position:static;padding:0 0 0 .35em;background:none}
-/* pendant l'animation du repli, tout le texte reste affiché, l'image
-   flotte à gauche comme dans la notice dépliée et le texte l'entoure */
-html body .lit-saint-c.avec-img.replie.se-replie{display:flow-root}
-html body .lit-saint-c.replie.se-replie .saint-img{float:left;margin:4px 18px 0 0}
-html body .lit-saint-c.replie.se-replie .saint-t~.saint-t{display:block}
-html body .lit-saint-c.replie.se-replie .saint-t:first-of-type{max-height:none;margin:0 0 10px}
-html body .lit-saint-c.replie.se-replie .saint-plus{display:none}
 /* déplié sur ordinateur : l'image flotte à gauche et la notice l'entoure
    puis passe dessous, sur toute la largeur ; une colonne étroite à côté de
    l'image laissait un grand vide sous elle */
 /* sur ordinateur, la notice repliée reste à droite du titre du bloc ;
    dépliée, elle passe sous le titre et prend toute la largeur de la page
    (dans la colonne de droite, elle paraissait décalée à droite). Le titre
-   ne bouge pas : la colonne de gauche se referme et la notice s'élargit
-   vers la gauche, animée par le script de l'accueil. */
+   ne bouge pas. Le nom garde la même taille, repliée ou dépliée : s'il
+   grossissait, il pousserait le texte pendant le mouvement (le script de
+   l'accueil, basculeSaint). */
 @media(min-width:721px){
   html body .lit-bloc.lit-saint{position:relative}
   html body .lit-saint>.lit-titre{position:absolute;top:26px;left:0;width:190px}
@@ -654,8 +648,8 @@ html body .lit-saint-c.replie.se-replie .saint-plus{display:none}
   html body .lit-saint.a-image .lit-saint-c.avec-img.replie{grid-template-columns:190px minmax(0,1fr);gap:20px}
   html body .lit-saint.a-image .lit-saint-c.avec-img .saint-img{width:190px;margin:36px 0 0}
   html body .lit-saint.a-image .saint-ongs~.lit-saint-c.avec-img .saint-img{margin-top:4px}
-  html body .lit-saint.a-image .lit-saint-c.avec-img:is(:not(.replie),.se-replie) .saint-img{margin-right:20px;margin-bottom:14px}
-  html body .lit-saint.a-image .lit-saint-c.avec-img.replie:not(.se-replie) .saint-img img{width:min(190px,calc(112px*var(--lvz,1)));height:min(190px,calc(112px*var(--lvz,1)))}
+  html body .lit-saint.a-image .lit-saint-c.avec-img:not(.replie) .saint-img{margin-right:20px;margin-bottom:14px}
+  html body .lit-saint.a-image .lit-saint-c.avec-img.replie .saint-img img{width:min(190px,calc(112px*var(--lvz,1)));height:min(190px,calc(112px*var(--lvz,1)))}
 }
 @media(max-width:720px){
   html body .lit-saint-c.avec-img{display:block}
@@ -823,6 +817,7 @@ html body .an-jour-m dd{font-size:calc(17.5px*var(--lvz,1))}
 html body .an-j{font-size:calc(17px*var(--lvz,1))}
 html body .saint-nom{font-size:calc(26px*var(--lvz,1))}
 html body .lit-saint-c.replie .saint-nom{font-size:calc(23px*var(--lvz,1))}
+@media(min-width:721px){html body .lit-saint-c .saint-nom{font-size:calc(23px*var(--lvz,1));margin-bottom:4px}}
 html body .saint-t{font-size:calc(16.5px*var(--lvz,1))}
 html body .pr-l{font-size:calc(20px*var(--lvz,1))}
 html body .pr-ave{font-size:calc(17px*var(--lvz,1))}

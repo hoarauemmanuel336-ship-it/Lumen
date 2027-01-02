@@ -2191,47 +2191,68 @@
     }).catch(function () {});
   }
   function ongletSaint(z, i) {
+    [].forEach.call(z.querySelectorAll('.lit-saint-c'), function (c) { if (c._fin) c._fin(); });
     [].forEach.call(z.querySelectorAll('.saint-ong'), function (o) { var on = o.getAttribute('data-i') === i; o.classList.toggle('on', on); o.setAttribute('aria-selected', on ? 'true' : 'false'); });
     [].forEach.call(z.querySelectorAll('.lit-saint-c'), function (c) { c.hidden = c.getAttribute('data-i') !== i; if (!c.hidden) z.classList.toggle('ouvert', !c.classList.contains('replie')); });
   }
+  /* Déplier ou replier la notice. Sur ordinateur, le geste est un seul
+     mouvement, sans rebond (Emmanuel : « on les voit s'ajuster en plusieurs
+     étapes ») : le texte prend sa place définitive dès la première image et
+     n'en bouge plus, seule la hauteur du bloc s'ouvre ou se referme dessus.
+     L'image grandit dans une place déjà réservée à sa taille finale, si bien
+     qu'elle ne pousse aucune ligne. Au repli, la notice garde sa forme
+     dépliée jusqu'à la fin, puis se réduit à ses trois lignes, qui sont
+     exactement les mêmes. Les mesures sont prises dans les styles calculés :
+     les rectangles du navigateur sont, eux, agrandis par le zoom de la page. */
   function basculeSaint(c) {
     var b = c.querySelector('.saint-plus');
     if (!b) return;
-    /* sur ordinateur, déplier referme la colonne du titre : la notice
-       s'élargit vers la gauche et descend sous le titre pendant que le bloc
-       grandit ; replier fait le chemin inverse. Rien ne s'efface ni ne
-       glisse : seules les largeurs et la hauteur changent. */
-    var z = c.closest('.lit-saint'), corps = z && z.querySelector('.lit-corps');
-    var anime = z && corps && z.animate && window.matchMedia('(min-width:721px)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var avant;
-    var im = c.querySelector('.saint-img img'), fig = c.querySelector('.saint-img'), nom = c.querySelector('.saint-nom');
-    function etat() {
-      var cz = getComputedStyle(z), ri = im && im.getBoundingClientRect(), cf = fig && getComputedStyle(fig);
-      return { h: z.offsetHeight + 'px', col: cz.gridTemplateColumns, gap: cz.columnGap, mt: getComputedStyle(corps).marginTop, iw: ri && ri.width + 'px', ih: ri && ri.height + 'px', fm: cf && cf.marginTop + ' ' + (cf.float === 'left' ? cf.marginRight : getComputedStyle(c).columnGap) + ' ' + cf.marginBottom + ' 0px', fs: getComputedStyle(nom).fontSize };
+    if (c._fin) c._fin();
+    var z = c.closest('.lit-saint'), txt = c.querySelector('.saint-txt');
+    var im = c.querySelector('.saint-img img'), fig = c.querySelector('.saint-img'), cap = c.querySelector('.saint-img figcaption');
+    var large = window.matchMedia('(min-width:721px)').matches;
+    var anime = z && z.animate && large && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function taille(e) { var s = getComputedStyle(e); return { width: s.width, height: s.height }; }
+    var ps = c.querySelectorAll('.saint-t'), ouvre = c.classList.contains('replie');
+    var hz = anime && getComputedStyle(z).height, ti = anime && im && taille(im);
+    /* l'image réserve au moins la hauteur du nom et des trois premières
+       lignes : celles-ci gardent la même largeur, repliées ou dépliées */
+    if (ouvre && fig) fig.style.minHeight = large ? 'calc(' + getComputedStyle(txt).height + ' - ' + getComputedStyle(fig).marginTop + ')' : '';
+    function pose(o) {
+      c.classList.toggle('replie', !o);
+      if (z) z.classList.toggle('ouvert', o);
+      b.innerHTML = o ? '<u>Voir moins</u>' : '<span class="an-pts">…</span> <u>Voir plus</u>';
+      b.setAttribute('aria-expanded', o ? 'true' : 'false');
+      (o ? ps[ps.length - 1] : ps[0]).appendChild(b);
+      if (!o && fig) fig.style.minHeight = '';
     }
-    if (anime) avant = etat();
-    var o = c.classList.toggle('replie') === false, ps = c.querySelectorAll('.saint-t');
-    if (z) z.classList.toggle('ouvert', o);
-    b.innerHTML = o ? '<u>Voir moins</u>' : '<span class="an-pts">…</span> <u>Voir plus</u>';
-    b.setAttribute('aria-expanded', o ? 'true' : 'false');
-    (o ? ps[ps.length - 1] : ps[0]).appendChild(b);
+    pose(ouvre);
     if (anime) {
-      var apres = etat(), mvt = { duration: 480, easing: 'cubic-bezier(.4,0,.2,1)' };
+      var hz2 = getComputedStyle(z).height, ti2 = im && taille(im), mvt = { duration: 480, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'both' }, jeu = [];
+      /* le mouvement se joue toujours sur la forme dépliée */
+      if (!ouvre) { var garde = getComputedStyle(txt).height; pose(true); if (fig) fig.style.minHeight = 'calc(' + garde + ' - ' + getComputedStyle(fig).marginTop + ')'; }
+      if (fig) fig.style.height = getComputedStyle(fig).height;
       z.style.overflow = 'hidden';
-      /* au repli, la notice garde tout son texte et l'image reste habillée
-         par le texte pendant que le bloc se referme : c'est le dépliage à
-         l'envers, les lignes se recomposent sous les yeux ; elle ne se
-         réduit à ses trois lignes qu'à la fin */
-      if (!o) c.classList.add('se-replie');
-      z.animate([{ height: avant.h, gridTemplateColumns: avant.col, columnGap: avant.gap }, { height: apres.h, gridTemplateColumns: apres.col, columnGap: apres.gap }], mvt).onfinish = function () { z.style.overflow = ''; c.classList.remove('se-replie'); };
-      corps.animate([{ marginTop: avant.mt }, { marginTop: apres.mt }], mvt);
-      /* l'image passe de la vignette à sa taille, ou l'inverse, recadrée
-         pendant le trajet ; le nom change de taille avec elle */
-      if (im) im.animate([{ width: avant.iw, height: avant.ih, objectFit: 'cover' }, { width: apres.iw, height: apres.ih, objectFit: 'cover' }], mvt);
-      if (fig && !o) fig.animate([{ margin: avant.fm }, { margin: apres.fm }], mvt);
-      nom.animate([{ fontSize: avant.fs }, { fontSize: apres.fs }], mvt);
+      jeu.push(z.animate([{ height: hz }, { height: hz2 }], mvt));
+      if (im) {
+        jeu.push(im.animate([{ width: ti.width, height: ti.height, maxWidth: 'none', maxHeight: 'none', objectFit: 'cover', objectPosition: 'center 20%' }, { width: ti2.width, height: ti2.height, maxWidth: 'none', maxHeight: 'none', objectFit: 'cover', objectPosition: 'center 20%' }], mvt));
+        if (cap) jeu.push(cap.animate(ouvre ? [{ opacity: 0 }, { opacity: 0, offset: .6 }, { opacity: 1 }] : [{ opacity: 1 }, { opacity: 0, offset: .3 }, { opacity: 0 }], mvt));
+      } else if (ouvre) {
+        /* sans image, la notice dépliée prend toute la largeur : elle
+           paraît en fondu à sa place, au lieu de s'y étirer */
+        jeu.push(c.animate([{ opacity: 0 }, { opacity: 1 }], mvt));
+      }
+      c._fin = function () {
+        c._fin = null;
+        if (!ouvre) pose(false);
+        jeu.forEach(function (a) { a.onfinish = null; a.cancel(); });
+        z.style.overflow = '';
+        if (fig) fig.style.height = '';
+        if (!ouvre) (im ? b : c).animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: 'ease-out' });
+      };
+      jeu[0].onfinish = function () { if (c._fin) c._fin(); };
     }
-    if (!o) { var r = c.getBoundingClientRect(); if (r.top < 0) window.scrollTo({ top: window.pageYOffset + r.top - 140, behavior: anime ? 'smooth' : 'auto' }); }
+    if (!ouvre) { var r = c.getBoundingClientRect(); if (r.top < 0) window.scrollTo({ top: window.pageYOffset + r.top - 140, behavior: anime ? 'smooth' : 'auto' }); }
   }
   Z.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target : null;
